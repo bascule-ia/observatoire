@@ -55,6 +55,8 @@ button{font:inherit;color:inherit}
 .chip{border:1px solid var(--line);background:var(--sheet);border-radius:999px;padding:5px 12px;font-size:13.5px;cursor:pointer}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .chip small{font-family:var(--f-mono);font-size:11px;opacity:.7;margin-left:4px}
+.picksel{display:none;width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--ink);background:var(--sheet);border:1px solid var(--accent);border-radius:6px;padding:10px 36px 10px 12px;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--accent) 50%),linear-gradient(-45deg,transparent 50%,var(--accent) 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+.picksel:focus-visible{outline:2px solid var(--accent)}
 .sub{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:14px;font-size:13px;color:var(--muted)}
 .sub .chip{font-size:13px;padding:3px 10px}
 .sub .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--sheet)}
@@ -139,6 +141,13 @@ details[open]>summary::before{content:"− "}
   .tree{grid-template-columns:minmax(0,1fr);min-width:0;gap:30px;padding:0}
   svg.links{display:none}
   .col{scroll-margin-top:14px}
+  .entries{grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+  .entry{padding:12px 12px;align-content:start}
+  .entry .k{font-size:11px}
+  .entry .t{font-size:16.5px}
+  .entry .s{display:none}
+  .picker .chip{display:none}
+  .picksel{display:block}
   .col~.col::before{content:"";position:absolute;top:-24px;left:22px;height:18px;border-left:2px solid var(--accent)}
 }
 @media (prefers-reduced-motion:no-preference){.node,.chip{transition:border-color .15s,background .15s}}
@@ -310,7 +319,8 @@ function renderPicker(){
   $('#e-act').setAttribute('aria-pressed',S.mode==='act');$('#e-cq').setAttribute('aria-pressed',S.mode==='cq');
   const items=S.mode==='act'?D.fn.map(f=>({id:f.id,t:f.t,n:f.pr.length})):D.cq.map(c=>({id:c.id,t:c.t,n:c.ev.length}));
   const cur=S.mode==='act'?S.fn:S.cq;
-  $('#picker').innerHTML=items.map(i=>`<button class="chip" data-k="${i.id}" aria-pressed="${i.id===cur}">${esc(i.t)}<small>${i.n}</small></button>`).join('');
+  $('#picker').innerHTML=items.map(i=>`<button class="chip" data-k="${i.id}" aria-pressed="${i.id===cur}">${esc(i.t)}<small>${i.n}</small></button>`).join('')
+    +`<select class="picksel" id="picksel" aria-label="${S.mode==='act'?'Choisir une fonction':'Choisir une famille de conséquences'}">${items.map(i=>`<option value="${esc(i.id)}"${i.id===cur?' selected':''}>${esc(i.t)} (${i.n})</option>`).join('')}</select>`;
   if(S.mode==='act'){const f=D.fn.find(x=>x.id===S.fn)||D.fn[0];
     if(!f.pr.some(p=>p.id===S.pr))S.pr=f.pr[0].id;
     $('#sub').innerHTML='<span>Pratique :</span>'+f.pr.map(p=>`<button class="chip" data-p="${p.id}" aria-pressed="${p.id===S.pr}">${esc(p.t)}</button>`).join('');
@@ -505,6 +515,7 @@ document.addEventListener('click',ev=>{
   if(ev.target.closest('#dx')||ev.target.id==='scrim'){closeDrawer();return}
   const t=ev.target.closest('[data-f],[data-go],[data-ch],[data-ev],[data-k],[data-p],#e-act,#e-cq');if(t)act(t);
 });
+document.addEventListener('change',ev=>{if(ev.target.id==='picksel'){const b=document.querySelector('#picker [data-k="'+CSS.escape(ev.target.value)+'"]');if(b)act(b)}});
 document.addEventListener('keydown',ev=>{
   if(ev.key==='Escape'&&!$('#drawer').hidden){closeDrawer();return}
   if((ev.key==='Enter'||ev.key===' ')&&ev.target.matches('div[role="button"]')){ev.preventDefault();act(ev.target)}
