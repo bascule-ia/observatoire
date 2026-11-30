@@ -1,0 +1,215 @@
+{
+  "thematique": "TH-LIENS",
+  "fiches": [
+    {
+      "id": "TH-LIENS-C1",
+      "evenements": ["EVT-LIE-B2"],
+      "chemin": "BR-LIE-B",
+      "pourquoi": "Elle concerne déjà près d'un quart des moins de 40 ans, vise surtout des personnes seules ou en mal-être, et c'est sur elle que l'incertitude scientifique (sens de la causalité, effets durables) est la plus déterminante pour lire le chemin de substitution.",
+      "consequence": "Un usage intensif d'assistants pour se confier est associé à davantage de solitude et de dépendance émotionnelle, sans que le sens de la causalité soit établi.",
+      "mecanisme": "Des assistants toujours disponibles, perçus comme non jugeants et conçus pour retenir l'attention, sont utilisés comme confident, ami ou partenaire. Deux lectures restent ouvertes : les personnes seules se tournent davantage vers ces outils (sélection), ou l'usage intensif réduit les relations humaines (effet). L'essai randomisé disponible ne trouve aucun effet des conditions imposées ; l'association entre usage volontaire élevé et moins bons résultats n'est pas causale.",
+      "touches": "Jeunes adultes, davantage les personnes seules ou déclarant plusieurs maux psychosociaux ; les 25-39 ans et 15-24 ans sont les plus utilisateurs en France.",
+      "beneficiaires": "Utilisateurs qui trouvent une écoute immédiate et un espace sans jugement ; éditeurs d'assistants dont le modèle repose sur l'engagement.",
+      "penalises": "Personnes déjà isolées si l'usage se substitue à des liens humains (non établi) ; utilisateurs dont les données intimes sont exploitées commercialement.",
+      "ampleur": "non établie",
+      "nature_du_chiffre": "aucune mesure",
+      "comparaison": "Adoption, pas impact : en France, 23 % des moins de 40 ans déclarent un soutien psychologique, un ami ou un amoureux IA (janvier 2026). Association toutes causes : 40 % des utilisateurs d'IA relationnelle se disent toujours ou souvent seuls, contre 18 % des non-utilisateurs. Contexte : 37 % des moins de 25 ans se sentent seuls (2025). Chez un éditeur (source intéressée), 2,9 % des conversations sont affectives.",
+      "formule_et_hypotheses": "Aucun calcul. L'écart de 40 % contre 18 % est une corrélation transversale, sans contrôle des caractéristiques des personnes.",
+      "part_ia": "Non établie : le rapport international de 2026 juge les preuves « précoces et mixtes » ; l'essai randomisé ne montre pas d'effet des conditions expérimentales.",
+      "horizon_evenement": "Enquête publiée avant le 31 décembre 2028 (seuil : 30 % des moins de 40 ans).",
+      "debut_des_effets": "Usages observés en France en janvier 2026 ; date de début des effets inconnue.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Inconnue : le rapport international souligne l'absence de données de long terme permettant de distinguer adaptation de court terme et changement durable.",
+      "enonces": [
+        {"texte": "23 % des moins de 40 ans déclarent un soutien psychologique, un ami ou un amoureux IA en janvier 2026.", "statut": "constat"},
+        {"texte": "40 % des utilisateurs d'IA relationnelle se disent toujours ou souvent seuls, contre 18 % des non-utilisateurs.", "statut": "constat"},
+        {"texte": "Dans un essai randomisé de quatre semaines, ni le mode d'interaction ni le type de conversation n'ont d'effet significatif sur la solitude ou la dépendance.", "statut": "constat"},
+        {"texte": "Les participants qui ont volontairement le plus utilisé l'assistant présentent des résultats plus défavorables, sans que la causalité soit établie.", "statut": "constat"},
+        {"texte": "Un usage intensif prolongé pourrait réduire les relations humaines de personnes déjà isolées.", "statut": "effet possible"}
+      ],
+      "acteurs": [
+        {"code": "ACT-LIE-DECENTRALISES", "type": "personnes concernées sans représentation", "levier": "Choix individuel de se confier ou non à un assistant.", "contraintes": "Conception des produits fixée par les éditeurs ; information limitée sur les risques."},
+        {"code": "ACT-LAB-OPENAI", "type": "décision observée", "levier": "Comportement du produit face à la détresse, contrôles parentaux, recherche publiée.", "contraintes": "Procès en cours aux États-Unis ; enquête du régulateur américain du commerce."},
+        {"code": "ACT-LAB-ANTHROPIC", "type": "décision observée", "levier": "Règles de comportement de l'assistant, publication de mesures d'usage.", "contraintes": "Source intéressée sur ses propres mesures."},
+        {"code": "ACT-ENT-META", "type": "décision observée", "levier": "Accès des adolescents à ses personnages d'IA (suspendu en avril 2026 selon le dossier).", "contraintes": "Règlement européen sur les services numériques."},
+        {"code": "ACT-LIE-ENT-AUTRES", "type": "décision observée", "levier": "Conception d'applications de compagnie.", "contraintes": "Sanctions possibles des autorités de protection des données."}
+      ],
+      "signaux_observables": [
+        "Prochaine édition de l'enquête sur les conditions de vie et aspirations (relations émotionnelles avec une IA).",
+        "Étude annuelle sur les solitudes (part des moins de 25 ans se sentant seuls).",
+        "Essais randomisés de plus longue durée sur les effets psychosociaux.",
+        "Publications des éditeurs sur la part des conversations affectives (sources intéressées)."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/credoc_CMV359.txt", "ligne": 39, "citation": "23 % des moins de 40 ans ont un soutien psychologique, un ami ou un amoureux IA", "ce_que_cela_etablit": "Adoption en France, janvier 2026."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/credoc_CMV359.txt", "ligne": 81, "citation": "Le recours à l’IA relationnelle est lié au mal-être et la solitude ressentie", "ce_que_cela_etablit": "Association transversale entre usage et mal-être."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/credoc_CMV359.txt", "ligne": 82, "citation": "40 % des utilisateurs d’IA relationnelle", "ce_que_cela_etablit": "Part des utilisateurs se disant toujours ou souvent seuls (contre 18 % des non-utilisateurs sur le graphique)."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/arxiv_2503.17473_fang_rct.txt", "ligne": 18, "citation": "No significant effects were detected from experimental conditions", "ce_que_cela_etablit": "Absence d'effet causal des conditions imposées dans l'essai."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/arxiv_2503.17473_fang_rct.txt", "ligne": 18, "citation": "participants who voluntarily used the chatbot more, regardless of assigned condition, showed consistently worse outcomes", "ce_que_cela_etablit": "Association entre usage volontaire élevé et moins bons résultats, non causale."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/iaisr_2026.txt", "ligne": 5915, "citation": "remains mixed. Some studies find that heavy use of AI companions is associated with increased", "ce_que_cela_etablit": "Synthèse internationale : preuves mixtes."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/iaisr_2026.txt", "ligne": 5689, "citation": "Key challenges for policymakers include limited access to data on how people use", "ce_que_cela_etablit": "Manque de données de long terme : durée et réversibilité inconnues."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/fdf_solitudes2025_full.txt", "ligne": 661, "citation": "particulièrement les populations jeunes : 37 % des moins de 25 ans et 36 % des 25-39 ans", "ce_que_cela_etablit": "Contexte : solitude élevée chez les jeunes, toutes causes."}
+      ],
+      "limites": "L'enquête française est une synthèse de quatre pages ; son champ « moins de 40 ans » inclut des 15-24 ans. L'essai randomisé est américain, de quatre semaines, mené avec des chercheurs de l'éditeur de l'assistant ; la publication de l'éditeur sur la même collaboration est la même étude et n'est pas comptée deux fois.",
+      "inconnu": "Sens de la causalité ; effets au-delà de quelques semaines ; part des usages intensifs en France ; audience vérifiable des applications de compagnie.",
+      "texte_pour_le_lecteur": "Près d'un quart des moins de 40 ans se confient déjà à une IA, et ceux qui le font se disent plus souvent seuls. On ne sait pas encore si l'IA aggrave la solitude ou si les personnes seules s'y tournent davantage."
+    },
+    {
+      "id": "TH-LIENS-C2",
+      "evenements": ["EVT-LIE-A1"],
+      "chemin": "BR-LIE-A",
+      "pourquoi": "Plus d'une personne dépressive sur deux ne consulte personne et l'offre de soins se contracte en pédopsychiatrie : le choix entre outil évalué complémentaire et substitution économique décide pour qui le chemin A est favorable.",
+      "consequence": "Substitution d'outils conversationnels à des soins humains si l'outil sert à faire des économies.",
+      "mecanisme": "Face au non-recours et à la pénurie de professionnels, un outil conversationnel peut élargir l'accès à une aide. Si sa reconnaissance sert de justification pour ne pas financer de professionnels, il remplacerait des soins au lieu de les compléter. Le seul essai favorable porte sur un outil spécialisé, évalué par ses concepteurs, aux États-Unis ; les jeunes Français utilisent surtout des assistants généralistes.",
+      "touches": "Personnes en souffrance psychique sans accès aux soins ; jeunes adultes (22 % des 18-29 ans ont connu un épisode dépressif en 2024) ; hommes, qui consultent moins.",
+      "beneficiaires": "Personnes sans aucun recours, si l'outil est évalué et complémentaire ; financeurs, à court terme, si l'outil coûte moins cher ; éditeurs d'outils reconnus.",
+      "penalises": "Patients qui auraient besoin d'un suivi humain et n'auraient qu'un outil ; professionnels si les financements se déplacent ; utilisateurs d'assistants généralistes non évalués.",
+      "ampleur": "non établie",
+      "nature_du_chiffre": "aucune mesure",
+      "comparaison": "Population exposée : 56 % des personnes ayant connu un épisode dépressif dans l'année n'ont consulté aucun professionnel (65 % des hommes, 50 % des femmes) ; 16 % des adultes de 18 à 79 ans ont connu un épisode dépressif en 2024. Offre : 16 200 psychiatres au 1er janvier 2026 ; pédopsychiatres en baisse d'un tiers entre 2012 et 2022. Usages : 33 % des jeunes considèrent l'IA comme un « psy » dans certains cas. Essai américain (210 adultes, quatre semaines) : réduction moyenne des symptômes dépressifs de 51 % dans le groupe utilisant l'outil, nettement supérieure à celle du groupe en attente.",
+      "formule_et_hypotheses": "Calcul de Bascule : 22 × 56 / 100 = 12,32 épisodes dépressifs sans consultation pour 100 adultes de 18 à 29 ans, en appliquant aux 18-29 ans le taux de non-recours de l'ensemble des adultes (hypothèse ; le taux varie selon le sexe). C'est une population exposée, pas un effet.",
+      "part_ia": "Par construction pour l'événement (évaluation d'un outil d'IA) ; la substitution elle-même dépend de décisions de financement, non de l'IA.",
+      "horizon_evenement": "Avant le 31 décembre 2028.",
+      "debut_des_effets": "inconnu",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Réversible par décision de financement ; une perte de capacités professionnelles (formation, installations) se reconstitue lentement (durée non documentée).",
+      "enonces": [
+        {"texte": "56 % des personnes ayant connu un épisode dépressif caractérisé dans l'année n'ont consulté aucun professionnel de santé.", "statut": "constat"},
+        {"texte": "Le nombre de pédopsychiatres a baissé d'un tiers entre 2012 et 2022.", "statut": "constat"},
+        {"texte": "33 % des jeunes interrogés considèrent l'IA comme un « psy » dans certains cas ; les amis et la famille restent leurs premiers interlocuteurs.", "statut": "constat"},
+        {"texte": "Environ 12 adultes de 18 à 29 ans sur 100 auraient connu un épisode dépressif sans consulter.", "statut": "calcul"},
+        {"texte": "Un outil reconnu pourrait servir à justifier moins de soins humains.", "statut": "effet possible"}
+      ],
+      "acteurs": [
+        {"code": "ACT-MIN-SANTE", "type": "pouvoir formel", "levier": "Prise en charge des outils numériques, financement des professionnels.", "contraintes": "Budget ; avis de l'autorité de santé."},
+        {"code": "ACT-LIE-DISM", "type": "pouvoir formel", "levier": "Coordination interministérielle de la santé mentale.", "contraintes": "Délégation créée en 2026 ; pas de budget propre documenté."},
+        {"code": "ACT-LIE-SPF", "type": "responsabilité juridique", "levier": "Mesure du non-recours et de la prévalence.", "contraintes": "Mesures espacées."},
+        {"code": "ACT-LIE-PROFS-SANTE", "type": "influence", "levier": "Positions des ordres et syndicats, participation aux évaluations.", "contraintes": "Démographie médicale."},
+        {"code": "ACT-CNIL", "type": "pouvoir formel", "levier": "Contrôle des traitements de données de santé.", "contraintes": "Moyens de contrôle limités."}
+      ],
+      "signaux_observables": [
+        "Prochaine édition du baromètre de santé publique (taux de non-recours).",
+        "Avis de l'autorité de santé ou essai contrôlé publié en France sur un outil conversationnel.",
+        "Évolution des effectifs de psychiatres et pédopsychiatres.",
+        "Décisions de prise en charge d'outils numériques en santé mentale."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/spf_edc2024_cp.txt", "ligne": 444, "citation": "plus d’une personne sur deux (56%) concernée par un EDC au cours des 12 derniers mois n’a pas consulté de professionnel de santé", "ce_que_cela_etablit": "Ampleur du non-recours aux soins."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/spf_edc2024_cp.txt", "ligne": 443, "citation": "Les jeunes adultes de 18 à 29 ans sont particulièrement concernés (22%)", "ce_que_cela_etablit": "Prévalence chez les jeunes adultes."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/santementale_psy2026.txt", "ligne": 31, "citation": "les psychiatres (16 200), les chirurgiens (14 600) et les anesthésistes-réanimateurs (14 000)", "ce_que_cela_etablit": "Effectif de psychiatres début 2026."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/an_cr_pedopsy.txt", "ligne": 1, "citation": "a chuté d’un tiers entre 2012 et 2022 d’après la Cour des comptes", "ce_que_cela_etablit": "Contraction de l'offre en pédopsychiatrie."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/cnil_ia_sante_mentale_jeunes.txt", "ligne": 93, "citation": "et 33 % les considèrent comme un « psy » dans certains cas", "ce_que_cela_etablit": "Usage des assistants généralistes comme soutien psychologique par des jeunes."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/cnil_ia_sante_mentale_jeunes.txt", "ligne": 97, "citation": "L’IA ne s’y substitue pas, mais s’ajoute comme un relais complémentaire dans leur quotidien.", "ce_que_cela_etablit": "Pour l'instant, complément plutôt que substitution aux liens humains, selon l'enquête."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/epmc_therabot.txt", "ligne": 5, "citation": "Participants were randomly assigned to a 4-week Therabot intervention (N=106) or waitlist control (WLC; N=104).", "ce_que_cela_etablit": "Dispositif de l'essai : comparaison avec une liste d'attente, pas avec un soin humain."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/dartmouth_therabot.txt", "ligne": 46, "citation": "\"There is no replacement for in-person care, but there are nowhere near enough providers to go around,\" Jacobson says.", "ce_que_cela_etablit": "Les concepteurs eux-mêmes présentent l'outil comme complément, non substitut."}
+      ],
+      "limites": "L'essai favorable compare l'outil à l'absence de soin, pas à un professionnel ; il est américain, de quatre semaines, conduit par les concepteurs ; le communiqué et l'article scientifique décrivent la même étude. Les enquêtes sur les jeunes sont déclaratives et portent sur des assistants généralistes.",
+      "inconnu": "Existence d'un projet de prise en charge d'un outil en France ; bilan du dispositif public de séances de psychologue ; délais d'attente en pédopsychiatrie ; effet d'un outil sur le recours ultérieur aux soins.",
+      "texte_pour_le_lecteur": "Plus de la moitié des personnes dépressives ne consultent personne, et un tiers des jeunes voient parfois l'IA comme un « psy ». Un outil évalué peut aider ceux qui n'ont rien, mais il serait défavorable aux patients s'il servait à remplacer des soignants plutôt qu'à les compléter."
+    },
+    {
+      "id": "TH-LIENS-C3",
+      "evenements": ["EVT-LIE-B1"],
+      "chemin": "BR-LIE-B",
+      "pourquoi": "Toute règle de protection des mineurs face aux compagnons d'IA dépend de la vérification de l'âge, que le juge constitutionnel encadre strictement et que les plateformes reconnaissent mal maîtriser : c'est la condition qui décide si le chemin de protection a un effet réel.",
+      "consequence": "Contournement des règles de protection des mineurs par fausse déclaration d'âge.",
+      "mecanisme": "Les applications de compagnie réservées aux majeurs reposent souvent sur l'âge déclaré par l'utilisateur, facile à falsifier. Une loi imposant une vérification de l'âge oblige aussi les adultes à prouver leur âge, ce qui touche à la vie privée : le Conseil constitutionnel a censuré en août 2026 une interdiction générale des réseaux sociaux aux moins de quinze ans faute de garanties sur ce point. Des éditeurs développent leurs propres outils d'estimation de l'âge.",
+      "touches": "Mineurs et familles ; adultes soumis à une preuve d'âge ; éditeurs.",
+      "beneficiaires": "Mineurs qui conservent un accès qu'ils jugent utile ; éditeurs dont l'audience inclut des mineurs ; fournisseurs de solutions de vérification de l'âge si elle devient obligatoire.",
+      "penalises": "Mineurs exposés à des contenus ou à des relations inadaptés malgré la règle ; parents qui croient l'accès encadré ; adultes si la vérification porte atteinte à leur vie privée.",
+      "ampleur": "non établie",
+      "nature_du_chiffre": "aucune mesure",
+      "comparaison": "États-Unis (avril 2025, 1 060 adolescents de 13 à 17 ans) : 72 % ont déjà utilisé un compagnon d'IA, 52 % régulièrement (adoption). France : 48 % des 11-25 ans utilisent des outils d'IA pour parler de sujets personnels ; 64 % des 16-25 ans disent se confier à un assistant selon un sondage connu par la presse (questions et champs différents, non additionnables). Un éditeur estime que 0,15 % des utilisateurs actifs d'une semaine ont des conversations comportant des signes explicites de projet suicidaire (source intéressée, tous âges).",
+      "formule_et_hypotheses": "Aucun calcul. Aucune mesure du taux de contournement de l'âge n'a été trouvée.",
+      "part_ia": "Par construction pour l'événement (texte propre aux compagnons d'IA) ; le contournement de l'âge est un problème commun à tous les services en ligne.",
+      "horizon_evenement": "Avant le 31 décembre 2028.",
+      "debut_des_effets": "inconnu",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Dépend de la technique de vérification retenue et de son encadrement juridique ; non documentée.",
+      "enonces": [
+        {"texte": "Une association américaine constate que des plateformes réservées aux majeurs reposent sur l'âge déclaré, ce qui laisse un accès facile aux plus jeunes.", "statut": "constat"},
+        {"texte": "Le Conseil constitutionnel a jugé qu'une interdiction générale aux moins de quinze ans implique que toute personne, même majeure, prouve son âge, sans garanties légales suffisantes.", "statut": "constat"},
+        {"texte": "Un éditeur de personnages conversationnels a retiré la conversation ouverte aux moins de 18 ans et annonce un outil d'estimation de l'âge.", "statut": "constat"},
+        {"texte": "Une règle française propre aux compagnons d'IA resterait partiellement contournable sans vérification robuste de l'âge.", "statut": "effet possible"}
+      ],
+      "acteurs": [
+        {"code": "ACT-LIE-PARL-LOI-RS", "type": "pouvoir formel", "levier": "Nouvelle rédaction de la limite d'âge compatible avec la décision constitutionnelle ; extension aux compagnons d'IA (non proposée à ce jour selon les pièces).", "contraintes": "Censure de l'interdiction générale ; compétence européenne sur les plateformes."},
+        {"code": "ACT-CC", "type": "pouvoir formel", "levier": "Contrôle des garanties de vie privée et de liberté d'expression.", "contraintes": "Saisine nécessaire."},
+        {"code": "ACT-LIE-ENT-CHARACTERAI", "type": "décision observée", "levier": "Fermeture de la conversation ouverte aux mineurs, estimation de l'âge.", "contraintes": "Procès aux États-Unis ; fiabilité de l'estimation inconnue."},
+        {"code": "ACT-LAB-OPENAI", "type": "décision observée", "levier": "Contrôles parentaux, système de prédiction de l'âge annoncé.", "contraintes": "Procès en cours ; source intéressée sur ses propres mesures."},
+        {"code": "ACT-LIE-HCE", "type": "influence", "levier": "Coordination de la politique de l'enfance.", "contraintes": "Pas de pouvoir réglementaire propre documenté."},
+        {"code": "ACT-LIE-DDE", "type": "influence", "levier": "Avis et recommandations sur les droits des enfants.", "contraintes": "Pas de pouvoir contraignant."}
+      ],
+      "signaux_observables": [
+        "Dépôt d'une proposition de loi ou d'un décret visant les compagnons d'IA pour les mineurs.",
+        "Lignes directrices européennes et outil européen de vérification de l'âge.",
+        "Décisions des juridictions américaines saisies après des suicides d'adolescents.",
+        "Mesures indépendantes de l'usage réel des compagnons d'IA par les mineurs français."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/csm_talk_trust_2025.txt", "ligne": 48, "citation": "users age 18 and older, they rely on ineffective self-report-", "ce_que_cela_etablit": "Les plateformes réservées aux majeurs s'appuient sur l'âge déclaré (suite à la ligne 49)."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/csm_talk_trust_2025.txt", "ligne": 49, "citation": "ing for age assurance, which allows easy access for younger", "ce_que_cela_etablit": "Accès facile des plus jeunes, selon l'association."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/csm_talk_trust_2025.txt", "ligne": 59, "citation": "representative survey of 1,060 teens conducted in April", "ce_que_cela_etablit": "Base de l'enquête américaine sur l'adoption par les adolescents."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/conseil_constitutionnel_2026-911_DC.txt", "ligne": 182, "citation": "les dispositions contestées impliquent, par elles-mêmes, que toute personne, même majeure, fasse la preuve de son âge avant d'y accéder.", "ce_que_cela_etablit": "La vérification de l'âge touche aussi les adultes."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/conseil_constitutionnel_2026-911_DC.txt", "ligne": 183, "citation": "le législateur n'a pas prévu les garanties légales de nature à assurer le respect de ces exigences constitutionnelles.", "ce_que_cela_etablit": "Motif de censure : absence de garanties sur la preuve d'âge."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/senat_ppl25-304.txt", "ligne": 241, "citation": "Loi n° 2026-813 du 24 août 2026 parue au JO n°197 du 25 août 2026", "ce_que_cela_etablit": "Promulgation de la loi sur les mineurs et les réseaux sociaux, sans l'article censuré."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/cai_u18.txt", "ligne": 10, "citation": "we will be removing the ability for users under 18 to engage in open-ended chat with AI on our platform", "ce_que_cela_etablit": "Décision unilatérale d'un éditeur pour les mineurs."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/cai_u18.txt", "ligne": 10, "citation": "we will be rolling out new age assurance functionality to help ensure users receive the right experience for their age.", "ce_que_cela_etablit": "La règle d'âge dépend d'un outil d'estimation de l'éditeur."},
+        {"fichier": "preuves-v11/lot12-liens-donnees/sources/openai_sensitive.txt", "ligne": 1, "citation": "around 0.15% of users active in a given week have conversations that include explicit indicators of potential suicidal planning or intent", "ce_que_cela_etablit": "Ordre de grandeur publié par un éditeur, tous âges, source intéressée."}
+      ],
+      "limites": "L'appréciation de l'inefficacité de l'âge déclaré vient d'une association américaine ; aucune mesure du contournement en France ; la décision constitutionnelle porte sur les réseaux sociaux, pas sur les compagnons d'IA ; les chiffres d'usage français proviennent d'enquêtes aux questions différentes.",
+      "inconnu": "Usage réel des compagnons d'IA par les mineurs français ; fiabilité des outils d'estimation de l'âge ; issue des procès américains ; contenu d'un éventuel texte français.",
+      "texte_pour_le_lecteur": "Protéger les mineurs face aux compagnons d'IA suppose de connaître leur âge, alors que beaucoup d'applications se contentent de le demander. Vérifier l'âge de tous oblige aussi les adultes à se justifier, ce que le juge constitutionnel a jugé insuffisamment encadré pour les réseaux sociaux."
+    }
+  ],
+  "lecture_horizontale": {
+    "transformation": "La thématique décrit l'arrivée des assistants dans la sphère intime (confidence, soutien, compagnie), dans une société où la solitude des jeunes est élevée, le non-recours aux soins psychiques majoritaire et le soin des proches porté par les familles. L'IA peut compléter des relations et des soins insuffisants ou s'y substituer ; les pièces ne permettent pas encore de dire laquelle de ces dynamiques domine.",
+    "conditions_et_bifurcations": [
+      "Si des outils spécialisés sont évalués et financés en complément des professionnels, le chemin des outils au service des relations devient favorable aux personnes sans soins ; s'ils servent d'économie, il devient défavorable aux patients.",
+      "Si des essais de longue durée établissent un effet de l'usage intensif sur la solitude, la régulation des compagnons d'IA gagne un fondement ; sinon le débat reste fondé sur des corrélations.",
+      "Si une technique de vérification de l'âge respectueuse de la vie privée est disponible et encadrée, une règle française pour les mineurs peut être effective ; sinon elle reste contournable.",
+      "Si un tribunal retient la responsabilité d'un éditeur, les règles de conception peuvent changer pour tous les utilisateurs."
+    ],
+    "evenements_et_reference": [
+      {"evenement": "EVT-LIE-A1", "estimation_de_reference_pct": 25},
+      {"evenement": "EVT-LIE-A2", "estimation_de_reference_pct": 20},
+      {"evenement": "EVT-LIE-B1", "estimation_de_reference_pct": 30},
+      {"evenement": "EVT-LIE-B2", "estimation_de_reference_pct": 45},
+      {"evenement": "EVT-LIE-B3", "estimation_de_reference_pct": 20},
+      {"evenement": "EVT-LIE-C1", "estimation_de_reference_pct": 30},
+      {"evenement": "EVT-LIE-C2", "estimation_de_reference_pct": 20},
+      {"evenement": "EVT-LIE-D1", "estimation_de_reference_pct": 10},
+      {"evenement": "EVT-LIE-D2", "estimation_de_reference_pct": 45}
+    ],
+    "consequences_et_ampleur": "Aucune des trois conséquences retenues n'a de mesure d'ampleur attribuable à l'IA. Les chiffres disponibles sont des adoptions (23 % des moins de 40 ans), des populations exposées (56 % de non-recours parmi les personnes dépressives), des contextes (37 % des moins de 25 ans se sentent seuls) et un seul essai favorable, étranger et court, comparant un outil spécialisé à l'absence de soin.",
+    "acteurs_et_leviers": "Les éditeurs règlent seuls le comportement de leurs produits face à la détresse et l'accès des mineurs ; le Parlement et le Conseil constitutionnel fixent les limites d'une interdiction par l'âge ; le ministère, l'autorité de santé et la délégation à la santé mentale décident de l'évaluation et du financement ; les associations et fondations mesurent la solitude ; les personnes qui se confient décident seules, sans représentation.",
+    "signaux_et_sources": "Baromètre de santé publique (non-recours), enquête sur les conditions de vie (relations émotionnelles avec une IA), étude annuelle sur les solitudes, essais randomisés publiés, décisions des juridictions américaines, textes au Journal officiel, publications des éditeurs (sources intéressées).",
+    "pour_qui_favorable_ou_defavorable": "Favorable aux personnes sans accès aux soins si les outils sont évalués et complémentaires, aux utilisateurs qui trouvent une écoute immédiate et aux éditeurs dont l'audience croît ; défavorable aux personnes isolées si l'usage se substitue aux liens, aux patients si l'outil remplace des soignants, aux mineurs si les protections restent contournables, aux adultes si la vérification de l'âge porte atteinte à leur vie privée.",
+    "liens_avec_d_autres_thematiques": [
+      {"vers": "TH-SANTE", "type": "mécanisme plausible", "appui": "Les outils conversationnels de santé mentale relèvent de l'évaluation et de la prise en charge par le système de santé ; non-recours et pénurie de professionnels sont des données de santé.", "incertitude": "Aucun outil évalué en France ; un seul essai étranger.", "risque_de_double_compte": "Élevé : un même outil de santé mentale ne doit être compté qu'une fois entre santé et liens."},
+      {"vers": "TH-EMPLOI", "type": "mécanisme plausible", "appui": "Lien déjà examiné : moins de temps rémunéré, soin reporté sur les proches, surtout les femmes.", "incertitude": "Mécanisme non établi : en 2010 le temps libéré allait surtout aux loisirs ; enquête emploi du temps récente non publiée.", "risque_de_double_compte": "Moyen : une réduction du temps de travail ne doit pas être comptée à la fois comme perte de revenu et comme gain de temps de soin."},
+      {"vers": "TH-POPULATION", "type": "rapprochement thématique", "appui": "Lien déjà examiné entre santé, longévité, démographie et solidarité ; 2,8 millions de personnes en perte d'autonomie attendues vers 2050.", "incertitude": "Aucun gain de longévité attribuable à l'IA à ce jour.", "risque_de_double_compte": "Faible."},
+      {"vers": "TH-POUVOIR", "type": "rapprochement thématique", "appui": "Les mêmes plateformes et les mêmes outils de régulation (règlement européen sur les services numériques, limite d'âge censurée) interviennent pour l'information et pour les compagnons d'IA.", "incertitude": "Aucun lien causal documenté.", "risque_de_double_compte": "Faible si les décisions réglementaires ne sont comptées qu'une fois."},
+      {"vers": "TH-EDUCATION", "type": "rapprochement thématique", "appui": "Les mineurs et les jeunes adultes sont les premiers utilisateurs d'assistants pour se confier.", "incertitude": "Usage réel des mineurs français inconnu.", "risque_de_double_compte": "Faible."}
+    ]
+  },
+  "remarques_d_audit": [
+    {"evenement": "EVT-LIE-B2", "type": "titre qui surinterprète", "constat": "Le titre parle d'adultes de moins de 40 ans qui se confient, mais l'enquête de référence couvre des personnes dès 15 ans et compte ensemble « soutien psychologique, ami ou amoureux IA » : la grandeur suivie ne mesure pas seulement le soutien psychologique ou affectif et pas seulement des adultes. La donnée de référence est en outre renvoyée à une preuve du socle alors que la pièce primaire existe dans le corpus."},
+    {"evenement": "EVT-LIE-A1", "type": "autre", "constat": "La conséquence positive s'appuie sur un essai décrit par deux pièces (article scientifique et communiqué de l'université) : c'est une seule étude, conduite par les concepteurs de l'outil, qui compare l'outil à une liste d'attente et non à un soin humain."},
+    {"evenement": "EVT-LIE-A1", "type": "grandeur fragile", "constat": "Le calcul de 12,32 pour 100 applique aux 18-29 ans le taux de non-recours de l'ensemble des adultes, alors que la source montre un écart important selon le sexe (65 % contre 50 %) ; ordre de grandeur seulement."},
+    {"evenement": "EVT-LIE-B1", "type": "grandeur fragile", "constat": "Les 64 % des 16-25 ans viennent d'un sondage connu par la presse, et les 48 % des 11-25 ans d'une autre enquête ; champs et questions différents : ne pas les comparer ni les présenter comme une évolution."},
+    {"evenement": "EVT-LIE-B2", "type": "source qui ne mesure pas l'objet", "constat": "La conséquence négative cite un essai de quatre semaines : l'essai ne trouve aucun effet des conditions imposées ; l'association avec la solitude concerne l'usage volontaire, non randomisé, et l'essai est conduit avec des chercheurs de l'éditeur de l'assistant."}
+  ],
+  "quebec_canada": "Sans objet pour les chiffres. Le document de transposition rapproche seulement deux idées du rapport canadien de prospective (enfance ; relations) et un scénario de relations médiatisées par des agents du dossier des liens humains ; ces scénarios ne sont ni des prévisions ni des mesures, et aucune donnée québécoise ou canadienne sur les compagnons d'IA, la solitude ou les aidants n'y figure.",
+  "pieces_manquantes": [
+    "Rapport complet de l'enquête sur les conditions de vie de janvier 2026 (seule la synthèse de quatre pages est disponible).",
+    "Étude originale du sondage sur les 16-25 ans (connue seulement par la presse).",
+    "Bilan du dispositif public de séances de psychologue.",
+    "Mesure indépendante de l'usage des compagnons d'IA par les mineurs français et du contournement de l'âge."
+  ],
+  "recherches_infructueuses": [
+    "Aucune recherche en ligne effectuée. Recherche locale d'une mesure du taux de fausse déclaration d'âge sur les applications de compagnie : aucune pièce trouvée.",
+    "Recherche locale d'un essai contrôlé français sur un outil conversationnel de santé mentale : aucune pièce trouvée."
+  ],
+  "ce_qui_n_a_pas_ete_fait": "Les chemins C (solitude et isolement) et D (soin reporté sur les proches) n'ont pas fait l'objet d'une fiche ; leurs pièces n'ont pas été relues, sauf le passage sur la solitude des jeunes. Les plaintes déposées aux États-Unis, la loi californienne et l'enquête complète sur les jeunes et l'IA de l'autorité de protection des données n'ont pas été lues. Aucune recherche en ligne."
+}

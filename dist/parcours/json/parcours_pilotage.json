@@ -1,0 +1,796 @@
+{
+ "id": "PARCOURS-PILOTAGE",
+ "titre": "Pilotage d’entreprise : qui analyse, qui vérifie, qui décide",
+ "question": "Quand un assistant sait analyser et synthétiser, l’expertise devient-elle partageable et les décisions vérifiables, ou le pouvoir d’analyse reste-t-il là où il était ?",
+ "date": "2026-11-27",
+ "sens_de_lecture": "transformation → conditions et choix → chemins → événements et probabilités → conséquences → populations et ampleur → acteurs",
+ "avertissement": "Les chemins coexistent sauf mention ; aucune probabilité de chemin ; les probabilités restent dans la table de référence ; la position des acteurs à droite n’est pas chronologique.",
+ "types_de_lien": [
+  "causal étayé",
+  "condition nécessaire",
+  "condition favorable",
+  "association observée",
+  "observation de contexte",
+  "rapprochement hypothétique",
+  "appartenance",
+  "aucun lien établi"
+ ],
+ "noeuds": [
+  {
+   "id": "transformation",
+   "type": "transformation",
+   "texte": "Des assistants synthétisent les réunions, interrogent les données en langage courant et proposent des décisions. En 2025, 28,5 % des entreprises de 250 personnes ou plus utilisent l’IA pour la gestion, 4,4 % de celles de 10 à 49 ; 25 % des grandes utilisent une IA d’aide à la décision.",
+   "sources": [
+    "REF-PD-01",
+    "REF-PD-03",
+    "REF-PD-05"
+   ],
+   "limite": "Finalités déclarées par l’entreprise, plus larges que le travail de la direction. Aucune mesure française de l’usage par les dirigeants eux-mêmes."
+  },
+  {
+   "id": "PIL-K1",
+   "type": "condition",
+   "nature": "condition nécessaire",
+   "titre": "L’outil est accessible",
+   "texte": "Écart de un à six entre grandes et petites entreprises. Nécessaire par définition pour l’assistance ; une stratégie dictée par un cabinet ne suppose pas d’outil dans l’entreprise. L’événement associé est un indicateur, pas la condition : son seuil n’a pas à être atteint pour que les chemins existent.",
+   "evenement": "EVP-PD4-A1",
+   "sources": []
+  },
+  {
+   "id": "PIL-K2",
+   "type": "condition",
+   "nature": "condition nécessaire",
+   "titre": "Les données sont accessibles à ceux qui analysent",
+   "texte": "Aucune pièce ne mesure qui, dans l’entreprise, accède aux données de gestion. Sans données, l’outil n’ouvre rien. Nécessaire par définition de la proposition A ; non mesurée.",
+   "evenement": null,
+   "sources": []
+  },
+  {
+   "id": "PIL-K3",
+   "type": "condition",
+   "nature": "condition favorable",
+   "titre": "Quelqu’un vérifie",
+   "texte": "Dans un essai, hors du domaine de l’outil, des consultants assistés donnent 19 points de réponses correctes en moins sur une tâche. Condition favorable, non testée : l’essai ne compare pas des décisions vérifiées et non vérifiées.",
+   "evenement": null,
+   "sources": [
+    "PREC-PD-01"
+   ]
+  },
+  {
+   "id": "PIL-K4",
+   "type": "condition",
+   "nature": "condition favorable",
+   "titre": "Les représentants du personnel sont consultés",
+   "texte": "Environ deux tiers des représentants du personnel et des dirigeants confrontés à l’IA disent qu’il n’y a pas eu de consultation préalable. Condition favorable.",
+   "evenement": null,
+   "sources": [
+    "REF-L17-05"
+   ]
+  },
+  {
+   "id": "PIL-B1",
+   "type": "bifurcation",
+   "question": "Qui produit l’analyse stratégique ?",
+   "ce_qui_change": "La source du raisonnement : le dirigeant et son entourage, un outil qui explore et rédige, ou un outil (ou un cabinet qui l’utilise) qui dicte.",
+   "decisions": "Direction générale et conseil ; aucun texte ne l’encadre.",
+   "coexistence": "Coexistent entre entreprises. Dans une même entreprise, l’assistance et la délégation se distinguent par qui tranche.",
+   "signaux": "Part des dirigeants dotés d’une stratégie en matière d’IA ; mentions dans les rapports de gouvernance.",
+   "chemins": [
+    "f-direction-cas-1:maintien",
+    "f-direction-cas-1:assistance",
+    "f-direction-cas-1:delegation"
+   ],
+   "propositions_non_instruites": []
+  },
+  {
+   "id": "PIL-B2",
+   "type": "bifurcation",
+   "question": "Qui peut refaire le calcul ?",
+   "ce_qui_change": "L’analyse est ouverte à des non-spécialistes avec accès aux sources, ou réservée à la direction et aux spécialistes habilités.",
+   "decisions": "Direction générale, direction des données et de l’informatique ; représentants du personnel par la consultation.",
+   "coexistence": "Aucun chemin du corpus ne répond à cette question : seules deux propositions de l’extension, non instruites, s’y rattachent. Ce ne sont ni des alternatives exclusives ni une partition : les deux peuvent être vraies dans des entreprises différentes. La restriction est la situation de départ.",
+   "signaux": "Aucun signal mesuré aujourd’hui : les deux propositions sont « non instruites » et n’ont pas de probabilité active.",
+   "chemins": [],
+   "propositions_non_instruites": [
+    "EVT-TR-A",
+    "EVT-TR-B"
+   ]
+  },
+  {
+   "id": "PIL-B3",
+   "type": "bifurcation",
+   "question": "Jusqu’où déléguer les décisions courantes ?",
+   "ce_qui_change": "L’outil propose et le responsable décide ; ou des agents décident et l’humain contrôle par exception ; ou l’on revient en arrière après des erreurs.",
+   "decisions": "Direction générale pour le cadre ; chaque responsable pour l’usage.",
+   "coexistence": "Coexistent selon les décisions ; le retrait suit une délégation, il ne la remplace pas d’emblée.",
+   "signaux": "Part des grandes entreprises utilisant une IA d’aide à la décision ; incidents reconnus impliquant un agent.",
+   "chemins": [
+    "f-direction-cas-5:assistance",
+    "f-direction-cas-5:delegation",
+    "f-direction-cas-5:retrait"
+   ],
+   "propositions_non_instruites": []
+  },
+  {
+   "id": "PIL-B4",
+   "type": "bifurcation",
+   "question": "Le pilotage outillé regarde-t-il dans les deux sens ?",
+   "ce_qui_change": "Des synthèses pour la direction, ou des indicateurs automatiques qui évaluent les équipes sans qu’elles puissent les consulter ni les contester.",
+   "decisions": "Direction générale ; éditeur de la suite bureautique ; un accord d’entreprise peut prévoir un suivi.",
+   "coexistence": "Coexistent. L’asymétrie n’est mesurée par aucune pièce.",
+   "signaux": "Sanctions de l’autorité des données sur l’analyse automatisée de l’activité ; accords contenant un engagement.",
+   "chemins": [
+    "f-direction-cas-4:assistance",
+    "f-direction-cas-4:delegation"
+   ],
+   "propositions_non_instruites": [
+    "EVT-TR-C"
+   ]
+  },
+  {
+   "id": "f-direction-cas-1:maintien",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Stratégie — maintien de la pratique actuelle",
+   "evenements": [],
+   "approfondissement": []
+  },
+  {
+   "id": "f-direction-cas-1:assistance",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Stratégie — assistance",
+   "evenements": [
+    "EVP-PD1-A1",
+    "EVP-PD1-E1"
+   ],
+   "approfondissement": []
+  },
+  {
+   "id": "f-direction-cas-1:delegation",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Stratégie — délégation plus large",
+   "evenements": [],
+   "approfondissement": []
+  },
+  {
+   "id": "f-direction-cas-4:assistance",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Comité de direction et pilotage — assistance",
+   "evenements": [
+    "EVP-PD4-A1",
+    "EVP-PD4-B1"
+   ],
+   "approfondissement": [
+    "EVT-EMP-C3"
+   ]
+  },
+  {
+   "id": "f-direction-cas-4:delegation",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Comité de direction et pilotage — délégation plus large",
+   "evenements": [
+    "EVP-PRR4-D1",
+    "EVT-EMP-B3"
+   ],
+   "approfondissement": []
+  },
+  {
+   "id": "f-direction-cas-5:assistance",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Arbitrages courants — assistance",
+   "evenements": [],
+   "approfondissement": []
+  },
+  {
+   "id": "f-direction-cas-5:delegation",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Arbitrages courants — délégation plus large",
+   "evenements": [
+    "EVP-PD5-A1",
+    "EVT-AUT-C2"
+   ],
+   "approfondissement": [
+    "EVT-AUT-A2"
+   ]
+  },
+  {
+   "id": "f-direction-cas-5:retrait",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Arbitrages courants — retrait ou retour en arrière",
+   "evenements": [],
+   "approfondissement": []
+  },
+  {
+   "id": "EVT-TR-A",
+   "type": "proposition_extension",
+   "titre": "L’expertise devient partageable et les décisions vérifiables",
+   "etat": "proposé, non instruit",
+   "prevision_active": false,
+   "estimation": null,
+   "voir": "integration/extension_codex_propositions.csv"
+  },
+  {
+   "id": "EVT-TR-B",
+   "type": "proposition_extension",
+   "titre": "L’analyse se diffuse, mais l’accès aux données reste verrouillé",
+   "etat": "proposé, non instruit",
+   "prevision_active": false,
+   "estimation": null,
+   "voir": "integration/extension_codex_propositions.csv"
+  },
+  {
+   "id": "EVT-TR-C",
+   "type": "proposition_extension",
+   "titre": "La transparence va surtout du salarié vers la direction",
+   "etat": "proposé, non instruit",
+   "prevision_active": false,
+   "estimation": null,
+   "voir": "integration/extension_codex_propositions.csv"
+  },
+  {
+   "id": "EVT-TR-D",
+   "type": "proposition_extension",
+   "titre": "Davantage d’analyses produisent aussi une fausse impression de vérité",
+   "etat": "mécanisme qualitatif (proposition non retenue comme événement)",
+   "prevision_active": false,
+   "estimation": null,
+   "voir": "integration/extension_codex_propositions.csv"
+  },
+  {
+   "id": "EVP-PD1-A1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PD1-A1\"] : non recopiée ici",
+   "fragile": "Confiance faible ; dépend de la reconduction d’une enquête comparable.",
+   "relecture_independante": null
+  },
+  {
+   "id": "EVP-PD1-E1",
+   "type": "evenement",
+   "etat": "constaté avant l’estimation",
+   "prevision_active": false,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PD1-E1\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": null
+  },
+  {
+   "id": "EVP-PD4-A1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PD4-A1\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": null
+  },
+  {
+   "id": "EVP-PD4-B1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PD4-B1\"] : non recopiée ici",
+   "fragile": "Confiance faible ; aucune évaluation française annoncée.",
+   "relecture_independante": null
+  },
+  {
+   "id": "EVP-PRR4-D1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PRR4-D1\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": null
+  },
+  {
+   "id": "EVT-EMP-B3",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-B3\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": null
+  },
+  {
+   "id": "EVP-PD5-A1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PD5-A1\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": "Le seuil porte sur une technologie déclarée, pas sur des décisions réellement déléguées : la lecture « délégation » en découle par rapprochement."
+  },
+  {
+   "id": "EVT-AUT-C2",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-AUT-C2\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": null
+  },
+  {
+   "id": "CQ:EVP-PD5-A1",
+   "type": "consequence",
+   "evenement": "EVP-PD5-A1",
+   "titre": "Des décisions courantes sont préparées ou prises par un outil",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Inconnue.",
+   "positif_pour": "Entreprises (vitesse) ; responsables les plus performants, d’après l’essai le plus proche.",
+   "negatif_pour": "Salariés et clients visés par les décisions ; responsables les moins performants ; personnes sans interlocuteur pour contester.",
+   "reversible": "Oui : le chemin « retrait » existe, après coup.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVP-PD4-A1",
+   "type": "consequence",
+   "evenement": "EVP-PD4-A1",
+   "titre": "L’IA de gestion gagne les petites entreprises",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Inconnue.",
+   "positif_pour": "Dirigeants (temps).",
+   "negatif_pour": "Assistants de direction et contrôleurs de gestion ; salariés dont les propos sont transcrits.",
+   "reversible": "Oui pour l’outil ; non documenté pour les postes.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVP-PRR4-D1",
+   "type": "consequence",
+   "evenement": "EVP-PRR4-D1",
+   "titre": "Un outil d’analyse de l’activité des salariés est sanctionné",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Ponctuelle : une sanction vaut pour un employeur ; effet de précédent inconnu.",
+   "positif_pour": "Salariés de l’employeur sanctionné ; salariés d’autres entreprises si la décision fait référence.",
+   "negatif_pour": "Employeur sanctionné. Limite relevée par la fiche : montants faibles au regard des économies attendues.",
+   "reversible": "Sans objet pour la sanction ; la surveillance elle-même cesse ou non selon la mise en conformité.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVP-PD1-A1",
+   "type": "consequence",
+   "evenement": "EVP-PD1-A1",
+   "titre": "Les dirigeants de PME se dotent d’une stratégie",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Inconnue.",
+   "positif_pour": "Entreprises qui choisissent au lieu de subir.",
+   "negatif_pour": "Aucun identifié ; une stratégie de façade ne change rien.",
+   "reversible": "Sans objet.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "ACT-PD-DIRECTIONS@choisit",
+   "type": "acteur",
+   "acteur": "ACT-PD-DIRECTIONS",
+   "role_dans_le_parcours": "choisit",
+   "intervient_dans": [
+    "PIL-B1",
+    "PIL-B2",
+    "PIL-B3",
+    "PIL-B4"
+   ],
+   "precision": "Choisit l’outil, la donnée et le degré de délégation."
+  },
+  {
+   "id": "ACT-PD-CA@choisit",
+   "type": "acteur",
+   "acteur": "ACT-PD-CA",
+   "role_dans_le_parcours": "choisit",
+   "intervient_dans": [
+    "PIL-B1"
+   ],
+   "precision": "Reste responsable des orientations."
+  },
+  {
+   "id": "ACT-PD-EDITEURS@déploie",
+   "type": "acteur",
+   "acteur": "ACT-PD-EDITEURS",
+   "role_dans_le_parcours": "déploie",
+   "intervient_dans": [
+    "PIL-K1",
+    "PIL-B4"
+   ],
+   "precision": "Fixent prix, fonctions par défaut et conditions."
+  },
+  {
+   "id": "TR-DATA@déploie",
+   "type": "acteur",
+   "acteur": "TR-DATA",
+   "role_dans_le_parcours": "déploie",
+   "intervient_dans": [
+    "PIL-K2",
+    "PIL-B2"
+   ],
+   "precision": "Fonction qui documente les données et gère les accès (acteur de l’extension)."
+  },
+  {
+   "id": "ACT-PD-HCGE@contrôle",
+   "type": "acteur",
+   "acteur": "ACT-PD-HCGE",
+   "role_dans_le_parcours": "contrôle",
+   "intervient_dans": [
+    "PIL-B1"
+   ],
+   "precision": "Recommande aux conseils de garder leur capacité d’analyse."
+  },
+  {
+   "id": "ACT-FIN-AMF-PRES@contrôle",
+   "type": "acteur",
+   "acteur": "ACT-FIN-AMF-PRES",
+   "role_dans_le_parcours": "contrôle",
+   "intervient_dans": [
+    "PIL-B1"
+   ],
+   "precision": "A publié l’étude sur les conseils et l’IA."
+  },
+  {
+   "id": "ACT-PFC-H2A@contrôle",
+   "type": "acteur",
+   "acteur": "ACT-PFC-H2A",
+   "role_dans_le_parcours": "contrôle",
+   "intervient_dans": [
+    "PIL-K3"
+   ],
+   "precision": "Contrôle les commissaires aux comptes ; ne vérifie pas les analyses internes."
+  },
+  {
+   "id": "ACT-CNIL@contrôle",
+   "type": "acteur",
+   "acteur": "ACT-CNIL",
+   "role_dans_le_parcours": "contrôle",
+   "intervient_dans": [
+    "PIL-B4"
+   ],
+   "precision": "Contrôle et sanctionne les traitements de données des salariés."
+  },
+  {
+   "id": "ACT-PD-CSE@négocie",
+   "type": "acteur",
+   "acteur": "ACT-PD-CSE",
+   "role_dans_le_parcours": "négocie",
+   "intervient_dans": [
+    "PIL-B2",
+    "PIL-B4"
+   ],
+   "precision": "Consultation sur les nouvelles technologies ; expertise ; référé."
+  },
+  {
+   "id": "ACT-PRR-JUGES@conteste",
+   "type": "acteur",
+   "acteur": "ACT-PRR-JUGES",
+   "role_dans_le_parcours": "conteste",
+   "intervient_dans": [
+    "PIL-B4"
+   ],
+   "precision": ""
+  }
+ ],
+ "liens": [
+  {
+   "de": "PIL-K1",
+   "vers": "PIL-B1",
+   "type": "condition nécessaire",
+   "justification": "Nécessaire par définition : sans outil, pas d’assistance. Le seuil de l’événement associé, lui, n’est pas nécessaire.",
+   "appuis": [
+    "REF-PD-01",
+    "REF-PD-03"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "PIL-K2",
+   "vers": "EVT-TR-A",
+   "type": "condition nécessaire",
+   "justification": "Nécessaire par définition de la proposition, qui exige l’accès aux sources ; non mesurée.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "PIL-K3",
+   "vers": "f-direction-cas-1:assistance",
+   "type": "rapprochement hypothétique",
+   "justification": "Un essai sur des consultants trouve 19 points de réponses correctes en moins sur une tâche hors du domaine de l’outil. Il ne teste ni la vérification, ni la stratégie d’une entreprise : le passage de la tâche à l’organisation est une lecture de Bascule.",
+   "appuis": [
+    "PREC-PD-01"
+   ],
+   "nature_de_la_preuve": "essai randomisé préenregistré, 758 consultants d’un cabinet ; causal pour une tâche, dans ce cadre"
+  },
+  {
+   "de": "f-direction-cas-5:assistance",
+   "vers": "EVT-TR-D",
+   "type": "rapprochement hypothétique",
+   "justification": "Dans une expérience, près de 300 cadres et dirigeants prévoyant un cours de bourse avec un assistant deviennent plus confiants et moins exacts. Une seule tâche, connue par un résumé ; rien sur les décisions d’entreprises françaises.",
+   "appuis": [
+    "PREC-PD-14"
+   ],
+   "nature_de_la_preuve": "expérience sur près de 300 cadres et dirigeants, une tâche de prévision boursière ; connue par un résumé"
+  },
+  {
+   "de": "transformation",
+   "vers": "f-direction-cas-5:assistance",
+   "type": "rapprochement hypothétique",
+   "justification": "Un essai auprès d’entrepreneurs kényans ne trouve pas d’effet moyen : les moins performants font près de 10 % moins bien, et les plus performants ont « peut-être » gagné. Autre population, autre marché.",
+   "appuis": [
+    "PREC-PD-02"
+   ],
+   "nature_de_la_preuve": "essai randomisé, entrepreneurs au Kenya ; pas d’effet moyen significatif"
+  },
+  {
+   "de": "transformation",
+   "vers": "EVT-TR-A",
+   "type": "rapprochement hypothétique",
+   "justification": "Dans un atelier d’une journée, dans une entreprise, des non-spécialistes de la tâche atteignent seuls avec l’IA le niveau d’équipes comptant un spécialiste. C’est une capacité sur une tâche : ni accès aux données internes, ni partage de l’autorité, ni entreprises françaises.",
+   "appuis": [
+    "AF-04"
+   ],
+   "nature_de_la_preuve": "essai de terrain randomisé, 776 salariés d’une entreprise, atelier d’une journée ; analyse de sous-groupe"
+  },
+  {
+   "de": "f-direction-cas-1:assistance",
+   "vers": "EVP-PD1-E1",
+   "type": "observation de contexte",
+   "justification": "Étude de l’autorité des marchés sur 34 sociétés du CAC 40 : la moitié déclarent un débat du conseil sur l’IA. Conseils d’administration de très grandes sociétés ; ne décrit ni les comités de direction ni les autres entreprises.",
+   "appuis": [
+    "REF-L14-01",
+    "REF-L14-03"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-TR-B",
+   "vers": "PIL-B2",
+   "type": "rapprochement hypothétique",
+   "justification": "Un cadre théorique décrit la menace que la technologie fait peser sur le rôle de celui qui l’approuve ; ses auteurs excluent toute valeur de preuve. Aucun motif de résistance n’est observé.",
+   "appuis": [
+    "AF-07",
+    "AF-09"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "f-direction-cas-4:delegation",
+   "vers": "EVT-TR-C",
+   "type": "rapprochement hypothétique",
+   "justification": "En France, 71 % des managers disent que leur entreprise fournit des outils de suivi ; ce chiffre ne mesure pas l’accès des salariés à leurs indicateurs.",
+   "appuis": [
+    "TR-S3-b",
+    "REF-PRR-035"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVP-PD5-A1",
+   "vers": "EVT-AUT-C2",
+   "type": "aucun lien établi",
+   "justification": "L’usage d’une aide à la décision dans les grandes entreprises et les incidents d’agents contournant leurs garde-fous sont deux faits voisins ; rien ne les enchaîne.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVP-PD4-A1",
+   "vers": "EVP-PD4-B1",
+   "type": "aucun lien établi",
+   "justification": "Une adoption ne dit rien du gain : l’évaluation publique disponible n’a pas trouvé d’effet sur la productivité.",
+   "appuis": [
+    "PREC-PD-15"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "PIL-K4",
+   "vers": "PIL-B2",
+   "type": "rapprochement hypothétique",
+   "justification": "La consultation est un canal par lequel les représentants du personnel peuvent demander l’accès et l’explication ; un baromètre déclaratif dit qu’elle manque dans deux cas sur trois. Aucun lien avec l’accès aux données n’est observé.",
+   "appuis": [
+    "REF-L17-05"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-EMP-B3",
+   "vers": "PIL-B4",
+   "type": "rapprochement hypothétique",
+   "justification": "Un accord peut prévoir un suivi des outils par les représentants du personnel ; une mention n’est pas un engagement.",
+   "appuis": [
+    "REF-V-ACCORDS-IA"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "f-direction-cas-1:assistance",
+   "vers": "EVP-PD1-A1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "documente",
+   "sens_libelle": "porte sur la publication d’un constat"
+  },
+  {
+   "de": "f-direction-cas-1:assistance",
+   "vers": "EVP-PD1-E1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "documente",
+   "sens_libelle": "porte sur la publication d’un constat"
+  },
+  {
+   "de": "f-direction-cas-4:assistance",
+   "vers": "EVP-PD4-A1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "f-direction-cas-4:assistance",
+   "vers": "EVP-PD4-B1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "documente",
+   "sens_libelle": "porte sur la publication d’un constat"
+  },
+  {
+   "de": "f-direction-cas-4:delegation",
+   "vers": "EVP-PRR4-D1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "limite",
+   "sens_libelle": "LIMITE ce chemin (contre-pouvoir)"
+  },
+  {
+   "de": "f-direction-cas-4:delegation",
+   "vers": "EVT-EMP-B3",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "limite",
+   "sens_libelle": "LIMITE ce chemin (contre-pouvoir)"
+  },
+  {
+   "de": "f-direction-cas-5:delegation",
+   "vers": "EVP-PD5-A1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "f-direction-cas-5:delegation",
+   "vers": "EVT-AUT-C2",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "mesure",
+   "sens_libelle": "mesure le chemin, sans le réaliser"
+  },
+  {
+   "de": "PIL-B1",
+   "vers": "f-direction-cas-1:maintien",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "PIL-B1",
+   "vers": "f-direction-cas-1:assistance",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "PIL-B1",
+   "vers": "f-direction-cas-1:delegation",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "PIL-B3",
+   "vers": "f-direction-cas-5:assistance",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "PIL-B3",
+   "vers": "f-direction-cas-5:delegation",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "PIL-B3",
+   "vers": "f-direction-cas-5:retrait",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "PIL-B4",
+   "vers": "f-direction-cas-4:assistance",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "PIL-B4",
+   "vers": "f-direction-cas-4:delegation",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "PIL-B2",
+   "vers": "EVT-TR-A",
+   "type": "appartenance",
+   "justification": "Proposition de l’extension rattachée à cette bifurcation : ce n’est pas un chemin du corpus et elle n’a pas de probabilité.",
+   "appuis": []
+  },
+  {
+   "de": "PIL-B2",
+   "vers": "EVT-TR-B",
+   "type": "appartenance",
+   "justification": "Proposition de l’extension rattachée à cette bifurcation : ce n’est pas un chemin du corpus et elle n’a pas de probabilité.",
+   "appuis": []
+  },
+  {
+   "de": "PIL-B4",
+   "vers": "EVT-TR-C",
+   "type": "appartenance",
+   "justification": "Proposition de l’extension rattachée à cette bifurcation : ce n’est pas un chemin du corpus et elle n’a pas de probabilité.",
+   "appuis": []
+  }
+ ],
+ "personnes_non_representees": [
+  "Assistants de direction, contrôleurs de gestion, équipes de saisie.",
+  "Salariés évalués par des indicateurs automatiques, salariés dont les propos sont transcrits.",
+  "Salariés et clients visés par une décision suggérée ou automatisée, sans interlocuteur pour contester.",
+  "Actionnaires minoritaires, sous-traitants et territoires dépendant des choix stratégiques."
+ ],
+ "lacunes_prioritaires": [
+  {
+   "information_manquante": "Qui accède aux données de gestion et aux outils d’analyse dans l’entreprise",
+   "conclusion_modifiable": "Si le partage de l’expertise est une possibilité réelle ou seulement technique (propositions A et B).",
+   "moyen": "Enquête auprès des entreprises et des salariés, avec les questions proposées dans l’extension.",
+   "statut": "donnée nouvelle"
+  },
+  {
+   "information_manquante": "Usage réel de l’IA par les dirigeants français et dans les comités de direction",
+   "conclusion_modifiable": "Toute la transformation de départ : aujourd’hui déduite d’usages d’entreprise et d’une mesure étrangère.",
+   "moyen": "Enquête auprès de dirigeants.",
+   "statut": "donnée nouvelle"
+  },
+  {
+   "information_manquante": "Qualité des décisions assistées",
+   "conclusion_modifiable": "Le sens même des chemins « assistance » et « délégation ».",
+   "moyen": "Essai ou étude sur des décisions réelles de dirigeants.",
+   "statut": "donnée nouvelle"
+  },
+  {
+   "information_manquante": "Recours ouverts aux personnes visées par une décision automatisée dans l’entreprise",
+   "conclusion_modifiable": "Le caractère réversible des conséquences.",
+   "moyen": "Décisions de l’autorité des données et des juges ; accords.",
+   "statut": "recherche documentaire"
+  },
+  {
+   "information_manquante": "Fonctionnement réel des conseils face à l’IA",
+   "conclusion_modifiable": "La portée de l’étude sur 34 sociétés, qui ne lit que l’information publiée.",
+   "moyen": "Entretiens avec des administrateurs.",
+   "statut": "terrain"
+  }
+ ]
+}

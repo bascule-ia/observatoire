@@ -1,0 +1,504 @@
+{
+ "thematique": "TH-EDUCATION",
+ "fiches": [
+  {
+   "id": "TH-EDUCATION-C1",
+   "evenements": [
+    "EVT-EDU-C1"
+   ],
+   "chemin": "BR-EDU-C",
+   "pourquoi": "C’est la conséquence qui touche la population la plus large et la plus durablement (les élèves de milieux populaires), et celle où l’incertitude sur le rôle de l’IA est la plus grande.",
+   "consequence": "Les inégalités scolaires selon l’origine sociale peuvent s’accroître si l’usage efficace des outils d’IA reste réservé aux élèves les mieux accompagnés.",
+   "mecanisme": "Selon l’inspection générale, certains élèves utilisent l’IA pour réviser et comprendre, d’autres pour contourner le travail (devoirs faits sans analyse critique), ce qui peut conduire à une perte de connaissances ; s’y ajoutent des écarts d’équipement et de financement entre territoires. Le Sénat formule la même condition : l’aggravation des inégalités si l’usage efficace reste l’apanage des mieux lotis.",
+   "touches": "Élèves de milieux populaires, en particulier ceux dont la famille ne peut pas accompagner l’usage des outils ; candidats au baccalauréat (environ 682 000 admis en 2025, toutes origines).",
+   "beneficiaires": "Élèves déjà bien accompagnés (familles diplômées, établissements équipés), si l’outil renforce leurs révisions ; fournisseurs de services payants de soutien.",
+   "penalises": "Élèves de milieux populaires et établissements de territoires moins équipés, si le contournement remplace l’apprentissage.",
+   "ampleur": "Écart de réussite au baccalauréat entre enfants de cadres et enfants d’ouvriers : 9,6 points en 2025 (97,1 % contre 87,5 %) ; seuil de l’événement : 11 points. Part due à l’IA : non établie.",
+   "nature_du_chiffre": "effet observé toutes causes",
+   "comparaison": "Écart calculé à partir du même fichier : 8,9 points en 2019, 5,0 en 2020, 6,3 en 2021 (sessions perturbées par la crise sanitaire), 8,5 en 2022, 9,2 en 2023, 9,0 en 2024, 9,6 en 2025. Le niveau de 2025 est proche de celui d’avant la crise sanitaire.",
+   "formule_et_hypotheses": "Écart = taux d’admis des enfants de cadres et professions intellectuelles supérieures moins taux d’admis des enfants d’ouvriers, toutes voies du baccalauréat confondues (dernière colonne du fichier). Le taux de réussite au baccalauréat ne mesure pas les acquis et dépend aussi de l’orientation entre voies générale, technologique et professionnelle.",
+   "part_ia": "Non mesurable par cette statistique : aucune source ne relie l’évolution de l’écart à l’usage de l’IA.",
+   "horizon_evenement": "Session 2029 du baccalauréat.",
+   "debut_des_effets": "Inconnu ; l’usage massif par les élèves est décrit dès 2024 par le Sénat.",
+   "duree_des_effets": "inconnue",
+   "reversibilite": "Inconnue ; une perte de compétences au lycée peut se reporter sur les études et l’insertion, mais aucune source lue ne le mesure.",
+   "enonces": [
+    {
+     "texte": "En 2025, 97,1 % des candidats enfants de cadres et 87,5 % des enfants d’ouvriers ont été admis au baccalauréat.",
+     "statut": "constat"
+    },
+    {
+     "texte": "L’écart est de 9,6 points en 2025, contre 8,9 en 2019.",
+     "statut": "calcul"
+    },
+    {
+     "texte": "L’inspection générale et le Sénat décrivent un risque de renforcement des inégalités sociales et scolaires lié à des usages inégaux de l’IA.",
+     "statut": "constat"
+    },
+    {
+     "texte": "Un usage de contournement plus fréquent chez les élèves peu accompagnés pourrait creuser l’écart d’acquis sans que le taux de réussite au baccalauréat le montre tout de suite.",
+     "statut": "effet possible"
+    },
+    {
+     "texte": "Le seuil de 11 points sert de repère de bascule ; il n’est pas tiré d’une source.",
+     "statut": "hypothèse de Bascule"
+    }
+   ],
+   "acteurs": [
+    {
+     "code": "ACT-MIN-EDUC",
+     "type": "pouvoir formel",
+     "levier": "Cadre d’usage de l’IA, formation des enseignants, choix d’outils publics pour tous les élèves.",
+     "contraintes": "Cadre d’usage sans portée réglementaire ; crédits consacrés à l’IA non identifiables selon un rapport parlementaire."
+    },
+    {
+     "code": "ACT-EDU-DEPP",
+     "type": "responsabilité juridique",
+     "levier": "Publier des mesures d’acquis par origine sociale permettant de suivre l’effet de l’IA.",
+     "contraintes": "Aucune mesure fine des acquis par origine sociale depuis 2023 relevée dans les pièces."
+    },
+    {
+     "code": "ACT-REGIONS",
+     "type": "contrainte",
+     "levier": "Financement des équipements et licences des lycées.",
+     "contraintes": "Achats non coordonnés ; écarts entre collectivités relevés par l’inspection."
+    },
+    {
+     "code": "ACT-EDU-ELEVES-FAMILLES",
+     "type": "personnes concernées sans représentation",
+     "levier": "Choix d’usage à la maison, abonnements, soutien scolaire.",
+     "contraintes": "Ressources et capacité d’accompagnement inégales selon les familles."
+    }
+   ],
+   "signaux_observables": [
+    "Taux d’admis au baccalauréat par origine sociale, publié chaque année par le service statistique du ministère.",
+    "Résultats des évaluations nationales et internationales par origine sociale (dont l’enquête PISA).",
+    "Données d’usage de l’IA par les élèves selon le milieu social, aujourd’hui absentes des pièces."
+   ],
+   "passages": [
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/depp_bac_origine_sociale.csv",
+     "ligne": 278,
+     "citation": "2025;Cadres, professions intellectuelles supérieures;120339;98.3;21650;95.0;13121;90.4;155110;97.1",
+     "ce_que_cela_etablit": "Taux d’admis au baccalauréat 2025 des enfants de cadres : 97,1 % (dernière colonne)."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/depp_bac_origine_sociale.csv",
+     "ligne": 60,
+     "citation": "2025;Ouvriers;21814;93.1;13487;87.9;21357;82.2;56658;87.5",
+     "ce_que_cela_etablit": "Taux d’admis au baccalauréat 2025 des enfants d’ouvriers : 87,5 % (dernière colonne)."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/depp_bac_origine_sociale.csv",
+     "ligne": 49,
+     "citation": "2019;Cadres, professions intellectuelles supérieures;117877;95.3;21099;92.3;13129;88.2;152105;94.3",
+     "ce_que_cela_etablit": "Comparaison avant la crise sanitaire : 94,3 % pour les enfants de cadres en 2019."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/depp_bac_origine_sociale.csv",
+     "ligne": 50,
+     "citation": "2019;Ouvriers;37304;88.3;23109;87.7;37618;81.3;98031;85.4",
+     "ce_que_cela_etablit": "Comparaison avant la crise sanitaire : 85,4 % pour les enfants d’ouvriers en 2019, soit 8,9 points d’écart."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/igesr_ia_education_2025_vp299222.txt",
+     "ligne": 2551,
+     "citation": "– un renforcement des inégalités sociales et scolaires, certains élèves étant les plus à même",
+     "ce_que_cela_etablit": "L’inspection générale décrit un risque de renforcement des inégalités sociales et scolaires."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/igesr_ia_education_2025_vp299222.txt",
+     "ligne": 2552,
+     "citation": "d’utiliser l’IA de façon pertinente60. Sans une formation réelle à l’IA, les usages des élèves iront,",
+     "ce_que_cela_etablit": "Le mécanisme supposé : sans formation réelle, des usages qui vont de l’aide à l’apprentissage au contournement."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/senat_r24-101_ia_education.txt",
+     "ligne": 1805,
+     "citation": "des élèves les mieux lotis et formés, l’aggravation des inégalités en éducation",
+     "ce_que_cela_etablit": "Le Sénat conditionne l’aggravation des inégalités à un usage efficace réservé aux élèves les mieux lotis."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/barometre_numerique_2026.txt",
+     "ligne": 271,
+     "citation": "(76 %), les 25-39 ans (73 %), les diplômés du supérieur (65 %) et les adolescents (59 %) sont parmi",
+     "ce_que_cela_etablit": "Chez les adultes, l’usage de l’IA générative est plus élevé chez les cadres et les diplômés du supérieur (contexte, pas les élèves)."
+    }
+   ],
+   "limites": "Le taux de réussite au baccalauréat est un indicateur grossier, influencé par l’orientation, les modalités d’examen (contrôle continu) et la conjoncture ; les années 2020-2021 ne sont pas comparables. Les deux sources qui décrivent le risque lié à l’IA s’appuient sur des entretiens et des observations, non sur une mesure.",
+   "inconnu": "Usage de l’IA par les élèves selon l’origine sociale ; acquis mesurés sans outil par origine sociale depuis 2023 ; part de l’IA dans toute évolution de l’écart.",
+   "texte_pour_le_lecteur": "Aujourd’hui, les enfants de cadres réussissent le baccalauréat près de dix points plus souvent que les enfants d’ouvriers, et rien ne montre encore que l’IA ait changé cet écart. Le risque décrit par l’inspection et le Sénat est que les élèves les mieux accompagnés s’en servent pour apprendre et les autres pour contourner le travail."
+  },
+  {
+   "id": "TH-EDUCATION-C2",
+   "evenements": [
+    "EVT-EDU-A2"
+   ],
+   "chemin": "BR-EDU-A",
+   "pourquoi": "C’est la bifurcation centrale de la thématique : selon la conception de l’outil, le même usage peut faire apprendre ou faire régresser, et la France n’a publié aucune évaluation de l’outil qu’elle a déjà acheté.",
+   "consequence": "Soit un tuteur d’IA conçu pour faire apprendre montre en France un gain d’acquis mesuré sans l’outil, ouvrant une aide individualisée à faible coût ; soit des outils sont généralisés sans preuve, avec une dépense possiblement sans effet.",
+   "mecanisme": "Un essai randomisé dans un lycée en Turquie (près d’un millier d’élèves) montre que l’accès à un assistant généraliste améliore les exercices faits avec l’outil mais réduit de 17 % les notes à l’examen passé sans lui ; une version conçue avec des garde-fous efface cet effet négatif sans produire de gain. En France, le ministère a acheté en 2022 un outil adaptatif pour les élèves de seconde, dont les résultats ne figurent pas dans les pièces.",
+   "touches": "Élèves du primaire et du secondaire (12,5 millions d’élèves au total) ; en premier lieu les élèves de seconde concernés par l’outil adaptatif public.",
+   "beneficiaires": "Si l’effet est confirmé : élèves qui n’ont pas accès à un soutien individuel, et l’État qui obtiendrait une aide à faible coût. Les effets pourraient être plus forts pour ceux qui réussissent déjà (non établi).",
+   "penalises": "Si l’outil est généralisé sans preuve : élèves dont l’apprentissage serait remplacé par l’outil, et finances publiques.",
+   "ampleur": "Non établie en France. À l’étranger, essai randomisé : −17 % de notes à l’examen sans outil pour l’assistant généraliste, aucun gain significatif pour la version avec garde-fous (Turquie, mathématiques, lycée).",
+   "nature_du_chiffre": "estimation publiée",
+   "comparaison": "Coût de l’outil public de seconde : 2,8 millions d’euros sur trois ans ; ordre de grandeur calculé par Bascule de 1,17 euro par élève de seconde et par an, sous hypothèse d’environ 800 000 élèves (effectif non relevé dans les pièces).",
+   "formule_et_hypotheses": "Coût par élève = 2,8 millions d’euros / 3 ans / 800 000 élèves (hypothèse) ; ce calcul n’est pas une mesure d’efficacité. Résultat étranger : écart de notes entre groupe avec assistant et groupe témoin à une épreuve sans outil, dans un seul établissement.",
+   "part_ia": "Par construction : l’événement porte sur l’effet propre d’un tuteur d’IA mesuré par une évaluation contrôlée.",
+   "horizon_evenement": "Publication avant le 31 décembre 2029.",
+   "debut_des_effets": "Inconnu ; l’accès des élèves de seconde à l’outil était annoncé pour la rentrée 2024 selon la presse.",
+   "duree_des_effets": "inconnue",
+   "reversibilite": "Une dépense engagée sans évaluation est perdue si l’outil est abandonné ; l’exemple coréen montre qu’un déploiement peut être rapidement retiré (manuels à IA rétrogradés en 2025).",
+   "enonces": [
+    {
+     "texte": "Dans un essai randomisé en Turquie, l’assistant généraliste améliore les exercices avec l’outil (+48 %) mais réduit de 17 % les notes à l’examen sans outil ; la version avec garde-fous efface cette baisse sans gain.",
+     "statut": "constat"
+    },
+    {
+     "texte": "Le marché de l’outil de seconde s’élève à 2,8 millions d’euros sur trois ans ; algorithmes et code source n’ont pas été communiqués à la presse.",
+     "statut": "constat"
+    },
+    {
+     "texte": "Environ 1,17 euro par élève de seconde et par an, si 800 000 élèves en bénéficient.",
+     "statut": "calcul"
+    },
+    {
+     "texte": "La conception de l’outil (garde-fous ou non) pourrait déterminer s’il fait apprendre ou s’il remplace l’apprentissage.",
+     "statut": "effet possible"
+    },
+    {
+     "texte": "Un rapport public de 2026 sur l’IA à l’école propose une évaluation obligatoire de toute solution d’IA utilisée en milieu scolaire.",
+     "statut": "proposition"
+    }
+   ],
+   "acteurs": [
+    {
+     "code": "ACT-EDU-DEPP",
+     "type": "pouvoir formel",
+     "levier": "Conduire ou publier une évaluation contrôlée de l’outil de seconde.",
+     "contraintes": "Moyens des opérateurs d’évaluation en baisse au projet de budget 2027 selon le dossier."
+    },
+    {
+     "code": "ACT-EDU-CSEN",
+     "type": "influence",
+     "levier": "Recommandations sur les usages et les protocoles d’évaluation.",
+     "contraintes": "Avis sans portée contraignante."
+    },
+    {
+     "code": "ACT-EDU-DNE",
+     "type": "décision observée",
+     "levier": "Pilotage des outils numériques publics, dont l’outil adaptatif de seconde.",
+     "contraintes": "Résultats et nombre d’utilisateurs non publiés dans les pièces."
+    },
+    {
+     "code": "ACT-EDU-ENT-PRESTATAIRES",
+     "type": "contrainte",
+     "levier": "Conception de l’outil et accès aux données d’usage.",
+     "contraintes": "Algorithmes non communiqués à la presse."
+    }
+   ],
+   "signaux_observables": [
+    "Publication des résultats de l’outil adaptatif de seconde (utilisateurs, acquis).",
+    "Lancement d’essais randomisés dans le cadre du dispositif public de recherche expérimentale en éducation.",
+    "Reconduction ou non du marché de l’outil de seconde."
+   ],
+   "passages": [
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/bastani_education_llm_wp.txt",
+     "ligne": 128,
+     "citation": "In collaboration with a high school in Turkey, we conducted a large-scale randomized con-",
+     "ce_que_cela_etablit": "Le terrain de l’essai : un lycée en Turquie, essai contrôlé randomisé."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/bastani_education_llm_wp.txt",
+     "ligne": 158,
+     "citation": "statistically significantly worse than students in the control arm by 17%; this negative effect is",
+     "ce_que_cela_etablit": "À l’examen sans outil, le groupe ayant eu l’assistant généraliste fait 17 % moins bien que le groupe témoin."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/bastani_education_llm_wp.txt",
+     "ligne": 159,
+     "citation": "essentially eradicated in the GPT Tutor arm, though we still do not observe a positive effect.",
+     "ce_que_cela_etablit": "La version avec garde-fous efface l’effet négatif mais ne produit pas de gain observé."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/nextink_mia_cout.txt",
+     "ligne": 53,
+     "citation": "MIA, la nouvelle IA de l’éducation nationale, coûte 2,8 millions d’euros sur 3 ans",
+     "ce_que_cela_etablit": "Coût de l’outil public de seconde : 2,8 millions d’euros sur trois ans (presse, documents obtenus du ministère)."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/nextink_mia_cout.txt",
+     "ligne": 79,
+     "citation": "Le ministère ne nous a, par contre, communiqué ni les informations sur les algorithmes utilisés par MIA ni le code source du projet que nous avions demandés.",
+     "ce_que_cela_etablit": "Algorithmes et code source de l’outil non communiqués."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/nextink_mia_cout.txt",
+     "ligne": 153,
+     "citation": "MIA est actuellement en expérimentation dans huit académies selon le",
+     "ce_que_cela_etablit": "L’outil était en expérimentation dans huit académies au moment de l’article."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-acteurs/sources/cianum_rapport_education_2026.txt",
+     "ligne": 3279,
+     "citation": "(évaluations randomisées). Ces évaluations systématiques ne sont cependant pas encore suffisantes",
+     "ce_que_cela_etablit": "Les évaluations randomisées existent en France mais restent insuffisantes."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-acteurs/sources/cianum_rapport_education_2026.txt",
+     "ligne": 784,
+     "citation": "n'identifient que 20 études utilisant des protocoles de recherche permettant de comparer",
+     "ce_que_cela_etablit": "Une revue de 818 articles ne retient que 20 études avec groupe de comparaison : la base de preuves est mince."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-acteurs/sources/cianum_rapport_education_2026.txt",
+     "ligne": 1244,
+     "citation": "taux d'adoption de 37 % à 19 % en un semestre. Le budget 2026 a entériné ce reflux, la",
+     "ce_que_cela_etablit": "En Corée du Sud, l’usage des manuels à IA est passé de 37 % à 19 % en un semestre après leur déclassement."
+    }
+   ],
+   "limites": "Le résultat négatif provient d’un seul lycée étranger, en mathématiques, sur une période courte ; il ne se transpose pas directement aux élèves français ni à un outil adaptatif d’exercices, différent d’un assistant conversationnel. Les essais favorables cités par le socle concernent surtout des étudiants d’université aux États-Unis.",
+   "inconnu": "Résultats et nombre d’utilisateurs de l’outil de seconde ; effet à long terme de tout tuteur ; effet différencié selon le niveau initial des élèves.",
+   "texte_pour_le_lecteur": "Une expérience à l’étranger montre qu’un assistant d’IA utilisé sans garde-fous aide à faire les exercices mais fait baisser les notes quand l’élève travaille seul. En France, un outil a été acheté pour les élèves de seconde, mais on ne sait toujours pas s’il les fait progresser."
+  },
+  {
+   "id": "TH-EDUCATION-C3",
+   "evenements": [
+    "EVT-EDU-B2",
+    "EVT-EDU-B1"
+   ],
+   "chemin": "BR-EDU-B",
+   "pourquoi": "Elle touche tous les lycéens et la valeur même des diplômes, et oblige l’institution à choisir entre travail personnel évalué et épreuves surveillées, un choix qui peut durer.",
+   "consequence": "Les modalités du baccalauréat et du contrôle continu peuvent être modifiées à cause de l’IA : notes de nouveau fiables pour certains, mais davantage d’épreuves surveillées et moins de travail personnel évalué.",
+   "mecanisme": "Les élèves utilisent massivement l’IA pour leurs devoirs, la détection de cet usage n’est pas fiable, et le ministère assimile l’usage non autorisé à une fraude. Les notes obtenues hors surveillance perdent leur valeur de mesure ; certaines institutions remplacent alors une note par un oral de contrôle.",
+   "touches": "Lycéens (candidats au baccalauréat) et enseignants ; jurys et services des examens.",
+   "beneficiaires": "Élèves qui travaillent sans outil et dont la note retrouverait sa valeur ; employeurs et établissements du supérieur qui utilisent les notes pour sélectionner.",
+   "penalises": "Élèves pour qui les épreuves surveillées sont plus stressantes ; élèves accusés à tort d’avoir utilisé l’IA (cas décrits comme plus rares) ; enseignants et services des examens qui supportent le coût des épreuves surveillées.",
+   "ampleur": "Fraudes recensées au baccalauréat : 1 208 cas en 2025 (+273 par rapport à 2024), dont 8,5 % liés à l’IA selon le bilan ministériel. Usage de l’IA dans le travail à la maison : non mesuré.",
+   "nature_du_chiffre": "effet observé toutes causes",
+   "comparaison": "Les fraudes liées à l’IA (8,5 %) restent loin derrière les appareils connectés (55,04 %) et les antisèches (24,13 %). Hors examen, 82 % des étudiants du supérieur déclaraient utiliser l’IA générative en 2025 en France (55 % en 2023).",
+   "formule_et_hypotheses": "Cas liés à l’IA en 2025 ≈ 1 208 × 8,5 % ≈ 103, si la part s’applique aux cas recensés (le ministère ne précise pas la base). La projection de 2 610 cas en 2028 du dossier suppose la répétition de la hausse de 2025 (+29 % par an) pendant trois ans : c’est une extrapolation, pas une prévision.",
+   "part_ia": "Faible dans les fraudes recensées pendant les épreuves (8,5 % des types de fraude) ; par construction pour l’événement de modification des examens, qui doit invoquer l’IA.",
+   "horizon_evenement": "Texte réglementaire publié avant le 31 décembre 2029 ; fraudes mesurées à la session 2028.",
+   "debut_des_effets": "Déjà en cours : refonte du travail personnel dans certains établissements du supérieur et au centre national d’enseignement à distance (contrôles oraux aléatoires).",
+   "duree_des_effets": "inconnue",
+   "reversibilite": "Une réforme des examens est réversible par un nouveau texte, mais une perte de confiance dans les notes peut durer ; aucune source lue ne le mesure.",
+   "enonces": [
+    {
+     "texte": "En 2025, 1 208 cas de fraude ont été recensés au baccalauréat, soit 273 de plus qu’en 2024.",
+     "statut": "constat"
+    },
+    {
+     "texte": "L’IA représente 8,5 % des types de fraude, contre 55 % pour les appareils connectés.",
+     "statut": "constat"
+    },
+    {
+     "texte": "Environ 103 cas liés à l’IA en 2025, si la part s’applique aux cas recensés.",
+     "statut": "calcul"
+    },
+    {
+     "texte": "Les détecteurs de contenus générés par IA sont jugés peu fiables et non recommandés par le cadre ministériel.",
+     "statut": "constat"
+    },
+    {
+     "texte": "Si les notes de travail personnel perdent leur valeur, l’institution pourrait déplacer l’évaluation vers des épreuves surveillées ou orales.",
+     "statut": "effet possible"
+    }
+   ],
+   "acteurs": [
+    {
+     "code": "ACT-MIN-EDUC",
+     "type": "pouvoir formel",
+     "levier": "Modifier par arrêté ou note de service les modalités du baccalauréat et du contrôle continu.",
+     "contraintes": "Coût des épreuves surveillées ; détection de l’usage de l’IA peu fiable."
+    },
+    {
+     "code": "ACT-EDU-DGESCO",
+     "type": "pouvoir formel",
+     "levier": "Préparation des textes et du cadre d’usage.",
+     "contraintes": "Cadre d’usage sans portée réglementaire selon un syndicat."
+    },
+    {
+     "code": "ACT-EDU-SIEC-EXAMENS",
+     "type": "décision observée",
+     "levier": "Traitement des fraudes et organisation des épreuves.",
+     "contraintes": "Traitement au cas par cas."
+    },
+    {
+     "code": "ACT-EDU-ELEVES-FAMILLES",
+     "type": "personnes concernées sans représentation",
+     "levier": "Choix de faire faire ou de se faire expliquer.",
+     "contraintes": "Risque de sanctions lourdes et d’accusations à tort."
+    }
+   ],
+   "signaux_observables": [
+    "Bilan annuel des fraudes au baccalauréat, avec la part liée à l’IA.",
+    "Publication au Bulletin officiel d’un texte modifiant les épreuves en invoquant l’IA.",
+    "Extension des contrôles oraux aléatoires du contrôle continu."
+   ],
+   "passages": [
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/mene_examens_2026_dossier.txt",
+     "ligne": 879,
+     "citation": "En 2025, 1 208 cas de fraude ont été recensés, dont 833 ont fait l’objet de",
+     "ce_que_cela_etablit": "Nombre de fraudes recensées au baccalauréat en 2025."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/mene_examens_2026_dossier.txt",
+     "ligne": 889,
+     "citation": "• 8,5% : l’utilisation de l’intelligence artificielle",
+     "ce_que_cela_etablit": "Part de l’IA parmi les types de fraude."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/mene_examens_2026_dossier.txt",
+     "ligne": 886,
+     "citation": "• 55,04% : l’utilisation des nouvelles technologies (smartphones,",
+     "ce_que_cela_etablit": "Part des appareils connectés, principal type de fraude."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-acteurs/sources/cianum_rapport_education_2026.txt",
+     "ligne": 1835,
+     "citation": "de l’utilisation de l’IA n’est techniquement pas aboutie, aboutissant à des situations doublement",
+     "ce_que_cela_etablit": "La détection de l’usage de l’IA n’est pas techniquement aboutie."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-acteurs/sources/cianum_rapport_education_2026.txt",
+     "ligne": 1840,
+     "citation": "cette question sur le plan technique : les détecteurs de contenus générés par IA sont peu fiables et",
+     "ce_que_cela_etablit": "Les détecteurs de contenus générés par IA sont jugés peu fiables."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-acteurs/sources/bdt_cadre_usage_ia.txt",
+     "ligne": 425,
+     "citation": "A noter que les devoirs réalisés en tout ou partie par IA sans autorisation sont assimilés à une fraude scolaire .",
+     "ce_que_cela_etablit": "Le cadre ministériel assimile à une fraude les devoirs faits par IA sans autorisation."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-acteurs/sources/cianum_rapport_education_2026.txt",
+     "ligne": 1894,
+     "citation": "les notes du contrôle continu du bac. Si l’on estime que les notes ont été obtenues avec trop d’IA, on",
+     "ce_que_cela_etablit": "Un oral de contrôle peut remplacer une note de contrôle continu jugée obtenue avec trop d’IA (pratique d’un établissement)."
+    },
+    {
+     "fichier": "preuves-v11/lot12-education-donnees/sources/SC128_oecd_deo2026.txt",
+     "ligne": 863,
+     "citation": "2023[9]). In 2025, the share had increased to 82% (Pascal et al., 2025[10]). In Germany, a survey of over 23 000 higher",
+     "ce_que_cela_etablit": "En France, 82 % des étudiants du supérieur utilisaient l’IA générative en 2025 (enquête non représentative, repondérée)."
+    }
+   ],
+   "limites": "Les fraudes recensées pendant les épreuves ne mesurent pas l’usage de l’IA dans le travail à la maison, qui est l’enjeu principal pour le contrôle continu. La hausse de 2025 peut aussi refléter un renforcement des contrôles. Le chiffre de 82 % concerne le supérieur, pas les lycéens.",
+   "inconnu": "Usage de l’IA dans les devoirs et le contrôle continu des lycéens ; base exacte du pourcentage de 8,5 % ; nombre d’élèves accusés à tort.",
+   "texte_pour_le_lecteur": "Pendant les épreuves du baccalauréat, l’IA reste une cause minoritaire de fraude, mais à la maison son usage est massif et presque impossible à détecter. Cela peut conduire à revoir les examens, avec plus d’épreuves surveillées et moins de travail personnel noté."
+  }
+ ],
+ "lecture_horizontale": {
+  "transformation": "L’IA est déjà massivement utilisée par les élèves et les étudiants, alors que les enseignants l’utilisent peu et sont rarement formés. La question n’est pas l’adoption mais ce qu’elle fait à l’apprentissage : selon la conception des outils et l’encadrement, elle peut faire apprendre ou remplacer l’apprentissage, et l’évaluation des élèves perd une partie de sa fiabilité.",
+  "conditions_et_bifurcations": [
+   "Outils conçus pour faire apprendre et évalués avant généralisation, ou assistants généralistes gratuits laissés en libre-service.",
+   "Formation de la majorité des enseignants, ou des seuls volontaires (environ 10 % touchés en 2025).",
+   "Maintien du travail personnel noté avec contrôles oraux, ou retour aux épreuves surveillées.",
+   "Accompagnement de tous les élèves, ou usage efficace réservé aux mieux accompagnés.",
+   "Outil public maîtrisé, ou dépendance à des fournisseurs privés qui fixent seuls gratuité et prix."
+  ],
+  "evenements_et_reference": [
+   {
+    "evenement": "EVT-EDU-A1",
+    "estimation_de_reference_pct": 20
+   },
+   {
+    "evenement": "EVT-EDU-A2",
+    "estimation_de_reference_pct": 35
+   },
+   {
+    "evenement": "EVT-EDU-A3",
+    "estimation_de_reference_pct": 45
+   },
+   {
+    "evenement": "EVT-EDU-B1",
+    "estimation_de_reference_pct": 35
+   },
+   {
+    "evenement": "EVT-EDU-B2",
+    "estimation_de_reference_pct": 35
+   },
+   {
+    "evenement": "EVT-EDU-B3",
+    "estimation_de_reference_pct": 20
+   },
+   {
+    "evenement": "EVT-EDU-C1",
+    "estimation_de_reference_pct": 15
+   },
+   {
+    "evenement": "EVT-EDU-C2",
+    "estimation_de_reference_pct": 30
+   }
+  ],
+  "consequences_et_ampleur": "Aucun effet de l’IA sur les acquis des élèves français n’est mesuré. Les seuls chiffres français sont des constats toutes causes (écart de réussite au baccalauréat de 9,6 points en 2025 ; 1 208 fraudes en 2025, dont 8,5 % liées à l’IA), des coûts (2,8 millions d’euros pour l’outil de seconde) et des taux d’usage. L’effet attribué à l’IA repose sur des essais étrangers de petite taille, qui montrent des gains avec des outils conçus pour l’enseignement et des pertes avec un assistant généraliste.",
+  "acteurs_et_leviers": "Le ministère et ses directions détiennent les leviers formels (cadre d’usage, formation, examens, achats d’outils) mais avec un cadre sans portée réglementaire et des crédits non identifiables. Le service d’évaluation peut mesurer les acquis. Les collectivités financent les équipements, de façon non coordonnée. Les fournisseurs privés décident seuls de la gratuité. Élèves et familles décident de l’usage réel sans représentation directe.",
+  "signaux_et_sources": "Bilan annuel des fraudes au baccalauréat ; taux d’admis par origine sociale ; publication des résultats de l’outil de seconde ; effectifs réels du parcours de formation des élèves à l’IA ; nombre d’enseignants formés (non publié au 27 novembre 2026) ; textes publiés au Bulletin officiel sur les épreuves.",
+  "pour_qui_favorable_ou_defavorable": "Favorable aux élèves bien accompagnés et, si un outil conçu pour l’enseignement est validé, aux élèves sans accès à un soutien individuel. Défavorable aux élèves qui utilisent l’outil pour contourner le travail, souvent ceux qui sont le moins accompagnés, et aux candidats sanctionnés ou soupçonnés à tort. Pour les fournisseurs, la gratuité initiale peut être favorable à court terme et créer une dépendance de l’école.",
+  "liens_avec_d_autres_thematiques": [
+   {
+    "vers": "TH-EMPLOI",
+    "type": "mécanisme plausible",
+    "appui": "Si les débutants ne réalisent plus les tâches qui forment, la compétence des futurs experts baisse (essais de petite taille cités par le socle ; règle des avocats portant sur l’usage, non sur la préservation de tâches).",
+    "incertitude": "Pratiques réelles des employeurs envers leurs débutants inconnues.",
+    "risque_de_double_compte": "L’effet sur les premiers emplois ne doit être compté qu’une fois, soit en éducation, soit en emploi."
+   },
+   {
+    "vers": "TH-POPULATION",
+    "type": "rapprochement thématique",
+    "appui": "Le même baromètre montre un usage de l’IA générative plus élevé chez les jeunes, les cadres et les diplômés : la fracture d’usage par âge et par diplôme recoupe celle entre élèves.",
+    "incertitude": "Les écarts entre adultes ne mesurent pas les écarts entre élèves.",
+    "risque_de_double_compte": "Ne pas additionner la fracture d’usage des adultes et celle des élèves comme deux populations distinctes sans précision."
+   },
+   {
+    "vers": "TH-LIENS",
+    "type": "rapprochement thématique",
+    "appui": "Le rapport du Sénat rappelle que l’apprentissage doit rester un acte social ; le remplacement d’interactions humaines par des outils concerne aussi les liens sociaux.",
+    "incertitude": "Aucune mesure dans les pièces lues.",
+    "risque_de_double_compte": "Faible."
+   }
+  ]
+ },
+ "remarques_d_audit": [
+  {
+   "evenement": "EVT-EDU-B1",
+   "type": "titre qui surinterprète",
+   "constat": "Le titre « fraudes au baccalauréat augmentent fortement » est neutre sur la cause, mais la thématique pourrait laisser croire qu’il s’agit d’un effet de l’IA : la part de l’IA est de 8,5 % des types de fraude, base non précisée, et la projection de 2 610 cas en 2028 est une extrapolation d’une seule année de hausse."
+  },
+  {
+   "evenement": "EVT-EDU-C1",
+   "type": "source qui ne mesure pas l’objet",
+   "constat": "Le taux de réussite au baccalauréat par origine sociale ne permet pas d’isoler la part de l’IA ; la série a aussi varié sans IA (5,0 points en 2020, 9,6 en 2025). Le franchissement du seuil ne prouverait pas un effet de l’IA."
+  },
+  {
+   "evenement": "EVT-EDU-A2",
+   "type": "grandeur fragile",
+   "constat": "Le coût de 1,17 euro par élève repose sur un effectif de 800 000 élèves de seconde non relevé dans les pièces ; la presse évoque aussi 3,76 millions d’euros sur cinq ans si le marché est reconduit."
+  },
+  {
+   "evenement": "EVT-EDU-A2",
+   "type": "autre",
+   "constat": "La preuve du socle sur la méta-analyse (effet de 0,86) renvoie à une revue peu sélective ; une autre méta-analyse présente dans les pièces donne 0,751 pour les acquis. Deux méta-analyses aux corpus en partie communs ne doivent pas être comptées comme deux preuves indépendantes."
+  },
+  {
+   "evenement": "EVT-EDU-C1",
+   "type": "autre",
+   "constat": "Le baromètre du numérique donne 78 % d’usage pour les cadres à un endroit et 76 % à un autre : écart mineur à signaler lors d’une citation."
+  }
+ ],
+ "quebec_canada": "Apport méthodologique seulement : le document de transposition recommande de tester ce qu’une personne sait encore faire après l’usage de l’outil, avec puis sans assistance, ce qui correspond au seuil de l’événement sur le tuteur. Aucune donnée québécoise ou canadienne sur l’éducation n’y figure ; rien à transposer en chiffres.",
+ "pieces_manquantes": [
+  "Résultats d’évaluation et nombre d’utilisateurs de l’outil adaptatif de seconde.",
+  "Effectif des élèves de seconde dans les pièces (hypothèse de 800 000 non sourcée).",
+  "Mesure de l’usage de l’IA par les élèves selon l’origine sociale."
+ ],
+ "recherches_infructueuses": [
+  "Aucune ligne de 30 à 200 caractères ne permettait de citer le résultat principal de l’essai d’université américain (lignes du fichier trop longues) ; il n’a donc pas été cité."
+ ],
+ "ce_qui_n_a_pas_ete_fait": "Aucune recherche en ligne. Les événements A1, A3, B3 et C2 n’ont pas fait l’objet d’une fiche. Les essais étrangers favorables (université américaine, Nigeria) n’ont pas été relus en détail. Les probabilités n’ont pas été examinées."
+}

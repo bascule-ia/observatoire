@@ -1,0 +1,33 @@
+fichier;champ;cardinalite;renvoie_a_fichier;renvoie_a_champ;regle
+evenements.csv;evenement;clé primaire;;;Un événement, un identifiant, une estimation de référence.
+estimations_historique.csv;evenement;plusieurs pour un;evenements.csv;evenement;Une seule ligne « en vigueur » par prévision active.
+estimations_par_seuil.csv;evenement;plusieurs pour un;evenements.csv;evenement;Seulement pour les prévisions actives.
+estimations_selon_un_choix.csv;evenement;plusieurs pour un;evenements.csv;evenement;Seulement pour les prévisions actives.
+consequences.csv;evenement;plusieurs pour un;evenements.csv;evenement;
+impacts_chiffres.csv;evenement;plusieurs pour un;evenements.csv;evenement;
+evenement_acteurs.csv;evenement;plusieurs pour plusieurs;evenements.csv;evenement;
+evenement_acteurs.csv;acteur;plusieurs pour un;acteurs.csv;acteur;
+evenement_sources.csv;evenement;plusieurs pour plusieurs;evenements.csv;evenement;
+evenement_sources.csv;code;plusieurs pour un;sources_references.csv / sources_probabilites_publiees.csv / sources_precedents.csv;code;"Selon le type ; les preuves du socle (E…) renvoient à socle-v13/."
+lecture_thematique.csv;evenement;plusieurs pour plusieurs;evenements.csv;evenement;Ne porte ni titre ni probabilité de l’événement.
+lecture_thematique.csv;chemin;plusieurs pour un;decisions_par_chemin.csv;chemin;
+lecture_consequences.csv;evenement;plusieurs pour plusieurs;evenements.csv;evenement;Un événement peut relever de plusieurs catégories.
+lecture_activite.csv;evenement;plusieurs pour plusieurs;evenements.csv;evenement;"Un événement repris garde son identifiant ; sa probabilité n’est pas recopiée."
+lecture_activite.csv;chemin;plusieurs pour un;decisions_par_chemin.csv;chemin;Vide pour un événement repris.
+informations_manquantes.csv;objet;plusieurs pour un;evenements.csv / lecture_activite.csv / lecture_thematique.csv;evenement / pratique / thematique;Selon le niveau.
+conditionnelles_compatibilite.csv;evenement_B;un pour un;evenements.csv;evenement;
+examen_realisation.csv;evenement;un pour un;evenements.csv;evenement;
+transparence_correspondances.csv;code;plusieurs pour un;evenements.csv / sources_*.csv / donnees/scenarios_examines.csv / journaux;selon type_objet;Vide pour une hypothèse.
+extension_codex_propositions.csv;proposition;clé primaire;;;Aucun lien vers evenements.csv : les propositions ne sont pas des événements de référence.
+extension_codex_indicateurs.csv;proposition;plusieurs pour un;extension_codex_propositions.csv;proposition;
+extension_codex_historique.csv;proposition;un pour un;extension_codex_propositions.csv;proposition;Seul endroit où figurent les chiffres de Codex.
+extension_codex_sources.csv;meme_document_que;plusieurs pour plusieurs;sources_references.csv / sources_precedents.csv / socle-v13;code;Lien de document, pas d’affirmation.
+extension_codex_acteurs.csv;acteur;plusieurs pour plusieurs;acteurs.csv;acteur;Vide pour un acteur propre à l’extension.
+extension_codex_acteurs.csv;composante;plusieurs pour un;acteurs_composantes.csv;composante;
+acteurs_composantes.csv;acteur;plusieurs pour un;acteurs.csv;acteur;L’identifiant d’origine est conservé.
+transparence_correspondances.csv;code;plusieurs pour un;extension_codex_sources.csv / extension_codex_propositions.csv;code / proposition;Pour les types source_codex et proposition_codex.
+extension_codex_affirmations.csv;source_codex;plusieurs pour un;extension_codex_sources.csv;code;TR-S3 renvoie aux lignes TR-S3-a à d.
+extension_codex_mecanismes.csv;proposition;plusieurs pour un;extension_codex_propositions.csv;proposition;Cinq aspects par proposition.
+extension_codex_leviers.csv;acteur;plusieurs pour un;acteurs.csv / extension_codex_acteurs.csv;acteur / code;Aucun acteur créé.
+observatoire.json;evenements[id];objet unique;evenements.csv;evenement;Même contenu que les tables, regroupé par événement.
+observatoire.json;lectures.*;identifiants seulement;evenements[id];id;Les trois arbres ne contiennent que des identifiants d’événements.

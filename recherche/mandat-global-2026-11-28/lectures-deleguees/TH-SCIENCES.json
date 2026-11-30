@@ -1,0 +1,538 @@
+{
+ "thematique": "TH-SCIENCES",
+ "fiches": [
+  {
+   "id": "TH-SCIENCES-C1",
+   "evenements": [
+    "EVT-SCI-C1"
+   ],
+   "chemin": "BR-SCI-C",
+   "pourquoi": "Elle touche l’ensemble de la production scientifique et de son contrôle (auteurs, évaluateurs, lecteurs, décideurs qui s’appuient sur la littérature), pour une durée indéfinie, avec une incertitude forte sur l’effet réel au-delà de l’usage mesuré.",
+   "consequence": "Évaluation par les pairs fragilisée et sujets de recherche resserrés : la rédaction et la relecture assistées par des modèles de langage se généralisent, souvent sans déclaration, tandis que la recherche qui adopte l’IA se concentre sur les domaines riches en données.",
+   "mecanisme": "La pression à publier et le manque d’évaluateurs bénévoles poussent à rédiger et à évaluer avec un modèle ; l’usage est plus fréquent près des dates limites et dans les évaluations à faible confiance déclarée ; une part des auteurs ne le déclare pas. Séparément, une étude d’association montre que les travaux qui adoptent des outils d’IA se resserrent collectivement sur moins de sujets.",
+   "touches": "Auteurs et évaluateurs du monde entier ; lecteurs, éditeurs et instances d’intégrité ; en France, environ 117 500 articles par an à affiliation française (comptage du lot), sans mesure de l’usage par les chercheurs français.",
+   "beneficiaires": "Auteurs dont l’anglais n’est pas la langue, qui gagnent en temps et en lisibilité ; selon une étude, les chercheurs qui adoptent l’IA publient plus et sont plus cités.",
+   "penalises": "Lecteurs et décideurs si la qualité de l’évaluation baisse ; évaluateurs consciencieux surchargés ; domaines pauvres en données si les sujets se resserrent ; éditeurs qui supportent le coût du contrôle.",
+   "ampleur": "au moins 13,5 % des résumés biomédicaux de 2024 traités par un modèle de langage (jusqu’à 40 % dans certains sous-ensembles) ; 10,6 % des phrases d’évaluation d’une conférence d’IA de 2024 substantiellement modifiées ; resserrement de 4,63 % du volume collectif de sujets associé à l’adoption de l’IA",
+   "nature_du_chiffre": "adoption",
+   "comparaison": "Aucun signe significatif d’usage dans les évaluations des revues d’un grand groupe éditorial étudiées dans la même étude ; un tiers des chercheurs interrogés par un éditeur disent n’avoir jamais déclaré leur usage de l’IA. Les rétractations massives de 2023 chez un éditeur (plus de 8 000 articles) concernent des « fabriques d’articles » et ne sont pas attribuées à l’IA dans la pièce lue.",
+   "formule_et_hypotheses": "Estimations par excès de vocabulaire stylistique par rapport à une tendance antérieure (borne inférieure) et par estimation de distribution sur les textes d’évaluation. Calcul du dossier : 117 506 articles français × 13,5 % ≈ 15 900 ; HYPOTHÈSE : la part biomédicale mondiale s’appliquerait à toutes les disciplines françaises ; illustration, non mesure.",
+   "part_ia": "Par construction pour l’usage ; l’effet sur la qualité de l’évaluation n’est pas mesuré et le resserrement des sujets est une association, non un effet causal établi.",
+   "horizon_evenement": "Étude publiée avant le 31 décembre 2028.",
+   "debut_des_effets": "Usage mesuré dès 2023-2024 dans les évaluations et les résumés.",
+   "duree_des_effets": "inconnue",
+   "reversibilite": "L’usage peut être encadré (déclaration, contrôle), mais les textes déjà publiés restent dans la littérature ; le resserrement des sujets, s’il est réel, se corrige lentement.",
+   "enonces": [
+    {
+     "texte": "Au moins 13,5 % des résumés biomédicaux de 2024 ont été traités par un modèle de langage, selon une étude sur plus de 15 millions de résumés.",
+     "statut": "constat"
+    },
+    {
+     "texte": "Dans deux conférences d’IA, 10,6 % et 16,9 % des phrases d’évaluation ont été substantiellement modifiées par un modèle, davantage près des dates limites.",
+     "statut": "constat"
+    },
+    {
+     "texte": "Appliquée aux articles à affiliation française, la part biomédicale mondiale donnerait environ 15 900 articles.",
+     "statut": "calcul"
+    },
+    {
+     "texte": "Cette part mondiale s’applique aux chercheurs français de toutes disciplines.",
+     "statut": "hypothèse de Bascule"
+    },
+    {
+     "texte": "Une évaluation par les pairs déléguée à des modèles pourrait laisser passer davantage d’erreurs ou de fraudes.",
+     "statut": "effet possible"
+    }
+   ],
+   "acteurs": [
+    {
+     "code": "ACT-SCI-CHERCHEURS",
+     "type": "décision observée",
+     "levier": "Rédiger ou évaluer avec un modèle, le déclarer ou non.",
+     "contraintes": "Pression à publier ; évaluateurs bénévoles en nombre insuffisant."
+    },
+    {
+     "code": "ACT-SCI-EDITEURS",
+     "type": "pouvoir formel",
+     "levier": "Règles de déclaration, outils de détection, rétractations, revues expérimentales.",
+     "contraintes": "Modèle économique lié au volume publié."
+    },
+    {
+     "code": "ACT-SCI-HCERES-OFIS",
+     "type": "influence",
+     "levier": "Règles d’intégrité et critères d’évaluation de la recherche.",
+     "contraintes": "Aucune décision sur l’IA lue dans les pièces."
+    },
+    {
+     "code": "ACT-EDU-FRANCE-UNIV",
+     "type": "influence",
+     "levier": "Chartes d’usage dans les établissements.",
+     "contraintes": "Aucune position lue dans les pièces."
+    }
+   ],
+   "signaux_observables": [
+    "Nouvelle estimation de la part des résumés traités par un modèle (seuil de 20 %)",
+    "Politiques de déclaration des éditeurs et taux de déclaration",
+    "Rétractations motivées par un texte généré",
+    "Enquête sur l’usage par les chercheurs français"
+   ],
+   "passages": [
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/arxiv_2406.07016_kobak_excess_vocab.txt",
+     "ligne": 29,
+     "citation": "word analysis suggests that at least 13.5% of 2024 abstracts were processed with LLMs",
+     "ce_que_cela_etablit": "Borne inférieure de 13,5 % des résumés biomédicaux de 2024 traités par un modèle."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/arxiv_2406.07016_kobak_excess_vocab.txt",
+     "ligne": 30,
+     "citation": "disciplines, countries, and journals, reaching 40% for some subcorpora",
+     "ce_que_cela_etablit": "Part variable selon disciplines, pays et revues, jusqu’à 40 %."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/arxiv_2403.07183_liang_peer_reviews.txt",
+     "ligne": 170,
+     "citation": "1. Main Estimates: Our estimates suggest that 10.6% of ICLR",
+     "ce_que_cela_etablit": "Estimation principale de 10,6 % pour les évaluations d’une conférence d’IA."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/arxiv_2403.07183_liang_peer_reviews.txt",
+     "ligne": 52,
+     "citation": "close to the deadline, and from reviewers who",
+     "ce_que_cela_etablit": "Usage plus fréquent près des dates limites."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/arxiv_2403.07183_liang_peer_reviews.txt",
+     "ligne": 174,
+     "citation": "stantially modified by ChatGPT, with no significant evidence",
+     "ce_que_cela_etablit": "Contrepoint : pas de signe significatif dans les revues d’un grand groupe."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/arxiv_2412.07727_hao_ai_science_focus.txt",
+     "ligne": 29,
+     "citation": "adoption shrinks the collective volume of scientific topics studied by 4.63%",
+     "ce_que_cela_etablit": "Resserrement de 4,63 % du volume de sujets associé à l’adoption de l’IA (méthodes d’IA, non rédaction)."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/springernature_disclosure_gap.txt",
+     "ligne": 56,
+     "citation": "one third of respondents told us that they have never disclosed their AI use",
+     "ce_que_cela_etablit": "Un tiers des répondants n’a jamais déclaré son usage de l’IA (enquête d’éditeur, source intéressée)."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/rw_hindawi_8000_2023.txt",
+     "ligne": 234,
+     "citation": "So far in 2023, Hindawi has retracted over 8,000 articles – more than we’ve ever seen in a single year from all publishers combined",
+     "ce_que_cela_etablit": "Rétractations massives en 2023, liées aux fabriques d’articles et non attribuées à l’IA."
+    }
+   ],
+   "limites": "Les mesures portent sur des corpus mondiaux (biomédecine, conférences d’IA), pas sur la France. Elles mesurent un usage, pas une dégradation de la qualité. L’étude sur le resserrement des sujets porte sur l’adoption de méthodes d’IA dans la recherche, pas sur la rédaction par modèle ; elle est d’association.",
+   "inconnu": "Usage par les chercheurs français ; effet sur la qualité et la fiabilité des évaluations ; part des usages non déclarés en France.",
+   "texte_pour_le_lecteur": "Au moins un résumé d’article biomédical sur sept est déjà passé par un outil d’IA, et une partie des relectures d’experts aussi, souvent sans que ce soit déclaré. On ignore encore si cela dégrade la qualité des travaux publiés, et rien n’a été mesuré en France."
+  },
+  {
+   "id": "TH-SCIENCES-C2",
+   "evenements": [
+    "EVT-SCI-B2",
+    "EVT-SCI-A2"
+   ],
+   "chemin": "BR-SCI-B",
+   "pourquoi": "La rareté du calcul public décide quels laboratoires français peuvent faire de la recherche avec l’IA ; elle est documentée en France, touche surtout les moins dotés et dure au moins jusqu’à l’ouverture du nouveau supercalculateur.",
+   "consequence": "Projets retardés ou partis chez des fournisseurs privés : tant que la demande de calcul pour l’IA dépasse largement l’offre publique, les laboratoires publics, surtout les moins dotés, attendent ou se tournent vers des fournisseurs privés.",
+   "mecanisme": "La demande d’heures adressée à l’opérateur public excède l’offre ; les heures sont rationnées par appels à projets ; le supercalculateur exascale n’ouvre qu’en 2027. Un précédent étranger montre que l’accès inégal au calcul a évincé les universités de rang intermédiaire au profit des grandes entreprises et des universités d’élite.",
+   "touches": "Laboratoires publics, surtout les moins dotés ; doctorants et chercheurs en début de carrière ; jeunes pousses qui utilisent le calcul public.",
+   "beneficiaires": "Équipes les mieux classées ou les mieux dotées, qui obtiennent les heures ; fournisseurs privés de calcul ; industriels, qui consomment une part élevée des heures de la partition la plus récente.",
+   "penalises": "Laboratoires publics moins dotés et disciplines moins prioritaires ; projets refusés (nombre non publié).",
+   "ampleur": "demande égale à cinq fois l’offre sur le supercalculateur Jean Zay pour l’exercice 2025",
+   "nature_du_chiffre": "contexte",
+   "comparaison": "Sur l’ensemble des processeurs graphiques de l’opérateur, les industriels représentent 12 % des projets et 21 % des heures, mais 70 % des heures sur la partition la plus récente. Sur 74 millions d’heures attribuées au comité de l’IA, 36 millions ont été consommées, soit près de la moitié : la saturation de la demande coexiste avec une sous-consommation des heures attribuées.",
+   "formule_et_hypotheses": "Calcul du dossier : 100 / 5 = 20 % des demandes satisfaites, si les heures étaient réparties à proportion des demandes. La méthode du « facteur cinq » n’est pas détaillée dans la pièce.",
+   "part_ia": "Par construction : la demande porte sur des projets d’IA.",
+   "horizon_evenement": "Exercice 2027 (saturation) ; avant le 31 décembre 2027 (ouverture du supercalculateur exascale).",
+   "debut_des_effets": "Observé en 2025.",
+   "duree_des_effets": "inconnue",
+   "reversibilite": "Réversible par l’ajout de capacité (supercalculateur annoncé pour fin 2027, programmes européens) ; les retards de projets et les départs vers le privé déjà intervenus ne se rattrapent pas nécessairement.",
+   "enonces": [
+    {
+     "texte": "L’opérateur public qualifie la demande de calcul pour l’IA de « chroniquement supérieure » à l’offre, avec un facteur cinq sur l’exercice 2025.",
+     "statut": "constat"
+    },
+    {
+     "texte": "Si les heures étaient réparties à proportion, un cinquième des demandes serait satisfait.",
+     "statut": "calcul"
+    },
+    {
+     "texte": "Le supercalculateur exascale doit être ouvert aux utilisateurs en 2027, « fin 2027 » selon l’opérateur.",
+     "statut": "constat"
+    },
+    {
+     "texte": "Le mécanisme d’éviction des universités moins dotées observé par une étude sur des conférences d’informatique vaut aussi pour la France.",
+     "statut": "hypothèse de Bascule"
+    },
+    {
+     "texte": "Des équipes françaises pourraient partir vers des fournisseurs privés et dépendre de leurs conditions d’accès.",
+     "statut": "effet possible"
+    }
+   ],
+   "acteurs": [
+    {
+     "code": "ACT-SCI-GENCI",
+     "type": "pouvoir formel",
+     "levier": "Attribution des heures, critères des appels à projets, répartition entre académiques et industriels.",
+     "contraintes": "Capacité installée ; calendrier du supercalculateur exascale."
+    },
+    {
+     "code": "ACT-MIN-ESR",
+     "type": "pouvoir formel",
+     "levier": "Financement du calcul et des postes.",
+     "contraintes": "Effort de recherche de 2,19 % du PIB estimé en 2025."
+    },
+    {
+     "code": "ACT-IND-SGPI",
+     "type": "pouvoir formel",
+     "levier": "Crédits d’investissement du plan France 2030.",
+     "contraintes": "Arbitrages entre priorités."
+    },
+    {
+     "code": "ACT-UE-NUM",
+     "type": "pouvoir formel",
+     "levier": "Programmes européens d’accès des scientifiques au calcul.",
+     "contraintes": "Montants annoncés, effets non mesurés."
+    },
+    {
+     "code": "ACT-SCI-CHERCHEURS",
+     "type": "contrainte",
+     "levier": "Choix de demander du calcul public ou d’acheter du calcul privé.",
+     "contraintes": "Budgets des laboratoires."
+    }
+   ],
+   "signaux_observables": [
+    "Rapport d’activité de l’opérateur pour l’exercice 2027 (facteur de saturation)",
+    "Annonce des premiers projets d’utilisateurs sur le supercalculateur exascale",
+    "Publication des projets refusés par discipline",
+    "Taux de consommation des heures attribuées"
+   ],
+   "passages": [
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/genci_2025_annee_charniere.txt",
+     "ligne": 114,
+     "citation": "désormais chroniquement supérieure à l’offre de calcul disponible",
+     "ce_que_cela_etablit": "La demande est qualifiée de chroniquement supérieure à l’offre."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/genci_2025_annee_charniere.txt",
+     "ligne": 115,
+     "citation": "saturation sur Jean Zay ayant en effet atteint un facteur cinq sur l’exercice",
+     "ce_que_cela_etablit": "Facteur cinq de saturation sur l’exercice 2025."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/genci_2025_annee_charniere.txt",
+     "ligne": 144,
+     "citation": "Industriels : 12 % des projets pour 21 % des heures",
+     "ce_que_cela_etablit": "Part des industriels sur l’ensemble des processeurs graphiques."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/genci_2025_annee_charniere.txt",
+     "ligne": 148,
+     "citation": "de 12 à 70 % des heures de calcul consommées par des industriels, soit",
+     "ce_que_cela_etablit": "Sur la partition la plus récente, 70 % des heures consommées par des industriels."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/genci_2025_annee_charniere.txt",
+     "ligne": 290,
+     "citation": "consommées par le CT10, soit près de 50 % du volume attribué par ce CT.",
+     "ce_que_cela_etablit": "Moitié seulement des heures attribuées à l’IA consommées : nuance à la saturation."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/cea_alice_recoque.txt",
+     "ligne": 29,
+     "citation": "Alice Recoque will be installed at the TGCC in 2026 and made available to French and European user communities in 2027",
+     "ce_que_cela_etablit": "Ouverture du supercalculateur exascale annoncée pour 2027."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/genci_alice_recoque_news.txt",
+     "ligne": 49,
+     "citation": "Alice Recoque, Europe's 2nd Exascale supercomputer, will see the light of day in France at the end of 2027",
+     "ce_que_cela_etablit": "Date précisée à fin 2027 par l’opérateur."
+    },
+    {
+     "fichier": "preuves-v6/lot6-ressources-industrie-sciences-autonomie-stabilite/sources/arxiv_2010.15581_compute_divide.txt",
+     "ligne": 18,
+     "citation": "has crowded out mid-tier (QS ranked 201-300) and lower-tier (QS ranked 301-500) universities",
+     "ce_que_cela_etablit": "Précédent étranger : éviction des universités de rang intermédiaire et inférieur liée à l’accès au calcul."
+    }
+   ],
+   "limites": "Le « facteur cinq » est une déclaration de l’opérateur sans méthode détaillée ; il coexiste avec une consommation d’environ la moitié des heures attribuées. Le précédent d’éviction porte sur des conférences d’informatique internationales classées par rang d’université ; la France a un opérateur public gratuit, ce qui change le mécanisme.",
+   "inconnu": "Projets refusés par discipline ; départs vers des fournisseurs privés ; répartition future des heures entre recherche publique et industriels.",
+   "texte_pour_le_lecteur": "Les laboratoires publics demandent cinq fois plus de calcul pour l’IA que ce que le principal supercalculateur peut leur offrir. Tant que la nouvelle machine n’est pas ouverte, fin 2027 au mieux, certains attendent ou paient un fournisseur privé."
+  },
+  {
+   "id": "TH-SCIENCES-C3",
+   "evenements": [
+    "EVT-SCI-A1",
+    "EVT-SCI-B1"
+   ],
+   "chemin": "BR-SCI-A",
+   "pourquoi": "C’est le point où les promesses de l’IA en science doivent se traduire par un bénéfice pour des patients ; le délai des essais en fixe le calendrier et l’incertitude sur le bénéfice réel est forte.",
+   "consequence": "Traitement nouveau pour les patients de la maladie visée, si un médicament présenté comme conçu par IA franchit les essais et l’autorisation ; le bénéfice arrive tard et dépend des essais, non de la vitesse de conception.",
+   "mecanisme": "L’IA intervient dans la conception des molécules ; la preuve clinique suit le même parcours (phases I à III, examen par une agence). Les sociétés de découverte par IA ont fait entrer 118 programmes en phase I depuis 2016 ; aucun médicament de ce type n’a été autorisé selon une revue de fin 2024. Le candidat le plus avancé relevé est entré en phase III en juillet 2026, en Chine.",
+   "touches": "Patients atteints de fibrose pulmonaire idiopathique pour le candidat relevé ; plus largement, patients des maladies visées par les programmes en cours.",
+   "beneficiaires": "Patients si un traitement efficace est autorisé ; sociétés de découverte par IA et leurs investisseurs ; industriels partenaires.",
+   "penalises": "Patients dont les maladies ne sont pas visées ; tout le secteur si un échec en phase III pèse sur la confiance ; patients français si l’autorisation est d’abord obtenue hors d’Europe.",
+   "ampleur": "non établie (aucun médicament autorisé ; 118 programmes entrés en phase I depuis 2016 ; un essai de phase III de 320 patients prévu)",
+   "nature_du_chiffre": "contexte",
+   "comparaison": "Taux de succès en phase II : environ 40 %, comparable aux moyennes historiques, selon une analyse de 2024 ; 45 % contre 29 % pour l’industrie selon un cabinet en 2026, sur un petit échantillon. Les deux sources divergent ; aucune ne mesure un bénéfice pour les patients.",
+   "formule_et_hypotheses": "Calcul du dossier : 1,5 + 1 + 1 = 3,5 années minimum restantes à compter de juillet 2026. HYPOTHÈSE : 18 mois de recrutement, 52 semaines de traitement, un an d’examen.",
+   "part_ia": "Discutable : l’IA intervient dans la conception, pas dans la preuve clinique ; la responsabilité des algorithmes utilisés reste au promoteur selon l’agence européenne.",
+   "horizon_evenement": "Autorisation avant le 31 décembre 2029 ; résultats de phase III avant le 31 décembre 2028.",
+   "debut_des_effets": "2029 au plus tôt selon le calcul du dossier pour le candidat relevé ; inconnu pour une autorisation européenne.",
+   "duree_des_effets": "inconnue",
+   "reversibilite": "Une autorisation peut être suspendue ou retirée ; un traitement autorisé et efficace a des effets durables pour les patients traités.",
+   "enonces": [
+    {
+     "texte": "Aucun médicament nouveau découvert par IA n’avait obtenu d’autorisation fin 2024 selon une revue ; aucune autorisation n’a été trouvée au 27 novembre 2026 selon le dossier.",
+     "statut": "constat"
+    },
+    {
+     "texte": "Le candidat le plus avancé relevé doit inclure 320 patients dans 47 centres en Chine, traités 52 semaines.",
+     "statut": "constat"
+    },
+    {
+     "texte": "Au moins 3,5 années séparent juillet 2026 d’une décision d’autorisation pour ce candidat.",
+     "statut": "calcul"
+    },
+    {
+     "texte": "Recrutement en 18 mois et examen en un an.",
+     "statut": "hypothèse de Bascule"
+    },
+    {
+     "texte": "Un essai conduit en Chine pourrait mener à une autorisation chinoise avant toute autorisation américaine ou européenne, que l’événement exige.",
+     "statut": "effet possible"
+    }
+   ],
+   "acteurs": [
+    {
+     "code": "ACT-SCI-BIOTECH-IA",
+     "type": "décision observée",
+     "levier": "Choix des cibles, conduite des essais, pays d’autorisation.",
+     "contraintes": "Durée et coût des essais ; recrutement des patients."
+    },
+    {
+     "code": "ACT-SCI-EMA",
+     "type": "pouvoir formel",
+     "levier": "Autorisation de mise sur le marché ; lignes directrices sur l’IA.",
+     "contraintes": "Aucune règle n’abrège les essais pour une molécule conçue par IA."
+    },
+    {
+     "code": "ACT-SCI-ANSM-HAS",
+     "type": "pouvoir formel",
+     "levier": "Accès au marché et évaluation en France.",
+     "contraintes": "Dépend d’une autorisation préalable."
+    },
+    {
+     "code": "ACT-SCI-PHARMA",
+     "type": "influence",
+     "levier": "Partenariats et choix des maladies visées.",
+     "contraintes": "Rentabilité des programmes."
+    }
+   ],
+   "signaux_observables": [
+    "Résultats principaux de la phase III du candidat relevé",
+    "Dépôt d’une demande d’autorisation auprès de l’agence européenne ou américaine",
+    "Recensement des molécules conçues par IA en phase III",
+    "Taux de succès en phase II actualisés"
+   ],
+   "passages": [
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/pmc11924158.txt",
+     "ligne": 107,
+     "citation": "no novel AI‐discovered drugs have attained clinical approval",
+     "ce_que_cela_etablit": "Aucun médicament nouveau découvert par IA autorisé selon une revue de fin 2024."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/oliverwyman_biopharma_ai_2026-10.txt",
+     "ligne": 88,
+     "citation": "Our analysis identified 118 total programs in Phase I, 66 of which were active/ongoing",
+     "ce_que_cela_etablit": "118 programmes entrés en phase I, dont 66 actifs."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/oliverwyman_biopharma_ai_2026-10.txt",
+     "ligne": 88,
+     "citation": "The sample size for determining Phase II outcomes is notably limited",
+     "ce_que_cela_etablit": "Échantillon de phase II limité selon le cabinet lui-même."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/oliverwyman_biopharma_ai_2026-10.txt",
+     "ligne": 93,
+     "citation": "the AI-enabled program success rate exceeds the industry overall for both Phase I (76% versus 52%) and Phase II (45% versus 29%)",
+     "ce_que_cela_etablit": "Taux de succès en phase II supérieur à l’industrie selon le cabinet."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/epmc_jayatunga_2024.txt",
+     "ligne": 9,
+     "citation": "In Phase II the success rate is ∼40%, albeit on a limited sample size, comparable to historic industry averages",
+     "ce_que_cela_etablit": "Taux de succès en phase II comparable aux moyennes historiques selon une analyse de 2024 : divergence."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/insilico_phase3_2026.txt",
+     "ligne": 6,
+     "citation": "expected to enroll a total of 320 participants across 47 centers in China",
+     "ce_que_cela_etablit": "Phase III de 320 patients dans 47 centres en Chine."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/insilico_phase3_2026.txt",
+     "ligne": 6,
+     "citation": "The primary endpoint is the annual rate of decline in forced vital capacity (FVC) over 52 weeks",
+     "ce_que_cela_etablit": "Critère principal sur 52 semaines."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/ema_reflection_paper_ai.txt",
+     "ligne": 175,
+     "citation": "A key principle is that it is the responsibility of the clinical trial sponsor, marketing authorisation",
+     "ce_que_cela_etablit": "La responsabilité de l’usage de l’IA reste au promoteur selon l’agence européenne."
+    },
+    {
+     "fichier": "preuves-v11/lot12-sciences-donnees/sources/morris_17years_jrsm_2011.txt",
+     "ligne": 13,
+     "citation": "It is frequently stated that it takes an average of 17 years for research evidence to reach clinical practice",
+     "ce_que_cela_etablit": "Ordre de grandeur souvent cité du délai entre preuve et pratique clinique (contexte, toutes causes)."
+    }
+   ],
+   "limites": "Le recensement des programmes est celui d’un cabinet ; les taux de succès divergent entre sources et reposent sur de petits échantillons. Le candidat relevé est testé en Chine, ce qui ne garantit pas une autorisation américaine ou européenne avant 2029. Le communiqué est celui du promoteur.",
+   "inconnu": "Recensement complet des molécules en phase III ; état du recrutement ; stratégie d’autorisation hors de Chine ; efficacité clinique.",
+   "texte_pour_le_lecteur": "Aucun médicament conçu grâce à l’IA n’est encore autorisé, et le plus avancé commence seulement son dernier essai, en Chine. Même si l’IA accélère la conception, les essais sur les patients prennent encore plusieurs années."
+  }
+ ],
+ "lecture_horizontale": {
+  "transformation": "L’IA se diffuse dans la pratique scientifique (rédaction, relecture, analyse) plus vite que les règles de déclaration ; l’accès au calcul public, rationné, conditionne qui en profite en France ; les découvertes annoncées n’ont pas encore produit de médicament autorisé, car les essais gardent leur durée.",
+  "conditions_et_bifurcations": [
+   "Ouverture du supercalculateur exascale fin 2027 ou plus tard, et répartition des heures",
+   "Règles de déclaration et de contrôle adoptées par les éditeurs et instances d’intégrité",
+   "Résultats de la première phase III d’une molécule conçue par IA générative",
+   "Adoption ou non du règlement européen sur les biotechnologies et son criblage",
+   "Hausse ou stagnation de l’effort de recherche (2,19 % du PIB estimé en 2025)"
+  ],
+  "evenements_et_reference": [
+   {
+    "evenement": "EVT-SCI-A1",
+    "estimation_de_reference_pct": 30
+   },
+   {
+    "evenement": "EVT-SCI-A2",
+    "estimation_de_reference_pct": 45
+   },
+   {
+    "evenement": "EVT-SCI-A3",
+    "estimation_de_reference_pct": 10
+   },
+   {
+    "evenement": "EVT-SCI-A4",
+    "estimation_de_reference_pct": 10
+   },
+   {
+    "evenement": "EVT-SCI-B1",
+    "estimation_de_reference_pct": 20
+   },
+   {
+    "evenement": "EVT-SCI-B2",
+    "estimation_de_reference_pct": 60
+   },
+   {
+    "evenement": "EVT-SCI-C1",
+    "estimation_de_reference_pct": 55
+   },
+   {
+    "evenement": "EVT-SCI-C2",
+    "estimation_de_reference_pct": 40
+   }
+  ],
+  "consequences_et_ampleur": "Les seuls chiffres solides sont des mesures d’usage (au moins 13,5 % des résumés biomédicaux de 2024 ; 10,6 % des phrases d’évaluation d’une conférence d’IA) et de contexte (demande de calcul cinq fois supérieure à l’offre ; 118 programmes en phase I ; aucun médicament autorisé). Aucun effet sur la qualité de la science, sur les projets français retardés ou sur la santé des patients n’est mesuré.",
+  "acteurs_et_leviers": "Les chercheurs décident de leur usage de façon dispersée ; les éditeurs fixent les règles de déclaration ; l’opérateur public du calcul et le ministère arbitrent l’accès ; les sociétés de découverte et l’industrie choisissent cibles et pays d’essai ; l’agence européenne des médicaments maintient les exigences de preuve.",
+  "signaux_et_sources": "Nouvelles études de vocabulaire sur les résumés ; rapports d’activité de l’opérateur du calcul ; annonce d’ouverture du supercalculateur ; résultats de phase III et dépôts d’autorisation ; statistiques ministérielles de dépense de recherche.",
+  "pour_qui_favorable_ou_defavorable": "Favorable aux auteurs non anglophones, aux équipes bien dotées en calcul, aux industriels qui consomment le calcul public et aux sociétés de découverte si leurs molécules réussissent ; défavorable aux laboratoires moins dotés, aux lecteurs si la qualité de l’évaluation baisse, et aux patients des maladies non visées.",
+  "liens_avec_d_autres_thematiques": [
+   {
+    "vers": "TH-SANTE",
+    "type": "causal documenté",
+    "appui": "Lien du socle : percée scientifique → temps incompressible des essais (limites cliniques et réglementaires), avec un taux de succès en phase II comparable à la moyenne historique.",
+    "incertitude": "Les sources divergent sur le taux de succès en phase II.",
+    "risque_de_double_compte": "Élevé : le bénéfice d’un médicament conçu par IA ne doit être compté qu’une fois, en santé ou en sciences."
+   },
+   {
+    "vers": "TH-INDUSTRIE",
+    "type": "mécanisme plausible",
+    "appui": "Rapprochement du socle : le calcul public gratuit sert aussi des entreprises (subvention en nature à l’innovation privée) ; 70 % des heures de la partition la plus récente consommées par des industriels.",
+    "incertitude": "Répartition future des heures inconnue.",
+    "risque_de_double_compte": "Moyen."
+   },
+   {
+    "vers": "TH-RESSOURCES",
+    "type": "rapprochement thématique",
+    "appui": "Rapprochement du socle sur la consommation de terres par les campus de calcul ; le supercalculateur et les usines d’IA demandent énergie et foncier.",
+    "incertitude": "Pas de mesure propre au calcul scientifique.",
+    "risque_de_double_compte": "Faible si la thématique ressources porte seule la consommation."
+   },
+   {
+    "vers": "TH-AUTONOMIE",
+    "type": "rapprochement thématique",
+    "appui": "Les outils biologiques à double usage et les capacités de pointe relèvent des mêmes laboratoires et évaluations ; un scénario du socle pose la latence des essais comme borne de l’accélération biologique.",
+    "incertitude": "Aucune mesure de l’augmentation du risque biologique dans les pièces lues ici.",
+    "risque_de_double_compte": "Moyen sur les incidents graves liés à l’IA."
+   }
+  ]
+ },
+ "remarques_d_audit": [
+  {
+   "evenement": "EVT-SCI-C1",
+   "type": "source qui ne mesure pas l’objet",
+   "constat": "La conséquence négative associe le resserrement de 4,6 % des sujets à l’usage des modèles de langage ; l’étude citée mesure l’adoption de méthodes d’IA dans la recherche (41,3 millions d’articles de sciences naturelles), pas la rédaction par modèle, et c’est une association."
+  },
+  {
+   "evenement": "EVT-SCI-C1",
+   "type": "grandeur fragile",
+   "constat": "Le calcul de 15 900 articles applique une part biomédicale mondiale, qui est une borne inférieure, à toutes les disciplines françaises ; le produit exact est 15 863, arrondi par le dossier."
+  },
+  {
+   "evenement": "EVT-SCI-C1",
+   "type": "autre",
+   "constat": "Le chemin cite le retrait de plus de 8 000 articles par un éditeur en 2023 ; la pièce l’attribue aux fabriques d’articles, sans lien établi avec l’IA."
+  },
+  {
+   "evenement": "EVT-SCI-A1",
+   "type": "titre qui surinterprète",
+   "constat": "Le candidat relevé fait sa phase III dans 47 centres en Chine ; l’événement exige une autorisation américaine ou européenne avant fin 2029, que le calendrier de 3,5 ans ne garantit pas."
+  },
+  {
+   "evenement": "EVT-SCI-A1",
+   "type": "grandeur fragile",
+   "constat": "Les taux de succès en phase II divergent : environ 40 %, comparable à l’historique (analyse de 2024), contre 45 % face à 29 % pour l’industrie (cabinet, 2026, petit échantillon). Le même texte du cabinet donne 74 % puis 76 % pour la phase I."
+  },
+  {
+   "evenement": "EVT-SCI-B1",
+   "type": "grandeur fragile",
+   "constat": "Le rapport des 320 patients de l’essai, conduit en Chine, aux demandes d’essais impliquant la France rapporte deux grandeurs sans lien ; il n’a pas de sens comme mesure."
+  },
+  {
+   "evenement": "EVT-SCI-B2",
+   "type": "grandeur fragile",
+   "constat": "Le facteur cinq de saturation est déclaré sans méthode ; la même pièce indique qu’environ la moitié des heures attribuées au comité de l’IA a été consommée."
+  },
+  {
+   "evenement": "EVT-SCI-A3",
+   "type": "autre",
+   "constat": "Champ « reste inconnu » renseigné « None »."
+  }
+ ],
+ "quebec_canada": "Sans objet : le document de transposition ne contient pas de résultat sur la recherche scientifique ou le calcul public transposable à la France.",
+ "pieces_manquantes": [
+  "Projets refusés par l’opérateur du calcul, par discipline",
+  "Mesure de l’usage des modèles de langage par les chercheurs français",
+  "Registre d’essai du candidat en phase III (seul le communiqué du promoteur a été lu)",
+  "Texte de la preuve du socle sur la proposition de règlement sur les biotechnologies (non relu)"
+ ],
+ "recherches_infructueuses": [
+  "Aucune donnée française sur la rédaction ou l’évaluation assistée par modèle dans les pièces",
+  "Aucune donnée sur les départs de projets vers des fournisseurs privés"
+ ],
+ "ce_qui_n_a_pas_ete_fait": "Aucune recherche en ligne. Les événements A3, A4 et C2 ne font pas l’objet de fiches ; les probabilités publiées citées par le dossier n’ont pas été relues ; les preuves du socle E2004 et E2008 n’ont pas été relues dans leurs pièces."
+}

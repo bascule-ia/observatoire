@@ -1,0 +1,217 @@
+{
+  "thematique": "TH-STABILITE",
+  "fiches": [
+    {
+      "id": "TH-STABILITE-C1",
+      "evenements": ["EVT-STA-B1"],
+      "chemin": "BR-STA-B",
+      "pourquoi": "Choisie parce qu'elle touche directement la continuité des soins, que ses effets observés en France durent plus d'un an dans un cas documenté, et qu'elle illustre le mieux une fragilité masquée par des arbitrages budgétaires.",
+      "consequence": "Une cyberattaque oblige un établissement de santé à fonctionner en mode dégradé pendant des semaines : soins déprogrammés, patients transférés, activité durablement réduite et coûts élevés à la charge de l'établissement.",
+      "mecanisme": "Les systèmes d'information hospitaliers sont très complexes, sous-financés et en partie obsolètes ; un rançongiciel ou une intrusion arrête des services et impose une reconstruction longue. Les pertes et les coûts sont supportés par les établissements, avec des aides partielles.",
+      "touches": "Patients (soins reportés, urgences détournées, transferts) ; soignants ; établissements de santé et médico-sociaux, y compris petites structures comme les maisons de retraite et cliniques.",
+      "beneficiaires": "Aucun bénéficiaire direct identifié ; à la marge, prestataires de remédiation et de sécurité.",
+      "penalises": "Patients, en particulier ceux dont les soins sont déprogrammés ou transférés ; établissements attaqués, qui supportent pertes et coûts ; territoires qui dépendent d'un seul établissement.",
+      "ampleur": "Dans un cas documenté : 18 mois pour reconstruire le système d'information d'un centre hospitalier de 800 lits et places, activité d'hospitalisation en baisse de plus de 20 % ; coût pouvant atteindre 10 millions d'euros de gestion de crise et 20 millions d'euros de pertes de recettes pour un hôpital",
+      "nature_du_chiffre": "effet observé toutes causes",
+      "comparaison": "Effort informatique : 1,7 % du budget d'exploitation des établissements contre 9 % dans la banque et 2 % dans l'industrie des biens de consommation, selon la Cour des comptes. Programme public de 750 millions d'euros sur 2023-2027, dont l'engagement n'était assuré que jusqu'à fin 2024.",
+      "formule_et_hypotheses": "Chiffres repris tels que publiés par la Cour des comptes à partir d'évaluations d'hôpitaux victimes ; un seul cas détaillé, non généralisable. Le rapport de 5,29 fois entre effort informatique de la banque et de l'hôpital est un calcul de Bascule (9 / 1,7) qui ne mesure aucun impact.",
+      "part_ia": "Faible et inconnue : aucune attaque d'hôpital français attribuée à l'IA dans les pièces ; l'IA peut faciliter des attaques mais les campagnes de masse entièrement pilotées par IA ne sont pas attestées selon le dispositif public d'assistance.",
+      "horizon_evenement": "Avant le 31 décembre 2027.",
+      "debut_des_effets": "Immédiat à l'attaque.",
+      "duree_des_effets": "18 mois de reconstruction du système d'information dans le cas documenté ; activité non revenue à son niveau de novembre 2022 fin février 2024 ; conséquences sur la santé des patients non mesurées.",
+      "reversibilite": "Partielle et lente pour l'activité ; les conséquences pour les patients (séquelles, pertes de chances) sont, selon la Cour, non mesurées et potentiellement irréversibles ; les données volées ne se récupèrent pas.",
+      "enonces": [
+        {"texte": "Un centre hospitalier de 800 lits et places a mis 18 mois à reconstruire son système d'information après une attaque ; son activité d'hospitalisation a chuté de plus de 20 %.", "statut": "constat"},
+        {"texte": "En 2025, 8 % des compromissions par rançongiciel portées à la connaissance de l'agence nationale visent des établissements de santé, une part de nouveau en hausse depuis 2024.", "statut": "constat"},
+        {"texte": "Les établissements de santé consacrent 1,7 % de leur budget d'exploitation à leurs systèmes d'information (enquête 2022).", "statut": "constat"},
+        {"texte": "Les risques pour la continuité et la qualité des soins (séquelles, pertes de chances) ne sont pas mesurés aujourd'hui.", "statut": "constat"},
+        {"texte": "Si le financement public ne se poursuit pas au-delà de 2027, la fragilité des systèmes hospitaliers pourrait persister.", "statut": "effet possible"}
+      ],
+      "acteurs": [
+        {"code": "ACT-STA-ETAB-SANTE", "type": "décision observée", "levier": "Arbitrage entre budget de soin et budget informatique ; solutions de repli ; exercices.", "contraintes": "Pression budgétaire ; complexité des systèmes ; obsolescence de plus de 20 % des équipements."},
+        {"code": "ACT-MIN-SANTE", "type": "pouvoir formel", "levier": "Financement du programme de sécurité des établissements et sa poursuite après 2027.", "contraintes": "Contraintes budgétaires nationales."},
+        {"code": "ACT-ANSSI", "type": "influence", "levier": "Traitement des incidents, accompagnement, exercices.", "contraintes": "Capacité limitée face au nombre d'établissements."},
+        {"code": "ACT-CCOMPTES", "type": "influence", "levier": "Évaluation et recommandations publiques.", "contraintes": "Pas de pouvoir de décision."},
+        {"code": "ACT-SAN-ARS", "type": "pouvoir formel", "levier": "Aides financières aux établissements attaqués.", "contraintes": "Marges réduites du fonds régional."},
+        {"code": "ACT-STA-PATIENTS", "type": "personnes concernées sans représentation", "levier": "Recours individuels, associations d'usagers.", "contraintes": "Pas de représentation dans les cellules de crise ni dans les choix de fournisseurs."}
+      ],
+      "signaux_observables": [
+        "Panorama annuel de la cybermenace : part et nombre des rançongiciels visant la santé.",
+        "Bilan annuel de l'observatoire des incidents de sécurité en santé.",
+        "Communiqués d'établissements annonçant un fonctionnement dégradé de plus de deux semaines.",
+        "Décision sur le financement du programme de sécurité des établissements après 2027."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/ccomptes_secu_info_etab_sante_2025.txt", "ligne": 204, "citation": "A titre d’illustration, un délai de 18 mois a été nécessaire à un centre hospitalier", "ce_que_cela_etablit": "Durée de reconstruction observée dans un cas (18 mois)."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/ccomptes_secu_info_etab_sante_2025.txt", "ligne": 208, "citation": "20 % après l’attaque, n’avait pas encore retrouvé son niveau de novembre 2022 à la fin du mois", "ce_que_cela_etablit": "Baisse d'activité de plus de 20 %, non résorbée fin février 2024."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/ccomptes_secu_info_etab_sante_2025.txt", "ligne": 195, "citation": "un hôpital peut atteindre 10 M€ pour la gestion de la crise et la remédiation et 20 M€ pour la", "ce_que_cela_etablit": "Ordre de grandeur des coûts pour un hôpital, selon des évaluations d'hôpitaux victimes."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/ccomptes_secu_info_etab_sante_2025.txt", "ligne": 202, "citation": "qualité des soins (séquelles, perte de chances…), risques ou conséquences effectives non", "ce_que_cela_etablit": "Les conséquences pour les patients ne sont pas mesurées."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/ccomptes_secu_info_etab_sante_2025.txt", "ligne": 158, "citation": "le numérique (1,7 % du budget d’exploitation en moyenne contre 9 % dans la banque et 2 %", "ce_que_cela_etablit": "Sous-investissement relatif des hôpitaux dans le numérique (contexte)."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/ccomptes_secu_info_etab_sante_2025.txt", "ligne": 238, "citation": "2023 à 2027). Toutefois, cet engagement financier n’est assuré que jusqu’à la fin de l’année", "ce_que_cela_etablit": "Le financement public de 750 millions d'euros n'est assuré que partiellement."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/anssi_panorama2025.txt", "ligne": 615, "citation": "care institutions (8%) has been on the rise again", "ce_que_cela_etablit": "Part de 8 % des rançongiciels connus visant la santé en 2025, en hausse depuis 2024."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/anssi_panorama2025.txt", "ligne": 616, "citation": "since 2024. Several hospitals have experienced", "ce_que_cela_etablit": "Plusieurs hôpitaux ont connu des perturbations de l'accueil et de la prise en charge en 2025."}
+      ],
+      "limites": "Un seul cas détaillé ; les coûts viennent d'évaluations d'hôpitaux victimes ; les rançongiciels connus de l'agence ne couvrent pas les attaques non signalées ; aucune donnée sur la durée habituelle du mode dégradé en France.",
+      "inconnu": "Nombre d'établissements ayant fonctionné en mode dégradé plus de deux semaines par an ; conséquences sanitaires pour les patients ; rôle éventuel de l'IA dans les attaques.",
+      "texte_pour_le_lecteur": "Après une cyberattaque, un grand hôpital français a mis un an et demi à reconstruire son informatique et a perdu plus d'un cinquième de son activité. Les hôpitaux consacrent peu de moyens à leur informatique, et les conséquences pour les patients ne sont pas mesurées."
+    },
+    {
+      "id": "TH-STABILITE-C2",
+      "evenements": ["EVT-STA-C1"],
+      "chemin": "BR-STA-C",
+      "pourquoi": "Choisie parce qu'elle concerne le plus grand nombre de personnes à la fois, frappe d'abord celles qui n'ont pas de solution de repli, et reste la plus incertaine des conséquences de la thématique.",
+      "consequence": "Une panne ou une cyberattaque prive plus d'un million de personnes en France d'un service essentiel (paiements, télécommunications, soins, prestations, énergie) pendant au moins 24 heures.",
+      "mecanisme": "La défaillance d'un fournisseur commun ou une attaque se propage à tous les services qui en dépendent ; une petite fraction d'équipements touchés peut suffire à produire des effets mondiaux. Le comité européen du risque systémique estime que les modèles d'IA de pointe accroissent la probabilité et la gravité des cyberincidents ayant une incidence systémique pour le système financier.",
+      "touches": "Usagers des services essentiels, d'abord les personnes sans solution de repli non numérique ; services de secours.",
+      "beneficiaires": "Aucun ; organisations disposant de solutions de repli moins touchées.",
+      "penalises": "Personnes sans solution de repli (appel aux secours, démarches dématérialisées) ; personnes ayant besoin de secours pendant la panne.",
+      "ampleur": "non établie",
+      "nature_du_chiffre": "aucune mesure",
+      "comparaison": "Précédents en France n'atteignant pas le seuil : panne des numéros d'urgence du 2 juin 2021, près de 11 800 appels d'urgence non aboutis selon l'opérateur (chiffre non vérifié par la mission) et 6 décès signalés pouvant être liés ; panne électrique ibérique de 2025, 7 MW non fournis en France, rétablis en 15 à 20 minutes. Mise à jour défectueuse de 2024 : moins de 1 % des appareils, effets mondiaux.",
+      "formule_et_hypotheses": "Aucun calcul. Un scénario d'assureur (attaque d'un grand système de paiement) chiffre des pertes économiques mondiales de 2 200 à 16 000 milliards de dollars selon la sévérité : c'est une simulation mondiale, pas une estimation pour la France.",
+      "part_ia": "Inconnue : aucune panne de cette ampleur attribuée à l'IA ; l'alerte européenne de juin 2026 porte sur un accroissement de probabilité et de gravité, non sur un événement observé.",
+      "horizon_evenement": "Avant le 31 décembre 2028.",
+      "debut_des_effets": "Immédiat lors de l'événement.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Service généralement rétabli en heures ou jours dans les précédents ; les dommages humains éventuels (secours non joints) ne sont pas réversibles.",
+      "enonces": [
+        {"texte": "Lors de la panne du 2 juin 2021, tous les numéros d'urgence ont été affectés et près de 11 800 appels d'urgence n'ont pas abouti selon l'opérateur.", "statut": "constat"},
+        {"texte": "Six décès signalés pourraient être liés à cette panne ; le lien n'est pas établi.", "statut": "constat"},
+        {"texte": "Les modèles d'IA de pointe accroissent la probabilité et la gravité des cyberincidents systémiques pour le système financier, selon le comité européen du risque systémique.", "statut": "constat"},
+        {"texte": "Une panne d'au moins 24 heures touchant plus d'un million de personnes frapperait d'abord celles qui n'ont pas de solution de repli non numérique.", "statut": "effet possible"},
+        {"texte": "Une telle panne survenant avec des marges budgétaires réduites limiterait la capacité de réponse publique.", "statut": "hypothèse de Bascule"}
+      ],
+      "acteurs": [
+        {"code": "ACT-PM", "type": "pouvoir formel", "levier": "Conduite de crise interministérielle ; stratégie nationale de résilience.", "contraintes": "Marges budgétaires réduites."},
+        {"code": "ACT-MIN-INTERIEUR", "type": "pouvoir formel", "levier": "Conduite de crise avec les préfets ; continuité des secours.", "contraintes": "Dépend des opérateurs pour rétablir les réseaux."},
+        {"code": "ACT-SGDSN", "type": "pouvoir formel", "levier": "Planification, exercices nationaux.", "contraintes": "Résultats des exercices non publiés."},
+        {"code": "ACT-STA-OPERATEURS-TELECOM", "type": "responsabilité juridique", "levier": "Obligation d'acheminer les appels d'urgence ; supervision et cellule de crise.", "contraintes": "Lenteur de réaction constatée en 2021."},
+        {"code": "ACT-ENT-AWS", "type": "décision observée", "levier": "Architecture et automatismes de ses services.", "contraintes": "Prestataire critique désigné dans la finance."},
+        {"code": "ACT-STA-CERS", "type": "influence", "levier": "Alertes et recommandations sur les risques systémiques.", "contraintes": "Pas de pouvoir contraignant direct sur les fournisseurs."},
+        {"code": "ACT-STA-SANS-REPLI", "type": "personnes concernées sans représentation", "levier": "Recours, associations d'usagers.", "contraintes": "Pas de représentation dans les cellules de crise ni dans les choix de fournisseurs."}
+      ],
+      "signaux_observables": [
+        "Retours d'expérience publics d'autorités sur les pannes de services essentiels.",
+        "Rapports d'incident des grands fournisseurs (durée, régions, services touchés).",
+        "Publication des résultats des exercices nationaux de crise.",
+        "Maintien de solutions de repli non numériques pour les secours et les prestations."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/vp_280855_urgences2021.txt", "ligne": 1085, "citation": "D’après Orange, près de 11 800 appels d’urgence ont été initiés et n’ont pas pu aboutir.", "ce_que_cela_etablit": "Précédent français : appels d'urgence non aboutis lors de la panne de 2021."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/vp_280855_urgences2021.txt", "ligne": 1087, "citation": "La mission est dans l’incapacité de vérifier ces chiffres.", "ce_que_cela_etablit": "Le chiffre de l'opérateur n'est pas vérifié."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/vp_280855_urgences2021.txt", "ligne": 969, "citation": "6 cas de décès signalés pouvant être", "ce_que_cela_etablit": "Décès signalés pouvant être liés à la panne, lien non établi."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/vp_280855_urgences2021.txt", "ligne": 337, "citation": "connus (15, 17, 18, 112, etc.), tous les numéros d’urgence ont été affectés.", "ce_que_cela_etablit": "Tous les numéros d'urgence ont été touchés en même temps."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/crs_r48135_crowdstrike.txt", "ligne": 29, "citation": "about 8.5 million Windows devices, or less than 1% of all Windows devices, were affected by", "ce_que_cela_etablit": "Une faible fraction d'appareils touchés suffit à des effets mondiaux."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/entsoe_final_report_2026-03-20.txt", "ligne": 10358, "citation": "The total unsupplied power amounted to 7 MW.", "ce_que_cela_etablit": "La panne ibérique de 2025 a eu un effet marginal en France."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/esrb_warning_ia_cyber_2026-06.txt", "ligne": 41, "citation": "probabilité et la gravité des cyberincidents ayant une incidence systémique.", "ce_que_cela_etablit": "Alerte européenne : l'IA de pointe accroît probabilité et gravité des cyberincidents systémiques (analyse, non observation)."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/lloyds_cp_systemic_cyber.txt", "ligne": 166, "citation": "The global economic loss ranges from $2.2trn in the lowest severity scenario up to $16trn in the most extreme scenario", "ce_que_cela_etablit": "Scénario simulé d'un assureur, mondial, sans déclinaison française."}
+      ],
+      "limites": "Aucun précédent français connu n'atteint le seuil de 24 heures et un million de personnes dans les pièces lues ; le scénario d'assureur est mondial et porte sur la finance ; l'alerte européenne concerne le système financier.",
+      "inconnu": "Nombre de personnes sans solution de repli ; résultats des exercices nationaux ; part de l'IA dans une éventuelle panne future.",
+      "texte_pour_le_lecteur": "En 2021, une panne a coupé tous les numéros d'urgence pendant plusieurs heures et des milliers d'appels n'ont pas abouti. Une panne plus longue, touchant plus d'un million de personnes, frapperait d'abord ceux qui n'ont pas d'autre moyen que le numérique."
+    },
+    {
+      "id": "TH-STABILITE-C3",
+      "evenements": ["EVT-STA-B3"],
+      "chemin": "BR-STA-B",
+      "pourquoi": "Choisie parce que les fuites de données touchent déjà des bases nationales entières, que leurs effets (fraudes, usurpations) se prolongent bien après l'incident, et que le rôle de l'IA dans leur exploitation est incertain.",
+      "consequence": "Des fuites de données de plus en plus massives alimentent des fraudes par usurpation et des hameçonnages personnalisés visant assurés, allocataires et clients.",
+      "mecanisme": "Des comptes aux droits trop larges, l'ingénierie sociale et les prestataires ouvrent l'accès à de grandes bases ; les données volées sont revendues et réutilisées pour personnaliser des escroqueries. L'IA peut faciliter cette personnalisation, mais les campagnes de masse entièrement pilotées par IA ne sont pas attestées.",
+      "touches": "Personnes dont les données sont détenues par de grands organismes : demandeurs d'emploi, assurés, allocataires, clients.",
+      "beneficiaires": "Aucun bénéficiaire légitime ; les auteurs de fraude.",
+      "penalises": "Personnes dont les données ont fui, exposées à des fraudes pendant une durée indéterminée ; organismes sanctionnés.",
+      "ampleur": "non établie",
+      "nature_du_chiffre": "aucune mesure",
+      "comparaison": "6 167 violations de données notifiées à l'autorité en 2025, dont une sur deux relève d'un piratage ; 196 incidents d'exfiltration traités par l'agence nationale en 2025 contre 130 en 2024 ; dans le cas d'un grand organisme public, accès aux données de l'ensemble des inscrits des 20 dernières années.",
+      "formule_et_hypotheses": "Hausse des exfiltrations traitées : 196 / 130 − 1 = environ 51 % (calcul). Le seuil de 7 500 notifications supposerait une hausse d'environ 22 % par rapport à 2025 (calcul). Ces nombres comptent des incidents, pas des personnes ni des fraudes.",
+      "part_ia": "Inconnue : la personnalisation accrue des escroqueries est une perspective du dispositif public d'assistance, sans attribution mesurée à l'IA.",
+      "horizon_evenement": "Année 2027.",
+      "debut_des_effets": "Dès la fuite, puis lors de chaque réutilisation des données.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Faible : des données comme le numéro de sécurité sociale ou l'adresse ne peuvent pas être changées facilement une fois diffusées.",
+      "enonces": [
+        {"texte": "6 167 violations de données ont été notifiées à l'autorité de protection des données en 2025 ; une sur deux relève d'un piratage.", "statut": "constat"},
+        {"texte": "Selon l'autorité, les violations sont de plus en plus massives et impliquent souvent des prestataires.", "statut": "constat"},
+        {"texte": "Lors d'une intrusion en 2024, des attaquants ont accédé aux données de l'ensemble des inscrits d'un grand organisme public des 20 dernières années, dont des numéros de sécurité sociale.", "statut": "constat"},
+        {"texte": "Des escroqueries de 2025 utilisaient des informations personnelles et bancaires provenant probablement de violations de données.", "statut": "constat"},
+        {"texte": "L'IA pourrait rendre ces escroqueries mieux personnalisées et plus nombreuses.", "statut": "effet possible"}
+      ],
+      "acteurs": [
+        {"code": "ACT-CNIL", "type": "pouvoir formel", "levier": "Contrôles, sanctions, injonctions sous astreinte.", "contraintes": "Les sanctions interviennent après l'incident."},
+        {"code": "ACT-FT", "type": "responsabilité juridique", "levier": "Sécurité de la base des demandeurs d'emploi (authentification, habilitations).", "contraintes": "Sanctionné en janvier 2026 ; mesures correctives en cours."},
+        {"code": "ACT-ANSSI", "type": "influence", "levier": "Traitement des incidents d'exfiltration.", "contraintes": "Ne voit que les incidents signalés."},
+        {"code": "ACT-STA-CYBERMALV", "type": "influence", "levier": "Assistance aux victimes, prévention.", "contraintes": "Pas de pouvoir contraignant."},
+        {"code": "ACT-STA-USAGERS-DONNEES", "type": "personnes concernées sans représentation", "levier": "Plainte, action en responsabilité.", "contraintes": "Faible ; aucune représentation dans les choix de sécurité des organismes."}
+      ],
+      "signaux_observables": [
+        "Nombre annuel de violations notifiées à l'autorité de protection des données.",
+        "Incidents d'exfiltration traités par l'agence nationale.",
+        "Nombre de personnes touchées par les grandes fuites, s'il est publié.",
+        "Signalements d'usurpation et d'hameçonnage personnalisés au dispositif public d'assistance."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/cnil_rapport_annuel_2025.txt", "ligne": 231, "citation": "Parmi les 6 167 violations de données notifiées à la CNIL, 1 incident sur 2 déclaré en 2025 relève d’un piratage", "ce_que_cela_etablit": "Nombre de notifications en 2025 et part des piratages."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/cnil_rapport_annuel_2025.txt", "ligne": 235, "citation": "les violations sont de plus en plus massives ; elles impliquent souvent des prestataires.", "ce_que_cela_etablit": "Tendance qualitative relevée par l'autorité."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/anssi_panorama2025.txt", "ligne": 733, "citation": "In 2025, 196 incidents involving data exfiltra-", "ce_que_cela_etablit": "196 exfiltrations traitées par l'agence en 2025."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/anssi_panorama2025.txt", "ligne": 735, "citation": "to ANSSI. In comparison, 130 incidents of this type", "ce_que_cela_etablit": "130 en 2024 : hausse d'environ la moitié."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/cnil_sanction_francetravail.txt", "ligne": 95, "citation": "les attaquants ont accédé aux données de l’ensemble des personnes inscrites, ou qui l’ont été au cours des 20 dernières années", "ce_que_cela_etablit": "Une seule intrusion a exposé une base nationale entière."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/cnil_sanction_francetravail.txt", "ligne": 88, "citation": "la CNIL a sanctionné FRANCE TRAVAIL (anciennement Pôle Emploi) d’une amende de 5 millions d’euros", "ce_que_cela_etablit": "Sanction pour insuffisance des mesures de sécurité."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/vp_302708_cybermalveillance_ra2025.txt", "ligne": 1810, "citation": "de piratages de compte, d’usurpations d’identité ou d’autres tentatives d’arnaques, probablement", "ce_que_cela_etablit": "Perspective 2026 du dispositif public : usurpations et arnaques probablement mieux personnalisées."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/vp_302708_cybermalveillance_ra2025.txt", "ligne": 1800, "citation": "pilotées par IA ne sont pas attestées", "ce_que_cela_etablit": "Les campagnes de masse entièrement pilotées par IA ne sont pas attestées."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/vp_302708_cybermalveillance_ra2025.txt", "ligne": 2217, "citation": "et bancaires (IBAN/BIC) des destinataires. Il est probable que ces informations provenaient de", "ce_que_cela_etablit": "Lien probable entre fuites de données et escroqueries personnalisées observées en 2025."}
+      ],
+      "limites": "Les notifications comptent des incidents, pas des personnes ni des préjudices ; les attaques non signalées échappent aux chiffres ; le lien entre fuite et fraude est qualifié de probable par la source.",
+      "inconnu": "Nombre de personnes touchées ; montant des fraudes issues des fuites ; part de l'IA dans la personnalisation des escroqueries.",
+      "texte_pour_le_lecteur": "Plus de six mille fuites de données ont été signalées en 2025 en France, et certaines ont touché des bases nationales entières. Ces données servent ensuite à des arnaques plus ciblées, dont on ne connaît ni le nombre de victimes ni la durée."
+    }
+  ],
+  "lecture_horizontale": {
+    "transformation": "La thématique décrit une société dont l'efficacité repose sur des systèmes numériques concentrés et parfois sous-financés : les chocs observés (attaques d'hôpitaux, fuites massives, pannes d'opérateurs ou de fournisseurs) sont surtout indépendants de l'IA à ce jour, mais les autorités estiment que l'IA peut accroître la fréquence et la gravité des cyberincidents.",
+    "conditions_et_bifurcations": [
+      "La loi sur la résilience est-elle promulguée et ses décrets appliqués, avec des moyens pour les petites structures ?",
+      "Le financement de la sécurité des hôpitaux est-il poursuivi au-delà de 2027 ?",
+      "Les entreprises réinvestissent-elles dans leur sécurité ou l'arbitrage budgétaire continue-t-il de la réduire ?",
+      "L'État et les organisations réduisent-ils leur dépendance à quelques fournisseurs et maintiennent-ils des solutions de repli non numériques ?",
+      "Une panne ou une attaque majeure coïncide-t-elle avec une tension budgétaire ou financière ?"
+    ],
+    "evenements_et_reference": [
+      {"evenement": "EVT-STA-A1", "estimation_de_reference_pct": 75},
+      {"evenement": "EVT-STA-A2", "estimation_de_reference_pct": 35},
+      {"evenement": "EVT-STA-A3", "estimation_de_reference_pct": 40},
+      {"evenement": "EVT-STA-B1", "estimation_de_reference_pct": 85},
+      {"evenement": "EVT-STA-B2", "estimation_de_reference_pct": 30},
+      {"evenement": "EVT-STA-B3", "estimation_de_reference_pct": 45},
+      {"evenement": "EVT-STA-C1", "estimation_de_reference_pct": 15},
+      {"evenement": "EVT-STA-C2", "estimation_de_reference_pct": 35}
+    ],
+    "consequences_et_ampleur": "Seule l'attaque d'hôpital dispose d'un effet observé chiffré en France, sur un cas : 18 mois de reconstruction et plus de 20 % d'activité perdue. Les fuites de données sont comptées en incidents (6 167 notifications en 2025), pas en personnes ni en fraudes. La panne touchant plus d'un million de personnes n'a pas d'ampleur établie ; les chiffres disponibles sont des précédents sous le seuil et un scénario mondial d'assureur.",
+    "acteurs_et_leviers": "Le Parlement et le Premier ministre pour le cadre légal et la conduite de crise ; l'agence nationale de sécurité et l'autorité de protection des données pour l'accompagnement et les sanctions ; les directions d'établissements et d'entreprises pour les arbitrages budgétaires et les solutions de repli ; les grands fournisseurs et opérateurs, seuls à pouvoir prévenir leurs propres pannes. Patients, usagers et personnes sans repli ne sont pas représentés dans ces choix.",
+    "signaux_et_sources": "Panorama annuel de la cybermenace ; rapport annuel de l'autorité de protection des données ; rapports de la Cour des comptes ; baromètres professionnels de sécurité et observatoire assurantiel ; retours d'expérience publics des pannes ; notifications de déficit public.",
+    "pour_qui_favorable_ou_defavorable": "Une adaptation résiliente serait favorable aux patients, usagers et petites structures protégées, mais coûteuse pour les budgets publics et les entités régulées. Une fragilité masquée profite à court terme aux organisations qui réduisent leurs coûts, au détriment des patients, des usagers dont les données fuient et des personnes sans solution de repli. Une crise composée serait défavorable à tous, d'abord aux plus dépendants des services publics.",
+    "liens_avec_d_autres_thematiques": [
+      {"vers": "TH-ORGANISATIONS", "type": "mécanisme plausible", "appui": "Dépendance de nombreuses organisations aux mêmes fournisseurs ; agents partageant modèle ou fournisseur pouvant produire des comportements corrélés.", "incertitude": "Aucun cas observé de comportement corrélé d'agents trouvé.", "risque_de_double_compte": "Élevé : pannes de fournisseurs partagés et loi sur la résilience décrites dans les deux thématiques avec des seuils différents."},
+      {"vers": "TH-FINANCE", "type": "mécanisme plausible", "appui": "Investissement par dette, correction, crédit et emploi ; alertes européennes sur les cyberincidents systémiques liés à l'IA de pointe ; lien entre dette publique élevée et transmission des tensions.", "incertitude": "Risque décrit par les banques centrales, non constaté.", "risque_de_double_compte": "Moyen : l'alerte européenne et les rapports de stabilité financière peuvent être comptés dans les deux thématiques."},
+      {"vers": "TH-SANTE", "type": "causal documenté", "appui": "Les cyberattaques d'hôpitaux entraînent déprogrammations et transferts de patients, selon la Cour des comptes.", "incertitude": "Conséquences sanitaires non mesurées.", "risque_de_double_compte": "Moyen si la thématique santé reprend les mêmes attaques."},
+      {"vers": "TH-POUVOIR", "type": "rapprochement thématique", "appui": "Faible confiance dans le gouvernement et conduite de crise.", "incertitude": "Aucun lien chiffré entre confiance et gestion d'une panne.", "risque_de_double_compte": "Faible."}
+    ]
+  },
+  "remarques_d_audit": [
+    {"evenement": "EVT-STA-A1", "type": "autre", "constat": "Même loi que l'événement de promulgation de la thématique organisations, avec une échéance (31 mars 2027 contre 30 juin 2027) et une population (15 000 contre 20 000 entités) différentes : risque de double compte et d'incohérence."},
+    {"evenement": "EVT-STA-A2", "type": "grandeur fragile", "constat": "Les 10,24 « établissements » de santé résultent de l'application d'une part (8 %) à un nombre de compromissions : c'est un nombre de cas, pas nécessairement d'établissements distincts."},
+    {"evenement": "EVT-STA-B1", "type": "titre qui surinterprète", "constat": "La conséquence décrite (18 mois de reconstruction, plus de 20 % d'activité en moins) est une illustration unique de la Cour des comptes, pas un effet type ; le seuil de l'événement est de deux semaines."},
+    {"evenement": "EVT-STA-B2", "type": "source qui ne mesure pas l'objet", "constat": "La part de 42 % (contre 48 %) est citée depuis l'observatoire assurantiel qui reprend le baromètre du club de sécurité ; la source primaire n'est pas dans les pièces."},
+    {"evenement": "EVT-STA-C1", "type": "source qui ne mesure pas l'objet", "constat": "Les précédents cités n'atteignent pas le seuil en France (panne des urgences de quelques heures, 7 MW non fournis lors de la panne ibérique) ; le scénario d'assureur est mondial et financier."},
+    {"evenement": "EVT-STA-C1", "type": "grandeur fragile", "constat": "Le chiffre de 2 200 milliards de dollars retenu par le dossier correspond au niveau de sévérité le plus bas du scénario d'assureur, alors que le communiqué titre sur 3 500 milliards sans que la pièce lue précise à quel niveau ce titre renvoie ; le communiqué fournit aussi ses propres probabilités, à ne pas confondre avec l'estimation de référence."}
+  ],
+  "quebec_canada": "sans objet",
+  "pieces_manquantes": [
+    "Baromètre du club des responsables de la sécurité (source primaire de la part de 42 %).",
+    "Bilan 2025 de l'observatoire des incidents de sécurité en santé.",
+    "Source primaire de la panne de juillet 2024 dans les hôpitaux américains citée par le socle (non localisée)."
+  ],
+  "recherches_infructueuses": [
+    "Recherche dans les pièces d'un précédent français de panne de service essentiel d'au moins 24 heures touchant plus d'un million de personnes : aucun trouvé.",
+    "Recherche du nombre de personnes touchées par la fuite d'un grand organisme public dans les pièces lues : non retrouvé."
+  ],
+  "ce_qui_n_a_pas_ete_fait": "Aucune recherche en ligne. Les événements A1, A2, A3, B2 et C2 n'ont pas fait l'objet d'une fiche ; leurs sources n'ont été vérifiées que ponctuellement. Les rapports de stabilité financière et l'enquête de confiance n'ont pas été relus en détail."
+}

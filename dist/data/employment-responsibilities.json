@@ -1,0 +1,663 @@
+{
+  "as_of": "2026-11-26",
+  "nature": "illustrative_conditional_employment_pilot",
+  "probability": null,
+  "paths": [
+    {
+      "id": "cut",
+      "title": {
+        "fr": "Réduire les effectifs",
+        "en": "Reduce headcount"
+      },
+      "condition": {
+        "fr": "Les économies sont principalement conservées par les propriétaires. Les protections et les débouchés déterminent le sort des personnes évincées.",
+        "en": "Savings mainly accrue to owners. Protection and available jobs determine outcomes for displaced workers."
+      },
+      "ratings": [
+        "red",
+        "red",
+        "red",
+        "amber"
+      ],
+      "action": {
+        "fr": "Rendre visibles les postes touchés, négocier les alternatives et financer les transitions avant les départs.",
+        "en": "Identify affected jobs, negotiate alternatives and fund transitions before departures."
+      },
+      "actors": [
+        "self",
+        "employer",
+        "reps",
+        "local",
+        "region",
+        "city",
+        "fr-min",
+        "fr-parl",
+        "uk-min",
+        "uk-parl",
+        "eu-commission",
+        "eu-parl",
+        "eu-council",
+        "ilo",
+        "oecd"
+      ]
+    },
+    {
+      "id": "share",
+      "title": {
+        "fr": "Partager le temps et les gains",
+        "en": "Share working time and gains"
+      },
+      "condition": {
+        "fr": "Des gains suffisants financent des horaires réduits et des revenus préservés ; les objectifs de production sont adaptés.",
+        "en": "Sufficient gains fund shorter hours and maintained income; production targets are adjusted."
+      },
+      "ratings": [
+        "green",
+        "green",
+        "green",
+        "amber"
+      ],
+      "action": {
+        "fr": "Chiffrer un accord sur les horaires, les revenus, la charge et la répartition des gains ; suivre son application.",
+        "en": "Cost an agreement on hours, income, workload and sharing gains; monitor delivery."
+      },
+      "actors": [
+        "self",
+        "employer",
+        "reps",
+        "fr-min",
+        "fr-parl",
+        "uk-min",
+        "uk-parl",
+        "eu-commission",
+        "eu-parl",
+        "eu-council",
+        "ilo",
+        "oecd"
+      ]
+    },
+    {
+      "id": "grow",
+      "title": {
+        "fr": "Développer de nouvelles activités",
+        "en": "Develop new activities"
+      },
+      "condition": {
+        "fr": "Des besoins, une demande solvable et des postes accessibles existent. Une formation ne garantit pas à elle seule un emploi.",
+        "en": "Needs, paying demand and accessible jobs exist. Training alone does not guarantee employment."
+      },
+      "ratings": [
+        "amber",
+        "amber",
+        "amber",
+        "amber"
+      ],
+      "action": {
+        "fr": "Vérifier les débouchés, financer le temps de transition et mesurer les emplois durables réellement accessibles.",
+        "en": "Verify demand, fund transition time and track sustainable jobs people can actually access."
+      },
+      "actors": [
+        "self",
+        "employer",
+        "reps",
+        "local",
+        "region",
+        "city",
+        "fr-min",
+        "fr-parl",
+        "uk-min",
+        "uk-parl",
+        "eu-commission",
+        "eu-parl",
+        "eu-council",
+        "ilo",
+        "oecd"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "fr": "Accès à un emploi",
+      "en": "Access to employment"
+    },
+    {
+      "fr": "Revenus des personnes",
+      "en": "Personal income"
+    },
+    {
+      "fr": "Temps libre choisi",
+      "en": "Chosen free time"
+    },
+    {
+      "fr": "Qualité du travail",
+      "en": "Quality of work"
+    }
+  ],
+  "reasons": [
+    [
+      {
+        "fr": "Postes supprimés ; retour à l’emploi non garanti.",
+        "en": "Jobs removed; re-employment is not guaranteed."
+      },
+      {
+        "fr": "Perte de revenu possible pour les personnes évincées.",
+        "en": "Displaced people may lose income."
+      },
+      {
+        "fr": "Inactivité subie plutôt que temps choisi.",
+        "en": "Involuntary inactivity rather than chosen time."
+      },
+      {
+        "fr": "Moins de tâches pénibles, mais intensification possible.",
+        "en": "Fewer burdensome tasks, but possible intensification."
+      }
+    ],
+    [
+      {
+        "fr": "Travail disponible mieux réparti, sous réserve de l’accord.",
+        "en": "Available work is shared, conditional on the agreement."
+      },
+      {
+        "fr": "Revenus préservés dans cette hypothèse financée.",
+        "en": "Income is maintained under this funded assumption."
+      },
+      {
+        "fr": "Horaires réduits et charge adaptée.",
+        "en": "Shorter hours and adjusted workload."
+      },
+      {
+        "fr": "Dépend de la charge, des objectifs et du contrôle.",
+        "en": "Depends on workload, targets and monitoring."
+      }
+    ],
+    [
+      {
+        "fr": "Dépend des postes réellement créés et accessibles.",
+        "en": "Depends on jobs actually created and accessible."
+      },
+      {
+        "fr": "Risques de baisse pendant la transition.",
+        "en": "Risk of income loss during transition."
+      },
+      {
+        "fr": "Aucune baisse des horaires supposée.",
+        "en": "No reduction in working hours is assumed."
+      },
+      {
+        "fr": "Enrichissement des métiers ou contrôle accru.",
+        "en": "Enriched roles or increased control."
+      }
+    ]
+  ],
+  "actors": [
+    {
+      "id": "self",
+      "scope": "all",
+      "level": "individual",
+      "name": {
+        "fr": "Moi, dans ma situation",
+        "en": "Me, in my situation"
+      },
+      "role": {
+        "fr": "Personne concernée",
+        "en": "Affected person"
+      },
+      "lever": {
+        "fr": "Décrire les tâches et contraintes ; proposer un essai ; demander du temps et des moyens ; agir avec des représentants.",
+        "en": "Describe tasks and constraints; propose a trial; request time and resources; work with representatives."
+      },
+      "limit": {
+        "fr": "Je ne décide ni des effectifs, ni des débouchés du territoire. Ma marge d’action ne me rend pas responsable du problème.",
+        "en": "I do not control headcount or local job opportunities. Having agency does not make me responsible for the problem."
+      },
+      "source": null,
+      "source_label": null,
+      "checked_on": null,
+      "evidence": "role_to_identify",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "employer",
+      "scope": "all",
+      "level": "work",
+      "name": {
+        "fr": "Direction et propriétaires à identifier",
+        "en": "Management and owners to identify"
+      },
+      "role": {
+        "fr": "Décider et financer dans l’organisation",
+        "en": "Decide and fund within the organisation"
+      },
+      "lever": {
+        "fr": "Arbitrer automatisation, effectifs, horaires et répartition des gains ; financer la transition.",
+        "en": "Choose automation, staffing, hours and allocation of gains; fund transition."
+      },
+      "limit": {
+        "fr": "Dépend du droit applicable, des accords, des moyens et de la gouvernance. Aucun employeur particulier évalué.",
+        "en": "Subject to applicable law, agreements, resources and governance. No specific employer is assessed."
+      },
+      "source": null,
+      "source_label": null,
+      "checked_on": null,
+      "evidence": "role_to_identify",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "reps",
+      "scope": "all",
+      "level": "work",
+      "name": {
+        "fr": "Représentants des travailleurs à identifier",
+        "en": "Worker representatives to identify"
+      },
+      "role": {
+        "fr": "Représenter, négocier et contrôler selon le mandat",
+        "en": "Represent, negotiate and scrutinise within their mandate"
+      },
+      "lever": {
+        "fr": "Demander les effets attendus, porter des alternatives et suivre les engagements négociés.",
+        "en": "Request expected impacts, raise alternatives and monitor negotiated commitments."
+      },
+      "limit": {
+        "fr": "Leurs droits et moyens varient selon le pays et la situation.",
+        "en": "Their rights and resources vary by country and situation."
+      },
+      "source": null,
+      "source_label": null,
+      "checked_on": null,
+      "evidence": "role_to_identify",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "local",
+      "scope": "all",
+      "level": "local",
+      "name": {
+        "fr": "Acteurs de mon bassin de vie à identifier",
+        "en": "Actors in my local area to identify"
+      },
+      "role": {
+        "fr": "Employeurs, services de l’emploi, formation et associations",
+        "en": "Employers, employment services, training providers and associations"
+      },
+      "lever": {
+        "fr": "Relier besoins locaux, postes accessibles, formation, mobilité et accompagnement.",
+        "en": "Connect local needs, accessible jobs, training, mobility and support."
+      },
+      "limit": {
+        "fr": "Choisir sa commune et son organisation avant de nommer les personnes. Aucun annuaire local complet ni géolocalisation.",
+        "en": "Choose a municipality and organisation before naming people. No complete local directory or geolocation."
+      },
+      "source": null,
+      "source_label": null,
+      "checked_on": null,
+      "evidence": "role_to_identify",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "region",
+      "scope": "bordeaux",
+      "level": "local",
+      "name": {
+        "fr": "Alain Rousset",
+        "en": "Alain Rousset"
+      },
+      "role": {
+        "fr": "Président de la Région Nouvelle-Aquitaine",
+        "en": "President of the Nouvelle-Aquitaine Region"
+      },
+      "lever": {
+        "fr": "Interlocuteur politique régional à examiner pour les choix de formation et de développement territorial.",
+        "en": "Regional political actor to examine for training and territorial development choices."
+      },
+      "limit": {
+        "fr": "Les décisions et financements dépendent des compétences, de l’assemblée et des dispositifs ; aucun engagement IA établi ici.",
+        "en": "Decisions and funding depend on competences, the assembly and programmes; no AI commitment established here."
+      },
+      "source": "https://www.nouvelle-aquitaine.fr/linstitution/le-president",
+      "source_label": "Région Nouvelle-Aquitaine",
+      "checked_on": "2026-11-26",
+      "evidence": "official_role_only",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "city",
+      "scope": "bordeaux",
+      "level": "local",
+      "name": {
+        "fr": "Thomas Cazenave",
+        "en": "Thomas Cazenave"
+      },
+      "role": {
+        "fr": "Maire de Bordeaux et président de Bordeaux Métropole",
+        "en": "Mayor of Bordeaux and President of Bordeaux Métropole"
+      },
+      "lever": {
+        "fr": "Interlocuteur politique pour examiner les réponses territoriales et la coordination locale dans les compétences de ces collectivités.",
+        "en": "Political actor for examining territorial responses and local coordination within these authorities’ competences."
+      },
+      "limit": {
+        "fr": "Les décisions sont partagées avec les assemblées et partenaires. Ne fixe pas seul les droits sociaux nationaux ni les effectifs privés ; aucun programme spécifique évalué.",
+        "en": "Decisions are shared with assemblies and partners. Does not alone set national social rights or private staffing; no specific programme assessed."
+      },
+      "source": "https://www.bordeaux-metropole.fr/actualites/elections-municipales-communautaires-2026-resultats",
+      "source_label": "Bordeaux Métropole",
+      "checked_on": "2026-11-26",
+      "evidence": "official_role_only",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "fr-min",
+      "scope": "fr",
+      "level": "national",
+      "name": {
+        "fr": "Jean-Pierre Farandou",
+        "en": "Jean-Pierre Farandou"
+      },
+      "role": {
+        "fr": "Ministre du Travail et des Solidarités",
+        "en": "Minister for Labour and Solidarity"
+      },
+      "lever": {
+        "fr": "Porter des propositions et mobiliser l’action de son ministère dans son périmètre.",
+        "en": "Put forward proposals and mobilise his ministry within its remit."
+      },
+      "limit": {
+        "fr": "Ne décide pas seul des lois, du budget ni des effectifs privés ; aucun engagement spécifique attribué.",
+        "en": "Does not alone decide legislation, the budget or private staffing; no specific commitment attributed."
+      },
+      "source": "https://www.info.gouv.fr/personnalite/jean-pierre-farandou",
+      "source_label": "Gouvernement français",
+      "checked_on": "2026-11-26",
+      "evidence": "official_role_only",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "fr-parl",
+      "scope": "fr",
+      "level": "national",
+      "name": {
+        "fr": "Frédéric Valletoux et les députés concernés",
+        "en": "Frédéric Valletoux and relevant MPs"
+      },
+      "role": {
+        "fr": "Président de la commission des affaires sociales ; députés à identifier par texte et circonscription",
+        "en": "Chair of the Social Affairs Committee; MPs to identify by bill and constituency"
+      },
+      "lever": {
+        "fr": "Présider les travaux de commission ; pour chaque député, examiner propositions, amendements, votes et contrôle.",
+        "en": "Chair committee work; for each MP, examine proposals, amendments, votes and scrutiny."
+      },
+      "limit": {
+        "fr": "Le président ne commande pas les votes. Aucun vote, soutien ou opposition n’est présumé ; le Sénat intervient aussi.",
+        "en": "The chair does not direct votes. No vote, support or opposition is assumed; the Senate also participates."
+      },
+      "source": "https://www.assemblee-nationale.fr/dyn/17/organes/commissions-permanentes/affaires-sociales/composition",
+      "source_label": "Assemblée nationale",
+      "checked_on": "2026-11-26",
+      "evidence": "official_role_only",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "uk-min",
+      "scope": "uk",
+      "level": "national",
+      "name": {
+        "fr": "Pat McFadden",
+        "en": "Pat McFadden"
+      },
+      "role": {
+        "fr": "Secretary of State for Work and Pensions",
+        "en": "Secretary of State for Work and Pensions"
+      },
+      "lever": {
+        "fr": "Piloter les activités, dépenses et résultats du Department for Work and Pensions.",
+        "en": "Lead Department for Work and Pensions business, expenditure and performance."
+      },
+      "limit": {
+        "fr": "Ne couvre pas seul tous les droits du travail, compétences ou responsabilités dévolues ; aucun engagement IA attribué.",
+        "en": "Does not alone cover all labour rights, skills or devolved responsibilities; no AI commitment attributed."
+      },
+      "source": "https://www.gov.uk/government/ministers/secretary-of-state-for-work-and-pensions",
+      "source_label": "GOV.UK",
+      "checked_on": "2026-11-26",
+      "evidence": "official_role_only",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "uk-parl",
+      "scope": "uk",
+      "level": "national",
+      "name": {
+        "fr": "Mon MP, à identifier par localité",
+        "en": "My MP, to identify by locality"
+      },
+      "role": {
+        "fr": "Représentant à retrouver dans l’annuaire officiel",
+        "en": "Representative to find in the official directory"
+      },
+      "lever": {
+        "fr": "Identifier son représentant puis examiner ses interventions et votes pertinents.",
+        "en": "Find the representative, then examine relevant interventions and votes."
+      },
+      "limit": {
+        "fr": "La circonscription n’est pas déduite de la langue. Les institutions dévolues doivent aussi être identifiées selon le sujet.",
+        "en": "Constituency is not inferred from language. Relevant devolved institutions must also be identified."
+      },
+      "source": "https://members.parliament.uk/FindYourMP",
+      "source_label": "UK Parliament",
+      "checked_on": "2026-11-26",
+      "evidence": "official_role_only",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "eu-commission",
+      "scope": "eu",
+      "level": "europe",
+      "name": {
+        "fr": "Roxana Mînzatu",
+        "en": "Roxana Mînzatu"
+      },
+      "role": {
+        "fr": "Vice-présidente exécutive : droits sociaux, compétences, emplois de qualité et préparation",
+        "en": "Executive Vice-President: Social Rights and Skills, Quality Jobs and Preparedness"
+      },
+      "lever": {
+        "fr": "Porter les travaux de la Commission dans son portefeuille ; examiner propositions et coordination.",
+        "en": "Lead Commission work in her portfolio; examine proposals and coordination."
+      },
+      "limit": {
+        "fr": "La Commission agit collégialement ; ne fixe pas seule la loi européenne ni les politiques nationales.",
+        "en": "The Commission acts collectively; she does not alone set EU law or national policy."
+      },
+      "source": "https://commission.europa.eu/about/organisation/college-commissioners/roxana-minzatu_en",
+      "source_label": "European Commission",
+      "checked_on": "2026-11-26",
+      "evidence": "official_role_only",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "eu-parl",
+      "scope": "eu",
+      "level": "europe",
+      "name": {
+        "fr": "Li Andersson et les eurodéputés concernés",
+        "en": "Li Andersson and relevant MEPs"
+      },
+      "role": {
+        "fr": "Présidente de la commission Emploi et affaires sociales (EMPL)",
+        "en": "Chair of the Employment and Social Affairs Committee (EMPL)"
+      },
+      "lever": {
+        "fr": "Examiner les travaux EMPL puis identifier le rapporteur, les amendements et les votes du texte concerné.",
+        "en": "Examine EMPL work, then identify the rapporteur, amendments and votes for the relevant file."
+      },
+      "limit": {
+        "fr": "Présider une commission ne permet pas de décider seul. Fonction repérée dans l’annuaire officiel indexé ; page directe protégée contre les robots.",
+        "en": "A committee chair cannot decide alone. Role found in the indexed official directory; direct page blocks automated access."
+      },
+      "source": "https://www.europarl.europa.eu/committees/en/empl/home/members",
+      "source_label": "European Parliament — indexed directory",
+      "checked_on": "2026-11-26",
+      "evidence": "official_role_only",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "eu-council",
+      "scope": "eu",
+      "level": "europe",
+      "name": {
+        "fr": "Ministres des États membres au Conseil EPSCO",
+        "en": "Member State ministers in the EPSCO Council"
+      },
+      "role": {
+        "fr": "Conseil de l’Union européenne, formation compétente",
+        "en": "Council of the European Union, relevant configuration"
+      },
+      "lever": {
+        "fr": "Examiner les positions gouvernementales et les décisions du Conseil sur le dossier.",
+        "en": "Examine government positions and Council decisions on the file."
+      },
+      "limit": {
+        "fr": "Les personnes et votes dépendent de la réunion et du texte ; aucune position attribuée par défaut.",
+        "en": "People and votes depend on the meeting and file; no position attributed by default."
+      },
+      "source": "https://www.consilium.europa.eu/en/council-eu/council-meetings-explained/epsco/",
+      "source_label": "Council of the European Union",
+      "checked_on": "2026-11-26",
+      "evidence": "official_role_only",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "ilo",
+      "scope": "all",
+      "level": "international",
+      "name": {
+        "fr": "Gilbert F. Houngbo — OIT",
+        "en": "Gilbert F. Houngbo — ILO"
+      },
+      "role": {
+        "fr": "Directeur général",
+        "en": "Director-General"
+      },
+      "lever": {
+        "fr": "Coordination internationale, connaissances et dialogue entre gouvernements, employeurs et travailleurs.",
+        "en": "International coordination, knowledge and dialogue among governments, employers and workers."
+      },
+      "limit": {
+        "fr": "Ne légifère pas seul et ne décide pas des effectifs d’une entreprise ; les normes relèvent des instances et procédures de l’OIT.",
+        "en": "Does not alone legislate or decide company staffing; standards follow ILO bodies and procedures."
+      },
+      "source": "https://www.ilo.org/about-ilo/ilo-director-general/biography-gilbert-f-houngbo-11th-ilo-director-general",
+      "source_label": "International Labour Organization",
+      "checked_on": "2026-11-26",
+      "evidence": "official_role_only",
+      "commitments": null,
+      "observed_actions": null
+    },
+    {
+      "id": "oecd",
+      "scope": "all",
+      "level": "international",
+      "name": {
+        "fr": "Mathias Cormann — OCDE",
+        "en": "Mathias Cormann — OECD"
+      },
+      "role": {
+        "fr": "Secrétaire général",
+        "en": "Secretary-General"
+      },
+      "lever": {
+        "fr": "Éclairer les choix par les données, les comparaisons et les recommandations.",
+        "en": "Inform choices through data, comparisons and recommendations."
+      },
+      "limit": {
+        "fr": "Une recommandation ne constitue pas une loi nationale ; aucun pouvoir direct sur les contrats de travail.",
+        "en": "A recommendation is not national legislation; no direct authority over employment contracts."
+      },
+      "source": "https://www.oecd.org/en/about/organisational-structure/list-of-oecd-secretaries-general-and-deputies-since-1961.html",
+      "source_label": "OECD",
+      "checked_on": "2026-11-26",
+      "evidence": "official_role_only",
+      "commitments": null,
+      "observed_actions": null
+    }
+  ],
+  "coverage": {
+    "fr": "national_partial",
+    "bordeaux": "regional_example_partial",
+    "eu": "partial",
+    "uk": "national_partial",
+    "other": "not_documented"
+  },
+  "boundaries": "No personal geolocation, no inferred constituency, no conduct score, no attributed commitments; illustrative impacts are separate from canonical scenario assessments.",
+  "responsibility_chains": {
+    "cut": [
+      {
+        "fr": "Décider : direction et propriétaires pour les effectifs ; autorités et législateurs pour les règles de protection.",
+        "en": "Decide: management and owners for staffing; authorities and legislators for protection rules."
+      },
+      {
+        "fr": "Financer : employeur pour les engagements qu’il prend ; financeurs publics et sociaux selon les dispositifs applicables. Répartition à documenter.",
+        "en": "Fund: employer for its commitments; public and social funders under applicable programmes. Allocation to document."
+      },
+      {
+        "fr": "Réaliser : équipes RH, managers, services de l’emploi et organismes d’accompagnement, avec les personnes concernées.",
+        "en": "Deliver: HR teams, managers, employment and support services, with affected people."
+      },
+      {
+        "fr": "Contrôler : représentants, instances et autorités compétentes selon le pays ; suivre revenus et parcours, pas seulement les départs.",
+        "en": "Scrutinise: representatives, bodies and competent authorities by country; track income and subsequent paths, not only exits."
+      }
+    ],
+    "share": [
+      {
+        "fr": "Décider : direction et parties habilitées à négocier l’accord ; législateurs si une règle générale doit évoluer.",
+        "en": "Decide: management and parties authorised to negotiate the agreement; legislators if general rules must change."
+      },
+      {
+        "fr": "Financer : gains de productivité affectés à la baisse des horaires et au maintien des revenus ; vérifier qu’ils suffisent.",
+        "en": "Fund: productivity gains allocated to shorter hours and maintained income; verify sufficiency."
+      },
+      {
+        "fr": "Réaliser : managers et équipes réorganisent charge, horaires et service rendu.",
+        "en": "Deliver: managers and teams redesign workload, hours and service delivery."
+      },
+      {
+        "fr": "Contrôler : parties à l’accord et instances compétentes ; suivre horaires réels, charge, revenus et exclusion éventuelle.",
+        "en": "Scrutinise: agreement parties and competent bodies; track actual hours, workload, income and possible exclusion."
+      }
+    ],
+    "grow": [
+      {
+        "fr": "Décider : employeurs pour l’activité et les recrutements ; collectivités et financeurs dans leur périmètre pour les soutiens.",
+        "en": "Decide: employers for activity and hiring; authorities and funders within their remit for support."
+      },
+      {
+        "fr": "Financer : investisseurs, employeurs et dispositifs de formation ou de transition identifiés ; préciser qui porte le risque.",
+        "en": "Fund: identified investors, employers, training or transition programmes; specify who bears the risk."
+      },
+      {
+        "fr": "Réaliser : entreprises, formation et acteurs locaux organisent des parcours reliés à de vrais débouchés.",
+        "en": "Deliver: businesses, training providers and local actors organise paths tied to real opportunities."
+      },
+      {
+        "fr": "Contrôler : financeurs, représentants et instances compétentes ; vérifier accès, durée des emplois et revenus après transition.",
+        "en": "Scrutinise: funders, representatives and competent bodies; verify access, job duration and income after transition."
+      }
+    ]
+  }
+}

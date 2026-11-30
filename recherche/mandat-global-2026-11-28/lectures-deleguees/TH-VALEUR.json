@@ -1,0 +1,208 @@
+{
+ "thematique": "TH-VALEUR",
+ "fiches": [
+  {
+   "id": "TH-VALEUR-C1",
+   "evenements": ["EVT-VAL-T1"],
+   "chemin": "BR-VAL-TRONC",
+   "pourquoi": "C’est le seul point du tronc commun où l’on observe déjà une grandeur française sur le partage des gains par les prix, et son interprétation conditionne la lecture de tous les autres chemins (gains aux clients ou aux marges, pression sur les salariés des prestataires).",
+   "consequence": "Logiciels et services informatiques moins chers en termes réels pour les clients, avec en regard une pression possible sur les salaires et l’emploi des prestataires et de leurs sous-traitants.",
+   "mecanisme": "Si les clients savent qu’un outil fait une partie du travail, ils renégocient les tarifs, mettent les prestataires en concurrence ou internalisent ; le prestataire répercute alors une partie du gain dans le prix au lieu de le garder en marge. La pièce de prix ne dit rien du canal : elle constate seulement une progression des prix de production inférieure à celle des prix à la consommation.",
+   "touches": "Clients des services de programmation et de conseil informatique (entreprises, dont les petites, et administrations) ; salariés, indépendants et sous-traitants de ces services.",
+   "beneficiaires": "Les clients, dont l’État et les petites entreprises, si la baisse réelle des prix se prolonge et leur est effectivement répercutée.",
+   "penalises": "Les salariés et sous-traitants des prestataires si la baisse des prix passe par une compression des tarifs journaliers, des effectifs ou des recrutements de débutants ; les prestataires dont la marge se réduit.",
+   "ampleur": "+7,9 % de hausse des prix de production des services informatiques entre 2021 et 2025, contre +15,56 % pour les prix à la consommation, soit une baisse de 6,62 % en termes réels",
+   "nature_du_chiffre": "effet observé toutes causes",
+   "comparaison": "L’écart n’est pas propre à l’informatique : sur 2021-2025, l’indice des activités spécialisées, scientifiques et techniques progresse de 8,9 %, celui des activités juridiques et comptables de 8,2 %, celui des services d’information de 6,9 %, tous en dessous des prix à la consommation. Le rythme annuel des services informatiques a ralenti de +3,0 % en 2022 à +0,7 % en 2025 ; au deuxième trimestre 2026 l’indice est à 108,4 contre 108,0 un an plus tôt (+0,37 %, calcul).",
+   "formule_et_hypotheses": "Hausse nominale = 107,9/100 − 1 = 7,9 % ; hausse des prix à la consommation = 124,43/107,68 − 1 = 15,56 % ; baisse réelle = 1 − (1,079/1,1556) = 6,62 %. Indices de prix de production (prix entre entreprises, hors taxes), base 100 en 2021, non corrigés des variations saisonnières ; l’indice des prix à la consommation harmonisé est en base 2015 d’où le rapport de deux indices.",
+   "part_ia": "Non établie. Les pièces ne permettent pas de séparer l’IA d’autres causes ; le fait que tous les services spécialisés suivent le même profil plaide contre une attribution spécifique à l’IA à ce stade. Jugement de Bascule recopié du dossier : part faible à ce jour, croissante si la baisse devient nominale, confiance faible.",
+   "horizon_evenement": "Année 2030, publiée en 2031 (deux seuils : hausse 2025-2030 inférieure à l’inflation ; baisse nominale).",
+   "debut_des_effets": "Écart observé depuis 2021 ; aucune date de début d’un effet attribuable à l’IA n’est établie.",
+   "duree_des_effets": "inconnue",
+   "reversibilite": "Un niveau de prix peut se redresser ; en revanche des pertes d’emploi ou de recrutement chez les prestataires seraient plus lentes à résorber. Non documenté par les pièces.",
+   "enonces": [
+    {"texte": "Les prix de production des services informatiques ont progressé de 7,9 % entre 2021 et 2025 en France.", "statut": "constat"},
+    {"texte": "Rapportés aux prix à la consommation, ils ont baissé de 6,62 % sur la période.", "statut": "calcul"},
+    {"texte": "Les autres services aux entreprises suivis connaissent une évolution proche, ce qui ne permet pas d’attribuer l’écart à l’IA.", "statut": "constat"},
+    {"texte": "Une partie croissante d’une éventuelle baisse future pourrait venir de la renégociation des contrats par des clients qui utilisent eux-mêmes l’IA.", "statut": "hypothèse de Bascule"},
+    {"texte": "Une baisse réelle durable des prix peut s’accompagner d’une pression sur les salaires et les effectifs des prestataires.", "statut": "effet possible"}
+   ],
+   "acteurs": [
+    {"code": "ACT-FOURNISSEURS", "type": "décision observée", "levier": "Fixer les tarifs, répercuter ou non les gains dans les prix, choisir leurs effectifs et sous-traitants.", "contraintes": "Concurrence ; coût des outils fixé par quelques fournisseurs de modèles."},
+    {"code": "ACT-MIN-FP", "type": "pouvoir formel", "levier": "Achats publics de prestations numériques : renégocier, internaliser, réduire le volume.", "contraintes": "Compétences internes limitées ; règles de la commande publique."},
+    {"code": "ACT-NUMEUM", "type": "influence", "levier": "Négociation de branche (emploi, formation) dans les services numériques.", "contraintes": "Accord de branche sur l’IA non retrouvé ; le président dirige aussi une entreprise du secteur."},
+    {"code": "ACT-PI-AFFECTES", "type": "personnes concernées sans représentation", "levier": "Aucun levier collectif propre identifié.", "contraintes": "Jeunes diplômés, consultants en intercontrat et indépendants absents des tables de négociation."}
+   ],
+   "signaux_observables": [
+    "Indice trimestriel des prix de production des services informatiques (publication Eurostat/Insee) : passage sous le niveau d’un an plus tôt.",
+    "Écart entre ce même indice et celui de l’ensemble des activités spécialisées : un décrochage propre à l’informatique serait un indice plus spécifique.",
+    "Montant des achats publics de prestations numériques et part internalisée.",
+    "Tarifs journaliers et recrutements de débutants dans les entreprises de services numériques (non suivis dans les pièces)."
+   ],
+   "passages": [
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/eurostat_sts_sepp_a_FR.txt", "ligne": 31, "citation": "A|PRC_PRR|J62|NSA|I21|FR|2025|107.9", "ce_que_cela_etablit": "Indice des prix de production des services informatiques en 2025 : 107,9, base 100 en 2021."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/eurostat_sts_sepp_a_FR.txt", "ligne": 38, "citation": "A|PRC_PRR|J62|NSA|PCH_SM|FR|2025|0.7", "ce_que_cela_etablit": "Hausse annuelle ramenée à 0,7 % en 2025 (3,0 % en 2022) : ralentissement, pas baisse nominale."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/eurostat_prc_hicp_aind_FR.txt", "ligne": 17, "citation": "A|INX_A_AVG|CP00|FR|2021|107.68", "ce_que_cela_etablit": "Indice des prix à la consommation harmonisé, moyenne 2021."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/eurostat_prc_hicp_aind_FR.txt", "ligne": 21, "citation": "A|INX_A_AVG|CP00|FR|2025|124.43", "ce_que_cela_etablit": "Même indice en 2025 : +15,56 % depuis 2021."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/eurostat_sts_sepp_a_FR_b.txt", "ligne": 25, "citation": "A|PRC_PRR|M_STS|NSA|I21|FR|2025|108.9", "ce_que_cela_etablit": "L’ensemble des activités spécialisées, scientifiques et techniques suit un profil voisin (+8,9 %) : l’écart n’est pas propre à l’informatique."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/eurostat_sts_sepp_q_FR.txt", "ligne": 22, "citation": "Q|PRC_PRR|J62|NSA|I21|FR|2026-Q2|108.4", "ce_que_cela_etablit": "Dernier point trimestriel : pas de baisse nominale au deuxième trimestre 2026."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/insee_ndc_mars2026_res_ent.txt", "ligne": 7, "citation": "Les gains de productivité ont été compensés par la progression des salaires réels ainsi que", "ce_que_cela_etablit": "Fin 2025, pour l’ensemble des sociétés non financières, les gains de productivité ne sont pas allés aux marges : contexte, sans lien établi avec l’IA."}
+   ],
+   "limites": "Prix de production et non prix payés par les petites entreprises ; indice sectoriel agrégé qui mêle programmation, conseil et infogérance ; aucune mesure de volume ni d’emploi associée dans les pièces ; la période 2021-2025 est marquée par un choc d’inflation dont la composition n’est pas examinée ici.",
+   "inconnu": "Prix séparés des activités juridiques et des activités comptables (seul l’agrégat des deux est disponible) ; prix payés par les petites entreprises ; part du ralentissement due à l’IA ; effet sur les salaires et effectifs des prestataires.",
+   "texte_pour_le_lecteur": "Depuis 2021, les prix des services informatiques ont augmenté moitié moins vite que les prix à la consommation, ce qui les rend moins chers en termes réels pour les clients. Mais les autres services aux entreprises évoluent de la même façon, et rien ne permet encore d’en attribuer la cause à l’IA."
+  },
+  {
+   "id": "TH-VALEUR-C2",
+   "evenements": ["EVT-VAL-A1"],
+   "chemin": "BR-VAL-A",
+   "pourquoi": "Les écarts de salaires touchent l’ensemble des salariés du privé et c’est sur ce point que les simulations publiées divergent le plus selon le degré de complémentarité entre l’IA et le travail qualifié, ce qui en fait la principale incertitude du chemin de croissance concentrée.",
+   "consequence": "Selon le scénario, un creusement des écarts de salaires au profit des postes les plus complémentaires de l’IA, ou au contraire un resserrement par le haut traduisant une perte de revenu pour des métiers qualifiés ; dans tous les cas simulés, une hausse des inégalités de revenus du capital et de patrimoine.",
+   "mecanisme": "L’IA peut se substituer à certaines tâches et en compléter d’autres. Dans la simulation du FMI, si la complémentarité est faible, le déplacement touche surtout le haut de la distribution et les inégalités de revenus du travail baissent ; si elle est forte, les mieux payés gagnent davantage et les tâches peu complémentaires des bas revenus perdent, et les inégalités montent. Les revenus du capital augmentent dans tous les scénarios.",
+   "touches": "Salariés du secteur privé, en équivalent temps plein ; les indépendants et les revenus du capital ne figurent pas dans l’indicateur retenu.",
+   "beneficiaires": "En cas de forte complémentarité : salariés du haut de la distribution occupant des tâches complémentaires de l’IA, et détenteurs de capital. En cas de faible complémentarité : les moins qualifiés relativement, par resserrement par le haut.",
+   "penalises": "En cas de forte complémentarité : salariés des tâches peu complémentaires, souvent parmi les bas revenus. En cas de faible complémentarité : salariés qualifiés dont les tâches sont déplacées.",
+   "ampleur": "Rapport entre le neuvième et le premier décile des salaires nets : 2,92 en 2025 (2,91 en 2024) ; aucune mesure de l’effet de l’IA",
+   "nature_du_chiffre": "effet observé toutes causes",
+   "comparaison": "En 2025 le pouvoir d’achat progresse de 1,0 % au premier décile, de 1,6 % au neuvième et de 2,2 % au 99e centile ; le rapport interdécile reste nettement inférieur à son niveau de 2019. Simulation du FMI (Royaume-Uni, état stationnaire) : avec forte complémentarité, la part des salariés du haut de la distribution perdants passe de près de 15 % à moins de 5 %.",
+   "formule_et_hypotheses": "Données observées : D9 = 4 441 euros nets mensuels, D1 = 1 519 euros (base Tous salariés 2025). La simulation du FMI suppose une baisse de 5,5 points de la part du travail, calquée sur le Royaume-Uni 1980-2014, et dans le troisième scénario un surcroît de productivité d’environ 1,5 point par an pendant dix ans ; elle compare des états stationnaires et non une trajectoire datée.",
+   "part_ia": "Non mesurable par cette statistique : l’écart observé dépend aussi des revalorisations du salaire minimum, de la composition des emplois et de l’inflation. La simulation du FMI est conditionnelle à ses hypothèses et porte sur le Royaume-Uni.",
+   "horizon_evenement": "Année 2029, publiée en 2030.",
+   "debut_des_effets": "inconnu",
+   "duree_des_effets": "inconnue",
+   "reversibilite": "Les écarts de salaires varient d’une année à l’autre sous l’effet des négociations et du salaire minimum ; une concentration du patrimoine liée aux revenus du capital serait plus durable. Aucune durée sourcée.",
+   "enonces": [
+    {"texte": "Le rapport interdécile des salaires du privé passe de 2,91 à 2,92 entre 2024 et 2025, après plusieurs années de resserrement.", "statut": "constat"},
+    {"texte": "En 2025, la hausse du pouvoir d’achat est plus forte en haut qu’en bas de l’échelle des salaires.", "statut": "constat"},
+    {"texte": "Dans une simulation du FMI, l’effet de l’IA sur les inégalités de revenus du travail change de signe selon le degré de complémentarité, tandis que les inégalités de revenus du capital et de patrimoine augmentent toujours.", "statut": "simulation"},
+    {"texte": "Un écart de salaires mesuré en 2029 ne dira pas à lui seul quelle part revient à l’IA.", "statut": "hypothèse de Bascule"}
+   ],
+   "acteurs": [
+    {"code": "ACT-NEGO-BRANCHES-NAO", "type": "décision observée", "levier": "Grilles et augmentations négociées dans les branches et les entreprises.", "contraintes": "Des milliers de négociations sans décideur unique ; faible progression de la productivité."},
+    {"code": "ACT-MIN-TRAVAIL", "type": "pouvoir formel", "levier": "Revalorisation du salaire minimum au-delà de la règle, ou renvoi aux branches.", "contraintes": "État des finances sociales ; coût des allègements de cotisations."},
+    {"code": "ACT-GROUPE-SMIC", "type": "influence", "levier": "Avis annuel sur la revalorisation du salaire minimum.", "contraintes": "Avis non contraignant."},
+    {"code": "ACT-MEDEF", "type": "influence", "levier": "Position patronale dans les négociations interprofessionnelles et de branche.", "contraintes": "Hétérogénéité des entreprises représentées."},
+    {"code": "ACT-CFDT", "type": "influence", "levier": "Négociation et signature d’accords salariaux.", "contraintes": "Pas de levier direct sur les rémunérations du haut de la distribution."}
+   ],
+   "signaux_observables": [
+    "Rapport interdécile des salaires nets du privé publié chaque automne par l’Insee.",
+    "Évolution comparée du 99e centile et du premier décile.",
+    "Écarts de salaire par métier exposé à l’IA (non publiés à ce jour).",
+    "Part des revenus du capital dans le revenu des ménages les plus aisés."
+   ],
+   "passages": [
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/insee_ip2132.txt", "ligne": 151, "citation": "le rapport interdécile D9/D1 augmente", "ce_que_cela_etablit": "En 2025, le rapport interdécile augmente."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/insee_ip2132.txt", "ligne": 152, "citation": "légèrement en 2025, passant de 2,91", "ce_que_cela_etablit": "Hausse de 2,91 à 2,92 : variation faible."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/insee_ip2132.txt", "ligne": 157, "citation": "interdécile reste nettement inférieur en", "ce_que_cela_etablit": "Le rapport reste inférieur à son niveau de 2019 : pas de creusement sur la période."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/insee_ip2132.txt", "ligne": 148, "citation": "le 1er décile à +1,6 % pour le 9e décile en", "ce_que_cela_etablit": "Hausse du pouvoir d’achat plus forte au neuvième décile qu’au premier en 2025."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/imf_sdn2024001_ubc.txt", "ligne": 870, "citation": "the labor share declines by 5.5 percentage points following the introduction of AI. This impact is spread across", "ce_que_cela_etablit": "Hypothèse centrale de la simulation : baisse de 5,5 points de la part du travail."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/imf_sdn2024001_ubc.txt", "ligne": 926, "citation": "The share of workers negatively affected at the top drops from almost 15 percent to less than 5 percent. This", "ce_que_cela_etablit": "Avec forte complémentarité, moins de salariés du haut de la distribution sont perdants."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/imf_sdn2024001_ubc.txt", "ligne": 928, "citation": "are typically among low-income workers. As a consequence, labor income inequality increases. Last, when the", "ce_que_cela_etablit": "Les perdants sont alors surtout parmi les bas revenus ; les inégalités de revenus du travail augmentent."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/imf_sdn2024001_ubc.txt", "ligne": 934, "citation": "Unlike labor income inequality, capital income and wealth inequality always increase with AI adoption", "ce_que_cela_etablit": "Dans tous les scénarios simulés, les inégalités de revenus du capital et de patrimoine augmentent."}
+   ],
+   "limites": "La simulation du FMI est calibrée sur le Royaume-Uni (marché du travail plus flexible, salaire minimum et négociation collective différents de la France) et compare des états d’équilibre sans date. L’indicateur français exclut indépendants, fonction publique et revenus du capital. L’enquête d’experts américains citée par le dossier (effet négatif probable sur le potentiel de revenus de travailleurs qualifiés) n’a pas pu être citée à la ligne : les lignes du fichier dépassent la longueur admise.",
+   "inconnu": "Part du 1 % le mieux payé dans la masse salariale ; écarts par âge ; écarts par métier selon l’exposition à l’IA ; définition précise des trois issues de l’événement (non donnée dans le dossier).",
+   "texte_pour_le_lecteur": "En 2025, les salaires les plus élevés ont un peu plus progressé que les plus bas, mais les écarts restent plus faibles qu’en 2019. Selon les simulations, l’IA pourrait creuser ou réduire les écarts de salaires selon les métiers qu’elle aide ou remplace, alors qu’elle avantagerait dans tous les cas les détenteurs de capital."
+  },
+  {
+   "id": "TH-VALEUR-C3",
+   "evenements": ["EVT-VAL-C4"],
+   "chemin": "BR-VAL-C",
+   "pourquoi": "La protection sociale concerne presque toute la population et repose à plus de 80 % sur les revenus d’activité : toute baisse de la masse salariale, quelle qu’en soit la cause, se transmet aux recettes, ce qui en fait la conséquence à la portée sociale et à la durée potentielles les plus larges de la thématique.",
+   "consequence": "Un financement de la protection sociale moins dépendant du travail serait moins exposé à une baisse de l’emploi, mais reporterait la charge sur d’autres assiettes, notamment la consommation, donc sur l’ensemble des ménages.",
+   "mecanisme": "Si l’IA réduit la masse salariale ou la part du travail dans la valeur ajoutée, les cotisations et la CSG sur les revenus d’activité baissent mécaniquement ; le législateur peut alors transférer des recettes vers la consommation, le capital ou une assiette nouvelle. À l’inverse, si les gains de productivité passent dans les salaires, les recettes progressent : les projections officielles des retraites s’améliorent avec la productivité sous l’hypothèse d’un partage stable de la valeur ajoutée.",
+   "touches": "Cotisants, retraités et assurés des régimes obligatoires de base ; contribuables et consommateurs en cas de transfert vers d’autres assiettes.",
+   "beneficiaires": "Les assurés, si la diversification protège les prestations d’une baisse de l’emploi ; les entreprises à forte intensité de main-d’œuvre, si la charge se déplace du travail vers d’autres assiettes.",
+   "penalises": "Les ménages à faible revenu, plus exposés à un report vers la consommation ; les détenteurs de capital en cas de report vers le capital. Si aucun transfert n’a lieu et que la masse salariale baisse, les régimes et leurs assurés.",
+   "ampleur": "5,3 milliards d’euros par an de recettes en moins pour une masse salariale inférieure de 1 % (hypothèse de proportionnalité)",
+   "nature_du_chiffre": "simulation",
+   "comparaison": "Recettes brutes des régimes de base et du fonds de solidarité vieillesse : 650 milliards d’euros, dont 81,5 % assis sur les revenus d’activité en 2025 (529,75 milliards, calcul) ; déficit de 21,6 milliards en 2025, qui atteindrait 23,7 milliards en 2029 sans mesure nouvelle ; exonérations de cotisations : 86,8 milliards en 2025. La part assise sur les revenus d’activité a déjà chuté de plus de 12 points entre 2002 et 2019.",
+   "formule_et_hypotheses": "650 × 81,5 % = 529,75 milliards ; × 1 % = 5,3 milliards par an. Hypothèse : recettes strictement proportionnelles à la masse salariale, sans changement de taux, d’exonérations ni de comportement ; simulation, pas prévision. Le seuil de l’événement (78 %) correspond à une baisse de 3,5 points de la part.",
+   "part_ia": "Sans lien direct établi : aucune baisse de masse salariale liée à l’IA n’est observée en France ; la part du travail dans la valeur ajoutée est stable (0,578 en 2019, 0,576 en 2025). Le franchissement du seuil dépendrait surtout de décisions de transfert de recettes.",
+   "horizon_evenement": "Année 2030.",
+   "debut_des_effets": "inconnu",
+   "duree_des_effets": "inconnue",
+   "reversibilite": "Un transfert d’assiette est réversible par la loi mais s’inscrit généralement dans la durée, comme la montée de la CSG entre 2002 et 2019 ; une érosion de la masse salariale serait réversible seulement si l’emploi ou les salaires se redressaient.",
+   "enonces": [
+    {"texte": "En 2025, 81,5 % du financement des régimes de base et du fonds de solidarité vieillesse repose sur les revenus d’activité.", "statut": "constat"},
+    {"texte": "Une masse salariale inférieure de 1 % réduirait ces recettes d’environ 5,3 milliards d’euros par an, toutes choses égales par ailleurs.", "statut": "simulation"},
+    {"texte": "Le déficit des régimes de base atteindrait 23,7 milliards d’euros en 2029 sans mesure nouvelle.", "statut": "constat"},
+    {"texte": "Si les gains de productivité dus à l’IA passaient dans les salaires, ils amélioreraient le solde des retraites, comme dans les scénarios de forte productivité du Conseil d’orientation des retraites.", "statut": "effet possible"},
+    {"texte": "Le passage sous 78 % mesurerait d’abord une décision de financement, pas un effet de l’IA.", "statut": "hypothèse de Bascule"}
+   ],
+   "acteurs": [
+    {"code": "ACT-AN-CAS-RG", "type": "pouvoir formel", "levier": "Rapport et amendements sur le projet de loi de financement : assiettes, exonérations, transferts.", "contraintes": "Absence de majorité stable ; budgets pour 2027 rejetés en première lecture."},
+    {"code": "ACT-SEN-CAS", "type": "pouvoir formel", "levier": "Examen et amendement de la loi de financement au Sénat.", "contraintes": "Dernier mot à l’Assemblée en cas de désaccord."},
+    {"code": "ACT-HCFIPS", "type": "influence", "levier": "Expertise et débat sur l’élargissement des assiettes (valeur ajoutée, capital).", "contraintes": "Avis non contraignants ; aucune publication consacrée à l’IA."},
+    {"code": "ACT-UNEDIC", "type": "contrainte", "levier": "Gestion paritaire de l’assurance chômage, financée par les cotisations.", "contraintes": "Recettes modifiées par l’État ; hors du périmètre des régimes de base de l’indicateur."},
+    {"code": "ACT-CCOMPTES", "type": "influence", "levier": "Certification et évaluation des comptes sociaux.", "contraintes": "Pas de pouvoir de décision sur les assiettes."}
+   ],
+   "signaux_observables": [
+    "Part des recettes assise sur les revenus d’activité dans le rapport d’évaluation annexé à chaque projet de loi de financement.",
+    "Évolution de la masse salariale du secteur privé (Urssaf) comparée à la valeur ajoutée.",
+    "Part de la rémunération des salariés dans la valeur ajoutée (comptes nationaux).",
+    "Amendements de taxation de l’IA ou de l’automatisation, et transferts de CSG ou de TVA vers la sécurité sociale."
+   ],
+   "passages": [
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/repss_financement_2026.txt", "ligne": 1455, "citation": "contribution s’élève à 81,5 % en 2025 (cf. Graphique 1).", "ce_que_cela_etablit": "Part du financement des régimes de base et du fonds de solidarité vieillesse assise sur les revenus d’activité."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/repss_financement_2026.txt", "ligne": 1450, "citation": "chuté de plus de 12 points entre 2002 et 2019, et", "ce_que_cela_etablit": "Cette part a déjà baissé fortement par décision de financement, sans lien avec l’IA."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/repss_financement_2026.txt", "ligne": 1055, "citation": "brutes des régimes de base et du FSV atteignent 650 Md€", "ce_que_cela_etablit": "Montant des recettes brutes servant de base à la simulation."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/repss_financement_2026.txt", "ligne": 203, "citation": "atteindre -23,7 Md€ en 2029 si aucune mesure de", "ce_que_cela_etablit": "Déficit projeté des régimes de base en 2029 sans mesure nouvelle."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/cor_rapport_2026.txt", "ligne": 1078, "citation": "productivité horaire du travail détermine l’évolution de la rémunération horaire du travail dès", "ce_que_cela_etablit": "Les projections de retraite supposent que les salaires suivent la productivité (partage stable de la valeur ajoutée)."},
+    {"fichier": "preuves-v11/lot12-valeur-donnees/sources/cor_rapport_2026.txt", "ligne": 1154, "citation": "Le solde s’établirait ainsi entre - 3,1 % du PIB dans le scénario de faible productivité (0,4 %)", "ce_que_cela_etablit": "Plus de productivité améliore le solde des retraites en 2070, sous l’hypothèse de partage stable."}
+   ],
+   "limites": "La simulation applique une proportionnalité stricte ; les exonérations ciblées sur les bas salaires rendent l’effet réel dépendant de la nature des emplois touchés. Les projections du Conseil d’orientation des retraites ne contiennent pas de scénario de baisse de la part du travail. L’indicateur de l’événement ne couvre pas les régimes complémentaires ni l’assurance chômage.",
+   "inconnu": "Aucun rapport officiel sur l’effet de l’IA sur les assiettes sociales ; effet d’une baisse de la part du travail sur les recettes ; ventilation par catégorie de salariés des emplois éventuellement touchés.",
+   "texte_pour_le_lecteur": "La sécurité sociale est financée à plus de 80 % par les revenus du travail : si l’IA faisait baisser la masse des salaires, ses recettes baisseraient d’autant, environ 5 milliards d’euros par an pour 1 % de salaires en moins. Faire davantage reposer ce financement sur la consommation ou le capital protégerait les recettes, mais déplacerait la charge vers d’autres ménages."
+  }
+ ],
+ "lecture_horizontale": {
+  "transformation": "La question de la thématique n’est pas encore celle d’un partage des gains de l’IA observé, mais celle des canaux par lesquels il se ferait : prix, salaires, profits, impôts. À fin 2025, les données françaises ne montrent ni baisse de la part du travail, ni creusement marqué des écarts de salaires, ni baisse nominale des prix des services exposés ; les gains de productivité des entreprises sont allés aux salaires réels et aux finances sociales. Les chemins se distinguent donc par des décisions encore à prendre (affectation des gains, tarifs, assiettes de financement) plus que par des effets déjà mesurés.",
+  "conditions_et_bifurcations": [
+   "Degré de complémentarité entre l’IA et le travail qualifié : il décide, dans les simulations, du signe de l’effet sur les écarts de salaires.",
+   "Concurrence et pouvoir de négociation des clients : ils décident si un gain des prestataires passe dans les prix ou reste en marge.",
+   "Évolution de la part du travail dans la valeur ajoutée : une baisse frapperait à la fois les salaires et les recettes sociales.",
+   "Choix d’assiette du financement social (travail, consommation, capital, contribution sur l’automatisation), dans un contexte de déficit et sans majorité stable.",
+   "Localisation des profits des fournisseurs de modèles et de calcul, majoritairement étrangers."
+  ],
+  "evenements_et_reference": [
+   {"evenement": "EVT-VAL-T1", "estimation_de_reference_pct": 70},
+   {"evenement": "EVT-VAL-A1", "estimation_de_reference_pct": 20},
+   {"evenement": "EVT-VAL-A2", "estimation_de_reference_pct": 15},
+   {"evenement": "EVT-VAL-A3", "estimation_de_reference_pct": 30},
+   {"evenement": "EVT-VAL-A4", "estimation_de_reference_pct": 80},
+   {"evenement": "EVT-VAL-B1", "estimation_de_reference_pct": 30},
+   {"evenement": "EVT-VAL-B2", "estimation_de_reference_pct": 15},
+   {"evenement": "EVT-VAL-C1", "estimation_de_reference_pct": 10},
+   {"evenement": "EVT-VAL-C2", "estimation_de_reference_pct": 60},
+   {"evenement": "EVT-VAL-C3", "estimation_de_reference_pct": 10},
+   {"evenement": "EVT-VAL-C4", "estimation_de_reference_pct": 20}
+  ],
+  "consequences_et_ampleur": "Grandeurs observées toutes causes : prix des services informatiques en baisse réelle de 6,62 % sur 2021-2025, comme les autres services spécialisés ; rapport interdécile des salaires de 2,92 en 2025 ; 81,5 % du financement des régimes de base sur les revenus d’activité. Simulations : 5,3 milliards d’euros de recettes sociales par point de masse salariale ; effets sur les inégalités de revenus de signe variable selon la complémentarité (FMI, Royaume-Uni). Aucune de ces grandeurs n’est un impact mesuré de l’IA.",
+  "acteurs_et_leviers": "Les prestataires et leurs clients, dont l’État acheteur, décident du passage des gains dans les prix ; les négociateurs de branche et le Gouvernement (salaire minimum) des salaires ; les conseils d’administration de l’affectation aux actionnaires ; le Parlement, sans majorité stable, des assiettes de financement et d’éventuelles contributions sur l’automatisation. Les jeunes diplômés et indépendants des services exposés n’ont pas de représentation propre.",
+  "signaux_et_sources": "Indices trimestriels des prix de production des services (Eurostat/Insee) ; Insee Première annuel sur les salaires du privé ; rapport d’évaluation des politiques de sécurité sociale (financement) annexé au projet de loi de financement ; comptes nationaux pour la part du travail ; rapports annuels du Conseil d’orientation des retraites.",
+  "pour_qui_favorable_ou_defavorable": "Une baisse réelle des prix des services est favorable aux clients (entreprises, administrations) et potentiellement défavorable aux salariés et sous-traitants des prestataires. Un creusement des écarts favoriserait les salariés aux tâches complémentaires de l’IA et les détenteurs de capital ; un resserrement par le haut pénaliserait des métiers qualifiés. Un financement social moins assis sur le travail protégerait les assurés d’une baisse de l’emploi mais reporterait la charge sur les consommateurs ou le capital.",
+  "liens_avec_d_autres_thematiques": [
+   {"vers": "TH-EMPLOI", "type": "mécanisme plausible", "appui": "Emploi et salaires déterminent la masse salariale, qui porte 81,5 % du financement des régimes de base (lien déjà examiné entre travail et revenus).", "incertitude": "Aucune baisse de masse salariale liée à l’IA observée en France à ce jour.", "risque_de_double_compte": "Une même baisse d’emploi ne doit pas être comptée à la fois comme perte d’emploi et comme perte de recettes indépendante : la seconde est une conséquence de la première."},
+   {"vers": "TH-FINANCE", "type": "mécanisme plausible", "appui": "La concentration du patrimoine dépend de la valorisation des actifs financiers ; le FMI simule une hausse des inégalités de revenus du capital et de patrimoine dans tous ses scénarios.", "incertitude": "Une correction des valeurs technologiques réduirait temporairement cette concentration ; part des valeurs technologiques dans l’épargne française non publiée.", "risque_de_double_compte": "Ne pas compter une perte de valeur d’actifs à la fois comme choc financier et comme baisse des inégalités sans préciser qu’il s’agit du même mouvement."},
+   {"vers": "TH-ORGANISATIONS", "type": "rapprochement thématique", "appui": "Lien déjà examiné entre gains de productivité, prix, volumes et emploi, qui dépend de l’élasticité de la demande et de la concurrence.", "incertitude": "Prix et volumes des services exposés à l’IA non mesurés en France.", "risque_de_double_compte": "La baisse des prix des prestataires et la pression sur leurs effectifs sont deux faces d’un même ajustement."}
+  ]
+ },
+ "remarques_d_audit": [
+  {"evenement": "EVT-VAL-T1", "type": "source qui ne mesure pas l’objet", "constat": "La baisse réelle des prix des services informatiques (−6,62 %) est commune à l’ensemble des activités spécialisées (+8,9 % nominal contre +7,9 %) : la grandeur décrit un écart général entre prix de production des services et prix à la consommation, pas un effet propre à l’IA. Par ailleurs l’agrégat des activités juridiques et comptables est disponible dans les pièces (indice 108,2 en 2025) ; seuls les prix séparés manquent."},
+  {"evenement": "EVT-VAL-A1", "type": "grandeur fragile", "constat": "L’écart mensuel affiché (2 920 euros) ne correspond pas exactement à la différence des déciles du tableau Insee (4 441 − 1 519 = 2 922 euros) ; il semble arrondi ou mêlé au rapport interdécile (2,92). Les trois issues exclusives de l’événement ne sont pas définies dans le dossier."},
+  {"evenement": "EVT-VAL-C4", "type": "titre qui surinterprète", "constat": "Le seuil de 78 % mesure la structure du financement, qui a déjà baissé de plus de 12 points entre 2002 et 2019 par transfert vers la CSG : son franchissement traduirait d’abord une décision de financement, et non une moindre dépendance due à l’IA. La part du travail dans la valeur ajoutée est stable."},
+  {"evenement": "EVT-VAL-A1", "type": "source qui ne mesure pas l’objet", "constat": "La simulation du FMI citée porte sur le Royaume-Uni et compare des états d’équilibre ; elle ne fournit ni date ni ampleur transposable à la France."}
+ ],
+ "quebec_canada": "sans objet : la note de transposition Québec-Canada traite de grilles d’évaluation éthique, de prospective et de mesure environnementale, sans donnée sur les prix, les salaires ou le financement de la protection sociale ; seule l’idée générale de rendre visible qui reçoit les gains rejoint la thématique.",
+ "pieces_manquantes": [
+  "Communications financières originales des groupes du CAC 40 (sites non accessibles selon le dossier), non relues ici.",
+  "Comptes distributionnels de la Banque de France.",
+  "Bilan officiel de l’accord de 2023 sur le partage de la valeur."
+ ],
+ "recherches_infructueuses": [
+  "Prix séparés des activités juridiques et des activités comptables : absents des séries annuelles et trimestrielles présentes.",
+  "Passage citable de l’enquête d’experts américains sur le potentiel de revenus des travailleurs qualifiés : le texte existe dans la pièce mais chaque ligne dépasse 200 caractères."
+ ],
+ "ce_qui_n_a_pas_ete_fait": "Aucune recherche en ligne. Les événements non retenus (patrimoine, balance des services, promesses aux actionnaires, salaires réels, primes, contribution sur l’IA, suramortissement, revenu détaché de l’emploi) n’ont pas été relus dans leurs pièces. Aucun calcul de volume, d’emploi ou de recettes autre que ceux indiqués n’a été tenté. Les probabilités de référence sont recopiées sans examen."
+}

@@ -1,0 +1,221 @@
+{
+  "thematique": "TH-ORGANISATIONS",
+  "fiches": [
+    {
+      "id": "TH-ORGANISATIONS-C1",
+      "evenements": ["EVT-ORG-A2"],
+      "chemin": "BR-ORG-A",
+      "pourquoi": "Choisie parce qu'elle concerne le plus grand nombre d'entreprises et que l'écart mesuré s'est déjà creusé, ce qui oriente tout le chemin vers « distancées » plutôt que « renforcées », avec une durée inconnue.",
+      "consequence": "Un écart durable d'usage de l'IA entre grandes et petites entreprises s'ajouterait aux désavantages que les petites entreprises ont déjà ; un rattrapage signifierait au contraire une diffusion réelle.",
+      "mecanisme": "Les grandes entreprises adoptent plus vite et, plus souvent, développent leurs propres outils ; les petites passent surtout par des outils prêts à l'emploi ou n'en voient pas l'utilité. Une étude française associe l'adoption par développement interne à une hausse de l'emploi, alors que l'adoption de solutions externes a un effet plus modeste et non significatif : l'écart d'adoption pourrait donc se doubler d'un écart d'effets.",
+      "touches": "Entreprises de 10 à 49 personnes en France ; les microentreprises (moins de 10 salariés) ne sont pas mesurées par l'enquête européenne.",
+      "beneficiaires": "Grandes entreprises et entreprises capables d'internaliser l'IA ; fournisseurs d'outils prêts à l'emploi si les petites s'équipent par abonnement.",
+      "penalises": "Petites entreprises qui ne s'équipent pas ou s'équipent sans effet mesurable ; leurs salariés si leur compétitivité relative baisse (non mesuré).",
+      "ampleur": "43 points d'écart d'adoption en 2025 (58,0 % des entreprises de 250 personnes ou plus contre 15,0 % des 10-49), contre 26 points en 2021",
+      "nature_du_chiffre": "adoption",
+      "comparaison": "Précédent du nuage informatique en 2025 : 84,7 % des grandes entreprises françaises contre 35,8 % des 10-49, soit environ 49 points d'écart (calcul) bien après la diffusion de cette technologie. Union européenne 2025 : 17,0 % des 10-49 utilisent l'IA ; Danemark : 37,5 %.",
+      "formule_et_hypotheses": "Écart = part des 250 et plus moins part des 10-49 (Eurostat, indicateur « au moins une technologie d'IA »). 2025 : 58,01 − 15,04 = 42,97 points ; 2021 : 30,95 − 5,03 = 25,92 points. Calcul exact sur des taux d'adoption déclarés ; il ne mesure ni l'intensité d'usage, ni la productivité, ni la survie. L'année 2023 est marquée par une rupture de série.",
+      "part_ia": "Sans objet : il s'agit d'un écart d'adoption de l'IA, pas d'un effet attribué à l'IA.",
+      "horizon_evenement": "Enquête 2029 (publication 2030).",
+      "debut_des_effets": "L'écart d'adoption est observé depuis 2021 ; les effets économiques de cet écart sur les petites entreprises françaises ne sont pas mesurés.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Possible en principe (rattrapage), mais le précédent du nuage montre un écart qui reste large plusieurs années après la diffusion ; non établi pour l'IA.",
+      "enonces": [
+        {"texte": "En 2025, 15,0 % des entreprises françaises de 10 à 49 personnes et 58,0 % de celles de 250 personnes ou plus déclarent utiliser au moins une technologie d'IA.", "statut": "constat"},
+        {"texte": "L'écart est passé d'environ 26 points en 2021 à environ 43 points en 2025.", "statut": "calcul"},
+        {"texte": "Dans une étude française fondée sur les offres d'emploi et l'enquête européenne, l'adoption par solutions externes a un effet sur l'emploi plus modeste et statistiquement non significatif, contrairement au développement interne.", "statut": "constat"},
+        {"texte": "Si les petites entreprises s'équipent surtout par abonnement à des outils prêts à l'emploi, un écart d'effets pourrait persister même en cas de rattrapage de l'adoption.", "statut": "effet possible"},
+        {"texte": "Les petites entreprises cumuleraient ce retard avec leurs désavantages existants.", "statut": "hypothèse de Bascule"}
+      ],
+      "acteurs": [
+        {"code": "ACT-DIRIGEANTS-TPE", "type": "décision observée", "levier": "S'équiper, attendre ou ne pas s'équiper ; payer un outil ou utiliser une version gratuite.", "contraintes": "Temps, compétences, trésorerie ; la fiche acteur vise à l'origine les achats de robots dans les PME industrielles."},
+        {"code": "ACT-DGE", "type": "pouvoir formel", "levier": "Conception du plan public d'accompagnement et de ses critères d'éligibilité.", "contraintes": "Moyens publics modestes ; le diagnostic subventionné exclut les moins de 10 salariés."},
+        {"code": "ACT-BPI", "type": "pouvoir formel", "levier": "Financement et diagnostics ; études sur l'usage dans les petites entreprises.", "contraintes": "Coût d'un diagnostic élevé pour une petite entreprise ; prise en charge partielle."},
+        {"code": "ACT-CNOEC", "type": "influence", "levier": "Premiers conseillers des petites entreprises.", "contraintes": "Pas de mandat public de diffusion de l'IA."},
+        {"code": "ACT-CCI-CMA", "type": "influence", "levier": "Accompagnement de proximité.", "contraintes": "Ressources réduites selon le dossier."},
+        {"code": "ACT-REGIONS", "type": "pouvoir formel", "levier": "Aides régionales aux entreprises.", "contraintes": "Non documentées dans les pièces lues."}
+      ],
+      "signaux_observables": [
+        "Taux d'adoption Eurostat par taille, publication annuelle (France, 10-49 contre 250 et plus).",
+        "Part des petites entreprises qui développent en interne plutôt que par abonnement.",
+        "Nombre de diagnostics publics réalisés et part des entreprises de moins de 50 salariés.",
+        "Toute enquête couvrant les moins de 10 salariés avec une définition stable."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/eurostat_isoc_eb_ai_taille.csv", "ligne": 33, "citation": "A;10-49;C10-S951_X_K;E_AI_TANY;PC_ENT;FR;2025;15.04;", "ce_que_cela_etablit": "15,04 % des entreprises françaises de 10 à 49 personnes utilisent au moins une technologie d'IA en 2025 (adoption déclarée)."},
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/eurostat_isoc_eb_ai_taille.csv", "ligne": 129, "citation": "A;GE250;C10-S951_X_K;E_AI_TANY;PC_ENT;FR;2025;58.01;", "ce_que_cela_etablit": "58,01 % des entreprises françaises de 250 personnes ou plus en 2025."},
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/eurostat_isoc_eb_ai_taille.csv", "ligne": 30, "citation": "A;10-49;C10-S951_X_K;E_AI_TANY;PC_ENT;FR;2021;5.03;", "ce_que_cela_etablit": "Point de départ 2021 pour les 10-49 (5,03 %)."},
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/eurostat_isoc_eb_ai_taille.csv", "ligne": 126, "citation": "A;GE250;C10-S951_X_K;E_AI_TANY;PC_ENT;FR;2021;30.95;", "ce_que_cela_etablit": "Point de départ 2021 pour les 250 et plus (30,95 %) : l'écart se creuse entre 2021 et 2025."},
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/eurostat_isoc_cicce_use.csv", "ligne": 247, "citation": "A;GE250;C10-S951_X_K;E_CC;PC_ENT;FR;2025;84.65;", "ce_que_cela_etablit": "Précédent du nuage : 84,65 % des grandes entreprises en 2025 (à comparer à 35,78 % des 10-49, ligne 31)."},
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/francetravail_es90_ia_entreprises.txt", "ligne": 16, "citation": "les plus de 200 salariés contre un tiers dans ceux de moins de 5 salariés),", "ce_que_cela_etablit": "Une autre enquête française, à définition large et par établissement, retrouve le même gradient de taille (71 % au-delà de 200 salariés)."},
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/aghion_bergeaud_bunel_delbouve_diffusion_IA_France_2025.txt", "ligne": 193, "citation": "que l’adoption via des solutions externes a un effet plus modeste et statistiquement non", "ce_que_cela_etablit": "L'adoption par solutions externes n'a pas d'effet significatif sur l'emploi dans cette étude, contrairement au développement interne (lignes 191-192)."},
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/aghion_bergeaud_bunel_delbouve_diffusion_IA_France_2025.txt", "ligne": 754, "citation": "une offre pour le développement de l’intelligence artificielle contre 0,6% des PME et", "ce_que_cela_etablit": "6,2 % des grandes entreprises contre 0,6 % des PME ont publié une offre de développement d'IA : capacité d'internalisation très inégale."},
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/senat_r25_572.txt", "ligne": 2988, "citation": "de Bpifrance Le Lab de janvier 2026 5, 55 % des TPE-PME utilisent désormais", "ce_que_cela_etablit": "Une enquête déclarative sur l'IA générative donne un niveau bien plus élevé : définitions et champs différents de l'enquête européenne."}
+      ],
+      "limites": "Taux d'adoption déclarés, définition « au moins une technologie » ; rupture de série en 2023 ; aucune mesure d'intensité, de productivité ou de survie par taille. L'étude sur l'emploi porte sur les recrutements de profils IA et l'adoption déclarée, pas spécifiquement sur les petites entreprises. La part de 78 % de petites utilisatrices passant par des abonnements, citée par le dossier, n'a pas été retrouvée dans les pièces lues.",
+      "inconnu": "Usage dans les moins de 10 salariés selon une définition comparable ; effets de l'adoption sur les marges et la survie des petites entreprises françaises ; issue de l'enquête 2029.",
+      "texte_pour_le_lecteur": "En 2025, près de six grandes entreprises sur dix utilisent l'IA, contre moins d'une petite entreprise sur six, et cet écart s'est creusé depuis 2021. Si les petites entreprises restent en retard ou se contentent d'outils prêts à l'emploi, elles pourraient en tirer moins de bénéfices que les grandes."
+    },
+    {
+      "id": "TH-ORGANISATIONS-C2",
+      "evenements": ["EVT-ORG-B3"],
+      "chemin": "BR-ORG-B",
+      "pourquoi": "Choisie parce qu'elle déplace la concurrence entre vendeurs vers le choix d'un agent, touche à la fois consommateurs, petits vendeurs et intermédiaires, et repose sur des comportements d'agents encore très incertains.",
+      "consequence": "Si les agents d'IA deviennent une porte d'entrée du commerce en ligne, la visibilité d'un vendeur dépendrait de l'ordre et des préférences de l'agent, et une mise à jour de modèle pourrait redistribuer les ventes.",
+      "mecanisme": "L'intention d'achat est formulée à un agent, qui filtre et compare avant toute visite du site marchand. Dans des environnements simulés, les modèles testés retiennent très majoritairement la première proposition reçue, et les parts de choix changent fortement d'une version de modèle à l'autre. L'Autorité de la concurrence relève des risques d'autopréférence, de discrimination et d'invisibilité des petits acteurs, tout en rapportant l'argument d'un éditeur selon lequel les petits commerçants peuvent être autant mis en avant que les grands.",
+      "touches": "Vendeurs en ligne, surtout petits ; comparateurs et intermédiaires ; consommateurs qui délèguent la recherche ou l'achat.",
+      "beneficiaires": "Consommateurs (gain de temps, offre personnalisée) ; éditeurs d'agents ; vendeurs bien référencés par les agents ou capables de négocier un accès privilégié.",
+      "penalises": "Petits vendeurs sans accord d'indexation ; intermédiaires et comparateurs contournés ; consommateurs si le choix de l'agent dépend de l'ordre plutôt que du prix ou de la qualité.",
+      "ampleur": "non établie",
+      "nature_du_chiffre": "aucune mesure",
+      "comparaison": "Trafic actuel vers les sites marchands depuis les agents : moins de 5 % en France selon l'Autorité ; près de 25 % en 2030 selon des estimations de certains répondants à sa consultation, non de l'Autorité elle-même.",
+      "formule_et_hypotheses": "Simulation de Bascule, pas prévision : 15 % × 196,4 milliards d'euros de commerce en ligne en 2025 = 29,46 milliards d'euros de ventes concernées, sous l'hypothèse que trafic et ventes sont proportionnels. Ce montant mesure un volume transitant par les agents, pas une perte pour quiconque.",
+      "part_ia": "Par construction : l'événement porte sur le trafic venu d'agents d'IA.",
+      "horizon_evenement": "Année 2030.",
+      "debut_des_effets": "2027-2030 selon le dossier ; trafic encore minime en 2026.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Incertaine : dépend de l'interopérabilité, de la transparence des critères de classement et des décisions des autorités de concurrence.",
+      "enonces": [
+        {"texte": "Le trafic directement redirigé vers les sites marchands depuis les agents d'IA est inférieur à 5 % en France.", "statut": "constat"},
+        {"texte": "Dans un marché simulé, tous les modèles testés retiennent la première proposition dans 60 à 100 % des cas, contre presque jamais la troisième.", "statut": "simulation"},
+        {"texte": "Dans un banc d'essai, la part de choix d'un même produit passe de 45 % à 77 % avec une version de modèle, et de 25 % à 6 % avec une autre.", "statut": "simulation"},
+        {"texte": "Si 15 % du trafic venait des agents et se convertissait comme le reste, environ 29 milliards d'euros de ventes passeraient par eux.", "statut": "calcul"},
+        {"texte": "Les petits vendeurs sans accord d'indexation pourraient devenir invisibles dans les réponses des agents.", "statut": "effet possible"}
+      ],
+      "acteurs": [
+        {"code": "ACT-ENT-AGENTS", "type": "décision observée", "levier": "Paramètres par défaut, critères de classement, ordre de présentation des offres.", "contraintes": "Aucune règle européenne spécifique aux agents d'achat ; obligation de transparence générale."},
+        {"code": "ACT-ADLC", "type": "influence", "levier": "Avis sur les agents d'IA, enquêtes, mesures conservatoires.", "contraintes": "Avis non contraignants ; contrôle des contrôleurs d'accès confié à la Commission."},
+        {"code": "ACT-UE-CONC", "type": "pouvoir formel", "levier": "Désignation de contrôleurs d'accès et obligations sur l'autopréférence.", "contraintes": "Délais longs."},
+        {"code": "ACT-DGCCRF", "type": "pouvoir formel", "levier": "Contrôle des pratiques commerciales envers les consommateurs.", "contraintes": "Non documentées dans les pièces lues pour les agents."},
+        {"code": "ACT-FEVAD", "type": "influence", "levier": "Études et positions du secteur sur le commerce agentique.", "contraintes": "Étude co-produite avec un cabinet de conseil ; intérêt dans la conclusion."},
+        {"code": "ACT-ENT-PORTAILS", "type": "contrainte", "levier": "S'intégrer aux agents ou les contourner.", "contraintes": "Dépendance au trafic des agents."}
+      ],
+      "signaux_observables": [
+        "Mesures publiées de la part du trafic marchand venant d'agents en France.",
+        "Part des ventes réellement exécutées par des agents.",
+        "Ouverture d'enquêtes contentieuses sur l'autopréférence des agents.",
+        "Publication des critères de classement des agents d'achat."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-organisations-acteurs/sources/adlc_avis_26a05.txt", "ligne": 182, "citation": "(moins de 5 % en France), mais pourrait constituer, à moyen terme, un canal important", "ce_que_cela_etablit": "Le trafic venu des agents vers les sites marchands est aujourd'hui inférieur à 5 % en France."},
+        {"fichier": "preuves-v11/lot12-organisations-acteurs/sources/adlc_avis_26a05.txt", "ligne": 3041, "citation": "2030, selon les estimations de certains répondants à la consultation publique, devenant ainsi", "ce_que_cela_etablit": "Le chiffre de près de 25 % en 2030 vient de répondants à la consultation, pas d'une estimation de l'Autorité."},
+        {"fichier": "preuves-v11/lot12-organisations-acteurs/sources/adlc_avis_26a05.txt", "ligne": 184, "citation": "Des risques de discrimination ou d’autopréférence pourraient émerger en ce qui concerne", "ce_que_cela_etablit": "L'Autorité identifie des risques possibles d'autopréférence, non constatés."},
+        {"fichier": "preuves-v11/lot12-organisations-acteurs/sources/adlc_avis_26a05.txt", "ligne": 3328, "citation": "d’indexation privilégiés avec les créateurs de modèles […], risquent de devenir totalement", "ce_que_cela_etablit": "Un acteur cité par l'Autorité craint que les petits acteurs deviennent invisibles (position d'un répondant)."},
+        {"fichier": "preuves-v11/lot12-organisations-acteurs/sources/adlc_avis_26a05.txt", "ligne": 3205, "citation": "chances » entre commerçants, les petits commerçants pouvant autant être mis en avant que", "ce_que_cela_etablit": "Position inverse d'un éditeur d'agent : les petits commerçants pourraient être autant mis en avant que les grands."},
+        {"fichier": "preuves-v5/lot5-pratiques-a/sources/magentic_2510.25779.txt", "ligne": 766, "citation": "first proposals achieving selection rates between 60-100% compared to near-zero selection for third proposals.", "ce_que_cela_etablit": "Biais de la première proposition dans un marché simulé (restaurants, artisans), pas dans le commerce réel."},
+        {"fichier": "preuves-v5/lot5-pratiques-a/sources/magentic_2508.02630v3.txt", "ligne": 155, "citation": "share for the Fitbit Inspire jumped (from 45% with Claude Sonnet 4) to 77% with Claude", "ce_que_cela_etablit": "Dans un banc d'essai d'achat, une mise à jour de modèle modifie fortement la part de choix d'un produit."},
+        {"fichier": "preuves-v5/lot5-pratiques-a/sources/magentic_2508.02630v3.txt", "ligne": 156, "citation": "Opus 4.5, while it fell (from 25%) to only 6% with GPT-5.1. In other words, AI agents", "ce_que_cela_etablit": "Le sens des variations diffère selon les fournisseurs de modèles."}
+      ],
+      "limites": "Les comportements d'agents viennent d'expériences en environnement contrôlé, américaines, sur des catégories limitées ; ils ne mesurent ni le marché français ni des ventes réelles. Les 31 % d'acheteurs en ligne utilisant l'IA (étude professionnelle) sont déclaratifs et mesurent un usage, pas une délégation d'achat ; la ligne de la pièce dépasse la longueur citable et n'est pas reprise ici.",
+      "inconnu": "Part des ventes réellement exécutées par des agents ; effet sur les marges et la survie des petits vendeurs ; critères effectifs de classement des agents déployés en France.",
+      "texte_pour_le_lecteur": "Les assistants d'IA envoient aujourd'hui moins d'un visiteur sur vingt vers les sites marchands français, mais leur rôle pourrait grandir. Dans des tests, ils choisissent très souvent la première offre qu'on leur présente et changent de préférence d'une version à l'autre, ce qui pourrait favoriser ou effacer certains vendeurs, surtout les petits."
+    },
+    {
+      "id": "TH-ORGANISATIONS-C3",
+      "evenements": ["EVT-ORG-C1"],
+      "chemin": "BR-ORG-C",
+      "pourquoi": "Choisie parce qu'elle montre, par des pannes déjà observées, comment la dépendance de nombreuses organisations à un même fournisseur transforme une erreur unique en interruption simultanée, ce que l'adoption d'agents et de modèles partagés pourrait étendre.",
+      "consequence": "Une panne d'un grand fournisseur partagé de nuage, de sécurité ou de modèles d'IA interrompt simultanément de nombreux services d'entreprises et d'administrations, et ceux de leurs usagers.",
+      "mecanisme": "Une mise à jour défectueuse ou une défaillance interne se propage à tous les clients qui dépendent du même service ; changer de fournisseur est difficile et la redondance coûte cher. Les pannes citées ne viennent pas de l'IA ; le Haut Conseil de stabilité financière juge toutefois que les prestataires tiers d'IA sont devenus systémiques pour la finance, et le comité européen du risque systémique cite la dépendance à un nombre limité de fournisseurs d'IA.",
+      "touches": "Entreprises et administrations clientes de ces fournisseurs ; leurs usagers et clients.",
+      "beneficiaires": "Organisations ayant payé une redondance ou une solution de repli ; fournisseurs alternatifs.",
+      "penalises": "Organisations dépendant d'un seul fournisseur, souvent pour des raisons de coût ; usagers privés de service pendant la panne.",
+      "ampleur": "5,4 milliards de dollars de pertes financières directes estimées pour 500 grandes entreprises américaines (hors Microsoft) lors de la panne de juillet 2024 ; aucun chiffre français",
+      "nature_du_chiffre": "estimation publiée",
+      "comparaison": "Durées observées : environ 14,5 heures pour la panne d'un grand fournisseur de nuage en octobre 2025, environ 4,4 heures pour l'ensemble des services d'un fournisseur de modèles en décembre 2024 ; 8,5 millions d'appareils touchés en juillet 2024, soit moins de 1 % des appareils concernés.",
+      "formule_et_hypotheses": "Montant repris tel que publié par une société d'assurance paramétrique, partie intéressée ; périmètre américain, sans transposition possible à la France faute de données. Durées calculées à partir des heures de début et de fin publiées par les fournisseurs.",
+      "part_ia": "Aucune pour les pannes observées citées : elles illustrent la dépendance à un fournisseur partagé, pas un effet de l'IA. La place des fournisseurs de modèles dans ces dépendances est une analyse d'autorités, non une observation de panne d'origine IA en France.",
+      "horizon_evenement": "Du 1er janvier 2027 au 31 décembre 2030.",
+      "debut_des_effets": "Immédiat lors de chaque panne.",
+      "duree_des_effets": "De quelques heures à environ 14,5 heures pour les pannes citées (durée de l'interruption, non des conséquences) ; durée des conséquences économiques inconnue.",
+      "reversibilite": "Interruptions réversibles une fois le service rétabli ; la dépendance structurelle ne se réduit que par des choix d'architecture coûteux ou par la régulation.",
+      "enonces": [
+        {"texte": "En octobre 2025, la panne d'un grand fournisseur de nuage a duré du 19 octobre 23 h 48 au 20 octobre 14 h 20, heure du Pacifique.", "statut": "constat"},
+        {"texte": "Le 11 décembre 2024, tous les services d'un fournisseur de modèles d'IA ont été dégradés ou indisponibles pendant plus de quatre heures, après une modification interne.", "statut": "constat"},
+        {"texte": "La mise à jour défectueuse de juillet 2024 a touché environ 8,5 millions d'appareils, moins de 1 % du parc concerné, avec des effets mondiaux.", "statut": "constat"},
+        {"texte": "Les prestataires tiers d'IA sont devenus systémiques pour l'industrie financière, selon le Haut Conseil de stabilité financière.", "statut": "constat"},
+        {"texte": "L'usage d'agents et de modèles partagés pourrait multiplier les services interrompus simultanément lors d'une même panne.", "statut": "effet possible"}
+      ],
+      "acteurs": [
+        {"code": "ACT-ENT-AWS", "type": "décision observée", "levier": "Seul à pouvoir prévenir et réparer une panne de son propre service.", "contraintes": "Désigné prestataire critique dans la finance ; obligations de supervision."},
+        {"code": "ACT-ENT-MICROSOFT", "type": "décision observée", "levier": "Architecture et mises à jour de ses services.", "contraintes": "Désigné prestataire critique dans la finance."},
+        {"code": "ACT-ENT-AGENTS", "type": "décision observée", "levier": "Validation humaine ou action autonome des agents.", "contraintes": "Pas de règle européenne propre aux permissions des agents."},
+        {"code": "ACT-ANSSI", "type": "pouvoir formel", "levier": "Qualification des offres, obligations de sécurité.", "contraintes": "Loi de transposition européenne non encore promulguée."},
+        {"code": "ACT-AMF-ACPR", "type": "pouvoir formel", "levier": "Contrôle des entités financières et de leurs dépendances.", "contraintes": "Supervision directe des prestataires critiques confiée aux autorités européennes."},
+        {"code": "ACT-STA-DECISIONS-DECENTRALISEES", "type": "décision observée", "levier": "Fournisseur unique ou redondance, plan de secours.", "contraintes": "La redondance coûte cher ; effet de milliers de décisions sans décideur unique."}
+      ],
+      "signaux_observables": [
+        "Rapports d'incident publiés par les fournisseurs (durée, services touchés).",
+        "Nombre d'entreprises françaises touchées par une panne, s'il est publié.",
+        "Désignation éventuelle de fournisseurs de modèles comme prestataires critiques.",
+        "Part des organisations disposant d'un second fournisseur ou d'un plan de continuité testé."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/aws_post_event_summary_2025-10.txt", "ligne": 155, "citation": "While the event started at 11:48 PM PDT on October 19 and ended at 2:20 PM PDT on October 20", "ce_que_cela_etablit": "Durée de la panne d'octobre 2025 (environ 14,5 heures)."},
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/openai_incident_2024-12-11.txt", "ligne": 12, "citation": "Between 3:16 PM PST and 7:38 PM PST on December 11, 2024, all OpenAI services experienced significant degradation or complete unavailability.", "ce_que_cela_etablit": "Tous les services d'un fournisseur de modèles interrompus ou dégradés environ 4,4 heures."},
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/cloudflare_outage_2025-11-18.txt", "ligne": 848, "citation": "it was triggered by a change to one of our database systems' permissions", "ce_que_cela_etablit": "La panne de novembre 2025 vient d'un changement interne, non d'une attaque."},
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/crs_r48135_crowdstrike.txt", "ligne": 29, "citation": "about 8.5 million Windows devices, or less than 1% of all Windows devices, were affected by", "ce_que_cela_etablit": "Une petite fraction d'appareils touchés suffit à produire des effets mondiaux."},
+        {"fichier": "preuves-v11/lot12-organisations-donnees/sources/parametrix_crowdstrike_fortune500.txt", "ligne": 24, "citation": "from the CrowdStrike outage on 19 July is $5.4 billion", "ce_que_cela_etablit": "Estimation publiée de pertes directes pour de grandes entreprises américaines, par une société d'assurance."},
+        {"fichier": "preuves-v11/lot12-organisations-acteurs/sources/hcsf_rapport_2026.txt", "ligne": 2235, "citation": "sont devenus des acteurs systémiques pour l’industrie financière, notamment, puisque le défaut de l’un", "ce_que_cela_etablit": "Analyse d'une autorité française : les prestataires tiers d'IA sont systémiques pour la finance."},
+        {"fichier": "preuves-v11/lot12-organisations-acteurs/sources/hcsf_rapport_2026.txt", "ligne": 2236, "citation": "d’eux peut constituer un risque de panne sur une fraction conséquente de l’industrie, d’autant qu’il est", "ce_que_cela_etablit": "Le défaut d'un seul prestataire peut toucher une fraction importante du secteur (risque, non observation)."},
+        {"fichier": "preuves-v11/lot12-stabilite-donnees/sources/esrb_warning_ia_cyber_2026-06.txt", "ligne": 224, "citation": "concentration, y compris les dépendances à l’égard d’un nombre limité de fournisseurs d’IA, eux-mêmes dépendants de", "ce_que_cela_etablit": "Le comité européen du risque systémique cite la concentration sur quelques fournisseurs d'IA, eux-mêmes dépendants du nuage."}
+      ],
+      "limites": "Pannes observées hors IA et hors de France pour les chiffrages ; l'estimation de coût vient d'une source intéressée ; aucun décompte des organisations françaises touchées. La durée de la panne de novembre 2025 citée par le dossier n'a pas été revérifiée au repère indiqué.",
+      "inconnu": "Nombre d'entreprises et d'administrations françaises touchées ; coût en France ; part des usages d'IA reposant sur un seul fournisseur ; effet d'agents autonomes sur la propagation.",
+      "texte_pour_le_lecteur": "Quand beaucoup d'organisations utilisent le même service informatique, une seule erreur peut arrêter des milliers de services en même temps, comme on l'a vu plusieurs fois en 2024 et 2025. Ces pannes ne venaient pas de l'IA, mais les autorités financières estiment que les fournisseurs d'IA créent le même type de dépendance."
+    }
+  ],
+  "lecture_horizontale": {
+    "transformation": "La thématique décrit un déplacement du pouvoir économique vers ceux qui maîtrisent l'IA en interne et vers quelques fournisseurs de nuage, de modèles et d'agents. Les données observées sont des taux d'adoption et des pannes passées ; aucun effet de l'IA sur la survie, les marges ou la concentration n'est mesuré en France.",
+    "conditions_et_bifurcations": [
+      "Les petites entreprises s'équipent-elles et, surtout, développent-elles des usages propres, ou se limitent-elles à des abonnements prêts à l'emploi ?",
+      "Le plan public s'étend-il aux moins de 10 salariés et atteint-il une échelle supérieure à moins de 1 % des petites et moyennes entreprises ?",
+      "Les autorités désignent-elles et contraignent-elles les fournisseurs de nuage et de modèles, ou les délais laissent-ils la dépendance s'installer ?",
+      "Les agents d'achat deviennent-ils un canal majeur, et leurs critères de classement sont-ils transparents ?",
+      "Les organisations exigent-elles une validation humaine et une redondance, ou privilégient-elles le fournisseur unique moins cher ?"
+    ],
+    "evenements_et_reference": [
+      {"evenement": "EVT-ORG-A1", "estimation_de_reference_pct": 50},
+      {"evenement": "EVT-ORG-A2", "estimation_de_reference_pct": 35},
+      {"evenement": "EVT-ORG-A3", "estimation_de_reference_pct": 20},
+      {"evenement": "EVT-ORG-B1", "estimation_de_reference_pct": 65},
+      {"evenement": "EVT-ORG-B2", "estimation_de_reference_pct": 15},
+      {"evenement": "EVT-ORG-B3", "estimation_de_reference_pct": 30},
+      {"evenement": "EVT-ORG-B4", "estimation_de_reference_pct": 25},
+      {"evenement": "EVT-ORG-C1", "estimation_de_reference_pct": 85},
+      {"evenement": "EVT-ORG-C2", "estimation_de_reference_pct": 35},
+      {"evenement": "EVT-ORG-C3", "estimation_de_reference_pct": 80}
+    ],
+    "consequences_et_ampleur": "L'écart d'adoption entre grandes et petites entreprises est mesuré (environ 43 points en 2025) mais ce n'est pas un impact. Le poids des agents dans le commerce n'a pas d'ampleur établie : seul existe un ordre de grandeur actuel du trafic (moins de 5 %) et une simulation de Bascule. Le coût des pannes partagées n'est chiffré que par une estimation américaine intéressée ; aucun chiffre français.",
+    "acteurs_et_leviers": "Les leviers décisifs sont dispersés : dirigeants de petites entreprises (s'équiper ou non), fournisseurs (prix, intégration par défaut, architecture), autorités de concurrence et européennes (désignation, remèdes, avec des délais longs), autorités de cybersécurité et financières (supervision des prestataires critiques), acheteurs publics. Les usagers et petits vendeurs subissent les choix sans représentation directe.",
+    "signaux_et_sources": "Enquête européenne annuelle sur l'usage des technologies dans les entreprises ; avis et décisions de l'Autorité de la concurrence et de la Commission ; rapports d'incident des fournisseurs ; listes européennes de prestataires critiques ; bilans du plan public d'accompagnement.",
+    "pour_qui_favorable_ou_defavorable": "Favorable aux grandes entreprises capables d'internaliser l'IA, aux fournisseurs dominants et, à court terme, aux consommateurs qui gagnent du temps ; défavorable aux petites entreprises distancées, aux petits vendeurs dépendants des agents, aux intermédiaires contournés et aux usagers des services interrompus lors des pannes. Un rattrapage des petites entreprises ou une régulation efficace inverserait une partie de ces effets.",
+    "liens_avec_d_autres_thematiques": [
+      {"vers": "TH-STABILITE", "type": "mécanisme plausible", "appui": "Agents partageant modèle, données ou fournisseur pouvant produire des comportements corrélés ; pannes de fournisseurs partagés.", "incertitude": "Aucun cas observé de comportement corrélé d'agents trouvé ; hypothèse présentée comme telle par son auteur.", "risque_de_double_compte": "Élevé : les pannes de fournisseurs partagés et la loi sur la résilience sont décrites dans les deux thématiques avec des définitions différentes."},
+      {"vers": "TH-FINANCE", "type": "mécanisme plausible", "appui": "Agents → intermédiaires → concentration ; prestataires tiers d'IA jugés systémiques pour la finance.", "incertitude": "Volumes du commerce par agents non mesurés ; risque décrit par les autorités, non constaté.", "risque_de_double_compte": "Moyen : la désignation de prestataires critiques peut figurer aussi dans la thématique finance."},
+      {"vers": "TH-SANTE", "type": "rapprochement thématique", "appui": "Services de santé dépendants d'infrastructures et de fournisseurs partagés.", "incertitude": "Coût de sortie contesté ; réversibilité des hébergements non mesurée.", "risque_de_double_compte": "Faible si les pannes sont comptées une seule fois."},
+      {"vers": "TH-EMPLOI", "type": "mécanisme plausible", "appui": "Adoption par développement interne associée à une hausse de l'emploi dans l'entreprise ; effectifs des agences de voyage en baisse depuis 2006.", "incertitude": "Effet des solutions externes non significatif ; baisse des agences antérieure à l'IA générative.", "risque_de_double_compte": "Moyen pour les effectifs d'intermédiaires."}
+    ]
+  },
+  "remarques_d_audit": [
+    {"evenement": "EVT-ORG-A1", "type": "grandeur fragile", "constat": "L'écart de 64,96 points rapporte une cible publique visant petites, moyennes et intermédiaires à une mesure portant seulement sur les 10-49 ; les deux ne sont pas comparables."},
+    {"evenement": "EVT-ORG-A1", "type": "autre", "constat": "Une enquête déclarative relayée par le Sénat donne 55 % de petites et moyennes entreprises utilisatrices d'IA générative, contre 15 % des 10-49 dans l'enquête européenne : définitions et champs différents, à ne pas comparer ni fusionner."},
+    {"evenement": "EVT-ORG-A1", "type": "autre", "constat": "L'identifiant d'acteur employé pour les dirigeants de petites entreprises désigne, dans le référentiel, les dirigeants de PME industrielles décidant d'achats de robots ; le rattachement est approximatif."},
+    {"evenement": "EVT-ORG-B3", "type": "source qui ne mesure pas l'objet", "constat": "Les conséquences chiffrées (première offre choisie dans 60 à 100 % des cas, redistribution après mise à jour) viennent de marchés simulés et de bancs d'essai, pas du commerce en ligne français."},
+    {"evenement": "EVT-ORG-B3", "type": "autre", "constat": "Le chiffre de près de 25 % de trafic en 2030 est attribué par l'Autorité de la concurrence à certains répondants de sa consultation, pas à sa propre estimation."},
+    {"evenement": "EVT-ORG-B4", "type": "titre qui surinterprète", "constat": "Placé dans le chemin des agents, l'événement peut suggérer une cause IA, alors que la part de l'IA est jugée faible et que les effectifs baissaient déjà de 31 973 en 2006 à 26 713 en 2019."},
+    {"evenement": "EVT-ORG-C1", "type": "autre", "constat": "Parmi les pannes citées en appui, seule celle d'octobre 2025 dépasse le seuil de huit heures ; les autres illustrent le mécanisme sans atteindre le seuil."},
+    {"evenement": "EVT-ORG-C2", "type": "autre", "constat": "La source de référence sur le règlement financier n'a pas de fichier ; la liste européenne de prestataires critiques lue ne contient que des fournisseurs de nuage, aucun éditeur de modèles, ce qui est cohérent avec le dossier."},
+    {"evenement": "EVT-ORG-C3", "type": "autre", "constat": "Même loi que l'événement de promulgation de la thématique stabilité, avec une échéance (30 juin 2027 contre 31 mars 2027) et une population (20 000 contre 15 000 entités) différentes : risque de double compte et d'incohérence."}
+  ],
+  "quebec_canada": "sans objet",
+  "pieces_manquantes": [
+    "Source de la part de 78 % de petites utilisatrices passant par des abonnements à des outils prêts à l'emploi : non localisée dans les pièces lues.",
+    "Texte de la circulaire d'achat public de février 2026 (signalé non lu par le dossier).",
+    "Fichier de la référence sur le règlement européen de résilience opérationnelle numérique dans la finance (aucun fichier indiqué)."
+  ],
+  "recherches_infructueuses": [
+    "Recherche dans les pièces d'un chiffre du nombre d'entreprises françaises touchées par les pannes de 2024-2025 : aucun résultat."
+  ],
+  "ce_qui_n_a_pas_ete_fait": "Aucune recherche en ligne. Les événements A1, A3, B1, B2, B4, C2 et C3 n'ont pas fait l'objet d'une fiche ; leurs sources n'ont été vérifiées que ponctuellement. La durée de la panne de novembre 2025 et l'étude professionnelle sur le commerce agentique (ligne trop longue pour être citée) n'ont pas été citées. Aucune transposition étrangère chiffrée n'a été faite."
+}

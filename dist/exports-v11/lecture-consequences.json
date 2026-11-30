@@ -1,0 +1,1773 @@
+{
+  "as_of": "2026-11-27",
+  "categories": {
+    "work": {
+      "title": "Emploi, revenus du travail et temps de vie",
+      "description": "Postes, accès à l’emploi, rémunérations, horaires et répartition du travail."
+    },
+    "wealth": {
+      "title": "Partage des richesses et financement collectif",
+      "description": "Pouvoir d’achat, patrimoine, profits, protection sociale et finances publiques."
+    },
+    "services": {
+      "title": "Santé, accès aux services et qualité de vie",
+      "description": "Soins, autonomie, mobilité, accompagnement et disponibilité des services."
+    },
+    "capabilities": {
+      "title": "Compétences, autonomie et relations humaines",
+      "description": "Apprentissage, capacité d’agir, inclusion et liens entre les personnes."
+    },
+    "power": {
+      "title": "Droits, information et rapports de pouvoir",
+      "description": "Décisions, transparence, influence, surveillance et dépendances."
+    },
+    "resources": {
+      "title": "Énergie, eau et pressions sur les territoires",
+      "description": "Volumes consommés, efficacité, infrastructures et arbitrages entre usages."
+    },
+    "production": {
+      "title": "Production, découverte et activité économique",
+      "description": "Capacités nouvelles, innovation, diffusion et débouchés."
+    },
+    "continuity": {
+      "title": "Sécurité, risques et continuité des systèmes",
+      "description": "Fiabilité, incidents, résilience, stabilité financière et capacités de contrôle."
+    }
+  },
+  "events": {
+    "EVT-EMP-T1": {
+      "category": "production",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "enquête TIC 2029, publiée en 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-T2": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "medium",
+      "year": 2031,
+      "source_horizon": "comptes nationaux publiés en 2031",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-A1": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "dernière mise à jour publiée avant fin 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-A2": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "année 2029, publiée en 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-A3": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2031,
+      "source_horizon": "moyenne annuelle 2030, publiée en 2031",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-A4": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2031,
+      "source_horizon": "31 décembre 2030, publié en 2031",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-A5": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "31 décembre 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-A6": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "du 1er janvier 2027 au 31 décembre 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium",
+        "short"
+      ]
+    },
+    "EVT-EMP-A7": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "projets de loi de finances pour 2028, 2029 et 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium",
+        "short"
+      ]
+    },
+    "EVT-EMP-A8": {
+      "category": "work",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "2e trimestre 2030, publié à l’automne 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-A9": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "année 2029, publiée en 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-B1": {
+      "category": "work",
+      "scope": "system",
+      "term": "long",
+      "year": 2035,
+      "source_horizon": "31 décembre 2030 (et 31 décembre 2035)",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "long",
+        "medium"
+      ]
+    },
+    "EVT-EMP-B2": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "dernière mesure publiée avant fin 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-B3": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "accords déposés avant le 31 décembre 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-B4": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2031,
+      "source_horizon": "année 2030, publiée en 2031",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-B5": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "medium",
+      "year": 2031,
+      "source_horizon": "année 2030, publiée en 2031",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-C1": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "publication avant fin 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-C2": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "moyenne annuelle 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-C3": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "édition 2030 de l’étude",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EMP-C4": {
+      "category": "services",
+      "scope": "system",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "rapport publié avant fin 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-RES-T1": {
+      "category": "resources",
+      "scope": "system",
+      "term": "medium",
+      "year": 2031,
+      "source_horizon": "année 2030, publiée en 2031",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-RES-T2": {
+      "category": "resources",
+      "scope": "system",
+      "term": "medium",
+      "year": 2031,
+      "source_horizon": "fin décembre 2030, publié début 2031",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-RES-A1": {
+      "category": "resources",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "du 1er janvier 2027 au 31 décembre 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium",
+        "short"
+      ]
+    },
+    "EVT-RES-A2": {
+      "category": "resources",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "avant fin 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-RES-A3": {
+      "category": "resources",
+      "scope": "system",
+      "term": "medium",
+      "year": 2031,
+      "source_horizon": "année 2029, publiée en 2031",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-RES-A4": {
+      "category": "resources",
+      "scope": "system",
+      "term": "medium",
+      "year": 2031,
+      "source_horizon": "année 2029, publiée en 2031",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-RES-B1": {
+      "category": "resources",
+      "scope": "system",
+      "term": "medium",
+      "year": 2031,
+      "source_horizon": "année 2029, publiée en 2031",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-RES-B2": {
+      "category": "resources",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-RES-B3": {
+      "category": "resources",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-RES-B4": {
+      "category": "resources",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "année 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-RES-C1": {
+      "category": "resources",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-RES-C2": {
+      "category": "resources",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "avant fin 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-RES-C3": {
+      "category": "resources",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "avant fin 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-VAL-T1": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "medium",
+      "year": 2031,
+      "source_horizon": "année 2030, publiée en 2031",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-VAL-A1": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "année 2029, publiée en 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-VAL-A2": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "prochaine enquête Patrimoine publiée avant fin 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-VAL-A3": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "année 2029, publiée en 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-VAL-A4": {
+      "category": "wealth",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-VAL-B1": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "medium",
+      "year": 2031,
+      "source_horizon": "moyenne 2026-2030, publiée en 2031",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium",
+        "short"
+      ]
+    },
+    "EVT-VAL-B2": {
+      "category": "wealth",
+      "scope": "group",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "année 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-VAL-C1": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "avant le 31 décembre 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-VAL-C2": {
+      "category": "production",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 30 juin 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-VAL-C3": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "avant le 31 décembre 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-VAL-C4": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "année 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-ORG-A1": {
+      "category": "production",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "enquête 2029, publiée en 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-ORG-A2": {
+      "category": "wealth",
+      "scope": "group",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "enquête 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-ORG-A3": {
+      "category": "production",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-ORG-B1": {
+      "category": "power",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-ORG-B2": {
+      "category": "power",
+      "scope": "system",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "année 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-ORG-B3": {
+      "category": "production",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "année 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-ORG-B4": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "31 décembre 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-ORG-C1": {
+      "category": "continuity",
+      "scope": "organisation",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "du 1er janvier 2027 au 31 décembre 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium",
+        "short"
+      ]
+    },
+    "EVT-ORG-C2": {
+      "category": "continuity",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-ORG-C3": {
+      "category": "continuity",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 30 juin 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POU-A1": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "enquête 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-POU-A2": {
+      "category": "power",
+      "scope": "system",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "moyenne 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-POU-A3": {
+      "category": "power",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "avant le 31 décembre 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-POU-B1": {
+      "category": "power",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "octobre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POU-B2": {
+      "category": "power",
+      "scope": "group",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "édition 2029 de l’enquête",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-POU-B3": {
+      "category": "power",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "rapports publiés avant fin 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POU-B4": {
+      "category": "work",
+      "scope": "group",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "année 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-POU-C1": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POU-C2": {
+      "category": "wealth",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "recensement publié avant fin 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POU-C3": {
+      "category": "power",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POU-D1": {
+      "category": "work",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "année 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-AUT-A1": {
+      "category": "production",
+      "scope": "organisation",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "mesure publiée avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-AUT-A2": {
+      "category": "production",
+      "scope": "organisation",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "résultat publié avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-AUT-A3": {
+      "category": "production",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "31 décembre 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-AUT-A4": {
+      "category": "power",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 2 août 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-AUT-B1": {
+      "category": "power",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-AUT-B2": {
+      "category": "continuity",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-AUT-B3": {
+      "category": "continuity",
+      "scope": "organisation",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "du 1er janvier 2027 au 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-AUT-C1": {
+      "category": "continuity",
+      "scope": "system",
+      "term": "medium",
+      "year": 2030,
+      "source_horizon": "avant le 31 décembre 2030",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-AUT-C2": {
+      "category": "continuity",
+      "scope": "organisation",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "du 1er janvier 2027 au 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-AUT-C3": {
+      "category": "production",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-EDU-A1": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "constat publié avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-EDU-A2": {
+      "category": "capabilities",
+      "scope": "organisation",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "publication avant le 31 décembre 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EDU-A3": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "chiffre publié avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-EDU-B1": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "session 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-EDU-B2": {
+      "category": "capabilities",
+      "scope": "system",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "avant le 31 décembre 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EDU-B3": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "avant le 31 décembre 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EDU-C1": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "session 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-EDU-C2": {
+      "category": "capabilities",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-IND-A1": {
+      "category": "production",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 mars 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-IND-A2": {
+      "category": "production",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "année 2027, publiée en 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-IND-A3": {
+      "category": "services",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "année 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-IND-A4": {
+      "category": "production",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "enquête 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-IND-B1": {
+      "category": "work",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "année 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-IND-B2": {
+      "category": "work",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "bilan de l’année 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-IND-B3": {
+      "category": "production",
+      "scope": "system",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "année 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-IND-B4": {
+      "category": "production",
+      "scope": "organisation",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "fin 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-IND-C1": {
+      "category": "services",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-IND-C2": {
+      "category": "production",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "année 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POP-A1": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "enquête 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POP-A2": {
+      "category": "services",
+      "scope": "organisation",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POP-A3": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "enquête 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POP-B1": {
+      "category": "services",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "fin 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POP-B2": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "enquête 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POP-C1": {
+      "category": "services",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POP-C2": {
+      "category": "work",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "enquête 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-POP-C3": {
+      "category": "services",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "bilan au 31 janvier 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SCI-A1": {
+      "category": "services",
+      "scope": "organisation",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "avant le 31 décembre 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-SCI-A2": {
+      "category": "production",
+      "scope": "organisation",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SCI-A3": {
+      "category": "production",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "année 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SCI-A4": {
+      "category": "production",
+      "scope": "organisation",
+      "term": "medium",
+      "year": 2029,
+      "source_horizon": "avant le 31 décembre 2029",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "medium"
+      ]
+    },
+    "EVT-SCI-B1": {
+      "category": "services",
+      "scope": "organisation",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SCI-B2": {
+      "category": "production",
+      "scope": "organisation",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "exercice 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SCI-C1": {
+      "category": "power",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "étude publiée avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SCI-C2": {
+      "category": "continuity",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-FIN-A1": {
+      "category": "power",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "au 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-FIN-A2": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "enquête 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-FIN-B1": {
+      "category": "continuity",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-FIN-B2": {
+      "category": "production",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-FIN-B3": {
+      "category": "continuity",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-FIN-B4": {
+      "category": "continuity",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-FIN-C1": {
+      "category": "continuity",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-FIN-C2": {
+      "category": "wealth",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "année 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-FIN-D1": {
+      "category": "wealth",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "année 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SAN-A1": {
+      "category": "services",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SAN-A2": {
+      "category": "services",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SAN-A3": {
+      "category": "services",
+      "scope": "organisation",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SAN-B1": {
+      "category": "services",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "données 2026, publiées avant fin 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SAN-B2": {
+      "category": "wealth",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SAN-C1": {
+      "category": "services",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SAN-C2": {
+      "category": "services",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "bilan publié avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-SAN-D1": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "année 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-STA-A1": {
+      "category": "continuity",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 mars 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-STA-A2": {
+      "category": "continuity",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "année 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-STA-A3": {
+      "category": "power",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "année 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-STA-B1": {
+      "category": "continuity",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "avant le 31 décembre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-STA-B2": {
+      "category": "continuity",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "baromètre 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-STA-B3": {
+      "category": "continuity",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "année 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-STA-C1": {
+      "category": "continuity",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-STA-C2": {
+      "category": "wealth",
+      "scope": "system",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "année 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-LIE-A1": {
+      "category": "services",
+      "scope": "organisation",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-LIE-A2": {
+      "category": "services",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "prochaine édition du baromètre, publiée avant fin 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-LIE-B1": {
+      "category": "power",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-LIE-B2": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "enquête publiée avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-LIE-B3": {
+      "category": "power",
+      "scope": "system",
+      "term": "short",
+      "year": 2028,
+      "source_horizon": "avant le 31 décembre 2028",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-LIE-C1": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "étude 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-LIE-C2": {
+      "category": "capabilities",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "étude 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-LIE-D1": {
+      "category": "services",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "année 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    },
+    "EVT-LIE-D2": {
+      "category": "services",
+      "scope": "group",
+      "term": "short",
+      "year": 2027,
+      "source_horizon": "fin 2027",
+      "rationale": "Raccordement éditorial au périmètre et aux conséquences de l’événement ; pas une estimation de gravité.",
+      "duration": "Durée des effets non standardisée dans le corpus ; voir « quand » dans la fiche.",
+      "terms": [
+        "short"
+      ]
+    }
+  },
+  "scope_labels": {
+    "system": "Société ou système",
+    "group": "Secteur, territoire ou groupe",
+    "organisation": "Organisation ou expérimentation"
+  },
+  "term_labels": {
+    "short": "Court terme · ≤ 2028",
+    "medium": "Moyen terme · 2029–2031",
+    "long": "Long terme · ≥ 2032",
+    "unknown": "Horizon à préciser"
+  },
+  "method": "Classement éditorial révisable des conséquences et de la portée étudiée. Horizon : année la plus tardive de l’échéance du dossier, qui peut être une date de publication. Ne mesure ni la durée des effets, ni une gravité, ni une importance morale."
+}

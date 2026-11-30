@@ -1,0 +1,135 @@
+{
+ "identifiant": "EVT-EMP-B3-V2",
+ "version_1": "EVT-EMP-B3",
+ "statut": "proposé, non adopté",
+ "prevision_active": false,
+ "estimation": null,
+ "estimateur": null,
+ "origine": "décompte documentaire Bascule du 28 novembre 2026, base publique des accords d’entreprise (DILA)",
+ "date": "2026-11-28",
+ "limite": "définition recommandée ; conventions présentées comme propositions ; seuil non arrêté",
+ "titre": "Des accords d’entreprise engagent l’employeur sur l’emploi ou le temps de travail face à l’IA",
+ "definition": "Au 30 juin 2031, un décompte reproductible de la base publique des accords d’entreprise recense au moins N engagements distincts, pris dans des accords d’entreprise ou de groupe signés du 1er janvier 2026 au 31 décembre 2030, par lesquels l’employeur s’oblige, avec une date ou un chiffre portant sur l’emploi ou sur le temps de travail, dans une clause que le texte rattache explicitement à l’intelligence artificielle comme cause du risque ou du gain visé, quel que soit l’emplacement de cette clause.",
+ "seuil": {
+  "valeur": null,
+  "etat": "non arrêté",
+  "raison": "Aucun fondement ne permet de choisir N : un seul relevé existe, il compte un engagement certain depuis 2017 et aucun signé depuis 2026 ; il ne donne aucun rythme.",
+  "consequences": [
+   "Aucune estimation ne peut être écrite tant que N n’est pas arrêté : la probabilité dépend directement de N.",
+   "Reprendre le seuil de 20 de la version 1 serait un choix arbitraire : la version 1 comptait des accords « portant sur l’IA », la version 2 compterait des engagements.",
+   "Une estimation par paliers reste possible plus tard, comme pour d’autres événements du corpus, mais chaque palier devra être justifié.",
+   "Un second relevé, après quelques mois, donnerait un premier rythme observé."
+  ]
+ },
+ "conventions_proposees": [
+  {
+   "sujet": "critère",
+   "regle": "le critère porte sur une clause explicitement rattachée à l’IA, quel que soit son emplacement ; le titre et les intitulés ne sont qu’un sous-décompte",
+   "effet_sur_le_decompte_actuel": "lecture B : 1 certain et 4 douteux, toutes dates ; lecture A : 1 certain et 1 douteux"
+  },
+  {
+   "sujet": "familles",
+   "regle": "emploi et temps de travail sont suivis séparément",
+   "effet_sur_le_decompte_actuel": "emploi : 1 certain, 3 douteux ; temps de travail : 1 douteux"
+  },
+  {
+   "sujet": "partage des gains",
+   "regle": "suivi distinct, hors seuil, avec sa limite : intéressement et participation ne sont pas publiés",
+   "effet_sur_le_decompte_actuel": "aucun engagement de partage de gains de productivité trouvé ; trois engagements de droits d’auteur ou voisins tenus à part"
+  },
+  {
+   "sujet": "flux et stock",
+   "regle": "l’événement compte le flux des engagements signés de 2026 à 2030 ; le stock antérieur encore en vigueur est publié à part",
+   "effet_sur_le_decompte_actuel": "flux à ce jour : 0 certain, 2 douteux ; stock antérieur vérifiable : 1 certain, en vigueur jusqu’au 26 juin 2027"
+  },
+  {
+   "sujet": "unités",
+   "regle": "quatre nombres sont publiés : textes, accords (un accord et ses avenants comptent pour un), engagements distincts, entreprises ou groupes ; le seuil porte sur les engagements",
+   "effet_sur_le_decompte_actuel": "15 engagements relus, dans 15 textes, 14 accords, 13 entreprises"
+  },
+  {
+   "sujet": "accords mixtes",
+   "regle": "un accord qui organise des départs est identifié comme tel, sans exclusion automatique",
+   "effet_sur_le_decompte_actuel": "2 des 4 engagements douteux sont dans des accords mixtes"
+  },
+  {
+   "sujet": "procédure",
+   "regle": "les obligations de procédure (étude, diagnostic, groupe de travail, négociation à ouvrir) sont comptées à part des engagements substantiels",
+   "effet_sur_le_decompte_actuel": "6 obligations de procédure relues, dont 5 signées depuis 2026"
+  },
+  {
+   "sujet": "lien avec l’IA",
+   "regle": "l’IA doit être la cause visée par la clause ; un engagement où l’IA n’est qu’un métier ou une compétence recrutés ne compte pas comme certain",
+   "effet_sur_le_decompte_actuel": "deux cas classés douteux pour cette raison"
+  },
+  {
+   "sujet": "portée restreinte",
+   "regle": "une clause limitée aux mesures dues « exclusivement » à l’IA compte, avec cette restriction signalée",
+   "effet_sur_le_decompte_actuel": "c’est le cas du seul engagement certain"
+  }
+ ],
+ "regle_des_avenants": {
+  "principe": "Un engagement est compté une seule fois, à la date de signature du premier texte publié qui le contient.",
+  "cas": [
+   {
+    "cas": "l’avenant répète l’engagement, ou en modifie un chiffre ou le terme",
+    "traitement": "nouvelle version du même engagement ; aucun compte supplémentaire ; la date d’origine est conservée",
+    "exemple": "avenant n° 2 de Schneider Electric, qui porte 14 recrutements à 18"
+   },
+   {
+    "cas": "l’avenant, signé dans la fenêtre, ajoute à un accord antérieur un engagement qui n’y figurait pas",
+    "traitement": "engagement nouveau, daté de l’avenant ; il entre dans le flux, même si l’accord initial est antérieur à 2026 ; la comparaison avec le texte antérieur est jointe",
+    "exemple": "aucun cas établi à ce jour"
+   },
+   {
+    "cas": "l’accord initial n’est pas lisible (antérieur à la base, non publié)",
+    "traitement": "engagement d’« origine indéterminée » : compté à part, ni dans le flux ni exclu ; il peut rendre l’issue « indéterminé »",
+    "exemple": "avenant Lefebvre Dalloz de 2026 à un accord de 2016"
+   },
+   {
+    "cas": "l’avenant proroge dans la fenêtre un engagement antérieur",
+    "traitement": "reste dans le stock antérieur en vigueur ; n’entre pas dans le flux",
+    "exemple": "aucun cas établi à ce jour"
+   },
+   {
+    "cas": "le même engagement est énoncé dans deux textes du même jour",
+    "traitement": "un engagement, deux textes",
+    "exemple": "Airbus Defence and Space, 5 mars 2025"
+   }
+  ]
+ },
+ "issues": {
+  "réalisé": "À la date d’arrêt, la liste publiée contient au moins N engagements classés « certains » après relecture par une personne, signés dans la fenêtre.",
+  "non réalisé": "À la date d’arrêt, le total des engagements certains et douteux reste inférieur à N, et les exigences de couverture sont toutes remplies.",
+  "indéterminé": "Le nombre d’engagements certains est inférieur à N, mais le seuil serait atteint en comptant les douteux ou ceux d’origine indéterminée.",
+  "non vérifiable": "Le décompte n’a pas été fait, la base n’est plus lisible en texte intégral, ou une exigence de couverture manque. Ce n’est pas un événement faux."
+ },
+ "exigences_de_couverture_pour_conclure_non_realise": [
+  "La recherche porte sur toute la base, archive globale et mises à jour, jusqu’à la date d’arrêt.",
+  "Les motifs convenus sont appliqués au texte entier, sigle seul compris, et tout texte où ils apparaissent est lu.",
+  "Les clauses retenues et douteuses sont relues en texte intégral par une personne.",
+  "Le nombre de documents sans texte, la part de publications partielles et les accords cités mais absents sont publiés avec le résultat.",
+  "Un second relevé, douze mois après la date d’arrêt, confirme le résultat malgré les diffusions tardives.",
+  "La conclusion est écrite « non réalisé dans les textes publiés et examinés », jamais « aucun engagement en France »."
+ ],
+ "ne_compte_pas": [
+  "formule d’intention ou principe sans date ni chiffre",
+  "constat ou exposé des motifs",
+  "demande syndicale reproduite sans acceptation écrite",
+  "thème de négociation à venir",
+  "obligation de procédure (comptée à part)",
+  "formation, droits d’auteur, déconnexion (suivis à part)",
+  "sigle dont le sens n’est pas établi par le texte"
+ ],
+ "arbitrages_restants": [
+  "Le seuil N.",
+  "Seuil unique sur emploi et temps de travail réunis, ou un seuil par famille.",
+  "La date de début et la date d’arrêt.",
+  "Garder ou retirer le partage des gains du suivi.",
+  "Compter ou non une clause à portée restreinte comme certaine.",
+  "Le traitement des engagements d’origine indéterminée dans l’issue.",
+  "Qui relit : la personne chargée de la relecture des cas retenus et douteux.",
+  "Le sort de la version 1 si la version 2 est adoptée : jugée sur sa définition initiale, ou marquée « non vérifiable : définition remplacée »."
+ ],
+ "rapport_a_la_version_1": "La version 1 garde sa définition, ses estimations et son historique. Son estimation de 45 % ne se transpose pas : elle portait sur 20 accords « portant sur l’IA », non sur des engagements définis comme ici."
+}

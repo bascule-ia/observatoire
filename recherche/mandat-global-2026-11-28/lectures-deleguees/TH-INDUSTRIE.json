@@ -1,0 +1,215 @@
+{
+  "thematique": "TH-INDUSTRIE",
+  "fiches": [
+    {
+      "id": "TH-INDUSTRIE-C1",
+      "evenements": ["EVT-IND-A2"],
+      "chemin": "BR-IND-A",
+      "pourquoi": "La réallocation de l'emploi des entreprises qui s'équipent vers celles qui ne s'équipent pas fait basculer un même événement (la reprise des installations de robots) du chemin « travail amélioré » vers le chemin « emplois déplacés », et les deux études françaises disponibles divergent sur le solde.",
+      "consequence": "Les entreprises qui installent des robots gagnent des emplois et de la valeur ajoutée, mais une partie de ce gain se fait au détriment de leurs concurrentes ; le solde pour l'emploi de la branche est négatif selon une étude, positif dans les branches exposées à la concurrence internationale selon une autre.",
+      "mecanisme": "L'automatisation réduit les coûts relatifs de l'entreprise qui s'équipe ; elle gagne des parts de marché et embauche, tandis que ses concurrentes perdent valeur ajoutée et emplois. Au sein des entreprises qui s'équipent, la part de la main-d'œuvre et celle des ouvriers de production diminuent. Si les concurrentes évincées sont étrangères, le solde national peut être positif.",
+      "touches": "Salariés des entreprises industrielles, en particulier ouvriers de production ; salariés des concurrentes non équipées, notamment PME.",
+      "beneficiaires": "Entreprises qui s'équipent, plus grandes et en croissance plus rapide ; leurs salariés en emploi ; consommateurs, par des prix plus bas selon l'une des deux études.",
+      "penalises": "Salariés des entreprises concurrentes qui ne s'équipent pas ; ouvriers de production, dont la part baisse dans les entreprises qui s'équipent.",
+      "ampleur": "baisse de 3,2 % de l'emploi de la branche associée à une hausse de 20 points de l'adoption de robots (entreprises manufacturières françaises, 2010-2015), selon une étude ; élasticité de l'emploi à l'automatisation de 0,28, positive à tous les niveaux, selon une autre (1994-2015)",
+      "nature_du_chiffre": "estimation publiée",
+      "comparaison": "598 entreprises sur 55 390 ont acheté des robots entre 2010 et 2015, mais pèsent 20 % de l'emploi et de la valeur ajoutée manufacturiers. En 2025, la France a installé 4 500 robots industriels ; sa densité est de 197 robots pour 10 000 salariés contre 240 en moyenne dans l'Union.",
+      "formule_et_hypotheses": "Aucun calcul de Bascule : les deux chiffres sont repris tels que publiés. Les deux études portent sur la robotique et l'automatisation classiques, sur des périodes et des méthodes différentes (achats de robots identifiés par plusieurs sources d'un côté ; études d'événements et instrument fondé sur les fournisseurs étrangers d'équipements de l'autre).",
+      "part_ia": "Robots classiques pour l'essentiel ; la part due à l'IA n'est pas mesurée. L'application de ces résultats à des robots dotés d'IA est une hypothèse.",
+      "horizon_evenement": "Installations de l'année 2027, publiées en 2028 (seuils de 4 500 puis 5 500 robots).",
+      "debut_des_effets": "Les effets estimés portent sur 2010-2015 et 1994-2015 ; pour une reprise des installations en 2027, début inconnu.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Les pertes de parts de marché des concurrentes peuvent conduire à des fermetures de sites, peu réversibles localement ; non mesuré dans les pièces.",
+      "enonces": [
+        {"texte": "Les entreprises manufacturières françaises qui ont adopté des robots entre 2010 et 2015 ont augmenté leur emploi, au détriment de leurs concurrentes.", "statut": "constat"},
+        {"texte": "Une étude estime qu'une hausse de 20 points de l'adoption de robots est associée à une baisse de 3,2 % de l'emploi de la branche.", "statut": "constat"},
+        {"texte": "Une autre étude, sur 1994-2015, trouve un effet positif de l'automatisation sur l'emploi à tous les niveaux, significatif au niveau de la branche seulement dans les branches exposées à la concurrence internationale.", "statut": "constat"},
+        {"texte": "Si les installations de robots repartent, les gains d'emploi des entreprises équipées pourraient s'accompagner de pertes chez leurs concurrentes françaises.", "statut": "effet possible"},
+        {"texte": "Le solde dépend de la part des concurrents évincés qui sont étrangers.", "statut": "hypothèse de Bascule"}
+      ],
+      "acteurs": [
+        {"code": "ACT-DIRIGEANTS-TPE", "type": "décision observée", "levier": "Décident d'investir ou non dans des robots ; environ 2 400 entreprises ont utilisé l'avantage fiscal de 2019-2020.", "contraintes": "Trésorerie, accès au crédit, compétences d'intégration."},
+        {"code": "ACT-MIN-ECO", "type": "pouvoir formel", "levier": "Proposer des avantages fiscaux ciblés ou généraux, conditionnés ou non.", "contraintes": "Finances publiques ; entreprises déficitaires peu sensibles à un avantage fiscal."},
+        {"code": "ACT-BPI", "type": "pouvoir formel", "levier": "Prêts à la robotisation et choix de ciblage.", "contraintes": "Évaluations antérieures soulignant un ciblage insuffisant."},
+        {"code": "ACT-DONNEURS-ORDRE", "type": "influence", "levier": "Imposent cadences et standards aux sous-traitants, ce qui peut pousser ou exclure des PME.", "contraintes": "Décisions décentralisées, non observées."},
+        {"code": "ACT-IND-FED-SYND-METAUX", "type": "influence", "levier": "Négociation sur l'introduction des équipements et l'emploi.", "contraintes": "Pas de prise sur les concurrentes non équipées."}
+      ],
+      "signaux_observables": [
+        "Installations annuelles de robots en France publiées par la fédération internationale de robotique.",
+        "Part des entreprises manufacturières utilisant des robots (enquête européenne sur le numérique dans les entreprises).",
+        "Évolution de l'emploi par branche et concentration des parts de marché.",
+        "Évaluation d'un éventuel nouveau suramortissement, entreprise par entreprise."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/acemoglu_lelarge_restrepo_nber_w26738.txt", "ligne": 50, "citation": "have adopted robots between 2010 and 2015, but these firms account for 20% of manufacturing", "ce_que_cela_etablit": "Concentration de l'adoption : peu d'entreprises, mais un cinquième de l'emploi manufacturier."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/acemoglu_lelarge_restrepo_nber_w26738.txt", "ligne": 54, "citation": "comes at the expense of their competitors (as automation reduces their relative costs). We show", "ce_que_cela_etablit": "L'expansion des entreprises qui s'équipent se fait au détriment de leurs concurrentes."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/acemoglu_lelarge_restrepo_nber_w26738.txt", "ligne": 98, "citation": "accounts for the positive firm-level impact of robots. Firms whose competitors adopt", "ce_que_cela_etablit": "La réallocation explique l'effet positif au niveau de l'entreprise."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/acemoglu_lelarge_restrepo_nber_w26738.txt", "ligne": 101, "citation": "a 20 percentage point increase in robot adoption (as in our sample) is associated with a", "ce_que_cela_etablit": "Ordre de grandeur de l'effet négatif sur l'emploi de branche (suite : baisse de 3,2 %)."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/acemoglu_lelarge_restrepo_nber_w26738.txt", "ligne": 52, "citation": "declines in labor share and the share of production workers in employment, and increases in value", "ce_que_cela_etablit": "Baisse de la part des ouvriers de production dans les entreprises qui s'équipent."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/oa_aghion_automation_france.txt", "ligne": 7, "citation": "At all levels of analysis —plant, firm, and industry —the estimated impact of automation on employment is positive, even for unskilled industrial workers.", "ce_que_cela_etablit": "Résultat opposé sur le solde : effet positif à tous les niveaux, sur 1994-2015."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/oa_aghion_automation_france.txt", "ligne": 7, "citation": "the industry-level employment response to automation is positive and significant only in industries that face international competition", "ce_que_cela_etablit": "Le solde positif dépend de l'éviction de concurrents étrangers."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/ifr_pr_eu27_2026.txt", "ligne": 43, "citation": "France and Spain follow, both with an EU market share of 7%. France installed 4,500 industrial", "ce_que_cela_etablit": "Niveau des installations de 2025, point de départ de l'événement."}
+      ],
+      "limites": "Les deux études portent sur des robots et équipements classiques, avant l'IA récente ; elles divergent sur le solde de branche et ne sont pas réconciliées dans les pièces. Seul le résumé de la seconde a été lu.",
+      "inconnu": "Effet de robots dotés d'IA ; part des concurrents évincés qui sont français ; usage des robots après 2022.",
+      "texte_pour_le_lecteur": "En France, les usines qui s'équipent de robots embauchent davantage, mais une partie de ces emplois est prise à leurs concurrentes qui ne s'équipent pas. Une étude trouve un solde négatif pour l'ensemble de la branche, une autre un solde positif quand les concurrents perdants sont étrangers."
+    },
+    {
+      "id": "TH-INDUSTRIE-C2",
+      "evenements": ["EVT-IND-B4"],
+      "chemin": "BR-IND-B",
+      "pourquoi": "Les intérimaires qui tiennent les postes pénibles visés par les premiers robots humanoïdes forment une population sans représentation dans l'entreprise utilisatrice, et leur emploi est compté hors de l'industrie, ce qui rend la perte invisible dans les statistiques industrielles.",
+      "consequence": "Des robots humanoïdes remplacent des tâches de manutention pénibles aujourd'hui souvent confiées à des intérimaires : moins de pénibilité, mais des missions d'intérim qui disparaissent sans plan social et sans trace dans l'emploi industriel.",
+      "mecanisme": "Un constructeur automobile déploie des robots humanoïdes sur des tâches lourdes (manutention de pneus) que, selon le fabricant, il confie le plus souvent à des intérimaires ; la fin de missions d'intérim n'entre pas dans les procédures de licenciement collectif ; les intérimaires sont comptés dans les services par la statistique trimestrielle.",
+      "touches": "Intérimaires ouvriers de l'industrie automobile, plus souvent des hommes et des jeunes ; bassins à fort recours à l'intérim industriel.",
+      "beneficiaires": "Constructeur et fabricant du robot ; salariés permanents redirigés vers d'autres tâches selon le constructeur ; opérateurs exposés aux charges lourdes, si la pénibilité baisse.",
+      "penalises": "Intérimaires dont les missions ne seraient pas renouvelées ; agences d'intérim des bassins concernés.",
+      "ampleur": "non établie ; contexte : environ dix robots visés fin 2026 puis 350 fin 2027 dans des usines françaises et espagnoles d'un constructeur ; l'industrie emploie un tiers des intérimaires en France",
+      "nature_du_chiffre": "contexte",
+      "comparaison": "Environ 7 000 humanoïdes de grande taille ont été vendus dans le monde en 2025 ; 350 robots en représenteraient 5 % (calcul de Bascule). Le constructeur compte 11 000 robots classiques dans ses usines.",
+      "formule_et_hypotheses": "Aucun calcul d'emplois : ni le nombre de postes par robot, ni la part d'intérimaires sur ces postes, ni la répartition entre France et Espagne ne sont publiés.",
+      "part_ia": "Par construction : les robots humanoïdes reposent sur l'IA pour percevoir et adapter leurs gestes.",
+      "horizon_evenement": "Fin 2027 (seuils de 100 puis 350 robots).",
+      "debut_des_effets": "Essais en cours dans une usine du Nord en 2026 ; effets sur l'intérim : inconnus.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Réversible si les robots ne tiennent pas leurs promesses de fiabilité ; les missions d'intérim peuvent reprendre, sans garantie pour les mêmes personnes.",
+      "enonces": [
+        {"texte": "Le constructeur vise une dizaine de robots humanoïdes fin 2026 puis 350 fin 2027 dans ses usines françaises et espagnoles.", "statut": "constat"},
+        {"texte": "Selon le fabricant du robot, le constructeur embauche le plus souvent des intérimaires pour les tâches manuelles pénibles impliquant des charges lourdes.", "statut": "constat"},
+        {"texte": "Dans la statistique trimestrielle de l'emploi, les intérimaires sont comptés dans le tertiaire marchand, quel que soit le secteur de leur mission.", "statut": "constat"},
+        {"texte": "L'industrie emploie un tiers des intérimaires en France, la moitié dans les Pays de la Loire.", "statut": "constat"},
+        {"texte": "Le remplacement de tâches pénibles par des humanoïdes réduirait d'abord le recours à l'intérim plutôt que l'emploi permanent.", "statut": "effet possible"},
+        {"texte": "Une réduction de l'intérim industriel ne serait visible ni dans l'emploi industriel publié ni dans les procédures de licenciement collectif.", "statut": "hypothèse de Bascule"}
+      ],
+      "acteurs": [
+        {"code": "ACT-IND-ENT-RENAULT", "type": "décision observée", "levier": "Définit les cas d'usage, le rythme de déploiement et l'usage des opérateurs libérés.", "contraintes": "Fiabilité et autonomie réelles du robot ; coût."},
+        {"code": "ACT-IND-CONSTRUCTEURS-ROBOTS", "type": "influence", "levier": "Conçoit le robot et forme les salariés à la sécurité.", "contraintes": "Marquage au titre du règlement européen sur les machines."},
+        {"code": "ACT-PD-CSE", "type": "pouvoir formel", "levier": "Information-consultation sur l'introduction de nouvelles technologies, expertise.", "contraintes": "Représente les salariés de l'entreprise, pas les intérimaires en mission."},
+        {"code": "ACT-INSP-TRAVAIL", "type": "pouvoir formel", "levier": "Contrôle de la sécurité des machines et de la coactivité.", "contraintes": "Pas de compétence sur le volume d'intérim."},
+        {"code": "ACT-DARES", "type": "responsabilité juridique", "levier": "Produit les données sur l'intérim par secteur utilisateur.", "contraintes": "Pas de suivi par poste ou par technologie."}
+      ],
+      "signaux_observables": [
+        "Nombre de robots humanoïdes annoncés en service par le constructeur, et leur répartition par pays.",
+        "Intérim par secteur utilisateur (automobile) dans les fichiers de l'intérim.",
+        "Consultations des comités sociaux et économiques sur l'introduction des robots.",
+        "Accords d'entreprise mentionnant la reconversion des opérateurs."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/renault_calvin.txt", "ligne": 62, "citation": "The roadmap is ambitious: around ten robots in place by end of 2026, then 350 in French and Spanish factories by end of 2027.", "ce_que_cela_etablit": "Objectif de déploiement, qui inclut des usines espagnoles."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/renault_calvin.txt", "ligne": 73, "citation": "Currently being tested at Douai, Calvin grabs tires two at a time, roughly thirty kilos at once", "ce_que_cela_etablit": "Nature des tâches visées : manutention lourde, en essai."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/renault_calvin.txt", "ligne": 100, "citation": "Calvin takes on the most demanding tasks to redirect operators toward roles where human intelligence is irreplaceable.", "ce_que_cela_etablit": "Discours du constructeur : redéploiement des opérateurs, sans mention de l'intérim."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/jdn_wandercraft_renault.txt", "ligne": 101, "citation": "La plupart du temps, ils embauchent des intérimaires pour le faire car c’est éprouvant, et c’est difficile de tenir sur la durée.", "ce_que_cela_etablit": "Selon le fabricant, les tâches visées sont surtout tenues par des intérimaires."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/insee_IR265_flash_emploi_T3_2026_note.txt", "ligne": 133, "citation": "Les intérimaires sont comptabilisés dans le secteur tertiaire marchand quel que soit le secteur dans lequel ils", "ce_que_cela_etablit": "L'intérim industriel n'apparaît pas dans l'emploi industriel publié."},
+        {"fichier": "preuves-v6/lot6-ressources-industrie-sciences-autonomie-stabilite/sources/insee_ina127_interim_pdl.txt", "ligne": 9, "citation": "moitié d’entre eux, contre un tiers en France. Les taux de recours y sont plus", "ce_que_cela_etablit": "Part des intérimaires employés par l'industrie (un tiers en France)."},
+        {"fichier": "preuves-v6/lot6-ressources-industrie-sciences-autonomie-stabilite/sources/insee_ina127_interim_pdl.txt", "ligne": 15, "citation": "plus souvent des hommes et une majorité occupent des postes d’ouvriers.", "ce_que_cela_etablit": "Profil des intérimaires (Pays de la Loire)."},
+        {"fichier": "preuves-v11/lot12-industrie-acteurs/sources/ccomptes_industrie_10ans_2024.txt", "ligne": 906, "citation": "revanche, l’intérim dans l’industrie baisse depuis 2022. Ainsi, alors qu’entre fin 2022 et fin", "ce_que_cela_etablit": "L'intérim industriel recule déjà, toutes causes, avant tout déploiement d'humanoïdes."}
+      ],
+      "limites": "Le lien entre robots et intérimaires repose sur la parole du fabricant dans un entretien de presse ; le constructeur ne le mentionne pas. Les 350 robots incluent l'Espagne. La fiabilité des humanoïdes reste incertaine : la fédération internationale note qu'un pilotage à distance est souvent nécessaire.",
+      "inconnu": "Nombre de robots réellement en service ; nombre de postes et de missions d'intérim concernés ; répartition France-Espagne.",
+      "texte_pour_le_lecteur": "Un constructeur automobile veut installer des robots humanoïdes pour porter des charges lourdes, des tâches souvent confiées à des intérimaires. Si cela se fait, ces missions pourraient disparaître sans plan social et sans apparaître dans les chiffres de l'emploi industriel."
+    },
+    {
+      "id": "TH-INDUSTRIE-C3",
+      "evenements": ["EVT-IND-A3"],
+      "chemin": "BR-IND-A",
+      "pourquoi": "La santé au travail concerne environ trois millions de salariés de l'industrie sur la durée, et l'automatisation peut à la fois réduire les accidents liés aux manutentions et créer des risques nouveaux de coactivité avec les robots.",
+      "consequence": "Moins d'accidents du travail dans l'industrie si les robots prennent les tâches dangereuses, mais apparition de risques nouveaux (heurts, écrasement, troubles musculosquelettiques, charge mentale) liés à la coactivité avec les robots.",
+      "mecanisme": "Les robots retirent aux opérateurs des manutentions lourdes et des postes exposés ; les robots collaboratifs partagent l'espace de travail et comportent des éléments en mouvement susceptibles de heurter ou d'écraser ; l'intensification ou la surveillance des cadences peut ajouter des contraintes psychiques.",
+      "touches": "Salariés de l'industrie, environ 3 millions ; opérateurs en coactivité avec des robots.",
+      "beneficiaires": "Opérateurs libérés des tâches lourdes ; branche accidents du travail de la sécurité sociale, si les accidents reculent.",
+      "penalises": "Opérateurs exposés aux risques de coactivité et à l'intensification, si la prévention est insuffisante ; non mesuré en France.",
+      "ampleur": "indice de fréquence de l'industrie : 25 accidents avec arrêt pour 1 000 salariés en 2024 contre 35 en 2012 ; 75 000 accidents avec arrêt en 2024",
+      "nature_du_chiffre": "effet observé toutes causes",
+      "comparaison": "Aux États-Unis, une hausse d'un écart-type de l'exposition aux robots réduit les accidents du travail d'environ 16 % (28 % dans les entreprises manufacturières) ; en Allemagne, l'étude mesure une baisse de l'intensité physique du travail (4 %) et de l'invalidité (5 %), pas des accidents. Les mêmes comtés américains exposés connaissent davantage de décès liés à la drogue ou à l'alcool et de troubles de santé mentale.",
+      "formule_et_hypotheses": "Si l'indice passait de 25 à 23 à effectifs constants : 75 000 × 2 / 25 = 6 000 accidents en moins par an (calcul de Bascule). Aucune part de cette baisse n'est attribuable à l'automatisation dans les pièces ; la série connaît une rupture en 2022.",
+      "part_ia": "Non établie : tendance descriptive, sans lien démontré avec l'automatisation ni a fortiori avec l'IA.",
+      "horizon_evenement": "Année 2027 (indice de fréquence de 23 pour 1 000 ou moins).",
+      "debut_des_effets": "Baisse de l'indice observée depuis 2012, toutes causes.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Un accident grave ou une maladie professionnelle ont des effets durables pour la personne ; la tendance d'ensemble peut s'inverser avec l'intensification.",
+      "enonces": [
+        {"texte": "L'indice de fréquence des accidents du travail dans l'industrie est passé de 35 à 25 pour 1 000 salariés entre 2012 et 2024.", "statut": "constat"},
+        {"texte": "Une rupture est observée dans les données de sinistralité en 2022.", "statut": "constat"},
+        {"texte": "Aux États-Unis, une hausse d'un écart-type de l'exposition aux robots réduit les accidents du travail d'environ 16 %.", "statut": "constat"},
+        {"texte": "L'organisme national de prévention signale des risques d'écrasement et de choc, de troubles musculosquelettiques et psychosociaux liés aux robots collaboratifs.", "statut": "constat"},
+        {"texte": "Un passage de l'indice à 23 correspondrait à environ 6 000 accidents de moins par an à effectifs constants.", "statut": "calcul"},
+        {"texte": "Une diffusion plus large des robots en France pourrait prolonger la baisse des accidents tout en déplaçant une partie des risques vers la coactivité et la charge mentale.", "statut": "effet possible"}
+      ],
+      "acteurs": [
+        {"code": "ACT-IND-INRS", "type": "influence", "levier": "Guides de prévention et d'intégration des robots collaboratifs, participation à la normalisation.", "contraintes": "Recommandations non contraignantes."},
+        {"code": "ACT-INSP-TRAVAIL", "type": "pouvoir formel", "levier": "Contrôle de la sécurité des machines et de l'organisation du travail.", "contraintes": "Effectifs de contrôle ; règles européennes sur les machines applicables en janvier 2027."},
+        {"code": "ACT-DGT", "type": "pouvoir formel", "levier": "Réglementation de la santé et sécurité au travail.", "contraintes": "Exigences propres à l'IA dans les machines reportées."},
+        {"code": "ACT-IND-FED-SYND-METAUX", "type": "influence", "levier": "Négociation sur les conditions de déploiement et la prévention.", "contraintes": "Présence inégale selon la taille des entreprises."},
+        {"code": "ACT-DIRIGEANTS-TPE", "type": "responsabilité juridique", "levier": "Obligation de sécurité de l'employeur ; choix de l'intégration et de la formation.", "contraintes": "Compétences d'intégration rares dans les PME."}
+      ],
+      "signaux_observables": [
+        "Indice de fréquence des accidents du travail de l'industrie dans le rapport annuel de la branche accidents du travail.",
+        "Accidents impliquant des robots, s'ils venaient à être codés dans les statistiques françaises.",
+        "Publications de l'organisme national de prévention sur la coactivité homme-robot.",
+        "Contrôles et mises en demeure de l'inspection du travail sur des installations robotisées."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/repss_atmp_2026.txt", "ligne": 2100, "citation": "respectivement passée de 66 à 41 et de 35 à 25 sur", "ce_que_cela_etablit": "Baisse de l'indice de fréquence de l'industrie de 35 à 25 (et de la construction de 66 à 41)."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/repss_atmp_2026.txt", "ligne": 2117, "citation": "sinistralité sont inutilisables. En 2022, une rupture est observée dans les données de sinsiralité.", "ce_que_cela_etablit": "Rupture de série en 2022, qui fragilise la tendance."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/repss_atmp_2026.txt", "ligne": 2122, "citation": "3        92        77        84        76        76       75", "ce_que_cela_etablit": "Nombre d'accidents avec arrêt dans l'industrie, en milliers, jusqu'à 75 en 2024."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/iza_dp13672_gihleb_robots_injuries.txt", "ligne": 69, "citation": "in robot exposure reduces work-related injuries by approximately 16%. These results are", "ce_que_cela_etablit": "Effet estimé des robots sur les accidents, aux États-Unis."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/iza_dp13672_gihleb_robots_injuries.txt", "ligne": 72, "citation": "to robot penetration experience a significant increase in drug- or alcohol-related deaths", "ce_que_cela_etablit": "Effets défavorables associés sur la santé mentale, aux États-Unis."},
+        {"fichier": "preuves-v11/lot12-industrie-donnees/sources/iza_dp13672_gihleb_robots_injuries.txt", "ligne": 76, "citation": "job physical intensity (–4%) and disability (–5%), but no evidence of significant effects on", "ce_que_cela_etablit": "En Allemagne, l'étude mesure l'intensité physique et l'invalidité, pas les accidents."},
+        {"fichier": "preuves-v11/lot12-industrie-acteurs/sources/inrs_robots_collaboratifs.txt", "ligne": 50, "citation": "des risques d’impacts physiques (écrasement, choc…) ;", "ce_que_cela_etablit": "Risques nouveaux de coactivité identifiés par l'organisme de prévention."},
+        {"fichier": "preuves-v11/lot12-industrie-acteurs/sources/inrs_robots_collaboratifs.txt", "ligne": 54, "citation": "risques psychosociaux (surcharge mentale, isolement, fatigue, stress…).", "ce_que_cela_etablit": "Contraintes psychiques associées aux robots collaboratifs."}
+      ],
+      "limites": "La baisse des accidents en France est toutes causes et la série connaît une rupture en 2022. L'effet de 16 % est estimé aux États-Unis, sur des robots classiques ; le contexte de prévention et de réparation français diffère. Aucune donnée française sur les accidents liés aux robots.",
+      "inconnu": "Accidents liés aux robots en France ; part de la baisse attribuable à l'automatisation ; effet de robots dotés d'IA sur la santé mentale.",
+      "texte_pour_le_lecteur": "Les accidents du travail reculent dans l'industrie depuis dix ans, sans qu'on sache quelle part revient aux robots ; une étude américaine trouve que les robots réduisent les blessures. Mais travailler à côté de robots crée aussi des risques nouveaux, de choc comme de stress, que personne ne mesure en France."
+    }
+  ],
+  "lecture_horizontale": {
+    "transformation": "Dans l'industrie, l'IA arrive surtout par des robots et des usages de production encore rares : 3,5 % des entreprises manufacturières utilisaient l'IA pour la production en 2025. Les effets attendus passent moins par une baisse globale de l'emploi industriel, dont les causes invoquées sont le marché et les coûts, que par des déplacements : entre entreprises équipées et concurrentes, de l'intérim vers les machines, et des accidents vers des risques de coactivité. Les promesses sur les humanoïdes et les véhicules autonomes restent très en avance sur les déploiements.",
+    "conditions_et_bifurcations": [
+      "Adoption ou non d'un nouvel avantage fiscal pour les équipements robotiques, et son ciblage.",
+      "Reprise ou non des installations de robots après la baisse de 2025.",
+      "Part des concurrents évincés par l'automatisation qui sont étrangers plutôt que français.",
+      "Fiabilité réelle des robots humanoïdes sans pilotage à distance.",
+      "Qualité de l'intégration et de la prévention, notamment l'association des opérateurs à la conception."
+    ],
+    "evenements_et_reference": [
+      {"evenement": "EVT-IND-A1", "estimation_de_reference_pct": 55},
+      {"evenement": "EVT-IND-A2", "estimation_de_reference_pct": 50},
+      {"evenement": "EVT-IND-A3", "estimation_de_reference_pct": 40},
+      {"evenement": "EVT-IND-A4", "estimation_de_reference_pct": 60},
+      {"evenement": "EVT-IND-B1", "estimation_de_reference_pct": 30},
+      {"evenement": "EVT-IND-B2", "estimation_de_reference_pct": 40},
+      {"evenement": "EVT-IND-B3", "estimation_de_reference_pct": 10},
+      {"evenement": "EVT-IND-B4", "estimation_de_reference_pct": 20},
+      {"evenement": "EVT-IND-C1", "estimation_de_reference_pct": 20},
+      {"evenement": "EVT-IND-C2", "estimation_de_reference_pct": 15}
+    ],
+    "consequences_et_ampleur": "Une seule des trois conséquences dispose d'une estimation publiée pour la France, et elle est contestée : baisse de 3,2 % de l'emploi de branche pour 20 points d'adoption de robots selon une étude, effet positif selon une autre. Les accidents du travail reculent toutes causes (indice de 35 à 25 entre 2012 et 2024) ; l'effet des robots n'est estimé qu'aux États-Unis. La perte de missions d'intérim n'est pas mesurable avec les statistiques publiées.",
+    "acteurs_et_leviers": "Les dirigeants d'entreprises décident de l'investissement, sous l'influence d'avantages fiscaux que proposent le gouvernement et vote le Parlement. Les constructeurs et fabricants de robots fixent le rythme des déploiements. Les comités sociaux et économiques sont consultés sur les nouvelles technologies mais ne représentent pas les intérimaires. L'inspection du travail et l'organisme de prévention encadrent la sécurité des machines.",
+    "signaux_et_sources": "Installations annuelles de robots (fédération internationale de robotique) ; enquête européenne sur le numérique dans les entreprises ; emploi par branche et intérim par secteur utilisateur ; rapport annuel de la branche accidents du travail ; communications des constructeurs sur les humanoïdes.",
+    "pour_qui_favorable_ou_defavorable": "Favorable aux entreprises qui s'équipent, à leurs salariés et, selon une étude, aux consommateurs ; aux opérateurs libérés de tâches lourdes. Défavorable aux salariés des concurrentes non équipées, aux ouvriers de production dont la part baisse, aux intérimaires des postes automatisés et, potentiellement, aux opérateurs exposés aux risques de coactivité.",
+    "liens_avec_d_autres_thematiques": [
+      {"vers": "TH-EMPLOI", "type": "mécanisme plausible", "appui": "Réallocation de l'emploi entre entreprises et réduction possible de l'intérim industriel, compté dans les services.", "incertitude": "Solde de branche contesté ; aucun effet observé de l'IA sur l'intérim.", "risque_de_double_compte": "Élevé : les mêmes pertes d'emploi peuvent être comptées dans l'industrie et dans l'emploi général."},
+      {"vers": "TH-RESSOURCES", "type": "mécanisme plausible", "appui": "Le gestionnaire de réseau juge avéré le risque que des capacités réservées par des centres de données manquent à des projets plus mûrs, dont l'électrification industrielle.", "incertitude": "Aucun projet industriel retardé documenté.", "risque_de_double_compte": "Élevé si la même capacité réseau est comptée des deux côtés."},
+      {"vers": "TH-SANTE", "type": "rapprochement thématique", "appui": "Accidents du travail et santé mentale associés à l'exposition aux robots (étude américaine).", "incertitude": "Pas de donnée française.", "risque_de_double_compte": "Moyen si les accidents sont aussi comptés comme effet de santé."}
+    ]
+  },
+  "remarques_d_audit": [
+    {"evenement": "EVT-IND-B4", "type": "titre qui surinterprète", "constat": "Le titre parle d'« usines françaises », mais l'objectif de 350 robots du constructeur porte sur ses usines françaises et espagnoles, sans répartition publiée."},
+    {"evenement": "EVT-IND-A2", "type": "source qui ne mesure pas l'objet", "constat": "La conséquence positive cite une baisse d'environ 16 % des accidents « selon une étude sur les États-Unis et l'Allemagne » : ce chiffre est estimé sur les États-Unis seulement ; pour l'Allemagne, l'étude mesure l'intensité physique et l'invalidité."},
+    {"evenement": "EVT-IND-A2", "type": "autre", "constat": "La conséquence négative présente la réallocation entre entreprises comme établie en France sans mentionner l'étude française qui trouve un effet positif de l'automatisation sur l'emploi de branche dans les secteurs exposés à la concurrence internationale."},
+    {"evenement": "EVT-IND-A3", "type": "grandeur fragile", "constat": "La série d'accidents connaît une rupture en 2022 selon la source ; le calcul de 6 000 accidents évités suppose des effectifs constants et n'attribue rien à l'automatisation."},
+    {"evenement": "EVT-IND-B4", "type": "autre", "constat": "Le lien entre les tâches visées et l'intérim repose sur un entretien du fabricant dans la presse, non sur une communication du constructeur."}
+  ],
+  "quebec_canada": "sans objet : le document de transposition ne rattache à l'industrie qu'une correspondance thématique (robotique, productivité) sans donnée ni résultat transposable.",
+  "pieces_manquantes": [
+    "Source textuelle de l'étude américaine sur les décès au travail liés à des robots (1992-2017) : absente en texte dans les lots relus.",
+    "Texte intégral de l'étude française sur l'automatisation 1994-2015 (seul le résumé est présent).",
+    "Données sur l'intérim par secteur utilisateur dans l'automobile."
+  ],
+  "recherches_infructueuses": [
+    "Aucune donnée française sur les accidents impliquant des robots dans les pièces.",
+    "Aucune communication du constructeur sur l'effet des humanoïdes sur l'intérim."
+  ],
+  "ce_qui_n_a_pas_ete_fait": "Aucune recherche en ligne. Les fiches ne couvrent pas l'avantage fiscal, la part de l'industrie dans la valeur ajoutée, le solde des sites industriels ni les véhicules autonomes. L'étude espagnole sur l'adoption de robots et l'étude allemande sur l'ajustement des marchés du travail n'ont pas été exploitées. Les deux études françaises n'ont pas été réconciliées."
+}

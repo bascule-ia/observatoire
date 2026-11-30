@@ -1,0 +1,411 @@
+{
+ "evenements.csv": {
+  "champs": [
+   "evenement",
+   "origine",
+   "parent",
+   "titre",
+   "definition",
+   "territoire",
+   "population",
+   "seuil",
+   "echeance_texte",
+   "fenetre_debut",
+   "fenetre_fin",
+   "annee_de_constat",
+   "precision_de_l_echeance",
+   "critere_de_constat",
+   "conditions_de_definition",
+   "etat",
+   "date_realisation",
+   "constat",
+   "prevision_active",
+   "statut_decrit",
+   "estimateur",
+   "estimation_centrale_pct",
+   "estimation_basse_pct",
+   "estimation_haute_pct",
+   "confiance",
+   "date_de_l_estimation",
+   "type_de_probabilite",
+   "condition",
+   "a_plusieurs_seuils",
+   "partition",
+   "part_attribuable_a_l_ia",
+   "qui",
+   "quand",
+   "comment",
+   "horizon_de_survenue",
+   "duree_des_effets",
+   "duree_des_effets_etat",
+   "frequence_de_base",
+   "arguments_pour",
+   "arguments_contraires",
+   "ferait_monter",
+   "ferait_baisser",
+   "signaux_de_revision",
+   "ce_qui_reste_inconnu"
+  ],
+  "lignes": 216
+ },
+ "estimations_historique.csv": {
+  "champs": [
+   "evenement",
+   "rang",
+   "date",
+   "version",
+   "estimateur",
+   "centrale_pct",
+   "basse_pct",
+   "haute_pct",
+   "confiance",
+   "statut_de_la_ligne",
+   "compte_dans_une_mesure_de_reussite",
+   "correction"
+  ],
+  "lignes": 220
+ },
+ "estimations_par_seuil.csv": {
+  "champs": [
+   "id",
+   "evenement",
+   "seuil",
+   "centrale_pct",
+   "basse_pct",
+   "haute_pct",
+   "confiance",
+   "date",
+   "partition"
+  ],
+  "lignes": 42
+ },
+ "estimations_selon_un_choix.csv": {
+  "champs": [
+   "id",
+   "evenement",
+   "choix",
+   "centrale_pct",
+   "note",
+   "date",
+   "lecture"
+  ],
+  "lignes": 132
+ },
+ "consequences.csv": {
+  "champs": [
+   "id",
+   "evenement",
+   "sens",
+   "consequence",
+   "population_concernee",
+   "niveau_de_la_population",
+   "nature"
+  ],
+  "lignes": 370
+ },
+ "impacts_chiffres.csv": {
+  "champs": [
+   "evenement",
+   "grandeur",
+   "valeur",
+   "unite",
+   "nature",
+   "formule",
+   "note"
+  ],
+  "lignes": 191
+ },
+ "evenement_acteurs.csv": {
+  "champs": [
+   "evenement",
+   "acteur",
+   "role",
+   "titulaire_affiche",
+   "date_de_verification"
+  ],
+  "lignes": 914
+ },
+ "acteurs.csv": {
+  "champs": [
+   "acteur",
+   "role",
+   "institution",
+   "niveau",
+   "competence_formelle",
+   "levier_ou_decision_disponible",
+   "pouvoir_reel_et_contraintes",
+   "actes_documentes",
+   "personnes_affectees_non_representees",
+   "ce_qui_n_est_pas_etabli",
+   "date_de_verification"
+  ],
+  "lignes": 382
+ },
+ "decisions_par_chemin.csv": {
+  "champs": [
+   "chemin",
+   "type",
+   "intitule",
+   "nature_de_la_decision",
+   "arbitrages",
+   "qui_decide",
+   "contraintes",
+   "personnes_affectees_non_representees"
+  ],
+  "lignes": 230
+ },
+ "evenement_sources.csv": {
+  "champs": [
+   "evenement",
+   "type",
+   "code",
+   "libelle",
+   "organisme_ou_source",
+   "nature",
+   "limite",
+   "url",
+   "fichier"
+  ],
+  "lignes": 1038
+ },
+ "informations_manquantes.csv": {
+  "champs": [
+   "niveau",
+   "objet",
+   "dimension",
+   "ce_qui_manque",
+   "suite_necessaire"
+  ],
+  "lignes": 490
+ },
+ "lecture_thematique.csv": {
+  "champs": [
+   "thematique",
+   "titre_thematique",
+   "chemin",
+   "titre_chemin",
+   "evenement",
+   "nature_du_lien"
+  ],
+  "lignes": 461
+ },
+ "lecture_consequences.csv": {
+  "champs": [
+   "categorie",
+   "titre_categorie",
+   "evenement",
+   "chemins_du_socle",
+   "regle_de_rattachement"
+  ],
+  "lignes": 392
+ },
+ "lecture_activite.csv": {
+  "champs": [
+   "fonction",
+   "titre_fonction",
+   "pratique",
+   "titre_pratique",
+   "chemin",
+   "nature_du_chemin",
+   "evenement",
+   "dimension",
+   "nature_du_lien",
+   "pourquoi"
+  ],
+  "lignes": 209
+ },
+ "conditionnelles_compatibilite.csv": {
+  "champs": [
+   "evenement_B",
+   "condition_A",
+   "population_B",
+   "horizon_B",
+   "evenement_A_le_plus_proche",
+   "population_A",
+   "horizon_A",
+   "compatibilite",
+   "pourquoi",
+   "calcul_conjoint"
+  ],
+  "lignes": 4
+ },
+ "examen_realisation.csv": {
+  "champs": [
+   "evenement",
+   "titre",
+   "echeance",
+   "statut_decrit",
+   "resultat_de_l_examen",
+   "base"
+  ],
+  "lignes": 216
+ },
+ "etats_definis.csv": {
+  "champs": [
+   "etat",
+   "definition"
+  ],
+  "lignes": 7
+ },
+ "transparence_correspondances.csv": {
+  "champs": [
+   "axe",
+   "titre_axe",
+   "type_objet",
+   "code",
+   "libelle_de_l_objet",
+   "nature",
+   "ce_que_cela_eclaire",
+   "limite",
+   "pratiques_de_direction_liees",
+   "origine_initiale",
+   "date_du_rapprochement",
+   "etat_de_relecture_actuel"
+  ],
+  "lignes": 78
+ },
+ "extension_codex_propositions.csv": {
+  "champs": [
+   "proposition",
+   "titre",
+   "etat",
+   "prevision_active",
+   "estimation_active",
+   "estimateur_initial",
+   "origine_initiale",
+   "date_du_rapprochement",
+   "definition_initiale",
+   "population",
+   "denominateur",
+   "seuil_initial",
+   "critere_de_constat",
+   "ce_qui_reste_ambigu",
+   "chemin_du_socle_propose",
+   "pratiques_liees"
+  ],
+  "lignes": 4
+ },
+ "extension_codex_indicateurs.csv": {
+  "champs": [
+   "proposition",
+   "indicateur",
+   "distinction",
+   "ce_que_l_indicateur_mesure",
+   "repondant",
+   "denominateur",
+   "question_de_mesure",
+   "mesurable_par_enquete",
+   "ce_qu_il_ne_mesure_pas"
+  ],
+  "lignes": 9
+ },
+ "extension_codex_historique.csv": {
+  "champs": [
+   "proposition",
+   "estimateur",
+   "date",
+   "centrale_pct",
+   "basse_pct",
+   "haute_pct",
+   "confiance",
+   "statut_de_la_ligne"
+  ],
+  "lignes": 4
+ },
+ "extension_codex_sources.csv": {
+  "champs": [
+   "code",
+   "document",
+   "version",
+   "affirmation",
+   "valeur",
+   "unite",
+   "repere_du_passage",
+   "etat_de_relecture_actuel",
+   "limite",
+   "meme_document_que",
+   "meme_affirmation_que",
+   "origine_initiale",
+   "date_du_rapprochement"
+  ],
+  "lignes": 9
+ },
+ "extension_codex_acteurs.csv": {
+  "champs": [
+   "code",
+   "role",
+   "acteur",
+   "composante",
+   "perimetre",
+   "levier_ou_decision_disponible",
+   "nature_du_rattachement"
+  ],
+  "lignes": 5
+ },
+ "extension_codex_affirmations.csv": {
+  "champs": [
+   "id",
+   "source_codex",
+   "document",
+   "version",
+   "date",
+   "page_du_pdf",
+   "affirmation",
+   "passage_justificatif",
+   "methode",
+   "population",
+   "resultat",
+   "limite",
+   "niveau_de_lecture",
+   "fichier",
+   "statut_du_passage"
+  ],
+  "lignes": 29
+ },
+ "extension_codex_mecanismes.csv": {
+  "champs": [
+   "proposition",
+   "aspect",
+   "ce_qui_etaye",
+   "ce_qui_fragilise_ou_manque",
+   "appuis",
+   "niveau_d_appui"
+  ],
+  "lignes": 20
+ },
+ "extension_codex_leviers.csv": {
+  "champs": [
+   "fonction",
+   "sphere",
+   "acteur",
+   "role",
+   "competence_formelle",
+   "levier_ou_decision_disponible",
+   "titulaire_affiche",
+   "source_du_nom",
+   "url_source_du_nom",
+   "date_de_verification",
+   "precision"
+  ],
+  "lignes": 26
+ },
+ "extension_codex_acteurs_manquants.csv": {
+  "champs": [
+   "fonction",
+   "role",
+   "etat"
+  ],
+  "lignes": 4
+ },
+ "acteurs_composantes.csv": {
+  "champs": [
+   "acteur",
+   "composante",
+   "role",
+   "perimetre",
+   "levier_ou_decision_disponible",
+   "actes_documentes"
+  ],
+  "lignes": 2
+ }
+}

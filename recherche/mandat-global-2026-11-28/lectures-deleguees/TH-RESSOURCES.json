@@ -1,0 +1,225 @@
+{
+  "thematique": "TH-RESSOURCES",
+  "fiches": [
+    {
+      "id": "TH-RESSOURCES-C1",
+      "evenements": ["EVT-RES-T2", "EVT-RES-C1"],
+      "chemin": "BR-RES-TRONC",
+      "pourquoi": "La réservation de capacité réseau par des centres de données peu ou lentement utilisés touche tous les autres demandeurs de raccordement, dont l'électrification industrielle, sur une durée liée à une montée en charge de l'ordre de dix ans, et conditionne les trois autres chemins.",
+      "consequence": "Une capacité de raccordement au réseau de transport reste juridiquement réservée par des centres de données qui ne l'utilisent pas ou peu, au détriment de projets plus avancés (industrie, petits projets), tant qu'une règle de priorité ne remplace pas l'ordre d'arrivée.",
+      "mecanisme": "Les droits d'accès sont attribués dans l'ordre d'arrivée des demandes ; les sites raccordés montent lentement en charge et appellent une puissance inférieure à celle souscrite ; la capacité réservée n'est pas disponible pour d'autres. Une règle « premier prêt, premier servi » ou un retrait des droits inutilisés rendrait de la capacité, au prix d'une insécurité pour les porteurs déjà servis.",
+      "touches": "Demandeurs de raccordement au réseau de transport placés derrière les grandes réservations : projets d'électrification de sites industriels, nouveaux sites industriels, électrolyseurs, petits projets ; territoires d'accueil.",
+      "beneficiaires": "Dans la situation actuelle : porteurs de centres de données détenteurs de droits, qui sécurisent une capacité pour plus tard. Si la règle change : projets prêts, notamment industriels, qui accéderaient plus tôt au réseau.",
+      "penalises": "Dans la situation actuelle : projets plus avancés en attente, selon le gestionnaire de réseau « toutes les catégories d'utilisateur du réseau ». Si la règle change : porteurs dont les projets avancent lentement, qui perdraient leur rang.",
+      "ampleur": "non établie pour l'éviction d'autres demandeurs ; contexte : 14 GW de droits attribués à des centres de données fin novembre 2025 contre 770 MW raccordés fin décembre 2025, taux moyen d'utilisation de 22 %",
+      "nature_du_chiffre": "contexte",
+      "comparaison": "Huit centres raccordés depuis 2016 pour 800 MW consommaient au plus 120 MW fin 2024, soit environ 15 % de la puissance contractualisée ; moins de 15 % des projets disposant d'un droit d'accès avaient signé la convention de travaux (début 2025). Pour l'ensemble des demandes industrielles (industrie, électrolyseurs, centres de données), le régulateur note que seules 15 % se sont concrétisées par des travaux.",
+      "formule_et_hypotheses": "Rapport droits attribués / puissance raccordée : 14 000 MW / 770 MW ≈ 18 fois (calcul de Bascule, rapport de deux données du gestionnaire de réseau, dates voisines). Les droits réservés ne sont pas une puissance appelée ; la sous-utilisation peut traduire une montée en charge lente plutôt qu'une réservation spéculative, ce que le gestionnaire ne distingue pas.",
+      "part_ia": "Les très grands sites qui portent les réservations sont présentés comme destinés à l'IA ; la statistique de raccordement ne sépare pas l'IA des autres usages des centres de données.",
+      "horizon_evenement": "Raccordement de 1,5 ou 3 GW de centres de données au réseau de transport à fin 2030 ; règle de priorité adoptée avant fin 2028.",
+      "debut_des_effets": "Déjà constaté : le gestionnaire de réseau qualifie le risque d'« avéré » dans son schéma décennal de février 2025.",
+      "duree_des_effets": "inconnue ; la montée en charge des sites est estimée par le gestionnaire de réseau « de l'ordre de dix ans », ce qui ne donne pas la durée de l'éviction",
+      "reversibilite": "Réversible par décision du régulateur (conditions de maintien en file d'attente, nouvelle procédure de raccordement), sous contrainte de sécurité juridique des droits déjà attribués.",
+      "enonces": [
+        {"texte": "Fin novembre 2025, environ 30 GW de droits d'accès au réseau de transport étaient attribués, dont 14 GW à des centres de données et 6,5 GW à l'électrification de sites industriels.", "statut": "constat"},
+        {"texte": "Le taux moyen d'utilisation de la puissance de raccordement des centres de données raccordés au réseau de transport est de 22 %.", "statut": "constat"},
+        {"texte": "Les droits attribués aux centres de données représentent environ dix-huit fois la puissance raccordée.", "statut": "calcul"},
+        {"texte": "Le gestionnaire de réseau juge avéré le risque que des capacités réservées pour des projets qui ne se concrétisent pas manquent à des projets plus mûrs.", "statut": "constat"},
+        {"texte": "Le régulateur est favorable à des concertations sur une procédure favorisant les projets les plus mûrs et a limité à 20 % des postes à gabarit le nombre d'offres envoyées en premier à un même opérateur.", "statut": "constat"},
+        {"texte": "Une règle de priorité rendrait de la capacité à des projets industriels prêts, au prix d'une insécurité pour les porteurs de centres de données.", "statut": "effet possible"},
+        {"texte": "Aucun projet industriel n'a été identifié dans les pièces comme effectivement retardé par une réservation de centre de données.", "statut": "constat"}
+      ],
+      "acteurs": [
+        {"code": "ACT-RES-CRE", "type": "pouvoir formel", "levier": "Approuve les procédures de raccordement, peut imposer les conditions de maintien en file d'attente et une règle de priorité aux projets prêts.", "contraintes": "Doit concerter les acteurs de marché ; sécurité juridique des droits déjà attribués."},
+        {"code": "ACT-RES-RTE", "type": "décision observée", "levier": "Propose les procédures, applique les conditions de maintien en file d'attente, publie les données de raccordement et d'utilisation.", "contraintes": "Ne choisit pas les projets ; asymétrie d'information sur la réalité des projets."},
+        {"code": "ACT-RES-OPERATEURS", "type": "influence", "levier": "Décident du rythme de montée en charge et de la conservation ou non des droits réservés.", "contraintes": "Coût des puces, demande réelle de calcul, crédit."},
+        {"code": "ACT-RES-MIN-ENERGIE", "type": "influence", "levier": "Orientation de la politique de raccordement et des procédures accélérées pour des sites identifiés par l'État.", "contraintes": "Arbitrage entre attractivité des centres de données et électrification industrielle."},
+        {"code": "ACT-IND-FILIERES", "type": "personnes concernées sans représentation", "levier": "Aucun levier direct sur l'ordre de raccordement relevé dans les pièces ; participation aux consultations publiques du régulateur.", "contraintes": "Rang dans la file d'attente."}
+      ],
+      "signaux_observables": [
+        "Délibération du régulateur approuvant une procédure « premier prêt, premier servi » ou un retrait des droits inutilisés.",
+        "Taux moyen d'utilisation de la puissance de raccordement publié dans le bilan électrique annuel du gestionnaire de réseau.",
+        "Volume de droits attribués aux centres de données et puissance raccordée, par année.",
+        "Part des projets disposant d'un droit d'accès ayant signé une convention de raccordement."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/rte_be2025_principaux_resultats.txt", "ligne": 215, "citation": "novembre 2025 environ 30 GW, dont 14 GW", "ce_que_cela_etablit": "Volume des droits d'accès attribués, dont la part des centres de données (14 GW sur environ 30 GW)."},
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/rte_be2025_principaux_resultats.txt", "ligne": 218, "citation": "6,5 GW pour des projets d’électrification de", "ce_que_cela_etablit": "Les projets d'électrification industrielle disposent de droits plus de deux fois inférieurs à ceux des centres de données."},
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/rte_be2025_rapport_complet.txt", "ligne": 1328, "citation": "de 770 MW à fin décembre 2025. Elles sont princi-", "ce_que_cela_etablit": "Puissance des centres de données raccordés au réseau de transport fin 2025."},
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/rte_be2025_rapport_complet.txt", "ligne": 1333, "citation": "réseau public de transport s’élève ainsi aujourd’hui à", "ce_que_cela_etablit": "Introduit le taux moyen d'utilisation de 22 % (ligne suivante)."},
+        {"fichier": "preuves-v6/lot6-ressources-industrie-sciences-autonomie-stabilite/sources/rte_sddr2025_fiche5_raccordement_industrie.txt", "ligne": 145, "citation": "plus matures : ce risque est d’ores et déjà avéré", "ce_que_cela_etablit": "Le gestionnaire de réseau qualifie d'avéré le risque d'éviction de projets plus mûrs par des capacités réservées."},
+        {"fichier": "preuves-v6/lot6-ressources-industrie-sciences-autonomie-stabilite/sources/rte_sddr2025_fiche5_raccordement_industrie.txt", "ligne": 150, "citation": "120 MW maximum (environ 15 % de la puissance", "ce_que_cela_etablit": "Huit centres raccordés pour 800 MW ne consommaient au plus que 120 MW fin 2024."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/cre_delib_2026-22_sddr.txt", "ligne": 741, "citation": "les électrolyseurs et les centres de données), à ce jour, seules 15 % de ces demandes se sont", "ce_que_cela_etablit": "Faible concrétisation de l'ensemble des demandes de raccordement industrielles, centres de données compris."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/cre_delib_2026-22_sddr.txt", "ligne": 2762, "citation": "conserver des projets qui n’ont pas de perspectives d’avancement et bloquent de la capacité.", "ce_que_cela_etablit": "Le régulateur demande l'application stricte des conditions de maintien en file d'attente."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/cre_delib_2026-22_sddr.txt", "ligne": 2781, "citation": "raccordement favorisant les projets les plus matures (principe du", "ce_que_cela_etablit": "Le régulateur est favorable à des concertations sur la règle « premier prêt, premier servi » ; aucune règle adoptée à cette date."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/cre_delib_2026-32_procedure_rte.txt", "ligne": 270, "citation": "pouvant être envoyées en premier à un opérateur est porté à 20 % des postes à gabarit (arrondi à", "ce_que_cela_etablit": "Plafond de 20 % par opérateur pour les offres à gabarit (février 2026) ; la délibération ne mentionne pas explicitement les centres de données."},
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/rte_bp2025_consommation.txt", "ligne": 1538, "citation": "up) des sites (de l’ordre de dix ans) et la puissance", "ce_que_cela_etablit": "Durée de montée en charge des sites estimée de l'ordre de dix ans."}
+      ],
+      "limites": "L'éviction effective d'un projet industriel n'est documentée par aucune pièce : le risque est qualifié d'avéré par le gestionnaire mais sans exemple chiffré. La sous-utilisation mêle montée en charge normale et réservation de précaution. Les droits attribués ne disent pas où se trouvent les contraintes physiques.",
+      "inconnu": "Nombre et nature des projets retardés faute de capacité ; part des 14 GW qui sera effectivement raccordée ; issue des concertations sur la nouvelle procédure.",
+      "texte_pour_le_lecteur": "Les centres de données ont réservé sur le réseau électrique beaucoup plus de puissance qu'ils n'en utilisent, et le gestionnaire du réseau estime que cela peut retarder d'autres projets plus avancés, notamment industriels. Le régulateur envisage de servir d'abord les projets prêts, ce qui aiderait l'industrie mais inquiéterait les investisseurs."
+    },
+    {
+      "id": "TH-RESSOURCES-C2",
+      "evenements": ["EVT-RES-A3"],
+      "chemin": "BR-RES-A",
+      "pourquoi": "L'eau est la seule ressource où la contrainte tombe sur les usagers domestiques des communes d'implantation en période de sécheresse, alors qu'aucune donnée par mois et par bassin n'existe pour la mesurer.",
+      "consequence": "Tension locale possible sur l'eau potable en été dans les communes accueillant des centres refroidis à l'eau, invisible dans la statistique nationale annuelle.",
+      "mecanisme": "Une partie des centres utilise des systèmes de refroidissement consommateurs d'eau (adiabatiques ou évaporatifs), dont le besoin culmine pendant les périodes chaudes, quand la ressource est au plus bas ; l'eau prélevée est presque entièrement de l'eau potable. Les grands projets récents lus choisissent des circuits fermés ou un refroidissement à sec, qui limitent ce besoin.",
+      "touches": "Usagers de l'eau potable des communes et bassins d'implantation, surtout l'été ; syndicats d'eau potable.",
+      "beneficiaires": "Opérateurs utilisant le refroidissement adiabatique, moins consommateur d'électricité ; à l'inverse, les choix de refroidissement à sec protègent la ressource locale au prix d'une consommation électrique plus élevée.",
+      "penalises": "Usagers domestiques et agricoles d'un même bassin en période de restriction, si un site consommateur d'eau s'y trouve ; non documenté à ce jour en France.",
+      "ampleur": "non établie ; contexte : 575 000 m³ prélevés directement en 2024 par les centres du panel suivi, presque entièrement de l'eau potable",
+      "nature_du_chiffre": "aucune mesure",
+      "comparaison": "Le régulateur rapporte ce volume à environ 0,02 % du volume d'eau douce prélevé pour d'autres usages en 2021 ; le plus gros site déclaré prélève 173 476 m³ par an. En comptant l'eau liée à la production d'électricité, le total atteint près de 6,5 millions de m³ ; cette eau indirecte n'est pas prélevée sur le réseau local.",
+      "formule_et_hypotheses": "Aucun calcul d'impact possible : ni volume mensuel, ni localisation par bassin publiés. Le seuil de l'événement (1 million de m³ en 2029) correspond à environ 1,7 fois le niveau de 2024 (calcul de Bascule) ; la série annuelle est irrégulière (hausse de 2023 attribuée par le régulateur à des travaux sur des sites anciens, baisse de 15 % en 2024).",
+      "part_ia": "Non séparable : la statistique couvre l'ensemble des centres du panel.",
+      "horizon_evenement": "Année 2029, publiée en 2031.",
+      "debut_des_effets": "inconnu ; aucune tension locale imputée à un centre de données n'est documentée dans les pièces",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Dépend du choix technique de refroidissement fait à la construction, qui engage la durée de vie du site ; adaptable par des restrictions préfectorales en sécheresse (non documentées pour ce secteur dans les pièces).",
+      "enonces": [
+        {"texte": "Les centres de données du panel suivi ont prélevé 575 000 m³ d'eau en 2024, presque entièrement de l'eau potable, en baisse de 15 % sur un an.", "statut": "constat"},
+        {"texte": "Le besoin en eau des centres refroidis à l'eau est le plus élevé pendant les périodes de chaleur, quand la ressource est critique.", "statut": "constat"},
+        {"texte": "Parmi les centres mis en service depuis moins de quatre ans, un quart utilise de l'eau pour au moins un système de refroidissement.", "statut": "constat"},
+        {"texte": "Le projet de l'Ain lu par l'autorité environnementale et celui du Haut-Rhin déclarent des besoins en eau faibles grâce à des circuits fermés.", "statut": "constat"},
+        {"texte": "Une tension locale sur l'eau potable pourrait apparaître en été dans un bassin déjà en stress hydrique si un site consommateur d'eau s'y implante.", "statut": "effet possible"}
+      ],
+      "acteurs": [
+        {"code": "ACT-RES-ARCEP", "type": "pouvoir formel", "levier": "Collecte annuelle des données environnementales des opérateurs, dont l'eau ; peut en préciser la granularité.", "contraintes": "Publication avec deux ans de décalage ; données annuelles et nationales."},
+        {"code": "ACT-RES-PREFETS", "type": "pouvoir formel", "levier": "Autorisation environnementale (dont loi sur l'eau) et prescriptions de refroidissement.", "contraintes": "Instruction projet par projet ; avis de l'autorité environnementale non contraignant."},
+        {"code": "ACT-RES-SYNDICATS-EAU", "type": "contrainte", "levier": "Conditions de fourniture d'eau potable et planification par bassin.", "contraintes": "Pas de donnée sectorielle par mois et par bassin."},
+        {"code": "ACT-RES-OPERATEURS", "type": "décision observée", "levier": "Choix du système de refroidissement et de la source d'eau.", "contraintes": "Arbitrage entre consommation d'eau et consommation d'électricité."}
+      ],
+      "signaux_observables": [
+        "Volume annuel d'eau prélevé par les centres du panel dans l'enquête du régulateur des télécommunications.",
+        "Part des centres récents utilisant un refroidissement consommateur d'eau.",
+        "Arrêtés de restriction d'eau visant des centres de données en période de sécheresse.",
+        "Publication éventuelle d'une donnée par bassin ou par mois."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/arcep_pns_edition2026.txt", "ligne": 1359, "citation": "précisément durant ces périodes de chaleur, lorsque l’eau devient une ressource critique, que les", "ce_que_cela_etablit": "Coïncidence entre pic de besoin en eau des centres et période de ressource critique."},
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/arcep_pns_edition2026.txt", "ligne": 1362, "citation": "La quasi-totalité du volume d’eau prélevé par les centres de données en 2024 est de l’eau potable. Le", "ce_que_cela_etablit": "L'eau prélevée est de l'eau potable."},
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/arcep_pns_edition2026.txt", "ligne": 1363, "citation": "volume d’eau prélevé par les centres de données s’établit à 575 000 m3 en 2024. Après deux années", "ce_que_cela_etablit": "Volume national annuel 2024."},
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/arcep_pns_edition2026.txt", "ligne": 1365, "citation": "externes à l’activité de centres de données, tels que des travaux d’aménagement de sites anciens, le", "ce_que_cela_etablit": "La hausse de 2023 tient en partie à des facteurs étrangers à l'activité : série fragile."},
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/arcep_pns_edition2026.txt", "ligne": 1401, "citation": "prélevés pour d’autres usages (à titre de comparaison, il représente environ 0,02% du volume d’eau", "ce_que_cela_etablit": "Ordre de grandeur national très faible, qui ne dit rien des tensions locales."},
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/arcep_pns_edition2026.txt", "ligne": 1413, "citation": "moins de quatre ans, un quart utilise de l’eau pour au moins un de leurs systèmes de refroidissement.", "ce_que_cela_etablit": "Les technologies consommatrices d'eau restent installées dans les centres récents."},
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/senat_rap_l25-435_ppl_centres_donnees.txt", "ligne": 765, "citation": "dont la consommation d’eau s’élève à 173 476 m3 d’eau/an, devrait ainsi", "ce_que_cela_etablit": "Prélèvement du plus gros site déclaré (donnée de la direction générale des entreprises, année non précisée)."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/mrae_avis_blyes_20260730.txt", "ligne": 275, "citation": "L’impact du projet sur la ressource en eau est jugé négligeable dans le dossier.", "ce_que_cela_etablit": "Un grand projet récent (Ain) déclare un impact négligeable sur l'eau grâce à un circuit fermé."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/m2a_deliberation_20260622.txt", "ligne": 176, "citation": "consommation annuelle liée aux process est limitée à près de 1 100 m³.", "ce_que_cela_etablit": "Besoin annuel annoncé par le porteur du projet du Haut-Rhin, non mesuré."}
+      ],
+      "limites": "La statistique est annuelle, nationale, publiée avec deux ans de retard et limitée au panel du régulateur ; elle ne permet pas d'observer une tension locale. Les besoins des projets sont déclarés par les porteurs. La comparaison à 0,02 % porte sur un dénominateur dont le libellé diffère entre le rapport source et la preuve du socle.",
+      "inconnu": "Prélèvements par mois et par bassin (donnée inexistante) ; localisation des centres refroidis à l'eau ; existence de restrictions ayant visé des centres de données.",
+      "texte_pour_le_lecteur": "À l'échelle du pays, les centres de données prélèvent très peu d'eau, mais presque uniquement de l'eau potable, et surtout pendant les fortes chaleurs. Personne ne publie ces prélèvements par mois et par territoire, si bien qu'une tension locale en été ne pourrait pas être repérée aujourd'hui."
+    },
+    {
+      "id": "TH-RESSOURCES-C3",
+      "evenements": ["EVT-RES-A1"],
+      "chemin": "BR-RES-A",
+      "pourquoi": "Les conflits locaux sur le foncier agricole et la procédure décident où se font les sites ; ils touchent des communes et des riverains peu représentés dans la décision, et peuvent déplacer les projets vers des territoires moins vigilants.",
+      "consequence": "Contestation et blocage local de grands projets pour des motifs de foncier agricole, d'étude d'impact ou d'urbanisme : meilleure prise en compte des riverains et de l'environnement pour les uns, retards et incertitude pour les porteurs, et déplacement possible vers des territoires moins vigilants.",
+      "mecanisme": "Un grand centre demande des dizaines d'hectares, souvent agricoles, une forte puissance électrique et des groupes électrogènes ; les riverains et associations exercent des recours, des collectivités émettent des vœux défavorables, des juges suspendent des permis pour défaut d'étude d'impact ; l'État peut qualifier un centre de projet d'intérêt national majeur et engager la mise en compatibilité des documents d'urbanisme.",
+      "touches": "Riverains et exploitants agricoles des communes d'implantation, communes et intercommunalités, opérateurs et leurs financeurs.",
+      "beneficiaires": "Riverains et associations, quand un projet est mieux évalué ou modifié ; territoires d'accueil alternatifs, si les projets s'y déplacent avec leurs recettes.",
+      "penalises": "Porteurs de projets (retards, incertitude) ; exploitants agricoles et riverains là où les projets passent ; territoires d'arrivée moins vigilants, si le déplacement se confirme (non documenté).",
+      "ampleur": "non établie ; contexte : au moins deux permis suspendus ou retirés en 2026 (Alixan, Le Bourget) ; 36 hectares de terres agricoles, dont une dizaine en agriculture biologique, pour un seul projet dans le Haut-Rhin",
+      "nature_du_chiffre": "contexte",
+      "comparaison": "26 sites étaient sécurisés par un porteur sur 63 identifiés par l'État en janvier 2026 ; le nombre total de projets déposés n'est pas publié, ce qui empêche de rapporter les blocages à un total.",
+      "formule_et_hypotheses": "Aucun calcul : l'événement compte des décisions (au moins cinq projets de 20 MW ou plus dont le permis est retiré, suspendu ou annulé entre 2027 et 2030).",
+      "part_ia": "Sans objet pour le décompte ; les grands projets en cause sont présentés comme liés à l'IA.",
+      "horizon_evenement": "Du 1er janvier 2027 au 31 décembre 2030.",
+      "debut_des_effets": "Dès 2026 : suspension d'un permis à Alixan (Drôme) et retrait d'un permis au Bourget (Seine-Saint-Denis), confirmé en référé.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Une suspension en référé est provisoire ; un permis peut être redemandé après régularisation (étude d'impact, conformité au plan local d'urbanisme). L'artificialisation des terres, une fois réalisée, est difficilement réversible.",
+      "enonces": [
+        {"texte": "À Petit-Landau, le site occupe 36 hectares de terres agricoles, dont une dizaine en agriculture biologique, et plus de la moitié de la surface sera imperméabilisée.", "statut": "constat"},
+        {"texte": "Le juge des référés de Grenoble a suspendu un permis de construire à Alixan faute d'étude d'impact.", "statut": "constat"},
+        {"texte": "Au Bourget, le maire a retiré un permis pour non-respect de la hauteur maximale, et le juge a refusé de suspendre ce retrait.", "statut": "constat"},
+        {"texte": "La qualification de projet d'intérêt national majeur permet à l'État d'engager la mise en compatibilité des documents d'urbanisme, sans modifier, selon le Conseil constitutionnel, les conditions de fond des autorisations.", "statut": "constat"},
+        {"texte": "Des projets bloqués pourraient se reporter vers des territoires moins vigilants.", "statut": "effet possible"},
+        {"texte": "Tous les blocages comptés par l'événement ne relèvent pas d'une contestation : le retrait du Bourget repose sur une règle de hauteur.", "statut": "hypothèse de Bascule"}
+      ],
+      "acteurs": [
+        {"code": "ACT-RES-COLLECTIVITES", "type": "pouvoir formel", "levier": "Délivrance, refus ou retrait du permis de construire ; documents d'urbanisme ; vœux et avis.", "contraintes": "Marge réduite si le projet est qualifié d'intérêt national majeur ; recettes et emplois attendus."},
+        {"code": "ACT-RES-JUGES", "type": "décision observée", "levier": "Suspension ou annulation des autorisations ; contrôle de l'étude d'impact et de la procédure.", "contraintes": "Saisine par des requérants ; contrôle de légalité seulement."},
+        {"code": "ACT-RES-ASSOCIATIONS", "type": "influence", "levier": "Recours, pétitions, contributions aux enquêtes publiques.", "contraintes": "Coût et délais des recours."},
+        {"code": "ACT-RES-PREFETS", "type": "pouvoir formel", "levier": "Autorisation environnementale après enquête publique.", "contraintes": "Avis de l'autorité environnementale non contraignant mais public."},
+        {"code": "ACT-RES-AE", "type": "influence", "levier": "Avis publics sur les études d'impact, recommandations.", "contraintes": "Avis simple, sans effet contraignant."},
+        {"code": "ACT-RES-MICROSOFT", "type": "décision observée", "levier": "Porte le projet de Petit-Landau et Hombourg ; choix du site et de la technique.", "contraintes": "Autorisations préfectorale et municipales."}
+      ],
+      "signaux_observables": [
+        "Ordonnances et jugements des tribunaux administratifs sur des permis de centres de données.",
+        "Délibérations municipales de retrait ou de refus de permis.",
+        "Décrets qualifiant des centres de données de projet d'intérêt national majeur.",
+        "Avis des autorités environnementales recommandant de surseoir à statuer."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/mrae_grandest_cp_20260319.txt", "ligne": 72, "citation": "Le site du data center est situé sur la commune de Petit-Landau, avec une emprise de 36 hectares constituée", "ce_que_cela_etablit": "Emprise foncière du projet du Haut-Rhin."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/mrae_grandest_cp_20260319.txt", "ligne": 73, "citation": "de terres agricoles dont une partie exploitée en agriculture biologique sur une dizaine d’hectares. Plus de la", "ce_que_cela_etablit": "Terres agricoles, dont une dizaine d'hectares en agriculture biologique."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/m2a_voeu_microsoft_20260622.txt", "ligne": 42, "citation": "Considérant le peu d’emplois créés au regard du foncier consommé,", "ce_que_cela_etablit": "Motif de contestation exprimé par des élus locaux dans un vœu."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/ta_grenoble_2605946_alixan.txt", "ligne": 160, "citation": "que le projet nécessitait la réalisation d’une étude d’impact. En son absence, le permis de construire", "ce_que_cela_etablit": "Motif de la suspension du permis d'Alixan : absence d'étude d'impact."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/ta_grenoble_2605946_alixan.txt", "ligne": 185, "citation": "L’exécution du permis de construire du 18 décembre 2025 est suspendue.", "ce_que_cela_etablit": "Décision de suspension."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/ta_montreuil_2615465_bourget.txt", "ligne": 88, "citation": "Bourget. Par un arrêté du 12 juin 2026, le maire de la commune du Bourget a retiré ce permis.", "ce_que_cela_etablit": "Retrait d'un permis de centre de données par un maire."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/ta_montreuil_2615465_bourget.txt", "ligne": 118, "citation": "l’espèce, aucune appréciation de fait, le maire était tenu de retirer le permis de construire", "ce_que_cela_etablit": "Le retrait du Bourget tient à une non-conformité de hauteur, non à une contestation."},
+        {"fichier": "preuves-v11/lot12-ressources-acteurs/sources/cc_2026-903-DC.txt", "ligne": 155, "citation": "Elle n’a ni pour objet ni pour effet de modifier les conditions de fond auxquelles est subordonnée la délivrance des autorisations administratives", "ce_que_cela_etablit": "Portée limitée de la qualification d'intérêt national majeur selon le Conseil constitutionnel."},
+        {"fichier": "preuves-v11/lot12-ressources-donnees/sources/dge_rencontres_centres_donnees_2026.txt", "ligne": 54, "citation": "26 sites sont d’ores et déjà sécurisés par un porteur de projet.", "ce_que_cela_etablit": "Nombre de sites sécurisés en janvier 2026, base de comparaison partielle."}
+      ],
+      "limites": "Trois dossiers seulement ont été lus ; aucun suivi public ne recense l'ensemble des projets et des recours. Le déplacement vers des territoires moins vigilants n'est documenté par aucune pièce. Les emplois et consommations des projets sont annoncés par les porteurs.",
+      "inconnu": "Nombre total de projets déposés ; issue des procédures au fond et des pourvois ; existence de déplacements effectifs de projets.",
+      "texte_pour_le_lecteur": "De grands centres de données s'installent sur des terres agricoles et suscitent des recours ; en 2026, un permis a été suspendu faute d'étude d'impact et un autre retiré par un maire. Ces blocages protègent des riverains et des terres, mais retardent les projets et pourraient les pousser vers d'autres territoires."
+    }
+  ],
+  "lecture_horizontale": {
+    "transformation": "La pression de l'IA sur les ressources en France ne se joue pas sur la quantité nationale d'électricité, largement excédentaire, mais sur trois goulets locaux : la place sur le réseau de transport, réservée bien au-delà de ce qui est consommé ; le foncier et l'acceptation locale ; et, de façon plus marginale et mal mesurée, l'eau potable en été. L'IA n'est pas séparable dans les statistiques ; l'agence de l'environnement l'estime à 13 % de la consommation des centres servant les usages français en 2025.",
+    "conditions_et_bifurcations": [
+      "Part des projets annoncés qui se réalise et rythme de montée en charge des sites raccordés.",
+      "Adoption ou non par le régulateur d'une règle servant d'abord les projets prêts et retirant les droits inutilisés.",
+      "Choix des techniques de refroidissement (à l'eau ou à sec) dans les nouveaux sites.",
+      "Usage de la qualification de projet d'intérêt national majeur et issue des recours locaux.",
+      "Maintien d'un solde exportateur d'électricité élevé, qui écarte une contrainte nationale à l'horizon 2030."
+    ],
+    "evenements_et_reference": [
+      {"evenement": "EVT-RES-T1", "estimation_de_reference_pct": 70},
+      {"evenement": "EVT-RES-T2", "estimation_de_reference_pct": 75},
+      {"evenement": "EVT-RES-A1", "estimation_de_reference_pct": 75},
+      {"evenement": "EVT-RES-A2", "estimation_de_reference_pct": 35},
+      {"evenement": "EVT-RES-A3", "estimation_de_reference_pct": 30},
+      {"evenement": "EVT-RES-A4", "estimation_de_reference_pct": 55},
+      {"evenement": "EVT-RES-B1", "estimation_de_reference_pct": 60},
+      {"evenement": "EVT-RES-B2", "estimation_de_reference_pct": 50},
+      {"evenement": "EVT-RES-B3", "estimation_de_reference_pct": 65},
+      {"evenement": "EVT-RES-B4", "estimation_de_reference_pct": 75},
+      {"evenement": "EVT-RES-C1", "estimation_de_reference_pct": 70},
+      {"evenement": "EVT-RES-C2", "estimation_de_reference_pct": 60},
+      {"evenement": "EVT-RES-C3", "estimation_de_reference_pct": 5}
+    ],
+    "consequences_et_ampleur": "Aucune des trois conséquences retenues n'a d'ampleur mesurée. Les chiffres disponibles sont du contexte : 14 GW de droits contre 770 MW raccordés et 22 % d'utilisation ; 575 000 m³ d'eau prélevés en 2024 ; 36 hectares agricoles pour un projet et deux permis suspendus ou retirés en 2026. La consommation observée des centres de plus de 1 GWh (4,35 TWh en 2024) représente environ 1 % de la consommation française.",
+    "acteurs_et_leviers": "Le régulateur de l'énergie détient le levier le plus direct sur l'éviction par réservation ; le gestionnaire de réseau propose et publie. Les maires, préfets et juges décident site par site ; l'État peut contourner partiellement les documents d'urbanisme locaux par la qualification d'intérêt national majeur. Le régulateur des télécommunications détient la mesure de l'eau et des émissions et prépare la collecte auprès des fournisseurs d'IA générative.",
+    "signaux_et_sources": "Bilan électrique annuel du gestionnaire de réseau (droits, puissance raccordée, taux d'utilisation) ; délibérations du régulateur de l'énergie ; enquête annuelle du régulateur des télécommunications (eau, émissions, efficacité) ; décisions des tribunaux administratifs ; statistique transmise à Eurostat.",
+    "pour_qui_favorable_ou_defavorable": "Favorable aux porteurs de centres de données et aux territoires qui captent investissements et recettes, tant que les droits réservés sont conservés ; défavorable aux projets industriels et petits projets en attente sur le réseau, aux exploitants agricoles et riverains des sites, et potentiellement aux usagers de l'eau potable en été dans un bassin en tension. Une règle de priorité inverserait une partie de ces effets au détriment des porteurs lents.",
+    "liens_avec_d_autres_thematiques": [
+      {"vers": "TH-INDUSTRIE", "type": "mécanisme plausible", "appui": "Le gestionnaire de réseau juge avéré le risque que des capacités réservées manquent à des projets plus mûrs, et précise que ce risque concerne toutes les catégories d'utilisateurs ; 6,5 GW de droits vont à l'électrification industrielle contre 14 GW aux centres de données.", "incertitude": "Aucun projet industriel effectivement retardé n'est documenté.", "risque_de_double_compte": "Élevé si la même capacité réseau est comptée comme frein à l'industrie et comme coût des centres de données."},
+      {"vers": "TH-AUTONOMIE", "type": "mécanisme plausible", "appui": "Lien déjà examiné dans le socle : capacités de calcul, infrastructures, énergie, territoires.", "incertitude": "La consommation à 2030 reste une projection.", "risque_de_double_compte": "Moyen : la capacité de calcul sur le territoire est comptée comme bénéfice d'autonomie et comme pression sur les ressources."},
+      {"vers": "TH-FINANCE", "type": "rapprochement thématique", "appui": "Les 109 milliards d'euros annoncés en 2025 ne font l'objet d'aucun suivi public ; l'abandon d'un très grand projet dépend du financement.", "incertitude": "Part réellement dépensée inconnue.", "risque_de_double_compte": "Faible si l'investissement n'est compté qu'une fois."}
+    ]
+  },
+  "remarques_d_audit": [
+    {"evenement": "EVT-RES-A3", "type": "titre qui surinterprète", "constat": "Le titre « doublent presque » correspond à un seuil d'environ 1,7 fois le niveau de 2024, sur une série irrégulière dont la hausse de 2023 tient en partie à des travaux étrangers à l'activité."},
+    {"evenement": "EVT-RES-A3", "type": "grandeur fragile", "constat": "La grandeur « eau directe rapportée au plus gros site » divise le plus gros site par le total ; les deux chiffres viennent de sources et peut-être d'années différentes. Par ailleurs, la preuve du socle rapporte 0,02 % aux « activités économiques », alors que le rapport source le rapporte à l'eau douce prélevée pour d'autres usages, principalement agricoles, en 2021."},
+    {"evenement": "EVT-RES-A1", "type": "titre qui surinterprète", "constat": "Le titre parle de projets « contestés et bloqués localement », mais la définition compte tout retrait, suspension ou annulation : le retrait du Bourget repose sur une règle de hauteur, sans contestation."},
+    {"evenement": "EVT-RES-A1", "type": "autre", "constat": "Le dossier écrit que la qualification d'intérêt national majeur « réduit la marge des communes » ; le Conseil constitutionnel précise qu'elle permet la mise en compatibilité des documents d'urbanisme sans modifier les conditions de fond des autorisations. La formule mérite d'être nuancée."},
+    {"evenement": "EVT-RES-C1", "type": "source qui ne mesure pas l'objet", "constat": "La délibération de février 2026 citée pour la limite de 20 % par opérateur porte sur les offres de raccordement à gabarit et ne mentionne pas explicitement les centres de données."},
+    {"evenement": "EVT-RES-T2", "type": "grandeur fragile", "constat": "Les consommations annuelles de 3 GW à 22 % ou 60 % d'utilisation sont des calculs sur hypothèse ; le taux de 22 % décrit un parc en montée en charge, pas un taux d'équilibre."}
+  ],
+  "quebec_canada": "Apport pertinent pour la première fiche : au Québec, les nouveaux projets de 5 MW et plus doivent obtenir une autorisation ministérielle avant raccordement ; sur 35 projets demandant 24 094 MW, 11 ont été autorisés pour 956 MW après analyse multicritère (lot de 2023). Transposition limitée : système électrique public intégré, attribution administrative de blocs d'électricité et non file d'attente régulée par une autorité indépendante comme en France ; le dossier québécois concerne l'ensemble des projets industriels et émergents, pas seulement les centres de données. Le document de transposition du socle n'apporte qu'une règle de méthode : rattacher l'impact environnemental à l'infrastructure réelle.",
+  "pieces_manquantes": [
+    "Arrêtés d'autorisation environnementale des grands projets (non lus).",
+    "Données de prélèvement d'eau par mois et par bassin (inexistantes).",
+    "Suivi public des projets annoncés en 2025 et de leurs recours."
+  ],
+  "recherches_infructueuses": [
+    "Aucun exemple documenté, dans les pièces, d'un projet industriel retardé par une réservation de capacité d'un centre de données.",
+    "Aucune restriction d'eau visant un centre de données retrouvée dans les pièces."
+  ],
+  "ce_qui_n_a_pas_ete_fait": "Aucune recherche en ligne. Les fiches ne couvrent pas les émissions, l'efficacité, le décret d'éco-conditionnalité ni la saturation d'une zone du réseau. Les pièces québécoises n'ont été lues que sur le passage d'attribution des blocs d'électricité. L'avis de l'autorité environnementale sur Fouju et les décisions de la Commission nationale du débat public n'ont pas été relus."
+}
