@@ -111,7 +111,11 @@ def harmoniser(path):
         html = html[:body.start()]+css+html[body.start():]
     if rel == 'index.html':
         html = re.sub(r'\n<p class="bascule-parcours"[^>]*>.*?</p>', '', html, flags=re.S)
-        html = html.replace('</button>\n  </div>\n\n  <div class="picker"', '</button>\n  </div>\n'+PARCOURS+'\n\n  <div class="picker"', 1)
+        # Le lien vers les parcours guidés suit l'encadré de choix (étapes 0, 1, 2) depuis le 30/11.
+        if '<!-- BASCULE CHOIX FIN -->' in html:
+            html = html.replace('<!-- BASCULE CHOIX FIN -->', '<!-- BASCULE CHOIX FIN -->\n'+PARCOURS, 1)
+        else:
+            html = html.replace('</button>\n  </div>\n\n  <div class="picker"', '</button>\n  </div>\n'+PARCOURS+'\n\n  <div class="picker"', 1)
     if rel == 'qui-je-suis.html':
         html = re.sub(r'<script type="application/ld\+json" data-bascule-auteur>.*?</script>', '', html, flags=re.S)
         html = re.sub(r'<title>.*?</title>', '<title>Clément RICHIN · expert en IA, à l’origine de Bascule IA</title>', html, count=1, flags=re.S)

@@ -223,6 +223,35 @@ details[open]>summary::before{content:"− "}
 .cq .nodoc{font-size:12px;color:var(--muted);border:1px dashed var(--line);border-radius:4px;padding:6px 8px;margin:4px 0 0}
 .cq .p .cell,.cq .n .cell{background:var(--paper)}
 .cq .p .cell::before,.cq .n .cell::before{color:var(--muted)}
+
+/* Guidage validé par Clément le 30/11 : étapes 0-1-2 en encadré, fil « Vous lisez », frise fléchée. */
+.menu2{display:grid;grid-template-columns:110px 1fr;gap:8px 14px;align-items:start;background:var(--sheet);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:10px 0 14px}
+.menu2>.lb{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:8px}
+.menu2>.lb b{display:block;font-size:13px;letter-spacing:0;text-transform:none;color:var(--ink);font-weight:500}
+.menu2 .picker,.menu2 .sub{margin:0}
+.menu2 .sub>span:first-child{display:none}
+.fil{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;background:var(--paper);border-bottom:1px solid var(--line);padding:10px 2px;margin-bottom:10px;font-size:13.5px}
+.fil .k{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.fil a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.fil a:hover{color:var(--accent)}
+.fil .sep{color:var(--accent)}
+.fil .pc{font-family:var(--f-mono);color:var(--accent)}
+@media (max-width:700px){.menu2{grid-template-columns:1fr;padding:12px}.menu2>.lb{padding-top:0}.fil{top:0;font-size:13px}}
+
+.colh{position:relative;display:block;min-height:0}
+.colh b{width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--sheet)!important;display:grid;place-items:center;font-size:12.5px;position:relative;z-index:1;margin-bottom:8px}
+.colh small{display:block;margin-top:3px;text-transform:none;letter-spacing:0;font-size:12.5px;color:var(--accent);font-weight:500}
+.col:not(:last-child) .colh::after{content:"";position:absolute;left:34px;right:-10px;top:12px;height:2px;background:var(--accent);opacity:.35}
+.col:not(:last-child) .colh::before{content:"";position:absolute;right:-14px;top:7px;border:6px solid transparent;border-left:8px solid var(--accent);border-right:0;opacity:.6}
+.colh{border-bottom:0}
+@media (max-width:700px){.col .colh::after,.col .colh::before{content:none!important}}
+
+.menu2 .entries{margin:0;gap:10px}
+.menu2 .entry{padding:12px 14px}
+.menu2 .entry .t{font-size:19px}
+.menu2 .entry .s{font-size:12.5px}
+.menu2+.bascule-parcours{margin:-4px 0 12px}
+@media (max-width:700px){.menu2 .entry .t{font-size:16px}}
 </style><link data-bascule-charte rel="stylesheet" href="bascule-charte.css">
 
 <div class="wrap">
@@ -237,25 +266,28 @@ details[open]>summary::before{content:"− "}
 
   </section>
 
-  <div class="entries" role="group" aria-label="Choisir une entrée">
-    <button class="entry" id="e-act" aria-pressed="true"><span class="k">Par activité</span><span class="t">Qu’est-ce qui peut changer dans mon activité ?</span><span class="s">Douze fonctions communes à toute organisation, et leurs pratiques.</span></button>
-    <button class="entry" id="e-cq" aria-pressed="false"><span class="k">Par conséquence</span><span class="t">Qu’est-ce qui peut changer pour nous ?</span><span class="s">Emploi, revenus, pouvoir, santé, ressources… quinze familles d’effets.</span></button>
+  <div class="menu2">
+    <div class="lb">Étape 0<b>Votre angle</b></div>
+    <div class="entries" role="group" aria-label="Choisir une entrée">
+    <button class="entry" id="e-act" aria-pressed="true"><span class="k">Par activité · ma fonction, mon entreprise</span><span class="t">Qu’est-ce qui peut changer dans mon activité ?</span><span class="s">Douze fonctions communes à toute organisation, et leurs pratiques.</span></button>
+    <button class="entry" id="e-cq" aria-pressed="false"><span class="k">Par conséquence · l’emploi, la société, en général</span><span class="t">Qu’est-ce qui peut changer pour nous ?</span><span class="s">Emploi, revenus, pouvoir, santé, ressources… quinze familles d’effets.</span></button>
   </div>
+    <div class="lb" id="lb1">Étape 1<b>Fonction</b></div><div class="picker" id="picker" role="group" aria-label="Sujet"></div>
+    <div class="lb" id="lb2">Étape 2<b>Pratique</b></div><div class="sub" id="sub"></div>
+  </div>
+  <!-- BASCULE CHOIX FIN -->
 <p class="bascule-parcours" id="parcours-guides">Ou suivre un <a href="parcours.html">parcours guidé</a> : trois exemples commentés, de la pratique jusqu’aux acteurs.</p>
 
-  <div class="picker" id="picker" role="group" aria-label="Sujet"></div>
-  <div class="sub" id="sub"></div>
-
   <p class="cov" id="cov"></p>
-  <div class="treebox" id="treebox">
+  <div class="fil" id="fil" aria-live="polite"></div><div class="treebox" id="treebox">
     <div class="tree" id="tree">
       <svg class="links" id="links" aria-hidden="true"></svg>
-      <div class="col" id="c1"><div class="colh"><b>1</b>Transformation</div></div>
-      <div class="col" id="c2"><div class="colh"><b>2</b>Chemins possibles</div></div>
-      <div class="col" id="c3"><div class="colh"><b>3</b>Événements · probabilité et échéance</div></div>
-      <div class="col" id="c4"><div class="colh"><b>4</b>Scénarios : bénéfices et risques</div></div>
-      <div class="col" id="c5"><div class="colh"><b>5</b>Ampleur et populations</div></div>
-      <div class="col" id="c6"><div class="colh"><b>6</b>Acteurs et leviers</div></div>
+      <div class="col" id="c1"><div class="colh"><b>1</b>Transformation<small>Le point de départ</small></div></div>
+      <div class="col" id="c2"><div class="colh"><b>2</b>Chemins possibles<small>À vous : choisissez un chemin</small></div></div>
+      <div class="col" id="c3"><div class="colh"><b>3</b>Événements · probabilité et échéance<small>Puis un événement</small></div></div>
+      <div class="col" id="c4"><div class="colh"><b>4</b>Scénarios : bénéfices et risques<small>Ce qui peut en découler</small></div></div>
+      <div class="col" id="c5"><div class="colh"><b>5</b>Ampleur et populations<small>Qui est touché, quand</small></div></div>
+      <div class="col" id="c6"><div class="colh"><b>6</b>Acteurs et leviers<small>Qui peut agir</small></div></div>
     </div>
   </div>
   <p class="hint">Choisissez un chemin, puis un événement : les colonnes de droite se rapportent à cet événement seul. Pour un chemin ou un événement, cliquez une fois pour sélectionner, puis à nouveau pour ouvrir le détail. Sur téléphone, faites glisser l’arbre vers la gauche.</p>
@@ -543,6 +575,15 @@ const largeurVue=()=>document.documentElement.style.setProperty('--vw',document.
 window.addEventListener('resize',()=>{largeurVue();requestAnimationFrame(links)});
 if(document.fonts)document.fonts.ready.then(()=>requestAnimationFrame(links));
 
+// Fil « Vous lisez » et libellés des étapes selon l’angle choisi.
+(function(){const r0=render;render=function(){r0();const f=document.getElementById('fil');if(!f||!CUR)return;
+ const ch=CUR.list.find(c=>c.id===S.ch);const e=S.ev?D.ev[S.ev]:null;
+ const parts=[[CUR.root.ctx,'#treebox'],[CUR.root.t,'#c1'],ch?[ch.t,'#c2']:null,e?[e.t,'#c3']:null].filter(Boolean);
+ f.innerHTML='<span class="k">Vous lisez</span>'+parts.map(([t,h])=>'<a href="'+h+'">'+esc(t)+'</a>').join('<span class="sep">›</span>')+(e&&e.p!=null?' <span class="pc">'+e.p+' %</span>':'')+'<span class="sep">→</span><a href="#c4">effets</a><span class="sep">→</span><a href="#c6">acteurs</a>';};})();
+
+(function(){const r0=renderPicker;renderPicker=function(){r0();const a=S.mode==='act';
+ document.getElementById('lb1').innerHTML='Étape 1<b>'+(a?'Fonction':'Conséquence')+'</b>';
+ const l2=document.getElementById('lb2'),sb=document.getElementById('sub');l2.innerHTML='Étape 2<b>Pratique</b>';l2.style.display=sb.style.display=a?'':'none';};})();
 (window.BASCULE_VARIANTE?Promise.resolve(window.BASCULE_VARIANTE):fetch('explorateur-horizontal-data.json').then(r=>r.json())).then(d=>{D=d;
 
   if(!D.fn.some(f=>f.id===S.fn))S.fn=D.fn[0].id;
