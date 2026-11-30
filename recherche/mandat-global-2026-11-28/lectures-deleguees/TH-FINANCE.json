@@ -1,0 +1,212 @@
+{
+ "thematique": "TH-FINANCE",
+ "fiches": [
+  {
+   "id": "TH-FINANCE-C1",
+   "evenements": ["EVT-FIN-B1"],
+   "chemin": "BR-FIN-B",
+   "pourquoi": "Une forte baisse des valeurs technologiques est le point par lequel le chemin de surinvestissement toucherait directement l’épargne des ménages français, notamment via l’assurance vie en unités de compte, et toutes les autorités consultées la décrivent comme un risque sans pouvoir en dater ni en mesurer l’ampleur.",
+   "consequence": "Pertes pour les épargnants exposés aux actions, en particulier aux grandes valeurs technologiques américaines, et effets indirects possibles sur l’emploi ; à l’inverse, les infrastructures construites resteraient utilisables après une correction.",
+   "mecanisme": "Valorisations élevées et très concentrées sur quelques sociétés liées à l’IA ; une déception sur les résultats ou une révision des revenus attendus de l’IA entraîne une baisse brutale, amplifiée par la concentration des indices et la contagion depuis le marché américain. Les épargnants français y sont exposés via les fonds actions et diversifiés détenus en unités de compte.",
+   "touches": "Épargnants détenteurs de fonds actions ou d’indices concentrés, notamment en assurance vie en unités de compte ; salariés par ricochet si l’investissement et l’emploi se contractent.",
+   "beneficiaires": "Utilisateurs futurs d’infrastructures devenues moins chères après une correction ; épargnants majoritairement placés en supports en euros ou en dépôts, peu exposés.",
+   "penalises": "Porteurs de fonds exposés au secteur technologique et d’indices très concentrés ; épargnants proches de la retraite qui doivent liquider ; salariés des secteurs liés à l’investissement dans l’IA.",
+   "ampleur": "59,61 milliards d’euros de perte sur les fonds actions de l’assurance vie en unités de compte si ces fonds baissaient uniformément de 30 %, soit 0,9 % du patrimoine financier des ménages",
+   "nature_du_chiffre": "simulation",
+   "comparaison": "Observé : l’indice Nasdaq 100 a baissé d’environ 13 % depuis son plus haut d’octobre 2026 (fin novembre 2026), loin des seuils de −20, −30 et −50 % de l’événement. Les dix premières sociétés pèsent 41 % du principal indice américain. Patrimoine financier des ménages : 6 596 milliards d’euros en 2025 ; fonds actions en unités de compte : 198,7 milliards, auxquels s’ajoutent 131,4 milliards de fonds diversifiés.",
+   "formule_et_hypotheses": "198,7 × 0,30 = 59,61 milliards ; 59,61 / 6 596 = 0,9 %. Hypothèses : baisse uniforme de 30 % de tous les fonds actions, sans tenir compte de la part de valeurs américaines et technologiques (non publiée), des fonds diversifiés, des titres détenus en direct ni des plans d’épargne retraite. Il s’agit d’une perte de valeur latente, pas d’une perte réalisée.",
+   "part_ia": "Forte mais non exclusive selon le dossier : les taux d’intérêt et la dette publique comptent aussi. Les autorités relient explicitement le risque à la concentration autour de l’IA, sans chiffrer la part.",
+   "horizon_evenement": "Avant le 31 décembre 2027.",
+   "debut_des_effets": "Baisse d’environ 13 % déjà observée depuis octobre 2026 ; effets sur l’épargne française non mesurés.",
+   "duree_des_effets": "inconnue",
+   "reversibilite": "Une perte de valeur peut se résorber avec un rebond des marchés, sauf pour les épargnants contraints de vendre au plus bas ; les effets sur l’emploi seraient plus lents. Aucune durée sourcée pour la France.",
+   "enonces": [
+    {"texte": "Fin novembre 2026, l’indice des valeurs technologiques américaines a reculé d’environ 13 % depuis son plus haut d’octobre.", "statut": "constat"},
+    {"texte": "Le Haut Conseil de stabilité financière juge que les niveaux élevés et la concentration des marchés autour de l’IA les exposent à un risque de correction désordonnée.", "statut": "constat"},
+    {"texte": "Une baisse uniforme de 30 % des fonds actions de l’assurance vie en unités de compte représenterait environ 60 milliards d’euros.", "statut": "simulation"},
+    {"texte": "En France, la propension à consommer les actifs financiers illiquides est faible, ce qui limiterait l’effet d’une baisse sur la consommation.", "statut": "effet possible"},
+    {"texte": "La Banque de France indique intégrer ce risque dans ses scénarios de tests de résistance.", "statut": "constat"}
+   ],
+   "acteurs": [
+    {"code": "ACT-FIN-HCSF", "type": "pouvoir formel", "levier": "Recommandations et instruments macroprudentiels bancaires.", "contraintes": "Pas d’outil sur les marchés d’actions ni sur les fonds en unités de compte ; juge les risques de l’IA pas fondamentalement nouveaux."},
+    {"code": "ACT-FIN-AMF-PRES", "type": "influence", "levier": "Alertes, doctrine de commercialisation, information des épargnants.", "contraintes": "Pas de levier sur les valorisations des marchés américains."},
+    {"code": "ACT-FRANCE-ASSUREURS", "type": "décision observée", "levier": "Composition des unités de compte proposées et conseil aux souscripteurs.", "contraintes": "Choix finaux laissés aux épargnants ; gestion indicielle pondérée par la capitalisation."},
+    {"code": "ACT-FIN-EPARGNANTS", "type": "décision observée", "levier": "Millions d’arbitrages entre supports en euros et unités de compte.", "contraintes": "Information limitée sur la concentration réelle des fonds détenus."},
+    {"code": "ACT-FIN-FED", "type": "contrainte", "levier": "Politique monétaire américaine qui pèse sur la valorisation des actions mondiales.", "contraintes": "Mandat national ; arbitrage avec l’inflation."}
+   ],
+   "signaux_observables": [
+    "Clôture de l’indice Nasdaq 100 rapportée à son plus haut d’octobre 2026.",
+    "Part des unités de compte dans la collecte et l’encours de l’assurance vie (publications mensuelles des assureurs).",
+    "Rapports de stabilité financière (Haut Conseil, Banque de France, BCE) et résultats des tests de résistance.",
+    "Publication éventuelle de la part des valeurs technologiques américaines dans les fonds détenus par les ménages."
+   ],
+   "passages": [
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/boe_fsr_202611.txt", "ligne": 310, "citation": "The technology-heavy Nasdaq 100 has fallen around 13% from its October peak.", "ce_que_cela_etablit": "Baisse observée d’environ 13 % fin novembre 2026."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/boe_fsr_202611.txt", "ligne": 316, "citation": "the 10 largest companies account for 41% of the index’s market capitalisation", "ce_que_cela_etablit": "Concentration élevée du principal indice américain."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/hcsf_rapport_2026.txt", "ligne": 318, "citation": "Les niveaux élevés et la forte concentration des marchés actions autour de l’intelligence", "ce_que_cela_etablit": "Appréciation du risque de correction désordonnée par l’autorité macroprudentielle française."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/amf_cartographie_2026.txt", "ligne": 6632, "citation": "leur part, orientés aux deux tiers vers des fonds exposés aux actions (actions ou diversifiés, Tableau 6).", "ce_que_cela_etablit": "Les placements en unités de compte sont aux deux tiers exposés aux actions."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/amf_cartographie_2026.txt", "ligne": 6644, "citation": "Fonds actions             8,2       78,3              198,7     285,3", "ce_que_cela_etablit": "Encours de fonds actions en unités de compte : 198,7 milliards d’euros fin 2025."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/amf_cartographie_2026.txt", "ligne": 6562, "citation": "encours a crû de 2,7 % à 6 596 milliards d’euros en 2025 sous l’effet cumulé des revalorisations et de la collecte", "ce_que_cela_etablit": "Patrimoine financier des ménages, dénominateur du calcul."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/an_cr094.txt", "ligne": 61, "citation": "c’est un risque pris en compte dans les scénarios de tests de résistance faits par la Banque de France et la BCE.", "ce_que_cela_etablit": "Le risque de correction liée à l’IA est intégré aux tests de résistance, selon le gouverneur."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/insee_es500_chauvin_muellbauer_1p.txt", "ligne": 25, "citation": "l’endettement est très supérieure à celle des actifs financiers illiquides", "ce_que_cela_etablit": "En France, la consommation réagit peu aux actifs financiers illiquides : effet de richesse limité (étude ancienne, avant l’IA)."}
+   ],
+   "limites": "La perte simulée ignore la composition réelle des fonds et les titres détenus hors assurance vie ; l’étude sur l’effet de richesse est antérieure et ne porte pas sur les actions technologiques. Le recul de l’emploi informatique américain pendant trois ans après 2000, mentionné par le dossier, n’a pas de pièce associée et n’a pas été vérifié.",
+   "inconnu": "Part des valeurs technologiques américaines dans l’épargne française ; répartition des pertes par âge et par niveau de patrimoine ; effet sur l’emploi en France.",
+   "texte_pour_le_lecteur": "Les valeurs technologiques américaines ont déjà reculé d’environ 13 % depuis octobre 2026, et les autorités françaises jugent possible une correction plus forte. Une baisse de 30 % des fonds actions de l’assurance vie représenterait environ 60 milliards d’euros, soit moins de 1 % du patrimoine financier des ménages, inégalement réparti selon les placements de chacun."
+  },
+  {
+   "id": "TH-FINANCE-C2",
+   "evenements": ["EVT-FIN-B3"],
+   "chemin": "BR-FIN-B",
+   "pourquoi": "Un défaut sur une dette liée aux centres de données est le maillon qui ferait passer une déception sur l’IA du marché des actions au crédit, là où l’opacité est la plus grande et les liens entre grands groupes, fonds de crédit privé, assureurs et banques les plus denses.",
+   "consequence": "Contagion possible au crédit privé et aux investisseurs qui détiennent les tranches les plus risquées des financements de centres de données (fonds à haut rendement, assureurs vie, véhicules de dette privée), puis aux banques qui leur sont exposées.",
+   "mecanisme": "Les grands groupes technologiques soutiennent la construction de centres de données par des baux longs, des garanties et des engagements hors bilan ; des développeurs moins solides empruntent sur la foi de ces contrats. Si les revenus attendus de l’IA sont révisés à la baisse, un locataire peut faire défaut ou un refinancement devenir impossible, et les pertes se diffusent par ces liens croisés.",
+   "touches": "Fonds de crédit privé, fonds à haut rendement, assureurs vie et fonds de pension, grandes banques américaines ; indirectement leurs épargnants et assurés.",
+   "beneficiaires": "Investisseurs qui ont limité leurs expositions ou rachètent des actifs décotés ; grands groupes si leurs contreparties absorbent les pertes.",
+   "penalises": "Détenteurs des tranches subordonnées et de la dette privée des véhicules de centres de données ; épargnants des fonds de crédit privé distribués aux particuliers ; territoires d’accueil des projets interrompus.",
+   "ampleur": "non établie",
+   "nature_du_chiffre": "aucune mesure",
+   "comparaison": "Expositions et contexte : plus de 680 milliards de dollars d’émissions de dette liées au calcul avancé à octobre 2026, contre 130 milliards en 2023 (multiplication par 5,23) ; environ 31 % des émissions de qualité des sociétés non financières ; plus de 1 100 milliards de dette publique en cours ; engagements hors bilan non actualisés de plus de 1 000 milliards de baux et plus de 2 000 milliards d’autres obligations ; près de 1 000 milliards d’exposition des grandes banques américaines ; 700 milliards de dépenses de centres de données financées par le crédit privé en 2026-2028 selon une banque, à comparer à un marché du crédit privé d’environ 2 500 milliards. Scénario pessimiste d’une agence de notation : taux de défaut spéculatif en hausse d’environ 1 point fin 2026.",
+   "formule_et_hypotheses": "680 / 130 = 5,23 (2026 sur dix mois seulement). Les montants hors bilan sont des planchers non actualisés, non comparables à la dette inscrite au bilan, et portent sur sept groupes.",
+   "part_ia": "Par construction : l’événement porte sur des dettes liées aux centres de données et au calcul avancé.",
+   "horizon_evenement": "Avant le 31 décembre 2027.",
+   "debut_des_effets": "Les écarts de taux se sont élargis pour certains emprunteurs moins solides liés à l’IA depuis juillet 2026 ; aucun défaut d’au moins un milliard recensé dans les pièces.",
+   "duree_des_effets": "inconnue",
+   "reversibilite": "Un défaut isolé peut être absorbé par restructuration ; une contagion au crédit privé, peu liquide et opaque, serait plus lente à résorber. Non documenté.",
+   "enonces": [
+    {"texte": "Les émissions de dette liées au calcul avancé dépassent 680 milliards de dollars à octobre 2026, environ cinq fois le niveau de 2023.", "statut": "constat"},
+    {"texte": "L’exposition économique des grands groupes à un retournement peut être nettement supérieure à leurs dettes inscrites au bilan, selon la Réserve fédérale.", "statut": "constat"},
+    {"texte": "Les risques liés au crédit privé paraissent contenus en France et en Europe à ce stade, selon l’autorité des marchés.", "statut": "constat"},
+    {"texte": "Un défaut sur une grosse dette de centre de données pourrait se propager aux fonds de crédit privé, aux assureurs et aux banques qui leur prêtent.", "statut": "effet possible"},
+    {"texte": "L’exposition des banques et assureurs français à ces financements n’est pas publiée.", "statut": "constat"}
+   ],
+   "acteurs": [
+    {"code": "ACT-FIN-HYPERSCALERS-DAF", "type": "décision observée", "levier": "Investir, emprunter, signer des baux et des garanties hors bilan.", "contraintes": "Concurrence entre groupes ; engagements pluriannuels déjà signés."},
+    {"code": "ACT-FIN-CREDITPRIVE", "type": "décision observée", "levier": "Financer ou non les centres de données, céder des expositions.", "contraintes": "Opacité et faible liquidité du crédit privé."},
+    {"code": "ACT-FIN-NOTATION", "type": "influence", "levier": "Notes et scénarios de défaut qui conditionnent le coût du refinancement.", "contraintes": "Intérêt commercial ; scénarios non probabilisés."},
+    {"code": "ACT-FIN-FED", "type": "pouvoir formel", "levier": "Supervision et tests de résistance des grandes banques américaines, qui couvrent ces expositions.", "contraintes": "Pas de supervision directe des fonds de crédit privé."},
+    {"code": "ACT-FIN-BOE", "type": "influence", "levier": "Analyses et alertes du comité de politique financière.", "contraintes": "Aucun pouvoir sur les émetteurs américains."}
+   ],
+   "signaux_observables": [
+    "Annonces de défaut ou de restructuration par les agences de notation sur des véhicules de centres de données.",
+    "Écarts de taux des emprunteurs liés à l’IA de qualité inférieure.",
+    "Demandes de rachat et limitations de sortie dans les fonds de crédit privé.",
+    "Publication par les superviseurs européens des expositions des banques et assureurs à ces financements."
+   ],
+   "passages": [
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/fed_fsr_20261113.txt", "ligne": 1454, "citation": "Advanced computing–related debt issuance rose to more than $680 billion by October 2026, about", "ce_que_cela_etablit": "Volume des émissions de dette liées au calcul avancé en 2026."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/fed_fsr_20261113.txt", "ligne": 1458, "citation": "31 percent in 2026. Outstanding public debt related to advanced computing is estimated at more", "ce_que_cela_etablit": "Part dans les émissions de qualité et encours de dette publique concernée."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/fed_fsr_20261113.txt", "ligne": 1539, "citation": "obligations are a mixture of not-yet-commenced leases (whose undiscounted values exceed $1 tril-", "ce_que_cela_etablit": "Plancher des baux non commencés, valeurs non actualisées."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/fed_fsr_20261113.txt", "ligne": 1576, "citation": "Amazon, Alphabet, broadcom, Meta Platforms, Microsoft, Nvidia, and Oracle.", "ce_que_cela_etablit": "Les montants hors bilan couvrent sept groupes, pas les cinq suivis par le dossier."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/fed_fsr_20261113.txt", "ligne": 1598, "citation": "such a downturn may be substantially larger than suggested by their on-balance-sheet liabilities.", "ce_que_cela_etablit": "L’exposition réelle des grands groupes dépasse leurs dettes au bilan."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/fed_fsr_20261113.txt", "ligne": 1605, "citation": "tion, the largest U.S. bank holding companies have close to $1 trillion of exposure to large technology", "ce_que_cela_etablit": "Exposition des grandes banques américaines, évaluée dans les tests de résistance."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/boe_fsr_202611.txt", "ligne": 323, "citation": "Morgan Stanley analysts estimate that $700 billion of data-centre capital expenditure between 2026 and 2028 would be financed by private credit", "ce_que_cela_etablit": "Estimation d’une banque sur le financement par le crédit privé."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/boe_fsr_202611.txt", "ligne": 323, "citation": "This compares with a current total private credit market size of around $2.5 trillion.", "ce_que_cela_etablit": "Taille du marché du crédit privé, pour comparaison."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/amf_cartographie_2026.txt", "ligne": 125, "citation": "pour la stabilité financière en France et en Europe paraissent, à ce stade, contenus, au regard de la taille limitée de", "ce_que_cela_etablit": "Risques du crédit privé jugés contenus en France et en Europe à ce stade."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/amf_cartographie_2026.txt", "ligne": 1276, "citation": "d’environ 1 point à respectivement 4,75 % pour les États-Unis et 4,5 % en Europe 20.", "ce_que_cela_etablit": "Scénario pessimiste d’agence : hausse d’environ 1 point des défauts spéculatifs si l’IA déçoit ou si la guerre se prolonge."}
+   ],
+   "limites": "Les pièces décrivent des expositions et des mécanismes, pas une probabilité ni un montant de pertes. Le scénario d’agence mêle deux chocs (IA décevante ou guerre prolongée). Les données concernent surtout les États-Unis et le Royaume-Uni ; la France n’y apparaît qu’à travers l’appréciation qualitative de l’autorité des marchés.",
+   "inconnu": "Exposition des banques et assureurs français ; encours réel de dette privée liée aux centres de données ; revenus tirés de l’IA par les groupes, non publiés pour la plupart.",
+   "texte_pour_le_lecteur": "La construction des centres de données est de plus en plus financée par la dette et par des engagements peu visibles, et un défaut pourrait toucher des fonds, des assureurs et des banques liés entre eux. Les autorités françaises jugent ce risque contenu en Europe à ce stade, mais l’exposition des établissements français n’est pas publiée."
+  },
+  {
+   "id": "TH-FINANCE-C3",
+   "evenements": ["EVT-FIN-C2"],
+   "chemin": "BR-FIN-C",
+   "pourquoi": "C’est la seule conséquence de la thématique qui touche déjà directement des particuliers en France, avec une grandeur observée en forte hausse, et dont la part due à l’IA est entièrement inconnue.",
+   "consequence": "Pertes pour les titulaires de comptes victimes de fraude par manipulation (faux conseiller, faux dirigeant, substitution d’IBAN), souvent difficiles à faire rembourser lorsque l’opération a été authentifiée par la victime elle-même.",
+   "mecanisme": "Le fraudeur convainc la victime de valider elle-même un paiement ou un virement. Les outils d’IA peuvent rendre plus crédibles les courriels, voix ou images usurpés et personnaliser les messages ; les plateformes et les banques utilisent aussi l’IA pour détecter et bloquer ces fraudes. Le solde des deux effets n’est pas mesuré.",
+   "touches": "Titulaires de comptes et de moyens de paiement, particuliers et personnes morales.",
+   "beneficiaires": "Aucun bénéficiaire légitime ; les fraudeurs. Les fournisseurs d’outils de détection voient leur marché s’étendre.",
+   "penalises": "Victimes dont le remboursement est refusé lorsque la banque estime l’opération autorisée ; selon les données des forces de sécurité sur l’ensemble des escroqueries et fraudes aux moyens de paiement, surtout les 18-44 ans.",
+   "ampleur": "516 millions d’euros de fraude par manipulation en 2025",
+   "nature_du_chiffre": "effet observé toutes causes",
+   "comparaison": "Série : 269 millions en 2021, 340 en 2022, 379 en 2023, 384 en 2024, 516 en 2025 ; hausse de 34,4 % entre 2024 et 2025 (calcul) ; part dans la fraude totale aux moyens de paiement passée de 21,6 % en 2021 à 41,6 % en 2025. La fraude par manipulation depuis la banque en ligne passe de 244 à 376 millions entre 2024 et 2025. Le seuil de l’événement (650 millions en 2027) est supérieur de 134 millions au niveau de 2025 (calcul).",
+   "formule_et_hypotheses": "516 / 384 − 1 = 34,4 % ; 650 − 516 = 134 millions. Montants déclarés par les prestataires de paiement à l’Observatoire.",
+   "part_ia": "Inconnue. L’Observatoire évoque une contribution possible de l’IA aux escroqueries aux faux ordres de virement visant les entreprises, sans la mesurer ; il signale aussi l’usage de l’IA pour la détection.",
+   "horizon_evenement": "Année 2027.",
+   "debut_des_effets": "Hausse observée depuis 2021 ; début d’un effet propre à l’IA non établi.",
+   "duree_des_effets": "inconnue",
+   "reversibilite": "Les pertes non remboursées sont définitives pour les victimes ; le niveau de fraude peut baisser avec des mesures de sécurité, comme pour la carte sur internet. Aucune durée sourcée.",
+   "enonces": [
+    {"texte": "La fraude par manipulation aux moyens de paiement atteint 516 millions d’euros en 2025, un peu plus de 40 % de la fraude totale.", "statut": "constat"},
+    {"texte": "Sa part dans la fraude totale a doublé en quatre ans.", "statut": "constat"},
+    {"texte": "Les outils d’IA capables d’imiter des courriels, des voix ou des images pourraient entretenir les escroqueries aux faux ordres de virement.", "statut": "effet possible"},
+    {"texte": "Parmi les victimes d’escroquerie ou de fraude aux moyens de paiement connues des services de sécurité, plus de 70 % ont entre 18 et 44 ans en 2025.", "statut": "constat"},
+    {"texte": "La part de la hausse imputable à l’IA ne peut pas être déduite de ces données.", "statut": "hypothèse de Bascule"}
+   ],
+   "acteurs": [
+    {"code": "ACT-FIN-BDF-GOUV", "type": "pouvoir formel", "levier": "Présidence de l’Observatoire de la sécurité des moyens de paiement ; recommandations sur le remboursement et la sécurité.", "contraintes": "Recommandations non contraignantes en elles-mêmes ; cadre européen des services de paiement."},
+    {"code": "ACT-FIN-FEDERATIONS", "type": "décision observée", "levier": "Politiques de remboursement, d’authentification et de détection des banques.", "contraintes": "Arbitrage entre sécurité et fluidité des paiements ; coût des remboursements."},
+    {"code": "ACT-FIN-CONSO", "type": "influence", "levier": "Contestations, actions collectives, plaidoyer sur le remboursement.", "contraintes": "Pas de pouvoir de décision."},
+    {"code": "ACT-FIN-AFFECTES", "type": "personnes concernées sans représentation", "levier": "Contestation individuelle auprès de la banque, puis médiation.", "contraintes": "Charge de la preuve et refus de remboursement lorsque l’opération est jugée autorisée."}
+   ],
+   "signaux_observables": [
+    "Montant annuel de la fraude par manipulation publié par l’Observatoire de la sécurité des moyens de paiement.",
+    "Fraude par manipulation sur les virements depuis la banque en ligne.",
+    "Taux de remboursement des opérations contestées (non publié dans la pièce).",
+    "Mention explicite de contenus générés par IA dans les cas recensés."
+   ],
+   "passages": [
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/osmp_rapport_2025.txt", "ligne": 148, "citation": "516 millions d’euros en 2025. Cela représente un peu plus", "ce_que_cela_etablit": "Montant de la fraude par manipulation en 2025."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/osmp_rapport_2025.txt", "ligne": 150, "citation": "de paiement. Sa part a doublé en quatre ans.", "ce_que_cela_etablit": "Doublement de la part de la manipulation dans la fraude totale en quatre ans."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/osmp_rapport_2025.txt", "ligne": 1292, "citation": "d’euros en 2024 à 376 millions d’euros en 2025. Le taux", "ce_que_cela_etablit": "Forte hausse de la manipulation sur les virements depuis la banque en ligne."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/osmp_rapport_2025.txt", "ligne": 1392, "citation": "Le développement des outils d’intelligence artificielle,", "ce_que_cela_etablit": "L’Observatoire mentionne l’IA à propos des faux ordres de virement."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/osmp_rapport_2025.txt", "ligne": 1395, "citation": "de dirigeants d’entreprise, pourrait contribuer à", "ce_que_cela_etablit": "Formulation conditionnelle : contribution possible, non mesurée."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/osmp_rapport_2025.txt", "ligne": 1407, "citation": "Les 18-44 ans, à eux seuls, comptent pour plus de", "ce_que_cela_etablit": "Profil d’âge des victimes d’escroquerie ou de fraude connues des services de sécurité."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/osmp_rapport_2025.txt", "ligne": 1408, "citation": "70 % des victimes en 2025 (contre 45 % en 2024)", "ce_que_cela_etablit": "Plus de 70 % des victimes ont entre 18 et 44 ans en 2025."},
+    {"fichier": "preuves-v11/lot12-finance-donnees/sources/osmp_rapport_2025.txt", "ligne": 1725, "citation": "pour considérer que l’opération a été autorisée par l’utilisateur ou que ce dernier", "ce_que_cela_etablit": "La banque peut refuser le remboursement si elle juge l’opération autorisée ou la victime gravement négligente."}
+   ],
+   "limites": "Les montants sont déclarés par les prestataires de paiement ; le profil d’âge porte sur l’ensemble des escroqueries et fraudes connues des forces de sécurité, pas spécifiquement sur la manipulation. Aucune donnée sur la part des fraudes utilisant des contenus générés par IA ni sur les montants effectivement remboursés.",
+   "inconnu": "Part due à l’IA ; taux de remboursement des victimes ; profil d’âge des victimes de manipulation proprement dite.",
+   "texte_pour_le_lecteur": "Les fraudes où l’escroc pousse la victime à valider elle-même un paiement ont atteint 516 millions d’euros en 2025, deux fois plus qu’en 2021. L’IA peut rendre ces arnaques plus crédibles, mais aussi aider à les détecter, et sa part dans la hausse n’est pas connue."
+  }
+ ],
+ "lecture_horizontale": {
+  "transformation": "La finance est à la fois utilisatrice de l’IA (évaluation du crédit, conseil, négociation, lutte contre la fraude) et financeuse de son infrastructure. À fin novembre 2026, le risque dominant décrit par les autorités est celui d’un surinvestissement financé de plus en plus par la dette et des engagements hors bilan, avec des marchés d’actions très concentrés ; une première baisse d’environ 13 % des valeurs technologiques est observée. Pour les ménages français, l’effet déjà mesuré est la montée de la fraude par manipulation, dont la part due à l’IA reste inconnue ; l’exposition aux marchés passe surtout par l’assurance vie en unités de compte.",
+  "conditions_et_bifurcations": [
+   "Révision ou non des revenus attendus de l’IA : elle conditionne à la fois les valorisations, la poursuite des investissements et le service des dettes.",
+   "Transparence des engagements hors bilan et du crédit privé : sans elle, la répartition des pertes reste inconnue jusqu’au choc.",
+   "Passage des superviseurs de l’alerte à l’exigence (coussins, déclaration des expositions).",
+   "Concentration des fournisseurs de modèles utilisés par les établissements, qui peut synchroniser les comportements.",
+   "Évolution de l’emploi des cadres, qui relierait un choc de l’IA au crédit immobilier."
+  ],
+  "evenements_et_reference": [
+   {"evenement": "EVT-FIN-A1", "estimation_de_reference_pct": 65},
+   {"evenement": "EVT-FIN-A2", "estimation_de_reference_pct": 50},
+   {"evenement": "EVT-FIN-B1", "estimation_de_reference_pct": 25},
+   {"evenement": "EVT-FIN-B2", "estimation_de_reference_pct": 25},
+   {"evenement": "EVT-FIN-B3", "estimation_de_reference_pct": 35},
+   {"evenement": "EVT-FIN-B4", "estimation_de_reference_pct": 15},
+   {"evenement": "EVT-FIN-C1", "estimation_de_reference_pct": 15},
+   {"evenement": "EVT-FIN-C2", "estimation_de_reference_pct": 35},
+   {"evenement": "EVT-FIN-D1", "estimation_de_reference_pct": 10}
+  ],
+  "consequences_et_ampleur": "Observé toutes causes : baisse d’environ 13 % de l’indice technologique américain depuis octobre 2026 ; 516 millions d’euros de fraude par manipulation en 2025. Simulation : environ 60 milliards d’euros de perte latente pour une baisse uniforme de 30 % des fonds actions de l’assurance vie. Expositions et contexte, non des impacts : plus de 680 milliards de dollars d’émissions de dette liées au calcul avancé, plus de 3 000 milliards d’engagements hors bilan non actualisés, près de 1 000 milliards d’exposition des grandes banques américaines. Aucune perte liée à un défaut n’est mesurée.",
+  "acteurs_et_leviers": "Les directions financières des grands groupes technologiques décident du rythme et du mode de financement ; les fonds de crédit privé, du financement des centres de données ; les banques centrales et superviseurs alertent et intègrent le risque aux tests de résistance, sans mesure contraignante à ce jour ; le Haut Conseil de stabilité financière n’a pas d’outil sur les marchés d’actions ni sur les unités de compte ; la Banque de France, via l’Observatoire, recommande en matière de remboursement des fraudes. Les victimes de fraude et les petits épargnants n’ont pas de représentation propre.",
+  "signaux_et_sources": "Rapports de stabilité financière (Réserve fédérale, Banque d’Angleterre, BCE, Haut Conseil, Banque de France) ; cartographie annuelle des risques de l’autorité des marchés ; documents déposés par les groupes auprès du régulateur boursier américain ; rapport annuel de l’Observatoire de la sécurité des moyens de paiement ; publications mensuelles de l’assurance vie.",
+  "pour_qui_favorable_ou_defavorable": "Une correction serait défavorable aux porteurs de fonds concentrés et aux détenteurs de dette risquée, favorable aux futurs utilisateurs d’infrastructures moins chères et aux acheteurs d’actifs décotés. La montée de la fraude est défavorable aux victimes, d’après les données disponibles surtout des adultes de 18 à 44 ans, et aux banques qui remboursent ; elle ouvre un marché aux outils de détection.",
+  "liens_avec_d_autres_thematiques": [
+   {"vers": "TH-STABILITE", "type": "mécanisme plausible", "appui": "Lien déjà examiné : investissement par dette, correction, puis crédit et emploi ; concentration des financements et liens entre banques et non-banques.", "incertitude": "Risque décrit par les banques centrales, non constaté.", "risque_de_double_compte": "Un même choc de marché ne doit pas être compté à la fois comme perte financière et comme crise de stabilité distincte."},
+   {"vers": "TH-EMPLOI", "type": "mécanisme plausible", "appui": "Lien déjà examiné entre revenus des cadres et défauts de crédit immobilier ; le chômage explique 60 % de la variation des entrées en défaut depuis 2007 selon la Banque de France.", "incertitude": "Aucun effet de l’IA observé ; part des cadres parmi les emprunteurs non publiée.", "risque_de_double_compte": "Une perte d’emploi et le défaut de crédit qui en découle sont un même enchaînement."},
+   {"vers": "TH-VALEUR", "type": "rapprochement thématique", "appui": "La valorisation des actifs financiers détermine en partie la concentration du patrimoine ; une correction la réduirait temporairement.", "incertitude": "Répartition des expositions par niveau de patrimoine non publiée.", "risque_de_double_compte": "Ne pas compter la même baisse de valeur comme perte d’épargne et comme baisse des inégalités sans les relier."},
+   {"vers": "TH-RESSOURCES", "type": "rapprochement thématique", "appui": "Une réduction des investissements des grands groupes diminuerait la pression sur l’électricité et les composants.", "incertitude": "Effet sur les projets implantés en France non documenté.", "risque_de_double_compte": "Faible, à condition de traiter la baisse d’investissement comme un seul événement."}
+  ]
+ },
+ "remarques_d_audit": [
+  {"evenement": "EVT-FIN-C2", "type": "autre", "constat": "La mention « victimes, souvent âgées » n’est pas étayée par la pièce citée : l’Observatoire indique que les jeunes adultes sont plus souvent victimes et que les 18-44 ans représentent plus de 70 % des victimes d’escroquerie ou de fraude aux moyens de paiement connues des services de sécurité en 2025 (champ plus large que la manipulation). L’âge des victimes de manipulation proprement dite n’est pas publié."},
+  {"evenement": "EVT-FIN-C2", "type": "source qui ne mesure pas l’objet", "constat": "La preuve du socle sur la fausse vidéo du Pentagone (2023) concerne une réaction brève des marchés à une fausse information, pas la fraude aux moyens de paiement."},
+  {"evenement": "EVT-FIN-B3", "type": "grandeur fragile", "constat": "Le rapport de 6,46 années de dépenses rapporte des engagements hors bilan non actualisés portant sur sept groupes (dont Broadcom et Nvidia) aux dépenses d’investissement de cinq groupes sur des exercices décalés : numérateur et dénominateur n’ont ni le même périmètre ni la même nature."},
+  {"evenement": "EVT-FIN-B1", "type": "grandeur fragile", "constat": "La perte de 59,61 milliards ne retient que les fonds actions en unités de compte et applique une baisse uniforme ; les fonds diversifiés (131,4 milliards), aussi exposés aux actions, sont exclus, et la part des valeurs technologiques américaines est inconnue. Le repère du ratio corrigé du cycle (« l. 724 ») correspond en fait à la ligne 727 de la pièce. Le recul de l’emploi informatique américain après 2000 n’a pas de pièce associée."}
+ ],
+ "quebec_canada": "sans objet : la note de transposition Québec-Canada ne contient aucune donnée ni analyse sur le financement, les marchés, le crédit ou la fraude.",
+ "pieces_manquantes": [
+  "Source de l’affirmation sur le recul de l’emploi des technologies de l’information aux États-Unis pendant trois ans après 2000 (aucun fichier indiqué dans le dossier).",
+  "Données sur l’exposition des banques et assureurs français aux financements de centres de données."
+ ],
+ "recherches_infructueuses": [
+  "Taux de remboursement des victimes de fraude par manipulation : absent du rapport de l’Observatoire.",
+  "Profil d’âge des victimes de fraude par manipulation : seul le profil de l’ensemble des escroqueries connues des services de sécurité figure dans la pièce."
+ ],
+ "ce_qui_n_a_pas_ete_fait": "Aucune recherche en ligne. Les événements non retenus (règles sur l’évaluation de solvabilité, information des épargnants par l’IA, réduction des investissements d’un grand groupe, exigences des superviseurs, incident de marché attribué à l’IA, défauts de crédit immobilier) n’ont pas été relus dans leurs pièces. Les données des documents déposés par les groupes et les séries de cours n’ont pas été recalculées. Les probabilités de référence sont recopiées sans examen."
+}

@@ -1,0 +1,43 @@
+événement;type de découpage (référentiel);issue;centrale (%) — inchangée;contrôle;remarque sur les bornes ou la valeur de tête
+EVT-EMP-A3;trois seuils emboîtés : -5 %, -10 %, -15 %;-5 % ou plus (≤ 2 166 milliers);55;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-EMP-A3;trois seuils emboîtés : -5 %, -10 %, -15 %;-10 % ou plus (≤ 2 052 milliers);25;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-EMP-A3;trois seuils emboîtés : -5 %, -10 %, -15 %;-15 % ou plus (≤ 1 938 milliers);10;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-EMP-A8;trois issues exclusives;Baisse de 1 % ou plus (≤ 30 320 milliers);15;issues exclusives : somme = 100 % (complète);"bornes exprimées en pourcentage et en milliers : jointives ; la règle d’arrondi au millier n’est pas écrite"
+EVT-EMP-A8;trois issues exclusives;Entre -1 % et +2 %;55;issues exclusives : somme = 100 % (complète);"bornes exprimées en pourcentage et en milliers : jointives ; la règle d’arrondi au millier n’est pas écrite"
+EVT-EMP-A8;trois issues exclusives;Hausse de 2 % ou plus (≥ 31 239 milliers);30;issues exclusives : somme = 100 % (complète);"bornes exprimées en pourcentage et en milliers : jointives ; la règle d’arrondi au millier n’est pas écrite"
+EVT-EMP-B1;promulgation;D’ici fin 2030;10;même événement à échéances croissantes : probabilités croissantes, cohérent;même événement à deux échéances : 10 ≤ 20, cohérent
+EVT-EMP-B1;promulgation;D’ici fin 2035;20;même événement à échéances croissantes : probabilités croissantes, cohérent;même événement à deux échéances : 10 ≤ 20, cohérent
+EVT-EMP-B3;20 accords;20 accords avec un engagement sur l’emploi, le temps ou les gains;45;seuils emboîtés : probabilités décroissantes, cohérent;second seuil inclus dans le premier (« dont ») : 20 ≤ 45, cohérent
+EVT-EMP-B3;20 accords;dont au moins 5 avec une clause sur le temps de travail ou le partage des gains;20;seuils emboîtés : probabilités décroissantes, cohérent;second seuil inclus dans le premier (« dont ») : 20 ≤ 45, cohérent
+EVT-RES-T1;trois seuils emboîtés : 6, 8 et 12 TWh;6 TWh ou plus;70;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-RES-T1;trois seuils emboîtés : 6, 8 et 12 TWh;8 TWh ou plus;35;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-RES-T1;trois seuils emboîtés : 6, 8 et 12 TWh;12 TWh ou plus;10;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-RES-T2;deux seuils : 1,5 GW et 3 GW;1,5 GW ou plus;75;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-RES-T2;deux seuils : 1,5 GW et 3 GW;3 GW ou plus;35;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-VAL-T1;"deux seuils : hausse inférieure à l’inflation ; baisse nominale";Hausse inférieure à celle des prix à la consommation;70;seuils emboîtés : probabilités décroissantes, cohérent;la baisse nominale implique la hausse inférieure à l’inflation si l’inflation est positive : 15 ≤ 70, cohérent sous cette condition
+EVT-VAL-T1;"deux seuils : hausse inférieure à l’inflation ; baisse nominale";Baisse en valeur entre 2025 et 2030;15;seuils emboîtés : probabilités décroissantes, cohérent;la baisse nominale implique la hausse inférieure à l’inflation si l’inflation est positive : 15 ≤ 70, cohérent sous cette condition
+EVT-VAL-A1;trois issues exclusives;Écart accru : 3,00 ou plus;20;issues exclusives : somme = 100 % (complète);"bornes à deux décimales (3,00 ; 2,86–2,99 ; 2,85) : jointives si le rapport est publié à deux décimales"
+EVT-VAL-A1;trois issues exclusives;Stable : entre 2,86 et 2,99;60;issues exclusives : somme = 100 % (complète);"bornes à deux décimales (3,00 ; 2,86–2,99 ; 2,85) : jointives si le rapport est publié à deux décimales"
+EVT-VAL-A1;trois issues exclusives;Écart réduit : 2,85 ou moins;20;issues exclusives : somme = 100 % (complète);"bornes à deux décimales (3,00 ; 2,86–2,99 ; 2,85) : jointives si le rapport est publié à deux décimales"
+EVT-VAL-C3;deux événements distincts;Allocation unifiée fusionnant plusieurs aides;30;"événements distincts : ne s’additionnent pas ; aucune contrainte de somme";la valeur de tête (10 %) est celle du second événement
+EVT-VAL-C3;deux événements distincts;Revenu de base ou RSA ouvert aux 18-25 ans;10;"événements distincts : ne s’additionnent pas ; aucune contrainte de somme";la valeur de tête (10 %) est celle du second événement
+EVT-ORG-A2;trois issues exclusives;Écart de 45 points ou plus;35;issues exclusives : somme = 100 % (complète);"bornes « 45 ou plus », « 36 à 44 », « 35 ou moins » : jointives seulement si l’écart est publié en points entiers ; une valeur de 44,5 ou 35,5 ne tombe dans aucune issue"
+EVT-ORG-A2;trois issues exclusives;Écart entre 36 et 44 points;40;issues exclusives : somme = 100 % (complète);"bornes « 45 ou plus », « 36 à 44 », « 35 ou moins » : jointives seulement si l’écart est publié en points entiers ; une valeur de 44,5 ou 35,5 ne tombe dans aucune issue"
+EVT-ORG-A2;trois issues exclusives;Écart de 35 points ou moins;25;issues exclusives : somme = 100 % (complète);"bornes « 45 ou plus », « 36 à 44 », « 35 ou moins » : jointives seulement si l’écart est publié en points entiers ; une valeur de 44,5 ou 35,5 ne tombe dans aucune issue"
+EVT-POU-B3;deux événements emboîtés;Opération constatée publiquement;85;seuils emboîtés : probabilités décroissantes, cohérent;second événement inclus dans le premier : 5 ≤ 85, cohérent
+EVT-POU-B3;deux événements emboîtés;Effet significatif sur le résultat reconnu par une autorité;5;seuils emboîtés : probabilités décroissantes, cohérent;second événement inclus dans le premier : 5 ≤ 85, cohérent
+EVT-IND-A2;4 500 puis 5 500 robots;4 500 ou plus;50;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-IND-A2;4 500 puis 5 500 robots;5 500 ou plus;15;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-IND-A4;5 % puis 8 %;5 % ou plus;60;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-IND-A4;5 % puis 8 %;8 % ou plus;25;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-IND-B4;100 puis 350 robots;100 ou plus;20;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-IND-B4;100 puis 350 robots;350 ou plus;5;seuils emboîtés : probabilités décroissantes, cohérent;
+EVT-FIN-B1;−20 %, −30 % ou −50 % par rapport au plus haut;−20 % ou plus;50;seuils emboîtés : probabilités décroissantes, cohérent;la valeur de tête (25 %) est celle du seuil −30 %, pas du premier seuil : à dire à l’affichage
+EVT-FIN-B1;−20 %, −30 % ou −50 % par rapport au plus haut;−30 % ou plus;25;seuils emboîtés : probabilités décroissantes, cohérent;la valeur de tête (25 %) est celle du seuil −30 %, pas du premier seuil : à dire à l’affichage
+EVT-FIN-B1;−20 %, −30 % ou −50 % par rapport au plus haut;−50 % ou plus;5;seuils emboîtés : probabilités décroissantes, cohérent;la valeur de tête (25 %) est celle du seuil −30 %, pas du premier seuil : à dire à l’affichage
+EVP-PFC4-A1;6 %, 8 % ou 12 %;6 % ou plus;80;seuils emboîtés : probabilités décroissantes, cohérent;la valeur de tête (55 %) est celle du seuil 8 %, pas du premier seuil
+EVP-PFC4-A1;6 %, 8 % ou 12 %;8 % ou plus;55;seuils emboîtés : probabilités décroissantes, cohérent;la valeur de tête (55 %) est celle du seuil 8 %, pas du premier seuil
+EVP-PFC4-A1;6 %, 8 % ou 12 %;12 % ou plus;20;seuils emboîtés : probabilités décroissantes, cohérent;la valeur de tête (55 %) est celle du seuil 8 %, pas du premier seuil
+EVP-PJ3-B1;30, 50 ou 100 décisions;30 ou plus;70;seuils emboîtés : probabilités décroissantes, cohérent;la valeur de tête (45 %) est celle du seuil 50, pas du premier seuil
+EVP-PJ3-B1;30, 50 ou 100 décisions;50 ou plus;45;seuils emboîtés : probabilités décroissantes, cohérent;la valeur de tête (45 %) est celle du seuil 50, pas du premier seuil
+EVP-PJ3-B1;30, 50 ou 100 décisions;100 ou plus;15;seuils emboîtés : probabilités décroissantes, cohérent;la valeur de tête (45 %) est celle du seuil 50, pas du premier seuil

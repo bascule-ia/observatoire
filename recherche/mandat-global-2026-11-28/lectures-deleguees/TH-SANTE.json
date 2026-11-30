@@ -1,0 +1,236 @@
+{
+  "thematique": "TH-SANTE",
+  "fiches": [
+    {
+      "id": "TH-SANTE-C1",
+      "evenements": ["EVT-SAN-A1"],
+      "chemin": "BR-SAN-A",
+      "pourquoi": "C'est la seule conséquence de la thématique appuyée par un essai randomisé à grande échelle, elle touche un programme public adressé à environ dix millions de femmes, et elle porte à la fois un gain possible (détection, temps de lecture) et un risque documenté (biais d'automatisation), ce qui en fait le point de bascule le plus net entre le chemin « meilleurs soins » et le chemin « délégation excessive ».",
+      "consequence": "Si l'IA est intégrée au dépistage organisé du cancer du sein (tri des clichés jugés normaux, aide à la détection), la charge de seconde lecture pourrait baisser fortement et la détection progresser ; en sens inverse, des lecteurs pourraient suivre des suggestions erronées de l'outil.",
+      "mecanisme": "La dématérialisation de la seconde lecture rend possible un tri automatique : seuls les dossiers douteux iraient au second lecteur. L'outil peut aussi signaler des zones suspectes. Le gain dépend de la performance de l'outil dans les conditions françaises (double lecture, appareils, population) et du comportement des lecteurs face à une suggestion, que l'expérience allemande sur le biais d'automatisation montre fragile, y compris chez les lecteurs expérimentés.",
+      "touches": "Femmes de 50 à 74 ans invitées au dépistage organisé (environ dix millions selon le dossier ; participation d'environ 48,2 % en 2022-2023) ; radiologues premiers et seconds lecteurs ; centres régionaux de coordination des dépistages.",
+      "beneficiaires": "Femmes dépistées si la sensibilité progresse sans hausse des rappels ; seconds lecteurs dont la charge baisse ; financeur public si le coût de la double lecture diminue ; éditeurs des logiciels retenus.",
+      "penalises": "Femmes dont un cancer serait manqué si un lecteur suit une suggestion fausse ou si l'outil est moins performant en France qu'à l'étranger ; lecteurs peu expérimentés, plus exposés au biais d'automatisation ; seconds lecteurs dont l'activité serait réduite (effet sur leur revenu non documenté).",
+      "ampleur": "Non établie pour la France. Études étrangères : en Suède (essai randomisé, 105 934 femmes), sensibilité de 80,5 % avec IA contre 73,8 % sans, cancers d'intervalle 1,55 contre 1,76 pour 1 000 (non-infériorité, différence non significative) ; en Allemagne (étude observationnelle, 463 094 femmes), détection de 6,7 contre 5,7 cancers pour 1 000 ; réduction de la charge de lecture de 44 % dans l'étude suédoise citée par la Cour des comptes.",
+      "nature_du_chiffre": "estimation publiée",
+      "comparaison": "Essai suédois : IA en tri et aide à la détection contre double lecture standard sans IA, tirage au sort 1:1. Étude allemande : double lecture assistée contre double lecture standard, mais les radiologues choisissaient eux-mêmes d'utiliser l'outil (pas de tirage au sort). Le dispositif français repose sur une seconde lecture centralisée des clichés jugés normaux, différente des organisations suédoise et allemande.",
+      "formule_et_hypotheses": "Écart allemand calculé par Bascule : 6,7 − 5,7 = 1,0 cancer détecté en plus pour 1 000 femmes dépistées, dans l'étude allemande uniquement. Aucune extrapolation à la population française n'est faite ici : elle supposerait une performance identique de l'outil, une organisation comparable et un même taux de participation, trois hypothèses non vérifiées.",
+      "part_ia": "Par construction (l'effet étudié est celui de l'outil). Dans l'étude allemande, une partie de l'écart peut tenir au choix des radiologues d'utiliser l'outil sur certains examens.",
+      "horizon_evenement": "Plan publié avant le 31 décembre 2027 (recommandation de la Cour des comptes) ; effets possibles 2027-2028 selon le dossier.",
+      "debut_des_effets": "Pas avant la dématérialisation de la seconde lecture et des études prospectives en conditions françaises, que la Cour et l'inspection jugent préalables ; date inconnue.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Un plan peut être suspendu ; en revanche un cancer non détecté ne se rattrape pas, et une baisse des compétences de lecture, si elle survenait, serait lente à corriger (non mesuré en mammographie).",
+      "enonces": [
+        {"texte": "La Cour des comptes recommande d'adopter d'ici 2027 un plan de déploiement de l'IA dans le dépistage organisé du cancer du sein et juge sa place « pas encore définie ».", "statut": "constat"},
+        {"texte": "Dans l'essai suédois, la sensibilité était plus élevée avec l'IA et le taux de cancers d'intervalle non inférieur, à spécificité égale.", "statut": "constat"},
+        {"texte": "Dans l'étude allemande, observationnelle, le taux de détection était de 6,7 pour 1 000 avec IA contre 5,7 sans.", "statut": "constat"},
+        {"texte": "Écart de 1,0 cancer détecté pour 1 000 femmes dépistées dans l'étude allemande.", "statut": "calcul"},
+        {"texte": "Quand une suggestion présentée comme venant d'une IA était fausse, la part de lectures correctes chutait chez les radiologues de tous niveaux d'expérience (expérience contrôlée, 27 radiologues).", "statut": "constat"},
+        {"texte": "Jusqu'à deux tiers des mammographies pourraient être écartées de la seconde lecture en Île-de-France, selon le centre régional de coordination.", "statut": "effet possible"},
+        {"texte": "Les résultats suédois et allemands ne se transposent pas automatiquement à la seconde lecture française centralisée.", "statut": "hypothèse de Bascule"}
+      ],
+      "acteurs": [
+        {"code": "ACT-MIN-SANTE", "type": "pouvoir formel", "levier": "Adopter ou non un plan de déploiement et fixer le cahier des charges du dépistage.", "contraintes": "Études françaises non réalisées ; contrainte budgétaire de l'assurance maladie."},
+        {"code": "ACT-SAN-DGS", "type": "pouvoir formel", "levier": "Cahier des charges du dépistage organisé, dérogations pour expérimenter.", "contraintes": "Dépend de la dématérialisation de la seconde lecture, en cours de déploiement."},
+        {"code": "ACT-SAN-INCA", "type": "influence", "levier": "Pilotage scientifique, protocole d'un éventuel programme pilote.", "contraintes": "Absence d'études prospectives en conditions françaises."},
+        {"code": "ACT-SAN-HAS", "type": "pouvoir formel", "levier": "Recommandations de pratique intégrant l'IA dans le dépistage ; évaluation et éventuelle labellisation des logiciels proposées par la Cour.", "contraintes": "N'évalue pas aujourd'hui les dispositifs à usage professionnel non remboursés."},
+        {"code": "ACT-CCOMPTES", "type": "influence", "levier": "Recommandations et suivi de leur mise en œuvre.", "contraintes": "Pas de pouvoir de décision."},
+        {"code": "ACT-SAN-RADIO-GROUPES", "type": "décision observée", "levier": "Achat et usage des outils dans les centres d'imagerie, premiers lecteurs.", "contraintes": "Financement des outils non défini dans le dépistage organisé."}
+      ],
+      "signaux_observables": [
+        "Publication d'un arrêté, d'une instruction ou d'un plan du ministère ou de l'institut du cancer sur l'IA dans le dépistage du sein.",
+        "Lancement d'études prospectives françaises (programme pilote, protocole publié).",
+        "Avancement de la dématérialisation nationale de la seconde lecture.",
+        "Recommandation de l'autorité de santé sur les parcours de dépistage assistés par IA (annoncée pour 2027 dans la stratégie nationale).",
+        "Taux de cancers d'intervalle et de rappels publiés par le dépistage organisé après déploiement."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/vp_301852_ccomptes_depistage.txt", "ligne": 283, "citation": "adopter d’ici 2027 et mettre en œuvre un plan de déploiement futur de l’intelligence", "ce_que_cela_etablit": "La Cour des comptes recommande un plan d'ici 2027 : c'est la source de l'échéance de l'événement, une recommandation et non une décision."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/vp_301852_ccomptes_depistage.txt", "ligne": 2624, "citation": "l’intelligence artificielle dans le dépistage organisé du cancer du sein n’est pas encore définie,", "ce_que_cela_etablit": "En janvier 2026, la place de l'IA dans le dépistage français n'est pas fixée."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/vp_301852_ccomptes_depistage.txt", "ligne": 2627, "citation": "réduction de la charge de travail a été estimée à 44 % dans une étude suédoise", "ce_que_cela_etablit": "Le chiffre de charge de travail repris par la Cour vient d'une étude suédoise, pas d'une mesure française."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/vp_301852_ccomptes_depistage.txt", "ligne": 2628, "citation": "Centre régional de coordination des dépistages des cancers d’Île-de-France, jusqu’à deux-tiers", "ce_que_cela_etablit": "La part de deux tiers est une estimation d'un acteur régional, présentée comme un maximum."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/vp_301852_ccomptes_depistage.txt", "ligne": 2632, "citation": "soient effectuées dans les conditions du dépistage français et que soit mis en place un contrôle", "ce_que_cela_etablit": "La Cour subordonne le déploiement à des études prospectives françaises et à un contrôle qualité des logiciels."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/epmc_masai_interval_lancet2026.txt", "ligne": 8, "citation": "AI was used to triage examinations to single or double reading by radiologists and for detection support.", "ce_que_cela_etablit": "Dans l'essai suédois, l'IA servait au tri vers lecture simple ou double et à l'aide à la détection."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/epmc_masai_interval_lancet2026.txt", "ligne": 8, "citation": "Interval cancer rates were 1·55 (95% CI 1·23-1·92) and 1·76 (1·42-2·15) per 1000 participants in the intervention and control group respectively", "ce_que_cela_etablit": "Taux de cancers d'intervalle avec et sans IA ; les intervalles de confiance se recouvrent (non-infériorité, pas de supériorité démontrée)."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/epmc_masai_interval_lancet2026.txt", "ligne": 8, "citation": "Sensitivity was higher in the intervention group (80·5% [95% CI 76·4-84·2]) than the control group (73·8% [68·9-78·3]; p=0·031)", "ce_que_cela_etablit": "Sensibilité plus élevée avec IA dans un essai randomisé suédois."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/epmc_praim_natmed2025.txt", "ligne": 8, "citation": "Radiologists in this study voluntarily chose whether to use the AI system.", "ce_que_cela_etablit": "L'étude allemande n'est pas randomisée : l'usage de l'outil est choisi par les lecteurs, ce qui fragilise l'attribution de l'écart."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/epmc_praim_natmed2025.txt", "ligne": 8, "citation": "Radiologists in the AI-supported screening group achieved a breast cancer detection rate of 6.7 per 1,000", "ce_que_cela_etablit": "Base du calcul de l'écart de 1,0 pour 1 000 (contre 5,7 pour 1 000 sans IA)."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/epmc_dratsch_automation_bias.txt", "ligne": 255, "citation": "The second was a set of 40 mammograms in which an incorrect BI-RADS category was suggested for 12 mammograms.", "ce_que_cela_etablit": "Protocole expérimental : des suggestions volontairement fausses présentées comme venant d'une IA."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/epmc_dratsch_automation_bias.txt", "ligne": 255, "citation": "very experienced (mean, 82.3% ± 4.2 vs 45.5% ± 9.1; <i>P</i> = .003; <i>r</i> = 0.97)", "ce_que_cela_etablit": "Même les lecteurs très expérimentés voient leur exactitude chuter fortement quand la suggestion est fausse (expérience, pas pratique réelle)."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/strategie_donnees_sante_ia_2025.txt", "ligne": 2178, "citation": "environ 48,2 % des femmes ciblées ont", "ce_que_cela_etablit": "Participation au dépistage organisé en 2022-2023 : un outil de lecture ne touche que les femmes qui se font dépister."}
+      ],
+      "limites": "Aucune donnée française ; l'essai suédois a une organisation différente (pas de seconde lecture centralisée) ; l'étude allemande est observationnelle avec choix des lecteurs ; l'expérience sur le biais d'automatisation porte sur 27 radiologues et 50 clichés, hors pratique réelle. Les résumés seuls ont été lus pour les trois études, pas les articles complets.",
+      "inconnu": "Usage actuel de l'IA dans les centres d'imagerie, hors dépistage organisé ; performance des outils sur la population et les appareils français ; effet sur les cancers d'intervalle à long terme et sur la mortalité ; coût et mode de financement des logiciels ; effet sur l'activité des seconds lecteurs.",
+      "texte_pour_le_lecteur": "Des études menées en Suède et en Allemagne suggèrent qu'une aide automatique à la lecture des mammographies peut repérer plus de cancers et alléger le travail des radiologues. Mais rien n'a encore été mesuré en France, et une expérience montre que des radiologues expérimentés peuvent suivre une suggestion fausse de la machine."
+    },
+    {
+      "id": "TH-SANTE-C2",
+      "evenements": ["EVT-SAN-B2"],
+      "chemin": "BR-SAN-B",
+      "pourquoi": "La question de qui garde les gains de productivité de l'IA en imagerie (cabinets, investisseurs, assurés) concerne l'ensemble des assurés sociaux, elle est explicitement posée par l'inspection générale, et une absence de révision tarifaire pourrait installer durablement un écart de revenus et d'accès, ce qui change la lecture du chemin « médecine à plusieurs vitesses ».",
+      "consequence": "Sans révision des tarifs, les gains de temps permis par l'IA en radiologie pourraient accroître l'activité, les remboursements et la rentabilité des cabinets plutôt que d'être partagés avec les assurés ; une révision tarifaire les partagerait mais réduirait l'incitation à s'équiper.",
+      "mecanisme": "La lecture des images et la rédaction des comptes rendus représenteraient chacune environ 40 % du temps des radiologues selon les professionnels ; des outils qui raccourcissent ces tâches permettent plus d'actes à effectif constant. Payés à l'acte, ces actes supplémentaires augmentent les remboursements et la rentabilité. Le cadre conventionnel, selon l'inspection, ne révise pas les tarifs au rythme des gains de productivité. Précédent : en biologie, des accords prix-volume ont fait baisser les tarifs de 15 % en valeur nominale entre 2013 et 2023.",
+      "touches": "Assurés sociaux (par les remboursements et les cotisations) ; radiologues libéraux et hospitaliers ; groupes de radiologie et leurs investisseurs ; patients des territoires peu équipés.",
+      "beneficiaires": "Sans révision : cabinets et groupes qui s'équipent, et leurs actionnaires ; patients des zones où l'offre augmente. Avec révision : assurance maladie et assurés.",
+      "penalises": "Sans révision : assurés (dépense accrue), autres spécialités dont l'écart de revenu avec la radiologie se creuse, territoires où les cabinets ne s'équipent pas. Avec révision : cabinets qui ont investi, et éventuellement les patients si l'équipement ralentit.",
+      "ampleur": "non établie",
+      "nature_du_chiffre": "contexte",
+      "comparaison": "Dépenses d'imagerie médicale de ville (tous financeurs) : 4,64 milliards d'euros en 2021, 5,76 milliards en 2025, soit +24,1 % ; biologie de ville sur la même période : 4,90 puis 4,90 milliards (−0,14 %). Ratio excédent brut d'exploitation sur chiffre d'affaires des entreprises de radiologie : de 10 % à 13 % entre 2018 et 2023. Aucun de ces chiffres n'est attribué à l'IA.",
+      "formule_et_hypotheses": "Hausse imagerie : (5 761 126 000 / 4 641 863 000 − 1) × 100 = 24,1 %. Biologie : (4 896 343 000 / 4 903 060 000 − 1) × 100 = −0,14 %. Le dossier calcule aussi qu'un point des dépenses d'imagerie 2025 représente 57,6 millions d'euros : ordre de grandeur illustratif, non une estimation de gain lié à l'IA.",
+      "part_ia": "Par construction pour l'événement (une décision tarifaire tenant compte de l'IA). Pour les dépenses et la rentabilité observées : aucune part attribuée à l'IA ; l'inspection juge impossible de prédire l'ampleur et l'échéance des gains.",
+      "horizon_evenement": "Décision publiée avant le 31 décembre 2028.",
+      "debut_des_effets": "Inconnu : dépend du rythme d'équipement des cabinets, non mesuré.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Un tarif peut être révisé à chaque convention ou loi de financement, mais l'inspection juge le cadre conventionnel lent ; une concentration du secteur et l'entrée d'investisseurs sont plus difficiles à défaire.",
+      "enonces": [
+        {"texte": "L'inspection générale ne recommande pas que l'assurance maladie finance les outils d'IA qui améliorent la productivité des radiologues.", "statut": "constat"},
+        {"texte": "L'inspection estime qu'une hausse de productivité pourrait accroître l'activité, les remboursements, la rentabilité et les écarts de rémunération entre radiologues et autres spécialités.", "statut": "effet possible"},
+        {"texte": "L'inspection soupçonne une captation de valeur par des acteurs financiers entrés dans la radiologie de ville.", "statut": "constat"},
+        {"texte": "Les dépenses d'imagerie de ville ont augmenté de 24,1 % entre 2021 et 2025, sans attribution à l'IA.", "statut": "calcul"},
+        {"texte": "Dans le dépistage organisé, l'IA peut faire gagner le système de santé sans faire gagner le professionnel si elle supprime un acte, ce qui pourrait justifier un financement spécifique.", "statut": "proposition"},
+        {"texte": "Le précédent de la biologie montre qu'une baisse de tarifs liée à des gains de productivité est possible dans le cadre actuel.", "statut": "hypothèse de Bascule"}
+      ],
+      "acteurs": [
+        {"code": "ACT-SAN-CNAM", "type": "pouvoir formel", "levier": "Négociation conventionnelle des tarifs et forfaits techniques ; accords prix-volume.", "contraintes": "Négociations longues ; l'inspection juge le cadre conventionnel incapable de piloter les revenus des radiologues."},
+        {"code": "ACT-DSS", "type": "pouvoir formel", "levier": "Préparation de la loi de financement, réglementation des prises en charge.", "contraintes": "Budget 2027 non adopté ; objectif de dépenses serré."},
+        {"code": "ACT-AN-CAS", "type": "pouvoir formel", "levier": "Amendements à la loi de financement, contrôle.", "contraintes": "Calendrier parlementaire, majorité."},
+        {"code": "ACT-SAN-RADIO-GROUPES", "type": "décision observée", "levier": "Décisions d'achat d'outils et d'organisation de l'activité.", "contraintes": "Retour sur investissement dépendant des tarifs."},
+        {"code": "ACT-SAN-SYND-MED", "type": "influence", "levier": "Signature ou refus des conventions.", "contraintes": "Opposition probable à une sortie de la radiologie du cadre conventionnel (non documentée ici)."}
+      ],
+      "signaux_observables": [
+        "Mention explicite de l'IA dans un avenant conventionnel, un protocole d'imagerie ou la loi de financement.",
+        "Évolution annuelle des dépenses d'imagerie de ville dans les comptes de la santé.",
+        "Évolution du ratio de rentabilité des entreprises de radiologie.",
+        "Suites données aux propositions de l'inspection (sortie du cadre conventionnel, financement réservé aux outils sans gain de productivité).",
+        "Enquête représentative sur l'équipement en IA des cabinets de radiologie (aujourd'hui inexistante)."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/igas_radiologie_2025.txt", "ligne": 258, "citation": "le développement de l’IA va induire des gains de productivité pour l’analyse", "ce_que_cela_etablit": "L'inspection anticipe des gains de productivité de l'IA en radiologie."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/igas_radiologie_2025.txt", "ligne": 259, "citation": "des images et la rédaction des comptes rendus (estimées aujourd’hui à chacune 40 %", "ce_que_cela_etablit": "Part du temps des radiologues consacrée aux deux tâches visées (estimation des professionnels, non une mesure de gain)."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/igas_radiologie_2025.txt", "ligne": 263, "citation": "par l’assurance maladie des solutions d’IA améliorant la productivité du secteur.", "ce_que_cela_etablit": "Fin de la recommandation : pas de financement public des outils qui améliorent la productivité."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/igas_radiologie_2025.txt", "ligne": 2559, "citation": "plus variés, il n’est pas possible de prédire de quelle ampleur seront ces gains ni à quelle", "ce_que_cela_etablit": "L'ampleur et l'échéance des gains ne sont pas chiffrées par l'inspection."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/igas_radiologie_2025.txt", "ligne": 2566, "citation": "de l’assurance maladie ainsi que la rentabilité de l’activité et les écarts de rémunération", "ce_que_cela_etablit": "Mécanisme décrit : plus d'activité à effectif constant, donc plus de remboursements, de rentabilité et d'écarts de rémunération."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/igas_radiologie_2025.txt", "ligne": 2254, "citation": "radiologie il est passé de 10 à 13% entre 2018 et 2023 (cf. graphique 18).", "ce_que_cela_etablit": "Rentabilité observée toutes causes, avant toute diffusion massive de l'IA ; contexte, pas impact."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/igas_radiologie_2025.txt", "ligne": 2264, "citation": "une diminution de la rémunération des radiologues. La mission suspecte une captation de", "ce_que_cela_etablit": "L'inspection soupçonne une captation de valeur par des acteurs financiers ; c'est un soupçon formulé, pas une mesure."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/igas_radiologie_2025.txt", "ligne": 2951, "citation": "conventionnel ne permet pas de tenir compte, et encore moins dans un rythme comparable", "ce_que_cela_etablit": "Selon l'inspection, le cadre conventionnel ne suit pas le rythme des gains de productivité."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/igas_radiologie_2025.txt", "ligne": 2901, "citation": "au professionnel si elle conduit à supprimer un acte d’imagerie réalisé par un", "ce_que_cela_etablit": "Dans le dépistage, le gain peut aller au système et non au professionnel : l'incitation à s'équiper disparaît."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/igas_biologie_2025.txt", "ligne": 917, "citation": "diminuer fortement les tarifs de biologie (15 % de baisse des prix en valeur nominale sur", "ce_que_cela_etablit": "Précédent de partage des gains de productivité par baisse de tarifs en biologie (2013-2023), sans lien avec l'IA."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/drees_cns_financement.csv", "ligne": 5220, "citation": "2025;4;p22200;Imagerie médicale;1;f000;Tous financeurs;5761126000.0", "ce_que_cela_etablit": "Dépense d'imagerie médicale de ville en 2025, tous financeurs."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/drees_cns_financement.csv", "ligne": 3530, "citation": "2021;4;p22200;Imagerie médicale;1;f000;Tous financeurs;4641863000.0", "ce_que_cela_etablit": "Même poste en 2021, base du calcul de la hausse de 24,1 %."}
+      ],
+      "limites": "Les éléments chiffrés sont des grandeurs de contexte, observées toutes causes ; aucun ne mesure un gain de productivité dû à l'IA en France. L'inspection est une source unique sur le mécanisme ; les positions des radiologues ne sont pas documentées dans les pièces lues.",
+      "inconnu": "Part des cabinets équipés d'IA ; gain de temps réel par acte ; effet sur les files d'attente et sur l'accès dans les territoires peu dotés ; répartition des gains entre radiologues salariés ou associés et investisseurs.",
+      "texte_pour_le_lecteur": "Si l'IA permet aux radiologues de lire plus d'examens en moins de temps, les cabinets pourront facturer davantage sans que les tarifs baissent, sauf décision de l'assurance maladie. Une inspection de l'État alerte sur ce risque, mais personne ne sait encore combien de cabinets sont équipés ni quel temps est réellement gagné."
+    },
+    {
+      "id": "TH-SANTE-C3",
+      "evenements": ["EVT-SAN-C1", "EVT-SAN-C2"],
+      "chemin": "BR-SAN-C",
+      "pourquoi": "Le recours du public aux assistants généralistes pour des questions de santé est déjà déclaré par une large part des Français, hors de tout circuit d'évaluation, et les erreurs éventuelles n'ont aucun canal de mesure, ce qui rend ce chemin à la fois le plus étendu en population et le plus incertain.",
+      "consequence": "Des personnes, notamment sans médecin disponible, suivent les conseils d'assistants généralistes non évalués comme dispositifs médicaux, éventuellement nourris de leurs dossiers médicaux ; les erreurs qui en résultent ne sont ni mesurées ni déclarées.",
+      "mecanisme": "Un assistant généraliste n'est pas un dispositif médical tant qu'il ne revendique pas d'usage médical : il échappe donc à l'évaluation. Une expérience contrôlée britannique montre que les modèles, très bons seuls sur des cas fictifs, n'améliorent pas les décisions des personnes qui les utilisent. La connexion aux dossiers médicaux, ouverte aux États-Unis, ferait transiter des données de santé chez des acteurs commerciaux. Côté sécurité, les événements indésirables graves sont largement sous-déclarés et le bilan national ne comporte pas de rubrique propre à l'IA.",
+      "touches": "Utilisateurs d'assistants pour des questions de santé (près d'un Français sur deux selon une enquête citée par la presse, davantage chez les moins de 25 ans) ; patients sans médecin ou dans les territoires sous-dotés ; patients dont les données seraient connectées ou réutilisées.",
+      "beneficiaires": "Utilisateurs qui obtiennent une information utile immédiatement, hors horaires ; éditeurs d'assistants et plateformes qui accèdent à des données et à un usage massif.",
+      "penalises": "Utilisateurs qui retardent un soin ou suivent un conseil erroné ; personnes dont les données de santé sont réutilisées sans consentement explicite ; professionnels qui restent seuls responsables en droit commun.",
+      "ampleur": "non établie",
+      "nature_du_chiffre": "aucune mesure",
+      "comparaison": "Expérience contrôlée (1 298 participants, Royaume-Uni, dix scénarios fictifs) : les participants aidés d'un modèle identifiaient l'affection pertinente dans moins de 34,5 % des cas et la bonne conduite à tenir dans moins de 44,2 %, sans différence avec le groupe témoin, alors que les modèles seuls atteignaient 94,9 % et 56,3 %. Ce n'est pas une mesure d'impact en France. L'usage déclaré (près d'un Français sur deux) est une adoption, pas un impact.",
+      "formule_et_hypotheses": "Aucun calcul. Passer de l'expérience contrôlée à la France supposerait des usages, des modèles et des situations comparables ; non vérifié.",
+      "part_ia": "Par construction pour les deux événements. Les déclarations d'événements indésirables ne permettent pas aujourd'hui d'isoler une part liée à l'IA.",
+      "horizon_evenement": "Connexion aux dossiers médicaux en France avant le 31 décembre 2027 ; mention de l'IA dans le bilan des événements indésirables graves publié avant le 31 décembre 2028.",
+      "debut_des_effets": "Usage déjà en cours (déclaré en 2026) ; effets sur la santé non mesurés.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Un usage individuel peut cesser ; des données de santé transmises à un acteur commercial ne se récupèrent pas aisément ; un retard de diagnostic peut être irréversible.",
+      "enonces": [
+        {"texte": "L'éditeur de l'assistant le plus connu a lancé en janvier 2026 une offre santé ; la connexion aux dossiers médicaux électroniques est réservée aux États-Unis.", "statut": "constat"},
+        {"texte": "L'éditeur indique que son offre n'a pas vocation à établir un diagnostic ni à proposer un traitement.", "statut": "constat"},
+        {"texte": "Dans une expérience contrôlée, l'aide d'un modèle n'a pas amélioré l'identification de l'affection ni le choix de la conduite à tenir par rapport au groupe témoin.", "statut": "constat"},
+        {"texte": "Près d'un Français sur deux déclare interroger une IA conversationnelle sur sa santé, selon une enquête de 2026 citée par la presse.", "statut": "constat"},
+        {"texte": "Les événements indésirables graves associés aux soins restent largement sous-déclarés, avec 5 576 déclarations reçues en 2025.", "statut": "constat"},
+        {"texte": "Aucun régime de responsabilité propre aux professionnels utilisateurs d'IA n'existe : le droit commun s'applique.", "statut": "constat"},
+        {"texte": "Des erreurs liées aux assistants grand public, utilisés hors soins, ne passeraient par aucun circuit de déclaration.", "statut": "hypothèse de Bascule"}
+      ],
+      "acteurs": [
+        {"code": "ACT-SAN-EDITEURS-ASSIST", "type": "décision observée", "levier": "Ouvrir ou non en France la connexion aux dossiers médicaux ; formulation des usages revendiqués.", "contraintes": "Statut de dispositif médical si un usage médical est revendiqué ; règles européennes de protection des données."},
+        {"code": "ACT-SAN-DOCTOLIB", "type": "décision observée", "levier": "Réutilisation des données des patients pour un laboratoire de recherche, sauf opposition.", "contraintes": "Cadre de la recherche en santé ; contestation par une association de défense des droits."},
+        {"code": "ACT-CNIL", "type": "pouvoir formel", "levier": "Contrôle et sanction des traitements de données de santé.", "contraintes": "Saisine non connue dans le cas de la plateforme de rendez-vous ; acteurs établis hors de France."},
+        {"code": "ACT-SAN-HAS", "type": "pouvoir formel", "levier": "Bilan annuel des événements indésirables graves ; guides sur l'usage de l'IA.", "contraintes": "Sous-déclaration persistante ; pas de rubrique IA à ce jour."},
+        {"code": "ACT-SAN-ANSM", "type": "pouvoir formel", "levier": "Surveillance du marché des dispositifs médicaux.", "contraintes": "Les assistants généralistes sans usage médical revendiqué sortent de son champ."},
+        {"code": "ACT-SAN-AFF-DONNEES", "type": "personnes concernées sans représentation", "levier": "Droit d'opposition individuel à la réutilisation de leurs données.", "contraintes": "Opposition à exercer soi-même, accord par défaut."}
+      ],
+      "signaux_observables": [
+        "Annonce d'une ouverture en France de la connexion d'un assistant généraliste aux dossiers médicaux ou à l'espace public de santé.",
+        "Rubrique ou mention chiffrée de l'IA dans le bilan annuel des événements indésirables graves.",
+        "Enquête représentative sur l'usage des assistants pour la santé et sur les décisions prises ensuite (renoncement, recours aux urgences).",
+        "Décision ou contrôle de l'autorité de protection des données sur une réutilisation de données de santé par une plateforme ou un assistant.",
+        "Études d'usage réel avec utilisateurs, comme le recommande l'expérience contrôlée britannique."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/openai_chatgpt_sante.txt", "ligne": 57, "citation": "Les intégrations avec les dossiers médicaux électroniques (EHR) et certaines applications sont disponibles uniquement aux États-Unis", "ce_que_cela_etablit": "À la date de la page, la connexion aux dossiers médicaux n'est pas ouverte en France."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/openai_chatgpt_sante.txt", "ligne": 55, "citation": "La fonctionnalité n’a pas vocation à établir un diagnostic ni à proposer un traitement.", "ce_que_cela_etablit": "L'éditeur ne revendique pas d'usage médical, ce qui le tient hors du régime des dispositifs médicaux."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/epmc_bean_llm_public_natmed2026.txt", "ligne": 8, "citation": "correctly identifying conditions in 94.9% of cases and disposition in 56.3% on average", "ce_que_cela_etablit": "Performance des modèles testés seuls sur les scénarios."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/epmc_bean_llm_public_natmed2026.txt", "ligne": 8, "citation": "participants using the same LLMs identified relevant conditions in fewer than 34.5% of cases and disposition in fewer than 44.2%, both no better than the control group", "ce_que_cela_etablit": "Avec des utilisateurs réels, l'aide du modèle ne fait pas mieux que le groupe témoin : la performance mesurée sur examen ne se transmet pas."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/presse_quechoisir_ia_reflexe.txt", "ligne": 32, "citation": "pour près d’un Français sur deux, interroger l’intelligence artificielle (IA) conversationnelle", "ce_que_cela_etablit": "Adoption déclarée en France (enquête d'une plateforme et d'une fondation, rapportée par la presse ; source secondaire)."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/has_abreiges_2025.txt", "ligne": 170, "citation": "entre 2024 et 2025 (figure 1), pour atteindre 5 576 EIGS en 2025.", "ce_que_cela_etablit": "Volume des déclarations d'événements indésirables graves reçues en 2025."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/has_abreiges_2025.txt", "ligne": 857, "citation": "Malgré une hausse des déclarations d'EIGS, ceux-ci restent largement sous-déclarés (page 8).", "ce_que_cela_etablit": "Le canal de déclaration ne mesure pas la fréquence réelle des événements, a fortiori ceux liés à l'IA."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/has_cnil_guide_ia_soins_2026.txt", "ligne": 139, "citation": "Quel que soit le rôle du SIA, aucun régime de responsabilité juridique spécifique n’a, à ce jour,", "ce_que_cela_etablit": "Pas de régime de responsabilité propre à l'IA pour les professionnels de santé."},
+        {"fichier": "preuves-v11/lot12-sante-donnees/sources/ldh_doctolib_2026-06-16.txt", "ligne": 30, "citation": "choisi la méthode « d’Opt-out », c’est-à-dire un accord par défaut.", "ce_que_cela_etablit": "Réutilisation de données de patients par une plateforme sur la base d'un accord par défaut (selon une association qui la conteste)."}
+      ],
+      "limites": "L'expérience contrôlée porte sur des scénarios fictifs au Royaume-Uni et sur des modèles de 2024 ; l'adoption française vient d'une enquête rapportée par la presse, non lue en source primaire ; la page de l'éditeur est une communication commerciale ; le document sur la plateforme de rendez-vous émane d'une association partie au débat. Aucune mesure d'erreur réelle n'existe.",
+      "inconnu": "Usage représentatif en France et décisions prises après consultation d'un assistant ; erreurs réelles, non déclarées ; volume de données de santé transmises à des assistants ; effet sur le recours aux urgences ou le renoncement aux soins.",
+      "texte_pour_le_lecteur": "Beaucoup de Français posent déjà leurs questions de santé à des assistants conversationnels, qui ne sont pas évalués comme des outils médicaux. Une expérience montre que ces assistants n'aident pas mieux les gens à décider quoi faire qu'une recherche ordinaire, et les erreurs éventuelles ne sont comptées nulle part."
+    }
+  ],
+  "lecture_horizontale": {
+    "transformation": "D'ici fin 2028, la thématique se joue moins sur la performance technique des outils, documentée à l'étranger, que sur trois choix français : évaluer avant de diffuser, partager ou non les gains de productivité par les tarifs, et rendre visibles les usages et les erreurs hors des circuits médicaux. L'IA ne figure ni dans les projections officielles de dépenses ni dans la mesure des écarts d'accès aux soins.",
+    "conditions_et_bifurcations": [
+      "Études prospectives françaises en dépistage puis plan publié : condition pour que le chemin « meilleurs soins » se concrétise ; à défaut, diffusion au gré des achats des cabinets.",
+      "Révision tarifaire ou maintien des tarifs : décide si les gains vont aux assurés ou restent aux cabinets et à leurs investisseurs.",
+      "Méthode d'évaluation des logiciels à usage professionnel par l'autorité de santé : tri des outils selon leurs preuves, au prix d'un délai d'accès.",
+      "Ouverture en France de la connexion des assistants généralistes aux dossiers médicaux : bascule vers une délégation de fait, hors dispositif médical.",
+      "Création d'un canal de déclaration ou d'une rubrique propre à l'IA : condition pour mesurer les erreurs."
+    ],
+    "evenements_et_reference": [
+      {"evenement": "EVT-SAN-A1", "estimation_de_reference_pct": 40},
+      {"evenement": "EVT-SAN-A2", "estimation_de_reference_pct": 55},
+      {"evenement": "EVT-SAN-A3", "estimation_de_reference_pct": 45},
+      {"evenement": "EVT-SAN-B1", "estimation_de_reference_pct": 40},
+      {"evenement": "EVT-SAN-B2", "estimation_de_reference_pct": 25},
+      {"evenement": "EVT-SAN-C1", "estimation_de_reference_pct": 20},
+      {"evenement": "EVT-SAN-C2", "estimation_de_reference_pct": 30},
+      {"evenement": "EVT-SAN-D1", "estimation_de_reference_pct": 60}
+    ],
+    "consequences_et_ampleur": "Aucune ampleur d'effet de l'IA n'est établie en France. Les seules mesures d'effet sont étrangères (dépistage du sein en Suède par essai randomisé, en Allemagne par étude observationnelle) ; les chiffres français sont des grandeurs de contexte (dépenses d'imagerie, rentabilité des cabinets, déficit de la branche maladie) ou d'adoption (usage déclaré des assistants), sans attribution à l'IA.",
+    "acteurs_et_leviers": "Les leviers formels sont publics : ministère et direction de la santé (plan de dépistage), autorité de santé (évaluation, recommandations, bilan des événements indésirables), assurance maladie et direction de la sécurité sociale (tarifs), autorité de protection des données. Les décisions effectives sont décentralisées : achats des cabinets et établissements, offres des éditeurs d'assistants, usages individuels des patients. Les patients des territoires sous-dotés et les personnes dont les données sont réutilisées n'ont pas de représentation propre.",
+    "signaux_et_sources": "Signaux à suivre : textes sur le dépistage assisté par IA, recommandations de l'autorité de santé, avenants conventionnels en imagerie, comptes de la santé (imagerie de ville), bilan annuel des événements indésirables graves, annonces des éditeurs d'assistants en France. Sources manquantes : enquête représentative sur l'équipement des cabinets et l'usage des assistants, renoncement aux soins récent.",
+    "pour_qui_favorable_ou_defavorable": "Un déploiement évalué en dépistage serait plutôt favorable aux femmes dépistées et aux seconds lecteurs, avec un risque pour les patientes en cas de biais d'automatisation. L'absence de révision tarifaire est favorable aux cabinets équipés et à leurs investisseurs, défavorable aux assurés et aux territoires peu équipés ; une révision inverse cette répartition. La diffusion d'assistants non évalués est favorable aux éditeurs et à certains utilisateurs pressés, défavorable aux personnes qui suivent un conseil erroné ou dont les données sont réutilisées.",
+    "liens_avec_d_autres_thematiques": [
+      {"vers": "TH-VALEUR", "type": "mécanisme plausible", "appui": "Connexion du socle « productivité en santé → partage des gains » (tarifs et remboursements, partage non chiffré) ; inspection générale sur la radiologie.", "incertitude": "Gains de productivité non mesurés ; répartition inconnue.", "risque_de_double_compte": "Élevé si les gains de la radiologie sont comptés à la fois ici et dans un agrégat de partage de la valeur."},
+      {"vers": "TH-POPULATION", "type": "rapprochement thématique", "appui": "Connexion du socle « santé et longévité → démographie → solidarité » ; aucun gain de longévité attribuable à l'IA à ce jour.", "incertitude": "Le rapport 2026 du conseil d'orientation des retraites ne relie pas ses variantes à l'IA.", "risque_de_double_compte": "Moyen : vieillissement et dépense de santé peuvent figurer dans les deux thématiques."},
+      {"vers": "TH-ORGANISATIONS", "type": "mécanisme plausible", "appui": "Connexion du socle sur les services dépendants d'infrastructures et de fournisseurs (réversibilité des hébergements) ; données de santé chez des acteurs commerciaux.", "incertitude": "Coût de sortie contesté.", "risque_de_double_compte": "Faible si la dépendance aux fournisseurs n'est comptée qu'une fois."},
+      {"vers": "TH-SCIENCES", "type": "rapprochement thématique", "appui": "Connexion du socle « percée scientifique → temps incompressible des essais ».", "incertitude": "Pas d'effet de l'IA sur les taux de succès des essais à ce jour selon le socle.", "risque_de_double_compte": "Faible."},
+      {"vers": "TH-EMPLOI", "type": "mécanisme plausible", "appui": "Temps des radiologues consacré à la lecture et aux comptes rendus (environ 40 % chacun selon les professionnels) ; seconde lecture réduite.", "incertitude": "Effet sur l'emploi et les revenus des radiologues non documenté.", "risque_de_double_compte": "Moyen si le temps médical libéré est compté comme gain d'emploi et comme gain d'accès."}
+    ]
+  },
+  "remarques_d_audit": [
+    {"evenement": "EVT-SAN-A1", "type": "grandeur fragile", "constat": "L'écart de 1,0 cancer pour 1 000 vient d'une étude allemande observationnelle où les radiologues choisissaient d'utiliser l'outil ; il ne peut être présenté comme un effet attendu en France. L'essai suédois, plus solide, montre une non-infériorité des cancers d'intervalle, pas une réduction démontrée."},
+    {"evenement": "EVT-SAN-A1", "type": "autre", "constat": "La participation au dépistage organisé citée à 48 % dans le dossier correspond à 48,2 % en 2022-2023 dans la stratégie nationale ; c'est une population exposée, pas un impact. L'estimation de « deux tiers » des mammographies écartées est un maximum avancé par un centre régional."},
+    {"evenement": "EVT-SAN-A3", "type": "source qui ne mesure pas l'objet", "constat": "La preuve citée sur la part de population en zone d'intervention prioritaire ne mesure pas le temps gagné par un assistant de rédaction ; le pilote cité indique que 78,2 % des répondants modifient les notes, ce qui ne mesure pas non plus un gain de temps."},
+    {"evenement": "EVT-SAN-B2", "type": "grandeur fragile", "constat": "La hausse de 24,1 % des dépenses d'imagerie entre 2021 et 2025 n'est pas attribuée à l'IA ; le « point de marge » de 57,6 millions d'euros est en réalité un point de dépenses, hypothèse illustrative à ne pas lire comme un gain ou une marge."},
+    {"evenement": "EVT-SAN-B1", "type": "autre", "constat": "La conséquence « recours à des assistants non validés » n'est appuyée par aucune pièce du dossier pour les territoires sous-dotés ; la part de l'IA est explicitement nulle."},
+    {"evenement": "EVT-SAN-C1", "type": "source qui ne mesure pas l'objet", "constat": "La source d'ouverture de l'offre santé est une annonce commerciale de l'éditeur ; elle indique une intention d'élargir l'accès, pas une connexion aux dossiers en France. « Surtout jeunes » s'appuie seulement sur un article de presse citant une enquête non lue en source primaire."},
+    {"evenement": "EVT-SAN-C2", "type": "source qui ne mesure pas l'objet", "constat": "Les preuves citées (modèle de détection du sepsis aux États-Unis, coloscopies en Pologne, expérience allemande en mammographie) documentent des risques ailleurs, pas des événements déclarés en France."},
+    {"evenement": "EVT-SAN-D1", "type": "autre", "constat": "Le seuil de 10 milliards est comparé à une cible de 7,8 milliards inscrite dans un projet de budget non adopté ; l'événement ne comporte aucune part d'IA."}
+  ],
+  "quebec_canada": "sans objet : le document de transposition réunit des travaux québécois sur l'évaluation des systèmes d'IA en général, sans élément propre aux soins ou au dépistage exploité ici.",
+  "pieces_manquantes": [
+    "Articles complets des études suédoise, allemande et sur le biais d'automatisation (seuls les résumés sont dans les pièces).",
+    "Enquête primaire de la plateforme de rendez-vous et de la fondation sur l'usage des IA conversationnelles pour la santé (seul un article de presse est disponible).",
+    "Enquête représentative sur l'équipement en IA des cabinets de radiologie et l'usage des assistants de rédaction.",
+    "Renoncement aux soins : dernière valeur nationale."
+  ],
+  "recherches_infructueuses": [
+    "Aucune recherche en ligne n'a été effectuée ; les recherches infructueuses antérieures du lot (renoncement aux soins, dispositifs d'IA marqués en Europe, équipement des cabinets, performances par sous-groupe en France) restent valables."
+  ],
+  "ce_qui_n_a_pas_ete_fait": "Les conséquences des événements sur l'évaluation des logiciels, les assistants de rédaction, l'écart d'accès au généraliste et le déficit de l'assurance maladie n'ont pas fait l'objet d'une fiche. Les sources du socle citées par identifiant n'ont pas été relues dans leur fichier d'origine, sauf quand la pièce correspondante était présente dans le lot santé. Le document québécois n'a été parcouru que par recherche de mots."
+}

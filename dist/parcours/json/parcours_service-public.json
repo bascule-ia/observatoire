@@ -1,0 +1,791 @@
+{
+ "id": "PARCOURS-SERVICE-PUBLIC",
+ "titre": "Service public : aider les agents, automatiser, ou supprimer des postes",
+ "question": "Quand un outil fait gagner du temps à l’administration, l’usager est-il mieux servi, moins bien servi, et peut-il le vérifier ?",
+ "date": "2026-11-27",
+ "sens_de_lecture": "transformation → conditions et choix → chemins → événements et probabilités → conséquences → populations et ampleur → acteurs",
+ "avertissement": "Les chemins coexistent sauf mention ; aucune probabilité de chemin ; les probabilités restent dans la table de référence ; la position des acteurs à droite n’est pas chronologique.",
+ "types_de_lien": [
+  "causal étayé",
+  "condition nécessaire",
+  "condition favorable",
+  "association observée",
+  "observation de contexte",
+  "rapprochement hypothétique",
+  "appartenance",
+  "aucun lien établi"
+ ],
+ "noeuds": [
+  {
+   "id": "transformation",
+   "type": "transformation",
+   "texte": "L’État met un assistant d’IA à la disposition de ses agents (43 000 utilisateurs en août 2026) ; 55 % des agents interrogés disent utiliser des outils hors du cadre prévu ; des agents conversationnels répondent aux usagers ; un opérateur public chiffre les gains de ses propres outils.",
+   "sources": [
+    "REF-PAS-08",
+    "REF-PAS-14",
+    "REF-V-FT-CDC"
+   ],
+   "limite": "Usagers d’un outil un mois d’été ; répondants volontaires pour l’usage hors cadre ; gains chiffrés par l’opérateur lui-même et repris par un rapport public."
+  },
+  {
+   "id": "SER-K1",
+   "type": "condition",
+   "nature": "condition favorable",
+   "titre": "Un outil fourni et encadré",
+   "texte": "Sinon l’usage s’installe hors cadre. Du temps est gagné aussi avec des outils hors cadre ou propres à un opérateur. L’événement associé est un indicateur, pas la condition : son seuil n’a pas à être atteint pour que les chemins existent.",
+   "evenement": "EVP-PAS1-A1",
+   "sources": []
+  },
+  {
+   "id": "SER-K2",
+   "type": "condition",
+   "nature": "condition favorable",
+   "titre": "Un cadre négocié",
+   "texte": "L’accord en discussion prévoit registre, études d’impact, formation et réemploi des gains ; il n’est pas signé. Un registre ou des études d’impact peuvent aussi naître d’un autre texte. L’événement associé est un indicateur, pas la condition : son seuil n’a pas à être atteint pour que les chemins existent.",
+   "evenement": "EVP-PAS1-E1",
+   "sources": []
+  },
+  {
+   "id": "SER-K3",
+   "type": "condition",
+   "nature": "condition favorable",
+   "titre": "Un accompagnement humain maintenu",
+   "texte": "Treize millions de personnes sont estimées en difficulté avec le numérique (estimation ancienne).",
+   "evenement": "EVT-POP-B1",
+   "sources": []
+  },
+  {
+   "id": "SER-B1",
+   "type": "bifurcation",
+   "question": "Que devient le temps gagné ?",
+   "ce_qui_change": "Le temps est rendu au service (plus d’accompagnement) ou repris au budget (postes non remplacés).",
+   "decisions": "Gouvernement et Parlement par le budget ; chaque opérateur dans la limite du sien ; l’accord en discussion par ses clauses.",
+   "coexistence": "Coexistent d’une administration à l’autre. Pour un poste donné, ce sont deux usages concurrents du même gain.",
+   "signaux": "Projets de loi de finances justifiant des suppressions par l’IA ; rapports publics constatant un redéploiement.",
+   "chemins": [
+    "SER-B1:service",
+    "SER-B1:budget"
+   ],
+   "propositions_non_instruites": []
+  },
+  {
+   "id": "SER-B2",
+   "type": "bifurcation",
+   "question": "Qui répond à l’usager ?",
+   "ce_qui_change": "Un agent aidé par l’outil, un outil seul qui ne transfère qu’en cas d’échec, une personne garantie par un droit, ou le retour en arrière après des erreurs.",
+   "decisions": "Chaque organisme ; le législateur pour un droit de joindre une personne.",
+   "coexistence": "Coexistent selon les services et les demandes.",
+   "signaux": "Généralisation ou arrêt d’un assistant dans les maisons de services ; bilans chiffrés publiés ; loi sur l’accès à une personne.",
+   "chemins": [
+    "f-service-client-cas-3:assistance",
+    "f-service-client-cas-3:delegation",
+    "f-service-client-cas-1:sans_ia",
+    "f-service-client-cas-3:retrait"
+   ],
+   "propositions_non_instruites": []
+  },
+  {
+   "id": "SER-B3",
+   "type": "bifurcation",
+   "question": "Le citoyen peut-il vérifier ?",
+   "ce_qui_change": "Un registre public des systèmes et des bilans chiffrés, ou des outils dont on ne sait ni l’existence ni les résultats.",
+   "decisions": "Direction du numérique de l’État, ministère de la fonction publique ; Défenseur des droits et juge après coup.",
+   "coexistence": "Sans objet : c’est une condition de contrôle, compatible avec tous les chemins.",
+   "signaux": "Publication effective d’un registre ; bilans d’agents conversationnels.",
+   "chemins": [
+    "f-administration-et-secretariat-cas-2:delegation"
+   ],
+   "propositions_non_instruites": []
+  },
+  {
+   "id": "f-administration-et-secretariat-cas-1:assistance",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Organisation des services support — assistance",
+   "evenements": [
+    "EVP-PAS1-A1",
+    "EVP-PAS1-E1"
+   ],
+   "approfondissement": []
+  },
+  {
+   "id": "SER-B1:service",
+   "type": "chemin",
+   "origine": "option propre à la bifurcation (pas un chemin de pratique)",
+   "titre": "Le temps gagné est rendu au service",
+   "evenements": [
+    "EVT-EMP-C4",
+    "EVP-PAS2-D1"
+   ],
+   "approfondissement": []
+  },
+  {
+   "id": "SER-B1:budget",
+   "type": "chemin",
+   "origine": "option propre à la bifurcation (pas un chemin de pratique)",
+   "titre": "Le temps gagné est repris au budget",
+   "evenements": [
+    "EVT-EMP-A7",
+    "EVT-EMP-A3"
+   ],
+   "approfondissement": []
+  },
+  {
+   "id": "f-service-client-cas-3:assistance",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Réponse aux demandes — assistance",
+   "evenements": [
+    "EVP-PSC3-A1"
+   ],
+   "approfondissement": []
+  },
+  {
+   "id": "f-service-client-cas-3:delegation",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Réponse aux demandes — délégation plus large",
+   "evenements": [
+    "EVP-PSC3-B1"
+   ],
+   "approfondissement": [
+    "EVP-PSC1-A1"
+   ]
+  },
+  {
+   "id": "f-service-client-cas-1:sans_ia",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Politique de relation client — solution sans IA",
+   "evenements": [
+    "EVP-PSC1-E1"
+   ],
+   "approfondissement": []
+  },
+  {
+   "id": "f-service-client-cas-3:retrait",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Réponse aux demandes — retrait ou retour en arrière",
+   "evenements": [],
+   "approfondissement": []
+  },
+  {
+   "id": "f-administration-et-secretariat-cas-2:delegation",
+   "type": "chemin",
+   "origine": "chemin de pratique",
+   "titre": "Gestion administrative — délégation plus large",
+   "evenements": [
+    "EVP-PAS2-E1"
+   ],
+   "approfondissement": [
+    "EVT-FIN-A1"
+   ]
+  },
+  {
+   "id": "EVP-PAS1-A1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PAS1-A1\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": null
+  },
+  {
+   "id": "EVP-PAS1-E1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PAS1-E1\"] : non recopiée ici",
+   "fragile": "Révisée de 60 à 50 % le 27 novembre 2026 ; dépend de la décision d’une seule organisation.",
+   "relecture_independante": null
+  },
+  {
+   "id": "EVT-EMP-C4",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-C4\"] : non recopiée ici",
+   "fragile": "Confiance faible ; un seul cas de référence.",
+   "relecture_independante": "Même ambiguïté que la réserve PC-02 : « redéployés vers le service » désigne-t-il du temps réemployé dans le poste, ou des postes réaffectés ? Le cas de référence relève du premier, et c’est cet événement qui porte la lecture favorable du parcours. Estimation de 55 % conservée ; une version 2 alignée sur celle de EVP-PAS2-D1 est proposée, sans estimation."
+  },
+  {
+   "id": "EVP-PAS2-D1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PAS2-D1\"] : non recopiée ici",
+   "fragile": "Confiance faible ; repose sur une projection de l’opérateur.",
+   "relecture_independante": "La définition (« redéployés vers l’accompagnement ») ne dit pas si un redéploiement « intra-poste » compte. Selon la lecture, le rapport de janvier 2026 de la Cour des comptes pourrait déjà approcher le critère ; il n’a pas été lu directement. Estimation de 30 % conservée ; voir les corrections proposées."
+  },
+  {
+   "id": "EVT-EMP-A7",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-A7\"] : non recopiée ici",
+   "fragile": "Confiance faible ; exige une justification explicite par l’IA dans un texte budgétaire.",
+   "relecture_independante": null
+  },
+  {
+   "id": "EVT-EMP-A3",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-A3\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": null
+  },
+  {
+   "id": "EVP-PSC3-A1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PSC3-A1\"] : non recopiée ici",
+   "fragile": "Confiance faible ; précédent d’un outil non généralisé.",
+   "relecture_independante": null
+  },
+  {
+   "id": "EVP-PSC3-B1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PSC3-B1\"] : non recopiée ici",
+   "fragile": "Confiance faible.",
+   "relecture_independante": null
+  },
+  {
+   "id": "EVP-PSC1-E1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PSC1-E1\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": null
+  },
+  {
+   "id": "EVP-PAS2-E1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVP-PAS2-E1\"] : non recopiée ici",
+   "fragile": "Confiance faible ; dépend d’un accord non signé.",
+   "relecture_independante": null
+  },
+  {
+   "id": "EVT-POP-B1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-POP-B1\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": "Estimation à 60 % dont la conséquence touche l’accès aux droits de personnes peu représentées."
+  },
+  {
+   "id": "CQ:EVT-EMP-C4",
+   "type": "consequence",
+   "evenement": "EVT-EMP-C4",
+   "titre": "Le temps gagné est rendu au service",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Tant que le budget le permet.",
+   "positif_pour": "Usagers accompagnés ; agents.",
+   "negatif_pour": "Aucun identifié si le redéploiement est réel.",
+   "reversible": "Oui : se redécide à chaque budget.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVT-EMP-A7",
+   "type": "consequence",
+   "evenement": "EVT-EMP-A7",
+   "titre": "Des postes publics sont supprimés au nom de l’IA",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": "Le dénominateur affiché couvre les trois versants de la fonction publique ; l’événement ne vise que l’État et ses opérateurs.",
+   "duree": "Durable pour les postes.",
+   "positif_pour": "Budget de l’État, si le service est maintenu.",
+   "negatif_pour": "Agents administratifs, surtout des femmes de catégorie C ; candidats aux concours ; usagers ayant besoin d’un accueil.",
+   "reversible": "Difficile : un poste supprimé se recrée par une décision budgétaire inverse.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVP-PSC3-A1",
+   "type": "consequence",
+   "evenement": "EVP-PSC3-A1",
+   "titre": "Les conseillers des maisons de services reçoivent un assistant",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Inconnue.",
+   "positif_pour": "Conseillers et usagers, pour les démarches variées.",
+   "negatif_pour": "Usagers recevant une réponse erronée sur un droit.",
+   "reversible": "Oui : un outil comparable n’a pas été généralisé (des syndicats avaient relevé des erreurs ; motif officiel non établi).",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVT-POP-B1",
+   "type": "consequence",
+   "evenement": "EVT-POP-B1",
+   "titre": "L’accompagnement humain au numérique recule",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Durable si les postes ne sont pas refinancés.",
+   "positif_pour": "Budget.",
+   "negatif_pour": "Personnes en difficulté avec le numérique : démarches non faites, droits non ouverts.",
+   "reversible": "Oui par décision budgétaire ; les droits non ouverts entre-temps sont perdus.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVP-PAS2-E1",
+   "type": "consequence",
+   "evenement": "EVP-PAS2-E1",
+   "titre": "Un registre public des systèmes d’IA existe",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Durable s’il est tenu à jour.",
+   "positif_pour": "Usagers, associations, chercheurs, juges.",
+   "negatif_pour": "Aucun identifié.",
+   "reversible": "Oui : une obligation sans sanction peut rester lettre morte, comme l’actuelle.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "ACT-PM@choisit",
+   "type": "acteur",
+   "acteur": "ACT-PM",
+   "role_dans_le_parcours": "choisit",
+   "intervient_dans": [
+    "SER-B1"
+   ],
+   "precision": "Arbitre le budget."
+  },
+  {
+   "id": "ACT-MIN-FP@choisit",
+   "type": "acteur",
+   "acteur": "ACT-MIN-FP",
+   "role_dans_le_parcours": "choisit",
+   "intervient_dans": [
+    "SER-K2",
+    "SER-B1",
+    "SER-B3"
+   ],
+   "precision": "Négocie l’accord ; employeur public."
+  },
+  {
+   "id": "ACT-AN-CAS@choisit",
+   "type": "acteur",
+   "acteur": "ACT-AN-CAS",
+   "role_dans_le_parcours": "choisit",
+   "intervient_dans": [
+    "SER-B1"
+   ],
+   "precision": "Le Parlement vote les emplois."
+  },
+  {
+   "id": "ACT-DINUM@déploie",
+   "type": "acteur",
+   "acteur": "ACT-DINUM",
+   "role_dans_le_parcours": "déploie",
+   "intervient_dans": [
+    "SER-K1",
+    "SER-B2",
+    "SER-B3"
+   ],
+   "precision": "Fournit l’assistant et la doctrine."
+  },
+  {
+   "id": "ACT-FT@déploie",
+   "type": "acteur",
+   "acteur": "ACT-FT",
+   "role_dans_le_parcours": "déploie",
+   "intervient_dans": [
+    "SER-B1"
+   ],
+   "precision": "Affecte ses propres gains."
+  },
+  {
+   "id": "ACT-PSC-06@déploie",
+   "type": "acteur",
+   "acteur": "ACT-PSC-06",
+   "role_dans_le_parcours": "déploie",
+   "intervient_dans": [
+    "SER-B2"
+   ],
+   "precision": "Déploient ou retirent agents conversationnels et assistants."
+  },
+  {
+   "id": "ACT-POP-ANCT@finance",
+   "type": "acteur",
+   "acteur": "ACT-POP-ANCT",
+   "role_dans_le_parcours": "finance",
+   "intervient_dans": [
+    "SER-K3"
+   ],
+   "precision": "Finance l’accompagnement au numérique et les maisons de services."
+  },
+  {
+   "id": "ACT-CCOMPTES@contrôle",
+   "type": "acteur",
+   "acteur": "ACT-CCOMPTES",
+   "role_dans_le_parcours": "contrôle",
+   "intervient_dans": [
+    "SER-B1",
+    "SER-B3"
+   ],
+   "precision": "Évalue et constate."
+  },
+  {
+   "id": "ACT-PAS-DITP@contrôle",
+   "type": "acteur",
+   "acteur": "ACT-PAS-DITP",
+   "role_dans_le_parcours": "contrôle",
+   "intervient_dans": [
+    "SER-B3"
+   ],
+   "precision": "Publie ou non les évaluations."
+  },
+  {
+   "id": "ACT-CNIL@contrôle",
+   "type": "acteur",
+   "acteur": "ACT-CNIL",
+   "role_dans_le_parcours": "contrôle",
+   "intervient_dans": [
+    "SER-B3"
+   ],
+   "precision": ""
+  },
+  {
+   "id": "ACT-PAS-FO-FP@négocie",
+   "type": "acteur",
+   "acteur": "ACT-PAS-FO-FP",
+   "role_dans_le_parcours": "négocie",
+   "intervient_dans": [
+    "SER-K2"
+   ],
+   "precision": "Sa décision fait ou défait la majorité."
+  },
+  {
+   "id": "ACT-CFDT@négocie",
+   "type": "acteur",
+   "acteur": "ACT-CFDT",
+   "role_dans_le_parcours": "négocie",
+   "intervient_dans": [
+    "SER-K2"
+   ],
+   "precision": ""
+  },
+  {
+   "id": "ACT-PAS-CSA@négocie",
+   "type": "acteur",
+   "acteur": "ACT-PAS-CSA",
+   "role_dans_le_parcours": "négocie",
+   "intervient_dans": [
+    "SER-B1"
+   ],
+   "precision": "Avis consultatif."
+  },
+  {
+   "id": "ACT-DDD@conteste",
+   "type": "acteur",
+   "acteur": "ACT-DDD",
+   "role_dans_le_parcours": "conteste",
+   "intervient_dans": [
+    "SER-B2",
+    "SER-B3"
+   ],
+   "precision": "Reçoit les réclamations des usagers."
+  },
+  {
+   "id": "ACT-CE@conteste",
+   "type": "acteur",
+   "acteur": "ACT-CE",
+   "role_dans_le_parcours": "conteste",
+   "intervient_dans": [
+    "SER-B3"
+   ],
+   "precision": ""
+  },
+  {
+   "id": "ACT-PAS-ODAP@conteste",
+   "type": "acteur",
+   "acteur": "ACT-PAS-ODAP",
+   "role_dans_le_parcours": "conteste",
+   "intervient_dans": [
+    "SER-B3"
+   ],
+   "precision": "Tient l’inventaire associatif des algorithmes publics."
+  }
+ ],
+ "liens": [
+  {
+   "de": "SER-K1",
+   "vers": "SER-B1",
+   "type": "condition favorable",
+   "justification": "Un outil fourni et encadré facilite le gain de temps ; du temps est gagné aussi avec des outils hors cadre (55 % des agents interrogés) ou propres à un opérateur.",
+   "appuis": [
+    "REF-PAS-08",
+    "REF-PAS-14"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVP-PAS1-A1",
+   "vers": "SER-B2",
+   "type": "aucun lien établi",
+   "justification": "Écrit au dossier : une adoption par les agents ne dit rien du service rendu à l’usager.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "transformation",
+   "vers": "SER-B1",
+   "type": "observation de contexte",
+   "justification": "Une évaluation présentée par le ministère chiffre à 12 % le temps gagné sur la rédaction par des agents expérimentateurs ; gain « avéré mais variable ».",
+   "appuis": [
+    "REF-PAS-10"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "SER-B1:service",
+   "vers": "EVT-EMP-C4",
+   "type": "rapprochement hypothétique",
+   "justification": "La Cour des comptes estime des gains de temps réemployés au sein des postes ; l’opérateur vise l’accompagnement. Un cas, et un temps gagné estimé ne prouve pas un redéploiement d’emplois.",
+   "appuis": [
+    "REF-V-FT-CDC",
+    "REF-L17-03"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-EMP-C4",
+   "vers": "EVT-EMP-A7",
+   "type": "aucun lien établi",
+   "justification": "Redéployer et supprimer sont deux affectations du même gain, décidées séparément ; l’un n’entraîne pas l’autre.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVP-PAS2-D1",
+   "vers": "EVT-EMP-C4",
+   "type": "rapprochement hypothétique",
+   "justification": "Les 779 emplois attendus sont une projection de l’opérateur. La Cour des comptes estime des gains attendus, en cumul annuel et en hypothèse haute, réemployés « intra-postes » sans réduction nette ; l’opérateur déclare 2 300 emplois redéployés vers le terrain en 2025, tous leviers confondus. Aucun de ces chiffres n’isole un redéploiement vers l’accompagnement dû à l’IA.",
+   "appuis": [
+    "REF-PAS-32",
+    "REF-L17-03",
+    "REF-L17-04"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "f-service-client-cas-3:assistance",
+   "vers": "f-service-client-cas-3:retrait",
+   "type": "observation de contexte",
+   "justification": "Un assistant destiné aux conseillers de 48 maisons de services n’a pas été généralisé. Des syndicats avaient relevé des erreurs ; le motif officiel de la décision n’est pas établi.",
+   "appuis": [
+    "PREC-PAS-05"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "SER-K3",
+   "vers": "f-service-client-cas-3:delegation",
+   "type": "rapprochement hypothétique",
+   "justification": "Si l’accompagnement humain recule pendant que les réponses s’automatisent, des démarches ne seront pas faites ; l’effet sur l’accès aux droits n’est pas mesuré.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "SER-K2",
+   "vers": "EVP-PAS2-E1",
+   "type": "condition favorable",
+   "justification": "Le registre obligatoire figure dans l’accord en discussion ; la définition de l’événement admet aussi un autre texte. L’obligation de transparence actuelle est restée sans effet faute de sanction.",
+   "appuis": [
+    "REF-PAS-23"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-EMP-A3",
+   "vers": "SER-B1:budget",
+   "type": "rapprochement hypothétique",
+   "justification": "Le recul des employés administratifs touche le public et le privé et précède l’IA ; la part due à des postes publics non remplacés n’est pas isolée.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "f-administration-et-secretariat-cas-1:assistance",
+   "vers": "EVP-PAS1-A1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "f-administration-et-secretariat-cas-1:assistance",
+   "vers": "EVP-PAS1-E1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "SER-B1:service",
+   "vers": "EVT-EMP-C4",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "documente",
+   "sens_libelle": "porte sur la publication d’un constat"
+  },
+  {
+   "de": "SER-B1:service",
+   "vers": "EVP-PAS2-D1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "documente",
+   "sens_libelle": "porte sur la publication d’un constat"
+  },
+  {
+   "de": "SER-B1:budget",
+   "vers": "EVT-EMP-A7",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "SER-B1:budget",
+   "vers": "EVT-EMP-A3",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "f-service-client-cas-3:assistance",
+   "vers": "EVP-PSC3-A1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "f-service-client-cas-3:delegation",
+   "vers": "EVP-PSC3-B1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "documente",
+   "sens_libelle": "porte sur la publication d’un constat"
+  },
+  {
+   "de": "f-service-client-cas-1:sans_ia",
+   "vers": "EVP-PSC1-E1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "f-administration-et-secretariat-cas-2:delegation",
+   "vers": "EVP-PAS2-E1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "limite",
+   "sens_libelle": "LIMITE ce chemin (contre-pouvoir)"
+  },
+  {
+   "de": "SER-B1",
+   "vers": "SER-B1:service",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "SER-B1",
+   "vers": "SER-B1:budget",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "SER-B2",
+   "vers": "f-service-client-cas-3:assistance",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "SER-B2",
+   "vers": "f-service-client-cas-3:delegation",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "SER-B2",
+   "vers": "f-service-client-cas-1:sans_ia",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "SER-B2",
+   "vers": "f-service-client-cas-3:retrait",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "SER-B3",
+   "vers": "f-administration-et-secretariat-cas-2:delegation",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  }
+ ],
+ "personnes_non_representees": [
+  "Usagers en difficulté avec le numérique ou avec l’écrit ; usagers au dossier atypique.",
+  "Allocataires ciblés par un score.",
+  "Agents de catégorie C, majoritairement des femmes, peu formés ; candidats aux concours.",
+  "Usagers mal informés entre l’erreur d’un outil et son retrait."
+ ],
+ "lacunes_prioritaires": [
+  {
+   "information_manquante": "Affectation réelle du temps gagné, opérateur par opérateur",
+   "conclusion_modifiable": "Le choix entre redéploiement et suppression, aujourd’hui connu par un seul cas.",
+   "moyen": "Rapports de contrôle ; documents budgétaires.",
+   "statut": "publication future"
+  },
+  {
+   "information_manquante": "Taux d’erreur et de résolution des outils qui répondent aux usagers",
+   "conclusion_modifiable": "La qualité du service, sur laquelle aucun chiffre public n’existe.",
+   "moyen": "Bilans des organismes ; évaluations indépendantes.",
+   "statut": "accès"
+  },
+  {
+   "information_manquante": "Effet sur l’accès aux droits",
+   "conclusion_modifiable": "Le sens de la conséquence principale pour les usagers fragiles.",
+   "moyen": "Suivi du non-recours avant et après automatisation.",
+   "statut": "donnée nouvelle"
+  },
+  {
+   "information_manquante": "Signature et texte final de l’accord sur l’IA dans la fonction publique",
+   "conclusion_modifiable": "L’existence d’un cadre : registre, études d’impact, réemploi des gains.",
+   "moyen": "Communiqués syndicaux et ministériels.",
+   "statut": "recherche documentaire"
+  },
+  {
+   "information_manquante": "Usage réel dans les collectivités et les hôpitaux",
+   "conclusion_modifiable": "La portée du parcours, aujourd’hui limité à l’État et à quelques opérateurs.",
+   "moyen": "Enquête auprès des employeurs territoriaux et hospitaliers.",
+   "statut": "donnée nouvelle"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+calcul;evenement;libelle;expression;resultat;attendu;controle;statut
+K01;EVT-EMP-A1;Solde mensuel : embauches en moins − fins de CDI en moins;6200-3500;2700;2700;conforme;calcul de vérification
+K02;EVT-EMP-A1;Annualisation affichée;2700*12;32400;32400;conforme;calcul de Bascule affiché
+K03;EVT-EMP-A1;Écart entre quintiles (points);28.3-7.5;20.8;20.8;conforme;calcul de vérification
+K04;EVT-EMP-A1;Cohérence : 6 200 rapportés au niveau de référence de 22 000 (%);6200/22000*100;28.2;28.2;conforme;calcul de vérification
+K05;EVT-EMP-A3;Variation 2022-2025 des employés de type administratif (%);(2280.5-2451.5)/2451.5*100;-7.0;-7.0;conforme;calcul proposé
+K06;EVT-EMP-A3;Seuil −5 % (milliers);2280.5*0.05;114.0;114.0;conforme;calcul de Bascule affiché
+K07;EVT-EMP-A3;Seuil −10 % (milliers);2280.5*0.10;228.1;228.1;conforme;calcul de Bascule affiché
+K08;EVT-EMP-A3;Seuil −15 % (milliers);2280.5*0.15;342.1;342.1;conforme;calcul de Bascule affiché
+K09;EVT-EMP-A3;Variation 2022-2025 des employés de bureau (%);(954.7-1085.3)/1085.3*100;-12.0;-12.0;conforme;calcul proposé
+K10;EVT-EMP-A6;Simulation 2 % des suppressions prévues en 2024;55084*0.02;1102.0;1102;conforme;calcul de Bascule affiché
+K11;EVT-EMP-A6;Simulation 5 %;55084*0.05;2754.0;2754;conforme;calcul de Bascule affiché
+K12;EVT-EMP-A6;Simulation 10 %;55084*0.10;5508.0;5508;conforme;calcul de Bascule affiché
+K13;EVT-EMP-T2;Part des heures : 48,8 % d’utilisateurs × 7,7 % du temps (%);0.488*0.077*100;3.8;3.8;conforme;calcul de vérification
+K14;EVT-EMP-T2;Heures : 3,8 % × 45,95 milliards (milliards d’heures);0.038*45.954911;1.75;1.75;conforme;calcul de Bascule affiché
+K15;EVT-EMP-T2;Conversion affichée en « emplois moyens » de 1 500 heures (milliers);0.038*45954911/1500;1164.0;1164;conforme;calcul de Bascule affiché
+K16;EVP-PD4-A1;Rapport des deux taux d’adoption;28.53/4.43;6.44;6.44;conforme;calcul de Bascule affiché
+K17;EVP-PD4-A1;Ordre de grandeur : entreprises de 10 à 49 utilisatrices (hypothèse : environ 165 000 entreprises dans le champ);0.0443*165000;7310.0;7310;conforme;calcul proposé
+K18;EVP-PD1-A1;Sondage appliqué au dénombrement;0.57*247000;140790.0;140790;conforme;calcul de Bascule affiché
+K19;EVT-EMP-C4;Années de temps libéré cumulées 2023-2025;205*3+350*2+100;1415;1415;conforme;calcul de vérification
+K20;EVT-EMP-C4;Valorisation des gains directs (millions d’euros);1415*60000/1e6;84.9;84.9;conforme;calcul de vérification
+K21;EVT-EMP-C4;Coûts 2017-2025 (millions d’euros);93+15;108;108;conforme;calcul de vérification
+K22;EVP-PAS2-D1;Ratio affiché : coût 2017-2024 / objectif 2025-2027 (euros);93e6/779;119384.0;119384;conforme;calcul de Bascule affiché
+K23;EVT-EMP-A7;Part de l’État dans les trois versants (%);2.58/5.85*100;44.1;44.1;conforme;calcul de vérification
+K24;EVT-POP-B1;Ratio affiché : crédits 2026 / personnes en difficulté (euros);13.8/13;1.06;1.06;conforme;calcul de Bascule affiché
+K25;EVT-POP-B1;Variation des crédits 2025-2026 (%);(13.8-40)/40*100;-65.5;-65.5;conforme;calcul proposé
+K26;EVT-POP-B1;Variation des postes annoncée dans la question (%);(1400-4000)/4000*100;-65.0;-65.0;conforme;calcul proposé
+K27;EVP-PSC3-A1;Seuil affiché : 1 000 structures sur 2 865 (%);1000/2865*100;34.9;34.9;conforme;calcul de Bascule affiché
+K28;EVT-EMP-A9;Chiffre d’affaires moyen, 4e trimestre 2025 (euros courants);234047005/45062;5194.0;5194;conforme;calcul proposé
+K29;EVT-EMP-A9;Chiffre d’affaires moyen, 4e trimestre 2019 (euros courants);109330348/24552;4453.0;4453;conforme;calcul proposé
+K30;EVT-EMP-A4;Variation des effectifs des centres d’appels, fin 2022 à fin 2025 (%);(45715-49983)/49983*100;-8.5;-8.5;conforme;calcul proposé
+K31;EVT-EMP-A4;Seuil : −20 % de l’effectif de fin 2025;45715*0.8;36572.0;36572;conforme;calcul de vérification
+K32;EVT-EMP-A4;Rythme de la dernière année (%);(45715-47879)/47879*100;-4.5;-4.5;conforme;calcul de vérification
+K33;EVT-EMP-A5;Écart entre fin 2023 et fin 2025 (salariés);521145-506409;14736;14736;conforme;calcul de Bascule affiché
+K34;EVT-EMP-B2;Accords ne figurant pas parmi les 133 (%);(150-133)/150*100;11.33;11.33;conforme;calcul de Bascule affiché
+K35;EVT-EMP-C2;Écart 2021-2025 (milliers);892.8-763.3;129.5;129.5;conforme;calcul de Bascule affiché
+K36;EVT-EMP-A2;Ce que représenterait le seuil de 18 % (milliers);429/16.6*(18-16.6);36.18;36.18;conforme;calcul de Bascule affiché
+K37;EVT-EMP-A8;Transposition affichée : 6,5 % de l’emploi total (milliers);30626.3*0.065;1991.0;1991;conforme;calcul de Bascule affiché
+K38;EVT-EMP-B4;Écart au seuil (heures);1656-1620;36;36;conforme;calcul de Bascule affiché
+K39;EVT-AUT-A2;Rapport des deux scores;0.4125/0.0375;11.0;11.0;conforme;calcul de Bascule affiché
+K40;EVP-PAS1-A1;Coût annoncé par utilisateur d’un mois (euros);750000/43000;17.44;17.44;conforme;calcul de Bascule affiché

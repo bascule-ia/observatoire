@@ -1,0 +1,104 @@
+# Bascule IA — porte d'entrée pour les agents
+
+Cette page suffit pour trouver les données, leur provenance et la façon de reconstruire le site, sans historique de conversation. Elle décrit le dépôt tel qu'il est publié. Auditer ces fichiers ne revient pas à valider le fond : les contrôles automatiques vérifient la cohérence, pas le sens des sources.
+
+Citer : « Bascule IA, par Clément RICHIN », avec l'adresse de la page ou du fichier utilisé. Textes et données : CC BY 4.0. Code : MIT.
+
+## 1. Carte du système
+
+```
+sources (études, statistiques, textes officiels)
+  → événements datés et mesurables, avec probabilité estimée      exports-v13/evenements.csv
+  → chemins (ce qu'une organisation peut faire d'une pratique)     decisions_par_chemin.csv
+  → conséquences possibles, positives et négatives                 consequences.csv, fiches consolidées
+  → ampleur, populations, part attribuable à l'IA                  impacts_chiffres.csv, champs de l'événement
+  → acteurs et leviers                                              acteurs.csv, evenement_acteurs.csv
+  → affichage : arbre horizontal de l'accueil                      dist/index.html + explorateur-horizontal-data.json
+```
+
+Deux entrées de lecture sur les mêmes événements : **par activité** (12 fonctions `FN-…`, leurs pratiques et leurs chemins) et **par conséquence** (15 familles `CQ-…`).
+
+Règles du modèle (reprises de `exports-v13/observatoire.json`, champ `meta.regles`) :
+
+- Un événement correspond à un identifiant et à une seule estimation de référence.
+- Quatre grandeurs restent séparées : la probabilité que l'événement survienne, l'ampleur de ses conséquences, la part attribuable à l'IA et la confiance dans l'estimation.
+- Aucune probabilité jointe n'est calculée : la compatibilité entre deux estimations n'est démontrée pour aucun couple.
+- Une valeur vide ou `null` signifie « absent », jamais zéro.
+- Un événement proposé mais non instruit n'a pas de probabilité active.
+
+## 2. Fichiers de référence, fichiers générés, archives
+
+| Rôle | Fichiers | À faire |
+|---|---|---|
+| **Référence** (la vérité du modèle) | `dist/exports-v13/observatoire.json` (216 événements) et ses tables CSV, décrites par `DICTIONNAIRE-DES-CHAMPS.csv` (chaque champ) et `RELATIONS.csv` (clés et renvois entre tables) | Lire et citer |
+| **Méthode** | `dist/exports-v13/02-METHODE-D-ESTIMATION.md`, `EXEMPLE-COMPLET.md`, `dist/method.md`, `dist/evaluation-method.md` | Lire avant d'interpréter une probabilité |
+| **Corrections appliquées à l'affichage** | `dist/corrections-finales-data.js` (faits et titulaires vérifiés), `dist/fiches-consolidees-data.js` (fiches de conséquences), `dist/consequences-audit-data.js` | Générés, ne pas éditer à la main |
+| **Couche affichée** | `dist/explorateur-horizontal-data.json` (identique à `variantes/claude-2026-11-29/donnees.json`) | Générée : c'est ce que voit le lecteur |
+| **Scénarios prospectifs** | `referentiel/scenarios-top100.json`, `dist/data/scenarios.json`, `dist/data/evaluations.json` | Référentiel séparé des événements ; présélection, pas un classement validé |
+| **Pages** | `dist/*.html`, `dist/en/` (anglais, partiel), `dist/scenarios/`, `dist/fiches/`, `dist/impacts/`, `dist/sujets/` | Générées ou éditoriales |
+| **Travaux de recherche et lots reçus** | `echanges/` (matrice, arbitrages, lots reçus, retours), `recherche/` | Historique et justification ; pas une source de vérité directe |
+| **Archives** | `dist/exports-v11/`, `dist/*-source.zip`, `dist/observation-accords/paquet-source.zip` | Versions antérieures, gardées pour la traçabilité |
+
+## 3. Identifiants stables
+
+| Objet | Forme | Où |
+|---|---|---|
+| Événement | `EVT-<THÈME>-<code>` (ex. `EVT-EMP-T1`), `EVP-<pratique>-<code>` pour les événements de pratique | `evenements.csv`, clé `evenement` |
+| Conséquence | `<événement>-P<n>` (positive), `-N<n>` (négative) | `consequences.csv`, clé `id` |
+| Chemin | `BR-…` | `decisions_par_chemin.csv`, couche affichée `chem` |
+| Fonction / famille de conséquences | `FN-…` / `CQ-…` | couche affichée `fn`, `cq` |
+| Acteur | `ACT-…` | `acteurs.csv`, clé `acteur` |
+| Source de référence | `REF-…` | `evenement_sources.csv`, champ `code` |
+| Scénario prospectif | `SC-001` à `SC-133` (pas des rangs) | `referentiel/scenarios-top100.json`, `dist/data/scenarios.json` |
+
+Limite connue : dans la couche affichée, les acteurs (`act`) sont numérotés par position. Pour un renvoi durable, utiliser `ACT-…` dans `acteurs.csv`.
+
+Adresse directe d'un événement sur le site : `index.html#EVT-EMP-T1`.
+
+## 4. Provenance
+
+- Chaque événement renvoie à ses sources dans `evenement_sources.csv`, avec le type, l'organisme, la **nature** (donnée observée, intention déclarée, simulation…), la **limite** et l'URL.
+- Les estimations portent leur estimateur, leur date, leur confiance et leur historique (`estimations_historique.csv`). Elles viennent d'un seul estimateur (un modèle d'IA, Claude), sont argumentées et ne sont pas calibrées. 45 d'entre elles sont signalées « estimation en réexamen ».
+- Les grandeurs chiffrées ont leur nature et leur source dans `impacts_chiffres.csv`. Celles qui sont non auditées sont signalées.
+- `PROVENANCE.json` donne l'empreinte SHA-256 de chaque fichier importé à la date de l'instantané.
+- Les pièces officielles citées (Assemblée nationale, Sénat, Cour des comptes, Eurostat, accords d'entreprise publiés) sont jointes dans `dist/audit-consequences/sources/pieces/` et `dist/observation-accords/`. Les textes intégraux d'études de tiers ne sont pas republiés : suivre leur URL.
+
+## 5. Reconstruire et contrôler
+
+Il faut Python 3 et Node.js 18 ou plus récent, sans dépendance. Depuis la racine du dépôt :
+
+```sh
+python3 -B echanges/outils/construire_fiches.py      # fiches de conséquences → dist/fiches-consolidees-data.js
+python3 -B echanges/outils/faits_opus.py             # faits vérifiés → dist/corrections-finales-data.js
+python3 -B echanges/outils/titulaires_opus.py        # titulaires vérifiés → dist/corrections-finales-data.js
+(cd dist && node ../variantes/claude-2026-11-29/construire-donnees.cjs ../variantes/claude-2026-11-29/donnees.json)
+python3 -B echanges/outils/installer_presentation_opus.py   # accueil + explorateur-horizontal-data
+python3 -B echanges/outils/ajuster_presentation_clement.py  # page « Qui je suis »
+python3 -B echanges/outils/harmoniser_rubriques.py          # en-tête, pied de page et licence communs
+```
+
+Contrôles :
+
+```sh
+node check-v13.cjs          # cohérence des 216 événements et des fiches
+node check-horizontal.cjs   # arbre de l'accueil : événements, issues, chemins
+python3 -m http.server 8765 --directory dist &   # puis, avec Playwright installé :
+BASCULE_URL=http://127.0.0.1:8765/exploration-detaillee.html node echanges/outils/controler_parcours.cjs   # 946 contrôles dans un vrai navigateur
+```
+
+Le 30 novembre 2026, cette suite, rejouée sur une copie neuve de ce dépôt, redonne `dist/` et `variantes/` à l'identique, fichier par fichier ; les deux contrôles sont conformes et le contrôle des parcours donne 946 conformes sur 946, sans erreur JavaScript.
+
+`echanges/outils/exporter_depot_public.py` est l'outil qui produit ce dépôt à partir du dépôt de travail : il retire les textes intégraux d'études de tiers et refuse l'export si un marqueur de données privées est trouvé.
+
+## 6. Version publiée
+
+- Le site publié est le contenu de `dist/` sur la branche `main`. Chaque page porte une version de cache (`?v=AAAAMMJJx`) pour ses données.
+- `dist/explorateur-horizontal-data.json`, champ `meta`, donne la date et la base des données affichées.
+- Le dépôt de travail d'origine est privé. Ce dépôt public en est l'instantané publiable, sans données personnelles. Chaque mise à jour est un commit daté.
+
+## 7. Ce qu'un agent ne doit pas conclure
+
+- Une probabilité affichée porte sur **un événement précis** (seuil, population, échéance), pas sur un chemin ni sur une conséquence.
+- « Non mesuré » et « probabilité non estimée » signifient que l'information manque, pas que l'effet est nul.
+- Un bénéfice et un risque présentés côte à côte sont des possibilités, pas un bilan.
+- Les noms d'acteurs indiquent des titulaires de fonctions, datés. Ils ne valent ni engagement ni responsabilité personnelle.

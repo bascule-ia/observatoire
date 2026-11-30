@@ -1,0 +1,54 @@
+{
+  "nature": "Comparaison de données et revue des captures, sans nouvelle recette navigateur",
+  "evenements_reference": 216,
+  "evenements_variante": 216,
+  "identifiants_absents": [],
+  "estimations_multiseuils_reference": {
+    "evenements": 17,
+    "issues": 42
+  },
+  "estimations_par_seuil_preservees_dans_variante": 0,
+  "exemple_emploi_total": {
+    "variante_p": 15,
+    "reference_issues": [
+      {
+        "id": "EVT-EMP-A8-S1",
+        "evenement": "EVT-EMP-A8",
+        "seuil": "Baisse de 1 % ou plus (≤ 30 320 milliers)",
+        "centrale_pct": 15,
+        "basse_pct": 5,
+        "haute_pct": 25,
+        "confiance": "moyenne",
+        "date": "2026-11-27",
+        "partition": "oui"
+      },
+      {
+        "id": "EVT-EMP-A8-S2",
+        "evenement": "EVT-EMP-A8",
+        "seuil": "Entre -1 % et +2 %",
+        "centrale_pct": 55,
+        "basse_pct": 40,
+        "haute_pct": 65,
+        "confiance": "moyenne",
+        "date": "2026-11-27",
+        "partition": "oui"
+      },
+      {
+        "id": "EVT-EMP-A8-S3",
+        "evenement": "EVT-EMP-A8",
+        "seuil": "Hausse de 2 % ou plus (≥ 31 239 milliers)",
+        "centrale_pct": 30,
+        "basse_pct": 20,
+        "haute_pct": 45,
+        "confiance": "moyenne",
+        "date": "2026-11-27",
+        "partition": "oui"
+      }
+    ]
+  },
+  "regeneration_ecarts_connus": [
+    "/ev/EVT-STA-C1/src/3/u",
+    "/ev/EVT-STA-C1/src/4/u"
+  ],
+  "source_revue": "branche principale au départ du travail ; données de variante conservées intactes"
+}

@@ -1,0 +1,1044 @@
+{
+  "nature": "Recalcul arithmétique, sans vérification des données sources ni pertinence de la formule. Tolérance de comparaison : 0,6 %, reproduit la convention du lot sans valider les arrondis.",
+  "formules": 115,
+  "concordantes": 111,
+  "ecarts": 4,
+  "non_recalculees": 0,
+  "resultats": [
+    {
+      "evenement": "EVT-EMP-T1",
+      "formule": "ref('REF-IA-EFFECTIFS-ENT-UTIL-2025')",
+      "resultat_annonce_par_fable": "59.0",
+      "recalcule": 59.0,
+      "affiche": 59.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-A2",
+      "formule": "ref('REF-JEU-CHOMEURS-SORTIS1-4-2025')",
+      "resultat_annonce_par_fable": "429.0",
+      "recalcule": 429.0,
+      "affiche": 429.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-A2",
+      "formule": "ref('REF-JEU-CHOMEURS-SORTIS1-4-2025')/16.6*(18-16.6)",
+      "resultat_annonce_par_fable": "36.1807",
+      "recalcule": 36.18072289156623,
+      "affiche": 36.18,
+      "ecart_relatif": 1.998001997896074e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-A4",
+      "formule": "ref('REF-IND-APE-8220Z-2025')*0.20",
+      "resultat_annonce_par_fable": "9143.0",
+      "recalcule": 9143.0,
+      "affiche": 9140.0,
+      "ecart_relatif": 0.00032811987312698237,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-A4",
+      "formule": "ref('REF-IND-APE-8220Z-2025')*(1-0.955**5)",
+      "resultat_annonce_par_fable": "9400.8752",
+      "recalcule": 9400.875179093864,
+      "affiche": 9400.0,
+      "ecart_relatif": 9.309549134428775e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-A5",
+      "formule": "521145-506409",
+      "resultat_annonce_par_fable": "14736",
+      "recalcule": 14736,
+      "affiche": 14700.0,
+      "ecart_relatif": 0.0024429967426710096,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-A5",
+      "formule": "506409",
+      "resultat_annonce_par_fable": "506409",
+      "recalcule": 506409,
+      "affiche": 506409.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-A8",
+      "formule": "ref('REF-STK-EMP-TOTAL-2026T2')*0.01",
+      "resultat_annonce_par_fable": "306.263",
+      "recalcule": 306.263,
+      "affiche": 306.26,
+      "ecart_relatif": 9.795502558212722e-06,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-A8",
+      "formule": "ref('REF-STK-EMP-TOTAL-2026T2')*0.02",
+      "resultat_annonce_par_fable": "612.526",
+      "recalcule": 612.526,
+      "affiche": 612.53,
+      "ecart_relatif": 6.5303350388703495e-06,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-A8",
+      "formule": "ref('REF-STK-EMP-TOTAL-2026T2')*0.065",
+      "resultat_annonce_par_fable": "1990.7095",
+      "recalcule": 1990.7095,
+      "affiche": 1990.0,
+      "ecart_relatif": 0.00035640559308122786,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-A9",
+      "formule": "ref('REF-IND-AE-ECOACT-M4-2025T4')",
+      "resultat_annonce_par_fable": "45062.0",
+      "recalcule": 45062.0,
+      "affiche": 45062.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-A9",
+      "formule": "ref('REF-IND-AE-ECOACT-JZ-2025T4')",
+      "resultat_annonce_par_fable": "70138.0",
+      "recalcule": 70138.0,
+      "affiche": 70138.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-B1",
+      "formule": "(35-32)/35*100",
+      "resultat_annonce_par_fable": "8.5714",
+      "recalcule": 8.571428571428571,
+      "affiche": 8.57,
+      "ecart_relatif": 0.0001666666666666039,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-B1",
+      "formule": "ref('REF-STK-CN-HEURES-SAL-2025')/1e6",
+      "resultat_annonce_par_fable": "37.8825",
+      "recalcule": 37.88249,
+      "affiche": 37.88,
+      "ecart_relatif": 6.572957585403051e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-B2",
+      "formule": "(150-133)/150*100",
+      "resultat_annonce_par_fable": "11.3333",
+      "recalcule": 11.333333333333332,
+      "affiche": 11.33,
+      "ecart_relatif": 0.0002941176470587128,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-B3",
+      "formule": "14/406943*100",
+      "resultat_annonce_par_fable": "0.0034",
+      "recalcule": 0.003440285248794057,
+      "affiche": 0.0,
+      "ecart_relatif": 1.0,
+      "statut": "ecart"
+    },
+    {
+      "evenement": "EVT-EMP-B3",
+      "formule": "10.7+11.4+5.3",
+      "resultat_annonce_par_fable": "27.4",
+      "recalcule": 27.400000000000002,
+      "affiche": 27.4,
+      "ecart_relatif": 1.2966108316790148e-16,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-B4",
+      "formule": "ref('REF-DUR-ANNUELLE-EFF-TC-2025')-1620",
+      "resultat_annonce_par_fable": "36.0",
+      "recalcule": 36.0,
+      "affiche": 36.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-B5",
+      "formule": "1",
+      "resultat_annonce_par_fable": "1",
+      "recalcule": 1,
+      "affiche": 1.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-C1",
+      "formule": "ref('REF-IA-EFFECTIFS-ENT-UTIL-2025')",
+      "resultat_annonce_par_fable": "59.0",
+      "recalcule": 59.0,
+      "affiche": 59.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-C2",
+      "formule": "ref('REF-MET-ISCO-OC25-2025')-763.3",
+      "resultat_annonce_par_fable": "129.5",
+      "recalcule": 129.5,
+      "affiche": 129.5,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-C3",
+      "formule": "ref('REF-MET-PCS-CADRES-ADM-COM-2025')",
+      "resultat_annonce_par_fable": "2073.0",
+      "recalcule": 2073.0,
+      "affiche": 2073.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EMP-C3",
+      "formule": "80e6/10e6",
+      "resultat_annonce_par_fable": "8.0",
+      "recalcule": 8.0,
+      "affiche": 8.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-RES-T1",
+      "formule": "6/ref('REF-RES-ELEC-FR-01')*100",
+      "resultat_annonce_par_fable": "1.3304",
+      "recalcule": 1.3303769401330376,
+      "affiche": 1.33,
+      "ecart_relatif": 0.00028333333333324255,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-RES-T1",
+      "formule": "8/ref('REF-RES-ELEC-FR-01')*100",
+      "resultat_annonce_par_fable": "1.7738",
+      "recalcule": 1.7738359201773837,
+      "affiche": 1.77,
+      "ecart_relatif": 0.002162500000000036,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-RES-T1",
+      "formule": "12/ref('REF-RES-ELEC-FR-01')*100",
+      "resultat_annonce_par_fable": "2.6608",
+      "recalcule": 2.6607538802660753,
+      "affiche": 2.66,
+      "ecart_relatif": 0.00028333333333324255,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-RES-T1",
+      "formule": "ref('REF-RES-DC-FR-EUROSTAT-2024')/1000/ref('REF-RES-ELEC-FR-01')*100",
+      "resultat_annonce_par_fable": "0.9641",
+      "recalcule": 0.9641365853658537,
+      "affiche": 0.96,
+      "ecart_relatif": 0.004290455759734527,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-RES-T1",
+      "formule": "ref('REF-RES-ELEC-FR-EXPORT')",
+      "resultat_annonce_par_fable": "92.3",
+      "recalcule": 92.3,
+      "affiche": 92.3,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-RES-T1",
+      "formule": "4e9*ref('REF-RES-ELEC-FR-CO2')/1e9",
+      "resultat_annonce_par_fable": "78.4",
+      "recalcule": 78.4,
+      "affiche": 78.4,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-RES-A2",
+      "formule": "ref('REF-RES-DC-IDF-ENCOURS')*1000/ref('REF-RES-DC-IDF-RACC')",
+      "resultat_annonce_par_fable": "12.5",
+      "recalcule": 12.5,
+      "affiche": 12.5,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-RES-A4",
+      "formule": "ref('REF-RES-GES-FR-DC')-124000",
+      "resultat_annonce_par_fable": "54000.0",
+      "recalcule": 54000.0,
+      "affiche": 54000.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-RES-A4",
+      "formule": "ref('REF-RES-GES-FR-DC')*(178000/124000)**(5/3)",
+      "resultat_annonce_par_fable": "325150.0793",
+      "recalcule": 325150.0792678962,
+      "affiche": 325000.0,
+      "ecart_relatif": 0.00046156921823332946,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-RES-B1",
+      "formule": "ref('REF-RES-DC-FR-ARCEP-2024')*(1-1.35/1.42)",
+      "resultat_annonce_par_fable": "0.1331",
+      "recalcule": 0.1330985915492956,
+      "affiche": 0.13,
+      "ecart_relatif": 0.023280423280421944,
+      "statut": "ecart"
+    },
+    {
+      "evenement": "EVT-RES-B4",
+      "formule": "ref('REF-RES-ELEC-FR-EXPORT')-8",
+      "resultat_annonce_par_fable": "84.3",
+      "recalcule": 84.3,
+      "affiche": 84.3,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-RES-C2",
+      "formule": "ref('REF-RES-PUISS-RECH')/ref('REF-RES-ELEC-FR-POINTE')*100",
+      "resultat_annonce_par_fable": "32.5",
+      "recalcule": 32.5,
+      "affiche": 32.5,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-VAL-A2",
+      "formule": "49.5-ref('REF-VAL-PATRI-P10-2024')",
+      "resultat_annonce_par_fable": "1.6",
+      "recalcule": 1.6000000000000014,
+      "affiche": 1.6,
+      "ecart_relatif": 8.326672684688667e-16,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-VAL-A3",
+      "formule": "ref('REF-VAL-BDP-SI2-DEB-2024')/1000",
+      "resultat_annonce_par_fable": "25.229",
+      "recalcule": 25.229,
+      "affiche": 25.23,
+      "ecart_relatif": 3.9636925760086494e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-VAL-A3",
+      "formule": "ref('REF-VAL-FISC-IS-2025')/1000",
+      "resultat_annonce_par_fable": "96.513",
+      "recalcule": 96.513,
+      "affiche": 96.51,
+      "ecart_relatif": 3.108389543377694e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-VAL-A4",
+      "formule": "ref('REF-VAL-CAC40-DIV-EX2025')/ref('REF-VAL-CAC40-RN-2025')*100",
+      "resultat_annonce_par_fable": "72.0",
+      "recalcule": 72.0,
+      "affiche": 72.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-VAL-B1",
+      "formule": "ref('REF-VAL-SAL-MOY-NET-2025')*(1.006**5-1)",
+      "resultat_annonce_par_fable": "84.923",
+      "recalcule": 84.9229796663095,
+      "affiche": 84.92,
+      "ecart_relatif": 3.508669056606301e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-VAL-B1",
+      "formule": "ref('REF-VAL-SAL-MOY-NET-2025')*(1.002**5-1)",
+      "resultat_annonce_par_fable": "28.0821",
+      "recalcule": 28.08210398384947,
+      "affiche": 28.08,
+      "ecart_relatif": 7.492258595306845e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-VAL-B2",
+      "formule": "5.3-ref('REF-VAL-PPV-MONTANT-2025')",
+      "resultat_annonce_par_fable": "1.9",
+      "recalcule": 1.9,
+      "affiche": 1.9,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-VAL-C1",
+      "formule": "ref('REF-VAL-TSN-2024')/ref('REF-VAL-FISC-IS-2025')*100",
+      "resultat_annonce_par_fable": "0.7253",
+      "recalcule": 0.7252908934547677,
+      "affiche": 0.73,
+      "ecart_relatif": 0.006492714285714311,
+      "statut": "ecart"
+    },
+    {
+      "evenement": "EVT-VAL-C3",
+      "formule": "ref('REF-VAL-PREST-RSA-DEP-2023')/ref('REF-VAL-PREST-RSA-EFF-2024')*1000/12",
+      "resultat_annonce_par_fable": "553.2913",
+      "recalcule": 553.2913089156976,
+      "affiche": 553.29,
+      "ecart_relatif": 2.3656899658204856e-06,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-ORG-A1",
+      "formule": "80-ref('REF-ORG-IA-TAILLE-FR-10-49-2025')",
+      "resultat_annonce_par_fable": "64.96",
+      "recalcule": 64.96000000000001,
+      "affiche": 64.96,
+      "ecart_relatif": 2.1876315756160718e-16,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-ORG-A1",
+      "formule": "ref('REF-ORG-ENT-NB-MIC-2023')/1e6",
+      "resultat_annonce_par_fable": "4.8317",
+      "recalcule": 4.831709,
+      "affiche": 4.83,
+      "ecart_relatif": 0.0003537050761955988,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-ORG-A3",
+      "formule": "1000/ref('REF-ORG-ENT-NB-PME-2023')*100",
+      "resultat_annonce_par_fable": "0.5796",
+      "recalcule": 0.5796429399489914,
+      "affiche": 0.58,
+      "ecart_relatif": 0.000615999999999952,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-ORG-B2",
+      "formule": "29-ref('REF-ORG-CLOUD-PDM-UE-EUROPEENS-2024')",
+      "resultat_annonce_par_fable": "14.0",
+      "recalcule": 14.0,
+      "affiche": 14.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-ORG-B4",
+      "formule": "ref('REF-ORG-APE-7911Z-EFF-2025')*0.15",
+      "resultat_annonce_par_fable": "3739.65",
+      "recalcule": 3739.6499999999996,
+      "affiche": 3740.0,
+      "ecart_relatif": 9.35916462771553e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-POU-A1",
+      "formule": "ref('REF-POU-USAGEIA-EUROSTAT-25-64-DIPL-ELEVE-2025')-ref('REF-POU-USAGEIA-EUROSTAT-25-64-DIPL-FAIBLE-2025')",
+      "resultat_annonce_par_fable": "36.0",
+      "recalcule": 36.0,
+      "affiche": 36.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-POU-A1",
+      "formule": "ref('REF-POU-USAGEIA-EUROSTAT-16-24-2025')-ref('REF-POU-USAGEIA-EUROSTAT-65-74-2025')",
+      "resultat_annonce_par_fable": "69.88",
+      "recalcule": 69.88000000000001,
+      "affiche": 69.88,
+      "ecart_relatif": 2.0336082878079566e-16,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-POU-A2",
+      "formule": "ref('REF-POU-RECH-GOOGLE-2021')-ref('REF-POU-RECH-GOOGLE-2026')",
+      "resultat_annonce_par_fable": "3.47",
+      "recalcule": 3.469999999999999,
+      "affiche": 3.47,
+      "ecart_relatif": 3.8393879814126464e-16,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-POU-B2",
+      "formule": "ref('REF-POU-INFO-IA-HEBDO-MONDE-2026')-ref('REF-POU-INFO-IA-HEBDO-FR-2026')",
+      "resultat_annonce_par_fable": "5.0",
+      "recalcule": 5.0,
+      "affiche": 5.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-POU-B4",
+      "formule": "ref('REF-POU-CARTES-PRESSE-2024')-33000",
+      "resultat_annonce_par_fable": "1948.0",
+      "recalcule": 1948.0,
+      "affiche": 1950.0,
+      "ecart_relatif": 0.001026694045174538,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-POU-C1",
+      "formule": "ref('REF-POU-DV-META-OFFRE')/1000/ref('REF-POU-PRESSE-CA-2023')*100",
+      "resultat_annonce_par_fable": "0.0678",
+      "recalcule": 0.06779661016949153,
+      "affiche": 0.07,
+      "ecart_relatif": 0.032500000000000105,
+      "statut": "ecart"
+    },
+    {
+      "evenement": "EVT-POU-D1",
+      "formule": "4000",
+      "resultat_annonce_par_fable": "4000",
+      "recalcule": 4000,
+      "affiche": 4000.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-POU-D1",
+      "formule": "2500-1850",
+      "resultat_annonce_par_fable": "650",
+      "recalcule": 650,
+      "affiche": 650.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-AUT-A2",
+      "formule": "ref('REF-AUT-23')/ref('REF-AUT-20')",
+      "resultat_annonce_par_fable": "11.0",
+      "recalcule": 11.0,
+      "affiche": 11.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-AUT-C1",
+      "formule": "(ref('REF-AUT-42')/ref('REF-AUT-41')-1)*100",
+      "resultat_annonce_par_fable": "55.3648",
+      "recalcule": 55.3648068669528,
+      "affiche": 55.36,
+      "ecart_relatif": 8.6821705426504e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EDU-A1",
+      "formule": "(ref('REF-EDU-ENS-1D-2025')+ref('REF-EDU-ENS-2D-2025'))*(0.50-0.10)",
+      "resultat_annonce_par_fable": "340620.0",
+      "recalcule": 340620.0,
+      "affiche": 341000.0,
+      "ecart_relatif": 0.0011156127062415596,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EDU-A3",
+      "formule": "1.0/1.5*100",
+      "resultat_annonce_par_fable": "66.6667",
+      "recalcule": 66.66666666666666,
+      "affiche": 66.67,
+      "ecart_relatif": 5.0000000000167695e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-EDU-C2",
+      "formule": "100000/ref('REF-EDU-ASSIST-DINUM-ACAD-2026')",
+      "resultat_annonce_par_fable": "64.0615",
+      "recalcule": 64.06149903907752,
+      "affiche": 64.06,
+      "ecart_relatif": 2.3400000000014812e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-IND-A1",
+      "formule": "350/30",
+      "resultat_annonce_par_fable": "11.6667",
+      "recalcule": 11.666666666666666,
+      "affiche": 11.67,
+      "ecart_relatif": 0.0002857142857143304,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-IND-B1",
+      "formule": "(ref('REF-IND-EMP-C-FR-2025')-2700)*1000",
+      "resultat_annonce_par_fable": "99100.0",
+      "recalcule": 99099.99999999991,
+      "affiche": 99100.0,
+      "ecart_relatif": 8.810443125146437e-16,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-IND-B1",
+      "formule": "ref('REF-IND-EMP-C-FR-2025')*(1-0.006)**3",
+      "resultat_annonce_par_fable": "2749.0179",
+      "recalcule": 2749.0178981944,
+      "affiche": 2750.0,
+      "ecart_relatif": 0.0003572555152314782,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-IND-B2",
+      "formule": "ref('REF-IND-SITES-SOLDE-FR-2024')-ref('REF-IND-SITES-SOLDE-FR-2025')",
+      "resultat_annonce_par_fable": "69.0",
+      "recalcule": 69.0,
+      "affiche": 69.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-IND-B3",
+      "formule": "12-ref('REF-IND-VA-MANUF-PART-FR-2025')",
+      "resultat_annonce_par_fable": "0.8",
+      "recalcule": 0.8000000000000007,
+      "affiche": 0.8,
+      "ecart_relatif": 8.326672684688667e-16,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-IND-C1",
+      "formule": "ref('REF-IND-ISCO-OC83-FR-2025')*1000",
+      "resultat_annonce_par_fable": "1077900.0",
+      "recalcule": 1077900.0,
+      "affiche": 1080000.0,
+      "ecart_relatif": 0.0019482326746451434,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-IND-C2",
+      "formule": "50000/7000",
+      "resultat_annonce_par_fable": "7.1429",
+      "recalcule": 7.142857142857143,
+      "affiche": 7.14,
+      "ecart_relatif": 0.00040000000000009803,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-POP-C1",
+      "formule": "2.8e6-ref('REF-POP-PA-2021')",
+      "resultat_annonce_par_fable": "769000.0",
+      "recalcule": 769000.0,
+      "affiche": 769000.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-POP-C3",
+      "formule": "27-17",
+      "resultat_annonce_par_fable": "10",
+      "recalcule": 10,
+      "affiche": 10.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-SCI-A3",
+      "formule": "ref('REF-SCI-DIRD-2024')/1000*(2.3/ref('REF-SCI-EFFORT-2024')-1)",
+      "resultat_annonce_par_fable": "3.53",
+      "recalcule": 3.5300168256880666,
+      "affiche": 3.53,
+      "ecart_relatif": 4.7664611523612745e-06,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-FIN-B2",
+      "formule": "(ref('REF-FIN-CAPEX-AMZN-2025')+ref('REF-FIN-CAPEX-GOOGL-2025')+ref('REF-FIN-CAPEX-META-2025')+ref('REF-FIN-CAPEX-MSFT-2026')+ref('REF-FIN-CAPEX-ORCL-2026'))/1e9",
+      "resultat_annonce_par_fable": "464.568",
+      "recalcule": 464.568,
+      "affiche": 464.57,
+      "ecart_relatif": 4.305074822220966e-06,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-FIN-B2",
+      "formule": "ref('REF-FIN-CAPEX-AMZN-2025')/ref('REF-FIN-CFO-AMZN-2025')*100",
+      "resultat_annonce_par_fable": "94.4844",
+      "recalcule": 94.4844245022005,
+      "affiche": 94.48,
+      "ecart_relatif": 4.682784727539837e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-FIN-B2",
+      "formule": "ref('REF-FIN-CAPEX-ORCL-2026')/ref('REF-FIN-CFO-ORCL-2026')*100",
+      "resultat_annonce_par_fable": "174.072",
+      "recalcule": 174.07198924226788,
+      "affiche": 174.07,
+      "ecart_relatif": 1.1427698830474409e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-FIN-B2",
+      "formule": "ref('REF-FIN-CAPEX-GOOGL-2025')/ref('REF-FIN-CFO-GOOGL-2025')*100",
+      "resultat_annonce_par_fable": "55.519",
+      "recalcule": 55.518993643488976,
+      "affiche": 55.52,
+      "ecart_relatif": 1.8126346408392215e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-FIN-D1",
+      "formule": "ref('REF-FIN-HAB-ENCOURS')*0.01",
+      "resultat_annonce_par_fable": "12.85",
+      "recalcule": 12.85,
+      "affiche": 12.85,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-FIN-D1",
+      "formule": "ref('REF-FIN-HAB-ENCOURS')*(1-ref('REF-FIN-HAB-DEFAUT'))/100",
+      "resultat_annonce_par_fable": "4.883",
+      "recalcule": 4.883,
+      "affiche": 4.88,
+      "ecart_relatif": 0.0006143764079459582,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-SAN-B1",
+      "formule": "69.1e6/10",
+      "resultat_annonce_par_fable": "6910000.0",
+      "recalcule": 6910000.0,
+      "affiche": 6910000.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-SAN-D1",
+      "formule": "ref('REF-SAN-DCSI-MEN-2025')/ref('REF-SAN-DCSI-2025')*100",
+      "resultat_annonce_par_fable": "9.654",
+      "recalcule": 9.65399784097582,
+      "affiche": 9.65,
+      "ecart_relatif": 0.00041411247875467627,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-SAN-D1",
+      "formule": "ref('REF-SAN-DCSI-SECU-2025')/ref('REF-SAN-DCSI-2025')*100",
+      "resultat_annonce_par_fable": "70.5642",
+      "recalcule": 70.56423785525682,
+      "affiche": 70.56,
+      "ecart_relatif": 6.0056699903864577e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-SAN-D1",
+      "formule": "10-ref('REF-SAN-DEF-MAL-2027')",
+      "resultat_annonce_par_fable": "2.2",
+      "recalcule": 2.2,
+      "affiche": 2.2,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-STA-A2",
+      "formule": "ref('REF-STA-ANSSI-RANS-2025')*ref('REF-STA-ANSSI-RANS-SANTE-2025')/100",
+      "resultat_annonce_par_fable": "10.24",
+      "recalcule": 10.24,
+      "affiche": 10.24,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-STA-A3",
+      "formule": "ref('REF-STA-CC-BUR-LIC-2025')/(ref('REF-STA-CC-NUM-2025')*1000)*100",
+      "resultat_annonce_par_fable": "1.1091",
+      "recalcule": 1.1090909090909091,
+      "affiche": 1.11,
+      "ecart_relatif": 0.0008196721311475963,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-STA-B2",
+      "formule": "ref('REF-STA-LUCY-SIN-2025')*1e6/ref('REF-STA-LUCY-PRIMES-2025')*100",
+      "resultat_annonce_par_fable": "27.2028",
+      "recalcule": 27.202816391281964,
+      "affiche": 27.2,
+      "ecart_relatif": 0.0001035330769231277,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-STA-C2",
+      "formule": "abs(ref('REF-STA-DEFICIT-FR-2020'))-abs(ref('REF-STA-DEFICIT-FR-2025'))",
+      "resultat_annonce_par_fable": "3.8",
+      "recalcule": 3.8000000000000007,
+      "affiche": 3.8,
+      "ecart_relatif": 2.3373116307898026e-16,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-STA-C2",
+      "formule": "ref('REF-STA-DETTE-FR-2025')-ref('REF-STA-DETTE-FR-2019')",
+      "resultat_annonce_par_fable": "17.5",
+      "recalcule": 17.5,
+      "affiche": 17.5,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-LIE-D1",
+      "formule": "ref('REF-LIE-AJPA-2024')/(ref('REF-LIE-AIDANTS-2021')*1e6)*10000",
+      "resultat_annonce_par_fable": "1.7688",
+      "recalcule": 1.768817204301075,
+      "affiche": 1.77,
+      "ecart_relatif": 0.0006686930091186861,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVT-LIE-D2",
+      "formule": "ref('REF-LIE-AIDANTS-2021')*1e6/ref('REF-LIE-PFR-2025')",
+      "resultat_annonce_par_fable": "25135.1351",
+      "recalcule": 25135.135135135137,
+      "affiche": 25100.0,
+      "ecart_relatif": 0.0013978494623656577,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PFC4-A1",
+      "formule": "ref('REF-PFC-03')/ref('REF-PFC-01')",
+      "resultat_annonce_par_fable": "5.199",
+      "recalcule": 5.198979591836735,
+      "affiche": 5.2,
+      "ecart_relatif": 0.00019627085377823763,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PFC4-C1",
+      "formule": "7043/(ref('REF-PFC-15')+7043)*100",
+      "resultat_annonce_par_fable": "34.6451",
+      "recalcule": 34.64508829750603,
+      "affiche": 34.65,
+      "ecart_relatif": 0.00014177197217084343,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PFC4-C1",
+      "formule": "ref('REF-PFC-15')-10000",
+      "resultat_annonce_par_fable": "3286.0",
+      "recalcule": 3286.0,
+      "affiche": 3290.0,
+      "ecart_relatif": 0.0012172854534388314,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PFC4-B1",
+      "formule": "ref('REF-PFC-27')/ref('REF-PFC-28')",
+      "resultat_annonce_par_fable": "0.9701",
+      "recalcule": 0.9701492537313433,
+      "affiche": 0.97,
+      "ecart_relatif": 0.00015384615384620692,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PFC1-D1",
+      "formule": "ref('REF-PFC-26')/251",
+      "resultat_annonce_par_fable": "5.1394",
+      "recalcule": 5.139442231075697,
+      "affiche": 5.14,
+      "ecart_relatif": 0.00010852713178290762,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PRR1-E1",
+      "formule": "(ref('REF-PRR-039')+ref('REF-PRR-041'))/1928*100",
+      "resultat_annonce_par_fable": "1.3485",
+      "recalcule": 1.3485477178423237,
+      "affiche": 1.35,
+      "ecart_relatif": 0.001076923076923073,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PRR3-A1",
+      "formule": "30000*ref('REF-PRR-029')/1e6",
+      "resultat_annonce_par_fable": "63.39",
+      "recalcule": 63.39,
+      "affiche": 63.39,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PCV4-C1",
+      "formule": "ref('REF-PCV-21')-42000",
+      "resultat_annonce_par_fable": "3715.0",
+      "recalcule": 3715.0,
+      "affiche": 3720.0,
+      "ecart_relatif": 0.0013458950201884253,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PCV4-C1",
+      "formule": "(1-ref('REF-PCV-21')/ref('REF-PCV-20'))*100",
+      "resultat_annonce_par_fable": "8.5389",
+      "recalcule": 8.538903227097217,
+      "affiche": 8.54,
+      "ecart_relatif": 0.00012844423617563958,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PCV4-D1",
+      "formule": "ref('REF-PCV-36')*6",
+      "resultat_annonce_par_fable": "258000.0",
+      "recalcule": 258000.0,
+      "affiche": 258000.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PCV2-A1",
+      "formule": "ref('REF-PCV-04')/ref('REF-PCV-02')",
+      "resultat_annonce_par_fable": "6.4429",
+      "recalcule": 6.442896935933148,
+      "affiche": 6.44,
+      "ecart_relatif": 0.00044963251188932546,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PMC3-C1",
+      "formule": "ref('REF-PMC-014')-2500",
+      "resultat_annonce_par_fable": "418.0",
+      "recalcule": 418.0,
+      "affiche": 418.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PMC2-A1",
+      "formule": "ref('REF-PMC-027')/ref('REF-PMC-026')*100",
+      "resultat_annonce_par_fable": "40.9628",
+      "recalcule": 40.962774704739125,
+      "affiche": 40.96,
+      "ecart_relatif": 6.773722627738472e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PMC1-C1",
+      "formule": "ref('REF-PMC-010')-55000",
+      "resultat_annonce_par_fable": "5886.0",
+      "recalcule": 5886.0,
+      "affiche": 5890.0,
+      "ecart_relatif": 0.0006795786612300374,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PA2-D1",
+      "formule": "ref('REF-PA-18')*0.02",
+      "resultat_annonce_par_fable": "4.666",
+      "recalcule": 4.666,
+      "affiche": 4.67,
+      "ecart_relatif": 0.0008572653236175652,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PPO3-A1",
+      "formule": "ref('REF-PPO-IA-TIR-GE250-FR-2025')/ref('REF-PPO-IA-TIR-10-49-FR-2025')",
+      "resultat_annonce_par_fable": "6.6897",
+      "recalcule": 6.689655172413793,
+      "affiche": 6.69,
+      "ecart_relatif": 5.1546391752695256e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PL1-A1",
+      "formule": "ref('REF-PL-IA-PLOG-FR-GE250-2025')/ref('REF-PL-IA-PLOG-FR-1049-2025')",
+      "resultat_annonce_par_fable": "10.8919",
+      "recalcule": 10.891891891891893,
+      "affiche": 10.89,
+      "ecart_relatif": 0.0001736972704715132,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PL1-C1",
+      "formule": "(ref('REF-PL-EMP-H521-2025T4')-ref('REF-PL-EMP-H521-2019T4'))*1000",
+      "resultat_annonce_par_fable": "26000.0",
+      "recalcule": 26000.0,
+      "affiche": 26000.0,
+      "ecart_relatif": 0.0,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PL3-D1",
+      "formule": "(ref('REF-PL-GMR-2026')/11.75-1)*100",
+      "resultat_annonce_par_fable": "61.7021",
+      "recalcule": 61.70212765957446,
+      "affiche": 61.7,
+      "ecart_relatif": 3.448275862048189e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PL3-C1",
+      "formule": "(1-ref('REF-PL-INTERIM-HZ-2025T4')/ref('REF-PL-INTERIM-HZ-2024T1'))*100",
+      "resultat_annonce_par_fable": "10.3908",
+      "recalcule": 10.390763765541733,
+      "affiche": 10.39,
+      "ecart_relatif": 7.350427350346732e-05,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PI2-C1",
+      "formule": "-ref('REF-PI-17')/(ref('REF-PI-16')-ref('REF-PI-17'))*100",
+      "resultat_annonce_par_fable": "48.7898",
+      "recalcule": 48.789822651070025,
+      "affiche": 48.79,
+      "ecart_relatif": 3.634957463199259e-06,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PI3-C1",
+      "formule": "ref('REF-PI-04')-16000",
+      "resultat_annonce_par_fable": "1271.0",
+      "recalcule": 1271.0,
+      "affiche": 1270.0,
+      "ecart_relatif": 0.0007867820613690008,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PJ3-B1",
+      "formule": "ref('REF-PJ-033')/ref('REF-PJ-031')*100",
+      "resultat_annonce_par_fable": "0.5915",
+      "recalcule": 0.5914659907055344,
+      "affiche": 0.59,
+      "ecart_relatif": 0.002478571428571437,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PJ3-C1",
+      "formule": "ref('REF-PJ-008')/ref('REF-PJ-001')*100",
+      "resultat_annonce_par_fable": "5.0612",
+      "recalcule": 5.06124448799608,
+      "affiche": 5.06,
+      "ecart_relatif": 0.00024588576960316217,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PAS1-A1",
+      "formule": "ref('REF-PAS-09')/ref('REF-PAS-08')",
+      "resultat_annonce_par_fable": "17.4419",
+      "recalcule": 17.441860465116278,
+      "affiche": 17.44,
+      "ecart_relatif": 0.00010666666666653651,
+      "statut": "concordant_006"
+    },
+    {
+      "evenement": "EVP-PAS3-C1",
+      "formule": "(ref('REF-MET-ISCO-OC41-2025')-900)*1000",
+      "resultat_annonce_par_fable": "54700.0",
+      "recalcule": 54700.000000000044,
+      "affiche": 54700.0,
+      "ecart_relatif": 7.980940710256037e-16,
+      "statut": "concordant_006"
+    }
+  ]
+}

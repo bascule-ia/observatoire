@@ -1,0 +1,48 @@
+Résultats des contrôles — exécution du 28 novembre 2026, sous Linux (Python 3.13.18).
+Contrôles exécutés avant l'ajout de ce fichier au manifeste : le manifeste final compte un fichier de plus.
+Aucune exécution sous Windows.
+
+=== python3 methode/rejouer.py ===
+1. Manifeste
+OK       143 fichiers au manifeste : aucun manquant, aucun en trop, empreintes conformes
+2. Tables et résultats recalculés à partir des registres
+OK       tables/COMPARAISON-DES-REGLES.csv identique au recalcul
+OK       tables/UNITES-DE-COMPTE.csv identique au recalcul
+OK       tables/RESULTATS-PAR-PERIMETRE.csv identique au recalcul
+OK       tables/COUVERTURE-ET-DEDOUBLONNAGE.csv identique au recalcul
+OK       observation/OBSERVATION-RESULTATS.csv identique au recalcul
+OK       observation/OBSERVATION-PERIMETRE.csv identique au recalcul
+OK       observation/ENGAGEMENTS-QUATRE-NIVEAUX.csv identique au recalcul
+3. Cohérence des registres et des rattachements
+OK       registre d’entreprise : 1131 lignes, identifiants uniques
+OK       chaque engagement renvoie à des textes présents au registre, et réciproquement
+OK       complément : aucun doublon avec le registre des motifs fixés
+OK       un seul engagement substantiel retenu
+OK       34 rattachements : chaque objet visé figure dans la liste des identifiants existants
+OK       chaque rattachement a une nature parmi les quatre prévues, une origine, une date, un statut et une limite
+OK       aucun rattachement ne présente un engagement écrit comme une preuve d’efficacité
+OK       proposition V2 : statut « proposé, non adopté », aucune estimation, seuil non arrêté
+OK       observation : origine, date, statut et limites renseignés ; aucun pourcentage de probabilité
+4. Citations des cas décisifs, sur les textes intégraux fournis
+OK       318 citations sur 318 retrouvées mot pour mot dans le texte intégral
+OK       chaque texte portant un engagement a son texte intégral dans le paquet
+5. Citations des lectures par extraits
+OK       registre : 181 clauses citées sur 181 retrouvées dans les extraits ou textes fournis
+OK       complément : 11 clauses relevées sur 11 retrouvées dans les extraits
+6. Passages officiels, sur les pages fournies
+OK       56 passages sur 56 retrouvés dans les pages enregistrées ; 3 passages relayés par un outil, sans page
+BILAN : conforme
+
+=== python3 methode/test_chemins.py ===
+OK       antislashs et barres obliques donnent le même chemin
+OK       le préfixe « ./ » ou « .\ » est retiré
+OK       chemin relatif calculé selon les règles de Windows ('decisifs\\CAS-DECISIFS.csv') et selon celles de Linux ('decisifs/CAS-DECISIFS.csv') : même forme normalisée
+OK       deux fichiers différents restent différents
+OK       manifeste écrit avec des barres obliques : conforme
+OK       manifeste écrit avec des antislashs : conforme
+OK       manifeste avec fins de ligne Windows : conforme
+OK       une empreinte fausse est détectée, quelle que soit l’écriture du chemin
+OK       un fichier hors manifeste est détecté
+OK       un fichier manquant est détecté
+système d’exécution : linux — séparateur local : '/'
+BILAN : conforme

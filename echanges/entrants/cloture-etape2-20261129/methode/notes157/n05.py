@@ -1,0 +1,18 @@
+# -*- coding: utf-8 -*-
+H = 'hypothétique'
+N = [
+ ('EVT-POU-A1', 'hypothèse : un taux d’usage ne mesure pas ses effets', H, H + ' ; un chiffre sans référence (80 % citent le même assistant)', 'écarts d’usage observés (36 points et 69,88 points, recalculés)', 'sans objet', 'valeurs présentes au registre ; repère « ligne citée » non relisible', 'Le chiffre de 80 % n’a aucune référence dans l’événement.'),
+ ('EVT-POU-A2', 'hypothèse', H, H, 'variation observée (3,47 points, recalculée) d’une mesure de pages vues', 'non lisible dans cette série, qui ignore les assistants', 'repères non relisibles en ligne', 'La série ne mesure ni l’audience ni les requêtes.'),
+ ('EVT-POU-B2', 'par construction : l’événement est un usage', H, H, 'écart observé avec la moyenne mondiale (5 points)', 'par construction', 'ligne du chiffre mondial relue ; le repère français pointe sur une table des matières', 'Deux identifiants pour la même preuve.'),
+ ('EVT-POU-B4', 'hypothèse : part de l’IA faible', 'aucun', H, 'seuil (1 950 cartes, recalculé)', 'conforme : faible', 'ligne relue (34 948 cartes en 2024, presse professionnelle)', 'L’événement mesurerait surtout l’état économique de la presse.'),
+ ('EVT-POU-C1', 'condition : une décision ; précédent étranger d’une autre nature', H, 'observé à l’étranger dans un autre cas (blocage, pas décision de rémunération)', 'contexte (0,07 %), numérateur de seconde main', 'sans objet', 'ligne du rapport du Sénat relue : le montant vient « d’après la presse »', 'Le précédent canadien porte sur un blocage par une plateforme : il ne décrit pas l’effet d’une rémunération imposée.'),
+ ('EVT-POU-C2', 'par construction', H, H, 'aucune', 'par construction', 'passage du recensement relu', 'Le stock dépend d’accords temporaires d’un seul acteur.'),
+ ('EVT-POU-C3', 'condition : décision européenne', H, H, 'aucune', 'sans objet', 'repère non relisible en ligne', 'Titre « pour ses algorithmes » plus étroit que la définition ; les deux plateformes ne sont pas identifiées.'),
+ ('EVT-POU-D1', 'hypothèse : partagée entre IA et réglementation', H, H, 'une déclaration patronale sur un autre pays et une autre cause (4 000 emplois) ; écart entre deux objectifs (650 milliers), pas une perte', 'non qualifiée', 'la ligne citée contient une déclaration, pas le chiffre', 'Les deux grandeurs peuvent être lues à tort comme des pertes d’emplois dues à l’IA : à garder en détail avec leur nature, ou à masquer.'),
+ ('EVT-AUT-A2', 'hypothèse : un score de test ne mesure pas un effet sur les revenus', H, H, 'variation d’un score (11 fois, recalculé)', 'sans objet', 'deux lignes du fichier de scores relues', ''),
+ ('EVT-AUT-B1', 'condition : décision européenne', H, H, 'aucune', 'sans objet', 'liste des signataires relue', 'Les probabilités publiées rattachées visent d’autres mesures que l’objet européen.'),
+ ('EVT-AUT-B2', 'condition : décision budgétaire', H, 'aucun', 'aucune', 'sans objet', 'repère non relisible en ligne', 'La référence chiffrée est britannique.'),
+ ('EVT-AUT-B3', 'condition : décision d’entreprise', H, H, 'aucune', 'sans objet', 'ligne du résumé relue', 'Antécédent d’avril 2026 déjà signalé.'),
+ ('EVT-AUT-C1', 'par construction', 'aucun', H, 'variation observée d’incidents de toute gravité (55,36 %, recalculé)', 'par construction ; l’observatoire ne propose pas d’estimation propre pour les risques les plus graves', 'ligne de 2024 relue ; le repère de 2025 pointe sur un menu de site', 'La hausse des incidents recensés ne dit rien d’un dommage majeur.'),
+ ('EVT-AUT-C3', 'hypothèse', H, H, 'aucune', 'sans objet', 'ligne de la mesure relue', 'Réserves déjà faites au lot de revue.'),
+]

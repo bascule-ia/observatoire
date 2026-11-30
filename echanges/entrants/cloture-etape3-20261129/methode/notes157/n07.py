@@ -1,0 +1,25 @@
+# -*- coding: utf-8 -*-
+H = 'hypothétique'
+N = [
+ ('EVT-FIN-A1', 'condition : application d’obligations européennes', H, H, 'aucune', 'sans objet', 'passage relu (90 % des entités sondées utilisent l’IA) : adoption, sans lien avec le crédit', 'La référence rattachée ne porte pas sur l’évaluation de solvabilité.'),
+ ('EVT-FIN-A2', 'par construction : un usage', H, 'observé dans un test (environ 30 % de réponses inexactes), sans référence dans l’événement', 'aucune', 'par construction', 'le repère affiché ne contient pas le chiffre', 'Le dossier date la valeur de 2026 ; la pièce dit septembre-octobre 2025. Le test des 30 % n’a pas de référence.'),
+ ('EVT-FIN-B2', 'par construction', H, H, 'niveaux observés des investissements (464,57 milliards, somme refaite) ; ratios refaits (94,48 %, 174,07 %, 55,52 %)', 'par construction', 'repères non relisibles en ligne ; valeurs prises au registre', 'Les groupes suivis ne sont pas nommés par la définition ; une annonce se lirait dans des prévisions absentes des pièces.'),
+ ('EVT-FIN-B4', 'condition : une mesure contraignante', H, H, 'aucune', 'par construction', 'repère non relisible en ligne', 'Aucune source ne porte sur l’objet.'),
+ ('EVT-FIN-C1', 'condition : une attribution officielle', 'aucun', H, 'aucune', 'par construction', 'passage relu, sans rapport direct avec l’objet', 'Aucune source ne porte sur l’objet.'),
+ ('EVT-FIN-D1', 'hypothèse : part de l’IA très faible', 'aucun', H, 'seuil × encours (12,85 milliards) et écart au niveau de 2025 (4,88 milliards), recalculés', 'conforme : très faible', 'deux passages relus', 'Flux et stock à distinguer, déjà signalé.'),
+ ('EVT-SAN-A2', 'condition : publication d’un document', H, H, 'aucune', 'par construction', 'ligne relue (5 demandes), sans lien direct', 'Antécédents déjà signalés.'),
+ ('EVT-SAN-A3', 'hypothèse : aucun gain de temps mesuré', H, H, 'aucune', 'par construction', 'passage relu : il porte sur les médecins libéraux', 'Le titre affirme un gain de temps que rien ne mesure ; les références portent sur une autre population.'),
+ ('EVT-SAN-B1', 'aucun lien établi avec l’IA', 'aucun', H, 'population (un dixième des habitants)', 'conforme : aucune', 'tableau relu partiellement', 'Indicateur du dossier erroné, déjà signalé.'),
+ ('EVT-SAN-D1', 'aucun lien avec l’IA', 'aucun', H, 'contexte (parts de financement, recalculées) ; écart à la cible officielle (2,2 milliards)', 'conforme : aucune', 'trois lignes relues ; elles sont décalées d’un rang par rapport aux repères', 'Les repères de ligne des trois données de dépense sont décalés d’une ligne.'),
+ ('EVT-STA-A1', 'condition : promulgation', H, H, 'aucune', 'sans objet', 'ligne du dossier législatif relue', 'Même loi qu’un événement d’une autre thématique : double compte.'),
+ ('EVT-STA-A2', 'part de l’IA inconnue', H, 'aucun', 'part appliquée à un total (10,24 « établissements ») : ce sont des cas', 'conforme : inconnue', 'deux lignes relues', 'Afficher « une dizaine de cas », pas 10,24 établissements.'),
+ ('EVT-STA-A3', 'hypothèse', H, H, 'contexte (1,11 %, recalculé)', 'sans objet', 'deux lignes relues', 'Une baisse de la part peut coexister avec une hausse des montants.'),
+ ('EVT-STA-B2', 'lien indirect, non mesuré', H, 'aucun', 'ratio d’assurance (27,2 %, recalculé) qui ne mesure pas l’objet', 'conforme : indirecte', 'deux lignes relues', 'La grandeur ne renseigne pas l’événement.'),
+ ('EVT-STA-C2', 'aucun lien direct avec l’IA', 'aucun', H, 'différences de niveaux (3,8 points ; 17,5 points, recalculés)', 'conforme : aucune directe', 'quatre lignes relues', 'Les 3,8 points ne sont pas « le choc de 2020 ».'),
+ ('EVT-LIE-A2', 'part de l’IA inconnue', H, 'aucun', 'aucune', 'conforme : inconnue', 'repère non relisible en ligne', ''),
+ ('EVT-LIE-B3', 'condition : un jugement', H, 'aucun', 'aucune', 'sans objet', 'repère non relisible en ligne', 'La seule donnée vient de l’éditeur mis en cause.'),
+ ('EVT-LIE-C1', 'non établi', 'aucun', H, 'aucune', 'conforme : non établie', 'ligne vide au repère', '« S’aggrave encore » suppose une hausse que les pièces ne montrent pas.'),
+ ('EVT-LIE-C2', 'non établi', 'aucun', H, 'aucune', 'conforme : non établie', 'ligne relue (12 % en 2024, 11 % en 2025)', 'La série récente baisse.'),
+ ('EVT-LIE-D1', 'sans lien avec l’IA', H, 'aucun', 'ratio sur une population trop large (1,77 pour 10 000, recalculé)', 'sans objet', 'les deux lignes affichées ne contiennent pas les chiffres', 'Repères à corriger ; dénominateur trop large.'),
+ ('EVT-LIE-D2', 'sans lien avec l’IA', H, 'aucun', 'ratio aux années et champs différents (25 100, recalculé)', 'sans objet', 'repères non probants', ''),
+]

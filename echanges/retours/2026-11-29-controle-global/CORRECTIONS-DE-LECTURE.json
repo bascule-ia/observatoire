@@ -1,0 +1,39 @@
+[
+  {
+    "id": "RETOUR-01",
+    "evenement": "EVT-EMP-A1",
+    "priorite": "haute",
+    "champ": "nature du premier repere apres requalification",
+    "constat_exact": "Le libelle affiche une variation observee des embauches (environ28%contre8%), mais la colonne nature conserve calcul Bascule / simulation conditionnelle et la note de lancienne annualisation.",
+    "texte_actuel": "calcul Bascule / simulation conditionnelle",
+    "texte_propose": "Variation observée descriptive, toutes causes ; part attribuable à l’IA non établie.",
+    "traitement": "Requalifier lobjet complet, pas seulement le libelle. Ne conserver la formule annualisee que dans lhistorique. Les autres lignes de simulation restent marquees comme hypotheses.",
+    "critere": "Aucun calcul annualise ne qualifie le repere observe28/8 ; source et periode restent visibles.",
+    "avant_fragments": [
+      "calcul Bascule",
+      "simulation conditionnelle"
+    ]
+  },
+  {
+    "id": "RETOUR-02",
+    "evenement": "EVT-EMP-C4",
+    "priorite": "haute",
+    "champ": "portee de la fiche et des acteurs",
+    "constat_exact": "La definition vise un autre grand operateur ou ministere que France Travail. Le detail reprend le cas France Travail et ses publics, sans separation suffisante entre contexte et evenement cible.",
+    "texte_actuel": "Qui : Agents de l’opérateur ; demandeurs d’emploi et employeurs usagers.",
+    "texte_propose": "Cas de référence France Travail : ces données et acteurs éclairent le chemin, mais ne mesurent pas le résultat de l’autre organisme visé. Population et résultats propres à cet organisme : non établis.",
+    "traitement": "Qualifier le rattachement comme contexte et identifier les acteurs du cas de reference. Ne pas copier une mesure ou un pouvoir dun organisme sur un autre.",
+    "critere": "Le lecteur ne peut pas attribuer les gains ou les acteurs de France Travail a lorganisme futur."
+  },
+  {
+    "id": "RETOUR-03",
+    "evenement": "EVP-PAS2-D1",
+    "priorite": "haute",
+    "champ": "motif de labsence dampleur",
+    "constat_exact": "Le detail porte Ampleur non chiffree : Realisation. alors que letat et la probabilite sont futurs.",
+    "texte_actuel": "Ampleur non chiffrée : Réalisation.",
+    "texte_propose": "Nombre de postes effectivement réaffectés non établi.",
+    "traitement": "Remplacer le motif de presentation sans changer letat, le seuil500 ou la probabilite30%.",
+    "critere": "Aucun libelle damp leur ne suggere un constat de realisation ; distinction temps/postes preservee."
+  }
+]

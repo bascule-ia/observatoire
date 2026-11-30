@@ -1,0 +1,806 @@
+{
+ "id": "PARCOURS-EMPLOI",
+ "titre": "Emploi en France : réduire, partager ou développer",
+ "question": "Si l’IA fait gagner du temps, ce temps sert-il à employer moins, à travailler moins ou autrement, ou à produire plus ?",
+ "date": "2026-11-27",
+ "sens_de_lecture": "transformation → conditions et choix → chemins → événements et probabilités → conséquences → populations et ampleur → acteurs",
+ "avertissement": "Les chemins coexistent sauf mention ; aucune probabilité de chemin ; les probabilités restent dans la table de référence ; la position des acteurs à droite n’est pas chronologique.",
+ "types_de_lien": [
+  "causal étayé",
+  "condition nécessaire",
+  "condition favorable",
+  "association observée",
+  "observation de contexte",
+  "rapprochement hypothétique",
+  "appartenance",
+  "aucun lien établi"
+ ],
+ "noeuds": [
+  {
+   "id": "transformation",
+   "type": "transformation",
+   "texte": "L’IA générative entre dans les entreprises : 18 % des entreprises de 10 salariés ou plus en utilisent en 2025, et 59 % des salariés de ce champ travaillent dans une entreprise utilisatrice. Elle peut faire gagner du temps sur certaines tâches écrites et administratives, d’après des mesures ponctuelles ; aucun gain d’ensemble n’est établi en France. Si gain il y a, ce qu’il devient n’est écrit nulle part.",
+   "sources": [
+    "REF-IA-ENT-UTIL-2025",
+    "REF-IA-EFFECTIFS-ENT-UTIL-2025"
+   ],
+   "limite": "Usage déclaré par l’entreprise, pas usage par chaque salarié ; un taux d’adoption ne mesure pas un effet sur l’emploi."
+  },
+  {
+   "id": "EMP-K1",
+   "type": "condition",
+   "nature": "condition favorable",
+   "titre": "L’IA se diffuse réellement",
+   "texte": "Sans diffusion, aucun des trois chemins ne prend d’ampleur. Les trois chemins s’observent déjà avec 18 % d’entreprises utilisatrices. L’événement associé est un indicateur, pas la condition : son seuil n’a pas à être atteint pour que les chemins existent.",
+   "evenement": "EVT-EMP-T1",
+   "sources": []
+  },
+  {
+   "id": "EMP-K2",
+   "type": "condition",
+   "nature": "condition favorable",
+   "titre": "Les gains sont réels et mesurés",
+   "texte": "Des gains réels conditionnent l’ampleur des trois chemins ; sans mesure partagée, il n’y a rien à partager. Une entreprise peut toutefois réduire ses recrutements sur la foi de gains attendus. Des accords sur le temps ou les salaires se concluent aussi sans mesure des gains. L’événement associé est un indicateur, pas la condition : son seuil n’a pas à être atteint pour que les chemins existent.",
+   "evenement": "EVT-EMP-T2",
+   "sources": []
+  },
+  {
+   "id": "EMP-B1",
+   "type": "bifurcation",
+   "question": "À quoi servent les gains ?",
+   "ce_qui_change": "Qui reçoit le gain : l’entreprise sous forme de coûts en moins (A), les personnes sous forme de temps ou de rémunération (B), les clients et l’activité sous forme de production ou de service en plus (C).",
+   "decisions": "A : décisions d’entreprise, une à une, sans loi ni annonce. B : loi ou accords explicites. C : décisions d’investissement, si la demande existe.",
+   "coexistence": "Les trois chemins coexistent : ils se réalisent dans des entreprises, des métiers et des moments différents. Pour un gain donné dans une organisation donnée, en revanche, ce sont des usages concurrents. Seul l’emploi total (EVT-EMP-A8) a trois issues réellement exclusives. Un quatrième état est possible et c’est celui que décrit la seule étude française par entreprise : un gel, avec moins d’entrées et moins de sorties, sans gain réparti.",
+   "signaux": "A : embauches de débutants et effectifs des métiers exposés. B : accords contenant un engagement vérifiable, durée effective du travail. C : emploi des entreprises adoptantes, rapports publics sur le redéploiement.",
+   "chemins": [
+    "BR-A",
+    "BR-B",
+    "BR-C"
+   ],
+   "propositions_non_instruites": []
+  },
+  {
+   "id": "EMP-B2",
+   "type": "bifurcation",
+   "question": "Dans le chemin A : ajuster par les entrées ou par les départs ?",
+   "ce_qui_change": "Ne pas recruter ne déclenche aucune procédure et n’apparaît dans aucun plan ; un plan collectif est visible, négocié et indemnisé.",
+   "decisions": "Directions et ressources humaines ; le comité social et économique n’est consulté que sur l’outil et sur les plans.",
+   "coexistence": "Les deux modes coexistent. Rien n’établit que l’un précède ou entraîne l’autre.",
+   "signaux": "Embauches en CDI des 21-29 ans dans les métiers exposés (EVT-EMP-A1) ; plans citant l’IA (EVT-EMP-A6).",
+   "chemins": [
+    "BR-A"
+   ],
+   "propositions_non_instruites": []
+  },
+  {
+   "id": "EMP-B3",
+   "type": "bifurcation",
+   "question": "Dans le chemin B : par la loi ou par des accords ?",
+   "ce_qui_change": "La loi s’applique à tous ; l’accord ne couvre que les entreprises où une négociation a lieu.",
+   "decisions": "Parlement et gouvernement pour la loi ; organisations syndicales et patronales, employeurs pour les accords.",
+   "coexistence": "Compatibles. La loi dépend d’une majorité politique après 2027.",
+   "signaux": "Programme de la majorité issue des élections de 2027 ; accords déposés mentionnant un engagement.",
+   "chemins": [
+    "BR-B"
+   ],
+   "propositions_non_instruites": []
+  },
+  {
+   "id": "BR-A",
+   "type": "chemin",
+   "origine": "chemin thématique",
+   "titre": "A. Réduction du travail humain payé",
+   "evenements": [
+    "EVT-EMP-A1",
+    "EVT-EMP-A3",
+    "EVT-EMP-A6"
+   ],
+   "approfondissement": [
+    "EVT-EMP-A2",
+    "EVT-EMP-A4",
+    "EVT-EMP-A5",
+    "EVT-EMP-A7",
+    "EVT-EMP-A9"
+   ]
+  },
+  {
+   "id": "BR-B",
+   "type": "chemin",
+   "origine": "chemin thématique",
+   "titre": "B. Partage du temps et des gains",
+   "evenements": [
+    "EVT-EMP-B1",
+    "EVT-EMP-B3",
+    "EVT-EMP-B5"
+   ],
+   "approfondissement": [
+    "EVT-EMP-B2",
+    "EVT-EMP-B4"
+   ]
+  },
+  {
+   "id": "BR-C",
+   "type": "chemin",
+   "origine": "chemin thématique",
+   "titre": "C. Développement de l’activité et amélioration du service",
+   "evenements": [
+    "EVT-EMP-C1",
+    "EVT-EMP-C3",
+    "EVT-EMP-C4"
+   ],
+   "approfondissement": [
+    "EVT-EMP-C2"
+   ]
+  },
+  {
+   "id": "EVT-EMP-A1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-A1\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": "La part attribuée à l’IA (20 à 60 %) est un jugement, et la conséquence touche une génération d’entrants."
+  },
+  {
+   "id": "EVT-EMP-A3",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-A3\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": null
+  },
+  {
+   "id": "EVT-EMP-A6",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-A6\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": "Estimation haute (75 %) sur un critère qui dépend de ce que l’employeur choisit d’écrire."
+  },
+  {
+   "id": "EVT-EMP-B1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-B1\"] : non recopiée ici",
+   "fragile": "Dépend presque entièrement de l’issue des élections de 2027. Aucun appui empirique : l’essai britannique souvent cité concerne des accords volontaires, pas une loi.",
+   "relecture_independante": null
+  },
+  {
+   "id": "EVT-EMP-B3",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-B3\"] : non recopiée ici",
+   "fragile": "Confiance faible ; « engagement vérifiable » demande une lecture accord par accord.",
+   "relecture_independante": null
+  },
+  {
+   "id": "EVT-EMP-B5",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-B5\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": null
+  },
+  {
+   "id": "EVT-EMP-C1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-C1\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": "À STATUER : une étude française d’octobre 2026 conclut déjà à une absence de divergence de l’effectif total chez les utilisatrices intensives. Selon la lecture de la définition (« égal ou supérieur », « IA générative », « organisme public ou revue »), l’événement était peut-être réalisé avant son estimation. L’estimation de 65 % est conservée telle quelle ; voir les corrections proposées."
+  },
+  {
+   "id": "EVT-EMP-C3",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-C3\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": null
+  },
+  {
+   "id": "EVT-EMP-C4",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-C4\"] : non recopiée ici",
+   "fragile": "Confiance faible ; un seul cas de référence.",
+   "relecture_independante": "Même ambiguïté que la réserve PC-02 : « redéployés vers le service » désigne-t-il du temps réemployé dans le poste, ou des postes réaffectés ? Le cas de référence relève du premier. Estimation de 55 % conservée ; une version 2 alignée sur celle de EVP-PAS2-D1 est proposée, sans estimation."
+  },
+  {
+   "id": "EVT-EMP-A8",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-A8\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": "Trois issues exclusives sur l’emploi total : lecture la plus reprise, à faire relire."
+  },
+  {
+   "id": "EVT-EMP-T1",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-T1\"] : non recopiée ici",
+   "fragile": null,
+   "relecture_independante": null
+  },
+  {
+   "id": "EVT-EMP-T2",
+   "type": "evenement",
+   "etat": "futur",
+   "prevision_active": true,
+   "estimation_de_reference": "voir integration/observatoire.json, evenements[\"EVT-EMP-T2\"] : non recopiée ici",
+   "fragile": "Confiance faible ; même si le seuil est atteint, la part due à l’IA ne sera pas lisible.",
+   "relecture_independante": null
+  },
+  {
+   "id": "CQ:EVT-EMP-A1",
+   "type": "consequence",
+   "evenement": "EVT-EMP-A1",
+   "titre": "Moins d’entrées de jeunes en CDI dans les métiers exposés",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Inconnue pour le phénomène. Pour les personnes : un retard d’entrée peut peser durablement sur les salaires d’une cohorte (mentionné au dossier pour le chômage des sortants).",
+   "positif_pour": "Salariés en poste ; entreprises (coûts d’intégration).",
+   "negatif_pour": "Jeunes diplômés des métiers exposés ; à terme, les professions qui manqueront de personnes expérimentées.",
+   "reversible": "Oui si les embauches reprennent ; non pour les années déjà perdues par ceux qui n’ont pas été recrutés.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVT-EMP-A3",
+   "type": "consequence",
+   "evenement": "EVT-EMP-A3",
+   "titre": "Les emplois administratifs reculent",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": "Populations qui se recouvrent avec d’autres grilles (plans collectifs, emplois administratifs) : ne pas additionner. Le même événement figure dans le parcours service public.",
+   "duree": "Durable : la tendance précède l’IA et ne s’est jamais inversée dans la série.",
+   "positif_pour": "Entreprises et administrations (coûts) ; salariés restants (tâches répétitives en moins).",
+   "negatif_pour": "Employés administratifs, majoritairement des femmes, souvent en seconde partie de carrière ; usagers qui ne passent pas par le numérique.",
+   "reversible": "Peu probable pour les postes ; l’accueil humain peut être maintenu par décision.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVT-EMP-A6",
+   "type": "consequence",
+   "evenement": "EVT-EMP-A6",
+   "titre": "Des plans collectifs citent l’IA",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": "Populations qui se recouvrent avec d’autres grilles (plans collectifs, emplois administratifs) : ne pas additionner.",
+   "duree": "Ponctuelle pour chaque plan ; effets sur la santé des salariés restants documentés à l’étranger.",
+   "positif_pour": "Entreprises ; partants indemnisés quand le départ est négocié.",
+   "negatif_pour": "Salariés des grandes entreprises de services ; ceux qui restent.",
+   "reversible": "Non pour les postes supprimés ; un cas étranger de réembauche partielle existe.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVT-EMP-B1",
+   "type": "consequence",
+   "evenement": "EVT-EMP-B1",
+   "titre": "Une loi réduit la durée du travail",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Durable si la loi est maintenue.",
+   "positif_pour": "Salariés à temps complet.",
+   "negatif_pour": "Finances publiques si des allègements compensent ; salariés exposés à l’intensification ; temps partiels et indépendants, hors champ.",
+   "reversible": "Oui par une autre loi.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVT-EMP-B3",
+   "type": "consequence",
+   "evenement": "EVT-EMP-B3",
+   "titre": "Des accords lient l’IA à des engagements",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Durée de l’accord.",
+   "positif_pour": "Salariés des grandes entreprises dotées de représentants.",
+   "negatif_pour": "Salariés des petites entreprises, indépendants, demandeurs d’emploi : hors des accords.",
+   "reversible": "Oui : un accord se dénonce ou n’est pas renouvelé.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVT-EMP-C1",
+   "type": "consequence",
+   "evenement": "EVT-EMP-C1",
+   "titre": "Effectif total des entreprises utilisatrices : pas d’écart net (association)",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Inconnue.",
+   "positif_pour": "Salariés et clients des entreprises adoptantes.",
+   "negatif_pour": "Concurrents non adoptants et leurs salariés ; fonctions administratives et débutants en interne.",
+   "reversible": "Sans objet : association, non effet.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "CQ:EVT-EMP-C4",
+   "type": "consequence",
+   "evenement": "EVT-EMP-C4",
+   "titre": "Le service public redéploie ses gains vers le service",
+   "ampleur_de_la_consequence": "donnée absente",
+   "avertissement": null,
+   "duree": "Tant que le budget le permet.",
+   "positif_pour": "Usagers accompagnés ; agents.",
+   "negatif_pour": "Aucun identifié si le redéploiement est réel ; agents et usagers s’il n’est qu’affiché.",
+   "reversible": "Oui : l’affectation des gains se redécide à chaque budget.",
+   "nature": "durée, répartition et réversibilité : hypothèses de Bascule, sauf mention"
+  },
+  {
+   "id": "ACT-ACTIONNAIRES-CA@choisit",
+   "type": "acteur",
+   "acteur": "ACT-ACTIONNAIRES-CA",
+   "role_dans_le_parcours": "choisit",
+   "intervient_dans": [
+    "EMP-B1",
+    "BR-A",
+    "BR-C"
+   ],
+   "precision": "Fixent les objectifs de coût et de rentabilité."
+  },
+  {
+   "id": "ACT-PD-DIRECTIONS@choisit",
+   "type": "acteur",
+   "acteur": "ACT-PD-DIRECTIONS",
+   "role_dans_le_parcours": "choisit",
+   "intervient_dans": [
+    "EMP-B1",
+    "EMP-B2"
+   ],
+   "precision": "Décident des recrutements sans consultation ni autorisation."
+  },
+  {
+   "id": "ACT-PM@choisit",
+   "type": "acteur",
+   "acteur": "ACT-PM",
+   "role_dans_le_parcours": "choisit",
+   "intervient_dans": [
+    "EMP-B3"
+   ],
+   "precision": "Peut engager une loi sur la durée du travail."
+  },
+  {
+   "id": "ACT-FRANCE-COMP@finance",
+   "type": "acteur",
+   "acteur": "ACT-FRANCE-COMP",
+   "role_dans_le_parcours": "finance",
+   "intervient_dans": [
+    "BR-C"
+   ],
+   "precision": "Formation."
+  },
+  {
+   "id": "ACT-REGIONS@finance",
+   "type": "acteur",
+   "acteur": "ACT-REGIONS",
+   "role_dans_le_parcours": "finance",
+   "intervient_dans": [
+    "BR-C"
+   ],
+   "precision": "Formation des demandeurs d’emploi et des jeunes."
+  },
+  {
+   "id": "ACT-DREETS@contrôle",
+   "type": "acteur",
+   "acteur": "ACT-DREETS",
+   "role_dans_le_parcours": "contrôle",
+   "intervient_dans": [
+    "BR-A"
+   ],
+   "precision": "Homologuent ou valident les plans collectifs ; ne voient pas les recrutements évités."
+  },
+  {
+   "id": "ACT-DGT@contrôle",
+   "type": "acteur",
+   "acteur": "ACT-DGT",
+   "role_dans_le_parcours": "contrôle",
+   "intervient_dans": [
+    "BR-A",
+    "BR-B"
+   ],
+   "precision": "Prépare les textes sur la consultation et les licenciements économiques."
+  },
+  {
+   "id": "ACT-CFDT@négocie",
+   "type": "acteur",
+   "acteur": "ACT-CFDT",
+   "role_dans_le_parcours": "négocie",
+   "intervient_dans": [
+    "BR-B",
+    "EMP-B3"
+   ],
+   "precision": ""
+  },
+  {
+   "id": "ACT-CGT@négocie",
+   "type": "acteur",
+   "acteur": "ACT-CGT",
+   "role_dans_le_parcours": "négocie",
+   "intervient_dans": [
+    "BR-B",
+    "EMP-B3"
+   ],
+   "precision": ""
+  },
+  {
+   "id": "ACT-FO@négocie",
+   "type": "acteur",
+   "acteur": "ACT-FO",
+   "role_dans_le_parcours": "négocie",
+   "intervient_dans": [
+    "BR-B",
+    "EMP-B3"
+   ],
+   "precision": ""
+  },
+  {
+   "id": "ACT-MEDEF@négocie",
+   "type": "acteur",
+   "acteur": "ACT-MEDEF",
+   "role_dans_le_parcours": "négocie",
+   "intervient_dans": [
+    "BR-B",
+    "EMP-B3"
+   ],
+   "precision": ""
+  },
+  {
+   "id": "ACT-CPME@négocie",
+   "type": "acteur",
+   "acteur": "ACT-CPME",
+   "role_dans_le_parcours": "négocie",
+   "intervient_dans": [
+    "BR-B"
+   ],
+   "precision": ""
+  },
+  {
+   "id": "ACT-PD-CSE@conteste",
+   "type": "acteur",
+   "acteur": "ACT-PD-CSE",
+   "role_dans_le_parcours": "conteste",
+   "intervient_dans": [
+    "BR-A"
+   ],
+   "precision": "Consulté sur l’outil et sur les plans, pas sur les recrutements."
+  },
+  {
+   "id": "ACT-PRR-JUGES@conteste",
+   "type": "acteur",
+   "acteur": "ACT-PRR-JUGES",
+   "role_dans_le_parcours": "conteste",
+   "intervient_dans": [
+    "BR-A"
+   ],
+   "precision": ""
+  },
+  {
+   "id": "ACT-DARES@mesure",
+   "type": "acteur",
+   "acteur": "ACT-DARES",
+   "role_dans_le_parcours": "mesure",
+   "intervient_dans": [
+    "EMP-K2",
+    "BR-A"
+   ],
+   "precision": "Sans ses données, les gains et les ajustements restent invisibles."
+  },
+  {
+   "id": "ACT-FT@déploie",
+   "type": "acteur",
+   "acteur": "ACT-FT",
+   "role_dans_le_parcours": "déploie",
+   "intervient_dans": [
+    "BR-C"
+   ],
+   "precision": "Opérateur public : accompagne les demandeurs d’emploi et décide de l’affectation de ses propres gains."
+  }
+ ],
+ "liens": [
+  {
+   "de": "EMP-K1",
+   "vers": "EMP-B1",
+   "type": "condition favorable",
+   "justification": "La diffusion donne de l’ampleur aux trois chemins ; ils s’observent déjà avec 18 % d’entreprises utilisatrices, et le seuil de 40 % n’a rien de nécessaire.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EMP-K2",
+   "vers": "BR-B",
+   "type": "condition favorable",
+   "justification": "Une mesure partagée des gains facilite un accord ; des accords sur le temps ou les salaires se concluent aussi sans elle.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EMP-K2",
+   "vers": "BR-A",
+   "type": "rapprochement hypothétique",
+   "justification": "Des gains réels permettent de réduire à production égale ; une entreprise peut aussi réduire sur des gains seulement attendus.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "transformation",
+   "vers": "EVT-EMP-A1",
+   "type": "association observée",
+   "justification": "Les embauches en CDI des 21-29 ans reculent davantage dans les professions les plus exposées, et les entreprises utilisatrices intensives recrutent 17 à 25 % de jeunes en CDI de moins que les autres ; l’étude ne conclut pas à une causalité.",
+   "appuis": [
+    "REF-IA-EFFET-CDI-21-29-EXPOSES",
+    "REF-L17-01"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "transformation",
+   "vers": "EVT-EMP-A3",
+   "type": "rapprochement hypothétique",
+   "justification": "Le recul des employés administratifs précède l’IA générative ; la part qui lui revient n’est pas mesurée.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "transformation",
+   "vers": "EVT-EMP-A6",
+   "type": "observation de contexte",
+   "justification": "L’événement compte les plans où l’employeur cite l’IA : un motif déclaré n’est pas une cause établie.",
+   "appuis": [
+    "REF-V-BDF-2PCT"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-EMP-A1",
+   "vers": "EVT-EMP-A6",
+   "type": "aucun lien établi",
+   "justification": "Moins d’embauches de débutants et plans de départs sont deux modes d’ajustement ; rien ne montre que l’un mène à l’autre.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-EMP-A1",
+   "vers": "EVT-EDU-B3",
+   "type": "rapprochement hypothétique",
+   "justification": "Moins de débutants aujourd’hui pourrait signifier moins de professionnels expérimentés demain ; aucun délai ni ampleur mesurés.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-EMP-B3",
+   "vers": "BR-B",
+   "type": "rapprochement hypothétique",
+   "justification": "Un accord qui mentionne l’IA ne partage un gain que s’il contient un engagement vérifiable ; quatorze accords sur plus de 400 000 la mentionnent dans leur titre.",
+   "appuis": [
+    "REF-V-ACCORDS-IA"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-EMP-B2",
+   "vers": "BR-B",
+   "type": "observation de contexte",
+   "justification": "L’essai britannique de semaine de quatre jours (61 entreprises volontaires, sans loi et sans rapport avec l’IA) rapporte du temps libre et une intensification : il éclaire la diffusion par accords, pas la loi.",
+   "appuis": [
+    "PREC-4J-UK-01"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-EMP-B5",
+   "vers": "BR-B",
+   "type": "rapprochement hypothétique",
+   "justification": "Une part des profits en hausse serait le signe que les gains ne vont pas aux salariés ; énergie, impôts et conjoncture pèsent davantage.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "transformation",
+   "vers": "EVT-EMP-C1",
+   "type": "association observée",
+   "justification": "Une étude antérieure trouve que les entreprises françaises qui adoptent l’IA emploient davantage ; celle d’octobre 2026 ne trouve pas de divergence nette de l’effectif total chez les utilisatrices intensives. Ce sont des associations.",
+   "appuis": [
+    "REF-V-AGHION",
+    "REF-L17-02"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-EMP-A1",
+   "vers": "EVT-EMP-C1",
+   "type": "aucun lien établi",
+   "justification": "Dans la même étude, les mêmes entreprises recrutent moins de jeunes et ont un effectif total sans écart net. Les auteurs décrivent un gel des mouvements (moins d’entrées et moins de sorties) : ni développement de l’activité, ni réduction d’effectifs ne sont démontrés.",
+   "appuis": [
+    "REF-L17-01",
+    "REF-L17-02"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-EMP-C3",
+   "vers": "BR-C",
+   "type": "rapprochement hypothétique",
+   "justification": "Une formation déclarée ne mesure pas la capacité à réorienter le travail.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-EMP-C4",
+   "vers": "BR-C",
+   "type": "rapprochement hypothétique",
+   "justification": "Le « cas constaté » qui sert de base à l’événement est, selon la Cour des comptes, un redéploiement « intra-postes » de temps estimé, sans réduction nette : aucun poste réaffecté n’est constaté.",
+   "appuis": [
+    "REF-V-FT-CDC",
+    "REF-L17-03"
+   ],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "EVT-EMP-A8",
+   "vers": "EMP-B1",
+   "type": "aucun lien établi",
+   "justification": "L’emploi total est un résultat d’ensemble : il dépend d’abord de la conjoncture et ne dit pas quel chemin domine.",
+   "appuis": [],
+   "nature_de_la_preuve": null
+  },
+  {
+   "de": "BR-A",
+   "vers": "EVT-EMP-A1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "BR-A",
+   "vers": "EVT-EMP-A3",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "BR-A",
+   "vers": "EVT-EMP-A6",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "BR-B",
+   "vers": "EVT-EMP-B1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "BR-B",
+   "vers": "EVT-EMP-B3",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "réalise",
+   "sens_libelle": "réalise ce chemin"
+  },
+  {
+   "de": "BR-B",
+   "vers": "EVT-EMP-B5",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "contredit",
+   "sens_libelle": "va CONTRE ce chemin"
+  },
+  {
+   "de": "BR-C",
+   "vers": "EVT-EMP-C1",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "documente",
+   "sens_libelle": "porte sur la publication d’un constat"
+  },
+  {
+   "de": "BR-C",
+   "vers": "EVT-EMP-C3",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "mesure",
+   "sens_libelle": "mesure le chemin, sans le réaliser"
+  },
+  {
+   "de": "BR-C",
+   "vers": "EVT-EMP-C4",
+   "type": "appartenance",
+   "justification": "Événement défini ou repris dans ce chemin par le corpus.",
+   "appuis": [],
+   "sens": "documente",
+   "sens_libelle": "porte sur la publication d’un constat"
+  },
+  {
+   "de": "EMP-B1",
+   "vers": "BR-A",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "EMP-B1",
+   "vers": "BR-B",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "EMP-B1",
+   "vers": "BR-C",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "EMP-B2",
+   "vers": "BR-A",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  },
+  {
+   "de": "EMP-B3",
+   "vers": "BR-B",
+   "type": "appartenance",
+   "justification": "Chemin de cette bifurcation.",
+   "appuis": []
+  }
+ ],
+ "personnes_non_representees": [
+  "Candidats non recrutés : hors de l’entreprise, aucune procédure ne les concerne.",
+  "Indépendants et salariés des sous-traitants.",
+  "Salariés des très petites entreprises, sans représentants.",
+  "Salariés à temps partiel et demandeurs d’emploi, hors du champ des accords."
+ ],
+ "lacunes_prioritaires": [
+  {
+   "information_manquante": "Part des recrutements évités réellement due à l’IA",
+   "conclusion_modifiable": "Le poids du chemin A, aujourd’hui porté par une association et un jugement (20 à 60 %).",
+   "moyen": "Étude causale sur données d’entreprises françaises reliant adoption et embauches.",
+   "statut": "donnée nouvelle"
+  },
+  {
+   "information_manquante": "Mesure des gains de temps réels dans les entreprises françaises",
+   "conclusion_modifiable": "L’existence même de quelque chose à réduire, partager ou réinvestir.",
+   "moyen": "Enquête avec mesure du temps, ou comptes d’entreprises adoptantes.",
+   "statut": "donnée nouvelle"
+  },
+  {
+   "information_manquante": "Contenu des accords mentionnant l’IA",
+   "conclusion_modifiable": "Si le chemin B existe autrement que comme possibilité.",
+   "moyen": "Lecture des accords déposés (base publique).",
+   "statut": "recherche documentaire"
+  },
+  {
+   "information_manquante": "Devenir des débutants non recrutés",
+   "conclusion_modifiable": "La durée et la réversibilité de la première conséquence.",
+   "moyen": "Suivi de cohortes de sortants.",
+   "statut": "publication future"
+  },
+  {
+   "information_manquante": "Affectation réelle des gains chez les adoptants",
+   "conclusion_modifiable": "Le choix entre A et C entreprise par entreprise.",
+   "moyen": "Entretiens et documents internes.",
+   "statut": "terrain"
+  }
+ ]
+}

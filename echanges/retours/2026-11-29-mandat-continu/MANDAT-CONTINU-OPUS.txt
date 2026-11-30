@@ -1,0 +1,15 @@
+Poursuis le cycle de clôture de Bascule IA sans attendre un nouveau feu vert entre réception, rapprochement, correction, contrôles et livraison de rendu. Conserve la présentation actuelle.
+
+Action immédiate : tu as DÉJÀ produit le rendu local correspondant à la version Sites 28. Remets le ZIP ORIGINAL téléchargeable situé dans bascule-ia/rendu-v28-2026-11-29/ dans les fichiers de ton projet. Il faut transférer ce ZIP à Fable : ne refais pas l'export par défaut, et ne remets pas les anciennes captures du premier cycle. Le JSON attendu a l'empreinte 30c4bee96ed084175535765b204f9557e6c41782c9b0af473ebc4c526e560a2d. Le ZIP doit inclure JSON, captures, empreintes et contrôle des parcours. Signale si ce ZIP n'est plus disponible.
+
+Les 12 empreintes des fichiers de rendu publiées dans Git concordent encore avec main au contrôle Codex du 29 novembre. Ce relevé est local, pas un contrôle de l'aperçu hébergé ; indique-le. Le scanner reste inchangé et le JSON original n'est pas transformé pour le contourner.
+
+Ensuite, pour chaque lot Fable disponible :
+1. Sélectionne le lot valide par empreinte et vérifie la référence gelée. Pour l'étape 3 : SHA-256 95086830cf97c8fef8af78dc8eef7e18fd271d80aed7d28d557fa6cb21f4fda5. L'autre fichier homonyme est invalide.
+2. Rapproche la différence cumulative, sans réappliquer les corrections anciennes. Mets à jour la matrice unique selon la profondeur réelle : fidélité d'un chiffre à la source n'est ni pertinence pour l'événement ni causalité de l'IA. Aucune clôture globale sur la seule réception de l'archive.
+3. Applique les corrections documentaires établies et de présentation au périmètre autorisé. Garde les propositions de définition et d'estimation distinctes et datées. Ne remets pas des valeurs déjà masquées ni un titulaire sans source pertinente.
+4. Contrôle la génération, l'intégrité des 216 événements, les issues et les conséquences, puis le rendu. Fais la revue croisée et la CI avant fusion ; ne modifie pas un contrôle de sécurité pour passer.
+5. Après fusion, fournis à Codex le commit main prêt à republier, l'état des contrôles et les changements réellement visibles. Après republication, confronte le nouveau rendu et ne recontrôle que ce qui a changé et ses dépendances, sauf échec global.
+6. Ne termine pas parce qu'un lot a été intégré si un autre travail déjà disponible dans ton périmètre peut être terminé. En cas de manque, note la dépendance exacte et poursuis les corrections indépendantes. N'annonce aucun travail après ta réponse finale.
+
+Critères d'aboutissement : toutes les lignes ont un état honnête ; aucune correction validée en attente d'intégration ; aucune différence inexpliquée entre données et affichage ; aucune publication dite faite sans reçu ; aucun contrôle de sens dit indépendant si le même système l'a produit. La fin documentaire peut laisser des inconnues explicites et des besoins de terrain : elle ne promet pas une connaissance exhaustive du futur.

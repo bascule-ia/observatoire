@@ -1,0 +1,116 @@
+événement;grandeur;valeur affichée;unité;nature déclarée;formule;résultat recalculé;verdict du calcul
+EVT-EMP-T1;Salariés travaillant dans une entreprise utilisatrice;59.0;% des effectifs du champ, 2025;donnée observée;ref('REF-IA-EFFECTIFS-ENT-UTIL-2025');59.0;recalcul concordant
+EVT-EMP-A2;Chômeurs sortis depuis 1 à 4 ans en 2025;429.0;milliers de personnes;donnée observée;ref('REF-JEU-CHOMEURS-SORTIS1-4-2025');429.0;recalcul concordant
+EVT-EMP-A2;Chômeurs supplémentaires si le taux passe de 16,6 % à 18 %;36.18;milliers de personnes;calcul Bascule;ref('REF-JEU-CHOMEURS-SORTIS1-4-2025')/16.6*(18-16.6);36.1807;recalcul concordant
+EVT-EMP-A4;Postes en moins si -20 %;9140.0;salariés;calcul Bascule;ref('REF-IND-APE-8220Z-2025')*0.20;9143.0;recalcul concordant
+EVT-EMP-A4;Postes en moins si le rythme de la dernière année se prolonge;9400.0;salariés;calcul Bascule;ref('REF-IND-APE-8220Z-2025')*(1-0.955**5);9400.8752;recalcul concordant
+EVT-EMP-A5;Écart déjà constaté entre 2023 et 2025;14700.0;salariés;calcul Bascule;521145-506409;14736;recalcul concordant
+EVT-EMP-A5;Niveau de la division 62 fin 2025;506409;salariés;donnée observée;506409;506409;recalcul concordant
+EVT-EMP-A8;Une baisse de 1 %;306.26;milliers d’emplois;calcul Bascule;ref('REF-STK-EMP-TOTAL-2026T2')*0.01;306.263;recalcul concordant
+EVT-EMP-A8;Une hausse de 2 %;612.53;milliers d’emplois;calcul Bascule;ref('REF-STK-EMP-TOTAL-2026T2')*0.02;612.526;recalcul concordant
+EVT-EMP-A8;Transposition ILLUSTRATIVE d’une projection américaine : 6 à 7 % de la main-d’œuvre déplacée;1990.0;milliers de personnes déplacées sur une transition d’environ dix ans;calcul Bascule;ref('REF-STK-EMP-TOTAL-2026T2')*0.065;1990.7095;recalcul concordant
+EVT-EMP-A9;Indépendants du design et du graphisme concernés;45062.0;personnes;donnée observée;ref('REF-IND-AE-ECOACT-M4-2025T4');45062.0;recalcul concordant
+EVT-EMP-A9;Auto-entrepreneurs de l’informatique, de l’information et de la communication;70138.0;personnes;donnée observée;ref('REF-IND-AE-ECOACT-JZ-2025T4');70138.0;recalcul concordant
+EVT-EMP-B1;Heures concernées par une baisse de 35 à 32 heures;8.57;% de la durée légale;calcul Bascule;(35-32)/35*100;8.5714;recalcul concordant
+EVT-EMP-B1;Heures salariées de l’économie en 2025;37.88;milliards d’heures;donnée observée;ref('REF-STK-CN-HEURES-SAL-2025')/1e6;37.8825;recalcul concordant
+EVT-EMP-B2;Part des accords étudiés qui réduisent réellement la durée ou la rémunération;11.33;% des accords de 2023 étudiés;calcul Bascule;(150-133)/150*100;11.3333;recalcul concordant
+EVT-EMP-B3;Accords mentionnant l’IA rapportés à l’ensemble;0.0;% des accords de la base;calcul Bascule;14/406943*100;0.0034;recalcul concordant
+EVT-EMP-B3;Pour mémoire : montants déjà distribués par les dispositifs de partage de la valeur;27.4;milliards d’euros (participation et intéressement 2022, prime de partage de la valeur 2023);calcul Bascule;10.7+11.4+5.3;27.4;recalcul concordant
+EVT-EMP-B4;Baisse correspondant au seuil;36.0;heures par an et par salarié;calcul Bascule;ref('REF-DUR-ANNUELLE-EFF-TC-2025')-1620;36.0;recalcul concordant
+EVT-EMP-B5;Un point de valeur ajoutée déplacé des salaires vers les profits;1;point;hypothèse;1;1;recalcul concordant
+EVT-EMP-C1;Salariés travaillant dans une entreprise utilisatrice;59.0;% des effectifs du champ;donnée observée;ref('REF-IA-EFFECTIFS-ENT-UTIL-2025');59.0;recalcul concordant
+EVT-EMP-C2;Hausse entre 2021 et 2025;129.5;milliers de personnes;calcul Bascule;ref('REF-MET-ISCO-OC25-2025')-763.3;129.5;recalcul concordant
+EVT-EMP-C3;Cadres administratifs et commerciaux d’entreprise;2073.0;milliers de personnes;donnée observée;ref('REF-MET-PCS-CADRES-ADM-COM-2025');2073.0;recalcul concordant
+EVT-EMP-C3;Crédits annoncés rapportés aux 10 millions de travailleurs visés (bas de la fourchette du ministre);8.0;euros par personne;calcul Bascule;80e6/10e6;8.0;recalcul concordant
+EVT-RES-T1;Part de la consommation française si 6 TWh;1.33;% de la consommation de 2025;calcul Bascule;6/ref('REF-RES-ELEC-FR-01')*100;1.3304;recalcul concordant
+EVT-RES-T1;Part si 8 TWh;1.77;% de la consommation de 2025;calcul Bascule;8/ref('REF-RES-ELEC-FR-01')*100;1.7738;recalcul concordant
+EVT-RES-T1;Part si 12 TWh;2.66;% de la consommation de 2025;calcul Bascule;12/ref('REF-RES-ELEC-FR-01')*100;2.6608;recalcul concordant
+EVT-RES-T1;Part en 2024;0.96;% de la consommation;calcul Bascule;ref('REF-RES-DC-FR-EUROSTAT-2024')/1000/ref('REF-RES-ELEC-FR-01')*100;0.9641;recalcul concordant
+EVT-RES-T1;Pour comparaison : solde exportateur d’électricité en 2025;92.3;TWh;donnée observée;ref('REF-RES-ELEC-FR-EXPORT');92.3;recalcul concordant
+EVT-RES-T1;Émissions supplémentaires si +4 TWh, à l’intensité actuelle de la production française;78.4;milliers de tonnes de CO2 par an;calcul Bascule;4e9*ref('REF-RES-ELEC-FR-CO2')/1e9;78.4;recalcul concordant
+EVT-RES-A2;Rapport entre puissance en cours de raccordement et puissance raccordée en Île-de-France;12.5;fois;calcul Bascule;ref('REF-RES-DC-IDF-ENCOURS')*1000/ref('REF-RES-DC-IDF-RACC');12.5;recalcul concordant
+EVT-RES-A4;Hausse entre 2021 et 2024;54000.0;tonnes;calcul Bascule;ref('REF-RES-GES-FR-DC')-124000;54000.0;recalcul concordant
+EVT-RES-A4;Niveau en 2029 si la hausse moyenne se prolonge;325000.0;tonnes;calcul Bascule;ref('REF-RES-GES-FR-DC')*(178000/124000)**(5/3);325150.0793;recalcul concordant
+EVT-RES-B1;Électricité économisée sur 2,7 TWh si le PUE passe de 1,42 à 1,35;0.13;TWh par an;calcul Bascule;ref('REF-RES-DC-FR-ARCEP-2024')*(1-1.35/1.42);0.1331;recalcul concordant
+EVT-RES-B4;Marge entre le solde exportateur et une hausse de 8 TWh;84.3;TWh;calcul Bascule;ref('REF-RES-ELEC-FR-EXPORT')-8;84.3;recalcul concordant
+EVT-RES-C2;Puissance recherchée rapportée à la pointe nationale;32.5;% de la pointe de consommation;calcul Bascule;ref('REF-RES-PUISS-RECH')/ref('REF-RES-ELEC-FR-POINTE')*100;32.5;recalcul concordant
+EVT-VAL-A2;Écart au seuil;1.6;points;calcul Bascule;49.5-ref('REF-VAL-PATRI-P10-2024');1.6;recalcul concordant
+EVT-VAL-A3;Importations de services informatiques en 2024;25.23;milliards d’euros;donnée observée;ref('REF-VAL-BDP-SI2-DEB-2024')/1000;25.229;recalcul concordant
+EVT-VAL-A3;Pour comparaison : impôt sur les sociétés perçu en 2025;96.51;milliards d’euros;donnée observée;ref('REF-VAL-FISC-IS-2025')/1000;96.513;recalcul concordant
+EVT-VAL-A4;Dividendes rapportés au résultat net du CAC 40;72.0;% du résultat net;calcul Bascule;ref('REF-VAL-CAC40-DIV-EX2025')/ref('REF-VAL-CAC40-RN-2025')*100;72.0;recalcul concordant
+EVT-VAL-B1;Gain mensuel après cinq ans à 0,6 % par an;84.92;euros nets constants par mois;calcul Bascule;ref('REF-VAL-SAL-MOY-NET-2025')*(1.006**5-1);84.923;recalcul concordant
+EVT-VAL-B1;Gain mensuel après cinq ans à 0,2 % par an;28.08;euros nets constants par mois;calcul Bascule;ref('REF-VAL-SAL-MOY-NET-2025')*(1.002**5-1);28.0821;recalcul concordant
+EVT-VAL-B2;Baisse du montant versé entre 2023 et 2025;1.9;milliards d’euros;calcul Bascule;5.3-ref('REF-VAL-PPV-MONTANT-2025');1.9;recalcul concordant
+EVT-VAL-C1;Rendement de la taxe sur les services numériques rapporté à l’impôt sur les sociétés;0.73;%;calcul Bascule;ref('REF-VAL-TSN-2024')/ref('REF-VAL-FISC-IS-2025')*100;0.7253;recalcul concordant
+EVT-VAL-C3;Dépense moyenne par foyer au RSA;553.29;euros par mois;calcul Bascule;ref('REF-VAL-PREST-RSA-DEP-2023')/ref('REF-VAL-PREST-RSA-EFF-2024')*1000/12;553.2913;recalcul concordant
+EVT-ORG-A1;Écart avec la cible publique de 80 % en 2030;64.96;points;calcul Bascule;80-ref('REF-ORG-IA-TAILLE-FR-10-49-2025');64.96;recalcul concordant
+EVT-ORG-A1;Microentreprises hors du champ mesuré;4.83;millions d’entreprises;donnée observée;ref('REF-ORG-ENT-NB-MIC-2023')/1e6;4.8317;recalcul concordant
+EVT-ORG-A3;Cible rapportée au nombre de petites et moyennes entreprises;0.58;% des petites et moyennes entreprises;calcul Bascule;1000/ref('REF-ORG-ENT-NB-PME-2023')*100;0.5796;recalcul concordant
+EVT-ORG-B2;Baisse depuis 2017;14.0;points;calcul Bascule;29-ref('REF-ORG-CLOUD-PDM-UE-EUROPEENS-2024');14.0;recalcul concordant
+EVT-ORG-B4;Postes en moins au seuil;3740.0;salariés;calcul Bascule;ref('REF-ORG-APE-7911Z-EFF-2025')*0.15;3739.65;recalcul concordant
+EVT-POU-A1;Écart d’usage entre les plus et les moins diplômés;36.0;points;calcul Bascule;ref('REF-POU-USAGEIA-EUROSTAT-25-64-DIPL-ELEVE-2025')-ref('REF-POU-USAGEIA-EUROSTAT-25-64-DIPL-FAIBLE-2025');36.0;recalcul concordant
+EVT-POU-A1;Écart entre les 16-24 ans et les 65-74 ans;69.88;points;calcul Bascule;ref('REF-POU-USAGEIA-EUROSTAT-16-24-2025')-ref('REF-POU-USAGEIA-EUROSTAT-65-74-2025');69.88;recalcul concordant
+EVT-POU-A2;Points perdus entre 2021 et 2026;3.47;points;calcul Bascule;ref('REF-POU-RECH-GOOGLE-2021')-ref('REF-POU-RECH-GOOGLE-2026');3.47;recalcul concordant
+EVT-POU-B2;Écart avec la moyenne mondiale;5.0;points;calcul Bascule;ref('REF-POU-INFO-IA-HEBDO-MONDE-2026')-ref('REF-POU-INFO-IA-HEBDO-FR-2026');5.0;recalcul concordant
+EVT-POU-B4;Cartes en moins au seuil;1950.0;cartes;calcul Bascule;ref('REF-POU-CARTES-PRESSE-2024')-33000;1948.0;recalcul concordant
+EVT-POU-C1;Offre annuelle d’une plateforme rapportée au chiffre d’affaires de la presse;0.07;%;calcul Bascule;ref('REF-POU-DV-META-OFFRE')/1000/ref('REF-POU-PRESSE-CA-2023')*100;0.0678;recalcul concordant
+EVT-POU-D1;Emplois tunisiens menacés par la règle française sur le démarchage, selon l’organisation patronale;4000.0;emplois (jusqu’à);estimation publiée;4000;4000;recalcul concordant
+EVT-POU-D1;Écart entre la projection de 2022 et le scénario défavorable de 2026;650;milliers d’emplois;calcul Bascule;2500-1850;650;recalcul concordant
+EVT-AUT-A2;Multiplication du score entre novembre 2025 et novembre 2026;11.0;fois;calcul Bascule;ref('REF-AUT-23')/ref('REF-AUT-20');11.0;recalcul concordant
+EVT-AUT-C1;Hausse du nombre d’incidents recensés entre 2024 et 2025;55.36;%;calcul Bascule;(ref('REF-AUT-42')/ref('REF-AUT-41')-1)*100;55.3648;recalcul concordant
+EVT-EDU-A1;Enseignants à former pour atteindre le seuil;341000.0;enseignants;calcul Bascule;(ref('REF-EDU-ENS-1D-2025')+ref('REF-EDU-ENS-2D-2025'))*(0.50-0.10);340620.0;recalcul concordant
+EVT-EDU-A3;Élèves à atteindre rapportés à la cible annoncée;66.67;% de la cible;calcul Bascule;1.0/1.5*100;66.6667;recalcul concordant
+EVT-EDU-C2;Comptes à ouvrir rapportés au déploiement actuel;64.06;fois;calcul Bascule;100000/ref('REF-EDU-ASSIST-DINUM-ACAD-2026');64.0615;recalcul concordant
+EVT-IND-A1;Investissement déclenché par euro de coût public dans le précédent;11.67;euros;calcul Bascule;350/30;11.6667;recalcul concordant
+EVT-IND-B1;Emplois en moins si le seuil est atteint;99100.0;emplois;calcul Bascule;(ref('REF-IND-EMP-C-FR-2025')-2700)*1000;99100.0;recalcul concordant
+EVT-IND-B1;Emploi en 2028 si la baisse de −0,6 % par an se poursuit;2750.0;milliers;calcul Bascule;ref('REF-IND-EMP-C-FR-2025')*(1-0.006)**3;2749.0179;recalcul concordant
+EVT-IND-B2;Recul du solde entre 2024 et 2025;69.0;sites;calcul Bascule;ref('REF-IND-SITES-SOLDE-FR-2024')-ref('REF-IND-SITES-SOLDE-FR-2025');69.0;recalcul concordant
+EVT-IND-B3;Valeur ajoutée supplémentaire nécessaire, en points;0.8;point de valeur ajoutée;calcul Bascule;12-ref('REF-IND-VA-MANUF-PART-FR-2025');0.8;recalcul concordant
+EVT-IND-C1;Conducteurs de véhicules et d’engins;1080000.0;personnes;calcul Bascule;ref('REF-IND-ISCO-OC83-FR-2025')*1000;1077900.0;recalcul concordant
+EVT-IND-C2;Multiplication nécessaire des ventes;7.14;fois;calcul Bascule;50000/7000;7.1429;recalcul concordant
+EVT-POP-C1;Personnes en perte d’autonomie supplémentaires d’ici 2050;769000.0;personnes;calcul Bascule;2.8e6-ref('REF-POP-PA-2021');769000.0;recalcul concordant
+EVT-POP-C3;Mesures restant à publier pour atteindre le seuil;10;mesures;calcul Bascule;27-17;10;recalcul concordant
+EVT-SCI-A3;Dépense supplémentaire nécessaire par an;3.53;milliards d’euros;calcul Bascule;ref('REF-SCI-DIRD-2024')/1000*(2.3/ref('REF-SCI-EFFORT-2024')-1);3.53;recalcul concordant
+EVT-FIN-B2;Dépenses d’investissement cumulées des cinq groupes, dernier exercice;464.57;milliards de dollars;calcul Bascule;(ref('REF-FIN-CAPEX-AMZN-2025')+ref('REF-FIN-CAPEX-GOOGL-2025')+ref('REF-FIN-CAPEX-META-2025')+ref('REF-FIN-CAPEX-MSFT-2026')+ref('REF-FIN-CAPEX-ORCL-2026'))/1e9;464.568;recalcul concordant
+EVT-FIN-B2;Part de la trésorerie d’exploitation investie par Amazon en 2025;94.48;%;calcul Bascule;ref('REF-FIN-CAPEX-AMZN-2025')/ref('REF-FIN-CFO-AMZN-2025')*100;94.4844;recalcul concordant
+EVT-FIN-B2;Même ratio pour Oracle, exercice clos en 2026;174.07;%;calcul Bascule;ref('REF-FIN-CAPEX-ORCL-2026')/ref('REF-FIN-CFO-ORCL-2026')*100;174.072;recalcul concordant
+EVT-FIN-B2;Même ratio pour Alphabet en 2025;55.52;%;calcul Bascule;ref('REF-FIN-CAPEX-GOOGL-2025')/ref('REF-FIN-CFO-GOOGL-2025')*100;55.519;recalcul concordant
+EVT-FIN-D1;Encours passant en défaut au seuil;12.85;milliards d’euros;calcul Bascule;ref('REF-FIN-HAB-ENCOURS')*0.01;12.85;recalcul concordant
+EVT-FIN-D1;Encours supplémentaire en défaut par rapport à 2025;4.88;milliards d’euros;calcul Bascule;ref('REF-FIN-HAB-ENCOURS')*(1-ref('REF-FIN-HAB-DEFAUT'))/100;4.883;recalcul concordant
+EVT-SAN-B1;Habitants du dixième le moins doté;6910000.0;personnes;calcul Bascule;69.1e6/10;6910000.0;recalcul concordant
+EVT-SAN-D1;Part des dépenses de santé payée directement par les ménages en 2025;9.65;%;calcul Bascule;ref('REF-SAN-DCSI-MEN-2025')/ref('REF-SAN-DCSI-2025')*100;9.654;recalcul concordant
+EVT-SAN-D1;Part financée par la sécurité sociale;70.56;%;calcul Bascule;ref('REF-SAN-DCSI-SECU-2025')/ref('REF-SAN-DCSI-2025')*100;70.5642;recalcul concordant
+EVT-SAN-D1;Écart entre le seuil et la cible officielle;2.2;milliards d’euros;calcul Bascule;10-ref('REF-SAN-DEF-MAL-2027');2.2;recalcul concordant
+EVT-STA-A2;Établissements de santé victimes connus de l’agence en 2025;10.24;établissements;calcul Bascule;ref('REF-STA-ANSSI-RANS-2025')*ref('REF-STA-ANSSI-RANS-SANTE-2025')/100;10.24;recalcul concordant
+EVT-STA-A3;Dépense de licences rapportée au budget numérique de l’État;1.11;%;calcul Bascule;ref('REF-STA-CC-BUR-LIC-2025')/(ref('REF-STA-CC-NUM-2025')*1000)*100;1.1091;recalcul concordant
+EVT-STA-B2;Sinistres indemnisés rapportés aux primes;27.2;%;calcul Bascule;ref('REF-STA-LUCY-SIN-2025')*1e6/ref('REF-STA-LUCY-PRIMES-2025')*100;27.2028;recalcul concordant
+EVT-STA-C2;Écart entre le choc absorbé en 2020 et le déficit de départ actuel;3.8;points de PIB;calcul Bascule;abs(ref('REF-STA-DEFICIT-FR-2020'))-abs(ref('REF-STA-DEFICIT-FR-2025'));3.8;recalcul concordant
+EVT-STA-C2;Dette supplémentaire depuis 2019;17.5;points de PIB;calcul Bascule;ref('REF-STA-DETTE-FR-2025')-ref('REF-STA-DETTE-FR-2019');17.5;recalcul concordant
+EVT-LIE-D1;Bénéficiaires pour 10 000 proches aidants;1.77;pour 10 000;calcul Bascule;ref('REF-LIE-AJPA-2024')/(ref('REF-LIE-AIDANTS-2021')*1e6)*10000;1.7688;recalcul concordant
+EVT-LIE-D2;Proches aidants par plateforme en 2025;25100.0;aidants;calcul Bascule;ref('REF-LIE-AIDANTS-2021')*1e6/ref('REF-LIE-PFR-2025');25135.1351;recalcul concordant
+EVP-PFC4-A1;Rapport d’usage entre grandes et petites entreprises en 2025;5.2;fois;calcul Bascule;ref('REF-PFC-03')/ref('REF-PFC-01');5.199;recalcul concordant
+EVP-PFC4-C1;Baisse des projets entre 2025 et 2026;34.65;%;calcul Bascule;7043/(ref('REF-PFC-15')+7043)*100;34.6451;recalcul concordant
+EVP-PFC4-C1;Projets en moins si le seuil est atteint;3290.0;projets;calcul Bascule;ref('REF-PFC-15')-10000;3286.0;recalcul concordant
+EVP-PFC4-B1;Trésorerie rendue aux PME et microentreprises pour un jour de retard en moins;0.97;milliard d’euros par jour;calcul Bascule;ref('REF-PFC-27')/ref('REF-PFC-28');0.9701;recalcul concordant
+EVP-PFC1-D1;Multiplication entre 2022 et 2025;5.14;fois;calcul Bascule;ref('REF-PFC-26')/251;5.1394;recalcul concordant
+EVP-PRR1-E1;Part des accords d’entreprise mentionnant l’IA dans les deux semaines dépouillées;1.35;%;calcul Bascule;(ref('REF-PRR-039')+ref('REF-PRR-041'))/1928*100;1.3485;recalcul concordant
+EVP-PRR3-A1;Dépense annuelle si le seuil est atteint au coût moyen relevé;63.39;millions d’euros;calcul Bascule;30000*ref('REF-PRR-029')/1e6;63.39;recalcul concordant
+EVP-PCV4-C1;Salariés en moins si le seuil est atteint;3720.0;salariés;calcul Bascule;ref('REF-PCV-21')-42000;3715.0;recalcul concordant
+EVP-PCV4-C1;Baisse entre fin 2022 et fin 2025;8.54;%;calcul Bascule;(1-ref('REF-PCV-21')/ref('REF-PCV-20'))*100;8.5389;recalcul concordant
+EVP-PCV4-D1;Rythme annuel équivalent aux deux premiers mois;258000.0;signalements par an;calcul Bascule;ref('REF-PCV-36')*6;258000.0;recalcul concordant
+EVP-PCV2-A1;Rapport d’usage entre grandes et petites entreprises;6.44;fois;calcul Bascule;ref('REF-PCV-04')/ref('REF-PCV-02');6.4429;recalcul concordant
+EVP-PMC3-C1;Emplois salariés en moins si le seuil est atteint;418.0;emplois;calcul Bascule;ref('REF-PMC-014')-2500;418.0;recalcul concordant
+EVP-PMC2-A1;Part de la recherche dans la publicité numérique au premier semestre 2026;40.96;%;calcul Bascule;ref('REF-PMC-027')/ref('REF-PMC-026')*100;40.9628;recalcul concordant
+EVP-PMC1-C1;Emplois en moins si le seuil est atteint;5890.0;emplois;calcul Bascule;ref('REF-PMC-010')-55000;5886.0;recalcul concordant
+EVP-PA2-D1;Montant correspondant à deux points de plus pour les PME;4.67;milliards d’euros;calcul Bascule;ref('REF-PA-18')*0.02;4.666;recalcul concordant
+EVP-PPO3-A1;Rapport d’usage entre grandes entreprises et petites;6.69;fois;calcul Bascule;ref('REF-PPO-IA-TIR-GE250-FR-2025')/ref('REF-PPO-IA-TIR-10-49-FR-2025');6.6897;recalcul concordant
+EVP-PL1-A1;Rapport d’usage entre grandes et petites entreprises;10.89;fois;calcul Bascule;ref('REF-PL-IA-PLOG-FR-GE250-2025')/ref('REF-PL-IA-PLOG-FR-1049-2025');10.8919;recalcul concordant
+EVP-PL1-C1;Emplois créés entre fin 2019 et fin 2025;26000.0;emplois;calcul Bascule;(ref('REF-PL-EMP-H521-2025T4')-ref('REF-PL-EMP-H521-2019T4'))*1000;26000.0;recalcul concordant
+EVP-PL3-D1;Relèvement de la garantie minimale;61.7;%;calcul Bascule;(ref('REF-PL-GMR-2026')/11.75-1)*100;61.7021;recalcul concordant
+EVP-PL3-C1;Recul de l’intérim du secteur en deux ans;10.39;%;calcul Bascule;(1-ref('REF-PL-INTERIM-HZ-2025T4')/ref('REF-PL-INTERIM-HZ-2024T1'))*100;10.3908;recalcul concordant
+EVP-PI2-C1;Baisse des projets en deux ans;48.79;%;calcul Bascule;-ref('REF-PI-17')/(ref('REF-PI-16')-ref('REF-PI-17'))*100;48.7898;recalcul concordant
+EVP-PI3-C1;Emplois en moins si le seuil est atteint;1270.0;emplois;calcul Bascule;ref('REF-PI-04')-16000;1271.0;recalcul concordant
+EVP-PJ3-B1;Part de la France dans les décisions recensées;0.59;%;calcul Bascule;ref('REF-PJ-033')/ref('REF-PJ-031')*100;0.5915;recalcul concordant
+EVP-PJ3-C1;Élèves-avocats rapportés au nombre d’avocats;5.06;%;calcul Bascule;ref('REF-PJ-008')/ref('REF-PJ-001')*100;5.0612;recalcul concordant
+EVP-PAS1-A1;Coût de la première phase par utilisateur mensuel d’août 2026;17.44;euros;calcul Bascule;ref('REF-PAS-09')/ref('REF-PAS-08');17.4419;recalcul concordant
+EVP-PAS3-C1;Emplois en moins si le seuil est atteint;54700.0;emplois;calcul Bascule;(ref('REF-MET-ISCO-OC41-2025')-900)*1000;54700.0;recalcul concordant

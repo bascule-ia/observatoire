@@ -1,0 +1,220 @@
+{
+  "thematique": "TH-POUVOIR",
+  "fiches": [
+    {
+      "id": "TH-POUVOIR-C1",
+      "evenements": ["EVT-POU-B1"],
+      "chemin": "BR-POU-B",
+      "pourquoi": "C'est la seule conséquence de la thématique adossée à une baisse déjà observée en France, qui touche le financement de toute la production d'information et dont la part due à l'IA reste la principale inconnue.",
+      "consequence": "Moins de recettes publicitaires et d'abonnements pour financer l'information, si les lecteurs obtiennent la réponse sans visiter les sites d'information.",
+      "mecanisme": "Un moteur de recherche affiche un résumé généré par IA en tête des résultats ; une partie des lecteurs lit la réponse sans cliquer ; les sites perdent des visites, donc des recettes publicitaires et des occasions d'abonnement. L'Autorité de la concurrence décrit ce mécanisme comme une « désintermédiation » susceptible de déstabiliser le modèle économique des sites et de réduire la variété ou la qualité de l'offre. Le maillon visites vers recettes n'est pas mesuré.",
+      "touches": "Rédactions nationales d'abord (les titres régionaux reculent moins en octobre 2026), journalistes, lecteurs qui dépendent d'une information produite et vérifiée.",
+      "beneficiaires": "Lecteurs pressés, qui obtiennent une réponse plus rapide ; l'exploitant du moteur, qui garde l'utilisateur sur sa page ; les éditeurs qui signent des accords de licence, s'ils compensent la perte.",
+      "penalises": "Éditeurs dont le modèle repose sur la publicité et l'abonnement, surtout ceux qui dépendent du trafic de recherche ; journalistes et pigistes si les recettes baissent ; lecteurs si l'offre d'information se réduit.",
+      "ampleur": "-19,7 % de visites pour les vingt premières marques d'actualité en octobre 2026 par rapport à octobre 2025 (1,52 milliard contre 1,89 milliard de visites)",
+      "nature_du_chiffre": "effet observé toutes causes",
+      "comparaison": "Monde : le trafic de recherche organique de Google vers plus de 2 500 sites a baissé d'un tiers entre novembre 2024 et novembre 2025, sans que la part due aux résumés par IA soit connue. Les éditeurs interrogés s'attendent à une baisse de 43 % du trafic de recherche en trois ans (anticipation, pas mesure). En France, environ 20 % du trafic des sites de presse vient de Google Search ou Actualités, moins de 1 % des assistants d'IA. Chiffre d'affaires de la presse : 5,9 milliards d'euros en 2023, contre près de 10,4 milliards en 2003.",
+      "formule_et_hypotheses": "Le recul de 19,7 % est une comparaison d'un an sur l'autre établie par un média spécialisé à partir du classement de l'organisme de mesure. Le calcul de Bascule (20 % de trafic issu du moteur, baisse d'un tiers, soit 6,6 % des visites totales) est une simulation qui transpose une mesure mondiale ; il n'est pas une mesure française.",
+      "part_ia": "Non établie. La source signale elle-même une base de comparaison élevée (actualité chargée en octobre 2025) et les fluctuations d'un autre service de recommandation. Le jugement de Bascule (entre un tiers et deux tiers d'une baisse durable, confiance faible) est une hypothèse, non une estimation publiée.",
+      "horizon_evenement": "Octobre 2028 (seuil : -20 % par rapport à octobre 2025).",
+      "debut_des_effets": "Depuis le lancement des résumés par IA en France le 22 juillet 2026, selon la source ; la baisse a commencé avant pour d'autres raisons possibles.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Partielle et conditionnelle : dépend de l'affichage décidé par la plateforme, des accords de rémunération, des décisions des autorités saisies et du comportement des lecteurs. Une rédaction fermée ou un poste supprimé se reconstitue lentement (non mesuré).",
+      "enonces": [
+        {"texte": "Les vingt premières marques d'actualité ont perdu 19,7 % de visites entre octobre 2025 et octobre 2026.", "statut": "constat"},
+        {"texte": "Les marques régionales reculent moins que les marques nationales en octobre 2026.", "statut": "constat"},
+        {"texte": "Environ 20 % du trafic des sites de presse provient du premier moteur et moins de 1 % des assistants d'IA.", "statut": "constat"},
+        {"texte": "Si le trafic venu du moteur reculait d'un tiers, les visites totales baisseraient d'environ 6,6 %.", "statut": "simulation"},
+        {"texte": "Les résumés par IA expliqueraient entre un tiers et deux tiers d'une baisse durable.", "statut": "hypothèse de Bascule"},
+        {"texte": "Une baisse durable des visites réduirait les recettes qui financent les rédactions.", "statut": "effet possible"}
+      ],
+      "acteurs": [
+        {"code": "ACT-ENT-GOOGLE", "type": "décision observée", "levier": "Affichage des résumés par IA, conditions d'exclusion des contenus, accords de droits voisins.", "contraintes": "Engagements devant l'Autorité de la concurrence ; saisines des éditeurs en cours ; droit européen."},
+        {"code": "ACT-APIG-DVP", "type": "influence", "levier": "Négociation collective, saisine de l'Autorité de la concurrence, refus d'indexation.", "contraintes": "Refuser l'indexation pénalise le trafic ; asymétrie d'information ; coût des contentieux."},
+        {"code": "ACT-ADLC", "type": "pouvoir formel", "levier": "Injonctions et sanctions ; avis sur la désintermédiation.", "contraintes": "Délais de procédure et recours ; contrôle après coup."},
+        {"code": "ACT-ARCOM", "type": "pouvoir formel", "levier": "Nouveaux pouvoirs sur les droits voisins, sous réserve de promulgation.", "contraintes": "Texte non encore appliqué ; moyens limités."},
+        {"code": "ACT-MIN-CULTURE", "type": "pouvoir formel", "levier": "Aides à la presse, initiative réglementaire.", "contraintes": "Budget ; liberté de la presse."},
+        {"code": "ACT-USAGERS-DECENTRALISES", "type": "personnes concernées sans représentation", "levier": "Lire le résumé ou cliquer ; aucun décideur unique.", "contraintes": "Choix par défaut fixés par la plateforme."}
+      ],
+      "signaux_observables": [
+        "Classement mensuel des visites des marques d'information par l'organisme de mesure de la diffusion.",
+        "Comparaison entre titres nationaux et régionaux, et entre requêtes avec et sans résumé.",
+        "Décisions de l'Autorité de la concurrence sur la saisine des éditeurs d'août 2026.",
+        "Chiffre d'affaires et recettes numériques de la presse dans les rapports budgétaires."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/themedialeader_acpm_oct2026.txt", "ligne": 65, "citation": "Les 20 premières marques d’actualité perdent 19,7 % de visites.", "ce_que_cela_etablit": "Recul observé, toutes causes, sur un an."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/themedialeader_acpm_oct2026.txt", "ligne": 66, "citation": "Elles totalisent 1,52 milliard de visites, contre 1,89 milliard un an plus tôt", "ce_que_cela_etablit": "Volumes absolus de la comparaison."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/themedialeader_acpm_oct2026.txt", "ligne": 72, "citation": "Les marques régionales tirent leur épingle du jeu.", "ce_que_cela_etablit": "Effet hétérogène : la presse régionale recule moins."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/themedialeader_acpm_oct2026.txt", "ligne": 77, "citation": "Octobre 2025 avait lui aussi été un mois chargé pour l’information", "ce_que_cela_etablit": "Biais de base de comparaison reconnu par la source : la part due à l'IA n'est pas isolée."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/adlc_avis_26a05.txt", "ligne": 2984, "citation": "environ 20 % pour les redirections depuis Google Search ou Actualités106), d’autant que les", "ce_que_cela_etablit": "Dépendance des sites de presse au trafic du moteur."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/adlc_avis_26a05.txt", "ligne": 2987, "citation": "désintermédiation est susceptible de déstabiliser le modèle économique de nombreux sites", "ce_que_cela_etablit": "Mécanisme décrit par l'autorité, au conditionnel : risque, non mesure."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/risj_trends_predictions_2026.txt", "ligne": 488, "citation": "United States, but it is not clear how much of this is down to AI overviews.", "ce_que_cela_etablit": "Même à l'étranger, la part attribuable aux résumés par IA n'est pas établie."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/senat_plf2026_presse.txt", "ligne": 104, "citation": "près de 10,4 milliards d’euros, contre 5,9 milliards en 2023, soit une baisse de 43 % (euros courants).", "ce_que_cela_etablit": "Contexte : modèle économique déjà fragilisé avant l'IA générative."}
+      ],
+      "limites": "La comparaison d'un an sur l'autre est faite par un média à partir du classement, pas par l'organisme lui-même ; aucun groupe de comparaison ; la baisse de 17 % un mois après le lancement est rapportée au conditionnel sans source précisée ; la mesure mondiale de baisse d'un tiers porte sur un panel international, pas sur la France.",
+      "inconnu": "Part de la baisse due aux résumés par IA ; effet sur les recettes publicitaires et les abonnements ; montants des accords de licence ; effet sur l'emploi des journalistes.",
+      "texte_pour_le_lecteur": "Depuis un an, les grands sites d'information français ont perdu environ un cinquième de leurs visites, pendant que les moteurs de recherche affichent des réponses rédigées par IA. On ne sait pas encore quelle part de cette baisse vient de l'IA, ni combien les rédactions perdront en recettes."
+    },
+    {
+      "id": "TH-POUVOIR-C2",
+      "evenements": ["EVT-POU-B3"],
+      "chemin": "BR-POU-B",
+      "pourquoi": "Elle concerne l'ensemble des électeurs lors de l'élection la plus structurante d'ici 2030, avec un effet de défiance qui peut toucher aussi les contenus authentiques et dont la durée est inconnue.",
+      "consequence": "Défiance accrue envers l'information, même sans effet mesurable sur le vote : le doute sur l'authenticité peut toucher aussi les vrais contenus.",
+      "mecanisme": "Des modes opératoires étrangers utilisent l'IA générative pour produire à bas coût de faux sites imitant la presse locale, des contenus reformulés et des hypertrucages, puis les amplifient artificiellement sur les réseaux. Le service de vigilance détecte, caractérise et obtient des retraits auprès des plateformes. L'effet sur la confiance générale n'est pas mesuré : c'est un effet possible, non un constat.",
+      "touches": "Électeurs ; candidats visés ; rédactions, notamment locales, dont l'identité est imitée.",
+      "beneficiaires": "Les auteurs des opérations, si la défiance sert leurs objectifs ; la détection publique renforce la capacité de l'État et des plateformes coopérantes à réagir (bénéfice institutionnel, non mesuré).",
+      "penalises": "Électeurs exposés à des contenus trompeurs ; candidats ciblés ; médias dont la marque est usurpée et dont la crédibilité peut pâtir du doute général.",
+      "ampleur": "non établie",
+      "nature_du_chiffre": "aucune mesure",
+      "comparaison": "Contexte : aux municipales de 2026, quatre ingérences ont été détectées, avec un volume et un impact jugés « très limités » ; près de 200 pages, comptes et sites ont été rendus inaccessibles. Un seul mode opératoire a conduit 77 opérations documentées jusqu'en mars 2025. Depuis 2021, 259 phénomènes manipulatoires documentés, dont 174 liés à des ingérences étrangères. Confiance dans l'information en France : 29 %, niveau inchangé (enquête internationale 2026).",
+      "formule_et_hypotheses": "Aucun calcul d'ampleur. Le ratio de Bascule 174/259 (67,18 %) décrit la composition des phénomènes documentés par un service, pas une fréquence dans la population ni un effet.",
+      "part_ia": "Pour la détection d'une opération utilisant l'IA générative, par construction ; pour un effet sur le résultat du vote ou sur la confiance, non établie (aucune étude causale).",
+      "horizon_evenement": "Rapports publiés avant fin 2027, campagne présidentielle du premier semestre 2027.",
+      "debut_des_effets": "Opérations utilisant l'IA générative déjà observées depuis 2025 (faux sites de presse locale enregistrés dès février 2025).",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Inconnue. Les retraits de contenus sont rapides ; une perte de confiance, si elle survient, n'a pas de durée documentée dans les pièces.",
+      "enonces": [
+        {"texte": "Plus d'une centaine de noms de domaine imitant des sites de presse locaux, alimentés par des articles reformulés par IA générative, ont été documentés lors des municipales.", "statut": "constat"},
+        {"texte": "Le volume et l'impact des ingérences détectées aux municipales de 2026 sont jugés très limités par le service de vigilance.", "statut": "constat"},
+        {"texte": "Le service de vigilance anticipe une accentuation de la menace pour la présidentielle de 2027.", "statut": "constat"},
+        {"texte": "Les phénomènes liés à des ingérences étrangères représentent 67,18 % des phénomènes documentés depuis 2021.", "statut": "calcul"},
+        {"texte": "La multiplication des faux contenus pourrait faire douter aussi des contenus authentiques.", "statut": "effet possible"}
+      ],
+      "acteurs": [
+        {"code": "ACT-SGDSN-VIGINUM", "type": "pouvoir formel", "levier": "Détecter, caractériser, rendre public, signaler aux plateformes.", "contraintes": "Pas de pouvoir de blocage propre ; liberté d'expression."},
+        {"code": "ACT-ARCOM", "type": "pouvoir formel", "levier": "Coordination pour les services numériques, régulation des plateformes en période électorale.", "contraintes": "Compétence partagée avec la Commission européenne pour les très grandes plateformes."},
+        {"code": "ACT-CC", "type": "pouvoir formel", "levier": "Juge de l'élection présidentielle : peut apprécier l'effet sur le résultat.", "contraintes": "Effet causal très difficile à établir."},
+        {"code": "ACT-ENT-META", "type": "décision observée", "levier": "Modération et retrait de comptes inauthentiques.", "contraintes": "Coopération volontaire au-delà des obligations du règlement européen."},
+        {"code": "ACT-ENT-X", "type": "décision observée", "levier": "Modération, accès des chercheurs, déploiement d'un assistant génératif.", "contraintes": "Enquêtes européennes en cours."},
+        {"code": "ACT-UE-DEMOCRATIE", "type": "influence", "levier": "Initiatives européennes de protection des élections.", "contraintes": "Compétences partagées avec les États."},
+        {"code": "ACT-USAGERS-DECENTRALISES", "type": "personnes concernées sans représentation", "levier": "Partager ou non, vérifier ou non.", "contraintes": "Information asymétrique face à des contenus imitant des médias."}
+      ],
+      "signaux_observables": [
+        "Rapport du service de vigilance sur la présidentielle de 2027.",
+        "Décisions et observations du juge de l'élection.",
+        "Niveau de confiance dans l'information dans l'enquête internationale annuelle.",
+        "Nombre de sites et comptes rendus inaccessibles pendant la campagne."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/viginum_municipales_2026.txt", "ligne": 378, "citation": "l’enregistrement de plus d’une centaine de noms de domaine en « .fr » imitant des sites de presse locaux", "ce_que_cela_etablit": "Usurpation de l'identité de la presse locale."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/viginum_municipales_2026.txt", "ligne": 379, "citation": "et alimentés par des articles de presse reformulés par des outils d’intelligence artificielle générative.", "ce_que_cela_etablit": "Usage observé de l'IA générative dans une opération."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/viginum_municipales_2026.txt", "ligne": 1106, "citation": "Dans le cadre de cette coopération essentielle avec les acteurs du numérique, près de 200 pages,", "ce_que_cela_etablit": "Réponse effective : retraits obtenus des plateformes."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/viginum_municipales_2026.txt", "ligne": 1119, "citation": "Bien que le volume et l’impact des ingérences numériques étrangères détectées durant les élections", "ce_que_cela_etablit": "Impact jugé très limité aux municipales (phrase suivante)."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/viginum_municipales_2026.txt", "ligne": 1124, "citation": "nouveaux acteurs et phénomènes, une accentuation de la menace d’ingérence numérique étrangère est", "ce_que_cela_etablit": "Anticipation publique d'une menace accrue pour 2027."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/viginum_storm1516.txt", "ligne": 63, "citation": "S’appuyant sur l’analyse de 77 opérations informationnelles documentées par VIGINUM et conduites", "ce_que_cela_etablit": "Persistance d'un même mode opératoire."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/viginum_storm1516.txt", "ligne": 72, "citation": "en Allemagne. Pour ce faire, le mode opératoire diffuse généralement des deepfakes, ainsi que des", "ce_que_cela_etablit": "Usage d'hypertrucages par ce mode opératoire."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/hcsp_bouclier_ingerences_2026.txt", "ligne": 72, "citation": "documenté 259 phénomènes manipulatoires dont 174 liés à des ingérences étrangères", "ce_que_cela_etablit": "Base du ratio calculé par Bascule."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/risj_dnr2026.txt", "ligne": 7868, "citation": "Trust remains unchanged at the low level of 29%, but France’s relative", "ce_que_cela_etablit": "Niveau de confiance de départ, sans lien établi avec l'IA."}
+      ],
+      "limites": "Les pièces documentent des opérations détectées, pas leur audience ni leur effet ; la confiance dans l'information est mesurée par sondage, sans attribution à l'IA ; aucune étude causale de l'effet d'un hypertrucage sur un vote n'a été trouvée.",
+      "inconnu": "Effet sur la confiance générale et sur le vote ; part des opérations non détectées ; audience réelle des faux sites.",
+      "texte_pour_le_lecteur": "Des opérations étrangères utilisent déjà l'IA pour fabriquer de faux sites d'information locaux, et les services de l'État s'attendent à davantage de tentatives pour la présidentielle de 2027. Leur effet sur le vote n'est pas mesuré, mais le doute qu'elles installent peut aussi toucher les vraies informations."
+    },
+    {
+      "id": "TH-POUVOIR-C3",
+      "evenements": ["EVT-POU-A3"],
+      "chemin": "BR-POU-A",
+      "pourquoi": "Elle touche toute personne présente dans l'espace public, peut devenir durable par la loi et repose sur une efficacité que l'évaluation officielle juge non démontrée.",
+      "consequence": "Surveillance algorithmique de l'espace public étendue sans preuve d'efficacité générale.",
+      "mecanisme": "Des traitements algorithmiques analysent automatiquement les images de caméras pour détecter des événements prédéterminés. L'expérimentation, prévue jusqu'au 31 mars 2025, a été reportée deux fois, désormais au 31 décembre 2030, et étendue à des bâtiments et lieux exposés à des risques graves. Le Conseil constitutionnel a validé l'extension avec une réserve limitant chaque autorisation à trois mois renouvelables.",
+      "touches": "Personnes présentes dans les lieux concernés ; forces et services de sécurité ; préfectures qui autorisent.",
+      "beneficiaires": "Services de sécurité et opérateurs de transport, qui y voient un « intérêt réel » selon l'évaluation ; prestataires techniques.",
+      "penalises": "Personnes observées, sans représentation dans la décision d'autorisation ; personnes en situation de rue signalées à tort comme objets abandonnés selon une association (signalement non vérifié dans les pièces primaires).",
+      "ampleur": "non établie",
+      "nature_du_chiffre": "aucune mesure",
+      "comparaison": "Lors de l'expérimentation des Jeux olympiques, le dispositif a été testé sur une trentaine d'événements dans environ 70 lieux, sur neuf mois environ ; l'évaluation fait état d'un « intérêt opérationnel limité » et de performances inégales selon les cas d'usage. Contexte : l'autorité de protection des données a mené 323 contrôles en 2025, tous domaines confondus.",
+      "formule_et_hypotheses": "Aucun calcul. Le nombre d'autorisations préfectorales délivrées depuis l'extension n'est pas connu.",
+      "part_ia": "Par construction : le dispositif est un traitement algorithmique des images.",
+      "horizon_evenement": "Avant le 31 décembre 2030 ; rapport d'évaluation au Parlement au plus tard le 30 septembre 2030.",
+      "debut_des_effets": "Expérimentation depuis 2024 ; extension en vigueur depuis août 2026.",
+      "duree_des_effets": "inconnue",
+      "reversibilite": "Juridiquement réversible tant que le dispositif reste expérimental ; une pérennisation rendrait le retour en arrière dépendant d'une nouvelle loi. Les reports successifs indiquent une tendance à prolonger plutôt qu'à arrêter (constat de calendrier, pas de prévision).",
+      "enonces": [
+        {"texte": "Le terme de l'expérimentation est reporté au 31 décembre 2030 et son champ étendu à certains bâtiments et lieux ouverts au public.", "statut": "constat"},
+        {"texte": "Le Conseil constitutionnel a limité à trois mois renouvelables la durée de chaque autorisation pour ces lieux.", "statut": "constat"},
+        {"texte": "L'évaluation de l'expérimentation conclut qu'elle ne permet pas de se prononcer de façon générale sur la pertinence du recours à l'IA en vidéoprotection.", "statut": "constat"},
+        {"texte": "Une pérennisation étendrait durablement une surveillance dont l'efficacité générale n'est pas démontrée.", "statut": "effet possible"}
+      ],
+      "acteurs": [
+        {"code": "ACT-MIN-INTERIEUR", "type": "pouvoir formel", "levier": "Arrêté fixant la liste des lieux ; projet de pérennisation ; rapport d'évaluation.", "contraintes": "Réserve du Conseil constitutionnel ; règlement européen sur l'IA."},
+        {"code": "ACT-PARL-LOIS", "type": "pouvoir formel", "levier": "Prolonger, pérenniser ou laisser s'éteindre l'expérimentation.", "contraintes": "Contrôle de constitutionnalité."},
+        {"code": "ACT-CC", "type": "pouvoir formel", "levier": "Réserves d'interprétation, censure.", "contraintes": "Saisine nécessaire."},
+        {"code": "ACT-CNIL", "type": "pouvoir formel", "levier": "Contrôles et sanctions sur les traitements.", "contraintes": "Moyens : 323 contrôles en 2025 tous domaines confondus."},
+        {"code": "ACT-SOCIETE-CIVILE", "type": "influence", "levier": "Contentieux, publication d'analyses.", "contraintes": "Publication parfois tardive des arrêtés, selon les requérants."},
+        {"code": "ACT-USAGERS-DECENTRALISES", "type": "personnes concernées sans représentation", "levier": "Aucun dans la décision d'autorisation ; recours possible devant le juge des référés.", "contraintes": "Très faibles remontées du public selon l'évaluation."}
+      ],
+      "signaux_observables": [
+        "Nombre et durée des autorisations préfectorales publiées.",
+        "Arrêté fixant la liste des bâtiments et lieux concernés.",
+        "Rapport d'évaluation remis au Parlement avant le 30 septembre 2030.",
+        "Dépôt d'un projet de loi de pérennisation ou d'extension."
+      ],
+      "passages": [
+        {"fichier": "preuves-v11/lot12-pouvoir-acteurs/sources/cc_2026-915-DC.txt", "ligne": 1068, "citation": "Les dispositions contestées reportent au 31 décembre 2030 le terme de l'expérimentation prévue.", "ce_que_cela_etablit": "Nouveau terme de l'expérimentation."},
+        {"fichier": "preuves-v11/lot12-pouvoir-acteurs/sources/cc_2026-915-DC.txt", "ligne": 1066, "citation": "il procède toutefois à une analyse systématique et automatisée de ces images de nature à augmenter considérablement", "ce_que_cela_etablit": "Le juge reconnaît l'intensification de la surveillance par le traitement."},
+        {"fichier": "preuves-v11/lot12-pouvoir-acteurs/sources/cc_2026-915-DC.txt", "ligne": 1077, "citation": "la durée de l'autorisation de ces traitements algorithmiques ne saurait excéder trois mois", "ce_que_cela_etablit": "Réserve limitant chaque autorisation."},
+        {"fichier": "preuves-v11/lot12-pouvoir-acteurs/sources/leto_ripost.txt", "ligne": 93, "citation": "l'expérimentation devait s'achever le 31 mars 2025 et avait déjà été reportée au 31 décembre 2027", "ce_que_cela_etablit": "Deux reports successifs."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/bdt_vsa_bilan.txt", "ligne": 428, "citation": "Certes, le rapport fait à ce stade état d’un \"intérêt opérationnel limité\" du dispositif", "ce_que_cela_etablit": "Efficacité jugée limitée par l'évaluation officielle (rapportée par la presse spécialisée)."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/bdt_vsa_bilan.txt", "ligne": 432, "citation": "le dispositif n’aura ainsi été testé que sur une trentaine d’événements, dans environ 70 lieux différents.", "ce_que_cela_etablit": "Base d'évaluation étroite."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/bdt_vsa_bilan.txt", "ligne": 439, "citation": "ne permet en aucun cas de se prononcer de façon générale sur la pertinence du recours à l’IA en matière de vidéoprotection", "ce_que_cela_etablit": "Absence de preuve générale d'efficacité, selon l'évaluation."},
+        {"fichier": "preuves-v11/lot12-pouvoir-donnees/sources/cnil_rapport_annuel_2025.txt", "ligne": 213, "citation": "Au total, la CNIL a mené 323 contrôles et a rendu 259 décisions", "ce_que_cela_etablit": "Capacité de contrôle de l'autorité, tous domaines confondus."}
+      ],
+      "limites": "Le rapport d'évaluation n'a pas été lu directement : il est connu par un article de presse spécialisée et une association ; l'article de presse date de février 2025, avant l'extension ; aucune donnée sur les autorisations délivrées depuis août 2026.",
+      "inconnu": "Nombre d'autorisations délivrées et lieux concernés ; taux de fausses alertes ; effet sur la délinquance ou la sécurité ; effet dissuasif sur les libertés.",
+      "texte_pour_le_lecteur": "L'analyse automatique des images de caméras dans l'espace public, d'abord testée pour les Jeux olympiques, est prolongée jusqu'à fin 2030 et étendue à des bâtiments exposés à des risques graves. L'évaluation officielle n'a pas permis de démontrer son utilité de façon générale, et le nombre de lieux équipés n'est pas connu."
+    }
+  ],
+  "lecture_horizontale": {
+    "transformation": "La thématique décrit un déplacement de l'accès à l'information vers des réponses produites par quelques plateformes, qui fragilise le financement de la presse, et parallèlement une extension progressive d'outils algorithmiques de surveillance et de manipulation. Les contre-pouvoirs (autorités, juge, règles européennes) existent mais agissent après coup.",
+    "conditions_et_bifurcations": [
+      "Si la baisse des visites se confirme et que la part due aux résumés par IA est établie, la question de la rémunération des éditeurs devient centrale ; si la baisse se résorbe, l'effet reste conjoncturel.",
+      "Si l'autorité de régulation fixe une rémunération ou si les accords de licence se multiplient, une partie de la perte peut être compensée, mais surtout pour les grands titres.",
+      "Si la présidentielle de 2027 connaît une ingérence majeure jugée significative, la régulation des plateformes peut se durcir ; sinon, le dispositif actuel reste la référence.",
+      "Si le Parlement pérennise la vidéoprotection algorithmique avant fin 2030, la surveillance devient durable ; s'il la laisse s'éteindre, l'extension reste temporaire."
+    ],
+    "evenements_et_reference": [
+      {"evenement": "EVT-POU-A1", "estimation_de_reference_pct": 55},
+      {"evenement": "EVT-POU-A2", "estimation_de_reference_pct": 20},
+      {"evenement": "EVT-POU-A3", "estimation_de_reference_pct": 55},
+      {"evenement": "EVT-POU-B1", "estimation_de_reference_pct": 55},
+      {"evenement": "EVT-POU-B2", "estimation_de_reference_pct": 40},
+      {"evenement": "EVT-POU-B3", "estimation_de_reference_pct": 85},
+      {"evenement": "EVT-POU-B4", "estimation_de_reference_pct": 30},
+      {"evenement": "EVT-POU-C1", "estimation_de_reference_pct": 45},
+      {"evenement": "EVT-POU-C2", "estimation_de_reference_pct": 50},
+      {"evenement": "EVT-POU-C3", "estimation_de_reference_pct": 55},
+      {"evenement": "EVT-POU-D1", "estimation_de_reference_pct": 35}
+    ],
+    "consequences_et_ampleur": "Un seul chiffre d'effet observé (toutes causes) : -19,7 % de visites des vingt premières marques d'actualité en un an. Les autres conséquences retenues n'ont aucune mesure d'ampleur : la défiance liée aux ingérences et l'extension de la surveillance sont documentées par des faits institutionnels (opérations détectées, lois, décisions), pas par des effets mesurés sur la population.",
+    "acteurs_et_leviers": "Les plateformes décident seules de l'affichage ; les éditeurs négocient collectivement mais dépendent du moteur dominant ; l'Autorité de la concurrence, l'autorité de régulation de l'audiovisuel et du numérique et la Commission européenne sanctionnent après coup ; le service de vigilance détecte sans bloquer ; le Parlement et le gouvernement décident du sort de la vidéoprotection algorithmique sous le contrôle du Conseil constitutionnel ; les lecteurs et les personnes filmées n'ont pas de représentation propre.",
+    "signaux_et_sources": "Classement mensuel des visites des marques d'information ; enquête internationale annuelle sur l'information numérique (confiance, usage des assistants) ; rapports du service de vigilance ; décisions des autorités de concurrence et de régulation ; autorisations préfectorales et rapport d'évaluation de 2030.",
+    "pour_qui_favorable_ou_defavorable": "Favorable aux plateformes qui retiennent l'utilisateur, aux lecteurs pressés, aux grands éditeurs signataires d'accords et aux services de sécurité ; défavorable aux rédactions dépendantes du trafic de recherche, aux petits titres absents des accords, aux pigistes, aux électeurs exposés aux contenus trompeurs et aux personnes observées dans l'espace public.",
+    "liens_avec_d_autres_thematiques": [
+      {"vers": "TH-VALEUR", "type": "mécanisme plausible", "appui": "Lien déjà examiné entre information et revenus : résumés par IA, trafic des éditeurs, financement de l'information ; trafic mesuré, financement non mesuré.", "incertitude": "Part de la baisse due à l'IA non établie.", "risque_de_double_compte": "Élevé si la perte de recettes de la presse est comptée à la fois comme effet sur l'information et comme effet sur la répartition de la valeur."},
+      {"vers": "TH-EMPLOI", "type": "mécanisme plausible", "appui": "Lien déjà examiné entre automatisation et pertes de revenus d'exportation de services (pays prestataires) ; baisse possible du nombre de journalistes.", "incertitude": "Dans le cas daté, la règle du pays client pèse autant que l'automatisation ; part de l'IA faible à l'horizon pour les journalistes.", "risque_de_double_compte": "Moyen : les emplois de journalistes et de centres d'appels ne doivent être comptés qu'une fois."},
+      {"vers": "TH-LIENS", "type": "rapprochement thématique", "appui": "Défiance envers l'information et isolement relationnel relèvent tous deux de la cohésion sociale.", "incertitude": "Aucun lien causal documenté dans les pièces.", "risque_de_double_compte": "Faible."},
+      {"vers": "TH-ORGANISATIONS", "type": "rapprochement thématique", "appui": "Lien déjà examiné : les agents deviennent des intermédiaires et favorisent la concentration ; même mécanisme de désintermédiation que pour la presse, décrit par l'Autorité de la concurrence pour le commerce en ligne.", "incertitude": "Volumes du commerce par agents non mesurés.", "risque_de_double_compte": "Faible si la presse et le commerce sont traités séparément."}
+    ]
+  },
+  "remarques_d_audit": [
+    {"evenement": "EVT-POU-B1", "type": "grandeur fragile", "constat": "Le recul de 19,7 % est une comparaison d'un an sur l'autre établie par un média à partir du classement de l'organisme de mesure, sur une base d'octobre 2025 que la source juge élevée ; le seuil de -20 % est presque atteint dès octobre 2026, ce qui rend l'événement sensible aux variations d'actualité plus qu'à l'effet des résumés par IA."},
+    {"evenement": "EVT-POU-B3", "type": "autre", "constat": "La définition emboîte deux événements (constat d'une opération utilisant l'IA, puis jugement d'un effet significatif sur le résultat) mais ne porte qu'une estimation de référence ; il n'est pas dit à quel des deux événements elle s'applique."},
+    {"evenement": "EVT-POU-A3", "type": "titre qui surinterprète", "constat": "Le titre parle de pérennisation, alors que la définition inclut aussi l'extension des usages au-delà de l'expérimentation ; or la loi d'août 2026 a déjà étendu le champ (bâtiments et lieux exposés) tout en restant expérimentale. La frontière entre extension expérimentale et extension au sens de l'événement est à préciser."},
+    {"evenement": "EVT-POU-C1", "type": "source qui ne mesure pas l'objet", "constat": "La conséquence négative cite une chute de 85 % au Canada : la pièce trouvée mesure l'engagement sur les pages d'un réseau social des médias locaux après un blocage décidé par la plateforme en réaction à une loi, pas l'audience totale ni une décision d'autorité fixant une rémunération ; la transposition à la France suppose un comportement identique de la plateforme."},
+    {"evenement": "EVT-POU-A2", "type": "source qui ne mesure pas l'objet", "constat": "La série utilisée mesure des pages vues issues de la recherche, pas le nombre de requêtes ; elle ne capte pas les questions posées directement aux assistants, qui sont l'objet de l'événement."}
+  ],
+  "quebec_canada": "Apport limité. Le document de transposition Québec-Canada ne traite pas de la presse ni des ingérences ; il propose seulement une correspondance thématique (internet, confiance, biais) avec l'information et la démocratie. Une pièce du corpus documente le blocage des nouvelles canadiennes par un grand réseau social en août 2023, après une loi sur la rémunération : l'engagement sur les pages des médias a baissé d'environ 64 % pour les nationaux et 85 % pour les locaux. Transposition à la France seulement sous conditions : en France, l'obligation repose sur les droits voisins et le droit européen, la plateforme a jusqu'ici négocié plutôt que bloqué, et la mesure porte sur l'engagement sur un réseau social, non sur l'audience totale.",
+  "pieces_manquantes": [
+    "Rapport d'évaluation officiel de l'expérimentation de vidéoprotection algorithmique (connu seulement par la presse spécialisée et une association).",
+    "Classement mensuel de l'organisme de mesure de la diffusion en données brutes (connu par un article de presse).",
+    "Liste et nombre des autorisations préfectorales délivrées depuis août 2026.",
+    "Mesure française du trafic avec groupe de comparaison depuis le lancement des résumés par IA."
+  ],
+  "recherches_infructueuses": [
+    "Aucune recherche en ligne effectuée ; recherche locale d'une étude causale de l'effet d'un hypertrucage sur un vote : aucune pièce trouvée.",
+    "Recherche locale d'une mesure de la confiance attribuée à l'IA ou aux ingérences en France : aucune pièce trouvée."
+  ],
+  "ce_qui_n_a_pas_ete_fait": "Les conséquences des chemins A (dépendance à peu de fournisseurs, fracture d'âge et de diplôme), C (règles et contre-pouvoirs) et D (pays d'externalisation) n'ont pas fait l'objet d'une fiche ; les pièces des événements correspondants n'ont pas été relues. Le rapport d'évaluation de la vidéoprotection et la source primaire de la baisse de 17 % un mois après le lancement n'ont pas été consultés. Aucune recherche en ligne."
+}

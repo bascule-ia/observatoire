@@ -1,0 +1,7 @@
+# B1a — chemins : 21 critères de constat insuffisants et 4 seuils ouverts
+Lis d'abord COMMUN.md (même dossier), puis /home/user/bascule_paquet/opus-2026-11-29/recu/chemins/MANDAT-CHEMINS.md, EXEMPLE-COMPLET.md, DICTIONNAIRE-DES-CHAMPS.csv.
+Entrées : RELECTURE-DES-87-DEFINITIONS.csv (recu/chemins ; les 21 lignes au verdict « à corriger : critère de constat insuffisant ») et la base v5 (COMMUN.md). La v5 a déjà intégré le lot « antécédents des 9 événements un cas » (B/base/antecedents-9) : ne le refais pas.
+1. Pour chacune des 21 définitions : propose un critère de constat tenable (source qui publiera, série ou document précis, règle de lecture, ce qui compte / ne compte pas), en vérifiant que la source existe et publie bien ce champ (lien ou pièce + passage) ; sinon conclus « sans indicateur honnête » et dis pourquoi. Texte exact avant / texte proposé après.
+2. Les 4 seuils encore ouverts : repère-les (champ seuil_fixe_le, conditions « seuil … à relire », observations de la relecture) ; dis précisément lesquels sont les 4 et pour chacun propose un seuil argumenté par le dernier niveau mesuré (source + passage) et la tendance, avec l'avant/après. Aucune probabilité.
+Sortie : /home/user/bascule_paquet/opus-2026-11-29/B/resultats/B1a.csv (UTF-8, `;`) colonnes : chemin;objet (critère|seuil);verdict;texte avant (exact);texte proposé après;source attendue;preuve que la source publie ce champ (passage exact);fichier ou URL;territoire;limites;profondeur de lecture
+Pages en ligne : /home/user/bascule_paquet/opus-2026-11-29/B/resultats/sources/B1a/
