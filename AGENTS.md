@@ -75,6 +75,7 @@ python3 -B echanges/outils/titulaires_opus.py        # titulaires vérifiés →
 python3 -B echanges/outils/installer_presentation_opus.py   # accueil + explorateur-horizontal-data
 python3 -B echanges/outils/ajuster_presentation_clement.py  # page « Qui je suis »
 python3 -B echanges/outils/harmoniser_rubriques.py          # en-tête, pied de page et licence communs
+python3 -B echanges/outils/ouvrir_referencement.py         # adresses canoniques, aperçus de lien, robots.txt, sitemap.xml
 ```
 
 Contrôles :
