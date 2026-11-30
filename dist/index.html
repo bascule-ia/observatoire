@@ -513,8 +513,6 @@ function links(){
   svg.innerHTML=out;
 }
 
-// Téléphone : l'arbre se lit de haut en bas ; après un choix, on descend à l'étape suivante.
-const suivant=sel=>{if(matchMedia('(max-width:700px)').matches)$(sel)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})};
 function act(t){
   if(!t.dataset.ch&&!t.dataset.ev&&!t.dataset.tr)derniereCarte=null;
   if(t.dataset.tr){const id=t.dataset.tr;if(S.tr===id&&derniereCarte==='tr:'+id){openDrawer('transparence:'+id);return true}S.tr=id;derniereCarte='tr:'+id;render();document.querySelector('[data-tr="'+CSS.escape(id)+'"]')?.focus({preventScroll:true});return true}
@@ -527,6 +525,8 @@ function act(t){
   if(t.dataset.ev){const id=t.dataset.ev;if(S.ev===id&&derniereCarte==='ev:'+id){openDrawer('ev:'+id);return true}S.ev=id;derniereCarte='ev:'+id;render();document.querySelector('[data-ev="'+CSS.escape(id)+'"]')?.focus({preventScroll:true});suivant('#c4');return true}
   return false;
 }
+// Téléphone : l'arbre se lit de haut en bas ; après un choix, on descend à l'étape suivante.
+function suivant(sel){if(typeof matchMedia!=='function'||!matchMedia('(max-width:700px)').matches)return;document.querySelector(sel)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}
 document.addEventListener('click',ev=>{
   if(ev.target.closest('#dx')||ev.target.id==='scrim'){closeDrawer();return}
   const t=ev.target.closest('[data-f],[data-go],[data-ch],[data-ev],[data-tr],[data-k],[data-p],#e-act,#e-cq');if(t)act(t);
