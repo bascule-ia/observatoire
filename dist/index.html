@@ -91,6 +91,19 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
 .btn:hover{background:var(--mark);color:var(--mark-ink);border-color:var(--mark)}
 .prec{border-top:1px solid var(--line);padding:18px 0 40px;font-size:15px;color:var(--muted);max-width:80ch}
 .pied{border-top:1px solid var(--line);padding-block:18px 28px;font-size:14px;color:var(--muted)}.pied p{margin:0}
+/* premier pas, pour qui découvre */
+.pas{margin:26px 0 0;border:2px solid var(--line);max-width:760px}
+.pas>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none}
+.pas>summary::-webkit-details-marker{display:none}
+.pas>summary::before{content:"+";display:inline-block;width:1.2em;color:var(--mark)}
+.pas[open]>summary::before{content:"−"}
+.pas-corps{padding:0 16px 14px 36px}
+.pas-corps p{margin:0 0 10px;max-width:62ch}
+.exemple{border-left:3px solid var(--mark);padding:2px 0 2px 14px;margin:14px 0}
+.exemple .btn{margin-top:4px}
+.mot{all:unset;cursor:help;border-bottom:2px dotted currentColor}
+.mot:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.bulle{position:absolute;z-index:70;background:var(--ink);color:var(--paper);padding:10px 12px;font-size:15px;line-height:1.4;box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}
 /* animations */
 @media(prefers-reduced-motion:no-preference){
  .q.entre{animation:entre .5s cubic-bezier(.2,.7,.2,1) both}
@@ -132,6 +145,17 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
 <main class="wrap">
  <section class="intro"><h1>Avant de décider, voyez ce que l’IA peut changer.</h1>
  <p>Répondez à quelques questions. Chaque réponse s’ajoute à la ligne, jusqu’à ce qui peut arriver, pour qui, et qui peut agir. Sources à l’appui, gratuit et ouvert.</p></section>
+ <details class="pas" id="premier-pas">
+  <summary>Nouveau sur le sujet&nbsp;? Commencez ici</summary>
+  <div class="pas-corps">
+   <p><b>L’IA</b>, ou intelligence artificielle, ce sont des programmes qui font des choses que seuls les humains faisaient&nbsp;: écrire un texte, répondre à une question, reconnaître un visage sur une photo.</p>
+   <p>Quand des entreprises, des écoles ou des services publics se mettent à les utiliser, cela peut changer le travail des gens, ce qu’ils gagnent, leur santé, ou qui décide de quoi.</p>
+   <p>Ce site rassemble ce que l’on sait, sources à l’appui&nbsp;: ce qui pourrait arriver, avec quelle chance, pour qui, et qui peut agir.</p>
+   <div class="exemple"><p><b>Un exemple.</b> Un programme écrit et trie le courrier d’un bureau à la place des secrétaires. On gagne du temps. Mais qui relit avant l’envoi&nbsp;? Et que deviennent les personnes qui faisaient ce travail&nbsp;?</p>
+   <button class="btn" type="button" id="voir-exemple">Voir cet exemple</button></div>
+   <p class="small">Les mots soulignés en pointillé s’expliquent quand on les touche.</p>
+  </div>
+ </details>
  <div class="entrees" id="entrees" role="group" aria-label="Choisir une entrée"></div>
  <div class="rail" id="rail"></div>
  <p class="chg" id="retour" aria-live="polite"></p>
@@ -180,6 +204,16 @@ function rail(){const E=etapes().filter(([k])=>k!=='mode'),c=courante();if(!S.mo
   requestAnimationFrame(()=>r.style.setProperty('--p',i/(E.length-1)))}
 
 function opt(i,v,t,d,m,cls){return `<li><button class="opt ${cls||''}" data-v="${esc(v)}" style="--i:${i}"><span class="k">${i+1}</span><span class="t">${esc(t)}</span>${d?`<span class="d">${esc(d)}</span>`:''}${m?`<span class="m">${m}</span>`:''}</button></li>`}
+const MOTS={
+ probabilite:'La chance qu’une chose arrive, de 0 % (jamais) à 100 % (sûr). 50 %, c’est une chance sur deux, comme pile ou face.',
+ evenement:'Un fait précis que l’on pourra vérifier à une date donnée. Par exemple : « au moins 25 % des grandes entreprises recrutent avec l’IA en 2027 ».',
+ fourchette:'L’écart entre l’estimation la plus basse et la plus haute. Plus elle est large, moins on est sûr.',
+ confiance:'À quel point les sources sont solides pour faire cette estimation : faible, moyenne ou forte.',
+ echeance:'La date à laquelle on saura si l’événement s’est produit.',
+ chemin:'Une décision possible face à l’IA, et ce qu’elle entraîne. Il y a toujours plusieurs chemins, y compris ne rien changer.',
+ acteur:'Une personne ou une organisation qui a le pouvoir d’agir : une entreprise, un ministère, un syndicat, une autorité de contrôle…',
+ attribuable:'La part d’un changement qui vient vraiment de l’IA, et pas d’autre chose comme la crise ou les prix.'};
+const g=(mot,k)=>`<button type="button" class="mot" data-mot="${k}">${mot}</button>`;
 function question(k){
   let h='',aide='',o=[],note='';
   if(k==='mode')return '<p class="aide" id="q" style="margin:16px 0 30px">Choisissez une des deux entrées pour commencer. Vous pourrez changer à tout moment.</p>';
@@ -189,11 +223,11 @@ function question(k){
     o=fnO().pr.map((p,i)=>opt(i,p.id,p.t,'',pl(p.ch.length,'décision possible')))}
   if(k==='cq'){h='Quel enjeu vous intéresse ?';aide='Quinze familles d’effets possibles de l’IA sur la société.';
     o=D.cq.map((g,i)=>opt(i,g.id,g.t,'',pl(g.ev.length,'événement chiffré')))}
-  if(k==='ch'){if(S.mode==='act'){h='Que décide l’organisation face à l’IA ?';aide='Pour cette tâche, plusieurs décisions sont possibles. Chacune ouvre un chemin différent.';
+  if(k==='ch'){if(S.mode==='act'){h='Que décide l’organisation face à l’IA ?';aide='Pour cette tâche, plusieurs décisions sont possibles. Chacune ouvre un '+g('chemin','chemin')+' différent.';
       o=prO().ch.map((id,i)=>{const c=D.chem[id];return opt(i,id,c.t,c.r,c.ev.length?pl(c.ev.length,'événement chiffré'):'Pas encore d’événement chiffré propre',c.ev.length?'':'vide')})}
     else{h='Par où cet effet peut-il passer ?';aide='Les événements de cet enjeu, regroupés selon le domaine où ils se jouent.';
       o=groupes(cqO()).map((g,i)=>opt(i,g.id,g.t,g.r,pl(g.ev.length,'événement')))}}
-  if(k==='ev'){const P=pool();h='Qu’est-ce qui peut arriver ?';aide='Chaque événement est précis et daté. Le chiffre dit la chance qu’il se produise, selon les sources réunies.';
+  if(k==='ev'){const P=pool();h='Qu’est-ce qui peut arriver ?';aide='Chaque '+g('événement','evenement')+' est précis et daté. Le chiffre est sa '+g('probabilité','probabilite')+' : la chance qu’il se produise, selon les sources réunies.';
     if(P.trans)note='Ce chemin n’a pas encore d’événement chiffré à lui seul. Voici ce qui concerne toute la tâche, quel que soit le choix.';
     o=P.ev.map((id,i)=>{const e=D.ev[id],q=probEv(e);return opt(i,id,e.t,e.d,q?`<b>${q.p} %</b> ${mots(q.p)} · ${esc(e.ech||'')}`:'Probabilité non estimée')})}
   return `<div class="q" id="q"><h2>${h}</h2><p class="aide">${aide}</p>${note?`<p class="note">${esc(note)}</p>`:''}<ul class="opts">${o.join('')}</ul></div>`;
@@ -206,13 +240,13 @@ function resultat(){const e=D.ev[S.ev],q=probEv(e);const dec=S.mode==='act'?D.de
   return `<div class="q res" id="q"><p class="small" style="margin:0 0 6px">Ce qui peut arriver</p><h2>${esc(e.t)}</h2>${ctx}
    ${q?`<div class="chance"><span class="pc">${q.p} %</span><span class="mots">${mots(q.p)}${q.txt?' · '+esc(q.txt):''}</span></div>
    <div class="bar" role="img" aria-label="${q.p} %, fourchette ${q.lo} à ${q.hi} %"><i style="left:${q.lo}%;width:${Math.max(q.hi-q.lo,1)}%"></i><b style="left:calc(${q.p}% - 2px)"></b></div>
-   <p class="small">Fourchette de jugement ${q.lo} à ${q.hi} % · confiance ${esc(e.cf||'non précisée')} · échéance : ${esc(e.ech||'')}</p>`:'<p class="small">Probabilité non estimée.</p>'}
+   <p class="small">${g('Fourchette','fourchette')} de jugement ${q.lo} à ${q.hi} % · ${g('confiance','confiance')} ${esc(e.cf||'non précisée')} · ${g('échéance','echeance')} : ${esc(e.ech||'')}</p>`:'<p class="small">Probabilité non estimée.</p>'}
    <p class="def">${esc(e.d||'')}</p>
    <div class="grid4">
     <div class="bloc" style="--i:0"><h3>Ce que cela peut apporter</h3>${lst(e.pos,cq)}</div>
     <div class="bloc" style="--i:1"><h3>Ce que cela peut coûter</h3>${lst(e.neg,cq)}</div>
     <div class="bloc" style="--i:2"><h3>Qui est touché, et quand</h3>${e.qui?`<p>${esc(e.qui)}</p>`:''}${e.quand?`<p>${esc(e.quand)}</p>`:''}${e.hl?`<p>${esc(e.hl.g)}</p>`:'<p class="small">Ampleur non établie par les données disponibles.</p>'}</div>
-    <div class="bloc" style="--i:3"><h3>Qui peut agir</h3>${qd}${lst((e.act||[]).slice(0,4),a=>a.n==='non applicable'?`<li>${esc(a.r)}</li>`:`<li><b>${esc(/^titulaire/i.test(a.n)?'Titulaire non confirmé':a.n)}</b><span class="st2">${esc(a.r)}</span></li>`)}</div>
+    <div class="bloc" style="--i:3"><h3>Qui peut agir</h3><p class="small">Les ${g('acteurs','acteur')} nommés pour leur capacité d’agir.</p>${qd}${lst((e.act||[]).slice(0,4),a=>a.n==='non applicable'?`<li>${esc(a.r)}</li>`:`<li><b>${esc(/^titulaire/i.test(a.n)?'Titulaire non confirmé':a.n)}</b><span class="st2">${esc(a.r)}</span></li>`)}</div>
    </div>
    ${e.lim&&e.lim.length?`<p class="note">Ce que les chiffres ne disent pas : ${esc(e.lim.map(x=>x.t).join(' '))}</p>`:''}
    <div class="suite"><button class="btn plein" data-back="ev">Voir un autre événement</button><button class="btn" data-back="ch">Changer de ${S.mode==='act'?'décision':'chemin'}</button><a class="btn" href="arbre.html#${esc(S.ev)}">Fiche complète et sources</a></div></div>`;
@@ -233,7 +267,11 @@ function choisir(btn){const k=courante();const v=btn.dataset.v;const r0=btn.quer
   setTimeout(()=>{const p=$('#rail').getBoundingClientRect();if(p.top<0||p.top>innerHeight*.5)window.scrollTo({top:scrollY+p.top-20,behavior:RM?'auto':'smooth'})},RM?0:420);
 }
 function retour(k){const E=etapes().map(x=>x[0]);const i=E.indexOf(k);E.slice(i).forEach(x=>{if(x!=='res')S[x]=null});if(k==='mode'){S.fn=S.pr=S.cq=S.ch=S.ev=null}dernier=null;vue(true)}
-document.addEventListener('click',e=>{const m=e.target.closest('.entree');if(m){S.mode=m.dataset.mode;S.fn=S.pr=S.cq=S.ch=S.ev=null;dernier=null;vue(true);return}const o=e.target.closest('.opt');if(o){choisir(o);return}const b=e.target.closest('[data-back]');if(b){e.preventDefault();retour(b.dataset.back)}});
+const bulle=document.createElement('div');bulle.className='bulle';bulle.setAttribute('role','tooltip');bulle.hidden=true;document.body.appendChild(bulle);
+function montrer(b){bulle.textContent=MOTS[b.dataset.mot]||'';bulle.hidden=false;const r=b.getBoundingClientRect();const w=Math.min(320,innerWidth-32);bulle.style.width=w+'px';
+  bulle.style.left=Math.max(16,Math.min(r.left,innerWidth-w-16))+scrollX+'px';bulle.style.top=(r.bottom+scrollY+8)+'px'}
+document.addEventListener('click',e=>{const mt=e.target.closest('.mot');if(mt){e.preventDefault();if(!bulle.hidden&&bulle.dataset.k===mt.dataset.mot){bulle.hidden=true;return}bulle.dataset.k=mt.dataset.mot;montrer(mt);return}if(!e.target.closest('.bulle'))bulle.hidden=true;
+  if(e.target.id==='voir-exemple'){S.mode='act';S.fn='FN-ADMINISTRATION';S.pr='f-administration-et-secretariat-cas-3';S.ch=(D.fn.find(f=>f.id===S.fn).pr.find(p=>p.id===S.pr).ch.find(id=>D.chem[id].ev.length))||null;S.ev=null;dernier=null;vue(true);document.getElementById('premier-pas').open=false;setTimeout(()=>document.getElementById('rail').scrollIntoView({behavior:RM?'auto':'smooth'}),50);return}const m=e.target.closest('.entree');if(m){S.mode=m.dataset.mode;S.fn=S.pr=S.cq=S.ch=S.ev=null;dernier=null;vue(true);return}const o=e.target.closest('.opt');if(o){choisir(o);return}const b=e.target.closest('[data-back]');if(b){e.preventDefault();retour(b.dataset.back)}});
 document.addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea')||e.metaKey||e.ctrlKey||e.altKey)return;const n=+e.key;if(n>=1&&n<=9){const o=document.querySelectorAll('.opt')[n-1];if(o){e.preventDefault();choisir(o)}}});
 window.Ligne={S,vue,choisir:(v)=>{const o=[...document.querySelectorAll('.opt')].find(x=>x.dataset.v===v)||document.querySelectorAll('.opt')[+v];if(o)choisir(o)}};
 fetch('explorateur-horizontal-data.json').then(r=>r.json()).then(d=>{D=d;vue(false)}).catch(()=>{document.getElementById('zone').innerHTML='<p class="note">Les données n’ont pas pu être chargées. Rechargez la page.</p>'});
