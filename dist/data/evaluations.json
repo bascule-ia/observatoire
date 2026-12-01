@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "196b94ce29a6a2c72eef9ff3cbc82caf40200a5f50b7e50cb2a64ed97369ce9d",
+  "canonical_sha256": "f04eee56514cdbde09d8cc1346be00fe50ea5cc2c76b8b51f75dd3fcbd62cfc1",
   "hash_normalization": "CRLF to LF",
-  "scope": "Évaluation éditoriale individuelle des 133 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
+  "scope": "Évaluation éditoriale individuelle des 136 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
   "probability_rule": "Les quatre chiffres hérités sont conservés dans la base originale mais aucun n’est utilisé pour la sélection ; leurs limites propres sont explicitées.",
   "counts": {
-    "S": 76,
-    "A": 32,
+    "S": 78,
+    "A": 33,
     "D": 25
   },
   "families": [
@@ -39,7 +39,8 @@
         "SC-122",
         "SC-123",
         "SC-129",
-        "SC-132"
+        "SC-132",
+        "SC-134"
       ],
       "rule": "Mesure technique, anticipation et observation ne sont pas interchangeables. Préserver les alternatives positives et négatives."
     },
@@ -281,6 +282,24 @@
         "url": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2023/01/11/Geo-Economic-Fragmentation-and-the-Future-of-Multilateralism-527266",
         "scope": "Synthèse et canaux de transmission",
         "finding": "Risque conditionnel passant par commerce, capitaux, migrations et technologie ; pas de guerre prédéterminée."
+      },
+      "lift-gel-embauches": {
+        "title": "HEC Paris (LIFT) — IA générative : un gel des embauches de jeunes dans les métiers exposés (Policy Paper 2026-02)",
+        "url": "https://heclift.github.io/website/files/papers/LIFT_PolicyPaper_2026-02.pdf",
+        "scope": "Texte intégral lu lors de la veille du 01/12/2026, passages chiffrés retrouvés mot pour mot",
+        "finding": "Embauches en CDI des 21-29 ans en recul de 28,3 % depuis novembre 2022 dans le quintile le plus exposé, contre environ 7,5 % dans le moins exposé ; résultats descriptifs, période confondue avec le resserrement monétaire et l'essor de l'apprentissage."
+      },
+      "oit-bm-sans-dividende": {
+        "title": "OIT et Banque mondiale — Disruption without dividend? How the digital divide and task differences split GenAI's global impact",
+        "url": "https://www.ilo.org/publications/disruption-without-dividend-how-digital-divide-and-task-differences-split",
+        "scope": "Extraits lus lors de la veille du 01/12/2026",
+        "finding": "Exposition de 30 à 32 % de l'emploi dans les pays à haut revenu, 10 à 15 % dans les pays à faible revenu ; une part des emplois orientés vers l'augmentation n'a pas accès à internet. Mesure d'exposition, pas d'adoption ni d'effet."
+      },
+      "diplab-chaine-valeur": {
+        "title": "DiPLab, Reversing.Works et Intérêt à agir — Surveillance at Scale: How AI Training Platforms Gather Personal Data from European Workers",
+        "url": "https://diplab.eu/wp-content/uploads/2026/10/Surveillance_at_scale_diplab_october_2026-1.pdf",
+        "scope": "Texte intégral lu lors de la veille du 01/12/2026",
+        "finding": "Enquête qualitative auprès de 35 travailleurs dans 13 pays européens ; échantillon non représentatif ; les auteurs sont parties à une action fondée sur le RGPD."
       }
     },
     "access_limits": [
@@ -4415,6 +4434,98 @@
       "family_ids": [],
       "review_date": "2026-11-25",
       "reviewer": "GPT via Codex — analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-134",
+      "title": "Gel des flux d'embauche plutôt que licenciements",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "resultat",
+      "nature_label": "Résultat dans un périmètre précis",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Dans les métiers exposés, moins d'embauches de jeunes en CDI et moins de départs, sans baisse nette des effectifs ; la protection de l'emploi favoriserait cet ajustement par les flux.",
+      "objection_or_limit": "Résultats descriptifs, non causaux : resserrement monétaire, télétravail et essor de l'apprentissage sur la même période ; exposition mesurée par un modèle de langage.",
+      "proposed_signal": "Écart d'embauches en CDI des 21-29 ans entre métiers très et peu exposés dans les prochaines séries de mouvements de main-d'œuvre, et évolution des fins de contrat.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Regarder les entrées et la rotation, pas seulement les effectifs ou les licenciements ; anticiper l'effet différé sur la formation des futurs experts.",
+      "evidence_links": [
+        {
+          "id": "lift-gel-embauches",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [
+        "emploi"
+      ],
+      "review_date": "2026-12-01",
+      "reviewer": "Claude (Anthropic) — décision de Clément du 01/12/2026 sur les scénarios émergents, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-135",
+      "title": "Perturbation sans dividende dans les pays en développement",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "mesure",
+      "nature_label": "Mesure d’exposition ou de situation",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Les emplois de bureau formels déjà connectés seraient touchés avant que les emplois à augmenter n'aient la connexion nécessaire : perturbation avant dividende.",
+      "objection_or_limit": "Mesure d'exposition potentielle, pas d'adoption ni d'effet ; l'accès à internet n'est qu'une approximation des conditions d'usage.",
+      "proposed_signal": "Évolution de l'emploi de bureau formel et de l'accès à internet dans les pays à revenu faible et intermédiaire, par sexe et par âge.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "À lire avec SC-116 : la séquence (pertes puis gains, ou l'inverse) compte autant que le bilan final pour les politiques de connexion et de formation.",
+      "evidence_links": [
+        {
+          "id": "oit-bm-sans-dividende",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-01",
+      "reviewer": "Claude (Anthropic) — décision de Clément du 01/12/2026 sur les scénarios émergents, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-136",
+      "title": "La responsabilité remonte la chaîne de valeur de l'IA (travail des données)",
+      "selection": "A",
+      "selection_label": "À documenter avant utilisation",
+      "nature": "hypothese",
+      "nature_label": "Hypothèse",
+      "plausibility": "Non évaluable en l’état",
+      "mechanism_and_conditions": "Le devoir de vigilance et le RGPD pourraient rendre donneurs d'ordre et plateformes responsables des conditions des travailleurs de la donnée.",
+      "objection_or_limit": "Allégations non jugées ; sources principales parties à l'action ; échantillon qualitatif de 35 personnes.",
+      "proposed_signal": "Réponse de Teleperformance SE à la mise en demeure, saisine éventuelle du juge, décisions des autorités de protection des données sur les plaintes.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Ne pas présenter l'issue comme acquise ; suivre les décisions avant tout usage décisionnel.",
+      "evidence_links": [
+        {
+          "id": "diplab-chaine-valeur",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-01",
+      "reviewer": "Claude (Anthropic) — décision de Clément du 01/12/2026 sur les scénarios émergents, analyse éditoriale révisable"
     }
   ]
 }
