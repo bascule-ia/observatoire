@@ -104,7 +104,7 @@ def harmoniser(path):
     html = html.replace('href="/#subjects"', 'href="/index.html"')
     active = rel if rel in dict(MENU) else ('index.html' if rel in ('parcours.html',) or rel in ('emploi-choix.html', 'accords-ia.html') else 'bibliotheque.html' if rel.startswith(('analyses/', 'scenarios/')) or rel == 'selection.html' else 'index.html')
     links = ''.join('<li><a href="'+prefix+url+'"'+(' aria-current="page"' if active == url else '')+'>'+label+'</a></li>' for url,label in MENU)
-    nav = '<!-- BASCULE NAV START --><header class="bascule-header"><nav class="bascule-nav" aria-label="Navigation principale"><a class="bascule-logo" href="'+prefix+'index.html"><i aria-hidden="true">b.</i><span>Bascule IA</span></a><a class="bascule-auteur" href="'+prefix+'qui-je-suis.html">par '+AUTEUR+'</a><ul>'+links+'</ul></nav></header><!-- BASCULE NAV END -->'
+    nav = '<!-- BASCULE NAV START --><header class="bascule-header"><nav class="bascule-nav" aria-label="Navigation principale"><a class="bascule-logo" href="'+prefix+'index.html">Bascule<b>IA</b></a><a class="bascule-auteur" href="'+prefix+'qui-je-suis.html">par '+AUTEUR+'</a><ul>'+links+'</ul></nav></header><!-- BASCULE NAV END -->'
     html = re.sub(r'(<body\b[^>]*>)', lambda m:m[0]+nav, html, count=1)
     css = '<link data-bascule-charte rel="stylesheet" href="'+prefix+'bascule-charte.css">'
     # Le lien vient après les feuilles existantes pour assurer une charte unique.
