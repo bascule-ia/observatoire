@@ -22,7 +22,7 @@ const practices=data.fn.flatMap(f=>f.pr),paths=practices.flatMap(p=>p.ch);
 assert.equal(data.fn.length,12);assert.equal(practices.length,43);assert.equal(paths.length,181);
 assert.equal(new Set(data.cq.flatMap(g=>g.ev)).size,216,'Couverture des liens directs par conséquence');
 assert.deepEqual(practices.map(p=>p.id).sort(),raw.lectures.activite.flatMap(f=>f.pratiques.map(p=>p.id)).sort());
-const html=fs.readFileSync('dist/index.html','utf8');
+const html=fs.readFileSync('dist/arbre.html','utf8');
 for(const match of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))if(match[1].trim())new vm.Script(match[1]);
 assert(/src="explorateur-horizontal-data\.js\?v=\d{8}[a-z]?"/.test(html),'données de l’accueil sans numéro de version');
 assert(html.includes('Transparence et pouvoir d’analyse'));assert(!html.includes('Variante proposée par Claude'));
