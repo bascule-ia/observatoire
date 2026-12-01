@@ -1,0 +1,235 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Bascule IA, une ligne</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Exemple du 1er décembre : l'arbre devient une ligne. Une seule question à l'écran ; chaque réponse s'inscrit sous son étape, sur la ligne. */
+:root{--paper:#fbfbfa;--ink:#16181d;--muted:#5c606a;--line:#d9dbe0;--mark:#2a45c8;--mark-ink:#fbfbfa;--soft:#eef0f5;
+  --f:'Atkinson Hyperlegible',system-ui,sans-serif;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#121418;--ink:#eceef2;--muted:#9a9fab;--line:#2e323a;--mark:#8ea2ff;--mark-ink:#121418;--soft:#1b1e24;color-scheme:dark}}
+:root[data-theme=dark]{--paper:#121418;--ink:#eceef2;--muted:#9a9fab;--line:#2e323a;--mark:#8ea2ff;--mark-ink:#121418;--soft:#1b1e24;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.5 var(--f)}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding-block:0;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+/* en-tête */
+header{border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;align-items:center;gap:22px;padding-block:14px;flex-wrap:wrap}
+.logo{text-decoration:none;font-weight:700;font-size:22px;letter-spacing:-.01em}
+.logo span{color:var(--mark);margin-left:.28em}
+.logo line{stroke:currentColor;stroke-width:3.2;stroke-linecap:round}.logo circle{fill:var(--mark);stroke:var(--ink);stroke-width:1.5}.logo path{fill:currentColor}
+.by{color:var(--muted);text-decoration:none;font-size:15px;margin-right:auto}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:16px}
+nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
+/* accroche */
+.intro{padding:46px 0 10px}
+.intro h1{font-size:clamp(30px,4.4vw,52px);line-height:1.08;margin:0;letter-spacing:-.015em;max-width:20ch}
+.intro p{color:var(--muted);margin:14px 0 0;max-width:58ch}
+/* les deux entrées, toujours visibles */
+.entrees{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px 0 0}
+.entree{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:4px;padding:16px 18px;border:2px solid var(--line);background:var(--paper)}
+.entree .k{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.entree .t{font-size:clamp(19px,2vw,24px);font-weight:700;line-height:1.25}
+.entree .d{font-size:15px;color:var(--muted)}
+.entree:hover{border-color:var(--ink)}
+.entree[aria-pressed=true]{border-color:var(--mark);box-shadow:inset 0 0 0 1px var(--mark)}
+.entree[aria-pressed=true] .k{color:var(--mark)}
+.entrees.attente .entree{border-color:var(--ink)}
+/* la ligne */
+.rail{position:relative;display:grid;grid-template-columns:repeat(var(--n),1fr);margin:36px 0 8px;padding-top:6px}
+.rail::before{content:"";position:absolute;left:calc(50%/var(--n));right:calc(50%/var(--n));top:17px;border-top:2px dashed var(--line)}
+.rail .fill{position:absolute;left:calc(50%/var(--n));top:16px;height:4px;background:var(--mark);width:calc((100% - 100%/var(--n)) * var(--p,0));transition:width .7s cubic-bezier(.3,.7,.2,1)}
+.st{all:unset;position:relative;z-index:1;display:grid;justify-items:center;align-content:start;gap:6px;text-align:center;cursor:default;padding:0 6px;min-width:0}
+.st i{width:24px;height:24px;border-radius:50%;background:var(--paper);border:2px solid var(--line);display:block;transition:.3s}
+.st span{font-size:14px;color:var(--muted);line-height:1.25}
+.st.done{cursor:pointer}.st.done i{background:var(--mark);border-color:var(--mark)}
+.st.done:hover span{color:var(--ink);text-decoration:underline}
+.st.now i{border-color:var(--mark);border-width:3px;background:var(--paper);box-shadow:0 0 0 6px var(--paper),0 0 0 8px var(--ink)}
+.st.now span{color:var(--ink);font-weight:700}
+.st .val{font-size:15px;font-weight:700;color:var(--mark);padding:1px 2px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-width:100%}
+.st.done:hover .val{text-decoration:underline}
+.chg{font-size:14px;color:var(--muted);margin:14px 0 30px}
+@media(prefers-reduced-motion:no-preference){.st.now i{animation:pulse 2s ease-in-out infinite}}
+@keyframes pulse{50%{box-shadow:0 0 0 6px var(--paper),0 0 0 11px var(--ink)}}
+/* la question */
+.q{border-top:2px solid var(--ink);padding:24px 0 10px;scroll-margin-top:12px}
+.q h2{font-size:clamp(26px,3vw,38px);line-height:1.15;margin:0;letter-spacing:-.01em}
+.q .aide{color:var(--muted);margin:8px 0 22px;max-width:62ch}
+.opts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 34px}
+.opt{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:38px 1fr;gap:2px 12px;width:100%;padding:16px 4px 18px;border-bottom:1px solid var(--line);position:relative}
+.opt .k{grid-row:1/4;font-size:15px;font-weight:700;width:30px;height:30px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;margin-top:2px}
+.opt .t{font-weight:700;font-size:20px;line-height:1.3}
+.opt .d{color:var(--muted);font-size:16px;line-height:1.4}
+.opt .m{font-size:15px;margin-top:4px}
+.opt .m b{color:var(--mark)}
+.opt:hover .t{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.opt:hover .k,.opt:focus-visible .k{background:var(--mark);border-color:var(--mark);color:var(--mark-ink)}
+.opt.vide .t{color:var(--muted)}
+.note{font-size:15px;color:var(--muted);border-left:4px solid var(--mark);padding:2px 0 2px 12px;margin:0 0 18px;max-width:70ch}
+/* le résultat */
+.res h2{max-width:28ch}
+.chance{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:14px 0 8px}
+.chance .pc{font-size:56px;font-weight:700;line-height:1}
+.chance .mots{font-size:20px}
+.bar{position:relative;height:12px;background:var(--soft);max-width:560px;margin:6px 0 6px}
+.bar i{position:absolute;top:0;bottom:0;background:var(--ink);opacity:.22}
+.bar b{position:absolute;top:-5px;bottom:-5px;width:4px;background:var(--ink)}
+.small{font-size:15px;color:var(--muted)}
+.def{font-size:19px;max-width:64ch;margin:14px 0 0}
+.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin-top:28px}
+.bloc{border-top:2px solid var(--ink);padding:14px 0 22px}
+.bloc h3{font-size:15px;margin:0 0 10px;text-transform:uppercase;letter-spacing:.06em}
+.bloc ul{margin:0;padding-left:20px}.bloc li{margin-bottom:8px}
+.bloc .st2{display:block;font-size:14px;color:var(--muted)}
+.bloc p{margin:0 0 8px}
+.suite{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 40px}
+.btn{all:unset;cursor:pointer;border:2px solid var(--ink);padding:10px 16px;font-weight:700;font-size:16px}
+.btn.plein{background:var(--ink);color:var(--paper)}
+.btn:hover{background:var(--mark);color:var(--mark-ink);border-color:var(--mark)}
+.prec{border-top:1px solid var(--line);padding:18px 0 40px;font-size:15px;color:var(--muted);max-width:80ch}
+/* animations */
+@media(prefers-reduced-motion:no-preference){
+ .q.entre{animation:entre .5s cubic-bezier(.2,.7,.2,1) both}
+ .q.entre .opt{animation:entre .45s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.12s + var(--i)*.05s)}
+ .res.entre .bloc{animation:entre .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.35s + var(--i)*.12s)}
+ .res.entre .bar i,.res.entre .bar b{animation:pousse .9s cubic-bezier(.2,.7,.2,1) .3s both;transform-origin:left}
+}
+@keyframes entre{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes pousse{from{transform:scaleX(0)}to{transform:none}}
+@keyframes surligne{from{background-size:0% 72%}to{background-size:100% 72%}}
+.vol{position:fixed;z-index:60;pointer-events:none;font-weight:700;background:var(--paper);color:var(--mark);border:2px solid var(--mark);padding:2px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 10px 24px -10px rgba(0,0,0,.35)}
+/* téléphone */
+@media(max-width:700px){
+ body{font-size:17px}
+ nav ul{width:100%;gap:18px;font-size:15px;overflow-x:auto}
+ .by{margin-right:0}
+ .intro{padding-top:26px}
+ .entrees{grid-template-columns:1fr 1fr;gap:8px}.entree{padding:12px}.entree .d{display:none}.entree .t{font-size:17px}
+ .rail{grid-template-columns:1fr;gap:12px;margin-top:22px}
+ .rail::before{left:11px;right:auto;top:12px;bottom:12px;border-top:0;border-left:2px dashed var(--line)}
+ .rail .fill{display:none}
+ .st{grid-template-columns:24px 1fr;justify-items:start;text-align:left;gap:2px 12px;padding:0}
+ .st i{grid-row:1/3}
+ .st .val{-webkit-line-clamp:2}
+ .st.futur{display:none}
+ .opts{grid-template-columns:1fr}
+ .grid4{grid-template-columns:1fr}
+ .chance .pc{font-size:44px}
+}
+</style>
+<header><div class="wrap">
+ <a class="logo" href="https://bascule-ia.org/">Bascule<span>IA</span></a>
+ <a class="by" href="https://bascule-ia.org/qui-je-suis.html">par Clément RICHIN</a>
+ <nav aria-label="Navigation principale"><ul><li><a href="#" aria-current="page">Explorer</a></li><li><a href="https://bascule-ia.org/demarche.html">La démarche</a></li><li><a href="https://bascule-ia.org/bibliotheque.html">Bibliothèque</a></li><li><a href="https://bascule-ia.org/qui-je-suis.html">Qui je suis</a></li></ul></nav>
+</div></header>
+<main class="wrap">
+ <section class="intro"><h1>Avant de décider, voyez ce que l’IA peut changer.</h1>
+ <p>Répondez à quelques questions. Chaque réponse s’ajoute à la ligne, jusqu’à ce qui peut arriver, pour qui, et qui peut agir. Sources à l’appui, gratuit et ouvert.</p></section>
+ <div class="entrees" id="entrees" role="group" aria-label="Choisir une entrée"></div>
+ <div class="rail" id="rail"></div>
+ <p class="chg" id="retour" aria-live="polite"></p>
+ <section id="zone"><p class="small">Chargement des données…</p></section>
+ <p class="prec">Une probabilité porte toujours sur un événement précis (un seuil, une population, une date). C’est le jugement argumenté d’un seul estimateur (Claude), pas une certitude. Les bénéfices et les risques sont des possibilités : sauf mention, ils ne sont pas mesurés. Les acteurs sont nommés pour leur capacité d’agir, pas pour leur position.</p>
+</main>
+<script>
+(function(){
+let D;const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pl=(n,w)=>n+' '+(n>1?w.split(' ').map(x=>x+'s').join(' '):w);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const S={mode:null,fn:null,pr:null,cq:null,ch:null,ev:null};
+let dernier=null; // dernière étape remplie, pour l'animation
+
+function mots(p){if(p==null)return 'non estimée';if(p>=95)return 'quasi certain';if(p<=5)return 'très peu probable';
+  const n=Math.round(p/10);return n<=1?'environ 1 chance sur 10':'environ '+n+' chances sur 10'}
+function probEv(e){if(e.is&&e.is.length){const m=e.is.reduce((a,b)=>b.p>a.p?b:a);return {p:m.p,lo:m.lo,hi:m.hi,txt:'issue la plus probable : '+m.s}}
+  if(e.p==null)return null;const [lo,hi]=e.r||[e.p,e.p];return {p:e.p,lo,hi}}
+
+// Regroupement « par conséquence », repris de l'accueil actuel (sans les perspectives sans événement).
+function groupes(g){const by=new Map(),why={};
+  g.ev.forEach(e=>{const cid=D.evChem[e]||'autre';const c=D.chem[cid];let k=cid;if(c&&c.nat){const [fn,pr]=c.th.split(' · ');k='fn:'+fn;why[e]=pr+' · '+c.t}
+    if(!by.has(k))by.set(k,[]);by.get(k).push(e)});
+  return [...by].map(([id,ev])=>id.startsWith('fn:')?{id,t:'Dans les entreprises : '+id.slice(3),r:'Effets des pratiques de cette fonction sur cet enjeu.',ev,why}:{id,t:(D.chem[id]||{t:'Autres'}).t,r:(D.chem[id]||{}).r||'',ev,why}).sort((a,b)=>(a.id.startsWith('fn:'))-(b.id.startsWith('fn:')))}
+
+function etapes(){
+  if(S.mode==='cq')return [['mode','Votre angle'],['cq','L’enjeu'],['ch','Par où'],['ev','Ce qui peut arriver'],['res','Ce que ça change']];
+  return [['mode','Votre angle'],['fn','Le métier'],['pr','La tâche'],['ch','La décision'],['ev','Ce qui peut arriver'],['res','Ce que ça change']];
+}
+const fnO=()=>D.fn.find(f=>f.id===S.fn), prO=()=>fnO()?.pr.find(p=>p.id===S.pr), cqO=()=>D.cq.find(c=>c.id===S.cq);
+function chemO(){if(S.mode==='cq')return groupes(cqO()).find(g=>g.id===S.ch);const c=D.chem[S.ch];return c?{id:S.ch,t:c.t,r:c.r,ev:c.ev}:null}
+function pool(){const c=chemO();if(!c)return {ev:[],trans:false};if(c.ev.length)return {ev:c.ev,trans:false,why:c.why};const p=prO();return {ev:p?p.rep.map(r=>r.e):[],trans:true,why:p?Object.fromEntries(p.rep.map(r=>[r.e,r.w])):{}}}
+function courante(){const E=etapes();for(const [k] of E){if(k==='res')return 'res';if(S[k]==null)return k}}
+
+function libelle(k){switch(k){case 'mode':return S.mode==='act'?'Mon activité':'La société';case 'fn':return fnO().t;case 'pr':return prO().t;
+  case 'cq':return cqO().t;case 'ch':return chemO().t;case 'ev':return D.ev[S.ev].t}}
+
+function entrees(){const z=$('#entrees');z.classList.toggle('attente',!S.mode);z.innerHTML=[['act','Par activité','Qu’est-ce qui peut changer dans mon activité ?','Douze fonctions communes à toute organisation, et leurs tâches.'],['cq','Par conséquence','Qu’est-ce qui peut changer pour nous ?','Emploi, revenus, pouvoir, santé… quinze familles d’effets.']].map(([v,k,t,d])=>`<button class="entree" data-mode="${v}" aria-pressed="${S.mode===v}"><span class="k">${k}</span><span class="t">${t}</span><span class="d">${d}</span></button>`).join('')}
+function rail(){const E=etapes().filter(([k])=>k!=='mode'),c=courante();if(!S.mode){$('#rail').innerHTML='';$('#rail').hidden=true;return}$('#rail').hidden=false;const i=E.findIndex(([k])=>k===c);const r=$('#rail');r.style.setProperty('--n',E.length);
+  r.innerHTML='<span class="fill"></span>'+E.map(([k,l],j)=>{const v=j<i&&k!=='res'?libelle(k):'';
+    return `<button class="st ${j<i?'done':j===i?'now':'futur'}" ${j<i?`data-back="${k}"`:'tabindex="-1"'} aria-label="${esc(l)}${v?' : '+esc(v)+', changer ce choix':''}"><i></i><span>${esc(l)}</span>${v?`<span class="val" data-val="${k}">${esc(v)}</span>`:''}</button>`}).join('');
+  requestAnimationFrame(()=>r.style.setProperty('--p',i/(E.length-1)))}
+
+function opt(i,v,t,d,m,cls){return `<li><button class="opt ${cls||''}" data-v="${esc(v)}" style="--i:${i}"><span class="k">${i+1}</span><span class="t">${esc(t)}</span>${d?`<span class="d">${esc(d)}</span>`:''}${m?`<span class="m">${m}</span>`:''}</button></li>`}
+function question(k){
+  let h='',aide='',o=[],note='';
+  if(k==='mode')return '<p class="aide" id="q" style="margin:16px 0 30px">Choisissez une des deux entrées pour commencer. Vous pourrez changer à tout moment.</p>';
+  if(k==='fn'){h='Quel métier ou quel service ?';aide='Douze fonctions que l’on retrouve dans presque toutes les organisations.';
+    o=D.fn.map((f,i)=>opt(i,f.id,f.t,f.pr.map(p=>p.t).join(', '),''))}
+  if(k==='pr'){h='Quelle tâche ?';aide='Choisissez ce qui se fait au quotidien dans ce métier.';
+    o=fnO().pr.map((p,i)=>opt(i,p.id,p.t,'',pl(p.ch.length,'décision possible')))}
+  if(k==='cq'){h='Quel enjeu vous intéresse ?';aide='Quinze familles d’effets possibles de l’IA sur la société.';
+    o=D.cq.map((g,i)=>opt(i,g.id,g.t,'',pl(g.ev.length,'événement chiffré')))}
+  if(k==='ch'){if(S.mode==='act'){h='Que décide l’organisation face à l’IA ?';aide='Pour cette tâche, plusieurs décisions sont possibles. Chacune ouvre un chemin différent.';
+      o=prO().ch.map((id,i)=>{const c=D.chem[id];return opt(i,id,c.t,c.r,c.ev.length?pl(c.ev.length,'événement chiffré'):'Pas encore d’événement chiffré propre',c.ev.length?'':'vide')})}
+    else{h='Par où cet effet peut-il passer ?';aide='Les événements de cet enjeu, regroupés selon le domaine où ils se jouent.';
+      o=groupes(cqO()).map((g,i)=>opt(i,g.id,g.t,g.r,pl(g.ev.length,'événement')))}}
+  if(k==='ev'){const P=pool();h='Qu’est-ce qui peut arriver ?';aide='Chaque événement est précis et daté. Le chiffre dit la chance qu’il se produise, selon les sources réunies.';
+    if(P.trans)note='Ce chemin n’a pas encore d’événement chiffré à lui seul. Voici ce qui concerne toute la tâche, quel que soit le choix.';
+    o=P.ev.map((id,i)=>{const e=D.ev[id],q=probEv(e);return opt(i,id,e.t,e.d,q?`<b>${q.p} %</b> ${mots(q.p)} · ${esc(e.ech||'')}`:'Probabilité non estimée')})}
+  return `<div class="q" id="q"><h2>${h}</h2><p class="aide">${aide}</p>${note?`<p class="note">${esc(note)}</p>`:''}<ul class="opts">${o.join('')}</ul></div>`;
+}
+function resultat(){const e=D.ev[S.ev],q=probEv(e);const dec=S.mode==='act'?D.dec[S.ch]:null;
+  const lst=(a,f)=>a&&a.length?'<ul>'+a.map(f).join('')+'</ul>':'<p class="small">Non documenté à ce jour.</p>';
+  const cq=c=>`<li>${esc(c.t)}<span class="st2">${esc(c.st||'niveau de preuve non établi')}</span></li>`;
+  const qd=dec&&dec.qd&&dec.qd.length?'<p><b>Sur ce chemin :</b> '+esc(dec.qd.slice(0,2).join(' ; '))+'</p>':'';
+  const c=chemO();const P=pool();const ctx=c?(P.trans?`<p class="note">Le chemin « ${esc(c.t)} » n’a pas encore d’événement chiffré propre. Cet événement concerne toute la tâche, quel que soit le choix.</p>`:`<p class="note">Événement suivi sur le chemin « ${esc(c.t)} »${c.r?' : '+esc(c.r.replace(/\.$/,''))+'.':'.'}</p>`):'';
+  return `<div class="q res" id="q"><p class="small" style="margin:0 0 6px">Ce qui peut arriver</p><h2>${esc(e.t)}</h2>${ctx}
+   ${q?`<div class="chance"><span class="pc">${q.p} %</span><span class="mots">${mots(q.p)}${q.txt?' · '+esc(q.txt):''}</span></div>
+   <div class="bar" role="img" aria-label="${q.p} %, fourchette ${q.lo} à ${q.hi} %"><i style="left:${q.lo}%;width:${Math.max(q.hi-q.lo,1)}%"></i><b style="left:calc(${q.p}% - 2px)"></b></div>
+   <p class="small">Fourchette de jugement ${q.lo} à ${q.hi} % · confiance ${esc(e.cf||'non précisée')} · échéance : ${esc(e.ech||'')}</p>`:'<p class="small">Probabilité non estimée.</p>'}
+   <p class="def">${esc(e.d||'')}</p>
+   <div class="grid4">
+    <div class="bloc" style="--i:0"><h3>Ce que cela peut apporter</h3>${lst(e.pos,cq)}</div>
+    <div class="bloc" style="--i:1"><h3>Ce que cela peut coûter</h3>${lst(e.neg,cq)}</div>
+    <div class="bloc" style="--i:2"><h3>Qui est touché, et quand</h3>${e.qui?`<p>${esc(e.qui)}</p>`:''}${e.quand?`<p>${esc(e.quand)}</p>`:''}${e.hl?`<p>${esc(e.hl.g)}</p>`:'<p class="small">Ampleur non établie par les données disponibles.</p>'}</div>
+    <div class="bloc" style="--i:3"><h3>Qui peut agir</h3>${qd}${lst((e.act||[]).slice(0,4),a=>a.n==='non applicable'?`<li>${esc(a.r)}</li>`:`<li><b>${esc(/^titulaire/i.test(a.n)?'Titulaire non confirmé':a.n)}</b><span class="st2">${esc(a.r)}</span></li>`)}</div>
+   </div>
+   ${e.lim&&e.lim.length?`<p class="note">Ce que les chiffres ne disent pas : ${esc(e.lim.map(x=>x.t).join(' '))}</p>`:''}
+   <div class="suite"><button class="btn plein" data-back="ev">Voir un autre événement</button><button class="btn" data-back="ch">Changer de ${S.mode==='act'?'décision':'chemin'}</button><a class="btn" href="https://bascule-ia.org/#${esc(S.ev)}">Fiche complète et sources</a></div></div>`;
+}
+function vue(anim){const c=courante();entrees();rail();
+  const nb=etapes().filter(([k])=>k!=='res'&&k!=='mode'&&S[k]!=null).length;
+  $('#retour').textContent=nb?'Touchez une étape de la ligne pour changer ce choix.':'';
+  $('#zone').innerHTML=c==='res'?resultat():question(c);
+  if(anim&&!RM){const q=$('#q');q.classList.add('entre')}
+}
+function choisir(btn){const k=courante();const v=btn.dataset.v;const r0=btn.querySelector('.t').getBoundingClientRect();const txt=btn.querySelector('.t').textContent;
+  S[k]=v;dernier=k;vue(true);
+  const cible=document.querySelector(`.st [data-val="${k}"]`);
+  if(cible&&!RM){const r1=cible.getBoundingClientRect();const g=document.createElement('div');g.className='vol';g.textContent=txt;document.body.appendChild(g);
+    g.style.left=r0.left+'px';g.style.top=r0.top+'px';g.style.width=r0.width+'px';cible.style.opacity=0;
+    const a=g.animate([{transform:'none',width:r0.width+'px'},{transform:`translate(${r1.left-r0.left}px,${r1.top-r0.top}px)`,width:r1.width+'px'}],{duration:560,easing:'cubic-bezier(.3,.7,.2,1)'});
+    a.onfinish=()=>{g.remove();cible.style.opacity=1}}
+  setTimeout(()=>{const p=$('#rail').getBoundingClientRect();if(p.top<0||p.top>innerHeight*.5)window.scrollTo({top:scrollY+p.top-20,behavior:RM?'auto':'smooth'})},RM?0:420);
+}
+function retour(k){const E=etapes().map(x=>x[0]);const i=E.indexOf(k);E.slice(i).forEach(x=>{if(x!=='res')S[x]=null});if(k==='mode'){S.fn=S.pr=S.cq=S.ch=S.ev=null}dernier=null;vue(true)}
+document.addEventListener('click',e=>{const m=e.target.closest('.entree');if(m){S.mode=m.dataset.mode;S.fn=S.pr=S.cq=S.ch=S.ev=null;dernier=null;vue(true);return}const o=e.target.closest('.opt');if(o){choisir(o);return}const b=e.target.closest('[data-back]');if(b){e.preventDefault();retour(b.dataset.back)}});
+document.addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea')||e.metaKey||e.ctrlKey||e.altKey)return;const n=+e.key;if(n>=1&&n<=9){const o=document.querySelectorAll('.opt')[n-1];if(o){e.preventDefault();choisir(o)}}});
+window.Ligne={S,vue,choisir:(v)=>{const o=[...document.querySelectorAll('.opt')].find(x=>x.dataset.v===v)||document.querySelectorAll('.opt')[+v];if(o)choisir(o)}};
+fetch('explorateur-horizontal-data.json').then(r=>r.json()).then(d=>{D=d;vue(false)}).catch(()=>{document.getElementById('zone').innerHTML='<p class="note">Les données n’ont pas pu être chargées. Rechargez la page.</p>'});
+})();
+</script>
+</html>
