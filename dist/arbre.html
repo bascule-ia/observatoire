@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>[hidden]{display:none!important}</style>
+<link data-bascule-charte rel="stylesheet" href="bascule-charte.css"><!-- BASCULE APERCU START --><link rel="canonical" href="https://bascule-ia.org/arbre"><!-- BASCULE APERCU END --></head>
+<body data-bascule-page="explorer"><!-- BASCULE NAV START --><header class="bascule-header"><nav class="bascule-nav" aria-label="Navigation principale"><a class="bascule-logo" href="index.html"><i aria-hidden="true">b.</i><span>Bascule IA</span></a><a class="bascule-auteur" href="qui-je-suis.html">par Clément RICHIN</a><ul><li><a href="index.html" aria-current="page">Explorer</a></li><li><a href="demarche.html">La démarche</a></li><li><a href="bibliotheque.html">Bibliothèque</a></li><li><a href="qui-je-suis.html">Qui je suis</a></li></ul></nav></header><!-- BASCULE NAV END -->
+<script src="explorateur-horizontal-data.js?v=20261129h"></script>
+<title>Bascule IA · Explorer les possibles</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout : une colonne éditoriale, puis un arbre en six colonnes lu de gauche à droite ; un seul fil sélectionné à la fois, relié par des traits. */
+:root{
+  --paper:#f4f5f2; --sheet:#ffffff; --ink:#18232e; --muted:#5b6672; --line:#d9ddd8; --soft:#eceee9;
+  --accent:#1f5a78; --accent-soft:#e2edf2; --plus:#2d6e5f; --minus:#a24a37; --plus-soft:#e5f0ec; --minus-soft:#f6e9e5;
+  --f-display:"Newsreader",Georgia,"Times New Roman",serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#11171c; --sheet:#182128; --ink:#e6eaec; --muted:#9aa6ae; --line:#2c3842; --soft:#1e2830;
+  --accent:#7fb7d4; --accent-soft:#1d3340; --plus:#7cc3ad; --minus:#e39a85; --plus-soft:#1b2f2a; --minus-soft:#35221d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#11171c; --sheet:#182128; --ink:#e6eaec; --muted:#9aa6ae; --line:#2c3842; --soft:#1e2830;
+  --accent:#7fb7d4; --accent-soft:#1d3340; --plus:#7cc3ad; --minus:#e39a85; --plus-soft:#1b2f2a; --minus-soft:#35221d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:15px/1.55 var(--f-body);margin:0}
+.wrap{max-width:1360px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--accent)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-block:18px;border-bottom:1px solid var(--line)}
+.brand{font-family:var(--f-display);font-size:22px;font-weight:500;letter-spacing:-.01em}
+.brand span{color:var(--muted);font-family:var(--f-body);font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-left:10px}
+.tag{font-size:12px;color:var(--muted)}
+.hero{padding-block:44px 28px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:end}
+.hero h1{font-family:var(--f-display);font-weight:400;font-size:clamp(34px,5.2vw,62px);line-height:1.04;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero p.q{font-size:18px;line-height:1.5;max-width:62ch;margin:20px 0 0;color:var(--ink)}
+.hero aside{font-size:13px;color:var(--muted);border-left:1px solid var(--line);padding-left:18px}
+.hero aside b{color:var(--ink);font-weight:500}
+.entries{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px}
+.entry{all:unset;cursor:pointer;display:grid;gap:4px;padding:18px 20px;border:1px solid var(--line);border-radius:6px;background:var(--sheet)}
+.entry:focus-visible{outline:2px solid var(--accent)}
+.entry .k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.entry .t{font-family:var(--f-display);font-size:24px;line-height:1.2}
+.entry .s{font-size:13.5px;color:var(--muted)}
+.entry[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.entry[aria-pressed="true"] .k{color:var(--accent)}
+.picker{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chip{border:1px solid var(--line);background:var(--sheet);border-radius:999px;padding:5px 12px;font-size:13.5px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip small{font-family:var(--f-mono);font-size:11px;opacity:.7;margin-left:4px}
+.picksel{display:none;width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--ink);background:var(--sheet);border:1px solid var(--accent);border-radius:6px;padding:10px 36px 10px 12px;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--accent) 50%),linear-gradient(-45deg,transparent 50%,var(--accent) 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+.picksel:focus-visible{outline:2px solid var(--accent)}
+.sub{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:14px;font-size:13px;color:var(--muted)}
+.sub .chip{font-size:13px;padding:3px 10px}
+.sub .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--sheet)}
+/* arbre */
+.treebox{position:relative;background:var(--sheet);border:1px solid var(--line);border-radius:8px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity}
+.tree{position:relative;display:grid;grid-template-columns:minmax(120px,.7fr) minmax(160px,1fr) minmax(195px,1.15fr) minmax(245px,1.55fr) minmax(165px,.95fr) minmax(175px,1.05fr);gap:14px;padding:16px 14px 20px;min-width:1100px}
+/* Grands écrans : l'arbre prend toute la largeur utile pour se lire de bout en bout. */
+@media (min-width:1400px){.treebox{width:min(calc(var(--vw,100vw) - 32px),1840px);margin-left:calc(50% - min(calc(var(--vw,100vw) / 2 - 16px),920px))}}
+.col{position:relative;z-index:1;display:flex;flex-direction:column;gap:10px;scroll-snap-align:start;min-width:0}
+.colh{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);display:flex;gap:8px;align-items:baseline;padding-bottom:6px;border-bottom:1px solid var(--line);min-height:34px}
+.colh b{font-family:var(--f-mono);font-weight:500;color:var(--accent)}
+svg.links{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:visible}
+svg.links path{fill:none;stroke:var(--line);stroke-width:1.2}
+svg.links path.on{stroke:var(--accent);stroke-width:1.6}
+.node{all:unset;box-sizing:border-box;display:block;cursor:pointer;background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:10px 12px;font-size:13.5px;line-height:1.4}
+.node:hover{border-color:var(--muted)}
+.node:focus-visible{outline:2px solid var(--accent)}
+.node.sel{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent);background:var(--accent-soft)}
+.node .ctx{font-size:11.5px;color:var(--muted);display:block;margin-bottom:2px}
+.node .nm{font-weight:500;display:block}
+.node .ct{font-family:var(--f-mono);font-size:11px;color:var(--muted);display:block;margin-top:4px}
+.root{background:var(--ink);color:var(--paper);border-color:var(--ink);cursor:default;padding:14px}
+.root .ctx{color:var(--paper);opacity:.7}
+.root .nm{font-family:var(--f-display);font-weight:400;font-size:clamp(17px,1.4vw,21px);line-height:1.15;overflow-wrap:break-word}
+.ev .nm{font-weight:500}
+.prob{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:center;margin-top:8px}
+.prob .pc{font-family:var(--f-mono);font-size:20px;font-weight:500;color:var(--accent);line-height:1}
+.gauge{position:relative;height:6px;background:var(--soft);border-radius:3px}
+.gauge i{position:absolute;top:0;bottom:0;background:var(--accent);opacity:.28;border-radius:3px}
+.gauge b{position:absolute;top:-3px;width:2px;height:12px;background:var(--accent)}
+.prob .rg{grid-column:1/-1;font-size:11.5px;color:var(--muted)}
+.empty{font-size:13px;color:var(--muted);border:1px dashed var(--line);border-radius:6px;padding:10px 12px}
+.panel{border:1px solid var(--line);border-radius:6px;padding:12px;font-size:13.5px;background:var(--sheet)}
+.panel h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.panel ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.cq li{display:grid;grid-template-columns:18px 1fr;gap:6px;padding:6px 8px;border-radius:4px}
+.cq li::before{font-family:var(--f-mono);font-weight:500;text-align:center}
+.cq .p li{background:var(--plus-soft)} .cq .p li::before{content:"+";color:var(--plus)}
+.cq .n li{background:var(--minus-soft)} .cq .n li::before{content:"−";color:var(--minus)}
+.kv{display:grid;gap:8px}
+.kv div span{display:block;font-size:11.5px;color:var(--muted)}
+.hl{border-left:2px solid var(--accent);padding-left:10px}
+.hl .w{font-size:12.5px;color:var(--muted);margin-top:4px}
+.act li{border-bottom:1px solid var(--soft);padding-bottom:6px}
+.act li:last-child{border-bottom:0}
+.act .r{font-size:12px;color:var(--muted)}
+.choice li{display:grid;grid-template-columns:auto 1fr;gap:8px;font-size:13px}
+.choice .pc{font-family:var(--f-mono);color:var(--accent);font-weight:500}
+details>summary{cursor:pointer;color:var(--accent);font-size:13px;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"+ ";font-family:var(--f-mono)}
+details[open]>summary::before{content:"− "}
+.hint{font-size:12.5px;color:var(--muted);margin:10px 2px 0}
+/* fiche */
+.sheet{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;background:var(--sheet);border:1px solid var(--line);border-radius:8px;padding:24px}
+.sheet h2{grid-column:1/-1;margin:0;font-family:var(--f-display);font-weight:400;font-size:28px;line-height:1.2;text-wrap:balance}
+.sheet h3{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;margin:18px 0 6px}
+.sheet h3:first-child{margin-top:0}
+.sheet p,.sheet li{max-width:68ch}
+.sheet ul{padding-left:18px;margin:0}
+.code{font-family:var(--f-mono);font-size:11.5px;color:var(--muted)}
+.defn{font-size:16px;border-left:2px solid var(--accent);padding-left:12px;margin:0}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:13.5px;margin-top:10px}
+.meta dt{color:var(--muted)} .meta dd{margin:0}
+.src li{margin-bottom:8px;font-size:13.5px}
+.src .lim{display:block;font-size:12.5px;color:var(--muted)}
+.gr li{font-size:13.5px;margin-bottom:6px}
+.pill{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:999px;padding:0 7px;color:var(--muted);margin-left:4px;white-space:nowrap}
+.caution{margin-block:26px 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid var(--line);padding-top:20px;font-size:13.5px;color:var(--muted)}
+.caution b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+.foot{font-size:12px;color:var(--muted);padding-block:16px 30px;border-top:1px solid var(--line)}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;gap:18px;padding-block:28px 20px}
+  .hero aside{border-left:0;padding-left:0}
+  .entries{grid-template-columns:1fr}
+  .tree{grid-template-columns:min(38vw,160px) repeat(5,min(78vw,300px));gap:18px;padding:14px;min-width:max-content}
+  .picker{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+  .picker .chip{flex:none}
+  .sheet{grid-template-columns:1fr;padding:18px}
+  .caution{grid-template-columns:1fr}
+}
+@media (max-width:700px){
+  .treebox{overflow-x:visible;scroll-snap-type:none;border:0;background:none}
+  .tree{grid-template-columns:minmax(0,1fr);min-width:0;gap:30px;padding:0}
+  svg.links{display:none}
+  .col{scroll-margin-top:14px}
+  .entries{grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+  .entry{padding:12px 12px;align-content:start}
+  .entry .k{font-size:11px}
+  .entry .t{font-size:16.5px}
+  .entry .s{display:none}
+  .picker .chip{display:none}
+  .picksel{display:block}
+  .col~.col::before{content:"";position:absolute;top:-24px;left:22px;height:18px;border-left:2px solid var(--accent)}
+}
+@media (prefers-reduced-motion:no-preference){.node,.chip{transition:border-color .15s,background .15s}}
+.node{position:relative}
+.node .more{all:unset;cursor:pointer;font-size:12px;color:var(--accent);display:inline-block;margin-top:6px;border-bottom:1px solid transparent}
+.node .more:hover,.node .more:focus-visible{border-bottom-color:var(--accent)}
+.root .more{color:var(--paper);opacity:.85}
+.node.gap{border-style:dashed;background:var(--paper)}
+.node.gap .nm{font-weight:500}
+.node.trans .ctx{color:var(--accent)}
+.node.sc{background:var(--paper)}
+.tag2{display:inline-block;font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:0 5px;margin-bottom:4px}
+.node.nochip .nm{font-weight:500}
+.cell{all:unset;box-sizing:border-box;display:block;cursor:pointer;border-radius:4px;width:100%}
+.cell:hover{outline:1px solid var(--line)}
+.cell:focus-visible{outline:2px solid var(--accent)}
+.kv .cell{padding:4px 6px;margin:-4px -6px;width:calc(100% + 12px)}
+.kv .cell>span:first-child{display:block;font-size:11.5px;color:var(--muted)}
+.kv .cell.hl{border-left:2px solid var(--accent);border-radius:0 4px 4px 0;padding-left:10px}
+.act .cell{padding:4px 6px;margin:-4px -6px;width:calc(100% + 12px)}
+.choice .cell{display:grid;grid-template-columns:auto 1fr;gap:8px;padding:3px 6px;margin:-3px -6px}
+.cq li.ci{padding:0;background:none;display:block}
+.cq li.ci::before{content:none}
+.cq .cell{display:grid;grid-template-columns:18px 1fr;gap:6px;padding:6px 8px}
+.cq .cell::before{font-family:var(--f-mono);font-weight:500;text-align:center}
+.cq .p .cell{background:var(--plus-soft)} .cq .p .cell::before{content:"+";color:var(--plus)}
+.cq .n .cell{background:var(--minus-soft)} .cq .n .cell::before{content:"−";color:var(--minus)}
+.cov{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+.cov b{color:var(--ink);font-weight:500}
+.scrim{position:fixed;inset:0;background:rgba(10,16,22,.28);z-index:50}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(480px,100%);background:var(--sheet);border-left:1px solid var(--line);z-index:51;overflow-y:auto;overscroll-behavior:contain;padding:calc(env(safe-area-inset-top,0px) + 18px) max(22px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 28px) 22px;box-shadow:-12px 0 30px rgba(0,0,0,.12)}
+.drawer .x{all:unset;cursor:pointer;float:right;font-size:13px;color:var(--accent);padding:4px 0 4px 10px}
+.drawer .k{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.drawer h2{font-family:var(--f-display);font-weight:400;font-size:25px;line-height:1.2;margin:6px 0 12px;text-wrap:balance}
+.drawer h3{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;margin:18px 0 6px}
+.drawer p{margin:0 0 8px}
+.drawer ul{margin:0;padding-left:18px}
+.drawer li{margin-bottom:5px}
+.drawer .lim{display:block;font-size:12.5px;color:var(--muted)}
+.drawer .contrib{margin:22px 0 0;padding-top:14px;border-top:1px solid var(--line)}.drawer .contrib a{font-weight:500;color:var(--accent)}
+.drawer .linkbtn{all:unset;display:inline;cursor:pointer;color:var(--accent);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+@media (max-width:860px){.drawer{top:auto;width:100%;height:86%;border-left:0;border-top:1px solid var(--line);border-radius:12px 12px 0 0;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}}
+
+.nav{display:flex;align-items:center;gap:28px;padding-block:16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:600;font-size:20px}
+.logo i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:7px;background:var(--ink);color:var(--paper);font-family:var(--f-display);font-weight:500;font-size:22px;line-height:1}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap;font-size:14.5px}
+.nav ul a{color:var(--ink);text-decoration:none}
+.nav ul a:hover{color:var(--accent)}
+.nav ul a[aria-current]{color:var(--accent);box-shadow:0 2px 0 var(--accent)}
+.nav .side{margin-left:auto;font-size:12px;color:var(--muted)}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+.hero aside p{margin:0 0 10px}
+@media (max-width:860px){.nav{gap:12px}.nav ul{gap:14px;font-size:13.5px;overflow-x:auto;flex-wrap:nowrap;width:100%;padding-bottom:2px}.nav ul li{flex:none}.nav .side{display:none}}
+.issues{display:grid;gap:6px;margin-top:8px}
+.issues .ih{font-size:11px;color:var(--muted)}
+.issue{display:grid;grid-template-columns:44px 1fr;gap:2px 8px;align-items:center}
+.issue .pc{font-family:var(--f-mono);font-size:14px;font-weight:500;color:var(--accent)}
+.issue .s{grid-column:2;font-size:12px;line-height:1.35}
+.issue .gauge{grid-column:2}
+.cq .l .cell{background:var(--soft)} .cq .l .cell::before{content:"?";color:var(--muted)}
+.cq h5{margin:10px 0 2px;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.04em}
+.mx{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+.warn{font-size:12.5px;color:var(--minus);display:block;margin-top:4px}
+.cq .band{font-size:11.5px;color:var(--muted);margin:0 0 8px;line-height:1.4}
+.cq .sides{display:grid;grid-template-columns:1fr;gap:4px}
+.cq .sides>div{min-width:0}
+.cq ul{margin-top:4px}
+.cq .st{display:block;font-size:10.5px;color:var(--muted);margin-top:3px;font-family:var(--f-mono)}
+.cq .st.ok{color:var(--accent)}
+.cq .nodoc{font-size:12px;color:var(--muted);border:1px dashed var(--line);border-radius:4px;padding:6px 8px;margin:4px 0 0}
+.cq .p .cell,.cq .n .cell{background:var(--paper)}
+.cq .p .cell::before,.cq .n .cell::before{color:var(--muted)}
+
+/* Guidage validé par Clément le 30/11 : étapes 0-1-2 en encadré, fil « Vous lisez », frise fléchée. */
+.menu2{display:grid;grid-template-columns:110px 1fr;gap:8px 14px;align-items:start;background:var(--sheet);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:10px 0 14px}
+.menu2>.lb{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:8px}
+.menu2>.lb b{display:block;font-size:13px;letter-spacing:0;text-transform:none;color:var(--ink);font-weight:500}
+.menu2 .picker,.menu2 .sub{margin:0}
+.menu2 .sub>span:first-child{display:none}
+.fil{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;background:var(--paper);border-bottom:1px solid var(--line);padding:10px 2px;margin-bottom:10px;font-size:13.5px}
+.fil .k{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.fil a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.fil a:hover{color:var(--accent)}
+.fil .sep{color:var(--accent)}
+.fil .pc{font-family:var(--f-mono);color:var(--accent)}
+@media (max-width:700px){.menu2{grid-template-columns:1fr;padding:12px}.menu2>.lb{padding-top:0}.fil{top:0;font-size:13px}}
+
+.colh{position:relative;display:block;min-height:0}
+.colh b{width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--sheet)!important;display:grid;place-items:center;font-size:12.5px;position:relative;z-index:1;margin-bottom:8px}
+.colh small{display:block;margin-top:3px;text-transform:none;letter-spacing:0;font-size:12.5px;color:var(--accent);font-weight:500}
+.col:not(:last-child) .colh::after{content:"";position:absolute;left:34px;right:-10px;top:12px;height:2px;background:var(--accent);opacity:.35}
+.col:not(:last-child) .colh::before{content:"";position:absolute;right:-14px;top:7px;border:6px solid transparent;border-left:8px solid var(--accent);border-right:0;opacity:.6}
+.colh{border-bottom:0}
+@media (max-width:700px){.col .colh::after,.col .colh::before{content:none!important}}
+
+.menu2 .entries{margin:0;gap:10px}
+.menu2 .entry{padding:12px 14px}
+.menu2 .entry .t{font-size:19px}
+.menu2 .entry .s{font-size:12.5px}
+.menu2+.bascule-parcours{margin:-4px 0 12px}
+@media (max-width:700px){.menu2 .entry .t{font-size:16px}}
+</style><link data-bascule-charte rel="stylesheet" href="bascule-charte.css">
+
+<div class="wrap">
+
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Un outil gratuit et ouvert, sources à l’appui</p>
+      <h1>Avant de décider,<br><em>voyez ce que l’IA peut changer.</em></h1>
+      <p class="q">Dirigeant, élu, salarié ou parent : vos choix engagent plusieurs années. Bascule IA rassemble, pour chaque activité et chaque enjeu, les chemins possibles, leurs probabilités, leurs bénéfices et leurs risques, et les acteurs qui peuvent les orienter.</p>
+    </div>
+
+  </section>
+
+  <div class="menu2">
+    <div class="lb">Étape 0<b>Votre angle</b></div>
+    <div class="entries" role="group" aria-label="Choisir une entrée">
+    <button class="entry" id="e-act" aria-pressed="true"><span class="k">Par activité · ma fonction, mon entreprise</span><span class="t">Qu’est-ce qui peut changer dans mon activité ?</span><span class="s">Douze fonctions communes à toute organisation, et leurs pratiques.</span></button>
+    <button class="entry" id="e-cq" aria-pressed="false"><span class="k">Par conséquence · l’emploi, la société, en général</span><span class="t">Qu’est-ce qui peut changer pour nous ?</span><span class="s">Emploi, revenus, pouvoir, santé, ressources… quinze familles d’effets.</span></button>
+  </div>
+    <div class="lb" id="lb1">Étape 1<b>Fonction</b></div><div class="picker" id="picker" role="group" aria-label="Sujet"></div>
+    <div class="lb" id="lb2">Étape 2<b>Pratique</b></div><div class="sub" id="sub"></div>
+  </div>
+  <!-- BASCULE CHOIX FIN -->
+<p class="bascule-parcours" id="parcours-guides">Ou suivre un <a href="parcours.html">parcours guidé</a> : trois exemples commentés, de la pratique jusqu’aux acteurs.</p>
+
+  <p class="cov" id="cov"></p>
+  <div class="fil" id="fil" aria-live="polite"></div><div class="treebox" id="treebox">
+    <div class="tree" id="tree">
+      <svg class="links" id="links" aria-hidden="true"></svg>
+      <div class="col" id="c1"><div class="colh"><b>1</b>Transformation<small>Le point de départ</small></div></div>
+      <div class="col" id="c2"><div class="colh"><b>2</b>Chemins possibles<small>À vous : choisissez un chemin</small></div></div>
+      <div class="col" id="c3"><div class="colh"><b>3</b>Événements · probabilité et échéance<small>Puis un événement</small></div></div>
+      <div class="col" id="c4"><div class="colh"><b>4</b>Scénarios : bénéfices et risques<small>Ce qui peut en découler</small></div></div>
+      <div class="col" id="c5"><div class="colh"><b>5</b>Ampleur et populations<small>Qui est touché, quand</small></div></div>
+      <div class="col" id="c6"><div class="colh"><b>6</b>Acteurs et leviers<small>Qui peut agir</small></div></div>
+    </div>
+  </div>
+  <p class="hint">Choisissez un chemin, puis un événement : les colonnes de droite se rapportent à cet événement seul. Pour un chemin ou un événement, cliquez une fois pour sélectionner, puis à nouveau pour ouvrir le détail. Sur téléphone, faites glisser l’arbre vers la gauche.</p>
+
+  <article class="sheet" id="sheet" aria-live="polite"></article>
+
+  <section class="caution" aria-label="Précautions de lecture">
+    <div><b>Une probabilité, pour quel événement ?</b>Chaque pourcentage porte sur un événement précis : un seuil, une population, une échéance. C’est le jugement d’un seul estimateur (Claude), argumenté mais non calibré ; la fourchette n’est pas un intervalle statistique.</div>
+    <div><b>Un effet n’est pas un chiffre de contexte.</b>Les grandeurs de référence sont des données observées, des calculs ou des hypothèses, chacune marquée. Leur présence ne prouve ni l’ampleur d’un effet ni sa part attribuable à l’IA. Une absence de donnée ne vaut pas zéro.</div>
+    <div><b>Des rôles, pas des fautes.</b>Les acteurs sont nommés pour leur capacité d’agir, vérifiée à la date indiquée. Cela ne dit rien de leur position. Sources et limites figurent dans chaque fiche.</div>
+  </section>
+
+  <footer class="foot">Les sources, dates et limites sont accessibles dans les fiches. <a href="exploration-detaillee.html">Explorer toutes les données</a> · <a href="demarche.html">La démarche</a> · <a href="bibliotheque.html">Bibliothèque</a>.</footer>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="dt"><button class="x" id="dx">Fermer ✕</button><div class="k" id="dk"></div><h2 id="dt"></h2><div id="db"></div></aside>
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=v=>typeof v==='number'?v.toLocaleString('fr-FR',{maximumFractionDigits:2}):esc(v);
+const pl=(n,w)=>n+' '+w+(n>1?'s':'');
+const li=a=>(a||[]).filter(Boolean).map(t=>`<li>${esc(t)}</li>`).join('');
+let D=null; let CUR=null;
+const S={mode:'act',fn:'FN-RH',pr:null,cq:'CQ-EMPLOI',ch:null,ev:null};
+try{const s=JSON.parse(localStorage.getItem('bascule-variante')||'null');if(s&&s.mode)Object.assign(S,{mode:s.mode,fn:s.fn,cq:s.cq})}catch(e){}
+function save(){try{localStorage.setItem('bascule-variante',JSON.stringify({mode:S.mode,fn:S.fn,cq:S.cq}))}catch(e){}}
+
+function chemins(){
+  if(S.mode==='act'){
+    const f=D.fn.find(x=>x.id===S.fn)||D.fn[0]; const p=f.pr.find(x=>x.id===S.pr)||f.pr[0]; S.fn=f.id;S.pr=p.id;
+    const rep=p.rep.map(r=>r.e), why=Object.fromEntries(p.rep.map(r=>[r.e,r.w]));
+    const list=p.ch.map(id=>{const c=D.chem[id];return {id,t:c.t,ctx:'',r:c.r,dec:id,ev:c.ev,own:c.ev.length>0}});
+    list.push({id:p.id+':rep',t:'Événements transversaux de la pratique',ctx:'',r:'Événements d’autres lectures qui concernent toute la pratique, quel que soit le chemin suivi.',dec:null,ev:rep,own:true,why,trans:true});
+    return {kind:'pr',f,p,root:{ctx:f.t,t:p.t},list,rep,why,sc:p.sc};
+  }
+  const g=D.cq.find(x=>x.id===S.cq)||D.cq[0]; S.cq=g.id;
+  const by=new Map(), why={};
+  g.ev.forEach(e=>{const cid=D.evChem[e]||'autre';const c=D.chem[cid];let k=cid;
+    if(c&&c.nat){const [fn,pr]=c.th.split(' · ');k='fn:'+fn;why[e]=pr+' · '+c.t}
+    if(!by.has(k))by.set(k,[]);by.get(k).push(e)});
+  const list=[...by].map(([id,ev])=>{if(id.startsWith('fn:'))return {id,t:id.slice(3),ctx:'Pratiques d’entreprise',r:'Événements des pratiques de cette fonction qui touchent cette famille de conséquences.',dec:null,ev,why,own:true};
+    const c=D.chem[id]||{t:'Autres',th:'',r:''};return {id,t:c.t,ctx:c.th,r:c.r,dec:id,ev,own:true}});
+  if(['CQ-SANTE','CQ-SCIENCES'].includes(g.id))list.push({id:'perspective:SC-004',t:'Découvertes accélérées et nouveaux traitements',ctx:'Hypothèse de Dario Amodei',r:'Recherche et nouveaux soins',dec:null,ev:[],own:false,perspective:'sante'});
+  if(g.id==='CQ-POUVOIR')list.push({id:'perspective:transparence',t:'Transparence et pouvoir d’analyse',ctx:'Accès aux données et vérification',r:'Qui peut analyser, vérifier et contester ?',dec:null,ev:[],own:false,perspective:'transparence'});
+  list.sort((a,b)=>(a.id.startsWith('fn:'))-(b.id.startsWith('fn:')));
+  return {kind:'cq',g,root:{ctx:'Famille de conséquences',t:g.t},list,rep:[],why:{},sc:[]};
+}
+
+function renderPicker(){
+  $('#e-act').setAttribute('aria-pressed',S.mode==='act');$('#e-cq').setAttribute('aria-pressed',S.mode==='cq');
+  const items=S.mode==='act'?D.fn.map(f=>({id:f.id,t:f.t,n:f.pr.length})):D.cq.map(c=>({id:c.id,t:c.t,n:c.ev.length}));
+  const cur=S.mode==='act'?S.fn:S.cq;
+  $('#picker').innerHTML=items.map(i=>`<button class="chip" data-k="${i.id}" aria-pressed="${i.id===cur}">${esc(i.t)}<small>${i.n}</small></button>`).join('')
+    +`<select class="picksel" id="picksel" aria-label="${S.mode==='act'?'Choisir une fonction':'Choisir une famille de conséquences'}">${items.map(i=>`<option value="${esc(i.id)}"${i.id===cur?' selected':''}>${esc(i.t)} (${i.n})</option>`).join('')}</select>`;
+  if(S.mode==='act'){const f=D.fn.find(x=>x.id===S.fn)||D.fn[0];
+    if(!f.pr.some(p=>p.id===S.pr))S.pr=f.pr[0].id;
+    $('#sub').innerHTML='<span>Pratique :</span>'+f.pr.map(p=>`<button class="chip" data-p="${p.id}" aria-pressed="${p.id===S.pr}">${esc(p.t)}</button>`).join('');
+  } else $('#sub').innerHTML='<span>Les événements sont regroupés selon le chemin auquel ils appartiennent dans les dossiers.</span>';
+}
+
+function issuesHTML(e){const pt=e.is[0].pt;
+  return `<div class="issues"><span class="ih">${pt?'Issues exclusives : une seule se réalisera (total 100 %)':'Seuils emboîtés : chaque probabilité porte sur son seuil, elles ne s’additionnent pas'}</span>${e.is.map(x=>`<div class="issue"><span class="pc">${x.p} %</span><span class="gauge" role="img" aria-label="${x.p} %, fourchette ${x.lo} à ${x.hi} %"><i style="left:${x.lo}%;width:${Math.max(x.hi-x.lo,1)}%"></i><b style="left:calc(${x.p}% - 1px)"></b></span><span class="s">${esc(x.s)} <span class="code">(${x.lo}–${x.hi} %)</span></span></div>`).join('')}<span class="rg" style="font-size:11.5px;color:var(--muted)">confiance ${esc(e.cf||'—')} · échéance : ${esc(e.ech)}</span></div>`}
+function probBlock(e){return probBlock0(e)+(e.rx?'<span class="warn">Estimation en réexamen</span>':'');}
+function probBlock0(e){
+  if(e.is&&e.is.length)return issuesHTML(e);
+  if(e.p==null)return `<div class="prob"><span class="rg">${e.etat&&e.etat!=='futur'?'Déjà '+esc(e.etat)+' : hors prévisions actives':'Pas d’estimation active'}</span></div>`;
+  const [lo,hi]=e.r||[e.p,e.p];
+  return `<div class="prob"><span class="pc">${e.p} %</span><span class="gauge" role="img" aria-label="${e.p} %, fourchette de jugement ${lo} à ${hi} %"><i style="left:${lo}%;width:${Math.max(hi-lo,1)}%"></i><b style="left:calc(${e.p}% - 1px)"></b></span><span class="rg">fourchette ${lo}–${hi} % · confiance ${esc(e.cf||'—')}<br>échéance : ${esc(e.ech)}</span></div>`;
+}
+const more=()=>'';
+let derniereCarte=null;
+
+function nomActeurLecteur(n){return /^titulaire[s]? non vérifié/i.test(n||'')?'Titulaire non confirmé':n==='non applicable'?'':n}
+function attributionLecteur(t){return /^par construction/i.test(t||'')?'L’événement concerne un usage de l’IA ; son effet n’est pas mesuré ici.':t}
+function render(){
+  const V=chemins(); CUR=V; const {root,list}=V;
+  if(!list.some(c=>c.id===S.ch))S.ch=(list.find(c=>c.ev.length&&!c.trans)||list[0]).id;
+  const ch=list.find(c=>c.id===S.ch);
+  const pool=ch.own?ch.ev:V.rep; // chemin sans événement propre : événements transversaux
+  if(!pool.includes(S.ev))S.ev=pool[0]||null;
+  const e=S.ev?D.ev[S.ev]:null;
+  const head=i=>$('#c'+i).querySelector('.colh').outerHTML;
+  $('#cov').innerHTML='';
+  $('#c1').innerHTML=head(1)+`<div class="node root" id="n-root" data-f="root:" role="button" tabindex="0"><span class="ctx">${esc(root.ctx)}</span><span class="nm">${esc(root.t)}</span></div>`;
+  $('#c2').innerHTML=head(2)+list.map(c=>`<div class="node ${c.id===S.ch?'sel':''}" data-ch="${esc(c.id)}" role="button" tabindex="0">${c.ctx?`<span class="ctx">${esc(c.ctx)}</span>`:''}<span class="nm">${esc(c.t)}</span><span class="ct">${c.own?pl(c.ev.length,'événement'):'Probabilité non estimée'}</span>${more('ch:'+c.id)}</div>`).join('');
+  if(ch.perspective){if(ch.perspective==='transparence')renderTransparence(head);else renderPerspectiveSante(head);return}
+  let c3='';
+  if(!ch.own){
+    c3+=`<div class="node gap" role="button" tabindex="0" data-f="gap:${esc(ch.id)}"><span class="tag2">Probabilité non estimée</span><span class="nm">${esc(ch.r)}</span><span class="ct">Les événements ci-dessous concernent l’ensemble de cette activité, pas ce chemin seul.</span>${more('gap:'+ch.id,'Comprendre ce chemin')}</div>`;
+  }
+  c3+=pool.map(id=>{const x=D.ev[id];const w=(ch.why||V.why||{})[id];const trans=ch.trans||!ch.own;
+    return `<div class="node ev ${trans?'trans':''} ${id===S.ev?'sel':''}" data-ev="${id}" role="button" tabindex="0">${trans?'<span class="tag2">Transversal à la pratique</span>':''}<span class="nm">${esc(x.t)}</span>${w?`<span class="ctx" style="margin-top:4px">${esc(w)}</span>`:''}${probBlock(x)}${more('ev:'+id,'Fiche')}</div>`}).join('');
+  if(!ch.own||ch.trans)c3+=(V.sc||[]).map(id=>{const s=D.scs[id];if(!s)return '';return `<div class="node sc" role="button" tabindex="0" data-f="sc:${id}"><span class="tag2">Scénario rattaché · sans probabilité</span><span class="nm">${esc(s.t)}</span><span class="ct">${esc(s.sel)}${s.nat?' · '+esc(s.nat):''}</span>${more('sc:'+id)}</div>`}).join('');
+  $('#c3').innerHTML=head(3)+c3;
+  const dec=D.dec[ch.dec]||null;
+  if(!e){['c4','c5','c6'].forEach((c,i)=>$('#'+c).innerHTML=head(i+4)+'<div class="empty">Aucun événement.</div>');$('#sheet').innerHTML='';links();return}
+  const stl=c=>`<span class="st ${c.st==='mesure citée'?'ok':''}">${c.st||'niveau de preuve non établi'}</span>`;
+  const cqi=(arr,cls,sign)=>arr.length?`<ul class="${cls}">${arr.map((c,i)=>`<li class="ci"><button class="cell" data-f="cq:${sign}${i}"><span>${esc(c.t)}${sign!=='l'?stl(c):''}${c.mx?'<span class="mx">Mêle un risque et une limite de preuve</span>':''}</span></button></li>`).join('')}</ul>`:'';
+  const none=w=>`<p class="nodoc">${w} non documentés à ce jour</p>`;
+  $('#c4').innerHTML=head(4)+`<div class="panel cq" id="n4"><h4>Si l’événement survient</h4><p class="band">Possibilités, pas un bilan : sauf mention contraire, ni les bénéfices ni les risques ne sont mesurés.</p><div class="sides"><div><h5>Bénéfices possibles</h5>${e.pos.length?cqi(e.pos,'p','p'):none('Bénéfices')}</div><div><h5>Risques possibles</h5>${e.neg.length?cqi(e.neg,'n','n'):none('Risques')}</div></div>${e.lim.length?'<h5 style="margin-top:12px">Ce que les chiffres ne disent pas</h5>'+cqi(e.lim,'l','l'):''}</div>`;
+  const nGr=e.gr.length;
+  $('#c5').innerHTML=head(5)+`<div class="panel kv" id="n5">
+    ${e.qui?`<button class="cell" data-f="amp:qui"><span>Qui ?</span>${esc(e.qui)}</button>`:''}
+    ${e.hl?`<button class="cell hl" data-f="amp:g"><span>Ce que l’on sait de l’ampleur</span>${esc(e.hl.g)}${e.hl.w?`<div class="w">${esc(e.hl.w)}</div>`:''}</button>`:`<button class="cell" data-f="amp:g"><span>Ampleur de l’effet</span>Non établie par les données disponibles${nGr?` · ${pl(nGr,'grandeur')} de référence, à interpréter avec prudence${nGr>1?'s':''}`:''}</button>`}
+    ${e.quand?`<button class="cell" data-f="amp:quand"><span>Quand ?</span>${esc(e.quand)}</button>`:''}
+    <button class="cell" data-f="amp:attr"><span>Part attribuable à l’IA</span>${esc(attributionLecteur(e.attr)||'Non renseignée')}</button>
+    ${dec&&dec.nr.length?`<button class="cell" data-f="ch:${esc(ch.id)}"><span>Sans représentant sur ce chemin</span>${esc(dec.nr[0])}${dec.nr.length>1?' …':''}</button>`:''}
+  </div>`;
+  const act=e.act.slice(0,4);
+  const pouvoirs=window.BasculeReperes?.carteLegislative(e)||'';
+  $('#c6').innerHTML=head(6)+`<div class="panel" id="n6">
+    ${pouvoirs}${dec&&dec.qd.length?`<h4>Qui peut agir sur ce chemin</h4><ul class="act" style="margin-bottom:12px">${dec.qd.slice(0,3).map(q=>`<li><button class="cell" data-f="ch:${esc(ch.id)}">${esc(q)}</button></li>`).join('')}</ul>`:''}
+    <h4>Acteurs nommés pour cet événement</h4>
+    <ul class="act">${act.map((a,i)=>`<li><button class="cell" data-f="actor:${i}"><b style="font-weight:500">${esc(nomActeurLecteur(a.n))}</b><div class="r">${esc(a.r)}</div></button></li>`).join('')||'<li class="r">Aucun acteur nommé.</li>'}</ul>
+    ${e.act.length>4?`<button class="more" data-f="actors:" style="all:unset;cursor:pointer;color:var(--accent);font-size:12px;margin-top:6px;display:inline-block">et ${e.act.length-4} autre${e.act.length-4>1?'s':''} ›</button>`:''}
+    ${e.ch.length?`<h4 style="margin-top:12px">Si ce choix est fait</h4><ul class="choice">${e.ch.map((c,i)=>`<li><button class="cell" data-f="choice:${i}"><span class="pc">${c.p} %</span><span>${esc(c.c)}</span></button></li>`).join('')}</ul>`:''}
+  </div>`;
+  $('#sheet').innerHTML=sheetHTML(e,dec,true);
+  requestAnimationFrame(links);
+}
+
+function renderPerspectiveSante(head){
+  const s=window.BasculeReperes.sante;
+  $('#c3').innerHTML=head(3)+`<div class="node ev sel" data-f="perspective:sante" role="button" tabindex="0"><span class="tag2">Scénario de l’auteur</span><span class="nm">Cancers et prévention d’Alzheimer</span><p>${esc(s.resume)}</p><span class="rg">Probabilité non chiffrée par l’auteur</span></div>`;
+  $('#c4').innerHTML=head(4)+`<div class="panel cq" id="n4"><h4>Bénéfices possibles</h4><p>De nouveaux traitements et moyens de prévention ; moins de maladie et davantage d’années en bonne santé.</p><h4>Risques et questions</h4><p>Résultats non confirmés chez les patients, effets indésirables, prix et accès inégal aux innovations.</p><p class="lim">Conséquences hypothétiques : leur ampleur n’est pas établie ici.</p></div>`;
+  $('#c5').innerHTML=head(5)+`<div class="panel kv" id="n5"><h4>Qui ?</h4><p>Patients, proches, soignants et systèmes de santé.</p><h4>Quand ?</h4><p>${esc(s.horizon)}</p><h4>Combien ?</h4><p>Pas de nombre de patients ni d’effet attribuable à l’IA établis pour cette perspective.</p></div>`;
+  $('#c6').innerHTML=head(6)+`<div class="panel" id="n6"><h4>Qui formule cette hypothèse ?</h4><p>${esc(s.auteur)}</p><h4>Qui peut faire avancer les soins ?</h4><p>Chercheurs et promoteurs : recherche et essais. Autorités compétentes : évaluation et autorisation. Acteurs publics et de santé : conditions d’accès aux soins.</p><p class="lim">La prédiction d’un dirigeant n’est pas une décision médicale.</p><a href="${s.source}" target="_blank" rel="noopener">Lire la source</a></div>`;
+  $('#sheet').innerHTML='';requestAnimationFrame(links);
+}
+
+function detailTransparence(x){return `<p>${esc(x.d)}</p><h3>Probabilité</h3><p>Aucune estimation active. Ces possibilités peuvent coexister.</p><h3>Bénéfice possible</h3><p>${esc(x.b)}</p><h3>Risque possible</h3><p>${esc(x.r)}</p><h3>Qui peut agir ?</h3><p>Direction, responsables des données, représentants du personnel, salariés et autorités compétentes, selon la question.</p><h3>Limites</h3><p>Les études disponibles ne démontrent ni un partage effectif de l’autorité, ni une intention de cacher dans les entreprises françaises.</p><h3>Sources et portée</h3><ul><li>The Cybernetic Teammate — NBER, 2025 : une entreprise et une tâche d’innovation.</li><li>Enquête OCDE sur la gestion algorithmique : déclarations de managers, outils pas nécessairement fondés sur l’IA.</li><li>Selling Self-Disruptive Technologies : cadre théorique, sans preuve empirique des intentions.</li><li><a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" target="_blank" rel="noopener">NIST AI 600-1 : risques de confabulation et biais d’automatisation</a></li></ul>`}
+function renderTransparence(head){
+  const xs=window.BasculeReperes.transparence;const x=xs.find(x=>x.id===S.tr)||xs[0];S.tr=x.id;
+  $('#c3').innerHTML=head(3)+xs.map(x=>`<div class="node ev ${x.id===S.tr?'sel':''}" role="button" tabindex="0" data-tr="${x.id}"><span class="nm">${esc(x.t)}</span><p>${esc(x.d)}</p><span class="rg">Probabilité non estimée</span></div>`).join('');
+  $('#c4').innerHTML=head(4)+`<div class="panel cq" id="n4"><h4>Bénéfice possible</h4><p>${esc(x.b)}</p><h4>Risque possible</h4><p>${esc(x.r)}</p><p class="lim">Hypothèses, pas effets mesurés.</p></div>`;
+  $('#c5').innerHTML=head(5)+`<div class="panel" id="n5"><h4>Qui ?</h4><p>Salariés, dirigeants, représentants du personnel et personnes évaluées.</p><h4>Ampleur et durée</h4><p>Non établies pour ces possibilités. L’accès à un outil ne mesure ni son usage réel ni un partage de l’autorité.</p></div>`;
+  $('#c6').innerHTML=head(6)+`<div class="panel" id="n6"><h4>Qui peut orienter le chemin ?</h4><p>Directions et responsables des données : règles d’accès. Représentants du personnel et salariés : discussion et contestation. Autorités compétentes : protection des droits.</p><h4>Responsabilités</h4><p>L’accès restreint ne prouve pas une volonté de cacher ; l’accès ouvert ne garantit pas une analyse juste.</p></div>`;
+  $('#sheet').innerHTML='';requestAnimationFrame(links);
+}
+
+function sheetHTML(e,dec,wide){
+  const src=e.src.map(s=>`<li>${s.u?`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.l)}</a>`:esc(s.l)}${s.ur?' <span class="warn">Lien indisponible. La source reste identifiable par son titre et son organisme.</span>':''} <span class="pill">${esc(s.n)}</span>${s.lim?`<span class="lim">${esc(s.lim)}</span>`:''}</li>`).join('');
+  const a=`<div>
+    <h3>L’événement estimé</h3>
+    <p class="defn">${esc(e.d)}</p>
+    <dl class="meta">
+      <dt>Probabilité</dt><dd>${e.is&&e.is.length?e.is.map(x=>`<b>${x.p} %</b> ${esc(x.s)} (${x.lo} à ${x.hi} %)`).join('<br>')+`<br><span class="lim">${e.is[0].pt?'Issues exclusives':'Seuils emboîtés, non additionnables'} ; confiance ${esc(e.cf)}, estimée le ${esc(e.dt)}</span>`:e.p!=null?`<b>${e.p} %</b> (fourchette de jugement ${e.r?e.r.join(' à '):'—'} %), confiance ${esc(e.cf)}, estimée le ${esc(e.dt)}`:'pas d’estimation active'}${e.rx?`<br><span class="warn">${esc(e.rx)}</span>`:''}</dd>
+      <dt>Échéance</dt><dd>${esc(e.ech)}</dd><dt>Population</dt><dd>${esc(e.pop)}</dd><dt>Territoire</dt><dd>${esc(e.ter)}</dd><dt>Constat</dt><dd>${esc(e.crit)}</dd><dt>État</dt><dd>${esc(e.etat)}</dd>
+    </dl>
+    ${e.pour.length?`<h3>Pourquoi ce chiffre</h3><ul>${li(e.pour)}</ul>`:''}
+    ${e.contre.length?`<h3>Ce qui va contre</h3><ul>${li(e.contre)}</ul>`:''}
+    ${e.up.length||e.dn.length?`<h3>Signaux à surveiller</h3><ul>${e.up.map(t=>`<li>Ferait monter : ${esc(t)}</li>`).join('')}${e.dn.map(t=>`<li>Ferait baisser : ${esc(t)}</li>`).join('')}</ul>`:''}
+  </div>`;
+  const b=`<div>
+    ${e.comment?`<h3>Comment</h3><p>${esc(e.comment)}</p>`:''}
+    ${e.gr.length?`<h3>Grandeurs de référence</h3><ul class="gr">${e.gr.map(g=>`<li>${esc(g.g)}${g.v==null?'':` : <b>${g.env?'environ ':''}${fmt(g.v)}</b> ${esc(g.u)}`} <span class="pill">${esc(g.n)}</span>${g.note?`<span class="lim">${esc(g.note)}</span>`:''}</li>`).join('')}</ul>`:''}
+    ${e.inc?`<h3>Ce qui reste inconnu</h3><p>${esc(e.inc)}</p>`:''}
+    <h3>Durée des effets</h3><p>${esc(e.dur||'Non renseignée dans les pièces.')}</p>
+    ${dec&&dec.nr.length?`<h3>Personnes affectées dont la participation à la décision n’est pas établie</h3><ul>${li(dec.nr)}</ul>`:''}
+    ${dec&&dec.arb.length?`<h3>Arbitrages sur ce chemin</h3><ul>${li(dec.arb)}</ul>`:''}
+    <h3>Acteurs et leviers</h3>
+    <details><summary>${pl(e.act.length,'acteur')} et leurs leviers</summary><ul class="src" style="margin-top:8px">${e.act.map(a=>`<li><b style="font-weight:500">${esc(nomActeurLecteur(a.n))}</b>, ${esc(a.r)}${a.l?`<span class="lim">Levier : ${esc(a.l)}</span>`:''}</li>`).join('')}</ul></details>
+    <h3>Sources</h3>
+    <details ${wide?'':'open'}><summary>${pl(e.src.length,'source')}, avec leur nature et leurs limites</summary><ul class="src" style="margin-top:8px">${src}</ul></details>
+
+  </div>`;
+  return wide?`<h2>${esc(e.t)}</h2>${a}${b}`:a+b;
+}
+
+/* ---------- tiroir de détail ---------- */
+function decHTML(d){ if(!d)return '';
+  return `${d.nd?`<h3>Nature de la décision</h3><p>${esc(d.nd)}</p>`:''}
+  ${d.qd.length?`<h3>Qui décide</h3><ul>${li(d.qd)}</ul>`:''}
+  ${d.arb.length?`<h3>Arbitrages</h3><ul>${li(d.arb)}</ul>`:''}
+  ${d.ct.length?`<h3>Contraintes</h3><ul>${li(d.ct)}</ul>`:''}
+  ${d.nr.length?`<h3>Personnes affectées dont la participation à la décision n’est pas établie</h3><ul>${li(d.nr)}</ul>`:''}`;}
+function evLinks(ids,why){return `<ul>${ids.map(id=>{const x=D.ev[id];return `<li><button class="linkbtn" data-go="${id}">${esc(x.t)}</button> · ${x.p!=null?x.p+' %':esc(x.etat)}${why&&why[id]?`<span class="lim">${esc(why[id])}</span>`:''}</li>`}).join('')}</ul>`}
+function scHTML(s){return `<p><span class="pill">${esc(s.sel)}</span> <span class="pill">${esc(s.nat)}</span></p>
+  ${s.pl?`<h3>Plausibilité</h3><p>${esc(s.pl)}</p>`:''}${s.hz?`<h3>Horizon annoncé</h3><p>${esc(s.hz)}</p>`:''}
+  ${s.m?`<h3>Mécanisme et conditions</h3><p>${esc(s.m)}</p>`:''}${s.o?`<h3>Objection ou limite</h3><p>${esc(s.o)}</p>`:''}
+  ${s.sig?`<h3>Signal proposé</h3><p>${esc(s.sig)}</p>`:''}${s.cd?`<h3>Conséquences et décision</h3><p>${esc(s.cd)}</p>`:''}
+  ${s.src.length?`<h3>Sources</h3><ul>${s.src.map(x=>`<li>${x.u?`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>`:esc(x.t)}</li>`).join('')}</ul>`:''}
+  <p class="lim" style="margin-top:14px">Ce scénario éclaire une possibilité. Aucune probabilité calibrée ne lui est associée.</p>`}
+function fichesHTML(arr){return arr.map(f=>`<div style="border-top:1px solid var(--line);padding-top:10px;margin-top:12px"><p><b style="font-weight:500">${esc(f.c)}</b></p>${f.t?`<p>${esc(f.t)}</p>`:''}${f.sb||f.sp?`<p>${f.sb?`<span class="pill">bénéfice : ${esc(f.sb)}</span> `:''}${f.sp?`<span class="pill">préjudice : ${esc(f.sp)}</span>`:''}</p>`:''}
+  ${f.m?`<h3>Mécanisme</h3><p>${esc(f.m)}</p>`:''}${f.to?`<h3>Qui est touché</h3><p>${esc(f.to)}</p>`:''}${f.a?`<h3>Ampleur</h3><p>${esc(f.a)}${f.n?` <span class="pill">${esc(f.n)}</span>`:''}</p>`:''}
+  ${f.pa?`<h3>Part de l’IA</h3><p>${esc(f.pa)}</p>`:''}${f.rv?`<h3>Réversibilité</h3><p>${esc(f.rv)}</p>`:''}
+  ${f.b?`<h3>Bénéficiaires</h3><p>${esc(f.b)}</p>`:''}${f.pe?`<h3>Pénalisés</h3><p>${esc(f.pe)}</p>`:''}
+  ${f.li?`<h3>Limites</h3><p>${esc(f.li)}</p>`:''}${f.in?`<h3>Inconnu</h3><p>${esc(f.in)}</p>`:''}${f.pj&&f.pj.length?`<details style="margin-top:10px"><summary>Extraits des sources</summary><ul style="margin-top:6px">${f.pj.map(x=>`<li>${esc(x.a)}<span class="lim">${esc(x.s)}${x.p?' · passage : '+esc(x.p):''}</span></li>`).join('')}</ul></details>`:''}</div>`).join('')}
+function actorHTML(a){const x=D.act[a.row]||{};
+  const mt={'contexte':'ligne du lot de ce contexte','contexte (plusieurs lignes)':'ligne du lot de ce contexte (plusieurs lignes possibles)','seule ligne':'seule ligne disponible pour ce rôle','hors contexte':'aucune ligne propre à ce contexte : ligne d’un autre lot','absent':'rôle absent du registre des acteurs'}[a.mt]||a.mt;
+  return `<p>${esc(x.i||'')}</p><dl class="meta"><dt>Titulaire</dt><dd>${esc(nomActeurLecteur(a.n))}${x.dep&&!a.ret?`<span class="lim">${esc(x.dep)}</span>`:''}</dd>${a.vm?`<dt>Vérification</dt><dd>${esc(a.vm)}`:(x.u&&!a.ret?'<dt>Source</dt><dd>':'<dt hidden></dt><dd hidden>')}${x.u&&!a.ret?` · <a href="${esc(x.u)}" target="_blank" rel="noopener">source du nom</a>`:''}</dd></dl>
+  ${x.comp?`<h3>Compétence formelle</h3><p>${esc(x.comp)}</p>`:''}${x.lev||a.l?`<h3>Levier disponible</h3><p>${esc(x.lev||a.l)}</p>`:''}
+  ${x.pr?`<h3>Pouvoir réel et contraintes</h3><p>${esc(x.pr)}</p>`:''}${x.mo?`<h3>Moyens</h3><p>${esc(x.mo)}</p>`:''}
+  ${x.ac?`<h3>Actes documentés</h3><p>${esc(x.ac)}</p>`:''}${x.pos?`<h3>Position publique datée</h3><p>${esc(x.pos)}</p>`:''}
+  ${x.ne?`<h3>Ce qui n’est pas établi</h3><p>${esc(x.ne)}</p>`:''}
+  ${a.mt==='hors contexte'?'<span class="warn">Compétences et leviers décrits pour un autre contexte : à vérifier pour celui-ci.</span>':''}${a.dv&&a.dv.length?`<span class="warn">Les sources mentionnent des titulaires différents : ${a.dv.map(esc).join(' ; ')}</span>`:''}${a.alt&&a.alt.length?`<details style="margin-top:8px"><summary>Autres informations sur ce rôle</summary><ul style="margin-top:6px">${a.alt.map(i=>{const y=D.act[i]||{};return `<li>${esc(y.n)}<span class="lim">${esc(y.th)} · information datée du ${esc(y.v)}${y.lev?' · levier : '+esc(y.lev):''}</span></li>`}).join('')}</ul></details>`:''}
+  <p class="lim" style="margin-top:14px">Les informations sur les titulaires sont datées. Un rôle indique une capacité d’action, pas un soutien au scénario ni une faute personnelle.</p>`}
+
+function openDrawer(f){
+  const [type,key]=[f.slice(0,f.indexOf(':')),f.slice(f.indexOf(':')+1)];
+  const V=CUR, e=S.ev?D.ev[S.ev]:null; let k='',t='',h='',h0='';
+  const chOf=id=>V.list.find(c=>c.id===id);
+  if(type==='root'){
+    if(V.kind==='pr'){k=V.f.t+' · pratique';t=V.p.t;
+      h=`<h3>Chemins possibles</h3><ul>${V.p.ch.map(id=>{const c=D.chem[id];return `<li><b style="font-weight:500">${esc(c.t)}</b> : ${esc(c.r)}<span class="lim">${c.ev.length?pl(c.ev.length,'événement daté'):'probabilité non estimée'}</span></li>`}).join('')}</ul>
+      <h3>Événements transversaux</h3>${evLinks(V.rep,V.why)}
+      <h3>Scénarios rattachés</h3><ul>${V.sc.map(id=>D.scs[id]?`<li><button class="linkbtn" data-f="sc:${id}">${esc(D.scs[id].t)}</button></li>`:'').join('')}</ul>`}
+    else {k='Famille de conséquences';t=V.g.t;h=`<p>${pl(V.g.ev.length,'événement')} daté${V.g.ev.length>1?'s':''} touchent cette famille.</p>${V.list.map(c=>`<h3>${esc(c.t)}</h3>${evLinks(c.ev,c.why)}`).join('')}`}
+  } else if(type==='ch'||type==='gap'){const c=chOf(key)||{};const d=D.dec[c.dec];
+    k='Chemin possible';t=c.t||'';
+    h=`<p>${esc(c.r||'')}</p>${c.ctx?`<p class="lim">${esc(c.ctx)}</p>`:''}`;
+    if(c.perspective==='transparence')h+='<p>Quatre possibilités : analyse partagée, accès restreint, transparence à sens unique et fausse impression de vérité.</p>';
+    else if(c.perspective)h+=window.BasculeReperes.sante.detail();
+    else if(c.own&&c.ev.length)h+=`<h3>Événements de ce chemin</h3>${evLinks(c.ev,c.why)}`;
+    else if(!c.own)h+=`<h3>Probabilité non estimée</h3><p>Aucune probabilité n’est disponible pour ce chemin. Les événements suivants concernent l’ensemble de cette activité ; leurs probabilités ne sont pas celles de ce chemin.</p><h3>Événements liés à cette activité</h3>${evLinks(V.rep,V.why)}`;
+    h+=decHTML(d);
+  } else if(type==='legislation'){k='Pouvoirs législatifs en France';t='Proposer, adopter et appliquer une loi';h=window.BasculeReperes.detailLegislatif()}
+  else if(type==='transparence'){const x=window.BasculeReperes.transparence.find(x=>x.id===key);k='Transparence et pouvoir d’analyse';t=x.t;h=detailTransparence(x)}
+  else if(type==='perspective'){k='Hypothèse de Dario Amodei';t=window.BasculeReperes.sante.titre;h=window.BasculeReperes.sante.detail()}
+  else if(type==='ev'){const x=D.ev[key];const c=chOf(S.ch);k='Fiche de l’événement';t=x.t;h=probBlock(x)+sheetHTML(x,c&&D.dec[c.dec],false)}
+  else if(type==='sc'){const s=D.scs[key];k='Scénario rattaché';t=s.t;h=scHTML(s)}
+  else if(type==='cq'&&e){const arr=key[0]==='p'?e.pos:key[0]==='n'?e.neg:e.lim;const c=arr[+key.slice(1)];k=key[0]==='p'?'Bénéfice possible':key[0]==='n'?'Risque possible':'Ce que les chiffres ne disent pas';t=c.t;
+    if(key[0]==='l')h0='<p>Cette limite indique ce que les données ne permettent pas de conclure. Elle ne constitue ni un bénéfice ni un risque.</p>';
+    else if(c.mx)h0='<p class="lim">Ce risque reste incertain : les données disponibles ne permettent pas de le mesurer.</p>';
+    h=(typeof h0!=='undefined'?h0:'')+(key[0]!=='l'?`<p><span class="pill">${esc(c.st||'niveau de preuve non établi')}</span></p><p class="lim">Scénario possible si l’événement survient, pas un résultat constaté. Bénéfices et risques sont présentés ensemble, sans bilan.</p>`:'')+`<h3>Si cet événement survient</h3><p><button class="linkbtn" data-f="ev:${e.id}">${esc(e.t)}</button> · ${e.p!=null?e.p+' %':'—'}</p>${c.w?`<h3>Population concernée</h3><p>${esc(c.w)}</p>`:''}
+    ${(D.fiches[e.id]||[]).length?`<h3>Conséquences documentées pour cet événement</h3>${fichesHTML(D.fiches[e.id])}`:`<p class="lim" style="margin-top:12px">Les conséquences de cet événement ne sont pas établies par les données disponibles.</p>`}`}
+  else if(type==='fiche'&&e){k='Conséquences documentées';t=e.t;h=fichesHTML(D.fiches[e.id]||[])}
+  else if(type==='amp'&&e){k='Ampleur et populations';t=e.t;
+    h=`${e.qui?`<h3>Qui ?</h3><p>${esc(e.qui)}</p>`:''}${e.hl?`<h3>Ce que l’on sait de l’ampleur</h3><p>${esc(e.hl.g)}</p>${e.hl.w?`<p class="lim">${esc(e.hl.w)}</p>`:''}${e.hl.q?`<p class="lim">Effets qualitatifs : ${esc(e.hl.q)}</p>`:''}`:`<h3>Ampleur de l’effet</h3><p>Non établie par les données disponibles.</p>`}
+    ${e.gr.length?`<h3>Grandeurs de référence${e.hl?'':' (à interpréter avec prudences)'}</h3><ul>${e.gr.map(g=>`<li>${esc(g.g)}${g.v==null?'':` : <b>${g.env?'environ ':''}${fmt(g.v)}</b> ${esc(g.u)}`} <span class="pill">${esc(g.n)}</span>${g.note?`<span class="lim">${esc(g.note)}</span>`:''}</li>`).join('')}</ul>`:''}
+    ${e.quand?`<h3>Quand ?</h3><p>${esc(e.quand)}</p>`:''}${e.comment?`<h3>Comment ?</h3><p>${esc(e.comment)}</p>`:''}
+    <h3>Part attribuable à l’IA</h3><p>${esc(attributionLecteur(e.attr)||'Non renseignée')}</p><h3>Durée des effets</h3><p>${esc(e.dur||'Non renseignée dans les pièces.')}</p>${e.inc?`<h3>Ce qui reste inconnu</h3><p>${esc(e.inc)}</p>`:''}`}
+  else if(type==='actor'&&e){const a=e.act[+key];k=a.r;t=nomActeurLecteur(a.n)||a.r;h=actorHTML(a)}
+  else if(type==='actors'&&e){k='Acteurs nommés';t=e.t;h=`<ul>${e.act.map((a,i)=>`<li><button class="linkbtn" data-f="actor:${i}">${esc(nomActeurLecteur(a.n))}</button><span class="lim">${esc(a.r)}</span></li>`).join('')}</ul>`}
+  else if(type==='choice'&&e){const c=e.ch[+key];k='Si ce choix est fait';t=c.c;
+    h=`<p><b style="font-weight:500">${c.p} %</b> pour l’événement « ${esc(e.t)} » si ce choix est fait${c.n?` (${esc(c.n)})`:''}.</p><p>Référence sans condition : ${e.is&&e.is.length?'voir les issues de l’événement (le choix porte sur l’issue indiquée dans son libellé)':e.p+' %'}.</p><p class="lim">C’est la probabilité de l’événement si le choix est fait. La probabilité du choix lui-même n’est pas estimée : aucun produit n’est calculé.</p>`}
+  if(!t)return;
+  $('#dk').textContent=k;$('#dt').textContent=t;$('#db').innerHTML=h+contribHTML(k,t);
+  $('#scrim').hidden=false;$('#drawer').hidden=false;$('#drawer').scrollTop=0;$('#dx').focus();
+}
+function contribHTML(k,t){const u=location.href.split('?')[0];const titre='Correction ou source : '+t;const corps='Carte : '+k+' — '+t+'\nPage : '+u+'\n\nCe que je propose (correction, source, objection) :\n\n\nSource ou élément vérifiable :\n\n\n---\nChaque proposition est relue par Clément RICHIN avant toute intégration ; elle reste tracée et créditée.';return `<p class="contrib"><a href="https://github.com/bascule-ia/observatoire/issues/new?labels=proposition&title=${encodeURIComponent(titre)}&body=${encodeURIComponent(corps)}" target="_blank" rel="noopener">Proposer une correction ou une source</a><span class="lim">Sur GitHub, ou par <a href="mailto:contact@bascule-ia.org?subject=${encodeURIComponent(titre)}&body=${encodeURIComponent(corps)}">contact@bascule-ia.org</a>. Relue avant toute intégration, puis créditée.</span></p>`}
+function closeDrawer(){$('#scrim').hidden=true;$('#drawer').hidden=true}
+
+function links(){
+  const svg=$('#links'),tree=$('#tree');const tb=tree.getBoundingClientRect();
+  svg.setAttribute('width',tree.scrollWidth);svg.setAttribute('height',tree.scrollHeight);
+  const pt=(el,side)=>{const r=el.getBoundingClientRect();return {x:(side==='r'?r.right:r.left)-tb.left,y:r.top-tb.top+Math.min(r.height/2,28)}};
+  const curve=(a,b,on)=>{const m=(a.x+b.x)/2;return `<path class="${on?'on':''}" d="M${a.x},${a.y} C${m},${a.y} ${m},${b.y} ${b.x},${b.y}"/>`};
+  let out='';const root=$('#n-root');
+  document.querySelectorAll('#c2 .node').forEach(n=>out+=curve(pt(root,'r'),pt(n,'l'),n.classList.contains('sel')));
+  const sel=$('#c2 .node.sel');
+  if(sel)document.querySelectorAll('#c3 .node').forEach(n=>out+=curve(pt(sel,'r'),pt(n,'l'),n.classList.contains('sel')));
+  const ev=$('#c3 .node.sel');
+  if(ev&&$('#n4')){out+=curve(pt(ev,'r'),pt($('#n4'),'l'),true);out+=curve(pt($('#n4'),'r'),pt($('#n5'),'l'),true);out+=curve(pt($('#n5'),'r'),pt($('#n6'),'l'),true)}
+  svg.innerHTML=out;
+}
+
+function act(t){
+  if(!t.dataset.ch&&!t.dataset.ev&&!t.dataset.tr)derniereCarte=null;
+  if(t.dataset.tr){const id=t.dataset.tr;if(S.tr===id&&derniereCarte==='tr:'+id){openDrawer('transparence:'+id);return true}S.tr=id;derniereCarte='tr:'+id;render();document.querySelector('[data-tr="'+CSS.escape(id)+'"]')?.focus({preventScroll:true});return true}
+  if(t.dataset.go){closeDrawer();const id=t.dataset.go;const c=CUR.list.find(c=>c.ev.includes(id));if(c)S.ch=c.id;S.ev=id;render();openDrawer('ev:'+id);return true}
+  if(t.dataset.f){openDrawer(t.dataset.f);return true}
+  if(t.id==='e-act'||t.id==='e-cq'){S.mode=t.id==='e-act'?'act':'cq';S.ch=null;S.ev=null;save();renderPicker();render();return true}
+  if(t.dataset.k){if(S.mode==='act'){S.fn=t.dataset.k;S.pr=null}else S.cq=t.dataset.k;S.ch=null;S.ev=null;save();renderPicker();render();return true}
+  if(t.dataset.p){S.pr=t.dataset.p;S.ch=null;S.ev=null;renderPicker();render();return true}
+  if(t.dataset.ch){const id=t.dataset.ch;if(S.ch===id&&derniereCarte==='ch:'+id){openDrawer('ch:'+id);return true}S.ch=id;S.ev=null;derniereCarte='ch:'+id;render();document.querySelector('[data-ch="'+CSS.escape(id)+'"]')?.focus({preventScroll:true});suivant('#c3');return true}
+  if(t.dataset.ev){const id=t.dataset.ev;if(S.ev===id&&derniereCarte==='ev:'+id){openDrawer('ev:'+id);return true}S.ev=id;derniereCarte='ev:'+id;render();document.querySelector('[data-ev="'+CSS.escape(id)+'"]')?.focus({preventScroll:true});suivant('#c4');return true}
+  return false;
+}
+// Téléphone : l'arbre se lit de haut en bas ; après un choix, on descend à l'étape suivante.
+function suivant(sel){if(typeof matchMedia!=='function'||!matchMedia('(max-width:700px)').matches)return;document.querySelector(sel)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}
+document.addEventListener('click',ev=>{
+  if(ev.target.closest('#dx')||ev.target.id==='scrim'){closeDrawer();return}
+  const t=ev.target.closest('[data-f],[data-go],[data-ch],[data-ev],[data-tr],[data-k],[data-p],#e-act,#e-cq');if(t)act(t);
+});
+document.addEventListener('change',ev=>{if(ev.target.id==='picksel'){const b=document.querySelector('#picker [data-k="'+CSS.escape(ev.target.value)+'"]');if(b)act(b)}});
+document.addEventListener('keydown',ev=>{
+  if(ev.key==='Escape'&&!$('#drawer').hidden){closeDrawer();return}
+  if((ev.key==='Enter'||ev.key===' ')&&ev.target.matches('div[role="button"]')){ev.preventDefault();act(ev.target)}
+});
+// Largeur visible sans la barre de défilement, pour que l'arbre élargi ne déborde jamais.
+const largeurVue=()=>document.documentElement.style.setProperty('--vw',document.documentElement.clientWidth+'px');largeurVue();
+window.addEventListener('resize',()=>{largeurVue();requestAnimationFrame(links)});
+if(document.fonts)document.fonts.ready.then(()=>requestAnimationFrame(links));
+
+// Fil « Vous lisez » et libellés des étapes selon l’angle choisi.
+(function(){const r0=render;render=function(){r0();const f=document.getElementById('fil');if(!f||!CUR)return;
+ const ch=CUR.list.find(c=>c.id===S.ch);const e=S.ev?D.ev[S.ev]:null;
+ const parts=[[CUR.root.ctx,'#treebox'],[CUR.root.t,'#c1'],ch?[ch.t,'#c2']:null,e?[e.t,'#c3']:null].filter(Boolean);
+ f.innerHTML='<span class="k">Vous lisez</span>'+parts.map(([t,h])=>'<a href="'+h+'">'+esc(t)+'</a>').join('<span class="sep">›</span>')+(e&&e.p!=null?' <span class="pc">'+e.p+' %</span>':'')+'<span class="sep">→</span><a href="#c4">effets</a><span class="sep">→</span><a href="#c6">acteurs</a>';};})();
+
+(function(){const r0=renderPicker;renderPicker=function(){r0();const a=S.mode==='act';
+ document.getElementById('lb1').innerHTML='Étape 1<b>'+(a?'Fonction':'Conséquence')+'</b>';
+ const l2=document.getElementById('lb2'),sb=document.getElementById('sub');l2.innerHTML='Étape 2<b>Pratique</b>';l2.style.display=sb.style.display=a?'':'none';};})();
+(window.BASCULE_VARIANTE?Promise.resolve(window.BASCULE_VARIANTE):fetch('explorateur-horizontal-data.json').then(r=>r.json())).then(d=>{D=d;
+
+  if(!D.fn.some(f=>f.id===S.fn))S.fn=D.fn[0].id;
+  renderPicker();render();
+
+  window.BasculeHorizontal={
+    data:D,
+    selection:()=>({...S}),
+    activite:(fn,pr)=>{S.mode='act';S.fn=fn;S.pr=pr||null;S.ch=null;S.ev=null;renderPicker();render()},
+    consequence:id=>{S.mode='cq';S.cq=id;S.ch=null;S.ev=null;renderPicker();render()},
+    evenement:id=>{
+      if(!D.ev[id])return false;
+      S.mode='cq';S.cq=(D.cq.find(g=>g.ev.includes(id))||D.cq[0]).id;
+      S.ch=null;S.ev=id;
+      const v=chemins();S.ch=(v.list.find(c=>c.ev.includes(id))||v.list[0]).id;
+      renderPicker();render();openDrawer('ev:'+id);return true;
+    },
+    fermer:closeDrawer
+  };
+  function suivreAdresse(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  if(h==='extension'||h==='transparence'||/^EVT-TR-/.test(h)){closeDrawer();S.mode='cq';S.cq='CQ-POUVOIR';S.ch='perspective:transparence';if(/^EVT-TR-/.test(h))S.tr=h;renderPicker();render()}
+  else if(D.ev[h])window.BasculeHorizontal.evenement(h);
+  else if(h==='consequences')window.BasculeHorizontal.consequence('CQ-EMPLOI');
+  else if(h==='activites')window.BasculeHorizontal.activite(S.fn,S.pr);
+  else if(h&&h!=='top'){
+    const g=D.cq.find(g=>g.id.toLowerCase()==='cq-'+h.toLowerCase());
+    if(g)window.BasculeHorizontal.consequence(g.id);
+    else location.replace('exploration-detaillee.html#'+encodeURIComponent(h));
+  }
+  }
+  window.addEventListener('hashchange',suivreAdresse);
+  suivreAdresse();
+
+}).catch(()=>{$('#tree').innerHTML='<p class="empty">Les données n’ont pas pu être chargées. Rechargez la page.</p>'});
+})();
+</script>
+<!-- BASCULE PIED START --><footer class="bascule-pied"><p>Textes et données : <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="license">CC BY 4.0</a> · Code : MIT · par <a href="qui-je-suis.html">Clément RICHIN</a> · <a href="demarche.html#licence">Licence et réutilisation</a></p></footer><!-- BASCULE PIED END --></body></html>

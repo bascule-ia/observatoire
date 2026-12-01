@@ -9,6 +9,8 @@ ROOT = Path(__file__).resolve().parents[2] / 'dist'
 MENU = [('index.html', 'Explorer'), ('demarche.html', 'La démarche'),
         ('bibliotheque.html', 'Bibliothèque'), ('qui-je-suis.html', 'Qui je suis')]
 AUTEUR = 'Clément RICHIN'
+# L'ancien accueil (arbre en six colonnes) est gardé sous ce nom depuis le 1er décembre 2026.
+EXPLORATEUR = 'arbre.html'
 PARCOURS = '<p class="bascule-parcours" id="parcours-guides">Ou suivre un <a href="parcours.html">parcours guidé</a> : trois exemples commentés, de la pratique jusqu’aux acteurs.</p>'
 PERSONNE = '<script type="application/ld+json" data-bascule-auteur>{"@context":"https://schema.org","@type":"Person","name":"Clément Richin","jobTitle":"Expert en IA, COO","description":"Ingénieur généraliste spécialisé en logistique, expert en IA et COO, à l’origine de l’observatoire Bascule IA.","homeLocation":{"@type":"Place","name":"Bordeaux"},"knowsAbout":["Intelligence artificielle","Impacts de l’IA","Logistique","Opérations"]}</script>'
 
@@ -74,12 +76,15 @@ def harmoniser(path):
     if re.search(r'<html[^>]*lang=[\"\x27]?en', html, re.I):
         return
     rel = path.relative_to(ROOT).as_posix()
+    # Accueil « une ligne » du 1er décembre 2026 : page autonome, avec son propre en-tête et son pied.
+    if 'data-bascule-autonome' in html:
+        return
     html=html.replace('Clément Richin','Clément RICHIN')
     prefix = os.path.relpath(ROOT, path.parent).replace('\\', '/')
     prefix = '' if prefix == '.' else prefix + '/'
     html = re.sub(r'<!-- BASCULE NAV START -->.*?<!-- BASCULE NAV END -->', '', html, flags=re.S)
     html = re.sub(r'<link[^>]*data-bascule-charte[^>]*>', '', html)
-    if rel == 'index.html':
+    if rel == EXPLORATEUR:
         html = re.sub(r'<nav class="nav" aria-label="Navigation principale">.*?</nav>', '', html, flags=re.S)
         html = html.replace('\n  \n', '\n\n')
     if rel == 'exploration-detaillee.html':
@@ -109,7 +114,7 @@ def harmoniser(path):
         html = html[:pos]+css+html[pos:]
     else:
         html = html[:body.start()]+css+html[body.start():]
-    if rel == 'index.html':
+    if rel == EXPLORATEUR:
         html = re.sub(r'\n<p class="bascule-parcours"[^>]*>.*?</p>', '', html, flags=re.S)
         # Le lien vers les parcours guidés suit l'encadré de choix (étapes 0, 1, 2) depuis le 30/11.
         if '<!-- BASCULE CHOIX FIN -->' in html:
@@ -120,7 +125,7 @@ def harmoniser(path):
         html = re.sub(r'<script type="application/ld\+json" data-bascule-auteur>.*?</script>', '', html, flags=re.S)
         html = re.sub(r'<title>.*?</title>', '<title>Clément RICHIN · expert en IA, à l’origine de Bascule IA</title>', html, count=1, flags=re.S)
         html = html.replace('</head>', PERSONNE+'</head>', 1)
-    if rel == 'index.html':
+    if rel == EXPLORATEUR:
         # La feuille de la variante se trouve après body : répéter la priorité à sa fin.
         html = html.replace('</style>\n\n<div class="wrap">', '</style>'+css+'\n\n<div class="wrap">')
     html = re.sub(r'<!-- BASCULE PIED START -->.*?<!-- BASCULE PIED END -->', '', html, flags=re.S)
@@ -129,7 +134,7 @@ def harmoniser(path):
     html = html[:fin]+pied+html[fin:] if fin >= 0 else html+pied
     if rel == 'demarche.html' and 'id="licence"' not in html:
         html = html.replace('</main>', LICENCE+'</main>', 1)
-    html = re.sub(r'<body([^>]*)>', lambda m:'<body'+m[1]+' data-bascule-page="'+('explorer' if rel == 'index.html' else 'document')+'">' if 'data-bascule-page=' not in m[1] else m[0], html, count=1)
+    html = re.sub(r'<body([^>]*)>', lambda m:'<body'+m[1]+' data-bascule-page="'+('explorer' if rel == EXPLORATEUR else 'document')+'">' if 'data-bascule-page=' not in m[1] else m[0], html, count=1)
     path.write_bytes(html.encode('utf-8'))
 
 if __name__ == '__main__':
