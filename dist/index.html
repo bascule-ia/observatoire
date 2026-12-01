@@ -159,7 +159,6 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
  <div class="rail" id="rail"></div>
  <p class="chg" id="retour" aria-live="polite"></p>
  <section id="zone"><p class="small">Chargement des données…</p></section>
- <p class="small" style="margin:0 0 40px">Pour tout voir d’un coup : <a href="arbre.html">l’arbre complet</a> · ou suivre un <a href="parcours.html">parcours guidé</a>, trois exemples commentés.</p>
 </main>
 <footer class="wrap pied"><p>Textes et données : <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="license">CC BY 4.0</a> · Code : MIT · par <a href="qui-je-suis.html">Clément RICHIN</a> · <a href="demarche.html#licence">Licence et réutilisation</a></p></footer>
 </body>
@@ -214,7 +213,7 @@ const MOTS={
 const g=(mot,k)=>`<button type="button" class="mot" data-mot="${k}">${mot}</button>`;
 function question(k){
   let h='',aide='',o=[],note='';
-  if(k==='mode')return '<p class="aide" id="q" style="margin:16px 0 30px">Choisissez une des deux entrées pour commencer. Vous pourrez changer à tout moment.</p>';
+  if(k==='mode')return '<span id="q"></span>';
   if(k==='fn'){h='Quel métier ou quel service ?';aide='Douze fonctions que l’on retrouve dans presque toutes les organisations.';
     o=D.fn.map((f,i)=>opt(i,f.id,f.t,f.pr.map(p=>p.t).join(', '),''))}
   if(k==='pr'){h='Quelle tâche ?';aide='Choisissez ce qui se fait au quotidien dans ce métier.';
