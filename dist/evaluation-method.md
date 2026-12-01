@@ -1,12 +1,12 @@
 # Évaluation et sélection des futurs possibles — 25 novembre 2026
 
-Évaluation éditoriale individuelle des 133 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
+Évaluation éditoriale individuelle des 136 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
 
 D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.
 
 **Décider ne signifie pas prévoir :** le statut D propose un usage limité du dossier pour éclairer une décision, pas l’adoption du futur comme certain. Les contre-arguments et signaux ci-dessous sont des propositions d’analyse, pas des observations nouvellement mesurées. Le bilan historique et les probabilités de réalisation restent inconnus lorsqu’ils ne sont pas établis.
 
-Répartition : 25 à prendre en compte pour décider, 76 à surveiller, 32 à documenter avant utilisation.
+Répartition : 25 à prendre en compte pour décider, 78 à surveiller, 33 à documenter avant utilisation.
 
 ## Sélection par sujet
 
@@ -15,7 +15,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Organisation de la société et transitions** : [vivre avec moins d’emplois](../SOCIETE-MOINS-EMPLOIS.md) et [autres impacts et trajectoires](../IMPACTS-ET-TRAJECTOIRES.md). Analyses conditionnelles de l’observatoire : choix, moyens, responsabilités et signaux ; elles ne modifient pas les évaluations individuelles.
 
 - **Gains modestes, croissance forte ou contraintes de demande** : SC-012, SC-013, SC-019, SC-101, SC-103, SC-120, SC-131. Alternatives et modèles de périmètres différents. Comparer hypothèses, unités, dates et géographies ; ne pas moyenner leurs chiffres.
-- **Exposition, déplacement et solde net d’emplois** : SC-102, SC-105, SC-112, SC-117, SC-118, SC-121, SC-122, SC-123, SC-129, SC-132. Mesure technique, anticipation et observation ne sont pas interchangeables. Préserver les alternatives positives et négatives.
+- **Exposition, déplacement et solde net d’emplois** : SC-102, SC-105, SC-112, SC-117, SC-118, SC-121, SC-122, SC-123, SC-129, SC-132, SC-134. Mesure technique, anticipation et observation ne sont pas interchangeables. Préserver les alternatives positives et négatives.
 - **Coordination automatisée et réseaux d’agents** : SC-023, SC-024. Même famille de sources ; deux entrées ne constituent pas deux confirmations indépendantes.
 - **Population mondiale et fécondité** : SC-071, SC-073, SC-074. Distinguer hypothèses, territoires et versions ; ne pas confondre population, population active et croissance économique.
 - **Tutorat et apprentissage durable** : SC-080, SC-128. Deux lectures d’un même enjeu, pas deux réplications. Évaluer l’apprentissage sans outil et les conditions pédagogiques.
@@ -1638,6 +1638,42 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [Dallas Fed — Advances in AI will boost productivity, living standards over time](https://www.dallasfed.org/research/economics/2025/0624) · recoupement de contexte · Article et passages sur les trajectoires extrêmes.
 - [BRI — Annual Economic Report 2026, Progress and peril](https://www.bis.org/publications/aer-2026/progress-peril) · recoupement de contexte · Passages sur l'IA, l'investissement et les goulets de demande.
+
+### SC-134 — Gel des flux d'embauche plutôt que licenciements
+
+**À surveiller** · Résultat dans un périmètre précis.
+
+- **Plausibilité et conditions :** Dans les métiers exposés, moins d'embauches de jeunes en CDI et moins de départs, sans baisse nette des effectifs ; la protection de l'emploi favoriserait cet ajustement par les flux.
+- **Objection ou limite :** Résultats descriptifs, non causaux : resserrement monétaire, télétravail et essor de l'apprentissage sur la même période ; exposition mesurée par un modèle de langage.
+- **Conséquences et décision :** Regarder les entrées et la rotation, pas seulement les effectifs ou les licenciements ; anticiper l'effet différé sur la formation des futurs experts.
+- **Signal proposé :** Écart d'embauches en CDI des 21-29 ans entre métiers très et peu exposés dans les prochaines séries de mouvements de main-d'œuvre, et évolution des fins de contrat.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [HEC Paris (LIFT) — IA générative : un gel des embauches de jeunes dans les métiers exposés (Policy Paper 2026-02)](https://heclift.github.io/website/files/papers/LIFT_PolicyPaper_2026-02.pdf) · source du dossier · Texte intégral lu lors de la veille du 01/12/2026, passages chiffrés retrouvés mot pour mot.
+
+### SC-135 — Perturbation sans dividende dans les pays en développement
+
+**À surveiller** · Mesure d’exposition ou de situation.
+
+- **Plausibilité et conditions :** Les emplois de bureau formels déjà connectés seraient touchés avant que les emplois à augmenter n'aient la connexion nécessaire : perturbation avant dividende.
+- **Objection ou limite :** Mesure d'exposition potentielle, pas d'adoption ni d'effet ; l'accès à internet n'est qu'une approximation des conditions d'usage.
+- **Conséquences et décision :** À lire avec SC-116 : la séquence (pertes puis gains, ou l'inverse) compte autant que le bilan final pour les politiques de connexion et de formation.
+- **Signal proposé :** Évolution de l'emploi de bureau formel et de l'accès à internet dans les pays à revenu faible et intermédiaire, par sexe et par âge.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [OIT et Banque mondiale — Disruption without dividend? How the digital divide and task differences split GenAI's global impact](https://www.ilo.org/publications/disruption-without-dividend-how-digital-divide-and-task-differences-split) · source du dossier · Extraits lus lors de la veille du 01/12/2026.
+
+### SC-136 — La responsabilité remonte la chaîne de valeur de l'IA (travail des données)
+
+**À documenter avant utilisation** · Hypothèse.
+
+- **Plausibilité et conditions :** Le devoir de vigilance et le RGPD pourraient rendre donneurs d'ordre et plateformes responsables des conditions des travailleurs de la donnée.
+- **Objection ou limite :** Allégations non jugées ; sources principales parties à l'action ; échantillon qualitatif de 35 personnes.
+- **Conséquences et décision :** Ne pas présenter l'issue comme acquise ; suivre les décisions avant tout usage décisionnel.
+- **Signal proposé :** Réponse de Teleperformance SE à la mise en demeure, saisine éventuelle du juge, décisions des autorités de protection des données sur les plaintes.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [DiPLab, Reversing.Works et Intérêt à agir — Surveillance at Scale: How AI Training Platforms Gather Personal Data from European Workers](https://diplab.eu/wp-content/uploads/2026/10/Surveillance_at_scale_diplab_october_2026-1.pdf) · source du dossier · Texte intégral lu lors de la veille du 01/12/2026.
 
 ## Limites de lecture
 
