@@ -139,7 +139,7 @@
    "ce_qui_n_est_pas_etabli",
    "date_de_verification"
   ],
-  "lignes": 382
+  "lignes": 519
  },
  "decisions_par_chemin.csv": {
   "champs": [
@@ -407,5 +407,156 @@
    "actes_documentes"
   ],
   "lignes": 2
+ },
+ "documents.csv": {
+  "champs": [
+   "document",
+   "titre",
+   "auteurs",
+   "institutions",
+   "date_publication",
+   "url",
+   "doi",
+   "type",
+   "langue",
+   "perimetre_geographique",
+   "methodologie",
+   "population_etudiee",
+   "conclusions_principales",
+   "limites_methodologiques",
+   "incertitudes",
+   "sources_contradictoires",
+   "acteurs_associes",
+   "scenarios_associes",
+   "statut_acces",
+   "transcription",
+   "conditions_reutilisation",
+   "date_derniere_verification",
+   "familles_de_veille",
+   "sha256_piece"
+  ],
+  "lignes": 186,
+  "description": "Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens."
+ },
+ "donnees_quantitatives.csv": {
+  "champs": [
+   "document",
+   "grandeur",
+   "valeur",
+   "unite",
+   "territoire",
+   "periode",
+   "nature",
+   "passage",
+   "passage_verifie"
+  ],
+  "lignes": 180,
+  "description": "Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié."
+ },
+ "documents_scenarios.csv": {
+  "champs": [
+   "document",
+   "scenario",
+   "lien",
+   "explication"
+  ],
+  "lignes": 326,
+  "description": "Liens entre documents et scénarios prospectifs (renforce, fragilise, documente)."
+ },
+ "acteurs_connaissances.csv": {
+  "champs": [
+   "acteur",
+   "nom",
+   "deja_au_registre",
+   "nature",
+   "pays_perimetre",
+   "rattachement",
+   "role_ecosysteme_ia",
+   "domaines_expertise",
+   "publications_principales",
+   "donnees_produites",
+   "conferences_interventions",
+   "financement_documente",
+   "positions_publiques",
+   "desaccords_documentes",
+   "scenarios_associes",
+   "site_officiel",
+   "canaux_suivi",
+   "source_identification",
+   "date_source",
+   "familles_de_veille",
+   "date_de_verification"
+  ],
+  "lignes": 152,
+  "description": "Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi."
+ },
+ "acteurs_relations.csv": {
+  "champs": [
+   "de",
+   "type",
+   "vers",
+   "source",
+   "passage",
+   "date_de_verification"
+  ],
+  "lignes": 88,
+  "description": "Relations sourcées entre acteurs (affiliation, copublication, programme commun…). Une participation commune ne vaut ni proximité ni influence."
+ },
+ "veille_ressources_attendues.csv": {
+  "champs": [
+   "titre",
+   "date_attendue",
+   "canal",
+   "url_a_surveiller",
+   "statut",
+   "famille_de_veille",
+   "date_de_verification"
+  ],
+  "lignes": 47,
+  "description": "Ressources annoncées mais non encore acquises (replays, rapports, transcriptions)."
+ },
+ "veille_canaux.csv": {
+  "champs": [
+   "acteur",
+   "type",
+   "url",
+   "famille_de_veille"
+  ],
+  "lignes": 67,
+  "description": "Canaux permettant une veille durable (flux, pages de publications, chaînes, dépôts, calendriers)."
+ },
+ "veille_inaccessibles.csv": {
+  "champs": [
+   "url",
+   "cause",
+   "famille_de_veille",
+   "date"
+  ],
+  "lignes": 58,
+  "description": "Sources inaccessibles lors de la veille et cause (accès refusé, payant, introuvable)."
+ },
+ "contradictions.csv": {
+  "champs": [
+   "hypothese",
+   "pour",
+   "contre",
+   "sources",
+   "famille_de_veille"
+  ],
+  "lignes": 35,
+  "description": "Hypothèses confrontées aux sources : éléments pour et contre."
+ },
+ "scenarios_emergents.csv": {
+  "champs": [
+   "titre",
+   "description",
+   "pourquoi_absent",
+   "sources",
+   "scenarios_voisins",
+   "famille_de_veille",
+   "statut"
+  ],
+  "lignes": 15,
+  "description": "Scénarios émergents proposés par la veille, non intégrés au référentiel tant qu’ils ne sont pas instruits."
  }
 }

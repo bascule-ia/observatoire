@@ -1,0 +1,933 @@
+[
+{
+"id": "SC-001",
+"theme": "IA",
+"titre": "Superintelligence rapide",
+"reference": "AI 2027",
+"rang": 1
+},
+{
+"id": "SC-002",
+"theme": "IA",
+"titre": "AGI 2029 et singularité 2045",
+"reference": "Kurzweil",
+"rang": 29
+},
+{
+"id": "SC-003",
+"theme": "IA",
+"titre": "Course géopolitique",
+"reference": "Aschenbrenner",
+"rang": 58
+},
+{
+"id": "SC-004",
+"theme": "IA",
+"titre": "Siècle de progrès en dix ans",
+"reference": "Amodei",
+"rang": 96
+},
+{
+"id": "SC-005",
+"theme": "IA",
+"titre": "Explosion récursive",
+"reference": "Bostrom",
+"rang": 69
+},
+{
+"id": "SC-006",
+"theme": "IA",
+"titre": "Plafonnement des architectures",
+"reference": "LeCun",
+"rang": 70
+},
+{
+"id": "SC-007",
+"theme": "IA",
+"titre": "Intelligence bon marché",
+"reference": "Altman",
+"rang": 43
+},
+{
+"id": "SC-008",
+"theme": "IA",
+"titre": "Autonomie des agents",
+"reference": "METR",
+"rang": 2
+},
+{
+"id": "SC-009",
+"theme": "IA",
+"titre": "Compréhension physique",
+"reference": "Hassabis",
+"rang": 84
+},
+{
+"id": "SC-010",
+"theme": "IA",
+"titre": "Ralentissement",
+"reference": "Gary Marcus ; Epoch AI (limite des données)",
+"rang": 40
+},
+{
+"id": "SC-011",
+"theme": "Économie",
+"titre": "Fin du travail rémunéré",
+"reference": "Susskind",
+"rang": 71
+},
+{
+"id": "SC-012",
+"theme": "Économie",
+"titre": "Croissance explosive",
+"reference": "Epoch AI",
+"rang": 72
+},
+{
+"id": "SC-013",
+"theme": "Économie",
+"titre": "Gains modestes",
+"reference": "Acemoglu",
+"rang": 5
+},
+{
+"id": "SC-014",
+"theme": "Économie",
+"titre": "Réduction du temps de travail",
+"reference": "Keynes",
+"rang": 41
+},
+{
+"id": "SC-015",
+"theme": "Économie",
+"titre": "Post-travail",
+"reference": "Aaron Bastani",
+"rang": 121
+},
+{
+"id": "SC-016",
+"theme": "Économie",
+"titre": "Concentration du capital",
+"reference": "Srnicek",
+"rang": 54
+},
+{
+"id": "SC-017",
+"theme": "Économie",
+"titre": "Revenu universel",
+"reference": "Altman",
+"rang": 97
+},
+{
+"id": "SC-018",
+"theme": "Économie",
+"titre": "Abondance",
+"reference": "Diamandis",
+"rang": 80
+},
+{
+"id": "SC-019",
+"theme": "Économie",
+"titre": "Érosion de la demande",
+"reference": "BRI, document de travail 1381 ; Citrini Research",
+"rang": 42
+},
+{
+"id": "SC-020",
+"theme": "Économie",
+"titre": "Instabilité macrofinancière",
+"reference": "FMI",
+"rang": 20
+},
+{
+"id": "SC-021",
+"theme": "Entreprise",
+"titre": "Agents et applications",
+"reference": "Nadella",
+"rang": 81
+},
+{
+"id": "SC-022",
+"theme": "Entreprise",
+"titre": "Entreprise individuelle milliardaire",
+"reference": "Altman",
+"rang": 115
+},
+{
+"id": "SC-023",
+"theme": "Entreprise",
+"titre": "Automatisation encadrement",
+"reference": "Malone",
+"rang": 88
+},
+{
+"id": "SC-024",
+"theme": "Entreprise",
+"titre": "Réseaux agents",
+"reference": "Malone",
+"rang": 89
+},
+{
+"id": "SC-025",
+"theme": "Entreprise",
+"titre": "Décentralisation",
+"reference": "Tapscott",
+"rang": 127
+},
+{
+"id": "SC-026",
+"theme": "Entreprise",
+"titre": "IA locale",
+"reference": "Epoch AI, écart sur carte graphique grand public",
+"rang": 14
+},
+{
+"id": "SC-027",
+"theme": "Entreprise",
+"titre": "Modèles ouverts",
+"reference": "a16z",
+"rang": 66
+},
+{
+"id": "SC-028",
+"theme": "Entreprise",
+"titre": "Coût marginal nul",
+"reference": "Rifkin",
+"rang": 103
+},
+{
+"id": "SC-029",
+"theme": "Entreprise",
+"titre": "Négociation machines",
+"reference": "Wooldridge",
+"rang": 90
+},
+{
+"id": "SC-030",
+"theme": "Entreprise",
+"titre": "Contrôle données",
+"reference": "Berners-Lee",
+"rang": 106
+},
+{
+"id": "SC-031",
+"theme": "Santé",
+"titre": "Échappement longévité",
+"reference": "Kurzweil",
+"rang": 30
+},
+{
+"id": "SC-032",
+"theme": "Santé",
+"titre": "Réparation vieillissement",
+"reference": "de Grey",
+"rang": 107
+},
+{
+"id": "SC-033",
+"theme": "Santé",
+"titre": "Reprogrammation",
+"reference": "Sinclair",
+"rang": 129
+},
+{
+"id": "SC-034",
+"theme": "Santé",
+"titre": "Régénération organes",
+"reference": "Yamanaka",
+"rang": 21
+},
+{
+"id": "SC-035",
+"theme": "Santé",
+"titre": "Médecine personnalisée",
+"reference": "Topol",
+"rang": 22
+},
+{
+"id": "SC-036",
+"theme": "Santé",
+"titre": "Découverte médicaments",
+"reference": "Hassabis",
+"rang": 62
+},
+{
+"id": "SC-037",
+"theme": "Santé",
+"titre": "Fusion cerveau informatique",
+"reference": "Kurzweil",
+"rang": 73
+},
+{
+"id": "SC-038",
+"theme": "Santé",
+"titre": "Interfaces cérébrales",
+"reference": "Neuralink",
+"rang": 126
+},
+{
+"id": "SC-039",
+"theme": "Santé",
+"titre": "Modification génétique",
+"reference": "Church",
+"rang": 78
+},
+{
+"id": "SC-040",
+"theme": "Santé",
+"titre": "Numérisation esprit",
+"reference": "Sandberg/Bostrom",
+"rang": 113
+},
+{
+"id": "SC-041",
+"theme": "Industrie",
+"titre": "Humanoïdes",
+"reference": "Musk",
+"rang": 120
+},
+{
+"id": "SC-042",
+"theme": "Industrie",
+"titre": "IA physique",
+"reference": "Huang",
+"rang": 112
+},
+{
+"id": "SC-043",
+"theme": "Industrie",
+"titre": "Usines autonomes",
+"reference": "Kagermann, Wahlster et Helbig (acatech)",
+"rang": 91
+},
+{
+"id": "SC-044",
+"theme": "Industrie",
+"titre": "Relocalisation",
+"reference": "BCG",
+"rang": 128
+},
+{
+"id": "SC-045",
+"theme": "Industrie",
+"titre": "Fabrication additive",
+"reference": "Gershenfeld",
+"rang": 114
+},
+{
+"id": "SC-046",
+"theme": "Industrie",
+"titre": "Logistique autonome",
+"reference": "Yossi Sheffi (MIT CTL)",
+"rang": 92
+},
+{
+"id": "SC-047",
+"theme": "Industrie",
+"titre": "Transport autonome",
+"reference": "Seba",
+"rang": 98
+},
+{
+"id": "SC-048",
+"theme": "Industrie",
+"titre": "Construction robotisée",
+"reference": "McKinsey Global Institute",
+"rang": 122
+},
+{
+"id": "SC-049",
+"theme": "Industrie",
+"titre": "Agriculture autonome",
+"reference": "Wageningen",
+"rang": null
+},
+{
+"id": "SC-050",
+"theme": "Industrie",
+"titre": "Limites robotique",
+"reference": "Brooks",
+"rang": 15
+},
+{
+"id": "SC-051",
+"theme": "Ressources",
+"titre": "Solaire économique",
+"reference": "Seba",
+"rang": 44
+},
+{
+"id": "SC-052",
+"theme": "Ressources",
+"titre": "Déclin pétrole",
+"reference": "AIE",
+"rang": 6
+},
+{
+"id": "SC-053",
+"theme": "Ressources",
+"titre": "Renaissance nucléaire",
+"reference": "AIE",
+"rang": 23
+},
+{
+"id": "SC-054",
+"theme": "Ressources",
+"titre": "Fusion",
+"reference": "CFS",
+"rang": 100
+},
+{
+"id": "SC-055",
+"theme": "Ressources",
+"titre": "Électricité limitante",
+"reference": "AIE",
+"rang": 16
+},
+{
+"id": "SC-056",
+"theme": "Ressources",
+"titre": "Mines spatiales",
+"reference": "Diamandis",
+"rang": 132
+},
+{
+"id": "SC-057",
+"theme": "Ressources",
+"titre": "Recyclage",
+"reference": "Ellen MacArthur Foundation",
+"rang": 61
+},
+{
+"id": "SC-058",
+"theme": "Ressources",
+"titre": "Minerais critiques",
+"reference": "AIE",
+"rang": 17
+},
+{
+"id": "SC-059",
+"theme": "Ressources",
+"titre": "Limites croissance",
+"reference": "Meadows",
+"rang": 33
+},
+{
+"id": "SC-060",
+"theme": "Ressources",
+"titre": "Contraintes matérielles",
+"reference": "Smil",
+"rang": 49
+},
+{
+"id": "SC-061",
+"theme": "Géopolitique",
+"titre": "Rivalité Chine USA",
+"reference": "Allison",
+"rang": 67
+},
+{
+"id": "SC-062",
+"theme": "Géopolitique",
+"titre": "Déclin américain",
+"reference": "Dalio",
+"rang": 108
+},
+{
+"id": "SC-063",
+"theme": "Géopolitique",
+"titre": "Démondialisation",
+"reference": "Zeihan",
+"rang": 68
+},
+{
+"id": "SC-064",
+"theme": "Géopolitique",
+"titre": "Multipolarité",
+"reference": "Khanna",
+"rang": 116
+},
+{
+"id": "SC-065",
+"theme": "Géopolitique",
+"titre": "Blocs",
+"reference": "FMI",
+"rang": 7
+},
+{
+"id": "SC-066",
+"theme": "Géopolitique",
+"titre": "Souveraineté calcul",
+"reference": "Aschenbrenner",
+"rang": 45
+},
+{
+"id": "SC-067",
+"theme": "Géopolitique",
+"titre": "Surveillance",
+"reference": "Zuboff",
+"rang": 55
+},
+{
+"id": "SC-068",
+"theme": "Géopolitique",
+"titre": "Pouvoir technologique",
+"reference": "Bremmer",
+"rang": 56
+},
+{
+"id": "SC-069",
+"theme": "Géopolitique",
+"titre": "Guerres autonomes",
+"reference": "Scharre",
+"rang": 57
+},
+{
+"id": "SC-070",
+"theme": "Géopolitique",
+"titre": "Compétition élites",
+"reference": "Turchin",
+"rang": 50
+},
+{
+"id": "SC-071",
+"theme": "Société",
+"titre": "Déclin démographique",
+"reference": "ONU",
+"rang": 59
+},
+{
+"id": "SC-072",
+"theme": "Société",
+"titre": "Population active",
+"reference": "OCDE",
+"rang": 27
+},
+{
+"id": "SC-073",
+"theme": "Société",
+"titre": "Afrique démographique",
+"reference": "ONU",
+"rang": 34
+},
+{
+"id": "SC-074",
+"theme": "Société",
+"titre": "Fécondité",
+"reference": "Bricker/Ibbitson",
+"rang": 87
+},
+{
+"id": "SC-075",
+"theme": "Société",
+"titre": "Relations médiatisées",
+"reference": "Turkle",
+"rang": 79
+},
+{
+"id": "SC-076",
+"theme": "Société",
+"titre": "Santé mentale",
+"reference": "Haidt",
+"rang": 93
+},
+{
+"id": "SC-077",
+"theme": "Société",
+"titre": "Assemblées citoyennes",
+"reference": "Van Reybrouck",
+"rang": 94
+},
+{
+"id": "SC-078",
+"theme": "Société",
+"titre": "Crise vérité",
+"reference": "Harari",
+"rang": 104
+},
+{
+"id": "SC-079",
+"theme": "Société",
+"titre": "Communautés réseau",
+"reference": "Srinivasan",
+"rang": 131
+},
+{
+"id": "SC-080",
+"theme": "Société",
+"titre": "Éducation personnalisée",
+"reference": "Khan",
+"rang": 82
+},
+{
+"id": "SC-081",
+"theme": "Sciences",
+"titre": "Laboratoires autonomes",
+"reference": "Aspuru-Guzik",
+"rang": 51
+},
+{
+"id": "SC-082",
+"theme": "Sciences",
+"titre": "Biologie programmable",
+"reference": "Endy",
+"rang": 95
+},
+{
+"id": "SC-083",
+"theme": "Sciences",
+"titre": "Matériaux",
+"reference": "GNoME",
+"rang": 117
+},
+{
+"id": "SC-084",
+"theme": "Sciences",
+"titre": "Fermentation",
+"reference": "RethinkX",
+"rang": 99
+},
+{
+"id": "SC-085",
+"theme": "Sciences",
+"titre": "Alimentation",
+"reference": "Monbiot",
+"rang": 123
+},
+{
+"id": "SC-086",
+"theme": "Sciences",
+"titre": "Basculements climatiques",
+"reference": "Rockström",
+"rang": 3
+},
+{
+"id": "SC-087",
+"theme": "Sciences",
+"titre": "Territoires habitables",
+"reference": "GIEC",
+"rang": 28
+},
+{
+"id": "SC-088",
+"theme": "Sciences",
+"titre": "Eau douce",
+"reference": "WRI",
+"rang": 35
+},
+{
+"id": "SC-089",
+"theme": "Sciences",
+"titre": "Géo-ingénierie",
+"reference": "Keith",
+"rang": 74
+},
+{
+"id": "SC-090",
+"theme": "Sciences",
+"titre": "Révolution chimique",
+"reference": "Amodei",
+"rang": 109
+},
+{
+"id": "SC-091",
+"theme": "Civilisation",
+"titre": "Dette et monnaie",
+"reference": "Dalio",
+"rang": 63
+},
+{
+"id": "SC-092",
+"theme": "Civilisation",
+"titre": "Instabilité dette",
+"reference": "Minsky",
+"rang": 36
+},
+{
+"id": "SC-093",
+"theme": "Civilisation",
+"titre": "Bulle technologique",
+"reference": "Perez",
+"rang": 37
+},
+{
+"id": "SC-094",
+"theme": "Civilisation",
+"titre": "Fragilité systémique",
+"reference": "Taleb",
+"rang": 75
+},
+{
+"id": "SC-095",
+"theme": "Civilisation",
+"titre": "Complexité",
+"reference": "Tainter",
+"rang": 76
+},
+{
+"id": "SC-096",
+"theme": "Civilisation",
+"titre": "Civilisation spatiale",
+"reference": "O’Neill",
+"rang": 130
+},
+{
+"id": "SC-097",
+"theme": "Civilisation",
+"titre": "Catastrophe existentielle",
+"reference": "Ord",
+"rang": 101
+},
+{
+"id": "SC-098",
+"theme": "Civilisation",
+"titre": "Perte contrôle IA",
+"reference": "Russell",
+"rang": 38
+},
+{
+"id": "SC-099",
+"theme": "Civilisation",
+"titre": "Post-biologique",
+"reference": "Kurzweil",
+"rang": 77
+},
+{
+"id": "SC-100",
+"theme": "Civilisation",
+"titre": "Abondance écologique",
+"reference": "Diamandis ; Raworth (deux thèses distinctes)",
+"rang": 110
+},
+{
+"id": "SC-101",
+"theme": "Économie",
+"titre": "Productivité : +0,4 à +0,9 point par an",
+"reference": "OCDE, Miracle or Myth?",
+"rang": 8
+},
+{
+"id": "SC-102",
+"theme": "Société",
+"titre": "40 % des emplois exposés à l'IA",
+"reference": "FMI, Georgieva",
+"rang": 9
+},
+{
+"id": "SC-103",
+"theme": "Économie",
+"titre": "PIB mondial +7 % en dix ans",
+"reference": "Goldman Sachs",
+"rang": 64
+},
+{
+"id": "SC-104",
+"theme": "Société",
+"titre": "Scénarios IA 2030 pour les décideurs publics",
+"reference": "Gouvernement britannique",
+"rang": 25
+},
+{
+"id": "SC-105",
+"theme": "Société",
+"titre": "Quatre futurs pour l'emploi en 2030",
+"reference": "Forum économique mondial",
+"rang": 31
+},
+{
+"id": "SC-106",
+"theme": "IA",
+"titre": "Date d'arrivée d'une IA générale (prévision collective)",
+"reference": "Metaculus, question 5121",
+"rang": 18
+},
+{
+"id": "SC-107",
+"theme": "Entreprise",
+"titre": "Décider avec le référentiel d'hier",
+"reference": "Clément Richin, hypothèse de l'observatoire",
+"rang": 111
+},
+{
+"id": "SC-108",
+"theme": "Économie",
+"titre": "Banques mises en concurrence par des agents",
+"reference": "Clément Richin, hypothèse de l'observatoire",
+"rang": 124
+},
+{
+"id": "SC-109",
+"theme": "Entreprise",
+"titre": "Monopoles devenus contestables",
+"reference": "Clément Richin, hypothèse de l'observatoire",
+"rang": 125
+},
+{
+"id": "SC-110",
+"theme": "Entreprise",
+"titre": "Convergence des agents d'achat",
+"reference": "Clément Richin, hypothèse de l'observatoire",
+"rang": 118
+},
+{
+"id": "SC-111",
+"theme": "Entreprise",
+"titre": "Logiciel du siège payé à l'usage",
+"reference": "Clément Richin, hypothèse de l'observatoire",
+"rang": 119
+},
+{
+"id": "SC-112",
+"theme": "Société",
+"titre": "Disparition du premier emploi",
+"reference": "Dario Amodei, mise en garde (Axios)",
+"rang": 83
+},
+{
+"id": "SC-113",
+"theme": "Société",
+"titre": "Effondrement du financement de l'information",
+"reference": "Reuters Institute, tendances 2026",
+"rang": 52
+},
+{
+"id": "SC-114",
+"theme": "Économie",
+"titre": "Déception sur les gains de l'IA : krach et croissance amputée",
+"reference": "FMI, Perspectives de l'économie mondiale, octobre 2026",
+"rang": 12
+},
+{
+"id": "SC-115",
+"theme": "Économie",
+"titre": "Le boom d'investissement dans l'IA peut se retourner",
+"reference": "BRI, Rapport économique annuel 2026",
+"rang": 10
+},
+{
+"id": "SC-116",
+"theme": "Société",
+"titre": "Un siècle de développement en une décennie pour les pays pauvres",
+"reference": "Banque mondiale, Rapport sur le développement dans le monde 2026",
+"rang": 26
+},
+{
+"id": "SC-117",
+"theme": "Société",
+"titre": "Un travailleur sur quatre exposé : transformation plutôt que disparition",
+"reference": "OIT, indice affiné d'exposition (2025)",
+"rang": 39
+},
+{
+"id": "SC-118",
+"theme": "Économie",
+"titre": "Pas de destruction d'emplois visible, premiers signes de productivité",
+"reference": "OCDE, Perspectives économiques 2026 et recueil de productivité 2026",
+"rang": 11
+},
+{
+"id": "SC-119",
+"theme": "Économie",
+"titre": "Zone euro : plus de 4 points de productivité en dix ans",
+"reference": "BCE, Philip Lane (mars 2026)",
+"rang": 46
+},
+{
+"id": "SC-120",
+"theme": "Économie",
+"titre": "États-Unis : +1,5 % de PIB en 2035, effet qui s'estompe",
+"reference": "Penn Wharton Budget Model (2025)",
+"rang": 47
+},
+{
+"id": "SC-121",
+"theme": "Société",
+"titre": "6 à 7 % des salariés américains déplacés en dix ans",
+"reference": "Goldman Sachs (2025, 2026)",
+"rang": 105
+},
+{
+"id": "SC-122",
+"theme": "Entreprise",
+"titre": "57 % des heures de travail automatisables avec la technique actuelle",
+"reference": "McKinsey Global Institute (novembre 2025)",
+"rang": 85
+},
+{
+"id": "SC-123",
+"theme": "Société",
+"titre": "170 millions d'emplois créés, 92 millions détruits d'ici 2030",
+"reference": "Forum économique mondial, Future of Jobs 2025",
+"rang": 32
+},
+{
+"id": "SC-124",
+"theme": "Géopolitique",
+"titre": "Marché de l'IA multiplié par 25 et fracture mondiale",
+"reference": "CNUCED, Technology and Innovation Report 2025",
+"rang": 24
+},
+{
+"id": "SC-125",
+"theme": "Économie",
+"titre": "Les économistes attendent un coup de pouce, pas une révolution",
+"reference": "Forecasting Research Institute et al., NBER 35046 (2026)",
+"rang": 13
+},
+{
+"id": "SC-126",
+"theme": "IA",
+"titre": "Les capacités avancent plus vite que la gestion des risques",
+"reference": "Rapport international sur la sûreté de l'IA 2026 (Bengio)",
+"rang": 4
+},
+{
+"id": "SC-127",
+"theme": "Économie",
+"titre": "Quatre chemins jusqu'en 2050, de la tendance à l'extinction",
+"reference": "Réserve fédérale de Dallas (juin 2025)",
+"rang": 53
+},
+{
+"id": "SC-128",
+"theme": "Société",
+"titre": "Mieux réussir les devoirs, moins apprendre",
+"reference": "OCDE, Perspectives de l'éducation numérique 2026",
+"rang": 19
+},
+{
+"id": "SC-129",
+"theme": "Société",
+"titre": "Pas encore de rupture visible sur le marché du travail",
+"reference": "Budget Lab de Yale (octobre 2025)",
+"rang": 60
+},
+{
+"id": "SC-130",
+"theme": "Société",
+"titre": "L'IA comme affaire de choix collectifs",
+"reference": "PNUD, Rapport sur le développement humain 2025",
+"rang": 48
+},
+{
+"id": "SC-131",
+"theme": "Économie",
+"titre": "Trois chemins jusqu'en 2030 : changement modeste, substantiel ou extrême",
+"reference": "Anthropic Institute, Korinek, Jones et al. (2026)",
+"rang": 86
+},
+{
+"id": "SC-132",
+"theme": "Société",
+"titre": "Solde positif de 1,7 million d'emplois dans le monde d'ici 2030",
+"reference": "Gartner (novembre 2026)",
+"rang": 65
+},
+{
+"id": "SC-133",
+"theme": "Économie",
+"titre": "La Fed modélise trois chemins : essor partagé, emplois remplacés, déception",
+"reference": "Réserve fédérale, Kevin Warsh (16 novembre 2026)",
+"rang": 102
+}
+]

@@ -1,0 +1,2896 @@
+{
+ "famille": "OCDE",
+ "date_exploration": "2026-12-01",
+ "pages_entree": [
+  {
+   "url": "https://oecd.ai/",
+   "http": 200,
+   "constat": "Accessible (redirige vers /en/) ; publications via /en/ai-publications (57 entrées), blog via l'API WordPress wp.oecd.ai, AIM, programme WIPS."
+  },
+  {
+   "url": "https://www.oecd.org/",
+   "http": 403,
+   "constat": "Défi Cloudflare « Just a moment... » : accès refusé, non contourné. Les PDF sous /content/dam/ répondent pourtant en HTTP 200."
+  },
+  {
+   "url": "https://doi.org/10.1787/2d7de510-en",
+   "http": 403,
+   "constat": "Redirige vers oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html (403). Crossref : rapport « The employment impact of AI », OCDE, publié le 2026-12-01, enregistrement créé le 2026-11-27."
+  },
+  {
+   "url": "publication sur l'IA et l'emploi annoncée pour le 1er décembre 2026",
+   "http": null,
+   "constat": "Identifiée : il s'agit du même DOI (2d7de510). Texte intégral non acquis ; pas encore listée sur OECD.AI ni sur RePEc au 2026-12-01."
+  }
+ ],
+ "documents": [
+  {
+   "id": "DOC-OCDE-001",
+   "titre": "The employment impact of AI",
+   "auteurs": [
+    "OECD (auteur collectif selon Crossref)"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2026-12-01",
+   "url": "https://doi.org/10.1787/2d7de510-en",
+   "doi": "10.1787/2d7de510-en",
+   "type": "rapport",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "non documenté (texte intégral non lu)",
+   "population_etudiee": "non documenté",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Le DOI annoncé par la consigne correspond à un rapport OCDE intitulé « The employment impact of AI », daté du 1er décembre 2026 dans Crossref (enregistrement créé le 27 novembre 2026). Contenu non lu : page d'atterrissage oecd.org protégée par un défi Cloudflare (HTTP 403).",
+     "nature": "fait observé",
+     "passage": "\"published\":{\"date-parts\":[[2026,12,1]]}",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/crossref/2d7de510.txt"
+    }
+   ],
+   "limites_methodologiques": "Texte intégral non accessible ; seules les métadonnées Crossref sont vérifiées.",
+   "incertitudes": "Conclusions, méthode et données : non documentées à ce stade.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-118",
+     "lien": "neutre",
+     "explication": "Publication OCDE directement sur l'effet de l'IA sur l'emploi ; contenu non lu, aucune conclusion ne peut être rattachée."
+    },
+    {
+     "id": "SC-129",
+     "lien": "neutre",
+     "explication": "Idem : à relire dès que le texte est accessible."
+    }
+   ],
+   "statut_acces": "accès refusé",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté (licence non lue)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/crossref/2d7de510.json",
+   "sha256": "0b253ebbbe9f3dbbe3a0601c925b2139dbcec132ac4a3ca68e76bb0c8cf6a4f7"
+  },
+  {
+   "id": "DOC-OCDE-002",
+   "titre": "Skills in the AI age (OECD Artificial Intelligence Papers, No. 60)",
+   "auteurs": [
+    "Elif Köksal-Oudot"
+   ],
+   "institutions": [
+    "OCDE, Direction de la science, de la technologie et de l'innovation",
+    "OECD-Korea Digital Society Initiative"
+   ],
+   "date_publication": "2026-07-08",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/skills-in-the-ai-age_e8d8c1e6/972bd15e-en.pdf",
+   "doi": "10.1787/972bd15e-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Synthèse de littérature et de statistiques OCDE (enquêtes TIC des entreprises, mesures d'exposition), revue des politiques de compétences.",
+   "population_etudiee": "Entreprises de 10 salariés ou plus (adoption) ; travailleurs des pays de l'OCDE (exposition).",
+   "donnees_quantitatives": [
+    {
+     "valeur": "7 à 20",
+     "unite": "% des entreprises",
+     "grandeur": "part des entreprises utilisant l'IA",
+     "territoire": "pays de l'OCDE",
+     "periode": "2021-2025",
+     "nature": "donnée statistique",
+     "passage": "AI uptake is rising rapidly, increasing from around 7% to 20% of firms between 2021 and 2025 in OECD countries, driven in part by the diffusion of generative AI tools.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/skills_in_the_ai_age_2026.txt"
+    },
+    {
+     "valeur": "environ un quart",
+     "unite": "% des travailleurs",
+     "grandeur": "travailleurs exposés à l'IA générative (au moins 20 % des tâches)",
+     "territoire": "OCDE",
+     "periode": "2022-2024",
+     "nature": "estimation",
+     "passage": "Overall, about a quarter of workers across the OECD were exposed to GenAI (defined as at least 20% of their tasks being amenable to AI assistance) in 2022-2024.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/skills_in_the_ai_age_2026.txt"
+    },
+    {
+     "valeur": "environ 1",
+     "unite": "% de la main-d'œuvre",
+     "grandeur": "travailleurs dotés de compétences avancées en IA",
+     "territoire": "OCDE",
+     "periode": "non précisé",
+     "nature": "estimation",
+     "passage": "workers with such skills remain rare (around 1% of the workforce)",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/skills_in_the_ai_age_2026.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "L'IA complète souvent le travail humain plutôt qu'elle ne le remplace (synthèse de travaux).",
+     "nature": "opinion d'expert",
+     "passage": "Evidence suggests AI often complements rather than substitutes human labour, contributing to productivity gains and job creation.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/skills_in_the_ai_age_2026.txt"
+    },
+    {
+     "texte": "Le risque de déplacement demeure, surtout pour les emplois routiniers.",
+     "nature": "hypothèse",
+     "passage": "However, job displacement remains a risk, particularly for workers in routine and repetitive roles.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/skills_in_the_ai_age_2026.txt"
+    },
+    {
+     "texte": "Exposition et risque d'automatisation divergent : les métiers qualifiés sont les plus exposés mais les moins automatisables.",
+     "nature": "opinion d'expert",
+     "passage": "High-skill occupations are the most exposed to AI, including managers, professionals and engineers. However, these occupations are less likely to be automated, as they rely on non-routine cognitive and social skills.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/skills_in_the_ai_age_2026.txt"
+    }
+   ],
+   "limites_methodologiques": "Document de synthèse (working paper) : pas d'estimation causale propre ; s'appuie sur des mesures d'exposition antérieures (OCDE 2024).",
+   "incertitudes": "La part exposée « devrait croître sensiblement » : projection non chiffrée.",
+   "sources_contradictoires": [
+    "DOC-OCDE-020",
+    "DOC-OCDE-021"
+   ],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-012"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-117",
+     "lien": "renforce",
+     "explication": "Environ un quart des travailleurs exposés à l'IA générative : même ordre de grandeur que l'indice OIT."
+    },
+    {
+     "id": "SC-118",
+     "lien": "renforce",
+     "explication": "Lecture « transformation plutôt que destruction »."
+    },
+    {
+     "id": "SC-023",
+     "lien": "fragilise",
+     "explication": "Les cadres sont très exposés mais jugés moins automatisables."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "CC BY 4.0 (mention « Attribution 4.0 International (CC BY 4.0) » dans le document)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/skills_in_the_ai_age_2026.pdf",
+   "sha256": "e9f035585d64933ec1286d39ed15fe9708ae25cb794f967b2bb748ab44336319"
+  },
+  {
+   "id": "DOC-OCDE-003",
+   "titre": "Exploring possible AI trajectories through 2030 (OECD AI Papers, No. 55)",
+   "auteurs": [
+    "Hamish Hobbs",
+    "Dexter Docherty",
+    "Luis Aranda",
+    "Kasumi Sugimoto",
+    "Karine Perset",
+    "Rafał Kierzenkowski"
+   ],
+   "institutions": [
+    "OCDE, Unité de prospective stratégique",
+    "OCDE, Division IA et technologies numériques émergentes"
+   ],
+   "date_publication": "2026-02-03",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/exploring-possible-ai-trajectories-through-2030_b6fb75d9/cb41117a-en.pdf",
+   "doi": "10.1787/cb41117a-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Prospective stratégique : revue de littérature, entretiens d'experts, scénarios construits sur les AI Capability Indicators (bêta).",
+   "population_etudiee": "Capacités des systèmes d'IA les plus avancés (pas de modélisation du marché du travail).",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Quatre scénarios plausibles à 2030 : progrès bloqué, ralenti, continu, accéléré.",
+     "nature": "scénario prospectif",
+     "passage": "Progress Accelerates: A scenario in which dramatic progress leads to AI systems as or more capable than humans across most or all capability dimensions.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_trajectories_2030_2026.txt"
+    },
+    {
+     "texte": "Aucun scénario ne peut être écarté au vu des preuves disponibles.",
+     "nature": "opinion d'expert",
+     "passage": "The state of the evidence is insufficient to discount any of the scenarios outlined in this paper, or variations thereupon.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_trajectories_2030_2026.txt"
+    },
+    {
+     "texte": "Les experts consultés expriment une forte incertitude.",
+     "nature": "opinion d'expert",
+     "passage": "Consulted experts expressed high uncertainty and low confidence in their ability to predict the rate of AI progress by 2030 and beyond.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_trajectories_2030_2026.txt"
+    }
+   ],
+   "limites_methodologiques": "Ne traite pas l'emploi : aucune occurrence de « labour » dans le texte ; scénarios de capacités, sans probabilités.",
+   "incertitudes": "Pas de probabilité attribuée aux scénarios (absence explicite).",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-010",
+    "NEW-OCDE-002"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-131",
+     "lien": "documente",
+     "explication": "Scénarios à 2030 de même nature (fourchette du plateau à l'accélération)."
+    },
+    {
+     "id": "SC-104",
+     "lien": "documente",
+     "explication": "Scénarios IA 2030 destinés aux décideurs publics."
+    },
+    {
+     "id": "SC-006",
+     "lien": "documente",
+     "explication": "Scénario « Progress Stalls »."
+    },
+    {
+     "id": "SC-001",
+     "lien": "neutre",
+     "explication": "Scénario « Progress Accelerates » jugé plausible mais non probabilisé."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "CC BY 4.0 (mention « Attribution 4.0 International (CC BY 4.0) » dans le document)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_trajectories_2030_2026.pdf",
+   "sha256": "61d8c9150d21f7bc464431b7fa8a809f01d0ec0fd1d2fad1b0b973d973fc8e85"
+  },
+  {
+   "id": "DOC-OCDE-004",
+   "titre": "AI and the future of social protection in OECD countries (OECD AI Papers, No. 42)",
+   "auteurs": [
+    "Valerie Frey",
+    "Doron Wijker",
+    "Raphaela Hyee"
+   ],
+   "institutions": [
+    "OCDE, Direction de l'emploi, du travail et des affaires sociales"
+   ],
+   "date_publication": "2025-06-30",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/ai-and-the-future-of-social-protection-in-oecd-countries_038f49ed/7b245f7e-en.pdf",
+   "doi": "10.1787/7b245f7e-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Recensement de cas d'usage de l'IA dans les administrations sociales ; enquête OCDE Risks that Matter (27 pays).",
+   "population_etudiee": "Administrations de protection sociale ; répondants de 27 pays.",
+   "donnees_quantitatives": [
+    {
+     "valeur": "40",
+     "unite": "% des répondants",
+     "grandeur": "part jugeant bénéfique l'usage de l'IA pour traiter les demandes de prestations",
+     "territoire": "27 pays",
+     "periode": "non précisé dans le passage",
+     "nature": "donnée statistique",
+     "passage": "only 40% of respondents feel that governments’ use of AI to help process and approve social programme applications is good for users",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_social_protection_2025.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "L'IA sert surtout à l'accueil, à l'automatisation administrative et à la détection de fraude.",
+     "nature": "fait observé",
+     "passage": "The use of AI in social programmes today largely entails client support, automating back-office processes, and fraud detection.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_social_protection_2025.txt"
+    }
+   ],
+   "limites_methodologiques": "Porte sur l'usage de l'IA par les administrations sociales, pas sur l'adaptation de la protection sociale aux pertes d'emploi dues à l'IA.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-005"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-017",
+     "lien": "neutre",
+     "explication": "Ne traite pas du revenu universel ; documente l'administration des prestations par l'IA."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "CC BY 4.0 (mention « Attribution 4.0 International (CC BY 4.0) » dans le document)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_social_protection_2025.pdf",
+   "sha256": "dbdbf8e98da142f1a8bb7644db754ffd4b3c2f056f6ba14bda9a43cf3025d375"
+  },
+  {
+   "id": "DOC-OCDE-005",
+   "titre": "Macroeconomic productivity gains from Artificial Intelligence in G7 economies (OECD AI Papers, No. 41)",
+   "auteurs": [
+    "Francesco Filippucci",
+    "Peter Gal",
+    "Katharina Laengle",
+    "Matthias Schief"
+   ],
+   "institutions": [
+    "OCDE, Département des affaires économiques"
+   ],
+   "date_publication": "2025-06-30",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/macroeconomic-productivity-gains-from-artificial-intelligence-in-g7-economies_dcf91c3e/a5319ab5-en.pdf",
+   "doi": "10.1787/a5319ab5-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Cadre micro-macro : gains micro estimés × exposition des activités × trajectoires d'adoption ; trois scénarios, horizon 10 ans.",
+   "population_etudiee": "Économies du G7.",
+   "donnees_quantitatives": [
+    {
+     "valeur": "0,4 à 1,3",
+     "unite": "point de % par an",
+     "grandeur": "croissance annuelle de la productivité du travail due à l'IA (pays très exposés)",
+     "territoire": "G7 (ex. États-Unis, Royaume-Uni)",
+     "periode": "horizon 10 ans",
+     "nature": "projection",
+     "passage": "the estimated range for annual aggregate labour productivity growth due to AI range between 0.4-1.3 percentage points in countries with high AI exposure",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/productivity_g7_2025.txt"
+    },
+    {
+     "valeur": "0,2 à 0,8",
+     "unite": "point de % par an",
+     "grandeur": "idem, pays moins favorables",
+     "territoire": "G7 (ex. Italie, Japon)",
+     "periode": "horizon 10 ans",
+     "nature": "projection",
+     "passage": "In contrast, the estimated range is 0.2 to 0.8 percentage points in countries where these determinants of AI gains are less favourable (e.g. Italy, Japan).",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/productivity_g7_2025.txt"
+    },
+    {
+     "valeur": "2 à 6",
+     "unite": "% des entreprises",
+     "grandeur": "taux d'adoption de l'IA retenu (harmonisé)",
+     "territoire": "G7 (France parmi les plus bas)",
+     "periode": "2024",
+     "nature": "estimation",
+     "passage": "ranges from about 2% to 6% in 2024 across the G7: they are highest in the United States, followed by Canada, the United Kingdom and Germany while it is lower in France, Italy and Japan",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/productivity_g7_2025.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Les gains dépendent de la spécialisation dans les services très exposés et de l'adoption.",
+     "nature": "projection économique",
+     "passage": "due to stronger specialisation in highly AI-exposed knowledge intensive services such as finance and ICT services",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/productivity_g7_2025.txt"
+    }
+   ],
+   "limites_methodologiques": "Repose sur des gains micro issus d'expériences ponctuelles et sur des trajectoires d'adoption supposées ; mesures d'adoption hétérogènes selon les instituts.",
+   "incertitudes": "Fourchettes larges selon les scénarios.",
+   "sources_contradictoires": [
+    "DOC-OCDE-006",
+    "DOC-OCDE-007"
+   ],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-007"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-101",
+     "lien": "renforce",
+     "explication": "Étend « Miracle or Myth » au G7 : ordres de grandeur comparables, plus faibles pour l'Italie et le Japon."
+    },
+    {
+     "id": "SC-125",
+     "lien": "renforce",
+     "explication": "Coup de pouce de quelques dixièmes de point, pas de rupture."
+    },
+    {
+     "id": "SC-012",
+     "lien": "fragilise",
+     "explication": "Aucune trajectoire explosive dans les scénarios retenus."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté (mention « Restricted Use - À usage restreint » en page de titre)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/productivity_g7_2025.pdf",
+   "sha256": "ae374b6af8a57efe96486f663be561ebcbd9547f44d0ed19f2905ec629d5705b"
+  },
+  {
+   "id": "DOC-OCDE-006",
+   "titre": "Is generative AI a General Purpose Technology? Implications for productivity and policy (OECD AI Papers, No. 40)",
+   "auteurs": [
+    "Flavio Calvino",
+    "Daniel Haerle",
+    "Sarah Liu"
+   ],
+   "institutions": [
+    "OCDE, Direction de la science, de la technologie et de l'innovation"
+   ],
+   "date_publication": "2025-06-27",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/is-generative-ai-a-general-purpose-technology_6c76e7b2/704e2d12-en.pdf",
+   "doi": "10.1787/704e2d12-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Revue théorique et empirique ; analyse descriptive de brevets (citations) et de diffusion.",
+   "population_etudiee": "Brevets d'IA générative ; entreprises et individus (adoption).",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "L'IA générative présente les caractéristiques d'une technologie à usage général.",
+     "nature": "opinion d'expert",
+     "passage": "this study suggests that generative AI has considerable potential to qualify as a new general-purpose technology (GPT)",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/genai_gpt_2025.txt"
+    },
+    {
+     "texte": "Un paradoxe de productivité (gains différés) est possible.",
+     "nature": "hypothèse",
+     "passage": "generative AI may exhibit a productivity paradox, as productivity gains may not materialise immediately",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/genai_gpt_2025.txt"
+    }
+   ],
+   "limites_methodologiques": "Diffusion encore précoce au moment de l'analyse.",
+   "incertitudes": "Calendrier des gains incertain.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-013"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-101",
+     "lien": "documente",
+     "explication": "Justifie l'hypothèse de gains diffus mais différés."
+    },
+    {
+     "id": "SC-114",
+     "lien": "neutre",
+     "explication": "Le paradoxe de productivité est cohérent avec une déception de court terme."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "CC BY 4.0 (mention « Attribution 4.0 International (CC BY 4.0) » dans le document)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/genai_gpt_2025.pdf",
+   "sha256": "2afe742e9f267ee519af234cf825ef4383581e3dd7947a9bfdf7c7d36d9b516e"
+  },
+  {
+   "id": "DOC-OCDE-007",
+   "titre": "The effects of generative AI on productivity, innovation and entrepreneurship (OECD AI Papers, No. 39)",
+   "auteurs": [
+    "Flavio Calvino",
+    "Jelmer Reijerink",
+    "Lea Samek"
+   ],
+   "institutions": [
+    "OCDE, Direction de la science, de la technologie et de l'innovation"
+   ],
+   "date_publication": "2025-06-20",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/the-effects-of-generative-ai-on-productivity-innovation-and-entrepreneurship_da1d085d/b21df222-en.pdf",
+   "doi": "10.1787/b21df222-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Revue critique des expérimentations (essais contrôlés) sur l'IA générative.",
+   "population_etudiee": "Travailleurs et entrepreneurs étudiés dans les expérimentations recensées.",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Les moins expérimentés gagnent davantage sur les tâches bien délimitées.",
+     "nature": "résultat d'expérimentation",
+     "passage": "individuals with less experience or fewer skills tend to benefit more from generative AI’s capabilities when tasks are well-defined and bounded",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/genai_productivity_2025.txt"
+    },
+    {
+     "texte": "Les résultats ne sont pas généralisables facilement.",
+     "nature": "opinion d'expert",
+     "passage": "these findings cannot be easily generalised to other contexts",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/genai_productivity_2025.txt"
+    }
+   ],
+   "limites_methodologiques": "Expériences sur tâches et secteurs spécifiques ; peu d'expérimentations sur les entreprises.",
+   "incertitudes": "Effets de long terme non documentés.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-013"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-013",
+     "lien": "documente",
+     "explication": "Gains réels mais localisés."
+    },
+    {
+     "id": "SC-112",
+     "lien": "neutre",
+     "explication": "Les juniors gagnent en productivité, ce qui ne dit rien de leur embauche."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "CC BY 4.0 (mention « Attribution 4.0 International (CC BY 4.0) » dans le document)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/genai_productivity_2025.pdf",
+   "sha256": "a47edcb66f52b5602f2de242766a0eee75af8a59d268f5d77a62ca6611c46365"
+  },
+  {
+   "id": "DOC-OCDE-008",
+   "titre": "Introducing the OECD AI Capability Indicators",
+   "auteurs": [
+    "Équipe OCDE AI and Future of Skills (dir. Stuart Elliott)"
+   ],
+   "institutions": [
+    "OCDE, projet AI and Future of Skills"
+   ],
+   "date_publication": "2025-06-03",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/introducing-the-oecd-ai-capability-indicators_7c0731f0/be745f04-en.pdf",
+   "doi": "10.1787/be745f04-en",
+   "type": "rapport",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Neuf échelles de capacités à cinq niveaux, évaluées par plus de 50 experts externes (version bêta).",
+   "population_etudiee": "Systèmes d'IA actuels.",
+   "donnees_quantitatives": [
+    {
+     "valeur": "niveaux 2 à 3",
+     "unite": "niveau sur une échelle de 1 à 5",
+     "grandeur": "capacités des systèmes d'IA actuels",
+     "territoire": "monde",
+     "periode": "2025",
+     "nature": "estimation",
+     "passage": "the capabilities of current AI systems, which range between level 2 and level 3 across the indicators",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_capability_indicators_2025.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Les indicateurs peuvent être rapprochés des exigences des métiers pour analyser l'évolution des professions.",
+     "nature": "opinion d'expert",
+     "passage": "Mapping indicators to occupational and task requirements and the resulting “gap” analysis can be the starting point to analyse how particular occupations may evolve",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_capability_indicators_2025.txt"
+    }
+   ],
+   "limites_methodologiques": "Version bêta ; dépend des évaluations publiées.",
+   "incertitudes": "Rythme de progression non prédit.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-006"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-006",
+     "lien": "neutre",
+     "explication": "Mesure l'état des capacités sans trancher sur un plafond."
+    },
+    {
+     "id": "SC-080",
+     "lien": "documente",
+     "explication": "Usage prévu pour l'éducation."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "CC BY 4.0 (mention « Attribution 4.0 International (CC BY 4.0) » dans le document)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_capability_indicators_2025.pdf",
+   "sha256": "798d84dbc8abf17fce09226583c9a8e12eb890449af9f11476550e7d0994b697"
+  },
+  {
+   "id": "DOC-OCDE-009",
+   "titre": "Agentic AI in organisations: Early insights from practitioner interviews (OECD AI Papers, No. 65)",
+   "auteurs": [
+    "Merve Hickok",
+    "Rentaro Iida",
+    "Luis Aranda",
+    "Kasumi Sugimoto"
+   ],
+   "institutions": [
+    "Centre de Tokyo de la communauté d'experts du GPAI",
+    "OCDE, Division IA et technologies numériques émergentes"
+   ],
+   "date_publication": "2026-09-16 (Crossref) ; 24 septembre 2026 selon OECD.AI",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/agentic-ai-in-organisations_1f17d235/1257a26f-en.pdf",
+   "doi": "10.1787/1257a26f-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Entretiens semi-directifs avec 25 organisations.",
+   "population_etudiee": "Développeurs, entreprises utilisatrices, administrations.",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Les motifs de déploiement incluent la réduction des coûts et les contraintes de main-d'œuvre.",
+     "nature": "fait observé",
+     "passage": "Common motivations for deploying agentic AI solutions include improving operational efficiency, reducing costs, addressing workforce constraints, and enabling new forms of value creation.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/agentic_ai_orgs_2026.txt"
+    },
+    {
+     "texte": "Les agents sortent de l'expérimentation pour entrer dans les flux de travail.",
+     "nature": "fait observé",
+     "passage": "The findings suggest that agentic AI is moving beyond experimental applications and into organisational workflows across enterprise and consumer contexts.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/agentic_ai_orgs_2026.txt"
+    }
+   ],
+   "limites_methodologiques": "Échantillon de 25 organisations ; les auteurs écrivent que les résultats sont « illustrative rather than representative ».",
+   "incertitudes": "Effets sur les travailleurs explicitement renvoyés à des travaux futurs.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-002",
+    "NEW-OCDE-003"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-008",
+     "lien": "documente",
+     "explication": "Autonomie croissante, garde-fous humains."
+    },
+    {
+     "id": "SC-021",
+     "lien": "documente",
+     "explication": "Cas d'usage en entreprise."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/agentic_ai_orgs_2026.pdf",
+   "sha256": "5c75d37bdc7c462f1b95c2968a78cf7c915bd5861a9ecfb8a376858f0967f496"
+  },
+  {
+   "id": "DOC-OCDE-010",
+   "titre": "Venture capital investments in artificial intelligence through 2025",
+   "auteurs": [
+    "OCDE (non nominatif)"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2026-02-17",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/venture-capital-investments-in-artificial-intelligence-through-2025_3bcb227f/a13752f5-en.pdf",
+   "doi": "10.1787/a13752f5-en",
+   "type": "rapport",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Données de capital-risque (bases commerciales) traitées par l'OCDE.",
+   "population_etudiee": "Entreprises d'IA financées par capital-risque.",
+   "donnees_quantitatives": [
+    {
+     "valeur": "61",
+     "unite": "% du capital-risque mondial",
+     "grandeur": "part des investissements en capital-risque allant aux entreprises d'IA",
+     "territoire": "monde",
+     "periode": "2025",
+     "nature": "donnée statistique",
+     "passage": "In 2025, venture capital (VC) investments in AI firms globally made up over half (61%, USD 258.7 billion) of all VC investment (USD 427.1 billion), doubling its 2022 share (30%).",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/vc_ai_2025.txt"
+    },
+    {
+     "valeur": "environ 75",
+     "unite": "% de la valeur",
+     "grandeur": "part des États-Unis dans le capital-risque IA",
+     "territoire": "monde",
+     "periode": "2025",
+     "nature": "donnée statistique",
+     "passage": "Firms in the United States attract the largest share of VC by a wide margin, comprising approximately 75% (USD 194 billion) of global AI VC deal value",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/vc_ai_2025.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Le capital-risque se concentre sur l'IA et sur les États-Unis.",
+     "nature": "fait observé",
+     "passage": "doubling its 2022 share (30%)",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/vc_ai_2025.txt"
+    }
+   ],
+   "limites_methodologiques": "Sources commerciales de capital-risque ; périmètre limité au capital-risque.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-002"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-016",
+     "lien": "documente",
+     "explication": "Concentration des financements."
+    },
+    {
+     "id": "SC-115",
+     "lien": "documente",
+     "explication": "Ampleur du boom d'investissement."
+    },
+    {
+     "id": "SC-061",
+     "lien": "documente",
+     "explication": "Domination américaine."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/vc_ai_2025.pdf",
+   "sha256": "64a2717396df2aac6a0e6ddc43e91cc26a2dacaf03fae203c76ab573bad6c773"
+  },
+  {
+   "id": "DOC-OCDE-011",
+   "titre": "Trends in AI incidents and hazards reported by the media (OECD AI Papers, No. 53)",
+   "auteurs": [
+    "Luis Aranda",
+    "Bénédicte Rispal",
+    "Karine Perset"
+   ],
+   "institutions": [
+    "OCDE, Division IA et technologies numériques émergentes",
+    "GPAI"
+   ],
+   "date_publication": "2026-02-10 (Crossref) ; 16 février 2026 selon OECD.AI",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/trends-in-ai-incidents-and-hazards-reported-by-the-media_7c824ca9/4f5ff43c-en.pdf",
+   "doi": "10.1787/4f5ff43c-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Classification par apprentissage automatique et mots-clés des incidents de l'AIM en 14 thèmes.",
+   "population_etudiee": "Articles de presse recensés par l'AIM.",
+   "donnees_quantitatives": [
+    {
+     "valeur": "plus de 6",
+     "unite": "% des incidents rapportés",
+     "grandeur": "pics de la part « perturbations du marché du travail »",
+     "territoire": "monde (presse)",
+     "periode": "juillet 2023, mars 2024, juillet 2025",
+     "nature": "donnée statistique",
+     "passage": "Notable peaks (at over 6%) linked to this topic took place in July 2023, March 2024, and July 2025.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_incidents_trends_2026.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Les perturbations du marché du travail restent faibles en volume mais progressent régulièrement dans la presse.",
+     "nature": "donnée statistique",
+     "passage": "Labour market disruptions remain relatively low in volume but are increasing steadily.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_incidents_trends_2026.txt"
+    },
+    {
+     "texte": "Le nombre d'incidents rapportés augmente, leur part dans l'actualité IA baisse légèrement.",
+     "nature": "donnée statistique",
+     "passage": "While the total number of AI incidents and hazards reported in public media surged between 2022 and 2025, their share relative to overall AI-related media articles slightly declined.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_incidents_trends_2026.txt"
+    }
+   ],
+   "limites_methodologiques": "Reflète l'attention médiatique, pas la fréquence réelle des incidents.",
+   "incertitudes": "Erreurs d'inclusion possibles.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-002",
+    "NEW-OCDE-003"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-078",
+     "lien": "documente",
+     "explication": "Hausse de la part des médias synthétiques."
+    },
+    {
+     "id": "SC-129",
+     "lien": "neutre",
+     "explication": "Signal médiatique, pas une mesure d'emploi."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_incidents_trends_2026.pdf",
+   "sha256": "aab2727da192624f766ed676a616b3de376ed92430ad3826063e291d951d1ce5"
+  },
+  {
+   "id": "DOC-OCDE-012",
+   "titre": "AI incidents and hazards in the media: Evidence from German-language coverage (OECD AI Papers, No. 67)",
+   "auteurs": [
+    "Bénédicte Rispal",
+    "Luis Aranda"
+   ],
+   "institutions": [
+    "OCDE, Division IA et technologies émergentes",
+    "programme AI-WIPS (soutien BMAS)"
+   ],
+   "date_publication": "2026-11-17",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/ai-incidents-and-hazards-in-the-media_9a3fe23d/43ef1528-en.pdf",
+   "doi": "10.1787/43ef1528-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "Allemagne, Autriche, Suisse (presse germanophone) et monde",
+   "methodologie": "Comparaison des thèmes d'incidents de l'AIM entre presse germanophone et presse mondiale.",
+   "population_etudiee": "Presse germanophone, juin 2023 - février 2026.",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Document produit dans le cadre d'AI-WIPS, financé par le ministère fédéral allemand du Travail.",
+     "nature": "fait observé",
+     "passage": "This Working Paper was prepared under the OECD’s Artificial Intelligence in Work, Innovation, Productivity, and Skills (AI-WIPS) programme, with the support from the German Federal Ministry of Labour and Social Affairs (BMAS).",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_incidents_german_2026.txt"
+    }
+   ],
+   "limites_methodologiques": "Incidents médiatisés seulement.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-002",
+    "NEW-OCDE-004"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-078",
+     "lien": "neutre",
+     "explication": "Lu pour la traçabilité du financement ; l'analyse thématique détaillée n'a pas été extraite."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/ai_incidents_german_2026.pdf",
+   "sha256": "4ac6bbfc3cc4b5cba6cf8835d68ffd93068e14ce772c1063bb193238f7b3522f"
+  },
+  {
+   "id": "DOC-OCDE-013",
+   "titre": "The OECD.AI Index (technical paper)",
+   "auteurs": [
+    "Secrétariat de l'OCDE (groupe d'experts sur l'indice)"
+   ],
+   "institutions": [
+    "OCDE, Groupe de travail sur la gouvernance de l'IA"
+   ],
+   "date_publication": "2026-02-19",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/oecd-ai-observatory-index_8f5fa0f2/32c01014-en.pdf",
+   "doi": "10.1787/32c01014-en",
+   "type": "rapport",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Indice composite de mise en œuvre de la Recommandation OCDE sur l'IA (2023 et 2024).",
+   "population_etudiee": "Membres de l'OCDE.",
+   "donnees_quantitatives": [
+    {
+     "valeur": "0,17 à 0,66",
+     "unite": "score de l'indice",
+     "grandeur": "étendue des scores nationaux",
+     "territoire": "membres de l'OCDE",
+     "periode": "2023-2024",
+     "nature": "estimation",
+     "passage": "with final values ranging from 0.17 to 0.66",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/oecdai_index_2026.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Une interface en ligne est annoncée.",
+     "nature": "fait observé",
+     "passage": "The online interface, to be launched on OECD.AI, will provide users with interactive visualisations and resources for further investigation.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/oecdai_index_2026.txt"
+    }
+   ],
+   "limites_methodologiques": "Indicateurs composites sensibles aux pondérations.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-002"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-066",
+     "lien": "neutre",
+     "explication": "Comparaison des écosystèmes nationaux."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/oecdai_index_2026.pdf",
+   "sha256": "5c8c192728fe13b9292691a09de816e25e8af2dd51f1fffbe668928457292866"
+  },
+  {
+   "id": "DOC-OCDE-014",
+   "titre": "The OECD AI exposure measure: Mapping the OECD AI Capability Indicators to occupations (OECD AI Papers, No. 59)",
+   "auteurs": [
+    "OECD (auteur collectif selon RePEc)"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2026-05-26",
+   "url": "https://doi.org/10.1787/f3da0f0a-en",
+   "doi": "10.1787/f3da0f0a-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Indice d'écart de capacités (AI Capability Gap) entre les niveaux des AI Capability Indicators et les exigences des métiers, dans neuf domaines.",
+   "population_etudiee": "Professions (nomenclature non lue).",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Les capacités actuelles de l'IA sont les plus proches des métiers routiniers de traitement de l'information et les plus éloignées des métiers de jugement et de responsabilité.",
+     "nature": "résultat d'expérimentation",
+     "passage": "The results show that current AI capabilities are closest to occupations involving routine information processing, administrative work and codifiable tasks, and furthest from occupations requiring contextual judgement",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa59.txt"
+    },
+    {
+     "texte": "Les effets réels dépendront de l'adoption, de la régulation et des choix sociaux.",
+     "nature": "opinion d'expert",
+     "passage": "while recognising that actual impacts will depend on adoption, regulation, organisational change and social choice",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa59.txt"
+    }
+   ],
+   "limites_methodologiques": "Résumé seul (RePEc) : texte intégral non accessible.",
+   "incertitudes": "Mesure d'exposition potentielle, pas d'automatisation effective.",
+   "sources_contradictoires": [
+    "DOC-OCDE-025"
+   ],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-006"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-023",
+     "lien": "fragilise",
+     "explication": "Les métiers de jugement et de responsabilité sont les plus éloignés des capacités actuelles."
+    },
+    {
+     "id": "SC-117",
+     "lien": "documente",
+     "explication": "Nouvelle mesure d'exposition, prospective à 5-10 ans."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa59.html",
+   "sha256": "a06075fb4c37b3f187b3c88687f2bb6d1cc25b52a1809f80eb47fe170f891a51"
+  },
+  {
+   "id": "DOC-OCDE-015",
+   "titre": "Artificial intelligence and work organisation (OECD AI Papers, No. 68)",
+   "auteurs": [
+    "OECD",
+    "Eurofound (auteurs collectifs selon RePEc et Crossref)"
+   ],
+   "institutions": [
+    "OCDE",
+    "Eurofound"
+   ],
+   "date_publication": "2026-11-17",
+   "url": "https://doi.org/10.1787/5a208f6b-en",
+   "doi": "10.1787/5a208f6b-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays couverts par PIAAC et EWCS (Europe notamment)",
+   "methodologie": "Exploitation de PIAAC et de l'enquête européenne sur les conditions de travail (EWCS), 2011-2024 environ.",
+   "population_etudiee": "Travailleurs (pays couverts par PIAAC et EWCS).",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Les métiers plus exposés à l'IA ont vu une hausse moindre des tâches monotones.",
+     "nature": "donnée statistique",
+     "passage": "occupations more exposed to AI have seen a smaller increase in monotonous tasks, while the frequency of some information-processing tasks has increased faster",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa68.txt"
+    },
+    {
+     "texte": "L'élévation du niveau d'éducation explique davantage les changements que l'IA.",
+     "nature": "donnée statistique",
+     "passage": "rising educational attainment appears to have played a more significant role in some of these changes in work organisation",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa68.txt"
+    }
+   ],
+   "limites_methodologiques": "Résumé seul ; corrélations, pas d'effet causal établi dans le passage.",
+   "incertitudes": "« AI may have played some role » : effet incertain.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-008"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-118",
+     "lien": "renforce",
+     "explication": "Transformation lente de l'organisation du travail, rôle limité de l'IA."
+    },
+    {
+     "id": "SC-129",
+     "lien": "renforce",
+     "explication": "Pas de rupture visible."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa68.html",
+   "sha256": "5c5046cea560d20fa305f32d34e276fda5bde57dc21b5a96b65fc1e29222c106"
+  },
+  {
+   "id": "DOC-OCDE-016",
+   "titre": "Recent policy developments on AI in the labour market (OECD AI Papers, No. 63)",
+   "auteurs": [
+    "OECD (auteur collectif)"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2026-07-24",
+   "url": "https://doi.org/10.1787/c0ffced7-en",
+   "doi": "10.1787/c0ffced7-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "G7, UE, Amérique latine",
+   "methodologie": "Recensement des politiques dans six domaines.",
+   "population_etudiee": "G7, Union européenne, pays d'Amérique latine sélectionnés.",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "L'IA au travail est surtout traitée par les cadres existants, pas par des politiques dédiées.",
+     "nature": "fait observé",
+     "passage": "Across most policy areas, AI-related issues are primarily addressed through existing labour market policy frameworks, rather than through stand-alone AI policies.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa63.txt"
+    }
+   ],
+   "limites_methodologiques": "Résumé seul.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-107",
+     "lien": "renforce",
+     "explication": "Les politiques du travail restent celles d'avant l'IA."
+    },
+    {
+     "id": "SC-130",
+     "lien": "documente",
+     "explication": "Choix collectifs encore émergents."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa63.html",
+   "sha256": "f594694f61cb32e703731af6c8b9525a162d63045cf75c2406720394b26c85fa"
+  },
+  {
+   "id": "DOC-OCDE-017",
+   "titre": "AI meets trade: Global linkages and the cross-country distribution of the gains from AI (OECD AI Papers, No. 57)",
+   "auteurs": [
+    "Francesco Filippucci",
+    "Peter Gal",
+    "Katharina Laengle",
+    "Matthias Schief",
+    "Muhammed A. Yildirim"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2026-03-18",
+   "url": "https://doi.org/10.1787/13081644-en",
+   "doi": "10.1787/13081644-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "OCDE et G20",
+   "methodologie": "Modèle d'équilibre général multi-pays et multi-secteurs, scénarios d'adoption.",
+   "population_etudiee": "Économies de l'OCDE et du G20.",
+   "donnees_quantitatives": [
+    {
+     "valeur": "0,1 à 0,95",
+     "unite": "point de % par an",
+     "grandeur": "gain de croissance du revenu réel par habitant dû à l'IA (scénario central)",
+     "territoire": "OCDE et G20",
+     "periode": "décennie à venir",
+     "nature": "projection",
+     "passage": "In our central scenario, AI-driven productivity gains vary widely across countries and are expected to raise per capita real income growth by 0.1–0.95 percentage points annually.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa57.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Les retardataires gagnent via des importations moins chères mais doivent adopter l'IA pour rester compétitifs.",
+     "nature": "projection économique",
+     "passage": "while countries lagging in AI adoption can gain from cheaper, AI-intensive imports generated by global diffusion, maintaining competitiveness - especially in highly AI-exposed sectors - ultimately requires strong domestic AI adoption",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa57.txt"
+    }
+   ],
+   "limites_methodologiques": "Résumé seul.",
+   "incertitudes": "Dépend des scénarios d'adoption et de capacités.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-007"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-101",
+     "lien": "renforce",
+     "explication": "Fourchette de gains compatible."
+    },
+    {
+     "id": "SC-124",
+     "lien": "documente",
+     "explication": "Distribution inégale des gains."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa57.html",
+   "sha256": "2436534d4ca37ffe04d00d620f09dda436df3439516c25ab53db4f83e881194c"
+  },
+  {
+   "id": "DOC-OCDE-018",
+   "titre": "AI and the global productivity divide: Fuel for the fast or a lift for the laggards? (OECD AI Papers, No. 51)",
+   "auteurs": [
+    "Tania Chaar",
+    "Francesco Filippucci",
+    "Cecilia Jona-Lasinio",
+    "Giuseppe Nicoletti"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2025-12-08",
+   "url": "https://doi.org/10.1787/c315ea90-en",
+   "doi": "10.1787/c315ea90-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays à faible revenu et revenu intermédiaire inférieur",
+   "methodologie": "Analyse des déterminants de l'adoption et des gains.",
+   "population_etudiee": "Pays à faible revenu et à revenu intermédiaire inférieur.",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Les faiblesses structurelles risquent de l'emporter sur les avantages des pays pauvres.",
+     "nature": "projection économique",
+     "passage": "Overall, structural weaknesses in LICs and LMICs risk outweighing these potential advantages.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa51.txt"
+    }
+   ],
+   "limites_methodologiques": "Résumé seul.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-007"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-116",
+     "lien": "fragilise",
+     "explication": "L'OCDE juge probable que les pays pauvres profitent moins de l'IA."
+    },
+    {
+     "id": "SC-124",
+     "lien": "renforce",
+     "explication": "Fracture mondiale."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa51.html",
+   "sha256": "3e0f60ffc14304d1f28bbd3c39e6eb9e228d67ac6a11ed2a7d9f01471ce2e5ae"
+  },
+  {
+   "id": "DOC-OCDE-019",
+   "titre": "A potential boost from AI in ageing societies: Early insights (OECD Economics Department Working Papers, No. 1870)",
+   "auteurs": [
+    "Christophe André",
+    "Matthias Schief"
+   ],
+   "institutions": [
+    "OCDE, Département des affaires économiques"
+   ],
+   "date_publication": "2026-07-06",
+   "url": "https://doi.org/10.1787/be002e40-en",
+   "doi": "10.1787/be002e40-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Exposition à l'automatisation et à l'augmentation par âge (données PIAAC).",
+   "population_etudiee": "Travailleurs adultes des pays couverts par PIAAC.",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "L'exposition à l'automatisation est plus forte chez les jeunes et décroît avec l'âge.",
+     "nature": "donnée statistique",
+     "passage": "Exposure to automation is higher in younger age groups and declines rapidly with age, as experience tends to complement AI.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_ecoaaa_1870.txt"
+    },
+    {
+     "texte": "La réallocation et la dynamique des entreprises, nécessaires pour tirer profit de l'IA, peuvent être plus faibles dans les sociétés vieillissantes.",
+     "nature": "hypothèse",
+     "passage": "Reaping its benefits will require labour market reallocation, reskilling and upskilling, and business dynamism and innovation, which may all be weaker in ageing societies.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_ecoaaa_1870.txt"
+    }
+   ],
+   "limites_methodologiques": "Résumé seul ; exposition, pas automatisation effective.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-007"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "renforce",
+     "explication": "Exposition à l'automatisation plus forte chez les jeunes (exposition, pas disparition d'emplois)."
+    },
+    {
+     "id": "SC-072",
+     "lien": "documente",
+     "explication": "IA et pénuries de main-d'œuvre liées au vieillissement."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_ecoaaa_1870.html",
+   "sha256": "1c60db1647801abab2494b47d4dff1517239912866de9deebd4772076d2068ea"
+  },
+  {
+   "id": "DOC-OCDE-020",
+   "titre": "Artificial intelligence and employment: New cross-country evidence (OECD SEM Working Papers, No. 265)",
+   "auteurs": [
+    "Alexandre Georgieff",
+    "Raphaela Hyee"
+   ],
+   "institutions": [
+    "OCDE, Direction de l'emploi, du travail et des affaires sociales"
+   ],
+   "date_publication": "2021-12-15",
+   "url": "https://ideas.repec.org/p/oec/elsaab/265-en.html",
+   "doi": "non trouvé",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "23 pays de l'OCDE",
+   "methodologie": "Indice d'exposition de Felten, Raj et Seamans adapté à 23 pays de l'OCDE, croisé avec les enquêtes Forces de travail.",
+   "population_etudiee": "Emploi par profession, 23 pays, 2012-2019.",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Aucune relation nette entre exposition à l'IA et croissance de l'emploi en 2012-2019.",
+     "nature": "donnée statistique",
+     "passage": "Overall, there appears to be no clear relationship between AI exposure and employment growth.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_elsaab265.txt"
+    }
+   ],
+   "limites_methodologiques": "Période antérieure à l'IA générative.",
+   "incertitudes": "Mécanismes non identifiés.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-005",
+    "NEW-OCDE-011"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-118",
+     "lien": "renforce",
+     "explication": "Pas d'effet d'emploi mesuré."
+    },
+    {
+     "id": "SC-129",
+     "lien": "renforce",
+     "explication": "Idem."
+    },
+    {
+     "id": "SC-011",
+     "lien": "fragilise",
+     "explication": "Aucune baisse d'emploi liée à l'exposition."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_elsaab265.html",
+   "sha256": "027c7afdac047ded1caa8cf123d1bfff613d5811657eca6ad6de4e76c6a989e9"
+  },
+  {
+   "id": "DOC-OCDE-021",
+   "titre": "Artificial intelligence and wage inequality (OECD AI Papers, No. 13)",
+   "auteurs": [
+    "Alexandre Georgieff"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2024-04-10",
+   "url": "https://ideas.repec.org/p/oec/comaaa/13-en.html",
+   "doi": "non trouvé",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "19 pays de l'OCDE",
+   "methodologie": "Exposition (Felten, Raj, Seamans) et inégalités salariales, 19 pays.",
+   "population_etudiee": "19 pays de l'OCDE, 2014-2018.",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Pas d'effet de l'IA sur les inégalités salariales entre professions ; inégalités plus faibles à l'intérieur des professions.",
+     "nature": "donnée statistique",
+     "passage": "The results provide no indication that AI has affected wage inequality between occupations so far (over the period 2014-2018).",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa13.txt"
+    }
+   ],
+   "limites_methodologiques": "Période antérieure à l'IA générative.",
+   "incertitudes": "Mécanisme non établi.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-011"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-016",
+     "lien": "fragilise",
+     "explication": "Pas de hausse mesurée des inégalités salariales entre professions."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa13.html",
+   "sha256": "f18327e9c4c15540f7306db2532c3d3a4ca0f24cab2dcc1781192ce7cc232a4c"
+  },
+  {
+   "id": "DOC-OCDE-022",
+   "titre": "Who will be the workers most affected by AI? (OECD AI Papers, No. 26)",
+   "auteurs": [
+    "Marguerita Lane"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2024-10-31",
+   "url": "https://ideas.repec.org/p/oec/comaaa/26-en.html",
+   "doi": "10.1787/14dc6f89-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Synthèse par groupe socio-démographique.",
+   "population_etudiee": "Travailleurs des pays de l'OCDE.",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Les diplômés du supérieur sont les plus exposés ; les moins diplômés, femmes et seniors risquent surtout d'avoir moins accès aux opportunités liées à l'IA.",
+     "nature": "opinion d'expert",
+     "passage": "The main risk for those without tertiary education, female and older workers is that they lose out due to lower access to AI-related employment opportunities and to productivity-enhancing AI tools in the workplace.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa26.txt"
+    },
+    {
+     "texte": "Aucune baisse globale de l'emploi due à l'IA n'est observée, même dans les métiers de cols blancs.",
+     "nature": "donnée statistique",
+     "passage": "even if empirical analysis does not suggest that overall employment levels have fallen due to AI",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa26.txt"
+    }
+   ],
+   "limites_methodologiques": "Résumé seul.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-005"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-118",
+     "lien": "renforce",
+     "explication": "Pas de baisse d'emploi observée, même chez les cols blancs."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_comaaa26.html",
+   "sha256": "cfcaf4f56507fb22c33da49a031abfb6e1cba8f23b5515930cf4f77fbcb7fa6d"
+  },
+  {
+   "id": "DOC-OCDE-023",
+   "titre": "How people are using GenAI chatbots: Evidence from web traffic data (billet OECD.AI)",
+   "auteurs": [
+    "Équipe OECD.AI (noms non documentés)"
+   ],
+   "institutions": [
+    "OCDE, OECD.AI"
+   ],
+   "date_publication": "2026-06-30",
+   "url": "https://wp.oecd.ai/how-people-are-using-genai-chatbots-evidence-from-web-traffic-data/",
+   "doi": "sans objet",
+   "type": "article",
+   "langue": "anglais",
+   "perimetre_geographique": "37 pays du GPAI",
+   "methodologie": "Visiteurs uniques dédupliqués (Similarweb) de ChatGPT, Claude et Gemini rapportés à la population (FMI), février 2024 - mars 2026.",
+   "population_etudiee": "Population des 37 pays du GPAI couverts.",
+   "donnees_quantitatives": [
+    {
+     "valeur": "18 → 28",
+     "unite": "% de la population",
+     "grandeur": "usage mensuel des chatbots d'IA générative",
+     "territoire": "pays du GPAI (moyenne)",
+     "periode": "janvier 2025 - janvier 2026",
+     "nature": "estimation",
+     "passage": "from roughly 18% of the population, on average, in January 2025 to 28% in January 2026",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/blog_how-people-are-using-genai-chatbots-evidence-from-web-traffic-data.txt"
+    },
+    {
+     "valeur": "plus de 50 vs environ 8",
+     "unite": "% de la classe d'âge",
+     "grandeur": "usage des chatbots, 25-34 ans contre 65 ans et plus",
+     "territoire": "pays du GPAI",
+     "periode": "février 2026",
+     "nature": "estimation",
+     "passage": "over half of people aged 25-34 in February 2026 used GenAI chatbots across GPAI countries, while only about 8% of people aged 65 and over were chatbot users",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/blog_how-people-are-using-genai-chatbots-evidence-from-web-traffic-data.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Les usagers de Claude et Copilot sont plutôt en contexte professionnel (inférence à partir des sites co-visités).",
+     "nature": "hypothèse",
+     "passage": "This suggests that Claude and Copilot users are concentrated in professional settings, particularly for workplace productivity and coding-related tasks",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/blog_how-people-are-using-genai-chatbots-evidence-from-web-traffic-data.txt"
+    }
+   ],
+   "limites_methodologiques": "Données de panel Similarweb ; ne couvre ni les applications ni les usages par API.",
+   "incertitudes": "Biais de panel et d'estimation reconnus.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-002"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-075",
+     "lien": "documente",
+     "explication": "Diffusion rapide des usages grand public."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/wpapi/post_how-people-are-using-genai-chatbots-evidence-from-web-traffic-data.json",
+   "sha256": "d5a9b936214b1a5811078c9ea0ad28d200f3244a01e8c3768808460bd6845094"
+  },
+  {
+   "id": "DOC-OCDE-024",
+   "titre": "ICT Access and Usage by Businesses : entreprises utilisant l'IA (indicateur G14_B), série OCDE",
+   "auteurs": [
+    "OCDE, Direction STI (diffusion)"
+   ],
+   "institutions": [
+    "OCDE",
+    "Eurostat (source pour les pays de l'UE, non vérifié ligne à ligne)"
+   ],
+   "date_publication": "consulté le 2026-12-01",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.DEP,DSD_ICT_B@DF_BUSINESSES,1.1/.A.G14_B...?startPeriod=2020&dimensionAtObservation=AllDimensions",
+   "doi": "sans objet",
+   "type": "jeu de données",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE et UE27",
+   "methodologie": "Enquêtes nationales sur l'usage des TIC par les entreprises (10 salariés ou plus).",
+   "population_etudiee": "Entreprises de 10 salariés ou plus.",
+   "donnees_quantitatives": [
+    {
+     "valeur": "7,26 → 14,28 → 20,30",
+     "unite": "% des entreprises",
+     "grandeur": "entreprises utilisant l'IA",
+     "territoire": "OCDE (agrégat)",
+     "periode": "2021, 2024, 2025",
+     "nature": "donnée statistique",
+     "passage": "OECD.STI.DEP:DSD_ICT_B@DF_BUSINESSES(1.1),OECD,A,G14_B,PT_ENT,_T,S_GE10,2025,20.3010710412,B,,,0,,2,BUS_TOTAL",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/sdmx_ai_businesses.txt"
+    },
+    {
+     "valeur": "6,67 → 9,91 → 18,16",
+     "unite": "% des entreprises",
+     "grandeur": "entreprises utilisant l'IA",
+     "territoire": "France",
+     "periode": "2021, 2024, 2025",
+     "nature": "donnée statistique",
+     "passage": "OECD.STI.DEP:DSD_ICT_B@DF_BUSINESSES(1.1),FRA,A,G14_B,PT_ENT,_T,S_GE10,2025,18.159200000000002,A,,,0,,2,BUS_TOTAL",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/sdmx_ai_businesses.txt"
+    },
+    {
+     "valeur": "19,95",
+     "unite": "% des entreprises",
+     "grandeur": "entreprises utilisant l'IA",
+     "territoire": "UE27",
+     "periode": "2025",
+     "nature": "donnée statistique",
+     "passage": "OECD.STI.DEP:DSD_ICT_B@DF_BUSINESSES(1.1),EU27,A,G14_B,PT_ENT,_T,S_GE10,2025,19.9479,A,,,0,,2,BUS_TOTAL",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/sdmx_ai_businesses.txt"
+    },
+    {
+     "valeur": "42,03",
+     "unite": "% des entreprises",
+     "grandeur": "entreprises utilisant l'IA",
+     "territoire": "Danemark",
+     "periode": "2025",
+     "nature": "donnée statistique",
+     "passage": "OECD.STI.DEP:DSD_ICT_B@DF_BUSINESSES(1.1),DNK,A,G14_B,PT_ENT,_T,S_GE10,2025,42.032399999999996,A,,,0,,2,BUS_TOTAL",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/sdmx_ai_businesses.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "En France, la part des entreprises utilisant l'IA a presque doublé entre 2024 et 2025 mais reste sous la moyenne de l'UE.",
+     "nature": "donnée statistique",
+     "passage": "OECD.STI.DEP:DSD_ICT_B@DF_BUSINESSES(1.1),FRA,A,G14_B,PT_ENT,_T,S_GE10,2024,9.908999999999999,A,,,0,,2,BUS_TOTAL",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/sdmx_ai_businesses.txt"
+    }
+   ],
+   "limites_methodologiques": "L'agrégat OCDE mélange des enquêtes nationales non harmonisées (statuts d'observation B) ; ruptures (ex. Corée 2022). Pour la France, Bascule suit déjà la série Eurostat isoc_eb_ai.",
+   "incertitudes": "Couverture variable selon les années (États-Unis : 2021 seulement).",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-021",
+     "lien": "documente",
+     "explication": "Diffusion de l'IA dans les entreprises."
+    },
+    {
+     "id": "SC-118",
+     "lien": "documente",
+     "explication": "Adoption en accélération, effets d'emploi à suivre."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté (conditions générales OCDE non lues : oecd.org inaccessible)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/sdmx_ai_businesses.csv",
+   "sha256": "d02571fa973c75d20c139b5fecb81426111b8186129d09dcc1b43160564abff1"
+  },
+  {
+   "id": "DOC-OCDE-025",
+   "titre": "The Future of Work (page OECD.AI et groupe de travail GPAI)",
+   "auteurs": [
+    "OCDE / GPAI"
+   ],
+   "institutions": [
+    "OCDE",
+    "GPAI"
+   ],
+   "date_publication": "non daté (consulté le 2026-12-01)",
+   "url": "https://oecd.ai/en/working-group-future-of-work",
+   "doi": "sans objet",
+   "type": "page institutionnelle",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "Reprend Green (2024) : offres d'emploi en ligne (Lightcast) dans 10 pays de l'OCDE ; exposition Felten, Raj et Seamans.",
+   "population_etudiee": "Offres d'emploi en ligne, 10 pays de l'OCDE.",
+   "donnees_quantitatives": [
+    {
+     "valeur": "72",
+     "unite": "% des offres",
+     "grandeur": "offres des métiers très exposés exigeant au moins une compétence de management",
+     "territoire": "10 pays de l'OCDE",
+     "periode": "fin de période 2021-2022",
+     "nature": "donnée statistique",
+     "passage": "72% of vacancies in high AI exposure occupations require at least one management skill",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/oecdai_wg_fow.txt"
+    },
+    {
+     "valeur": "25 → 33",
+     "unite": "% des offres",
+     "grandeur": "offres des métiers très exposés demandant des compétences d'originalité",
+     "territoire": "10 pays de l'OCDE (hausse forte en France)",
+     "periode": "années de base - 2021-2022",
+     "nature": "donnée statistique",
+     "passage": "the share of high exposure vacancies demanding skills related to originality has increased from 25% to 33% between the base and end years",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/oecdai_wg_fow.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "La plupart des travailleurs exposés n'auront pas besoin de compétences spécialisées en IA.",
+     "nature": "opinion d'expert",
+     "passage": "Most workers who will be exposed to artificial intelligence (AI) will not need specialised AI skills",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/oecdai_wg_fow.txt"
+    }
+   ],
+   "limites_methodologiques": "Page de vulgarisation ; légende de figure incomplète (« Figure XXX »).",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-002",
+    "NEW-OCDE-003"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-117",
+     "lien": "documente",
+     "explication": "Recomposition des compétences demandées plutôt que disparition."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/oecdai_wg_fow.html",
+   "sha256": "cb566e86f657cb948dfae528b46e829ac03f4bfee98237f1f1ed67d392cd9bc0"
+  },
+  {
+   "id": "DOC-OCDE-026",
+   "titre": "OECD Employment Outlook 2026: Geographic Disparities in Jobs and Incomes",
+   "auteurs": [
+    "OECD"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2026-07-07",
+   "url": "https://doi.org/10.1787/7e710f54-en",
+   "doi": "10.1787/7e710f54-en",
+   "type": "rapport",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "non documenté (non lu)",
+   "population_etudiee": "non documenté",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Existence et date vérifiées par Crossref ; contenu non lu (oecd.org protégé par Cloudflare ; copies tierces non utilisées).",
+     "nature": "fait observé",
+     "passage": "\"published\":{\"date-parts\":[[2026,7,7]]}",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/crossref/7e710f54.txt"
+    }
+   ],
+   "limites_methodologiques": "Non lu.",
+   "incertitudes": "Les affirmations des résultats de recherche sur ce rapport (jeunes, IA) ne sont pas vérifiées.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-005"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "neutre",
+     "explication": "À vérifier : le rapport traiterait des jeunes et de l'IA (piste de recherche non vérifiée)."
+    }
+   ],
+   "statut_acces": "accès refusé",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/crossref/7e710f54.json",
+   "sha256": "15323bf5e3afd76d156fff0ac416240f0c2cd61888a9fbbfc2b207b05d237ee0"
+  },
+  {
+   "id": "DOC-OCDE-027",
+   "titre": "AI-WIPS 2026 : 5e conférence internationale OCDE sur l'IA dans le travail, l'innovation, la productivité et les compétences (programme)",
+   "auteurs": [],
+   "institutions": [
+    "OCDE",
+    "Ministère fédéral allemand du Travail et des Affaires sociales (BMAS)"
+   ],
+   "date_publication": "conférence du 30 mars au 1er avril 2026",
+   "url": "https://www.oecd-events.org/e/ai-wips-2026/sessions",
+   "doi": "sans objet",
+   "type": "programme",
+   "langue": "anglais",
+   "perimetre_geographique": "international (en ligne)",
+   "methodologie": "sans objet",
+   "population_etudiee": "sans objet",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Les rediffusions sont réservées aux inscrits.",
+     "nature": "fait observé",
+     "passage": "Sessions will be recorded and available for replay (for registered participants).",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/aiwips2026_sessions.txt"
+    },
+    {
+     "texte": "Session sur une base de données des implications de l'IA pour les métiers fondée sur les AI Capability Indicators.",
+     "nature": "fait observé",
+     "passage": "The session will introduce a database of AI’s implications for occupations based on the OECD AI Capability Indicators.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/aiwips2026_sessions.txt"
+    }
+   ],
+   "limites_methodologiques": "sans objet",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-004",
+    "NEW-OCDE-005"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-008",
+     "lien": "neutre",
+     "explication": "Session sur l'IA agentique (contenu non accessible)."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "non accessible",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/aiwips2026_sessions.html",
+   "sha256": "5bb1bb7b0ba83440d8e0d5966b55c38b50fdf792c8e1d1785fdc8f53e2ed1304"
+  },
+  {
+   "id": "DOC-OCDE-028",
+   "titre": "Artificial Intelligence and the Labour Market in Japan",
+   "auteurs": [
+    "OECD"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2025-11-28",
+   "url": "https://doi.org/10.1787/b825563e-en",
+   "doi": "10.1787/b825563e-en",
+   "type": "rapport",
+   "langue": "anglais",
+   "perimetre_geographique": "Japon",
+   "methodologie": "non documenté (non lu)",
+   "population_etudiee": "non documenté",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Publication OCDE identifiée par Crossref ; contenu non lu.",
+     "nature": "fait observé",
+     "passage": "\"published\":{\"date-parts\":[[2025,11,28]]}",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/crossref/b825563e.txt"
+    }
+   ],
+   "limites_methodologiques": "Non lu.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-118",
+     "lien": "neutre",
+     "explication": "Non lu."
+    }
+   ],
+   "statut_acces": "accès refusé",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/crossref/b825563e.json",
+   "sha256": "82088398eddbd5ded76e5971c7060727f1b20fd0d0233ca82edc6ab4ccfde4cd"
+  },
+  {
+   "id": "DOC-OCDE-029",
+   "titre": "Artificial Intelligence and the Labour Market in Korea",
+   "auteurs": [
+    "OECD",
+    "Korea Labor Institute"
+   ],
+   "institutions": [
+    "OCDE",
+    "Korea Labor Institute"
+   ],
+   "date_publication": "2025-10-27",
+   "url": "https://doi.org/10.1787/68ab1a5a-en",
+   "doi": "10.1787/68ab1a5a-en",
+   "type": "rapport",
+   "langue": "anglais",
+   "perimetre_geographique": "Corée",
+   "methodologie": "non documenté (non lu)",
+   "population_etudiee": "non documenté",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Publication OCDE identifiée par Crossref ; contenu non lu.",
+     "nature": "fait observé",
+     "passage": "\"published\":{\"date-parts\":[[2025,10,27]]}",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/crossref/68ab1a5a.txt"
+    }
+   ],
+   "limites_methodologiques": "Non lu.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-009"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-118",
+     "lien": "neutre",
+     "explication": "Non lu."
+    }
+   ],
+   "statut_acces": "accès refusé",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/crossref/68ab1a5a.json",
+   "sha256": "c7d42cfdaf49a1bd3a1e9d41d36884d05537b2b3f8f5d5df3fdc3386ed87d496"
+  },
+  {
+   "id": "DOC-OCDE-030",
+   "titre": "How widespread is algorithmic management in workplaces?",
+   "auteurs": [
+    "OECD"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2025-12-19",
+   "url": "https://doi.org/10.1787/cda7a114-en",
+   "doi": "10.1787/cda7a114-en",
+   "type": "rapport",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "non documenté (non lu)",
+   "population_etudiee": "non documenté",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Publication OCDE identifiée par Crossref ; contenu non lu.",
+     "nature": "fait observé",
+     "passage": "\"published\":{\"date-parts\":[[2025,12,19]]}",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/crossref/cda7a114.txt"
+    }
+   ],
+   "limites_methodologiques": "Non lu.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-023",
+     "lien": "neutre",
+     "explication": "Management algorithmique ; non lu."
+    }
+   ],
+   "statut_acces": "accès refusé",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/crossref/cda7a114.json",
+   "sha256": "732c2220add6c0d530c9afd431c9235a0362a9e8b4e9468620cc873d6645421a"
+  },
+  {
+   "id": "DOC-OCDE-031",
+   "titre": "AI and skills: What we know so far",
+   "auteurs": [
+    "OECD"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2026-06-05",
+   "url": "https://doi.org/10.1787/f843b352-en",
+   "doi": "10.1787/f843b352-en",
+   "type": "rapport",
+   "langue": "anglais",
+   "perimetre_geographique": "pays de l'OCDE",
+   "methodologie": "non documenté (non lu)",
+   "population_etudiee": "non documenté",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Publication OCDE identifiée par Crossref ; contenu non lu.",
+     "nature": "fait observé",
+     "passage": "\"published\":{\"date-parts\":[[2026,6,5]]}",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/crossref/f843b352.txt"
+    }
+   ],
+   "limites_methodologiques": "Non lu.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-117",
+     "lien": "neutre",
+     "explication": "Non lu."
+    }
+   ],
+   "statut_acces": "accès refusé",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/crossref/f843b352.json",
+   "sha256": "e4378ee493af969ab1e9c40959f6d84dc6d349f8396acd19b95f1fec662ad206"
+  },
+  {
+   "id": "DOC-OCDE-032",
+   "titre": "The role of unemployment insurance for the cost of job displacement (OECD SEM Working Papers, No. 339)",
+   "auteurs": [
+    "OECD (auteur collectif)"
+   ],
+   "institutions": [
+    "OCDE"
+   ],
+   "date_publication": "2026-11-16",
+   "url": "https://doi.org/10.1787/ab9caf35-en",
+   "doi": "10.1787/ab9caf35-en",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "Royaume-Uni et 13 pays de l'OCDE",
+   "methodologie": "Pertes de revenus après perte d'emploi, avec et sans indemnisation ; réformes en Allemagne, Hongrie, Portugal.",
+   "population_etudiee": "Travailleurs déplacés (Royaume-Uni et 13 pays).",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Mesure les pertes de revenus liées aux pertes d'emploi et le rôle de l'assurance chômage (pas spécifique à l'IA).",
+     "nature": "fait observé",
+     "passage": "This paper provides an exploratory analysis of the role of unemployment insurance in mitigating the earnings losses associated with job displacement, with a focus on the United Kingdom.",
+     "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_elsaab_339.txt"
+    }
+   ],
+   "limites_methodologiques": "Résumé seul ; pas spécifique à l'IA.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-OCDE-001",
+    "NEW-OCDE-005"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-017",
+     "lien": "documente",
+     "explication": "Outil de référence pour l'indemnisation des pertes d'emploi, utile si des déplacements liés à l'IA apparaissent."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non documenté",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/repec_elsaab_339.html",
+   "sha256": "01f492d7bf35bee92297ba26dac168bb6917f82966257819f487063e37716a42"
+  }
+ ],
+ "acteurs": [
+  {
+   "id": "NEW-OCDE-001",
+   "nom": "Organisation de coopération et de développement économiques (OCDE)",
+   "nature": "institution internationale",
+   "pays_perimetre": "38 pays membres ; siège à Paris",
+   "rattachement": "Organisation intergouvernementale",
+   "role_ecosysteme_ia": "Analyses, statistiques comparées et recommandations sur l'IA, l'emploi, les compétences et la productivité ; Recommandation OCDE sur l'IA (2019, révisée en 2024).",
+   "domaines_expertise": [
+    "emploi",
+    "compétences",
+    "productivité",
+    "protection sociale",
+    "gouvernance de l'IA",
+    "statistiques"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Skills in the AI age",
+     "date": "2026-07-08",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/skills-in-the-ai-age_e8d8c1e6/972bd15e-en.pdf"
+    },
+    {
+     "titre": "The employment impact of AI",
+     "date": "2026-12-01",
+     "url": "https://doi.org/10.1787/2d7de510-en"
+    },
+    {
+     "titre": "OECD Employment Outlook 2026",
+     "date": "2026-07-07",
+     "url": "https://doi.org/10.1787/7e710f54-en"
+    }
+   ],
+   "donnees_produites": [
+    "ICT Access and Usage by Businesses (SDMX)",
+    "AI Capability Indicators",
+    "AI exposure measure"
+   ],
+   "conferences_interventions": [
+    {
+     "evenement": "AI-WIPS 2026",
+     "date": "2026-03-30/2026-04-01",
+     "titre_intervention": "High-Level Opening Session (Mathias Cormann, Secrétaire général)",
+     "source": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/aiwips2026_sessions.txt"
+    }
+   ],
+   "financement_documente": "non documenté",
+   "positions_publiques": [
+    {
+     "texte": "Lecture « complémentarité » de l'IA dans la synthèse sur les compétences (document de travail, pas position officielle).",
+     "source": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/skills_in_the_ai_age_2026.txt",
+     "passage": "Evidence suggests AI often complements rather than substitutes human labour, contributing to productivity gains and job creation."
+    }
+   ],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-101",
+    "SC-117",
+    "SC-118"
+   ],
+   "site_officiel": "https://www.oecd.org/",
+   "canaux_suivi": [
+    {
+     "type": "page publications",
+     "url": "https://oecd.ai/en/ai-publications"
+    },
+    {
+     "type": "données ouvertes",
+     "url": "https://sdmx.oecd.org/public/rest/dataflow/all"
+    },
+    {
+     "type": "page publications",
+     "url": "https://api.crossref.org/prefixes/10.1787/works"
+    }
+   ],
+   "source_identification": {
+    "url": "https://api.crossref.org/works/10.1787/2d7de510-en",
+    "date": "2026-12-01",
+    "passage": "\"title\":[\"The employment impact of AI\"]"
+   }
+  },
+  {
+   "id": "NEW-OCDE-002",
+   "nom": "OECD.AI Policy Observatory et Division IA et technologies numériques émergentes (AIEDT/AIET) de l'OCDE",
+   "nature": "institution internationale",
+   "pays_perimetre": "international",
+   "rattachement": "OCDE, Direction de la science, de la technologie et de l'innovation (STI)",
+   "role_ecosysteme_ia": "Plateforme de données et d'analyse (incidents AIM, capital-risque, usages, indice OECD.AI).",
+   "domaines_expertise": [
+    "incidents d'IA",
+    "indicateurs",
+    "gouvernance"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Trends in AI incidents and hazards reported by the media",
+     "date": "2026-02-10",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/trends-in-ai-incidents-and-hazards-reported-by-the-media_7c824ca9/4f5ff43c-en.pdf"
+    },
+    {
+     "titre": "Venture capital investments in AI through 2025",
+     "date": "2026-02-17",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/venture-capital-investments-in-artificial-intelligence-through-2025_3bcb227f/a13752f5-en.pdf"
+    }
+   ],
+   "donnees_produites": [
+    "AI Incidents and Hazards Monitor (AIM)",
+    "OECD.AI Index",
+    "usage des chatbots (Similarweb)"
+   ],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-078",
+    "SC-016"
+   ],
+   "site_officiel": "https://oecd.ai/",
+   "canaux_suivi": [
+    {
+     "type": "rss",
+     "url": "https://wp.oecd.ai/feed/"
+    },
+    {
+     "type": "page publications",
+     "url": "https://oecd.ai/en/ai-publications"
+    },
+    {
+     "type": "données ouvertes",
+     "url": "https://oecd.ai/en/incidents"
+    }
+   ],
+   "source_identification": {
+    "url": "https://oecd.ai/en/ai-publications",
+    "date": "2026-12-01",
+    "passage": "Page 1 of 6 • 57 results in total"
+   }
+  },
+  {
+   "id": "NEW-OCDE-003",
+   "nom": "Partenariat mondial sur l'intelligence artificielle (GPAI)",
+   "nature": "institution internationale",
+   "pays_perimetre": "international",
+   "rattachement": "Intégré à l'OCDE (mi-2024)",
+   "role_ecosysteme_ia": "Communauté d'experts et groupes de travail (avenir du travail, IA agentique, incidents).",
+   "domaines_expertise": [
+    "avenir du travail",
+    "IA agentique",
+    "incidents"
+   ],
+   "publications_principales": [],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-008"
+   ],
+   "site_officiel": "https://oecd.ai/en/about/about-gpai",
+   "canaux_suivi": [
+    {
+     "type": "page publications",
+     "url": "https://oecd.ai/en/working-group-future-of-work"
+    }
+   ],
+   "source_identification": {
+    "url": "https://oecd.ai/en/working-group-future-of-work",
+    "date": "2026-12-01",
+    "passage": "integration of the Global Partnership on Artificial Intelligence (GPAI) and the Organisation for Economic Co-operation and Development (OECD) in mid-2024"
+   }
+  },
+  {
+   "id": "NEW-OCDE-004",
+   "nom": "Ministère fédéral allemand du Travail et des Affaires sociales (BMAS)",
+   "nature": "institution publique nationale",
+   "pays_perimetre": "Allemagne",
+   "rattachement": "Gouvernement fédéral allemand",
+   "role_ecosysteme_ia": "Finance le programme OCDE AI-WIPS ; Observatoire allemand de l'IA dans le travail et la société (Policy Lab Digital, Work & Society).",
+   "domaines_expertise": [
+    "travail",
+    "IA"
+   ],
+   "publications_principales": [],
+   "donnees_produites": [],
+   "conferences_interventions": [
+    {
+     "evenement": "AI-WIPS 2026",
+     "date": "2026-03-30",
+     "titre_intervention": "Is AI making firms and workers more productive? (Ana Dujić)",
+     "source": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/aiwips2026_sessions.txt"
+    }
+   ],
+   "financement_documente": "Finance le programme AI-WIPS (soutien écrit dans les documents OCDE).",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [],
+   "site_officiel": "non trouvé",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/ai-incidents-and-hazards-in-the-media_9a3fe23d/43ef1528-en.pdf",
+    "date": "2026-11-17",
+    "passage": "with the support from the German Federal Ministry of Labour and Social Affairs (BMAS)"
+   }
+  },
+  {
+   "id": "NEW-OCDE-005",
+   "nom": "Direction de l'emploi, du travail et des affaires sociales de l'OCDE (ELS)",
+   "nature": "institution internationale",
+   "pays_perimetre": "pays de l'OCDE",
+   "rattachement": "OCDE",
+   "role_ecosysteme_ia": "Travaux sur l'emploi, l'exposition à l'IA, la protection sociale (Employment Outlook, SEM Working Papers).",
+   "domaines_expertise": [
+    "emploi",
+    "salaires",
+    "protection sociale"
+   ],
+   "publications_principales": [
+    {
+     "titre": "AI and the future of social protection in OECD countries",
+     "date": "2025-06-30",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/ai-and-the-future-of-social-protection-in-oecd-countries_038f49ed/7b245f7e-en.pdf"
+    },
+    {
+     "titre": "Artificial intelligence and employment: New cross-country evidence",
+     "date": "2021-12-15",
+     "url": "https://ideas.repec.org/p/oec/elsaab/265-en.html"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [
+    {
+     "evenement": "AI-WIPS 2026",
+     "date": "2026-04-01",
+     "titre_intervention": "AI and the future of social protection (Monika Queisser)",
+     "source": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/aiwips2026_sessions.txt"
+    }
+   ],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-118"
+   ],
+   "site_officiel": "non trouvé",
+   "canaux_suivi": [
+    {
+     "type": "page publications",
+     "url": "https://ideas.repec.org/s/oec/elsaab.html"
+    }
+   ],
+   "source_identification": {
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/ai-and-the-future-of-social-protection-in-oecd-countries_038f49ed/7b245f7e-en.pdf",
+    "date": "2025-06-30",
+    "passage": "Valerie Frey, Doron Wijker and Raphaela Hyee in the OECD Directorate for Employment, Labour and Social Affairs"
+   }
+  },
+  {
+   "id": "NEW-OCDE-006",
+   "nom": "Projet OCDE « AI and the Future of Skills » (direction : Stuart Elliott)",
+   "nature": "institution internationale",
+   "pays_perimetre": "international",
+   "rattachement": "OCDE",
+   "role_ecosysteme_ia": "Conçoit les AI Capability Indicators et la mesure d'exposition dérivée.",
+   "domaines_expertise": [
+    "capacités de l'IA",
+    "compétences",
+    "éducation"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Introducing the OECD AI Capability Indicators",
+     "date": "2025-06-03",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/introducing-the-oecd-ai-capability-indicators_7c0731f0/be745f04-en.pdf"
+    }
+   ],
+   "donnees_produites": [
+    "AI Capability Indicators (bêta)"
+   ],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-006",
+    "SC-117"
+   ],
+   "site_officiel": "non trouvé",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/introducing-the-oecd-ai-capability-indicators_7c0731f0/be745f04-en.pdf",
+    "date": "2025-06-03",
+    "passage": "Artificial Intelligence and Future of Skills project team – Stuart Elliott (Project lead)"
+   }
+  },
+  {
+   "id": "NEW-OCDE-007",
+   "nom": "Équipe productivité et IA du Département des affaires économiques de l'OCDE (Filippucci, Gal, Laengle, Schief)",
+   "nature": "économiste",
+   "pays_perimetre": "G7, OCDE, G20",
+   "rattachement": "OCDE, Département des affaires économiques",
+   "role_ecosysteme_ia": "Projections macroéconomiques des gains de productivité de l'IA.",
+   "domaines_expertise": [
+    "productivité",
+    "commerce",
+    "vieillissement"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Macroeconomic productivity gains from AI in G7 economies",
+     "date": "2025-06-30",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/macroeconomic-productivity-gains-from-artificial-intelligence-in-g7-economies_dcf91c3e/a5319ab5-en.pdf"
+    },
+    {
+     "titre": "AI meets trade",
+     "date": "2026-03-18",
+     "url": "https://doi.org/10.1787/13081644-en"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-101",
+    "SC-125"
+   ],
+   "site_officiel": "non trouvé",
+   "canaux_suivi": [
+    {
+     "type": "page publications",
+     "url": "https://ideas.repec.org/s/oec/comaaa.html"
+    }
+   ],
+   "source_identification": {
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/macroeconomic-productivity-gains-from-artificial-intelligence-in-g7-economies_dcf91c3e/a5319ab5-en.pdf",
+    "date": "2025-06-30",
+    "passage": "all from the OECD Economics Department"
+   }
+  },
+  {
+   "id": "NEW-OCDE-008",
+   "nom": "Eurofound (Fondation européenne pour l'amélioration des conditions de vie et de travail)",
+   "nature": "institution européenne",
+   "pays_perimetre": "Union européenne",
+   "rattachement": "Agence de l'UE",
+   "role_ecosysteme_ia": "Co-auteur avec l'OCDE de l'analyse IA et organisation du travail (EWCS).",
+   "domaines_expertise": [
+    "conditions de travail",
+    "organisation du travail"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Artificial intelligence and work organisation",
+     "date": "2026-11-17",
+     "url": "https://doi.org/10.1787/5a208f6b-en"
+    }
+   ],
+   "donnees_produites": [
+    "Enquête européenne sur les conditions de travail (EWCS)"
+   ],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-118"
+   ],
+   "site_officiel": "non trouvé",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://ideas.repec.org/p/oec/comaaa/68-en.html",
+    "date": "2026-11-17",
+    "passage": "European Working Conditions Survey (EWCS)"
+   }
+  },
+  {
+   "id": "NEW-OCDE-009",
+   "nom": "Korea Labor Institute",
+   "nature": "institution publique nationale",
+   "pays_perimetre": "Corée",
+   "rattachement": "non documenté",
+   "role_ecosysteme_ia": "Co-auteur de la monographie OCDE sur l'IA et le marché du travail en Corée.",
+   "domaines_expertise": [
+    "marché du travail"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Artificial Intelligence and the Labour Market in Korea",
+     "date": "2025-10-27",
+     "url": "https://doi.org/10.1787/68ab1a5a-en"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [],
+   "site_officiel": "non trouvé",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://api.crossref.org/works/10.1787/68ab1a5a-en",
+    "date": "2025-10-27",
+    "passage": "Korea Labor Institute"
+   }
+  },
+  {
+   "id": "NEW-OCDE-010",
+   "nom": "Unité de prospective stratégique de l'OCDE",
+   "nature": "prospectiviste",
+   "pays_perimetre": "international",
+   "rattachement": "OCDE",
+   "role_ecosysteme_ia": "Scénarios de trajectoires de l'IA à 2030.",
+   "domaines_expertise": [
+    "prospective"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Exploring possible AI trajectories through 2030",
+     "date": "2026-02-03",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/exploring-possible-ai-trajectories-through-2030_b6fb75d9/cb41117a-en.pdf"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-131",
+    "SC-104"
+   ],
+   "site_officiel": "non trouvé",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/exploring-possible-ai-trajectories-through-2030_b6fb75d9/cb41117a-en.pdf",
+    "date": "2026-02-03",
+    "passage": "This paper was drafted by Hamish Hobbs from the OECD Strategic Foresight Unit"
+   }
+  },
+  {
+   "id": "NEW-OCDE-011",
+   "nom": "Alexandre Georgieff",
+   "nature": "économiste",
+   "pays_perimetre": "OCDE",
+   "rattachement": "OCDE (ELS)",
+   "role_ecosysteme_ia": "Auteur d'études empiriques sur l'IA, l'emploi et les salaires.",
+   "domaines_expertise": [
+    "emploi",
+    "inégalités salariales"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Artificial intelligence and employment: New cross-country evidence",
+     "date": "2021-12-15",
+     "url": "https://ideas.repec.org/p/oec/elsaab/265-en.html"
+    },
+    {
+     "titre": "Artificial intelligence and wage inequality",
+     "date": "2024-04-10",
+     "url": "https://ideas.repec.org/p/oec/comaaa/13-en.html"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-118",
+    "SC-016"
+   ],
+   "site_officiel": "non trouvé",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://ideas.repec.org/p/oec/comaaa/13-en.html",
+    "date": "2024-04-10",
+    "passage": "This paper looks at the links between AI and wage inequality across 19 OECD countries."
+   }
+  },
+  {
+   "id": "NEW-OCDE-012",
+   "nom": "OECD-Korea Digital Society Initiative (DSI)",
+   "nature": "institution internationale",
+   "pays_perimetre": "international",
+   "rattachement": "OCDE, Comité de la politique numérique ; soutien de la Corée",
+   "role_ecosysteme_ia": "Programme qui a produit « Skills in the AI age ».",
+   "domaines_expertise": [
+    "inclusion numérique",
+    "confiance"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Skills in the AI age",
+     "date": "2026-07-08",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/skills-in-the-ai-age_e8d8c1e6/972bd15e-en.pdf"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "Soutien de la Corée (écrit).",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [],
+   "site_officiel": "non trouvé",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/skills-in-the-ai-age_e8d8c1e6/972bd15e-en.pdf",
+    "date": "2026-07-08",
+    "passage": "The OECD-Korea Digital Society Initiative (DSI), under the auspices of the OECD Digital Policy Committee (DPC) and supported by Korea"
+   }
+  },
+  {
+   "id": "NEW-OCDE-013",
+   "nom": "Flavio Calvino",
+   "nature": "économiste",
+   "pays_perimetre": "OCDE",
+   "rattachement": "OCDE, Direction STI",
+   "role_ecosysteme_ia": "Auteur des revues OCDE sur l'IA générative et la productivité.",
+   "domaines_expertise": [
+    "productivité",
+    "innovation",
+    "concurrence"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Is generative AI a General Purpose Technology?",
+     "date": "2025-06-27",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/is-generative-ai-a-general-purpose-technology_6c76e7b2/704e2d12-en.pdf"
+    },
+    {
+     "titre": "The effects of generative AI on productivity, innovation and entrepreneurship",
+     "date": "2025-06-20",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/the-effects-of-generative-ai-on-productivity-innovation-and-entrepreneurship_da1d085d/b21df222-en.pdf"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [
+    {
+     "evenement": "AI-WIPS 2026",
+     "date": "2026-03-31",
+     "titre_intervention": "Competition in the age of AI",
+     "source": "/home/user/bascule_paquet/veille-2026-12/sources/OCDE/aiwips2026_sessions.txt"
+    }
+   ],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-101",
+    "SC-013"
+   ],
+   "site_officiel": "non trouvé",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://ideas.repec.org/p/oec/comaaa/40-en.html",
+    "date": "2025-06-27",
+    "passage": "Flavio Calvino"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "de": "NEW-OCDE-008",
+   "type": "copublication",
+   "vers": "NEW-OCDE-001",
+   "source": "https://ideas.repec.org/p/oec/comaaa/68-en.html",
+   "passage": "European Working Conditions Survey (EWCS)"
+  },
+  {
+   "de": "NEW-OCDE-009",
+   "type": "copublication",
+   "vers": "NEW-OCDE-001",
+   "source": "https://api.crossref.org/works/10.1787/68ab1a5a-en",
+   "passage": "Korea Labor Institute"
+  },
+  {
+   "de": "NEW-OCDE-004",
+   "type": "financement",
+   "vers": "NEW-OCDE-001",
+   "source": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/ai-incidents-and-hazards-in-the-media_9a3fe23d/43ef1528-en.pdf",
+   "passage": "with the support from the German Federal Ministry of Labour and Social Affairs (BMAS)"
+  },
+  {
+   "de": "NEW-OCDE-003",
+   "type": "relation institutionnelle",
+   "vers": "NEW-OCDE-001",
+   "source": "https://oecd.ai/en/working-group-future-of-work",
+   "passage": "integration of the Global Partnership on Artificial Intelligence (GPAI) and the Organisation for Economic Co-operation and Development (OECD) in mid-2024"
+  },
+  {
+   "de": "NEW-OCDE-012",
+   "type": "programme commun",
+   "vers": "NEW-OCDE-001",
+   "source": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/skills-in-the-ai-age_e8d8c1e6/972bd15e-en.pdf",
+   "passage": "This paper represents an output of the DSI."
+  },
+  {
+   "de": "NEW-OCDE-010",
+   "type": "programme commun",
+   "vers": "NEW-OCDE-002",
+   "source": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/exploring-possible-ai-trajectories-through-2030_b6fb75d9/cb41117a-en.pdf",
+   "passage": "in close collaboration with Dexter Docherty from the Strategic Foresight Unit and Kasumi Sugimoto, Luis Aranda and Karine Perset from the OECD Division on AI and Emerging Digital Technologies"
+  },
+  {
+   "de": "NEW-OCDE-010",
+   "type": "convergence scientifique",
+   "vers": "International AI Safety Report (équipe de rédaction ; acteur non enregistré)",
+   "source": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/exploring-possible-ai-trajectories-through-2030_b6fb75d9/cb41117a-en.pdf",
+   "passage": "This report benefited greatly from discussions and input from the writing team of the International AI Safety Report"
+  },
+  {
+   "de": "NEW-OCDE-003",
+   "type": "copublication",
+   "vers": "NEW-OCDE-002",
+   "source": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/agentic-ai-in-organisations_1f17d235/1257a26f-en.pdf",
+   "passage": "This working paper has been prepared by Merve Hickok and Rentaro Iida from the Tokyo Centre of the GPAI Expert Community and Luis Aranda and Kasumi Sugimoto from the OECD AI and Emerging Digital Technologies (AIEDT) Division"
+  },
+  {
+   "de": "NEW-OCDE-006",
+   "type": "programme commun",
+   "vers": "NEW-OCDE-010",
+   "source": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/exploring-possible-ai-trajectories-through-2030_b6fb75d9/cb41117a-en.pdf",
+   "passage": "regarding the integration of the OECD beta AI Capability Indicators"
+  }
+ ],
+ "scenarios_emergents": [
+  {
+   "titre": "Gains importés, compétitivité perdue",
+   "description": "Les pays qui adoptent peu l'IA profitent d'importations moins chères de biens et services intensifs en IA, mais perdent leur compétitivité dans les secteurs exposés. Leur revenu progresse donc, tandis que leur base productive se fragilise. C'est une projection de modèle (OCDE, AI meets trade, 2026), pas une observation.",
+   "pourquoi_absent_du_referentiel": "Le référentiel couvre la fracture mondiale (SC-124) et la relocalisation (SC-044), mais pas ce mécanisme commercial. Ici, le retard d'adoption ne bloque pas les gains de revenu ; il bloque la compétitivité.",
+   "sources": [
+    "DOC-OCDE-017"
+   ],
+   "scenarios_voisins": [
+    "SC-124",
+    "SC-116",
+    "SC-063"
+   ]
+  },
+  {
+   "titre": "Le vieillissement freine la diffusion de l'IA",
+   "description": "L'IA pourrait compenser une partie des pénuries de main-d'œuvre. Mais les conditions pour en tirer les gains (réallocation, requalification, dynamisme des entreprises) sont plus faibles dans les sociétés vieillissantes, et l'exposition à l'automatisation y touche d'abord les jeunes. C'est une hypothèse de l'OCDE (André et Schief, 2026), sans chiffrage dans le résumé lu.",
+   "pourquoi_absent_du_referentiel": "SC-071 et SC-072 traitent de la démographie, mais pas de son effet en retour sur la capacité d'absorber l'IA.",
+   "sources": [
+    "DOC-OCDE-019"
+   ],
+   "scenarios_voisins": [
+    "SC-071",
+    "SC-072",
+    "SC-112"
+   ]
+  }
+ ],
+ "contradictions": [
+  {
+   "hypothese": "L'IA détruit déjà des emplois de façon mesurable",
+   "pour": [
+    "Risque de déplacement pour les emplois routiniers (opinion d'expert, DOC-OCDE-002)",
+    "Part croissante des « perturbations du marché du travail » parmi les incidents d'IA rapportés par la presse (DOC-OCDE-011, signal médiatique)",
+    "Exposition à l'automatisation plus forte chez les jeunes (DOC-OCDE-019, exposition seulement)"
+   ],
+   "contre": [
+    "Aucune relation nette entre exposition et croissance de l'emploi en 2012-2019, dans 23 pays (DOC-OCDE-020)",
+    "Pas de baisse globale de l'emploi, même chez les cols blancs (DOC-OCDE-022)",
+    "L'éducation explique davantage que l'IA les changements d'organisation du travail (DOC-OCDE-015)"
+   ],
+   "sources": [
+    "DOC-OCDE-002",
+    "DOC-OCDE-011",
+    "DOC-OCDE-019",
+    "DOC-OCDE-020",
+    "DOC-OCDE-022",
+    "DOC-OCDE-015"
+   ]
+  },
+  {
+   "hypothese": "L'IA provoquera une accélération forte de la productivité",
+   "pour": [
+    "0,4 à 1,3 point par an dans les pays du G7 très exposés (projection, DOC-OCDE-005)",
+    "L'IA générative a le profil d'une technologie à usage général (DOC-OCDE-006)"
+   ],
+   "contre": [
+    "Possible paradoxe de productivité : gains différés (DOC-OCDE-006)",
+    "Résultats expérimentaux difficiles à généraliser (DOC-OCDE-007)",
+    "0,2 à 0,8 point seulement pour l'Italie et le Japon ; pays pauvres pénalisés (DOC-OCDE-005, DOC-OCDE-018)"
+   ],
+   "sources": [
+    "DOC-OCDE-005",
+    "DOC-OCDE-006",
+    "DOC-OCDE-007",
+    "DOC-OCDE-018"
+   ]
+  },
+  {
+   "hypothese": "L'IA creuse les inégalités salariales",
+   "pour": [
+    "Diffusion inégale entre entreprises et risque de creuser les écarts (opinion, DOC-OCDE-002)",
+    "Moindre accès des moins diplômés, des femmes et des seniors aux opportunités (DOC-OCDE-022)"
+   ],
+   "contre": [
+    "Aucun effet sur les inégalités entre professions en 2014-2018, et des inégalités plus faibles à l'intérieur des professions (DOC-OCDE-021)",
+    "Les moins expérimentés gagnent davantage dans les expérimentations (DOC-OCDE-007)"
+   ],
+   "sources": [
+    "DOC-OCDE-002",
+    "DOC-OCDE-022",
+    "DOC-OCDE-021",
+    "DOC-OCDE-007"
+   ]
+  },
+  {
+   "hypothese": "Les fonctions d'encadrement seront automatisées (SC-023)",
+   "pour": [
+    "Les dirigeants et cadres figurent parmi les métiers les plus exposés selon Felten, Raj et Seamans (DOC-OCDE-025)"
+   ],
+   "contre": [
+    "Les métiers qualifiés sont exposés mais moins automatisables (DOC-OCDE-002)",
+    "Les capacités actuelles sont les plus éloignées des métiers de jugement et de responsabilité (DOC-OCDE-014)"
+   ],
+   "sources": [
+    "DOC-OCDE-025",
+    "DOC-OCDE-002",
+    "DOC-OCDE-014"
+   ]
+  }
+ ],
+ "ressources_attendues": [
+  {
+   "titre": "The employment impact of AI (OCDE) : texte intégral",
+   "date_attendue": "publié le 2026-12-01 selon Crossref ; texte non acquis",
+   "canal": "OECD.AI Papers & Publications ; RePEc (oec) ; Crossref",
+   "url_a_surveiller": "https://doi.org/10.1787/2d7de510-en"
+  },
+  {
+   "titre": "OECD primer on competition and AI inputs for G7 jurisdictions",
+   "date_attendue": "2026-12-04 (date de publication déclarée à Crossref)",
+   "canal": "Crossref / oecd.org",
+   "url_a_surveiller": "https://doi.org/10.1787/30a34951-en"
+  },
+  {
+   "titre": "3e Digital Trust Convention (OCDE, Paris)",
+   "date_attendue": "2026-12-04",
+   "canal": "OECD.AI",
+   "url_a_surveiller": "https://wp.oecd.ai/digital-trust/"
+  },
+  {
+   "titre": "Dialogue informel « Building Resilient AI Compute » (huis clos, OCDE Paris)",
+   "date_attendue": "2026-12-07",
+   "canal": "OECD.AI",
+   "url_a_surveiller": "https://wp.oecd.ai/policy-dialogue-on-building-resilient-ai-compute/"
+  },
+  {
+   "titre": "Atelier d'experts GPAI sur l'assurance de l'IA",
+   "date_attendue": "date non trouvée (page publiée le 2026-11-30)",
+   "canal": "OECD.AI (réservé à la communauté d'experts et aux délégués)",
+   "url_a_surveiller": "https://wp.oecd.ai/gpai-expert-workshop-on-ai-assurance/"
+  },
+  {
+   "titre": "Rediffusions AI-WIPS 2026",
+   "date_attendue": "réservées aux inscrits ; publication publique non documentée",
+   "canal": "oecd-events.org ; OECD.AI",
+   "url_a_surveiller": "https://oecd.ai/en/work-innovation-productivity-skills/events"
+  },
+  {
+   "titre": "Interface en ligne de l'OECD.AI Index",
+   "date_attendue": "annoncée, date non documentée",
+   "canal": "OECD.AI",
+   "url_a_surveiller": "https://oecd.ai/en/ai-index"
+  },
+  {
+   "titre": "Base de données des implications de l'IA pour les métiers (AI Capability Indicators)",
+   "date_attendue": "présentée le 2026-04-01 ; publication non vérifiée",
+   "canal": "OECD.AI WIPS",
+   "url_a_surveiller": "https://oecd.ai/en/work-innovation-productivity-skills"
+  }
+ ],
+ "canaux_veille": [
+  {
+   "acteur": "NEW-OCDE-002",
+   "type": "rss",
+   "url": "https://wp.oecd.ai/feed/"
+  },
+  {
+   "acteur": "NEW-OCDE-002",
+   "type": "page publications",
+   "url": "https://oecd.ai/en/ai-publications"
+  },
+  {
+   "acteur": "NEW-OCDE-002",
+   "type": "dépôt",
+   "url": "https://wp.oecd.ai/wp-json/wp/v2/posts"
+  },
+  {
+   "acteur": "NEW-OCDE-002",
+   "type": "données ouvertes",
+   "url": "https://oecd.ai/en/incidents"
+  },
+  {
+   "acteur": "NEW-OCDE-001",
+   "type": "données ouvertes",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.DEP,DSD_ICT_B@DF_BUSINESSES,1.1/.A.G14_B..."
+  },
+  {
+   "acteur": "NEW-OCDE-001",
+   "type": "page publications",
+   "url": "https://api.crossref.org/prefixes/10.1787/works?filter=from-pub-date:2026-12-01"
+  },
+  {
+   "acteur": "NEW-OCDE-001",
+   "type": "page publications",
+   "url": "https://ideas.repec.org/s/oec/comaaa.html"
+  },
+  {
+   "acteur": "NEW-OCDE-005",
+   "type": "page publications",
+   "url": "https://ideas.repec.org/s/oec/elsaab.html"
+  },
+  {
+   "acteur": "NEW-OCDE-007",
+   "type": "page publications",
+   "url": "https://ideas.repec.org/s/oec/ecoaaa.html"
+  },
+  {
+   "acteur": "NEW-OCDE-004",
+   "type": "calendrier",
+   "url": "https://oecd.ai/en/work-innovation-productivity-skills/events"
+  }
+ ],
+ "inaccessibles": [
+  {
+   "url": "https://www.oecd.org/",
+   "cause": "accès refusé : défi Cloudflare (HTTP 403 « Just a moment... »), non contourné"
+  },
+  {
+   "url": "https://doi.org/10.1787/2d7de510-en",
+   "cause": "accès refusé : redirige vers oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html (HTTP 403, Cloudflare)"
+  },
+  {
+   "url": "https://read.oecd-ilibrary.org/en/topics/ai-and-work.html",
+   "cause": "accès refusé (HTTP 403)"
+  },
+  {
+   "url": "https://www.oecd-ilibrary.org/en/topics/ai-and-work",
+   "cause": "accès refusé (HTTP 403)"
+  },
+  {
+   "url": "https://one.oecd.org/",
+   "cause": "accès refusé (HTTP 403)"
+  },
+  {
+   "url": "https://webfs.oecd.org/",
+   "cause": "accès refusé (HTTP 403)"
+  },
+  {
+   "url": "https://pace.coe.int/files/tmp/5b4de510-6ce1-497d-bdb8-3e423d48cd56/Digitaltransformation-OECD-AI.pdf",
+   "cause": "accès refusé (HTTP 403)"
+  },
+  {
+   "url": "https://oecd.ai/en/papers-and-publications",
+   "cause": "introuvable (HTTP 404) ; la bonne adresse est /en/ai-publications"
+  },
+  {
+   "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2026_7e710f54-en.html",
+   "cause": "accès refusé (Cloudflare) ; copies tierces (bollettinoadapt.it, apo.org.au) non utilisées, car ce sont des miroirs"
+  },
+  {
+   "url": "https://www.oecd.org/en/blogs/2026/08/young-people-labour-markets-and-ai-what-oecd-evidence-shows.html",
+   "cause": "accès refusé (Cloudflare) ; signalé par une recherche web, non lu"
+  }
+ ],
+ "trois_echelles": {
+  "individuelle": [
+   "Usage des chatbots d'IA générative : de 18 % à 28 % de la population entre janvier 2025 et janvier 2026 (pays du GPAI, estimation Similarweb, DOC-OCDE-023)",
+   "Environ un quart des travailleurs de l'OCDE exposés à l'IA générative en 2022-2024 ; environ 1 % disposent de compétences avancées en IA (DOC-OCDE-002)",
+   "Exposition à l'automatisation plus forte chez les jeunes (DOC-OCDE-019)"
+  ],
+  "entreprises": [
+   "Entreprises utilisant l'IA : OCDE 20,3 % en 2025 contre 7,3 % en 2021 ; France 18,2 % en 2025 contre 9,9 % en 2024 (DOC-OCDE-024)",
+   "Les PME sont freinées par les coûts, les infrastructures et les compétences (DOC-OCDE-002)",
+   "IA agentique : réduction des coûts et contraintes de main-d'œuvre parmi les motifs de déploiement (DOC-OCDE-009)",
+   "61 % du capital-risque mondial va aux entreprises d'IA en 2025, dont 75 % aux États-Unis (DOC-OCDE-010)"
+  ],
+  "collective": [
+   "Productivité du travail : +0,2 à +1,3 point par an selon les pays du G7 (projection, DOC-OCDE-005)",
+   "Politiques du travail : l'IA est surtout traitée par les cadres existants (DOC-OCDE-016)",
+   "Seuls 40 % des répondants jugent bénéfique l'IA dans le traitement des prestations sociales (DOC-OCDE-004)",
+   "Pays à faible revenu : les faiblesses structurelles pourraient l'emporter (DOC-OCDE-018)"
+  ],
+  "propagations": [
+   "L'adoption par les entreprises modifie les compétences demandées dans les offres d'emploi (originalité : de 25 % à 33 %) sans exiger de compétences IA spécialisées (DOC-OCDE-025)",
+   "Les importations moins chères diffusent les gains d'IA vers les pays retardataires, avec un risque pour leur compétitivité (DOC-OCDE-017)",
+   "Le vieillissement peut réduire la capacité de réallocation nécessaire pour tirer profit de l'IA (DOC-OCDE-019)"
+  ]
+ },
+ "bilan": "Le DOI 10.1787/2d7de510-en correspond à « The employment impact of AI » (OCDE), daté du 1er décembre 2026 dans Crossref ; texte non lu, car oecd.org bloque l'accès automatique (Cloudflare). Les PDF directs de oecd.org (liens fournis par OECD.AI) restent accessibles : 12 documents OCDE lus en entier ou en extraits. Les résumés RePEc et les métadonnées Crossref complètent l'inventaire 2025-2026. Données primaires : série SDMX des entreprises utilisant l'IA (OCDE 20,3 % en 2025, France 18,2 %). Les travaux empiriques OCDE (2021-2026) ne montrent pas d'effet net de l'IA sur l'emploi ni sur les inégalités entre professions. Les projections de productivité vont de +0,2 à +1,3 point par an. La nouvelle mesure d'exposition OCDE (mai 2026) situe l'IA au plus près des tâches administratives et codifiables, au plus loin des métiers de jugement. Employment Outlook 2026 et The employment impact of AI restent à lire : priorité de la prochaine vérification."
+}
