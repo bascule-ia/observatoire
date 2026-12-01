@@ -1,13 +1,15 @@
 /* Charte commune à l’exploration, aux parcours et aux documents. */
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
-:root{--paper:#f4f5f2;--sheet:#fff;--ink:#18232e;--muted:#5b6672;--line:#d9ddd8;--soft:#eceee9;--accent:#1f5a78;--accent-soft:#e2edf2;--f-display:'Newsreader',Georgia,serif;--f-body:'IBM Plex Sans',system-ui,sans-serif;--f-mono:'IBM Plex Mono',monospace;--bg:var(--paper);--fg:var(--ink);--mut:var(--muted);--card:var(--sheet);--acc:var(--accent);--text:var(--ink);--border:var(--line);--surface:var(--sheet)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#11171c;--sheet:#182128;--ink:#e6eaec;--muted:#9aa6ae;--line:#2c3842;--soft:#1e2830;--accent:#7fb7d4;--accent-soft:#1d3340}}
-:root[data-theme=dark]{--paper:#11171c;--sheet:#182128;--ink:#e6eaec;--muted:#9aa6ae;--line:#2c3842;--soft:#1e2830;--accent:#7fb7d4;--accent-soft:#1d3340}
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;600&display=swap');
+/* 1er décembre 2026 (choix de Clément) : toutes les pages reprennent le style de l'accueil « une ligne » : une seule police lisible, encre presque noire, un bleu profond, pas de jaune. */
+:root{--paper:#fbfbfa;--sheet:#ffffff;--ink:#16181d;--muted:#5c606a;--line:#d9dbe0;--soft:#eef0f5;--accent:#2a45c8;--accent-soft:#e8ecfb;--f-display:'Atkinson Hyperlegible',system-ui,sans-serif;--f-body:'Atkinson Hyperlegible',system-ui,sans-serif;--f-mono:'Atkinson Hyperlegible Mono',ui-monospace,Menlo,monospace;--f-data:'Atkinson Hyperlegible Mono',ui-monospace,Menlo,monospace;--bg:var(--paper);--fg:var(--ink);--mut:var(--muted);--card:var(--sheet);--panel:var(--sheet);--acc:var(--accent);--text:var(--ink);--border:var(--line);--surface:var(--sheet);--teal:var(--accent);--green:var(--accent);--mint:var(--accent-soft)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#121418;--sheet:#181b20;--ink:#eceef2;--muted:#9a9fab;--line:#2e323a;--soft:#1b1e24;--accent:#8ea2ff;--accent-soft:#1c2340;color-scheme:dark}}
+:root[data-theme=dark]{--paper:#121418;--sheet:#181b20;--ink:#eceef2;--muted:#9a9fab;--line:#2e323a;--soft:#1b1e24;--accent:#8ea2ff;--accent-soft:#1c2340;color-scheme:dark}
 html{scroll-padding-top:130px}body[data-bascule-page]{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--f-body)}
 body[data-bascule-page=explorer] .hero{grid-template-columns:1fr}body[data-bascule-page=explorer] .hero .q{max-width:80ch}
 .bascule-header{position:sticky!important;top:0!important;z-index:40!important;width:100%;padding:0!important;margin:0!important;border:0!important;background:var(--paper)!important;color:var(--ink)}
 .bascule-nav{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:28px!important;width:100%;max-width:1360px;margin:0 auto!important;padding:16px!important;border:0!important;border-bottom:1px solid var(--line)!important;background:var(--paper)!important;position:static!important;box-sizing:border-box;flex:none}
-.bascule-logo{display:flex!important;align-items:center;gap:10px;color:var(--ink)!important;font:600 20px var(--f-body)!important;text-decoration:none!important;white-space:nowrap}
+.bascule-logo{display:inline-block!important;color:var(--ink)!important;font:700 22px var(--f-body)!important;letter-spacing:-.01em;text-decoration:none!important;white-space:nowrap}
+.bascule-logo b{font-weight:700;color:var(--accent);margin-left:.28em}
 .bascule-logo i{display:grid;place-items:center;width:34px;height:34px;border-radius:7px;background:var(--ink);color:var(--paper);font:500 22px var(--f-display);font-style:normal}
 .bascule-nav ul{display:flex!important;gap:22px!important;list-style:none!important;margin:0!important;padding:0!important;font-size:15px!important;align-items:center;flex-wrap:wrap}
 .bascule-nav li{margin:0!important;padding:0!important}.bascule-nav li a{display:inline-block;color:var(--ink)!important;text-decoration:none!important;border:0!important;border-radius:0!important;padding:3px 0!important;background:transparent!important}
@@ -45,3 +47,13 @@ body[data-bascule-page=document] :is(.home-purpose,.home-why,.author-intro,.auth
 .bascule-pied{max-width:1360px;margin:40px auto 0;padding:18px max(16px,env(safe-area-inset-left,0px)) 28px;border-top:1px solid var(--line);color:var(--muted);font:13px/1.6 var(--f-body,system-ui,sans-serif)}
 .bascule-pied p{margin:0}.bascule-pied a{color:inherit;text-decoration:underline}
 .bascule-pied a:hover{color:var(--accent)}
+
+/* Une seule famille de caractères sur toutes les pages (les blocs de code gardent leur police). */
+body[data-bascule-page],body[data-bascule-page] :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,td,th,caption,figcaption,blockquote,label,button,input,select,textarea,summary,a,span,div,small,strong,em,b,i,nav,header,footer,section,article,aside,main){font-family:var(--f-body)!important}
+body[data-bascule-page] :is(code,pre,kbd,samp,.code,.mono){font-family:var(--f-mono)!important}
+body[data-bascule-page] :is(h1,h2){font-weight:700!important;letter-spacing:-.015em!important}
+body[data-bascule-page] h3{font-weight:700!important}
+body[data-bascule-page] .bascule-header,.bascule-nav{border-bottom-color:var(--ink)!important}
+.bascule-nav{border-bottom-width:2px!important}
+.bascule-nav li a:hover,.bascule-nav li a[aria-current=page]{color:var(--ink)!important;box-shadow:0 3px 0 var(--accent)!important}
+body[data-bascule-page] :is(h1,h2) em{color:var(--accent)!important}
