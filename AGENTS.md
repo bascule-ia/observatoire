@@ -36,6 +36,7 @@ Règles du modèle (reprises de `exports-v13/observatoire.json`, champ `meta.reg
 | **Couche affichée** | `dist/explorateur-horizontal-data.json` (identique à `variantes/claude-2026-11-29/donnees.json`) | Générée : c'est ce que voit le lecteur |
 | **Scénarios prospectifs** | `referentiel/scenarios-top100.json`, `dist/data/scenarios.json`, `dist/data/evaluations.json` | Référentiel séparé des événements ; présélection, pas un classement validé |
 | **Pages** | `dist/*.html`, `dist/en/` (anglais, partiel), `dist/scenarios/`, `dist/fiches/`, `dist/impacts/`, `dist/sujets/` | Générées ou éditoriales |
+| **Base de connaissances de la veille** (1er décembre 2026) | `dist/veille-2026-12.md`, `dist/data/connaissances.json`, `dist/exports-v13/documents.csv`, `donnees_quantitatives.csv`, `documents_scenarios.csv`, `acteurs_connaissances.csv`, `acteurs_relations.csv`, `veille_*.csv`, `contradictions.csv`, `scenarios_emergents.csv` | Documents, données, acteurs (`ACT-VEI-…`), relations sourcées et ressources attendues ; chaque affirmation porte sa nature ; les scénarios émergents ne sont pas intégrés au référentiel |
 | **Travaux de recherche et lots reçus** | `echanges/` (matrice, arbitrages, lots reçus, retours), `recherche/` | Historique et justification ; pas une source de vérité directe |
 | **Archives** | `dist/exports-v11/`, `dist/*-source.zip`, `dist/observation-accords/paquet-source.zip` | Versions antérieures, gardées pour la traçabilité |
 
@@ -47,7 +48,8 @@ Règles du modèle (reprises de `exports-v13/observatoire.json`, champ `meta.reg
 | Conséquence | `<événement>-P<n>` (positive), `-N<n>` (négative) | `consequences.csv`, clé `id` |
 | Chemin | `BR-…` | `decisions_par_chemin.csv`, couche affichée `chem` |
 | Fonction / famille de conséquences | `FN-…` / `CQ-…` | couche affichée `fn`, `cq` |
-| Acteur | `ACT-…` | `acteurs.csv`, clé `acteur` |
+| Acteur | `ACT-…` (`ACT-VEI-…` pour les acteurs ajoutés par la veille) | `acteurs.csv`, clé `acteur` ; fiches de connaissance dans `acteurs_connaissances.csv` |
+| Document de la veille | `DOC-VEI-…` | `documents.csv`, clé `document` |
 | Source de référence | `REF-…` | `evenement_sources.csv`, champ `code` |
 | Scénario prospectif | `SC-001` à `SC-133` (pas des rangs) | `referentiel/scenarios-top100.json`, `dist/data/scenarios.json` |
 

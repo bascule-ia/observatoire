@@ -31,3 +31,12 @@ extension_codex_mecanismes.csv;proposition;plusieurs pour un;extension_codex_pro
 extension_codex_leviers.csv;acteur;plusieurs pour un;acteurs.csv / extension_codex_acteurs.csv;acteur / code;Aucun acteur créé.
 observatoire.json;evenements[id];objet unique;evenements.csv;evenement;Même contenu que les tables, regroupé par événement.
 observatoire.json;lectures.*;identifiants seulement;evenements[id];id;Les trois arbres ne contiennent que des identifiants d’événements.
+documents.csv;acteurs_associes;plusieurs pour plusieurs;acteurs.csv;acteur;Liste séparée par « | ».
+documents.csv;scenarios_associes;plusieurs pour plusieurs;referentiel/scenarios-top100.json;id;Liste séparée par « | ».
+donnees_quantitatives.csv;document;plusieurs pour un;documents.csv;document;
+documents_scenarios.csv;document;plusieurs pour un;documents.csv;document;
+documents_scenarios.csv;scenario;plusieurs pour un;referentiel/scenarios-top100.json;id;
+acteurs_connaissances.csv;acteur;un pour un;acteurs.csv;acteur;Fiche de connaissance, pour les acteurs existants comme pour les nouveaux (ACT-VEI-…).
+acteurs_relations.csv;de;plusieurs pour un;acteurs.csv;acteur;
+acteurs_relations.csv;vers;plusieurs pour un;acteurs.csv;acteur;
+veille_canaux.csv;acteur;plusieurs pour un;acteurs.csv;acteur;Vide ou nom libre si l’acteur n’est pas au registre.

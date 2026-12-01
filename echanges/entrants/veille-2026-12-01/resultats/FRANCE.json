@@ -1,0 +1,2062 @@
+{
+ "famille": "FRANCE",
+ "date_exploration": "2026-12-01",
+ "pages_entree": [
+  {
+   "url": "https://digitaleconomy.stanford.edu/",
+   "http": 200,
+   "constat": "Page active ; met en avant TaskNet, Canaries Dashboard, GDP-B et la conférence du 2 décembre 2026."
+  },
+  {
+   "url": "https://www.francetravail.fr/",
+   "http": 200,
+   "constat": "Redirige vers /accueil/ ; application JavaScript sans contenu lisible ; les statistiques sont sur francetravail.org et statistiques.francetravail.org."
+  },
+  {
+   "url": "https://www.strategie.gouv.fr/",
+   "http": 200,
+   "constat": "Redirige vers https://www.strategie-plan.gouv.fr/ (Haut-commissariat à la Stratégie et au Plan) ; dernière publication Numérique/IA le 19 novembre 2026."
+  },
+  {
+   "url": "https://www.insee.fr/",
+   "http": 200,
+   "constat": "Redirige vers /fr/accueil ; emploi salarié du 3e trimestre 2026 stable sur le trimestre, -0,3 % sur un an."
+  }
+ ],
+ "documents": [
+  {
+   "id": "DOC-FRANCE-001",
+   "titre": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence (révision d'août 2026)",
+   "auteurs": [
+    "Erik Brynjolfsson",
+    "Bharat Chandar",
+    "Ruyu Chen"
+   ],
+   "institutions": [
+    "Stanford Digital Economy Lab",
+    "NBER (Brynjolfsson)"
+   ],
+   "date_publication": "2026-08 (billet de présentation daté du 12 août 2026)",
+   "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+   "doi": "non trouvé",
+   "type": "working paper",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Données administratives de paie ADP (échantillon équilibré d'entreprises sur 5 ans), jusqu'à juin 2026 ; quintiles d'exposition (Eloundou et al. 2024, Anthropic Economic Index) ; agrégats et études d'événement avec effets fixes ; contrôles taux d'intérêt, télétravail, exclusion de la tech, mesures alternatives.",
+   "population_etudiee": "Salariés d'entreprises clientes d'ADP appariés à un code métier (millions de salariés), par âge et exposition",
+   "donnees_quantitatives": [
+    {
+     "valeur": "19",
+     "unite": "%",
+     "grandeur": "Écart d'emploi des 22-25 ans dans les métiers très exposés par rapport à la trajectoire des pairs moins exposés",
+     "territoire": "États-Unis (échantillon ADP)",
+     "periode": "nov. 2022 - juin 2026",
+     "nature": "estimation",
+     "passage": "Employment among workers ages 22–25 in highly AI-exposed occupations now stands about 19% below where it would be if it had kept pace with employment among similarly aged workers in less-exposed occupations.",
+     "fichier_local": "sources/FRANCE/stanford_canaries_aug26.txt"
+    },
+    {
+     "valeur": "15 → 19",
+     "unite": "%",
+     "grandeur": "Évolution de cet écart entre millésimes de données",
+     "territoire": "États-Unis (échantillon ADP)",
+     "periode": "juillet 2025 → juin 2026",
+     "nature": "estimation",
+     "passage": "the shortfall was 15% at the July 2025 data vintage and is 19% as of June 2026.",
+     "fichier_local": "sources/FRANCE/stanford_canaries_aug26.txt"
+    },
+    {
+     "valeur": "-11 / +10",
+     "unite": "%",
+     "grandeur": "Variation en niveau de l'emploi des 22-25 ans : deux quintiles les plus exposés / trois moins exposés",
+     "territoire": "États-Unis (échantillon ADP)",
+     "periode": "nov. 2022 - juin 2026",
+     "nature": "donnée statistique",
+     "passage": "In levels, employment of workers ages 22–25 in the two most exposed quintiles fell about 11% between November 2022 and June 2026",
+     "fichier_local": "sources/FRANCE/stanford_canaries_aug26.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Pas de déplacement d'emploi généralisé à l'échelle de l'économie.",
+     "nature": "fait observé",
+     "passage": "We do not see widespread, economy-wide job displacement associated with AI.",
+     "fichier_local": "sources/FRANCE/stanford_canaries_aug26.txt"
+    },
+    {
+     "texte": "L'ajustement passe surtout par la baisse des embauches de jeunes, pas par la hausse des départs.",
+     "nature": "fait observé",
+     "passage": "The adjustment appears to operate primarily through reduced hiring of young workers rather than increased separations.",
+     "fichier_local": "sources/FRANCE/stanford_canaries_aug26.txt"
+    },
+    {
+     "texte": "Les auteurs qualifient leurs résultats de descriptifs et non causaux.",
+     "nature": "opinion d'expert",
+     "passage": "These are descriptive patterns, not causal estimates of the effect of AI.",
+     "fichier_local": "sources/FRANCE/stanford_canaries_aug26.txt"
+    },
+    {
+     "texte": "Mécanisme proposé : baisse dans les métiers à savoir codifié, hausse pour les expérimentés dans les métiers à savoir tacite.",
+     "nature": "hypothèse",
+     "passage": "One distinction that appears important is between codified and tacit knowledge.",
+     "fichier_local": "sources/FRANCE/stanford_canaries_aug26.txt"
+    }
+   ],
+   "limites_methodologiques": "Échantillon ADP non représentatif de l'économie américaine ; panel équilibré qui exclut entrées/sorties d'entreprises ; écarts atténués après contrôle du diplôme ; tendances divergentes antérieures à l'IA générative ; écarts plus grands que dans les enquêtes nationales ; sensibilité aux spécifications après refonte de la chaîne de données.",
+   "incertitudes": "Causalité non établie ; évolution future inconnue (accélération, stabilisation ou retournement).",
+   "sources_contradictoires": [
+    "DOC-FRANCE-002 (calendrier : effet significatif seulement en 2024 avec effets fixes entreprise-temps)",
+    "DOC-FRANCE-005 (jusqu'à un quart des baisses relatives imputables à la politique monétaire)",
+    "Hernæs et Kostøl (2026), cité par DOC-FRANCE-008 : pas d'écart significatif entre quintiles chez les jeunes en Norvège"
+   ],
+   "acteurs_associes": [
+    "NEW-FRANCE-001",
+    "NEW-FRANCE-002",
+    "NEW-FRANCE-003",
+    "NEW-FRANCE-004",
+    "NEW-FRANCE-005"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "renforce",
+     "explication": "Recul relatif des embauches de jeunes dans les métiers exposés, écart croissant jusqu'à 19 %."
+    },
+    {
+     "id": "SC-129",
+     "lien": "renforce",
+     "explication": "Pas de déplacement généralisé observé."
+    },
+    {
+     "id": "SC-118",
+     "lien": "renforce",
+     "explication": "Pas de destruction d'emplois visible au niveau agrégé."
+    },
+    {
+     "id": "SC-011",
+     "lien": "fragilise",
+     "explication": "Aucune disparition générale du travail rémunéré observée."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Droits Stanford University / auteurs ; analyse et extraits courts uniquement",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/stanford_Canaries_August2026.pdf",
+   "sha256": "c8d2e5c4ccc0de7ef977c191c144726d6073e164b33f30397fcb0090165d2bdf"
+  },
+  {
+   "id": "DOC-FRANCE-002",
+   "titre": "Canaries, Interest Rates, and Timing: More on the Recent Drivers of Employment Changes for Young Workers",
+   "auteurs": [
+    "Erik Brynjolfsson",
+    "Bharat Chandar",
+    "Ruyu Chen"
+   ],
+   "institutions": [
+    "Stanford Digital Economy Lab"
+   ],
+   "date_publication": "2026-02-09",
+   "url": "https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers/",
+   "doi": "non trouvé",
+   "type": "article",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Comparaison exposition IA / exposition aux taux d'intérêt (Zens et al. 2020) ; étude d'événement avec effets fixes entreprise-temps.",
+   "population_etudiee": "Salariés 22-25 ans de l'échantillon ADP",
+   "donnees_quantitatives": [
+    {
+     "valeur": "16 (vs 13)",
+     "unite": "%",
+     "grandeur": "Baisse relative de l'emploi des jeunes les plus exposés avec effets fixes entreprise-temps",
+     "territoire": "États-Unis (échantillon ADP)",
+     "periode": "jusqu'à octobre 2025 (vs juillet 2025)",
+     "nature": "estimation",
+     "passage": "reaching about 16% by October 2025, vs 13% in our paper with data only through July",
+     "fichier_local": "sources/FRANCE/stanford_canaries_feb26.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Avec le jeu de contrôles le plus large, le déclin ne devient significatif qu'en 2024, les baisses antérieures étant probablement dues en partie à d'autres facteurs.",
+     "nature": "résultat d'expérimentation",
+     "passage": "the timing of the employment decline in AI-exposed occupations becomes significant only in 2024",
+     "fichier_local": "sources/FRANCE/stanford_canaries_feb26.txt"
+    },
+    {
+     "texte": "Les métiers les plus exposés à l'IA sont en moyenne moins exposés aux taux d'intérêt.",
+     "nature": "fait observé",
+     "passage": "we find evidence that more AI-exposed jobs are actually less exposed to interest rates on average",
+     "fichier_local": "sources/FRANCE/stanford_canaries_feb26.txt"
+    }
+   ],
+   "limites_methodologiques": "Données de sensibilité aux taux peu granulaires et non conditionnées à l'âge (signalé par les auteurs).",
+   "incertitudes": "Causalité non établie.",
+   "sources_contradictoires": [
+    "DOC-FRANCE-005"
+   ],
+   "acteurs_associes": [
+    "NEW-FRANCE-001",
+    "NEW-FRANCE-002",
+    "NEW-FRANCE-003",
+    "NEW-FRANCE-004"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "documente",
+     "explication": "Précise le calendrier : effet net des autres facteurs visible à partir de 2024."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Droits Stanford University ; extraits courts",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/stanford_canaries_feb26.txt",
+   "sha256": "d31e62fdd45215a7d54587ef2340c8a0ac046bf583799a9aa3902df195836722"
+  },
+  {
+   "id": "DOC-FRANCE-003",
+   "titre": "AI Economic Indicators: Canaries Dashboard",
+   "auteurs": [
+    "Stanford Digital Economy Lab",
+    "ADP Research"
+   ],
+   "institutions": [
+    "Stanford Digital Economy Lab",
+    "ADP Research"
+   ],
+   "date_publication": "mise à jour du 21 octobre 2026 (mensuelle) ; volet genre mis à jour le 22 juillet 2026",
+   "url": "https://digitaleconomy.stanford.edu/project/indicators/canaries-dashboard/",
+   "doi": "sans objet",
+   "type": "jeu de données",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Panel équilibré glissant de 5 ans d'entreprises clientes ADP ; quintiles d'exposition Eloundou et al. (2024) pondérés par métier ; ratio automatisation/augmentation de l'Anthropic Economic Index ; corrélations, pas de causalité.",
+   "population_etudiee": "25 000 entreprises, 4,6 millions de salariés appariés en novembre 2022, plus de 730 métiers",
+   "donnees_quantitatives": [
+    {
+     "valeur": "25 000 entreprises ; 4,6 millions de salariés",
+     "unite": "nombre",
+     "grandeur": "Taille de l'échantillon",
+     "territoire": "États-Unis",
+     "periode": "5 ans jusqu'à avril 2026",
+     "nature": "donnée statistique",
+     "passage": "consists of 25,000 firms. In November 2022, these firms employed 4.6mm workers successfully matched to an occupation code.",
+     "fichier_local": "sources/FRANCE/stanford_canaries_dashboard.txt"
+    },
+    {
+     "valeur": "-4,5 (femmes) / -2,5 (hommes)",
+     "unite": "% par an",
+     "grandeur": "Contraction annualisée de l'emploi des 22-25 ans dans le quintile le plus exposé",
+     "territoire": "États-Unis (échantillon ADP)",
+     "periode": "depuis nov. 2022 (mise à jour 22 juillet 2026)",
+     "nature": "estimation",
+     "passage": "In the most-exposed quintile, employment among early-career women has been contracting at 4.5% per year since the introduction of ChatGPT in November 2022, while employment for men of the same age is contracting at 2.5% per year.",
+     "fichier_local": "sources/FRANCE/stanford_canaries_dashboard.txt"
+    },
+    {
+     "valeur": "38,3",
+     "unite": "%",
+     "grandeur": "Part de l'emploi de l'échantillon dans le quintile le plus exposé",
+     "territoire": "États-Unis (échantillon ADP)",
+     "periode": "novembre 2022",
+     "nature": "donnée statistique",
+     "passage": "the most exposed 20% of occupations accounted for a disproportionate share (38.3%) of employment in our sample.",
+     "fichier_local": "sources/FRANCE/stanford_canaries_dashboard.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Le tableau de bord mesure une corrélation, pas un lien causal.",
+     "nature": "opinion d'expert",
+     "passage": "the Canaries Dashboard measures the correlation between occupational exposure measures and employment trends in our sample, rather than a causal link between the two.",
+     "fichier_local": "sources/FRANCE/stanford_canaries_dashboard.txt"
+    },
+    {
+     "texte": "Le ratio d'automatisation (Anthropic Economic Index) est corrélé à des baisses d'emploi ; pas de relation monotone pour la complémentarité.",
+     "nature": "fait observé",
+     "passage": "the automation ratio shows a clear correlation with employment trends",
+     "fichier_local": "sources/FRANCE/stanford_canaries_dashboard.txt"
+    },
+    {
+     "texte": "Les écarts femmes/hommes s'expliquent surtout par la composition des métiers.",
+     "nature": "fait observé",
+     "passage": "gender-based differences in the relationship between AI exposure and employment trends appear to be driven primarily by occupational composition",
+     "fichier_local": "sources/FRANCE/stanford_canaries_dashboard.txt"
+    }
+   ],
+   "limites_methodologiques": "Échantillon non représentatif ; exclut entrées/sorties d'entreprises et changements de prestataire de paie.",
+   "incertitudes": "Version future avec échantillon élargi et repondéré annoncée.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-FRANCE-001",
+    "NEW-FRANCE-005",
+    "ACT-LAB-ANTHROPIC"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "renforce",
+     "explication": "Indicateur précurseur mensuel de l'emploi des débutants."
+    },
+    {
+     "id": "SC-117",
+     "lien": "documente",
+     "explication": "Distinction automatisation / augmentation reliée aux trajectoires d'emploi."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Données © ADP, Inc. ; contenu © Stanford University ; citation demandée",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/stanford_canaries_dashboard.txt",
+   "sha256": "ffda89c162dca1ff1ab413f24e67ab154df12eeba140012a5e7a04c3a3fcb32a"
+  },
+  {
+   "id": "DOC-FRANCE-004",
+   "titre": "The AI Economic Indicators – Monthly update, November 2026 (Canaries, Adoption Monitor, GDP-B, Transformation Tracker)",
+   "auteurs": [
+    "Stanford Digital Economy Lab"
+   ],
+   "institutions": [
+    "Stanford Digital Economy Lab",
+    "ADP Research"
+   ],
+   "date_publication": "2026-11 (données jusqu'à octobre 2026) ; Transformation Tracker et Adoption Monitor mis à jour le 18 novembre 2026",
+   "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf",
+   "doi": "sans objet",
+   "type": "jeu de données",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (Adoption Monitor : aussi Royaume-Uni, Allemagne, Australie, Canada, Mexique, Afrique du Sud)",
+   "methodologie": "Tableau de bord mensuel ; Transformation Tracker : 12 indicateurs macro (inspirés de Nordhaus 2021) comparés à une distribution bootstrap d'un modèle tendance + AR(p) estimé 1997-2019.",
+   "population_etudiee": "Échantillon ADP ; enquêtes d'adoption (Bick, Blandin & Deming ; Gallup ; Hartley et al.) ; séries BEA, FRED, EIA, Fed",
+   "donnees_quantitatives": [
+    {
+     "valeur": "-2,2 / +0,4",
+     "unite": "%",
+     "grandeur": "Variation annuelle de l'emploi : 22-34 ans / 35 ans et plus",
+     "territoire": "États-Unis (échantillon ADP)",
+     "periode": "octobre 2026 sur un an",
+     "nature": "donnée statistique",
+     "passage": "Employment fell 2.2% from a year earlier for ages 22–34 and rose 0.4% for ages 35+.",
+     "fichier_local": "sources/FRANCE/stanford_AIEI_Nov26.txt"
+    },
+    {
+     "valeur": "-4,2",
+     "unite": "%",
+     "grandeur": "Variation annuelle de l'emploi des 22-25 ans dans les métiers les plus exposés",
+     "territoire": "États-Unis (échantillon ADP)",
+     "periode": "octobre 2026",
+     "nature": "donnée statistique",
+     "passage": "Employment change from a year earlier, ages",
+     "fichier_local": "sources/FRANCE/stanford_AIEI_Nov26.txt"
+    },
+    {
+     "valeur": "3 sur 12",
+     "unite": "indicateurs",
+     "grandeur": "Indicateurs macro nettement au-dessus de leur tendance d'avant 2020",
+     "territoire": "États-Unis",
+     "periode": "septembre 2026",
+     "nature": "donnée statistique",
+     "passage": "only 3 are clearly above pre-2020 trends, all tied to capital: the shares of IT in business",
+     "fichier_local": "sources/FRANCE/stanford_AIEI_Nov26.txt"
+    },
+    {
+     "valeur": "62",
+     "unite": "%",
+     "grandeur": "Adoption autodéclarée de l'IA générative (usage personnel ou professionnel)",
+     "territoire": "États-Unis",
+     "periode": "mai 2026",
+     "nature": "donnée statistique",
+     "passage": "reaching 62% adoption in May 2026",
+     "fichier_local": "sources/FRANCE/stanford_adoptionmonitor.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Aucune preuve décisive de transformation économique à ce stade.",
+     "nature": "donnée statistique",
+     "passage": "We see no decisive evidence of transformation at present.",
+     "fichier_local": "sources/FRANCE/stanford_transformation_tracker.txt"
+    },
+    {
+     "texte": "Les entreprises de la plupart des pays prévoient une baisse de leur adoption d'IA générative.",
+     "nature": "projection économique",
+     "passage": "Firms in most countries forecast decreases in generative AI adoption, led by U.S., UK, and German firms.",
+     "fichier_local": "sources/FRANCE/stanford_adoptionmonitor.txt"
+    },
+    {
+     "texte": "Les trois indicateurs au-dessus de la tendance concernent tous le capital (dont la part du capital dans le revenu national).",
+     "nature": "fait observé",
+     "passage": "only 3 are clearly above pre-2020 trends, all tied to capital: the shares of IT in business",
+     "fichier_local": "sources/FRANCE/stanford_AIEI_Nov26.txt"
+    }
+   ],
+   "limites_methodologiques": "Indicateurs américains ; adoption autodéclarée ; méthode du Transformation Tracker annoncée dans un working paper à venir.",
+   "incertitudes": "Les enquêtes d'adoption au travail divergent (Hartley et al. en baisse, Gallup et Bick et al. en hausse).",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-FRANCE-001",
+    "NEW-FRANCE-005"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-012",
+     "lien": "fragilise",
+     "explication": "Croissance et productivité au rythme habituel."
+    },
+    {
+     "id": "SC-016",
+     "lien": "documente",
+     "explication": "Seuls les indicateurs liés au capital dépassent la tendance."
+    },
+    {
+     "id": "SC-013",
+     "lien": "renforce",
+     "explication": "Pas de rupture de productivité visible."
+    },
+    {
+     "id": "SC-112",
+     "lien": "renforce",
+     "explication": "Recul annuel de 4,2 % de l'emploi des 22-25 ans exposés."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Canaries © ADP, Inc. ; autres contenus © 2026 Stanford University",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/stanford_AIEI_Nov26.pdf",
+   "sha256": "a789f6edd22e9ad4f5730f4e35297f3df8a4db1d86ad2d7b611bc7b8721bafb7"
+  },
+  {
+   "id": "DOC-FRANCE-005",
+   "titre": "You're (not) Hired: Artificial Intelligence and Early Career Hiring in the Quarterly Workforce Indicators (CES-WP-26-27)",
+   "auteurs": [
+    "Lee C. Tucker"
+   ],
+   "institutions": [
+    "U.S. Census Bureau, Center for Economic Studies"
+   ],
+   "date_publication": "2026 (date exacte non trouvée sur la page lue)",
+   "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-27.html",
+   "doi": "non trouvé",
+   "type": "working paper",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Tabulations des données appariées employeurs-salariés (QWI) par cellule industrie-État ; études d'événement, triples différences, projections locales sur chocs monétaires.",
+   "population_etudiee": "Salariés de 22-24 ans en début de carrière",
+   "donnees_quantitatives": [
+    {
+     "valeur": "-12",
+     "unite": "%",
+     "grandeur": "Emploi ajusté des débutants dans le quintile le plus exposé des cellules industrie-État",
+     "territoire": "États-Unis",
+     "periode": "10 trimestres après ChatGPT",
+     "nature": "estimation",
+     "passage": "Regression adjusted employment of early career workers in the most AI-exposed quintile of industry-state cells declined by 12% over the 10 quarters following the introduction of ChatGPT",
+     "fichier_local": "sources/FRANCE/census_tucker_2026.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Jusqu'à un quart des baisses relatives pourraient être imputables aux chocs de politique monétaire, sans expliquer la chute rapide des embauches.",
+     "nature": "résultat d'expérimentation",
+     "passage": "A historical decomposition suggests that up to one quarter of relative early career employment declines through 2025q2 may be attributable to monetary policy shocks through 2023",
+     "fichier_local": "sources/FRANCE/census_tucker_2026.txt"
+    },
+    {
+     "texte": "Le rythme des embauches s'est largement rétabli début 2025, sur une base d'emploi plus faible.",
+     "nature": "fait observé",
+     "passage": "The rate of hiring largely recovered by early 2025, attributable to a smaller employment base.",
+     "fichier_local": "sources/FRANCE/census_tucker_2026.txt"
+    }
+   ],
+   "limites_methodologiques": "Des inflexions de tendance antérieures (début du Covid) apparaissent dans les triples différences ; télétravail et hausse du niveau d'études évoqués.",
+   "incertitudes": "Causalité partielle.",
+   "sources_contradictoires": [
+    "DOC-FRANCE-001"
+   ],
+   "acteurs_associes": [
+    "NEW-FRANCE-016"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "renforce",
+     "explication": "Source administrative publique convergente avec Canaries."
+    },
+    {
+     "id": "SC-112",
+     "lien": "fragilise",
+     "explication": "Reprise du rythme d'embauche début 2025 et part monétaire jusqu'à un quart."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Publication du gouvernement fédéral américain (domaine public probable, non vérifié)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/census_tucker_2026.txt",
+   "sha256": "64862bb874fb7744f55b8e622a5710312d99a2d536f5e83d80f606c34887bb0f"
+  },
+  {
+   "id": "DOC-FRANCE-006",
+   "titre": "How AI Is Changing the Economy: New Evidence on Work, Growth, and Economic Transformation (conférence du 2 décembre 2026)",
+   "auteurs": [
+    "Stanford Digital Economy Lab"
+   ],
+   "institutions": [
+    "Stanford Digital Economy Lab"
+   ],
+   "date_publication": "programme en ligne au 1er décembre 2026 ; événement le 2 décembre 2026",
+   "url": "https://digitaleconomy.stanford.edu/event/how-ai-is-changing-the-economy-new-evidence-on-work-growth-and-economic-transformation/",
+   "doi": "sans objet",
+   "type": "programme",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "sans objet",
+   "population_etudiee": "sans objet",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Conférence sur invitation ; une session porte sur l'auto-amélioration récursive (RSI) et ses effets économiques.",
+     "nature": "fait observé",
+     "passage": "RSI and Its Economic Implications",
+     "fichier_local": "sources/FRANCE/stanford_event_dec2.txt"
+    }
+   ],
+   "limites_methodologiques": "sans objet",
+   "incertitudes": "Publication de vidéos ou supports non annoncée sur la page.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-FRANCE-001",
+    "NEW-FRANCE-002",
+    "NEW-FRANCE-003",
+    "NEW-FRANCE-004"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-005",
+     "lien": "documente",
+     "explication": "Session dédiée à l'auto-amélioration récursive et à ses implications économiques."
+    }
+   ],
+   "statut_acces": "attendu",
+   "transcription": "non accessible",
+   "conditions_reutilisation": "Page © Stanford University",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/stanford_event_dec2.txt",
+   "sha256": "b6561834984294617d5fccdccae82505d97746285fe2ad4c3dbab99406f4c33e"
+  },
+  {
+   "id": "DOC-FRANCE-007",
+   "titre": "L'intelligence artificielle et les métiers à 5 ans : la vision des employeurs (Éclairages et synthèses n°91)",
+   "auteurs": [
+    "Guillaume Blache",
+    "Frédéric Lainé"
+   ],
+   "institutions": [
+    "France Travail, Direction Observatoire du marché du travail"
+   ],
+   "date_publication": "2026-11-17",
+   "url": "https://www.francetravail.org/files/live/sites/peorg/files/documents/Statistiques-et-analyses/E%26S/es_91_ia_metiers_vision_employeurs.pdf",
+   "doi": "sans objet",
+   "type": "rapport",
+   "langue": "fr",
+   "perimetre_geographique": "France (13 régions métropolitaines et 5 DOM)",
+   "methodologie": "Volet IA de l'enquête complémentaire BMO 2026 (enquête téléphonique, un peu plus de 19 000 établissements, dont un peu plus de 16 000 d'au moins un salarié pour le volet IA) ; impact attendu à 5 ans sur le métier principal ; nomenclature FAP 2021.",
+   "population_etudiee": "Établissements employeurs privés et publics hors fonction publique d'État",
+   "donnees_quantitatives": [
+    {
+     "valeur": "6",
+     "unite": "% des employeurs",
+     "grandeur": "Employeurs jugeant que l'IA effectuera beaucoup de tâches du métier principal (« emplois automatisables »)",
+     "territoire": "France",
+     "periode": "horizon 5 ans (enquête 2026)",
+     "nature": "estimation",
+     "passage": "métier de leur établissement, seuls 6 % des employeurs",
+     "fichier_local": "sources/FRANCE/ft_es91.txt"
+    },
+    {
+     "valeur": "35",
+     "unite": "% des employeurs",
+     "grandeur": "Employeurs anticipant un gain de temps sur certaines tâches (« emplois augmentés »)",
+     "territoire": "France",
+     "periode": "horizon 5 ans (enquête 2026)",
+     "nature": "estimation",
+     "passage": "restent essentiellement réalisées par un humain : 35 % des",
+     "fichier_local": "sources/FRANCE/ft_es91.txt"
+    },
+    {
+     "valeur": "41",
+     "unite": "% des employeurs",
+     "grandeur": "Employeurs anticipant un impact quelconque de l'IA sur le métier principal",
+     "territoire": "France",
+     "periode": "horizon 5 ans (enquête 2026)",
+     "nature": "estimation",
+     "passage": "En moyenne, 41 % des employeurs estiment donc que l’IA",
+     "fichier_local": "sources/FRANCE/ft_es91.txt"
+    },
+    {
+     "valeur": "20 (vs 6)",
+     "unite": "%",
+     "grandeur": "Forte automatisation attendue pour les techniciens de l'informatique",
+     "territoire": "France",
+     "periode": "horizon 5 ans (enquête 2026)",
+     "nature": "estimation",
+     "passage": "plus souvent évoquée pour les techniciens de l’informatique (20 % contre 6 % pour l’ensemble des métiers,",
+     "fichier_local": "sources/FRANCE/ft_es91.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Les employeurs anticipent davantage d'emplois augmentés que d'emplois automatisables.",
+     "nature": "opinion d'expert",
+     "passage": "D’EMPLOIS AUGMENTÉS PAR L’IA QUE D’EMPLOIS",
+     "fichier_local": "sources/FRANCE/ft_es91.txt"
+    },
+    {
+     "texte": "L'impact attendu serait plus prononcé dans les grandes agglomérations.",
+     "nature": "projection économique",
+     "passage": "l’IA pourrait être plus prononcé dans les grandes agglomérations.",
+     "fichier_local": "sources/FRANCE/ft_es91.txt"
+    }
+   ],
+   "limites_methodologiques": "Perceptions déclaratives d'employeurs sur un seul métier (le principal) ; champ hors État ; agrégation de certaines familles professionnelles faute d'effectifs.",
+   "incertitudes": "Anticipations à 5 ans, pas des mesures d'automatisation effective.",
+   "sources_contradictoires": [
+    "DOC-FRANCE-008 (recul déjà observé des embauches de jeunes dans les métiers exposés)"
+   ],
+   "acteurs_associes": [
+    "NEW-FRANCE-006",
+    "ACT-FT"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-117",
+     "lien": "renforce",
+     "explication": "Transformation (emplois augmentés) plutôt que disparition selon les employeurs."
+    },
+    {
+     "id": "SC-011",
+     "lien": "fragilise",
+     "explication": "6 % seulement anticipent une forte substitution à 5 ans."
+    },
+    {
+     "id": "SC-102",
+     "lien": "documente",
+     "explication": "Mesure française d'exposition perçue par métier."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Publication publique France Travail ; conditions de réutilisation non précisées dans le document lu",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/ft_es91.pdf",
+   "sha256": "9d584c3fe90b6d99273f0d4ebf5679a10e595580fe58ba72f99d95b577b92ea4"
+  },
+  {
+   "id": "DOC-FRANCE-008",
+   "titre": "Exposition des métiers à l'IA générative, adoption par les entreprises et dynamiques du marché du travail en France (LIFT Working Paper 2026-02)",
+   "auteurs": [
+    "Marco Guido Palladino",
+    "Antonin Bergeaud",
+    "Antoine Bertheau",
+    "Simon Bunel",
+    "Oscar Degos"
+   ],
+   "institutions": [
+    "Banque de France",
+    "HEC Paris (LIFT)",
+    "INSEAD",
+    "École normale supérieure",
+    "CEP",
+    "CEPR",
+    "IZA@LISER",
+    "RFBerlin"
+   ],
+   "date_publication": "2026-10",
+   "url": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+   "doi": "non trouvé",
+   "type": "working paper",
+   "langue": "fr",
+   "perimetre_geographique": "France métropolitaine (secteur privé hors agriculture, intérim, particuliers employeurs)",
+   "methodologie": "Indice d'exposition construit par un grand modèle de langage sur plus de 1 500 fiches métiers du répertoire de France Travail (ROME) ; mouvements de main-d'œuvre (MMO, issus de la DSN) janvier 2019 - mars 2026 ; appariement d'environ 6 000 entreprises à une enquête Banque de France sur l'intensité d'usage de l'IA (début 2026).",
+   "population_etudiee": "Embauches et fins de contrat en CDI, par âge (21-29, 30-39, 40-49, 50+) et quintile d'exposition",
+   "donnees_quantitatives": [
+    {
+     "valeur": "-28 (vs -8)",
+     "unite": "%",
+     "grandeur": "Embauches en CDI des 21-29 ans par rapport à novembre 2022 : quintile le plus exposé (vs le moins exposé)",
+     "territoire": "France",
+     "periode": "nov. 2022 - mars 2026",
+     "nature": "estimation",
+     "passage": "28 % sous leur niveau de novembre 2022, contre environ 8 % dans les métiers les moins exposés :",
+     "fichier_local": "sources/FRANCE/lift_wp_2026_02.txt"
+    },
+    {
+     "valeur": "6 200",
+     "unite": "embauches en CDI par mois",
+     "grandeur": "Déficit d'embauches dans le quintile le plus exposé relativement au niveau tendanciel de novembre 2022",
+     "territoire": "France",
+     "periode": "mars 2026",
+     "nature": "estimation",
+     "passage": "représente environ 6 200 embauches en CDI en moins par mois dans le quintile le plus exposé,",
+     "fichier_local": "sources/FRANCE/lift_wp_2026_02.txt"
+    },
+    {
+     "valeur": "6 000",
+     "unite": "entreprises",
+     "grandeur": "Entreprises appariées à l'enquête Banque de France sur l'intensité d'usage de l'IA",
+     "territoire": "France",
+     "periode": "début 2026",
+     "nature": "donnée statistique",
+     "passage": "d’utilisation de l’IA, posée une seule fois au début de 2026. Environ 6 000 entreprises ayant répondu",
+     "fichier_local": "sources/FRANCE/lift_wp_2026_02.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Gel des mouvements de main-d'œuvre : moins d'embauches et moins de fins de contrat en CDI dans les métiers exposés, surtout chez les jeunes.",
+     "nature": "fait observé",
+     "passage": "Les résultats français font apparaître une forme de gel des mouvements dans les métiers les plus",
+     "fichier_local": "sources/FRANCE/lift_wp_2026_02.txt"
+    },
+    {
+     "texte": "L'analyse est descriptive et ne permet pas d'attribuer les évolutions à l'IA.",
+     "nature": "opinion d'expert",
+     "passage": "descriptive et ne suffit pas à attribuer à l’IA les évolutions observées. La section 5 examine donc",
+     "fichier_local": "sources/FRANCE/lift_wp_2026_02.txt"
+    },
+    {
+     "texte": "La raréfaction des postes de début de carrière pourrait réduire l'acquisition d'expérience des futurs cadres (Asriyan et al. 2026).",
+     "nature": "hypothèse",
+     "passage": "Asriyan et al. (2026)",
+     "fichier_local": "sources/FRANCE/lift_wp_2026_02.txt"
+    }
+   ],
+   "limites_methodologiques": "Exposition mesurée par LLM (capacité potentielle, pas usage) ; question d'usage posée une seule fois ; facteurs concomitants (resserrement monétaire BCE, télétravail, apprentissage passé d'environ 430 000 en 2017 à plus d'un million fin 2023) ; analyse en stock (Base tous salariés) en cours.",
+   "incertitudes": "Causalité non établie ; contexte institutionnel français (protection du CDI) pouvant orienter l'ajustement vers les embauches.",
+   "sources_contradictoires": [
+    "Hernæs et Kostøl (2026), cité : pas d'écart significatif entre quintiles chez les jeunes en Norvège",
+    "Humlum et Vestergaard (2025), cité : pas d'effet moyen détectable sur revenus et heures au Danemark",
+    "Lambert et Schindler (2026), cité : lien atténué quand on contrôle le télétravail"
+   ],
+   "acteurs_associes": [
+    "NEW-FRANCE-007",
+    "NEW-FRANCE-008",
+    "NEW-FRANCE-009",
+    "NEW-FRANCE-010",
+    "NEW-FRANCE-011",
+    "NEW-FRANCE-012",
+    "NEW-FRANCE-013",
+    "ACT-FT",
+    "ACT-DARES"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "renforce",
+     "explication": "Premier résultat français sur données administratives exhaustives : recul des embauches de jeunes en CDI dans les métiers exposés."
+    },
+    {
+     "id": "SC-129",
+     "lien": "renforce",
+     "explication": "Pas de divergence nette de l'effectif total des entreprises utilisatrices intensives."
+    },
+    {
+     "id": "SC-118",
+     "lien": "renforce",
+     "explication": "Ajustement par les flux sans destruction nette visible."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Droits des auteurs / LIFT ; extraits courts",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/lift_wp_2026_02.pdf",
+   "sha256": "f2399644eb78bde97c03fb992868d14be7cc434cc576aa1dfe7418996ad0e27e"
+  },
+  {
+   "id": "DOC-FRANCE-009",
+   "titre": "IA générative : les premiers changements du marché du travail sur les jeunes (Bloc-notes Éco, billet n°463)",
+   "auteurs": [
+    "Antonin Bergeaud",
+    "Antoine Bertheau",
+    "Simon Bunel",
+    "Oscar Degos",
+    "Marco G. Palladino"
+   ],
+   "institutions": [
+    "Banque de France"
+   ],
+   "date_publication": "2026-10-08",
+   "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/ia-generative-les-premiers-changements-du-marche-du-travail-sur-les-jeunes",
+   "doi": "non trouvé (handle RePEc:bfr:econot:463)",
+   "type": "article",
+   "langue": "fr",
+   "perimetre_geographique": "France",
+   "methodologie": "Version courte de DOC-FRANCE-008 (d'après le résumé RePEc et les références croisées).",
+   "population_etudiee": "Jeunes salariés",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Les premiers changements passent par les embauches et les départs plutôt que par une baisse du nombre total de salariés.",
+     "nature": "fait observé",
+     "passage": "The first observed changes are therefore reflected more in employee hires and separations than in a discernible decline in the total number of employees.",
+     "fichier_local": "sources/FRANCE/repec_bdf463.txt"
+    }
+   ],
+   "limites_methodologiques": "Texte intégral non lu (accès refusé).",
+   "incertitudes": "voir DOC-FRANCE-008",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "NEW-FRANCE-009",
+    "NEW-FRANCE-008",
+    "NEW-FRANCE-010"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "renforce",
+     "explication": "Même résultat que DOC-FRANCE-008."
+    }
+   ],
+   "statut_acces": "accès refusé",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non vérifiées (site inaccessible)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/repec_bdf463.txt",
+   "sha256": "c483faf99fb19ff85d030a23076e97e99aabcdb3fc78f22d3417c4786d42f0e8"
+  },
+  {
+   "id": "DOC-FRANCE-010",
+   "titre": "Entreprises françaises : existe-t-il un écart d'adoption de l'IA ? (Bloc-notes Éco, billet n°451)",
+   "auteurs": [
+    "Sarah Mouabbi",
+    "Sebastian Stumpner"
+   ],
+   "institutions": [
+    "Banque de France"
+   ],
+   "date_publication": "2026 (fichier daté 2026-05 dans l'URL)",
+   "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/entreprises-francaises-existe-t-il-un-ecart-dadoption-de-lia",
+   "doi": "non trouvé (handle RePEc:bfr:econot:451)",
+   "type": "article",
+   "langue": "fr",
+   "perimetre_geographique": "France et zone euro (12 pays)",
+   "methodologie": "Données d'enquêtes auprès des entreprises de douze pays de la zone euro (d'après le résumé).",
+   "population_etudiee": "Entreprises",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Les entreprises françaises déclarent une adoption de l'IA nettement plus faible que leurs pairs de la zone euro, écart non expliqué par la taille ou le secteur.",
+     "nature": "fait observé",
+     "passage": "les entreprises françaises déclarent un niveau d’adoption de l’IA nettement plus bas que leurs pairs de la zone euro",
+     "fichier_local": "sources/FRANCE/repec_bdf451.txt"
+    }
+   ],
+   "limites_methodologiques": "Texte intégral non lu (accès refusé).",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": [
+    "DOC-FRANCE-011 (Insee : 18 % en France contre 20 % dans l'UE, écart présenté comme faible)"
+   ],
+   "acteurs_associes": [
+    "NEW-FRANCE-009"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-066",
+     "lien": "neutre",
+     "explication": "Retard d'adoption français documenté, sans lien direct avec la souveraineté de calcul."
+    }
+   ],
+   "statut_acces": "accès refusé",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "non vérifiées",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/repec_bdf451.txt",
+   "sha256": "dae0c54eaf910cde4041d8e4016a36b316e345ea5e93eaedd2db0162136dc086"
+  },
+  {
+   "id": "DOC-FRANCE-011",
+   "titre": "Enquête TIC dans les entreprises 2026 (fiche opération) et série d'usage de l'IA (Insee Première n°2120, déjà connue de Bascule)",
+   "auteurs": [
+    "Insee"
+   ],
+   "institutions": [
+    "Insee"
+   ],
+   "date_publication": "fiche consultée le 2026-12-01 ; IP2120 parue le 21/07/2026",
+   "url": "https://www.insee.fr/fr/metadonnees/source/operation/s2244/presentation",
+   "doi": "sans objet",
+   "type": "page institutionnelle",
+   "langue": "fr",
+   "perimetre_geographique": "France (cadre européen Eurostat)",
+   "methodologie": "Enquête annuelle harmonisée par règlement européen ; entreprises de 10 salariés ou plus ; volet TIC-TPE séparé pour les moins de 10.",
+   "population_etudiee": "Entreprises",
+   "donnees_quantitatives": [
+    {
+     "valeur": "18",
+     "unite": "% des entreprises de 10 salariés ou plus",
+     "grandeur": "Usage d'au moins une technologie d'IA",
+     "territoire": "France",
+     "periode": "2025",
+     "nature": "donnée statistique",
+     "passage": "En 2025, 18 % des entreprises françaises de 10 salariés ou plus déclarent utiliser au moins une technologie",
+     "fichier_local": "sources/FRANCE/insee_ip2120.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "L'édition 2026 de l'enquête comporte un module intelligence artificielle.",
+     "nature": "fait observé",
+     "passage": "abordés sont les spécialistes en TIC et compétences, l’utilisation et l’analytique",
+     "fichier_local": "sources/FRANCE/insee_tic2026_op.txt"
+    }
+   ],
+   "limites_methodologiques": "Usage déclaré, pas intensité ; champ hors agriculture et finance-assurance (d'après la publication 2025).",
+   "incertitudes": "Date de publication des résultats 2026 non trouvée.",
+   "sources_contradictoires": [
+    "DOC-FRANCE-010"
+   ],
+   "acteurs_associes": [
+    "NEW-FRANCE-015"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-021",
+     "lien": "documente",
+     "explication": "Indicateur officiel annuel de diffusion de l'IA dans les entreprises."
+    }
+   ],
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Données Insee réutilisables (licence ouverte, non revérifiée ici)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/insee_tic2026_op.txt",
+   "sha256": "f6323fd553d3c44e7aebd1f7380804136c4fb344c2c9f046a7ece48696a9118b"
+  },
+  {
+   "id": "DOC-FRANCE-012",
+   "titre": "France 2035, France 2050 – Focus Choisir son travail demain : être plus libres et indépendants, individuellement et collectivement",
+   "auteurs": [
+    "Antoine Foucher (rapporteur)"
+   ],
+   "institutions": [
+    "Haut-commissariat à la Stratégie et au Plan"
+   ],
+   "date_publication": "2026-09-10",
+   "url": "https://www.strategie-plan.gouv.fr/publications/france-2035-france-2050-focus-choisir-son-travail-demain-etre-plus-libres-et",
+   "doi": "sans objet",
+   "type": "rapport",
+   "langue": "fr",
+   "perimetre_geographique": "France",
+   "methodologie": "Exercice de prospective associant experts, acteurs économiques et sociaux, administration et artistes (octobre 2025 - juin 2026) ; synthèse de littérature.",
+   "population_etudiee": "Actifs en France",
+   "donnees_quantitatives": [
+    {
+     "valeur": "25 à 40",
+     "unite": "% des employés",
+     "grandeur": "Part des activités exposées à l'IA dans le monde selon FMI et OIT (cité)",
+     "territoire": "Monde",
+     "periode": "non précisé",
+     "nature": "estimation",
+     "passage": "de nombreux travaux5. Les études du FMI6 et de l’OIT7 estiment ainsi que les activités de 25 % à",
+     "fichier_local": "sources/FRANCE/hcsp_f2035_travail_pdf.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Aucune étude globale n'a mesuré à ce jour un impact majeur de l'IA sur l'emploi.",
+     "nature": "opinion d'expert",
+     "passage": "de ChatGPT, aucune étude globale aujourd’hui n’a permis de mesurer un impact majeur de",
+     "fichier_local": "sources/FRANCE/hcsp_f2035_travail_pdf.txt"
+    },
+    {
+     "texte": "Des annonces de suppressions d'emplois peuvent invoquer l'IA pour justifier des réductions d'effectifs (« AI washing »).",
+     "nature": "hypothèse",
+     "passage": "être invoquées pour justifier ces réductions d’effectifs (« AI washing »)4.",
+     "fichier_local": "sources/FRANCE/hcsp_f2035_travail_pdf.txt"
+    },
+    {
+     "texte": "L'IA appelle des choix collectifs et un dialogue social renforcé ; les accords collectifs sur l'IA restent rares.",
+     "nature": "opinion d'expert",
+     "passage": "d’être déterministe, cette révolution appelle des choix collectifs (choisir plutôt que subir l’IA).",
+     "fichier_local": "sources/FRANCE/hcsp_f2035_travail_pdf.txt"
+    }
+   ],
+   "limites_methodologiques": "Document prospectif et normatif ; pas de données nouvelles sur l'IA.",
+   "incertitudes": "Les auteurs soulignent le caractère risqué de la prospective sur l'IA.",
+   "sources_contradictoires": [
+    "DOC-FRANCE-008"
+   ],
+   "acteurs_associes": [
+    "ACT-HCSP",
+    "NEW-FRANCE-014"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-130",
+     "lien": "renforce",
+     "explication": "L'IA présentée comme affaire de choix collectifs."
+    },
+    {
+     "id": "SC-129",
+     "lien": "renforce",
+     "explication": "Pas de rupture mesurée de l'emploi."
+    },
+    {
+     "id": "SC-105",
+     "lien": "documente",
+     "explication": "Prospective du travail à 2035 et 2050."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Licence etalab-2.0 (mention du site)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/hcsp_f2035_travail_pdf.pdf",
+   "sha256": "e5512334e74405075a8ab9e58eb611af7683e8b1aec6815c8e32acb4eca33f47"
+  },
+  {
+   "id": "DOC-FRANCE-013",
+   "titre": "Dépendances numériques : quelles marges de manœuvre pour l'Europe ? (Note d'analyse n°163)",
+   "auteurs": [
+    "Emma Coroler",
+    "Paul-Marie Roth"
+   ],
+   "institutions": [
+    "Haut-commissariat à la Stratégie et au Plan (Observatoire de la souveraineté numérique)"
+   ],
+   "date_publication": "2026-11-19",
+   "url": "https://www.strategie-plan.gouv.fr/publications/dependances-numeriques-quelles-marges-de-manoeuvre-pour-leurope",
+   "doi": "sans objet",
+   "type": "page institutionnelle",
+   "langue": "fr",
+   "perimetre_geographique": "France et Union européenne",
+   "methodologie": "Consultation en ligne et entretiens menés par le HCSP (d'après la page de présentation ; PDF non lu).",
+   "population_etudiee": "Organisations françaises",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "L'offre numérique est concentrée entre quelques fournisseurs surtout extra-européens, ce qui crée des risques de prix, d'interruption et d'application de lois étrangères.",
+     "nature": "fait observé",
+     "passage": "Leur offre est toutefois concentrée entre les mains de quelques fournisseurs, principalement extraeuropéens",
+     "fichier_local": "sources/FRANCE/hcsp_dependances_num.txt"
+    }
+   ],
+   "limites_methodologiques": "Seule la page de présentation a été lue.",
+   "incertitudes": "Ampleur des dépendances jugée insuffisamment mesurée par les auteurs.",
+   "sources_contradictoires": [],
+   "acteurs_associes": [
+    "ACT-HCSP"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-066",
+     "lien": "documente",
+     "explication": "Dépendances numériques et alternatives européennes."
+    },
+    {
+     "id": "SC-068",
+     "lien": "documente",
+     "explication": "Concentration de l'offre chez quelques fournisseurs."
+    }
+   ],
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Licence etalab-2.0 (mention du site)",
+   "date_derniere_verification": "2026-12-01",
+   "fichier_local": "sources/FRANCE/hcsp_dependances_num.txt",
+   "sha256": "33192beb8185cbe0606878782bfce981ae63c6416bd4a5dc320de6c58b3959aa"
+  }
+ ],
+ "acteurs": [
+  {
+   "id": "NEW-FRANCE-001",
+   "nom": "Stanford Digital Economy Lab",
+   "nature": "laboratoire",
+   "pays_perimetre": "États-Unis",
+   "rattachement": "Stanford University / Stanford HAI",
+   "role_ecosysteme_ia": "Mesure des effets économiques de l'IA ; AI Economic Indicators (Canaries, Adoption Monitor, GDP-B, Transformation Tracker)",
+   "domaines_expertise": [
+    "emploi et IA",
+    "productivité",
+    "mesure de l'économie",
+    "agents IA"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Canaries in the Coal Mine? (révision août 2026)",
+     "date": "2026-08",
+     "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf"
+    },
+    {
+     "titre": "AI Economic Indicators – Monthly update November 2026",
+     "date": "2026-11",
+     "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf"
+    }
+   ],
+   "donnees_produites": [
+    "Canaries Dashboard (mensuel)",
+    "Adoption Monitor",
+    "GDP-B Surplus Observer",
+    "Transformation Tracker (mensuel)"
+   ],
+   "conferences_interventions": [
+    {
+     "evenement": "How AI Is Changing the Economy",
+     "date": "2026-12-02",
+     "titre_intervention": "organisateur",
+     "source": "https://digitaleconomy.stanford.edu/event/how-ai-is-changing-the-economy-new-evidence-on-work-growth-and-economic-transformation/"
+    }
+   ],
+   "financement_documente": "Programme d'affiliés entreprises mentionné sur le site (détail non lu) ; non documenté autrement",
+   "positions_publiques": [
+    {
+     "texte": "Déclaration de juillet 2026 relayée par le Lab",
+     "source": "https://digitaleconomy.stanford.edu/",
+     "passage": "build the incentives, guardrails, and institutions needed to steer AI in a direction that complements humans and benefits society."
+    }
+   ],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112",
+    "SC-012",
+    "SC-016",
+    "SC-129"
+   ],
+   "site_officiel": "https://digitaleconomy.stanford.edu/",
+   "canaux_suivi": [
+    {
+     "type": "page publications",
+     "url": "https://digitaleconomy.stanford.edu/research/all-work/"
+    },
+    {
+     "type": "données ouvertes",
+     "url": "https://digitaleconomy.stanford.edu/project/indicators/"
+    },
+    {
+     "type": "calendrier",
+     "url": "https://digitaleconomy.stanford.edu/events/"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/channel/UC3ouVBKcYMqvnYLjpOu8EjA"
+    },
+    {
+     "type": "newsletter",
+     "url": "https://digitaleconomy.stanford.edu/"
+    }
+   ],
+   "source_identification": {
+    "url": "https://digitaleconomy.stanford.edu/",
+    "date": "2026-12-01",
+    "passage": "Canaries Dashboard"
+   }
+  },
+  {
+   "id": "NEW-FRANCE-002",
+   "nom": "Erik Brynjolfsson",
+   "nature": "économiste",
+   "pays_perimetre": "États-Unis",
+   "rattachement": "Directeur du Stanford Digital Economy Lab ; Stanford HAI ; SIEPR ; NBER ; cofondateur de Workhelix",
+   "role_ecosysteme_ia": "Coauteur de Canaries in the Coal Mine ; promoteur des indicateurs IA",
+   "domaines_expertise": [
+    "économie de la technologie",
+    "productivité",
+    "emploi"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Canaries in the Coal Mine?",
+     "date": "2026-08",
+     "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [
+    {
+     "evenement": "How AI Is Changing the Economy (Stanford)",
+     "date": "2026-12-02",
+     "titre_intervention": "Tracking the AI Transformation: Which Future Are We Heading Toward?",
+     "source": "https://digitaleconomy.stanford.edu/event/how-ai-is-changing-the-economy-new-evidence-on-work-growth-and-economic-transformation/"
+    }
+   ],
+   "financement_documente": "non documenté",
+   "positions_publiques": [
+    {
+     "texte": "Signataire de la déclaration « We Must Act Now »",
+     "source": "https://www.wemustactnow.ai/",
+     "passage": "Erik Brynjolfsson , Stanford University"
+    }
+   ],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112"
+   ],
+   "site_officiel": "https://digitaleconomy.stanford.edu/person/erik-brynjolfsson/",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+    "date": "2026-12-01",
+    "passage": "Erik Brynjolfsson is the Director of the Stanford Digital Economy Lab"
+   }
+  },
+  {
+   "id": "NEW-FRANCE-003",
+   "nom": "Bharat Chandar",
+   "nature": "économiste",
+   "pays_perimetre": "États-Unis",
+   "rattachement": "Stanford Digital Economy Lab (Research Director, AI Economics and Policy)",
+   "role_ecosysteme_ia": "Coauteur Canaries ; synthèse de l'état des connaissances IA et travail",
+   "domaines_expertise": [
+    "économie du travail",
+    "IA"
+   ],
+   "publications_principales": [
+    {
+     "titre": "AI and Labor Markets: What We Know and Don't Know",
+     "date": "2025-10-10",
+     "url": "https://digitaleconomy.stanford.edu/news/ai-and-labor-markets-what-we-know-and-dont-know/"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [
+    {
+     "evenement": "How AI Is Changing the Economy (Stanford)",
+     "date": "2026-12-02",
+     "titre_intervention": "Measuring the Economy (panel)",
+     "source": "https://digitaleconomy.stanford.edu/event/how-ai-is-changing-the-economy-new-evidence-on-work-growth-and-economic-transformation/"
+    }
+   ],
+   "financement_documente": "non documenté",
+   "positions_publiques": [
+    {
+     "texte": "Effet agrégé probablement faible à ce jour",
+     "source": "https://digitaleconomy.stanford.edu/news/ai-and-labor-markets-what-we-know-and-dont-know/",
+     "passage": "The overall impact of AI on aggregate employment is likely small right now"
+    }
+   ],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112",
+    "SC-129"
+   ],
+   "site_officiel": "https://bharatchandar.com/",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+    "date": "2026-12-01",
+    "passage": "Bharat Chandar is a labor economist working on understanding AI’s impact on work."
+   }
+  },
+  {
+   "id": "NEW-FRANCE-004",
+   "nom": "Ruyu Chen",
+   "nature": "chercheur en IA",
+   "pays_perimetre": "États-Unis",
+   "rattachement": "Stanford Digital Economy Lab et Stanford HAI (Research Scientist)",
+   "role_ecosysteme_ia": "Coautrice Canaries ; données de paie et IA",
+   "domaines_expertise": [
+    "adoption des technologies",
+    "IA et travail"
+   ],
+   "publications_principales": [],
+   "donnees_produites": [],
+   "conferences_interventions": [
+    {
+     "evenement": "How AI Is Changing the Economy (Stanford)",
+     "date": "2026-12-02",
+     "titre_intervention": "AI, Work, and Growth (panel)",
+     "source": "https://digitaleconomy.stanford.edu/event/how-ai-is-changing-the-economy-new-evidence-on-work-growth-and-economic-transformation/"
+    }
+   ],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112"
+   ],
+   "site_officiel": "https://www.ruyuchen.com/",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+    "date": "2026-12-01",
+    "passage": "Ruyu Chen is a research scientist at the Digital Economy Lab"
+   }
+  },
+  {
+   "id": "NEW-FRANCE-005",
+   "nom": "ADP Research",
+   "nature": "producteur de données",
+   "pays_perimetre": "États-Unis",
+   "rattachement": "ADP (prestataire de paie)",
+   "role_ecosysteme_ia": "Fournit les données de paie du Canaries Dashboard",
+   "domaines_expertise": [
+    "données de paie",
+    "emploi"
+   ],
+   "publications_principales": [],
+   "donnees_produites": [
+    "National Employment Report",
+    "données du Canaries Dashboard"
+   ],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112"
+   ],
+   "site_officiel": "non vérifié",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://digitaleconomy.stanford.edu/project/indicators/canaries-dashboard/",
+    "date": "2026-12-01",
+    "passage": "ADP is the largest payroll processing firm in America"
+   }
+  },
+  {
+   "id": "NEW-FRANCE-006",
+   "nom": "France Travail – Direction Observatoire du marché du travail",
+   "nature": "producteur de données",
+   "pays_perimetre": "France",
+   "rattachement": "France Travail",
+   "role_ecosysteme_ia": "Enquête BMO et son volet IA 2026 ; Éclairages et synthèses n°90 et n°91",
+   "domaines_expertise": [
+    "recrutements",
+    "métiers",
+    "besoins en main-d'œuvre"
+   ],
+   "publications_principales": [
+    {
+     "titre": "L'intelligence artificielle et les métiers à 5 ans : la vision des employeurs",
+     "date": "2026-11-17",
+     "url": "https://www.francetravail.org/files/live/sites/peorg/files/documents/Statistiques-et-analyses/E%26S/es_91_ia_metiers_vision_employeurs.pdf"
+    }
+   ],
+   "donnees_produites": [
+    "Enquête Besoins en main-d'œuvre (annuelle, environ 416 000 réponses en 2026)",
+    "volet IA de l'enquête complémentaire BMO 2026",
+    "statistiques demandeurs d'emploi"
+   ],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-117",
+    "SC-102"
+   ],
+   "site_officiel": "https://www.francetravail.org/statistiques-analyses/",
+   "canaux_suivi": [
+    {
+     "type": "page publications",
+     "url": "https://www.francetravail.org/statistiques-analyses/"
+    },
+    {
+     "type": "données ouvertes",
+     "url": "https://statistiques.francetravail.org/bmo"
+    },
+    {
+     "type": "newsletter",
+     "url": "https://statistiques.francetravail.org/bmo"
+    }
+   ],
+   "source_identification": {
+    "url": "https://www.francetravail.org/files/live/sites/peorg/files/documents/Statistiques-et-analyses/E%26S/es_91_ia_metiers_vision_employeurs.pdf",
+    "date": "2026-12-01",
+    "passage": "Direction Observatoire du marché du travail"
+   }
+  },
+  {
+   "id": "NEW-FRANCE-007",
+   "nom": "LIFT – Laboratoire de l'Innovation et du Futur du Travail (HEC Paris)",
+   "nature": "laboratoire",
+   "pays_perimetre": "France",
+   "rattachement": "HEC Paris",
+   "role_ecosysteme_ia": "Working papers et policy papers sur l'IA et le marché du travail français",
+   "domaines_expertise": [
+    "futur du travail",
+    "innovation"
+   ],
+   "publications_principales": [
+    {
+     "titre": "LIFT Working Paper 2026-02",
+     "date": "2026-10",
+     "url": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté dans les sources lues",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112"
+   ],
+   "site_officiel": "https://heclift.github.io/website/",
+   "canaux_suivi": [
+    {
+     "type": "page publications",
+     "url": "https://heclift.github.io/website/"
+    }
+   ],
+   "source_identification": {
+    "url": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+    "date": "2026-12-01",
+    "passage": "Le Laboratoire de l’Innovation et du Futur du Travail (LIFT) est un laboratoire de recherche d’HEC"
+   }
+  },
+  {
+   "id": "NEW-FRANCE-008",
+   "nom": "Antonin Bergeaud",
+   "nature": "économiste",
+   "pays_perimetre": "France",
+   "rattachement": "HEC Paris, LIFT, CEP et CEPR",
+   "role_ecosysteme_ia": "Mesure de l'exposition et de la diffusion de l'IA en France",
+   "domaines_expertise": [
+    "innovation",
+    "IA et emploi"
+   ],
+   "publications_principales": [
+    {
+     "titre": "LIFT WP 2026-02",
+     "date": "2026-10",
+     "url": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112"
+   ],
+   "site_officiel": "non vérifié",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+    "date": "2026-12-01",
+    "passage": "Antonin Bergeaud, HEC Paris, LIFT, CEP et CEPR."
+   }
+  },
+  {
+   "id": "NEW-FRANCE-009",
+   "nom": "Banque de France (études économiques, Bloc-notes Éco, enquête auprès des entreprises)",
+   "nature": "banque centrale",
+   "pays_perimetre": "France",
+   "rattachement": "Eurosystème",
+   "role_ecosysteme_ia": "Enquête entreprises incluant l'intensité d'usage de l'IA (début 2026) ; billets 451 et 463",
+   "domaines_expertise": [
+    "adoption de l'IA",
+    "marché du travail"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Billet n°463",
+     "date": "2026-10-08",
+     "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/ia-generative-les-premiers-changements-du-marche-du-travail-sur-les-jeunes"
+    },
+    {
+     "titre": "Billet n°451",
+     "date": "2026",
+     "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/entreprises-francaises-existe-t-il-un-ecart-dadoption-de-lia"
+    }
+   ],
+   "donnees_produites": [
+    "Enquête auprès des entreprises avec question sur l'intensité d'usage de l'IA"
+   ],
+   "conferences_interventions": [],
+   "financement_documente": "sans objet",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112",
+    "SC-021"
+   ],
+   "site_officiel": "https://www.banque-france.fr/",
+   "canaux_suivi": [
+    {
+     "type": "page publications",
+     "url": "https://ideas.repec.org/s/bfr/econot.html"
+    }
+   ],
+   "source_identification": {
+    "url": "https://ideas.repec.org/p/bfr/econot/463.html",
+    "date": "2026-12-01",
+    "passage": "463, Banque de France."
+   }
+  },
+  {
+   "id": "NEW-FRANCE-010",
+   "nom": "Marco Guido Palladino",
+   "nature": "économiste",
+   "pays_perimetre": "France",
+   "rattachement": "Banque de France et IZA@LISER",
+   "role_ecosysteme_ia": "Premier auteur de LIFT WP 2026-02",
+   "domaines_expertise": [
+    "marché du travail"
+   ],
+   "publications_principales": [],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112"
+   ],
+   "site_officiel": "non vérifié",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+    "date": "2026-12-01",
+    "passage": "Marco Guido Palladino, Banque de France et IZA@LISER."
+   }
+  },
+  {
+   "id": "NEW-FRANCE-011",
+   "nom": "Antoine Bertheau",
+   "nature": "économiste",
+   "pays_perimetre": "France",
+   "rattachement": "Banque de France, RFBerlin et IZA@LISER",
+   "role_ecosysteme_ia": "Coauteur LIFT WP 2026-02",
+   "domaines_expertise": [
+    "marché du travail"
+   ],
+   "publications_principales": [],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112"
+   ],
+   "site_officiel": "non vérifié",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+    "date": "2026-12-01",
+    "passage": "Antoine Bertheau, Banque de France, RFBerlin et IZA@LISER."
+   }
+  },
+  {
+   "id": "NEW-FRANCE-012",
+   "nom": "Simon Bunel",
+   "nature": "économiste",
+   "pays_perimetre": "France",
+   "rattachement": "INSEAD et École normale supérieure",
+   "role_ecosysteme_ia": "Coauteur LIFT WP 2026-02 et de « Diffusion de l'intelligence artificielle en France » (2025)",
+   "domaines_expertise": [
+    "diffusion de l'IA"
+   ],
+   "publications_principales": [],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112"
+   ],
+   "site_officiel": "non vérifié",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+    "date": "2026-12-01",
+    "passage": "Simon Bunel, INSEAD et École normale supérieure."
+   }
+  },
+  {
+   "id": "NEW-FRANCE-013",
+   "nom": "Oscar Degos",
+   "nature": "économiste",
+   "pays_perimetre": "France",
+   "rattachement": "HEC Paris et LIFT",
+   "role_ecosysteme_ia": "Coauteur LIFT WP 2026-02",
+   "domaines_expertise": [
+    "marché du travail"
+   ],
+   "publications_principales": [],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112"
+   ],
+   "site_officiel": "non vérifié",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+    "date": "2026-12-01",
+    "passage": "Oscar Degos, HEC Paris et LIFT."
+   }
+  },
+  {
+   "id": "NEW-FRANCE-014",
+   "nom": "Antoine Foucher",
+   "nature": "prospectiviste",
+   "pays_perimetre": "France",
+   "rattachement": "Chef du chapitre « Choisir son travail demain », France 2035, France 2050 (HCSP)",
+   "role_ecosysteme_ia": "Rapporteur du Focus travail de France 2035, France 2050",
+   "domaines_expertise": [
+    "travail",
+    "formation",
+    "protection sociale"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Focus Choisir son travail demain",
+     "date": "2026-09-10",
+     "url": "https://www.strategie-plan.gouv.fr/publications/france-2035-france-2050-focus-choisir-son-travail-demain-etre-plus-libres-et"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "non documenté",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-130"
+   ],
+   "site_officiel": "non vérifié",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://www.strategie-plan.gouv.fr/publications/france-2035-france-2050-focus-choisir-son-travail-demain-etre-plus-libres-et",
+    "date": "2026-12-01",
+    "passage": "Chef du chapitre Choisir son travail demain - France 2035, France 2050"
+   }
+  },
+  {
+   "id": "NEW-FRANCE-015",
+   "nom": "Insee",
+   "nature": "producteur de données",
+   "pays_perimetre": "France",
+   "rattachement": "Ministère de l'Économie",
+   "role_ecosysteme_ia": "Enquête TIC entreprises (module IA), estimations d'emploi trimestrielles",
+   "domaines_expertise": [
+    "statistique publique"
+   ],
+   "publications_principales": [
+    {
+     "titre": "Insee Première n°2120",
+     "date": "2026-07-21",
+     "url": "https://www.insee.fr/fr/statistiques/9025878"
+    }
+   ],
+   "donnees_produites": [
+    "Enquête TIC entreprises (annuelle)",
+    "Enquête TIC-TPE 2026",
+    "Estimations d'emploi salarié"
+   ],
+   "conferences_interventions": [],
+   "financement_documente": "sans objet",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-021"
+   ],
+   "site_officiel": "https://www.insee.fr/",
+   "canaux_suivi": [
+    {
+     "type": "calendrier",
+     "url": "https://www.insee.fr/fr/information/1405540"
+    },
+    {
+     "type": "page publications",
+     "url": "https://www.insee.fr/fr/metadonnees/source/operation/s2244/presentation"
+    }
+   ],
+   "source_identification": {
+    "url": "https://www.insee.fr/fr/statistiques/9025878",
+    "date": "2026-12-01",
+    "passage": "Le taux d’usage de l’IA multiplié par trois depuis 2023"
+   }
+  },
+  {
+   "id": "NEW-FRANCE-016",
+   "nom": "Lee C. Tucker (U.S. Census Bureau, Center for Economic Studies)",
+   "nature": "économiste",
+   "pays_perimetre": "États-Unis",
+   "rattachement": "U.S. Census Bureau",
+   "role_ecosysteme_ia": "Analyse IA et embauche des débutants dans les QWI",
+   "domaines_expertise": [
+    "données administratives d'emploi"
+   ],
+   "publications_principales": [
+    {
+     "titre": "CES-WP-26-27",
+     "date": "2026",
+     "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-27.html"
+    }
+   ],
+   "donnees_produites": [],
+   "conferences_interventions": [],
+   "financement_documente": "sans objet",
+   "positions_publiques": [],
+   "desaccords_documentes": [],
+   "scenarios_associes": [
+    "SC-112"
+   ],
+   "site_officiel": "https://www.census.gov/",
+   "canaux_suivi": [],
+   "source_identification": {
+    "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-27.html",
+    "date": "2026-12-01",
+    "passage": "Working Paper Number: CES-26-27"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "de": "NEW-FRANCE-002",
+   "type": "copublication",
+   "vers": "NEW-FRANCE-003",
+   "source": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+   "passage": "by Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen"
+  },
+  {
+   "de": "NEW-FRANCE-002",
+   "type": "copublication",
+   "vers": "NEW-FRANCE-004",
+   "source": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+   "passage": "by Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen"
+  },
+  {
+   "de": "NEW-FRANCE-001",
+   "type": "programme commun",
+   "vers": "NEW-FRANCE-005",
+   "source": "https://digitaleconomy.stanford.edu/project/indicators/canaries-dashboard/",
+   "passage": "In collaboration with ADP Research, we summarize live labor market trends"
+  },
+  {
+   "de": "NEW-FRANCE-001",
+   "type": "programme commun",
+   "vers": "ACT-LAB-ANTHROPIC",
+   "source": "https://digitaleconomy.stanford.edu/project/indicators/canaries-dashboard/",
+   "passage": "We match the occupation-level ADP data to various measures of exposure: Eloundou et al. (2024) and the Anthropic Economic Index ."
+  },
+  {
+   "de": "NEW-FRANCE-008",
+   "type": "copublication",
+   "vers": "NEW-FRANCE-010",
+   "source": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+   "passage": "Marco Guido Palladino1 · Antonin Bergeaud2 · Antoine Bertheau3 · Simon Bunel4 · Oscar Degos5"
+  },
+  {
+   "de": "NEW-FRANCE-008",
+   "type": "affiliation",
+   "vers": "NEW-FRANCE-007",
+   "source": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+   "passage": "Antonin Bergeaud, HEC Paris, LIFT, CEP et CEPR."
+  },
+  {
+   "de": "NEW-FRANCE-010",
+   "type": "affiliation",
+   "vers": "NEW-FRANCE-009",
+   "source": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+   "passage": "Marco Guido Palladino, Banque de France et IZA@LISER."
+  },
+  {
+   "de": "NEW-FRANCE-007",
+   "type": "programme commun",
+   "vers": "NEW-FRANCE-009",
+   "source": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+   "passage": "Ce travail a fait l’objet d’une collaboration avec la Banque de France ; son contenu n’engage que ses auteurs et"
+  },
+  {
+   "de": "NEW-FRANCE-007",
+   "type": "relation institutionnelle",
+   "vers": "NEW-FRANCE-006",
+   "source": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+   "passage": "Pour mesurer l’exposition à l’IA, nous utilisons le répertoire complet de France Travail, composé"
+  },
+  {
+   "de": "NEW-FRANCE-006",
+   "type": "affiliation",
+   "vers": "ACT-FT",
+   "source": "https://www.francetravail.org/files/live/sites/peorg/files/documents/Statistiques-et-analyses/E%26S/es_91_ia_metiers_vision_employeurs.pdf",
+   "passage": "Direction Observatoire du marché du travail"
+  },
+  {
+   "de": "NEW-FRANCE-006",
+   "type": "convergence scientifique",
+   "vers": "NEW-FRANCE-001",
+   "source": "https://www.francetravail.org/files/live/sites/peorg/files/documents/Statistiques-et-analyses/E%26S/es_91_ia_metiers_vision_employeurs.pdf",
+   "passage": "Facts about the Recent Employment"
+  },
+  {
+   "de": "NEW-FRANCE-007",
+   "type": "convergence scientifique",
+   "vers": "NEW-FRANCE-001",
+   "source": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+   "passage": "documentent un recul relatif de l’emploi des jeunes dans les métiers exposés. Leur analyse repose"
+  },
+  {
+   "de": "NEW-FRANCE-016",
+   "type": "convergence scientifique",
+   "vers": "NEW-FRANCE-001",
+   "source": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+   "passage": "U.S. government administrative data show broadly consistent raw descriptive patterns by age and industry ( Tucker 2026 , U.S. Census Bureau)."
+  },
+  {
+   "de": "NEW-FRANCE-014",
+   "type": "affiliation",
+   "vers": "ACT-HCSP",
+   "source": "https://www.strategie-plan.gouv.fr/publications/france-2035-france-2050-focus-choisir-son-travail-demain-etre-plus-libres-et",
+   "passage": "ce nouveau Focus, piloté par Antoine Foucher"
+  },
+  {
+   "de": "ACT-HCSP",
+   "type": "convergence scientifique",
+   "vers": "NEW-FRANCE-001",
+   "source": "https://www.strategie-plan.gouv.fr/publications/france-2035-france-2050-focus-choisir-son-travail-demain-etre-plus-libres-et",
+   "passage": "Brynjolfsson E., Chandar B. et Chen R. (2026), « Canaries, interest rates, and timing: More on the recent drivers of"
+  }
+ ],
+ "scenarios_emergents": [
+  {
+   "titre": "Gel des flux et échelle d'expérience rompue",
+   "description": "Dans les métiers exposés, l'ajustement passe par moins d'embauches de jeunes ET moins de départs (gel des mouvements), sans baisse visible de l'effectif. À terme, la raréfaction des premiers postes pourrait tarir la formation pratique des futurs experts et cadres (hypothèse, Asriyan et al. 2026, cité par LIFT).",
+   "pourquoi_absent_du_referentiel": "SC-112 décrit la disparition du premier emploi, mais pas le gel des sorties (moins de fins de contrat) ni l'effet différé sur la production de compétences tacites des générations suivantes.",
+   "sources": [
+    "DOC-FRANCE-008",
+    "DOC-FRANCE-001",
+    "DOC-FRANCE-009"
+   ],
+   "scenarios_voisins": [
+    "SC-112",
+    "SC-129",
+    "SC-118"
+   ]
+  }
+ ],
+ "contradictions": [
+  {
+   "hypothese": "L'IA détruit déjà massivement des emplois",
+   "pour": [],
+   "contre": [
+    "DOC-FRANCE-001 (pas de déplacement généralisé)",
+    "DOC-FRANCE-004 (croissance et productivité au rythme habituel ; 3 indicateurs sur 12)",
+    "DOC-FRANCE-008 (effectif total des utilisateurs intensifs sans divergence nette)",
+    "DOC-FRANCE-012 (aucune étude globale ne mesure un impact majeur)",
+    "DOC-FRANCE-007 (6 % des employeurs anticipent une forte substitution à 5 ans)"
+   ],
+   "sources": [
+    "DOC-FRANCE-001",
+    "DOC-FRANCE-004",
+    "DOC-FRANCE-007",
+    "DOC-FRANCE-008",
+    "DOC-FRANCE-012"
+   ]
+  },
+  {
+   "hypothese": "Le recul de l'emploi des jeunes dans les métiers exposés est causé par l'IA",
+   "pour": [
+    "DOC-FRANCE-001 (divergence persistante après contrôles taux, télétravail, hors tech)",
+    "DOC-FRANCE-005 (chute discontinue des embauches à la sortie de ChatGPT)",
+    "DOC-FRANCE-008 (même profil en France, y compris dans les entreprises utilisatrices intensives)"
+   ],
+   "contre": [
+    "DOC-FRANCE-002 (significatif seulement à partir de 2024 avec effets fixes)",
+    "DOC-FRANCE-001 (atténuation après contrôle du diplôme, tendances préexistantes)",
+    "DOC-FRANCE-005 (jusqu'à un quart attribuable aux chocs monétaires ; reprise du rythme d'embauche début 2025)",
+    "DOC-FRANCE-008 (télétravail, cycle, apprentissage ; pas d'écart significatif par quintile en Norvège selon Hernæs et Kostøl 2026)"
+   ],
+   "sources": [
+    "DOC-FRANCE-001",
+    "DOC-FRANCE-002",
+    "DOC-FRANCE-005",
+    "DOC-FRANCE-008"
+   ]
+  },
+  {
+   "hypothese": "Croissance explosive / transformation macroéconomique en cours",
+   "pour": [
+    "DOC-FRANCE-004 (part du capital, de l'IT et du logiciel au-dessus de la tendance)"
+   ],
+   "contre": [
+    "DOC-FRANCE-004 (« no decisive evidence of transformation »)"
+   ],
+   "sources": [
+    "DOC-FRANCE-004"
+   ]
+  },
+  {
+   "hypothese": "La France est en retard d'adoption de l'IA",
+   "pour": [
+    "DOC-FRANCE-010 (écart non expliqué par taille ou secteur, zone euro)"
+   ],
+   "contre": [
+    "DOC-FRANCE-011 (18 % contre 20 % dans l'UE, écart faible ; usage triplé depuis 2023)"
+   ],
+   "sources": [
+    "DOC-FRANCE-010",
+    "DOC-FRANCE-011"
+   ]
+  }
+ ],
+ "ressources_attendues": [
+  {
+   "titre": "Conférence Stanford « How AI Is Changing the Economy » (sur invitation) : vidéos ou supports",
+   "date_attendue": "2026-12-02 (publication non annoncée)",
+   "canal": "site et chaîne YouTube du Lab",
+   "url_a_surveiller": "https://digitaleconomy.stanford.edu/events/"
+  },
+  {
+   "titre": "AI Economic Indicators – mise à jour mensuelle de décembre 2026 (Canaries Dashboard, Transformation Tracker)",
+   "date_attendue": "décembre 2026 (mise à jour mensuelle annoncée, date exacte non publiée)",
+   "canal": "page Indicators",
+   "url_a_surveiller": "https://digitaleconomy.stanford.edu/project/indicators/"
+  },
+  {
+   "titre": "Working paper méthodologique du Transformation Tracker",
+   "date_attendue": "non documentée (« forthcoming »)",
+   "canal": "site du Lab",
+   "url_a_surveiller": "https://digitaleconomy.stanford.edu/project/indicators/transformation-tracker/"
+  },
+  {
+   "titre": "Analyse LIFT en stock d'emploi par âge et métier (Base tous salariés)",
+   "date_attendue": "non documentée (« en cours »)",
+   "canal": "site LIFT",
+   "url_a_surveiller": "https://heclift.github.io/website/"
+  },
+  {
+   "titre": "Résultats de l'enquête TIC 2026 (module IA) et TIC-TPE 2026",
+   "date_attendue": "non documentée (l'édition 2025 est parue le 21/07/2026)",
+   "canal": "Insee",
+   "url_a_surveiller": "https://www.insee.fr/fr/metadonnees/source/operation/s2244/presentation"
+  },
+  {
+   "titre": "Enquête BMO 2027",
+   "date_attendue": "non documentée dans les pages lues (enquête annuelle)",
+   "canal": "France Travail statistiques",
+   "url_a_surveiller": "https://statistiques.francetravail.org/bmo"
+  }
+ ],
+ "canaux_veille": [
+  {
+   "acteur": "NEW-FRANCE-001",
+   "type": "données ouvertes",
+   "url": "https://digitaleconomy.stanford.edu/project/indicators/"
+  },
+  {
+   "acteur": "NEW-FRANCE-001",
+   "type": "calendrier",
+   "url": "https://digitaleconomy.stanford.edu/events/"
+  },
+  {
+   "acteur": "NEW-FRANCE-001",
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC3ouVBKcYMqvnYLjpOu8EjA"
+  },
+  {
+   "acteur": "NEW-FRANCE-006",
+   "type": "page publications",
+   "url": "https://www.francetravail.org/statistiques-analyses/"
+  },
+  {
+   "acteur": "NEW-FRANCE-006",
+   "type": "données ouvertes",
+   "url": "https://statistiques.francetravail.org/bmo"
+  },
+  {
+   "acteur": "ACT-HCSP",
+   "type": "page publications",
+   "url": "https://www.strategie-plan.gouv.fr/themes/numeriqueia"
+  },
+  {
+   "acteur": "ACT-HCSP",
+   "type": "calendrier",
+   "url": "https://www.strategie-plan.gouv.fr/evenements"
+  },
+  {
+   "acteur": "NEW-FRANCE-015",
+   "type": "page publications",
+   "url": "https://www.insee.fr/fr/metadonnees/source/operation/s2244/presentation"
+  },
+  {
+   "acteur": "NEW-FRANCE-009",
+   "type": "page publications",
+   "url": "https://ideas.repec.org/s/bfr/econot.html"
+  },
+  {
+   "acteur": "NEW-FRANCE-007",
+   "type": "page publications",
+   "url": "https://heclift.github.io/website/"
+  },
+  {
+   "acteur": "NEW-FRANCE-016",
+   "type": "page publications",
+   "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-27.html"
+  }
+ ],
+ "inaccessibles": [
+  {
+   "url": "https://www.banque-france.fr/system/files/2026-10/Billet_463-VF.pdf",
+   "cause": "accès refusé (HTTP 403, Access Denied)"
+  },
+  {
+   "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/ia-generative-les-premiers-changements-du-marche-du-travail-sur-les-jeunes",
+   "cause": "accès refusé (HTTP 403)"
+  },
+  {
+   "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/entreprises-francaises-existe-t-il-un-ecart-dadoption-de-lia",
+   "cause": "accès refusé (HTTP 403)"
+  },
+  {
+   "url": "https://www.banque-france.fr/system/files/2026-05/Billet_451_VF.pdf",
+   "cause": "accès refusé (HTTP 403)"
+  },
+  {
+   "url": "https://dares.travail-emploi.gouv.fr/",
+   "cause": "accès refusé (défi anti-robot, saisie d'un code image)"
+  },
+  {
+   "url": "https://www.oecd.org/fr/blogs/2026/09/young-people-labour-markets-and-ai-what-oecd-evidence-shows.html",
+   "cause": "accès refusé (HTTP 403)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xHsEFWZ5LEo",
+   "cause": "HTTP 302 (redirection), transcription non accessible"
+  },
+  {
+   "url": "https://www.francetravail.org/statistiques-analyses/entreprises-et-besoins-en-main-d-oeuvre/besoins-en-main-d-oeuvre-bmo.html",
+   "cause": "introuvable (HTTP 404) ; URL présente dans URLS-EXISTANTES, à remplacer par https://statistiques.francetravail.org/bmo"
+  },
+  {
+   "url": "https://www.francetravail.org/statistiques-analyses/publications/eclairages-et-syntheses.html",
+   "cause": "introuvable (HTTP 404) ; URL présente dans URLS-EXISTANTES"
+  }
+ ],
+ "trois_echelles": {
+  "individuelle": [
+   "Les 22-25 ans des métiers exposés (développeurs, service client) voient leur emploi reculer aux États-Unis (DOC-FRANCE-001, DOC-FRANCE-003).",
+   "En France, embauches en CDI des 21-29 ans environ 28 % sous leur niveau de novembre 2022 dans le quintile le plus exposé (DOC-FRANCE-008).",
+   "Aux États-Unis, les jeunes femmes sont plus présentes dans les métiers exposés (DOC-FRANCE-003)."
+  ],
+  "entreprises": [
+   "Les employeurs français anticipent surtout des emplois augmentés : 35 %, contre 6 % d'emplois automatisables (DOC-FRANCE-007).",
+   "Les entreprises utilisatrices intensives recrutent moins de jeunes en CDI sans divergence nette de leur effectif total (DOC-FRANCE-008).",
+   "18 % des entreprises de 10 salariés ou plus utilisent l'IA en 2025 (DOC-FRANCE-011) ; écart d'adoption avec la zone euro selon la Banque de France (DOC-FRANCE-010)."
+  ],
+  "collective": [
+   "Pas de rupture macroéconomique visible : 3 indicateurs sur 12, tous liés au capital (DOC-FRANCE-004).",
+   "Le HCSP appelle à des choix collectifs et à davantage d'accords collectifs sur l'IA (DOC-FRANCE-012).",
+   "Dépendances numériques concentrées chez des fournisseurs extra-européens (DOC-FRANCE-013)."
+  ],
+  "propagations": [
+   "Des premiers postes moins nombreux aujourd'hui pourraient réduire l'expérience acquise par les cadres de demain (hypothèse, DOC-FRANCE-008).",
+   "L'impact anticipé est plus fort dans les grandes agglomérations, ce qui crée un risque de différenciation territoriale (DOC-FRANCE-007).",
+   "La hausse de la part du capital (seul signal macro au-dessus de la tendance) touche la répartition capital/travail (DOC-FRANCE-004)."
+  ]
+ },
+ "bilan": "Côté Stanford, la révision d'août 2026 de « Canaries » porte l'écart d'emploi des 22-25 ans exposés à 19 %, sans déplacement généralisé. Le tableau de bord mensuel (dernière note : novembre 2026, -4,2 % sur un an) devient un indicateur précurseur.\nLe principal apport français est le LIFT WP 2026-02 (HEC, Banque de France, INSEAD-ENS), sur données DSN exhaustives : embauches en CDI des 21-29 ans à -28 % contre -8 % entre quintiles extrêmes, avec un « gel » des flux.\nFrance Travail (ES 91, 17/11/2026) : 6 % des employeurs anticipent une forte substitution à 5 ans et 35 % des emplois augmentés.\nLes signaux contraires sont nombreux : causalité non établie, effet significatif seulement en 2024 avec effets fixes, part monétaire jusqu'à un quart (Census), absence de rupture macroéconomique (3 indicateurs sur 12).\nLe HCSP n'a pas publié en 2025-2026 de série dédiée à l'IA et à l'emploi ; sa prospective France 2035 en traite qualitativement.\nLa Banque de France et la Dares sont inaccessibles aux requêtes automatiques (403, captcha). Billets 451 et 463 connus seulement par leur résumé RePEc."
+}

@@ -90,17 +90,17 @@ evenement_acteurs.csv;Lien événement–acteur, avec le titulaire affiché et l
 evenement_acteurs.csv;Lien événement–acteur, avec le titulaire affiché et la date de vérification.;role;Fonction ou rôle.;914
 evenement_acteurs.csv;Lien événement–acteur, avec le titulaire affiché et la date de vérification.;titulaire_affiche;Nom affiché, « titulaire non vérifié », ou « non applicable » pour un acteur collectif.;914
 evenement_acteurs.csv;Lien événement–acteur, avec le titulaire affiché et la date de vérification.;date_de_verification;Date de vérification du titulaire.;914
-acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;acteur;Code de l’acteur (ACT-…).;382
-acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;role;Fonction ou rôle.;382
-acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;institution;Institution.;382
-acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;niveau;Niveau (national, européen, entreprise…).;382
-acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;competence_formelle;Compétence prévue par les textes.;382
-acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;levier_ou_decision_disponible;Décision que l’acteur peut prendre.;382
-acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;pouvoir_reel_et_contraintes;Marge de manœuvre réelle et contraintes.;382
-acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;actes_documentes;Actes ou positions documentés.;382
-acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;personnes_affectees_non_representees;Personnes touchées qui ne participent pas à la décision.;382
-acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;ce_qui_n_est_pas_etabli;Ce que les pièces n’établissent pas sur cet acteur.;382
-acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;date_de_verification;Date de vérification du titulaire.;382
+acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;acteur;Code de l’acteur (ACT-…).;519
+acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;role;Fonction ou rôle.;519
+acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;institution;Institution.;519
+acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;niveau;Niveau (national, européen, entreprise…).;519
+acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;competence_formelle;Compétence prévue par les textes.;519
+acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;levier_ou_decision_disponible;Décision que l’acteur peut prendre.;519
+acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;pouvoir_reel_et_contraintes;Marge de manœuvre réelle et contraintes.;519
+acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;actes_documentes;Actes ou positions documentés.;519
+acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;personnes_affectees_non_representees;Personnes touchées qui ne participent pas à la décision.;519
+acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;ce_qui_n_est_pas_etabli;Ce que les pièces n’établissent pas sur cet acteur.;519
+acteurs.csv;Fiche de chaque acteur cité : compétence, levier, pouvoir réel, contraintes.;date_de_verification;Date de vérification du titulaire.;519
 decisions_par_chemin.csv;Décisions, arbitrages, décideurs, contraintes et personnes non représentées, par chemin thématique ou chemin de pratique.;chemin;Identifiant du chemin : BR-… (chemin thématique) ou <pratique>:<nature> (chemin de pratique).;230
 decisions_par_chemin.csv;Décisions, arbitrages, décideurs, contraintes et personnes non représentées, par chemin thématique ou chemin de pratique.;type;Type de la ligne.;230
 decisions_par_chemin.csv;Décisions, arbitrages, décideurs, contraintes et personnes non représentées, par chemin thématique ou chemin de pratique.;intitule;Intitulé du chemin.;230
@@ -268,3 +268,94 @@ acteurs_composantes.csv;Composantes d’une notice d’acteur composite de la V1
 acteurs_composantes.csv;Composantes d’une notice d’acteur composite de la V13 (périmètres public et privé), sans changement d’identifiant.;perimetre;Périmètre de l’acteur ou de la composante.;2
 acteurs_composantes.csv;Composantes d’une notice d’acteur composite de la V13 (périmètres public et privé), sans changement d’identifiant.;levier_ou_decision_disponible;Décision que l’acteur peut prendre.;2
 acteurs_composantes.csv;Composantes d’une notice d’acteur composite de la V13 (périmètres public et privé), sans changement d’identifiant.;actes_documentes;Actes ou positions documentés.;2
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;document;document;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;titre;titre;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;auteurs;auteurs;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;institutions;institutions;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;date_publication;date publication;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;url;url;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;doi;doi;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;type;type;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;langue;langue;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;perimetre_geographique;perimetre geographique;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;methodologie;methodologie;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;population_etudiee;population etudiee;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;conclusions_principales;conclusions principales;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;limites_methodologiques;limites methodologiques;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;incertitudes;incertitudes;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;sources_contradictoires;sources contradictoires;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;acteurs_associes;acteurs associes;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;scenarios_associes;scenarios associes;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;statut_acces;statut acces;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;transcription;transcription;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;conditions_reutilisation;conditions reutilisation;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;date_derniere_verification;date derniere verification;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;familles_de_veille;familles de veille;186
+documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;sha256_piece;sha256 piece;186
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;document;document;180
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;grandeur;grandeur;180
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;valeur;valeur;180
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;unite;unite;180
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;territoire;territoire;180
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;periode;periode;180
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;nature;nature;180
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;passage;passage;180
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;passage_verifie;passage verifie;180
+documents_scenarios.csv;Liens entre documents et scénarios prospectifs (renforce, fragilise, documente).;document;document;326
+documents_scenarios.csv;Liens entre documents et scénarios prospectifs (renforce, fragilise, documente).;scenario;scenario;326
+documents_scenarios.csv;Liens entre documents et scénarios prospectifs (renforce, fragilise, documente).;lien;lien;326
+documents_scenarios.csv;Liens entre documents et scénarios prospectifs (renforce, fragilise, documente).;explication;explication;326
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;acteur;acteur;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;nom;nom;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;deja_au_registre;deja au registre;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;nature;nature;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;pays_perimetre;pays perimetre;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;rattachement;rattachement;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;role_ecosysteme_ia;role ecosysteme ia;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;domaines_expertise;domaines expertise;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;publications_principales;publications principales;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;donnees_produites;donnees produites;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;conferences_interventions;conferences interventions;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;financement_documente;financement documente;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;positions_publiques;positions publiques;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;desaccords_documentes;desaccords documentes;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;scenarios_associes;scenarios associes;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;site_officiel;site officiel;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;canaux_suivi;canaux suivi;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;source_identification;source identification;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;date_source;date source;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;familles_de_veille;familles de veille;152
+acteurs_connaissances.csv;Fiche de connaissance des acteurs : nature, rattachement, expertise, publications, interventions, canaux de suivi.;date_de_verification;date de verification;152
+acteurs_relations.csv;Relations sourcées entre acteurs (affiliation, copublication, programme commun…). Une participation commune ne vaut ni proximité ni influence.;de;de;88
+acteurs_relations.csv;Relations sourcées entre acteurs (affiliation, copublication, programme commun…). Une participation commune ne vaut ni proximité ni influence.;type;type;88
+acteurs_relations.csv;Relations sourcées entre acteurs (affiliation, copublication, programme commun…). Une participation commune ne vaut ni proximité ni influence.;vers;vers;88
+acteurs_relations.csv;Relations sourcées entre acteurs (affiliation, copublication, programme commun…). Une participation commune ne vaut ni proximité ni influence.;source;source;88
+acteurs_relations.csv;Relations sourcées entre acteurs (affiliation, copublication, programme commun…). Une participation commune ne vaut ni proximité ni influence.;passage;passage;88
+acteurs_relations.csv;Relations sourcées entre acteurs (affiliation, copublication, programme commun…). Une participation commune ne vaut ni proximité ni influence.;date_de_verification;date de verification;88
+veille_ressources_attendues.csv;Ressources annoncées mais non encore acquises (replays, rapports, transcriptions).;titre;titre;47
+veille_ressources_attendues.csv;Ressources annoncées mais non encore acquises (replays, rapports, transcriptions).;date_attendue;date attendue;47
+veille_ressources_attendues.csv;Ressources annoncées mais non encore acquises (replays, rapports, transcriptions).;canal;canal;47
+veille_ressources_attendues.csv;Ressources annoncées mais non encore acquises (replays, rapports, transcriptions).;url_a_surveiller;url a surveiller;47
+veille_ressources_attendues.csv;Ressources annoncées mais non encore acquises (replays, rapports, transcriptions).;statut;statut;47
+veille_ressources_attendues.csv;Ressources annoncées mais non encore acquises (replays, rapports, transcriptions).;famille_de_veille;famille de veille;47
+veille_ressources_attendues.csv;Ressources annoncées mais non encore acquises (replays, rapports, transcriptions).;date_de_verification;date de verification;47
+veille_canaux.csv;Canaux permettant une veille durable (flux, pages de publications, chaînes, dépôts, calendriers).;acteur;acteur;67
+veille_canaux.csv;Canaux permettant une veille durable (flux, pages de publications, chaînes, dépôts, calendriers).;type;type;67
+veille_canaux.csv;Canaux permettant une veille durable (flux, pages de publications, chaînes, dépôts, calendriers).;url;url;67
+veille_canaux.csv;Canaux permettant une veille durable (flux, pages de publications, chaînes, dépôts, calendriers).;famille_de_veille;famille de veille;67
+veille_inaccessibles.csv;Sources inaccessibles lors de la veille et cause (accès refusé, payant, introuvable).;url;url;58
+veille_inaccessibles.csv;Sources inaccessibles lors de la veille et cause (accès refusé, payant, introuvable).;cause;cause;58
+veille_inaccessibles.csv;Sources inaccessibles lors de la veille et cause (accès refusé, payant, introuvable).;famille_de_veille;famille de veille;58
+veille_inaccessibles.csv;Sources inaccessibles lors de la veille et cause (accès refusé, payant, introuvable).;date;date;58
+contradictions.csv;Hypothèses confrontées aux sources : éléments pour et contre.;hypothese;hypothese;35
+contradictions.csv;Hypothèses confrontées aux sources : éléments pour et contre.;pour;pour;35
+contradictions.csv;Hypothèses confrontées aux sources : éléments pour et contre.;contre;contre;35
+contradictions.csv;Hypothèses confrontées aux sources : éléments pour et contre.;sources;sources;35
+contradictions.csv;Hypothèses confrontées aux sources : éléments pour et contre.;famille_de_veille;famille de veille;35
+scenarios_emergents.csv;Scénarios émergents proposés par la veille, non intégrés au référentiel tant qu’ils ne sont pas instruits.;titre;titre;15
+scenarios_emergents.csv;Scénarios émergents proposés par la veille, non intégrés au référentiel tant qu’ils ne sont pas instruits.;description;description;15
+scenarios_emergents.csv;Scénarios émergents proposés par la veille, non intégrés au référentiel tant qu’ils ne sont pas instruits.;pourquoi_absent;pourquoi absent;15
+scenarios_emergents.csv;Scénarios émergents proposés par la veille, non intégrés au référentiel tant qu’ils ne sont pas instruits.;sources;sources;15
+scenarios_emergents.csv;Scénarios émergents proposés par la veille, non intégrés au référentiel tant qu’ils ne sont pas instruits.;scenarios_voisins;scenarios voisins;15
+scenarios_emergents.csv;Scénarios émergents proposés par la veille, non intégrés au référentiel tant qu’ils ne sont pas instruits.;famille_de_veille;famille de veille;15
+scenarios_emergents.csv;Scénarios émergents proposés par la veille, non intégrés au référentiel tant qu’ils ne sont pas instruits.;statut;statut;15
