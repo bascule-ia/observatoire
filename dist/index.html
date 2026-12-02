@@ -296,11 +296,11 @@ function chargerM(){if(!MTp)MTp=fetch('data/metiers.json').then(r=>r.json()).the
 const NIV=['Non exposé','Exposition minimale','Exposé, niveau 1 sur 4','Exposé, niveau 2 sur 4','Exposé, niveau 3 sur 4','Exposé, niveau 4 sur 4 (le plus fort)'];
 function chercherM(v){const z=document.getElementById('res-m');if(!z)return;const q=sansAcc(v.trim());document.getElementById('fiche-m').innerHTML='';
   if(q.length<2){z.innerHTML='';return}
-  chargerM().then(d=>{const mots=q.split(/\s+/);const r=d.m.filter(x=>mots.every(w=>x.k.includes(w))).sort((a,b)=>(a.k.startsWith(q)?0:1)-(b.k.startsWith(q)?0:1)||a[0].length-b[0].length).slice(0,8);
-    z.innerHTML=r.length?r.map(x=>`<li><button type="button" data-m="${esc(x[0])}" data-c="${x[1]}" data-a="${x[2]??''}" data-ak="${x[3]||''}">${esc(x[0])}<span class="g">${esc(d.g[x[1]].fr)}</span></button></li>`).join(''):'<li class="small">Aucun métier trouvé. Essayez un autre mot.</li>'})}
+  chargerM().then(d=>{const mots=q.split(/\s+/);const r=d.m.filter(x=>mots.every(w=>x.k.includes(w))).sort((a,b)=>(a[3]==='g')-(b[3]==='g')||(a.k.startsWith(q)?0:1)-(b.k.startsWith(q)?0:1)||a[0].length-b[0].length).slice(0,8);
+    z.innerHTML=r.length?r.map(x=>`<li><button type="button" data-m="${esc(x[0])}" data-c="${x[1]}" data-a="${x[2]??''}" data-ak="${x[3]||''}">${esc(x[0])}<span class="g">${x[3]==='g'?'Groupe de métiers':esc(d.g[x[1]].fr)}</span></button></li>`).join(''):'<li class="small">Aucun métier trouvé. Essayez un autre mot.</li>'})}
 const virg=n=>String(n).replace('.',',');
 function usageM(a,ak){const t='<h4 style="margin:18px 0 4px">Ce que l’on observe déjà : l’usage réel de Claude</h4>';
-  if(a===''||a==null)return t+'<p class="small">Pas de mesure d’usage disponible pour ce métier.</p>';const v=+a;
+  if(ak==='g')return t+'<p class="small">Ceci est un groupe de métiers. Choisissez un métier précis dans la liste pour voir l’usage observé.</p>';if(a===''||a==null)return t+'<p class="small">Pas de mesure d’usage disponible pour ce métier.</p>';const v=+a;
   return t+`<div class="chance"><span class="pc" style="font-size:40px">${virg(v)}</span><span class="mots">sur 1</span></div>
    <div class="barm" role="img" aria-label="Usage observé ${virg(v)} sur 1"><b style="left:calc(${v*100}% - 2px)"></b></div><div class="barm-l"><span>0 · pas d’usage observé</span><span>1 · tout le métier</span></div>
    <p class="small">Part du temps de travail de ce métier pour laquelle des personnes utilisent déjà Claude dans leur travail (usage qui fait la tâche compté en entier, usage qui aide compté pour moitié). Mesure publiée par Anthropic, l’entreprise qui fait Claude, sur des conversations d’août et novembre 2025, pour ${ak==='e'?'le métier américain équivalent':ak==='p'?'le métier américain le plus proche':'un métier américain voisin, plus large ou plus étroit'}. Elle ne dit rien de ce qui se passe en France.</p>`}
