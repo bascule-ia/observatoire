@@ -1,0 +1,39 @@
+# Signale les pages du site à Bing, Yandex, Seznam, Naver… (protocole IndexNow)
+# à chaque changement du site sur main. La clé est publique par construction :
+# elle doit être servie à https://bascule-ia.org/c3f6d13a6b827ebf9ccff8b960d5ecc3.txt
+name: Signaler les pages aux moteurs (IndexNow)
+
+on:
+  push:
+    branches: [main]
+    paths: ['dist/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  signaler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Attendre le déploiement Cloudflare
+        run: sleep 90
+      - name: Envoyer la liste des pages
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          cle = "c3f6d13a6b827ebf9ccff8b960d5ecc3"
+          urls = re.findall(r"<loc>([^<]+)</loc>", open("dist/sitemap.xml", encoding="utf-8").read())
+          corps = json.dumps({"host": "bascule-ia.org", "key": cle,
+                              "keyLocation": f"https://bascule-ia.org/{cle}.txt",
+                              "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=corps,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print(len(urls), "pages signalées, réponse", r.status)
+          except urllib.error.HTTPError as e:
+              print("Réponse", e.code, e.read()[:300])
+              raise SystemExit(0 if e.code == 429 else 1)
+          PY
