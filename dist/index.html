@@ -292,13 +292,18 @@ document.addEventListener('keydown',e=>{if(e.target.closest('input,select,textar
 // Métiers (essai) : libellés ESCO (Commission européenne) et mesure d’exposition de l’OIT (2025).
 let MT=null,MTp=null;
 const sansAcc=x=>x.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
-function chargerM(){if(!MTp)MTp=fetch('data/metiers.json').then(r=>r.json()).then(d=>{d.m.forEach(x=>x.push(sansAcc(x[0])));MT=d;return d});return MTp}
+function chargerM(){if(!MTp)MTp=fetch('data/metiers.json').then(r=>r.json()).then(d=>{d.m.forEach(x=>x.k=sansAcc(x[0]));MT=d;return d});return MTp}
 const NIV=['Non exposé','Exposition minimale','Exposé, niveau 1 sur 4','Exposé, niveau 2 sur 4','Exposé, niveau 3 sur 4','Exposé, niveau 4 sur 4 (le plus fort)'];
 function chercherM(v){const z=document.getElementById('res-m');if(!z)return;const q=sansAcc(v.trim());document.getElementById('fiche-m').innerHTML='';
   if(q.length<2){z.innerHTML='';return}
-  chargerM().then(d=>{const mots=q.split(/\s+/);const r=d.m.filter(x=>mots.every(w=>x[2].includes(w))).sort((a,b)=>(a[2].startsWith(q)?0:1)-(b[2].startsWith(q)?0:1)||a[0].length-b[0].length).slice(0,8);
-    z.innerHTML=r.length?r.map(x=>`<li><button type="button" data-m="${esc(x[0])}" data-c="${x[1]}">${esc(x[0])}<span class="g">${esc(d.g[x[1]].fr)}</span></button></li>`).join(''):'<li class="small">Aucun métier trouvé. Essayez un autre mot.</li>'})}
+  chargerM().then(d=>{const mots=q.split(/\s+/);const r=d.m.filter(x=>mots.every(w=>x.k.includes(w))).sort((a,b)=>(a.k.startsWith(q)?0:1)-(b.k.startsWith(q)?0:1)||a[0].length-b[0].length).slice(0,8);
+    z.innerHTML=r.length?r.map(x=>`<li><button type="button" data-m="${esc(x[0])}" data-c="${x[1]}" data-a="${x[2]??''}" data-ak="${x[3]||''}">${esc(x[0])}<span class="g">${esc(d.g[x[1]].fr)}</span></button></li>`).join(''):'<li class="small">Aucun métier trouvé. Essayez un autre mot.</li>'})}
 const virg=n=>String(n).replace('.',',');
+function usageM(a,ak){const t='<h4 style="margin:18px 0 4px">Ce que l’on observe déjà : l’usage réel de Claude</h4>';
+  if(a===''||a==null)return t+'<p class="small">Pas de mesure d’usage disponible pour ce métier.</p>';const v=+a;
+  return t+`<div class="chance"><span class="pc" style="font-size:40px">${virg(v)}</span><span class="mots">sur 1</span></div>
+   <div class="barm" role="img" aria-label="Usage observé ${virg(v)} sur 1"><b style="left:calc(${v*100}% - 2px)"></b></div><div class="barm-l"><span>0 · pas d’usage observé</span><span>1 · tout le métier</span></div>
+   <p class="small">Part du temps de travail de ce métier pour laquelle des personnes utilisent déjà Claude dans leur travail (usage qui fait la tâche compté en entier, usage qui aide compté pour moitié). Mesure publiée par Anthropic, l’entreprise qui fait Claude, sur des conversations d’août et novembre 2025, pour ${ak==='e'?'le métier américain équivalent':ak==='p'?'le métier américain le plus proche':'un métier américain voisin, plus large ou plus étroit'}. Elle ne dit rien de ce qui se passe en France.</p>`}
 function scM(x,f){const T=MT.meta.sc,lien=id=>{const r=T[id]||{t:id},v=D.scs[id]||{};const l=(k,x)=>x?`<p><b>${k}</b> ${esc(x)}</p>`:'';
     return `<li><details class="sc-d"><summary>${esc(v.t||r.t)}</summary><div>${l('Ce qu’il dit :',r.dit||v.m)}${l('Sa limite :',v.o)}${l('Porté par :',r.par)}${l('Échéance :',r.ech)}${l('Probabilité publiée :',r.p)}${r.p?'':'<p class="small">Pas de probabilité calibrée pour ce scénario.</p>'}${r.ref?`<p class="small">Référence : ${esc([r.ref.a,r.ref.t,r.ref.d].filter(Boolean).join(', '))}${r.ref.u?` · <a href="${esc(r.ref.u)}" rel="noopener" target="_blank">lire</a>`:''}</p>`:''}</div></details></li>`};
   const site=f?[...new Set(f.pr.flatMap(p=>p.sc||[]))]:[];const prop=(x.sc||[]).filter(id=>!site.includes(id));const gen=MT.meta.general.filter(id=>!site.includes(id)&&!prop.includes(id));
@@ -306,18 +311,19 @@ function scM(x,f){const T=MT.meta.sc,lien=id=>{const r=T[id]||{t:id},v=D.scs[id]
   if(site.length)h+=`<p class="small" style="margin:0">Liés par le site aux tâches de « ${esc(f.t)} » :</p><ul class="sc-m">${site.slice(0,5).map(lien).join('')}</ul>`;
   if(prop.length)h+=`<p class="small" style="margin:0">Rapprochés de ce groupe de métiers (proposition de Bascule IA, à relire) :</p><ul class="sc-m">${prop.map(lien).join('')}</ul>`;
   h+=`<p class="small" style="margin:0">Sur l’emploi en général :</p><ul class="sc-m">${gen.map(lien).join('')}</ul>`;return h}
-function ficheM(nom,c){const x=MT.g[c],f=x.fn&&D.fn.find(y=>y.id===x.fn);document.getElementById('res-m').innerHTML='';
+function ficheM(nom,c,a,ak){const x=MT.g[c],f=x.fn&&D.fn.find(y=>y.id===x.fn);document.getElementById('res-m').innerHTML='';
   const lo=Math.max(0,x.s-x.sd),hi=Math.min(1,x.s+x.sd);
   document.getElementById('fiche-m').innerHTML=`<h3>${esc(nom)}</h3><p class="small" style="margin:0">Groupe de métiers : ${esc(x.fr)} (code international ${c})</p>
    <div class="chance"><span class="pc">${virg(x.s)}</span><span class="mots">sur 1 · ${esc(NIV[x.gr])}</span></div>
    <div class="barm" role="img" aria-label="Exposition moyenne ${virg(x.s)} sur 1"><i style="left:${lo*100}%;width:${(hi-lo)*100}%"></i><b style="left:calc(${x.s*100}% - 2px)"></b></div><div class="barm-l"><span>0 · peu exposé</span><span>1 · très exposé</span></div>
    <p class="small">Pour chacune des ${x.n} tâches de ce groupe, l’OIT estime la part que l’IA générative pourrait faire, de 0 (rien) à 1 (tout) ; le trait noir est la moyenne, la ligne fine dessous l’écart entre les tâches. La couleur dit le degré d’exposition, pas si c’est bon ou mauvais. <b>Exposé ne veut pas dire remplacé</b> : c’est un potentiel technique, pas une prévision de pertes d’emploi.</p>
+   ${usageM(a,ak)}
    ${f?`<p class="note">Dans ce site, ce métier se rattache à la fonction « ${esc(f.t)} » (rapprochement proposé par Bascule IA).</p><p><button class="btn plein" type="button" data-fnm="${f.id}">Voir les tâches et décisions de « ${esc(f.t)} »</button></p>`:`<p class="note">Ce métier n’est pas encore relié aux tâches et décisions documentées par le site. Vous pouvez poursuivre la ligne par un enjeu qui le concerne.</p><p>${[x.cq,'CQ-EMPLOI'].filter((v,i,t)=>v&&t.indexOf(v)===i).map((id,i)=>{const c=D.cq.find(y=>y.id===id);return c?`<button class="btn ${i?'':'plein'}" type="button" data-cqm="${id}" style="margin:0 8px 8px 0">Poursuivre par « ${esc(c.t)} »</button>`:''}).join('')}</p>`}
    ${scM(x,f)}
-   <p class="src-m">Source : OIT, <a href="https://doi.org/10.54394/HETP0387" rel="noopener">Generative AI and Jobs</a>, 2025 (CC BY 4.0) ; adaptation non approuvée par l’OIT. Noms des métiers : <a href="https://esco.ec.europa.eu/fr" rel="noopener">ESCO</a>, Commission européenne.</p>`}
+   <p class="src-m">Source : OIT, <a href="https://doi.org/10.54394/HETP0387" rel="noopener">Generative AI and Jobs</a>, 2025 (CC BY 4.0) ; adaptation non approuvée par l’OIT. Noms des métiers : <a href="https://esco.ec.europa.eu/fr" rel="noopener">ESCO</a>, Commission européenne. Usage observé : <a href="https://www.anthropic.com/research/labor-market-impacts" rel="noopener">Anthropic Economic Index</a>, mars 2026 (CC BY) ; correspondance avec les métiers américains : table ESCO–O*NET (ESCO et ministère du Travail américain, 2022).</p>`}
 document.addEventListener('input',e=>{if(e.target.id==='cherche-m')chercherM(e.target.value)});
 document.addEventListener('focusin',e=>{if(e.target.id==='cherche-m')chargerM()});
-document.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b){ficheM(b.dataset.m,b.dataset.c);return}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b){ficheM(b.dataset.m,b.dataset.c,b.dataset.a,b.dataset.ak);return}
   const f=e.target.closest('[data-fnm]');if(f){S.fn=f.dataset.fnm;dernier='fn';vue(true);return}
   const q=e.target.closest('[data-cqm]');if(q){S.mode='cq';S.fn=S.pr=S.ch=S.ev=null;S.cq=q.dataset.cqm;dernier='cq';vue(true);document.getElementById('rail').scrollIntoView({behavior:RM?'auto':'smooth'})}});
 window.Ligne={S,vue,choisir:(v)=>{const o=[...document.querySelectorAll('.opt')].find(x=>x.dataset.v===v)||document.querySelectorAll('.opt')[+v];if(o)choisir(o)}};
