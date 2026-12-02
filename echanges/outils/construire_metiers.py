@@ -33,6 +33,13 @@ SCM={
  '91':['SC-041','SC-050'],'92':['SC-049'],'93':['SC-046','SC-048'],'94':['SC-041'],'95':['SC-050'],'96':['SC-050'],
 }
 GENERAL=['SC-117','SC-129','SC-134']
+# Enjeu (famille de conséquences du site) par lequel poursuivre la ligne pour un métier non relié aux 12 fonctions.
+CQM={'22':'CQ-SANTE','32':'CQ-SANTE','53':'CQ-SANTE','23':'CQ-EDUCATION','21':'CQ-SCIENCES','264':'CQ-POUVOIR','54':'CQ-POUVOIR',
+ '6':'CQ-INDUSTRIE','7':'CQ-INDUSTRIE','8':'CQ-INDUSTRIE','93':'CQ-INDUSTRIE','52':'CQ-SERVICES','51':'CQ-SERVICES','42':'CQ-SERVICES'}
+def cqm(c):
+    for n in (3,2,1):
+        if c[:n] in CQM: return CQM[c[:n]]
+    return None
 def scm(c):
     for n in (3,2,1):
         if c[:n] in SCM: return SCM[c[:n]]
@@ -49,6 +56,7 @@ for c,v in G.items():
     t=taches[c];g[c]={'fr':E[c]['fr'],'s':v['s'],'sd':v['sd'],'gr':GR[v['gr']],'n':len(t),'h':sum(x>=0.5 for x in t)}
     if c in FN: g[c]['fn']=FN[c]
     if scm(c): g[c]['sc']=scm(c)
+    if cqm(c): g[c]['cq']=cqm(c)
     noms={E[c]['fr']}|set(E[c]['metiers'])
     for n in sorted(noms): M.append([n,c])
 meta={'date':'2026-12-01','sources':{
@@ -59,7 +67,15 @@ meta={'date':'2026-12-01','sources':{
 SC=json.load(open(sys.argv[4]))['entries'];T={e['id']:(e.get('title_fr') or e['title']) for e in SC}
 used=set(GENERAL)|{x for v in g.values() for x in v.get('sc',[])}
 assert used<=set(T),used-set(T)
-meta['sc']={k:T[k] for k in sorted(used)};meta['general']=GENERAL
+E2={e['id']:e for e in SC}
+def resume(k):
+    e=E2[k];h=e.get('horizon') or {};pr=e.get('probability') or {};ps=(e.get('primary_sources') or [{}])[0]
+    ech=str(h.get('median') or '') or ('–'.join(str(x) for x in (h.get('earliest'),h.get('latest')) if x))
+    r={'t':T[k],'dit':h.get('as_stated'),'par':e.get('reference_lead'),'ech':ech.replace('.0','')}
+    if pr and pr.get('as_stated'): r['p']=pr['as_stated']+' : '+(pr.get('event') or '')+' ('+(pr.get('stated_by') or '')+')'
+    if ps: r['ref']={'t':ps.get('title'),'a':ps.get('author'),'d':ps.get('date'),'u':ps.get('url')}
+    return r
+meta['sc']={k:resume(k) for k in sorted(used)};meta['general']=GENERAL
 meta['sources']['scenarios']='Rapprochement entre groupes de métiers et scénarios du référentiel : proposé par Bascule IA, à relire'
 json.dump({'meta':meta,'g':g,'m':M},open(out,'w'),ensure_ascii=False,separators=(',',':'))
 print(len(g),len(M),sum('fn' in x for x in g.values()),set(FN)-set(G))
