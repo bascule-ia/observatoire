@@ -43,6 +43,8 @@ Pour chaque activité (12 fonctions communes à toute organisation) et chaque en
 
 ## Licence et citation
 
+Version archivée et citable : DOI [10.5281/zenodo.24751081](https://doi.org/10.5281/zenodo.24751081).
+
 Textes, analyses et données originales : [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Citer « Bascule IA, par Clément RICHIN », avec un lien vers la source, et indiquer les modifications. Les études et données de tiers citées gardent leurs propres conditions.
 
 Code et version à jour : [github.com/bascule-ia/observatoire](https://github.com/bascule-ia/observatoire). Corrections et sources : bouton « Proposer une correction ou une source » sur chaque fiche du site, ou contact@bascule-ia.org.

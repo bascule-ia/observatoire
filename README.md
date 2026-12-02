@@ -22,6 +22,10 @@ Commencer par [AGENTS.md](AGENTS.md). On y trouve la carte du système, les fich
 
 Chaque fiche du site a un lien « Proposer une correction ou une source », qui ouvre ici une demande déjà remplie. Voir [CONTRIBUER.md](CONTRIBUER.md).
 
+## Citer
+
+Version archivée sur Zenodo (DOI valable pour toutes les versions) : [10.5281/zenodo.24751081](https://doi.org/10.5281/zenodo.24751081). GitHub propose aussi « Cite this repository » à partir de CITATION.cff.
+
 ## Licences
 
 - Code : [MIT](LICENSE).
