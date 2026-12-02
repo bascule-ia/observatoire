@@ -94,7 +94,7 @@ for c,v in G.items():
     for u,n in sorted([[None,E[c]['fr']]]+[x if isinstance(x,list) else [None,x] for x in E[c]['metiers']],key=lambda x:x[1]):
         if n in vus: continue
         vus.add(n);a=AEI.get(u)
-        M.append([n,c]+([a[0],a[1]] if a else []))
+        M.append([n,c]+([a[0],a[1]] if a else ([None,'g'] if u is None else [])))
 meta={'date':'2026-12-01','sources':{
  'oit':'Gmyrek P., Berg J. et al., 2025, Generative AI and Jobs: A Refined Global Index of Occupational Exposure, ILO Working Paper 140, © OIT, CC BY 4.0, https://doi.org/10.54394/HETP0387 ; scores : https://github.com/pgmyrek/2025_GenAI_scores_ISCO08',
  'esco':'ESCO, Commission européenne (classification européenne des aptitudes, compétences, certifications et professions), libellés français, API https://ec.europa.eu/esco/api, réutilisation libre avec mention de la source',
