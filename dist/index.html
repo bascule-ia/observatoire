@@ -77,8 +77,15 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
 .res-m{list-style:none;margin:8px 0 0;padding:0}
 .res-m button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:9px 2px;cursor:pointer}
 .res-m button:hover{background:var(--soft)}.res-m .g{display:block;font-size:14px;color:var(--muted)}
-.fiche-m h3{margin:14px 0 2px;font-size:24px}.fiche-m .bar{max-width:420px}
-.ou{margin:0 0 10px;color:var(--muted)}
+.fiche-m h3{margin:14px 0 2px;font-size:24px}
+.barm{position:relative;height:14px;max-width:420px;margin:8px 0 4px;background:linear-gradient(90deg,#3d9a5b,#d9b33a 50%,#c8503b)}
+.barm b{position:absolute;top:-6px;bottom:-6px;width:4px;background:var(--ink);box-shadow:0 0 0 2px var(--paper)}
+.barm i{position:absolute;top:20px;height:3px;background:var(--ink);opacity:.45}
+.barm-l{display:flex;justify-content:space-between;max-width:420px;font-size:14px;color:var(--muted);margin:12px 0 10px}
+.src-m{font-size:11px;line-height:1.4;color:var(--muted);margin:14px 0 0}
+.sc-m{margin:6px 0 14px;padding-left:20px}.sc-m li{margin:4px 0}
+.fonctions{margin:4px 0 0}.fonctions summary{cursor:pointer;font-weight:700;padding:10px 0;color:var(--muted)}.fonctions[open] summary{margin-bottom:10px}
+
 /* le résultat */
 .res h2{max-width:28ch}
 .chance{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:14px 0 8px}
@@ -204,7 +211,7 @@ function courante(){const E=etapes();for(const [k] of E){if(k==='res')return 're
 function libelle(k){switch(k){case 'mode':return S.mode==='act'?'Mon activité':'La société';case 'fn':return fnO().t;case 'pr':return prO().t;
   case 'cq':return cqO().t;case 'ch':return chemO().t;case 'ev':return D.ev[S.ev].t}}
 
-function entrees(){const z=$('#entrees');z.classList.toggle('attente',!S.mode);z.innerHTML=[['cq','Par conséquence','Qu’est-ce qui peut changer pour nous ?','Emploi, revenus, pouvoir, santé… quinze familles d’effets.'],['act','Par activité','Qu’est-ce qui peut changer dans mon activité ?','Douze fonctions communes à toute organisation, et leurs tâches.']].map(([v,k,t,d])=>`<button class="entree" data-mode="${v}" aria-pressed="${S.mode===v}"><span class="k">${k}</span><span class="t">${t}</span><span class="d">${d}</span></button>`).join('')}
+function entrees(){const z=$('#entrees');z.classList.toggle('attente',!S.mode);z.innerHTML=[['cq','Par conséquence','Qu’est-ce qui peut changer pour nous ?','Emploi, revenus, pouvoir, santé… quinze familles d’effets.'],['act','Par activité','Qu’est-ce qui peut changer dans mon activité ?','Votre métier parmi plus de 3 000, et ce que l’IA peut y changer.']].map(([v,k,t,d])=>`<button class="entree" data-mode="${v}" aria-pressed="${S.mode===v}"><span class="k">${k}</span><span class="t">${t}</span><span class="d">${d}</span></button>`).join('')}
 function rail(){const E=etapes().filter(([k])=>k!=='mode'),c=courante();if(!S.mode){$('#rail').innerHTML='';$('#rail').hidden=true;return}$('#rail').hidden=false;const i=E.findIndex(([k])=>k===c);const r=$('#rail');r.style.setProperty('--n',E.length);
   r.innerHTML='<span class="fill"></span>'+E.map(([k,l],j)=>{const v=j<i&&k!=='res'?libelle(k):'';
     return `<button class="st ${j<i?'done':j===i?'now':'futur'}" ${j<i?`data-back="${k}"`:'tabindex="-1"'} aria-label="${esc(l)}${v?' : '+esc(v)+', changer ce choix':''}"><i></i><span>${esc(l)}</span>${v?`<span class="val" data-val="${k}">${esc(v)}</span>`:''}</button>`}).join('');
@@ -224,7 +231,7 @@ const g=(mot,k)=>`<button type="button" class="mot" data-mot="${k}">${mot}</butt
 function question(k){
   let h='',aide='',o=[],note='';
   if(k==='mode')return '<span id="q"></span>';
-  if(k==='fn'){h='Quel métier ou quel service ?';aide='<div class="metier"><label for="cherche-m">Cherchez votre métier</label><input id="cherche-m" type="search" placeholder="Infirmier, comptable, chauffeur, enseignant…" autocomplete="off"><ul class="res-m" id="res-m"></ul><div class="fiche-m" id="fiche-m"></div></div><p class="ou">Ou choisissez l’une des douze fonctions que l’on retrouve dans presque toutes les organisations :</p>';
+  if(k==='fn'){h='Quel est votre métier ?';aide='<div class="metier"><label for="cherche-m">Tapez le nom de votre métier</label><input id="cherche-m" type="search" placeholder="Infirmier, comptable, chauffeur, enseignant…" autocomplete="off"><ul class="res-m" id="res-m"></ul><div class="fiche-m" id="fiche-m"></div></div>';
     o=D.fn.map((f,i)=>opt(i,f.id,f.t,f.pr.map(p=>p.t).join(', '),''))}
   if(k==='pr'){h='Quelle tâche ?';aide='Choisissez ce qui se fait au quotidien dans ce métier.';
     o=fnO().pr.map((p,i)=>opt(i,p.id,p.t,'',pl(p.ch.length,'décision possible')))}
@@ -237,7 +244,8 @@ function question(k){
   if(k==='ev'){const P=pool();h='Qu’est-ce qui peut arriver ?';aide='Chaque '+g('événement','evenement')+' est précis et daté. Le chiffre est sa '+g('probabilité','probabilite')+' : la chance qu’il se produise, selon les sources réunies.';
     if(P.trans)note='Ce chemin n’a pas encore d’événement chiffré à lui seul. Voici ce qui concerne toute la tâche, quel que soit le choix.';
     o=P.ev.map((id,i)=>{const e=D.ev[id],q=probEv(e);return opt(i,id,e.t,e.d,q?`<b>${q.p} %</b> ${mots(q.p)} · ${esc(e.ech||'')}`:'Probabilité non estimée')})}
-  return `<div class="q" id="q"><h2>${h}</h2>${k==='fn'?aide:`<p class="aide">${aide}</p>`}${note?`<p class="note">${esc(note)}</p>`:''}<ul class="opts">${o.join('')}</ul></div>`;
+  if(k==='fn')return `<div class="q" id="q"><h2>${h}</h2>${aide}<details class="fonctions"><summary>Ou parcourir les douze fonctions communes à toute organisation</summary><ul class="opts">${o.join('')}</ul></details></div>`;
+  return `<div class="q" id="q"><h2>${h}</h2><p class="aide">${aide}</p>${note?`<p class="note">${esc(note)}</p>`:''}<ul class="opts">${o.join('')}</ul></div>`;
 }
 function resultat(){const e=D.ev[S.ev],q=probEv(e);const dec=S.mode==='act'?D.dec[S.ch]:null;
   const lst=(a,f)=>a&&a.length?'<ul>'+a.map(f).join('')+'</ul>':'<p class="small">Non documenté à ce jour.</p>';
@@ -290,14 +298,21 @@ function chercherM(v){const z=document.getElementById('res-m');if(!z)return;cons
   chargerM().then(d=>{const mots=q.split(/\s+/);const r=d.m.filter(x=>mots.every(w=>x[2].includes(w))).sort((a,b)=>(a[2].startsWith(q)?0:1)-(b[2].startsWith(q)?0:1)||a[0].length-b[0].length).slice(0,8);
     z.innerHTML=r.length?r.map(x=>`<li><button type="button" data-m="${esc(x[0])}" data-c="${x[1]}">${esc(x[0])}<span class="g">${esc(d.g[x[1]].fr)}</span></button></li>`).join(''):'<li class="small">Aucun métier trouvé. Essayez un autre mot.</li>'})}
 const virg=n=>String(n).replace('.',',');
+function scM(x,f){const T=MT.meta.sc,lien=id=>`<li><a href="scenarios/${id.toLowerCase()}.html">${esc((D.scs[id]&&D.scs[id].t)||T[id]||id)}</a></li>`;
+  const site=f?[...new Set(f.pr.flatMap(p=>p.sc||[]))]:[];const prop=(x.sc||[]).filter(id=>!site.includes(id));const gen=MT.meta.general.filter(id=>!site.includes(id)&&!prop.includes(id));
+  let h='<h4 style="margin:18px 0 4px">Les scénarios qui concernent ce métier</h4>';
+  if(site.length)h+=`<p class="small" style="margin:0">Liés par le site aux tâches de « ${esc(f.t)} » :</p><ul class="sc-m">${site.slice(0,5).map(lien).join('')}</ul>`;
+  if(prop.length)h+=`<p class="small" style="margin:0">Rapprochés de ce groupe de métiers (proposition de Bascule IA, à relire) :</p><ul class="sc-m">${prop.map(lien).join('')}</ul>`;
+  h+=`<p class="small" style="margin:0">Sur l’emploi en général :</p><ul class="sc-m">${gen.map(lien).join('')}</ul>`;return h}
 function ficheM(nom,c){const x=MT.g[c],f=x.fn&&D.fn.find(y=>y.id===x.fn);document.getElementById('res-m').innerHTML='';
   const lo=Math.max(0,x.s-x.sd),hi=Math.min(1,x.s+x.sd);
   document.getElementById('fiche-m').innerHTML=`<h3>${esc(nom)}</h3><p class="small" style="margin:0">Groupe de métiers : ${esc(x.fr)} (code international ${c})</p>
    <div class="chance"><span class="pc">${virg(x.s)}</span><span class="mots">sur 1 · ${esc(NIV[x.gr])}</span></div>
-   <div class="bar" role="img" aria-label="Exposition moyenne ${virg(x.s)} sur 1"><i style="left:${lo*100}%;width:${(hi-lo)*100}%"></i><b style="left:calc(${x.s*100}% - 2px)"></b></div>
-   <p class="small">Pour chacune des ${x.n} tâches de ce groupe, l’OIT estime la part que l’IA générative pourrait faire, de 0 (rien) à 1 (tout) ; le chiffre est la moyenne, la zone grise l’écart entre les tâches. <b>Exposé ne veut pas dire remplacé</b> : c’est un potentiel technique, pas une prévision de pertes d’emploi.</p>
+   <div class="barm" role="img" aria-label="Exposition moyenne ${virg(x.s)} sur 1"><i style="left:${lo*100}%;width:${(hi-lo)*100}%"></i><b style="left:calc(${x.s*100}% - 2px)"></b></div><div class="barm-l"><span>0 · peu exposé</span><span>1 · très exposé</span></div>
+   <p class="small">Pour chacune des ${x.n} tâches de ce groupe, l’OIT estime la part que l’IA générative pourrait faire, de 0 (rien) à 1 (tout) ; le trait noir est la moyenne, la ligne fine dessous l’écart entre les tâches. La couleur dit le degré d’exposition, pas si c’est bon ou mauvais. <b>Exposé ne veut pas dire remplacé</b> : c’est un potentiel technique, pas une prévision de pertes d’emploi.</p>
    ${f?`<p class="note">Dans ce site, ce métier se rattache à la fonction « ${esc(f.t)} » (rapprochement proposé par Bascule IA).</p><p><button class="btn plein" type="button" data-fnm="${f.id}">Voir les tâches et décisions de « ${esc(f.t)} »</button></p>`:`<p class="note">Ce métier n’est pas encore relié aux tâches et décisions documentées par le site. La mesure ci-dessus vient de l’OIT.</p>`}
-   <p class="small">Source : OIT, <a href="https://doi.org/10.54394/HETP0387" rel="noopener">Generative AI and Jobs</a>, 2025 (CC BY 4.0) ; adaptation non approuvée par l’OIT. Noms des métiers : <a href="https://esco.ec.europa.eu/fr" rel="noopener">ESCO</a>, Commission européenne.</p>`}
+   ${scM(x,f)}
+   <p class="src-m">Source : OIT, <a href="https://doi.org/10.54394/HETP0387" rel="noopener">Generative AI and Jobs</a>, 2025 (CC BY 4.0) ; adaptation non approuvée par l’OIT. Noms des métiers : <a href="https://esco.ec.europa.eu/fr" rel="noopener">ESCO</a>, Commission européenne.</p>`}
 document.addEventListener('input',e=>{if(e.target.id==='cherche-m')chercherM(e.target.value)});
 document.addEventListener('focusin',e=>{if(e.target.id==='cherche-m')chargerM()});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b){ficheM(b.dataset.m,b.dataset.c);return}
