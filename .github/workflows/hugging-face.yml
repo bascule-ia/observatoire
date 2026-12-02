@@ -1,0 +1,48 @@
+# Recopie les données de référence vers https://huggingface.co/datasets/bascule-ia/observatoire
+# à chaque changement sur main. Nécessite le secret HF_TOKEN (jeton Hugging Face en écriture).
+name: Données vers Hugging Face
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'dist/exports-v13/**'
+      - 'referentiel/**'
+      - 'hugging-face/**'
+      - '.github/workflows/hugging-face.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  envoyer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Préparer le paquet
+        run: |
+          mkdir -p paquet/data
+          cp hugging-face/README.md paquet/
+          cp dist/exports-v13/*.csv dist/exports-v13/*.md dist/exports-v13/observatoire.json paquet/data/
+          cp referentiel/scenarios-top100.json paquet/data/
+          ls paquet/data | wc -l
+      - name: Envoyer vers Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo "Secret HF_TOKEN absent : envoi ignoré."; exit 0; fi
+          pip install --quiet "huggingface_hub>=0.26,<1"
+          python - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          HfApi(token=os.environ["HF_TOKEN"]).upload_folder(
+              repo_id="bascule-ia/observatoire", repo_type="dataset",
+              folder_path="paquet", path_in_repo=".",
+              delete_patterns=["data/*"],
+              commit_message="Mise à jour depuis GitHub " + os.environ["GITHUB_SHA"][:7],
+          )
+          PY
