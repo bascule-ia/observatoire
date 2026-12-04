@@ -1365,13 +1365,14 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 **À surveiller** · Hypothèse de l’observatoire.
 
 - **Plausibilité et conditions :** L'usage d'agents pourrait déplacer la tarification du siège vers la tâche.
-- **Objection ou limite :** Intégration, données et contrats peuvent maintenir d'autres modèles économiques.
+- **Objection ou limite :** Intégration, données et contrats peuvent maintenir d'autres modèles économiques ; construire soi-même n'est pas gratuit (développeurs expérimentés 19 % plus lents avec l'IA dans un essai randomisé) et les enquêtes de remplacement viennent d'acteurs intéressés ; le prix des abonnements, lui, monte (+16,4 % sur un an en juin 2026).
 - **Conséquences et décision :** Comparer des contrats complets et la possibilité de sortie.
 - **Signal proposé :** Contrats signés et coût par résultat réussi avec coûts annexes.
-- **Portée de vérification :** Recoupement de contexte ; attribution originale non validée par ce recoupement
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [Sam Altman — Three Observations](https://blog.samaltman.com/three-observations) · recoupement de contexte · Essai et hypothèses économiques.
 - [Solid Project](https://solidproject.org/) · recoupement de contexte · Présentation du projet.
+- [Vertice (inflation SaaS 2026) ; Retool, 2026 Build vs. Buy Report ; METR (essai randomisé, 2025)](https://vertice.one/insights/saas-inflation-rate) · source du dossier · Pages lues le 04/12/2026 ; McKinsey (32 %) à relire, page indisponible.
 
 ### SC-112 — Disparition du premier emploi
 

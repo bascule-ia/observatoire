@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "815269f48ca59d76d5497993dd423516e9026448a60a0d6f48a38ada3e61bc11",
+  "canonical_sha256": "2af1ed1d2afc4f6143fd011ba7029a3d641748ae85d832855a4c746ec9593d13",
   "hash_normalization": "CRLF to LF",
   "scope": "Évaluation éditoriale individuelle des 142 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
@@ -348,6 +348,12 @@
         "url": "https://www.nber.org/papers/w32966",
         "scope": "Textes NBER lus le 04/12/2026 ; courbe en J à relire",
         "finding": "IA générative à 39,5 % après deux ans contre 20 % pour internet et l'ordinateur ; au travail 27 % contre 25 % ; délais d'adoption de 45 ans en moyenne, en baisse, sans convergence de l'intensité d'usage."
+      },
+      "acheter-construire": {
+        "title": "Vertice (inflation SaaS 2026) ; Retool, 2026 Build vs. Buy Report ; METR (essai randomisé, 2025)",
+        "url": "https://vertice.one/insights/saas-inflation-rate",
+        "scope": "Pages lues le 04/12/2026 ; McKinsey (32 %) à relire, page indisponible",
+        "finding": "Abonnements +16,4 % sur un an en juin 2026 ; 35 % des clients de Retool ont remplacé au moins un logiciel par un outil fait maison ; développeurs expérimentés 19 % plus lents avec l'IA dans l'essai METR."
       }
     },
     "access_limits": [
@@ -3771,7 +3777,7 @@
       "nature_label": "Hypothèse de l’observatoire",
       "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
       "mechanism_and_conditions": "L'usage d'agents pourrait déplacer la tarification du siège vers la tâche.",
-      "objection_or_limit": "Intégration, données et contrats peuvent maintenir d'autres modèles économiques.",
+      "objection_or_limit": "Intégration, données et contrats peuvent maintenir d'autres modèles économiques ; construire soi-même n'est pas gratuit (développeurs expérimentés 19 % plus lents avec l'IA dans un essai randomisé) et les enquêtes de remplacement viennent d'acteurs intéressés ; le prix des abonnements, lui, monte (+16,4 % sur un an en juin 2026).",
       "proposed_signal": "Contrats signés et coût par résultat réussi avec coûts annexes.",
       "signal_status": "proposition_de_suivi_non_observation",
       "consequences_and_decision": "Comparer des contrats complets et la possibilité de sortie.",
@@ -3783,9 +3789,13 @@
         {
           "id": "solid",
           "role": "context"
+        },
+        {
+          "id": "acheter-construire",
+          "role": "direct"
         }
       ],
-      "evidence_scope": "Recoupement de contexte ; attribution originale non validée par ce recoupement",
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
       "probability_status": "not_quantified",
       "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
       "risk_severity": null,
@@ -3793,8 +3803,19 @@
       "historical_calibration": null,
       "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
       "family_ids": [],
-      "review_date": "2026-11-25",
-      "reviewer": "GPT via Codex — analyse éditoriale révisable"
+      "review_date": "2026-12-04",
+      "reviewer": "Claude (Anthropic) — réexamen du 04/12/2026 après nouvelles données (règle de Clément), analyse éditoriale révisable",
+      "previous_reviews": [
+        {
+          "review_date": "2026-11-25",
+          "reviewer": "GPT via Codex — analyse éditoriale révisable",
+          "objection_or_limit": "Intégration, données et contrats peuvent maintenir d'autres modèles économiques.",
+          "evidence_links": [
+            "~altman",
+            "~solid"
+          ]
+        }
+      ]
     },
     {
       "id": "SC-112",
