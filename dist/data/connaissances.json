@@ -13,6 +13,7 @@
    "SENAT",
    "SUERF",
    "SUERF-JOUR1",
+   "SUERF-JOUR2",
    "WEBINAIRES"
   ],
   "regles": [
@@ -59,6 +60,14 @@
     "objet": "Conférence MES–SUERF, jour 1 (3 décembre 2026) : 7 diapositives publiées, 7 documents ; une contradiction sur l'effet de l'IA sur les finances publiques ; aucune probabilité modifiée. Jour 2 attendu.",
     "controle_des_passages": {
      "donnée : passage retrouvé": 13,
+     "conclusion : passage retrouvé": 25
+    }
+   },
+   {
+    "date": "2026-12-04",
+    "famille": "SUERF-JOUR2",
+    "objet": "Conférence MES–SUERF, jour 2 (4 décembre 2026) : 5 diapositives publiées, 5 documents ; une contradiction sur l'effet de l'IA sur les effectifs ; aucune probabilité modifiée.",
+    "controle_des_passages": {
      "conclusion : passage retrouvé": 25
     }
    }
@@ -5316,6 +5325,136 @@
    "date_derniere_verification": "2026-12-04",
    "familles_de_veille": "SUERF-JOUR1",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0203",
+   "titre": "Good AI, Bad for Banks? (diapositives, conférence MES–SUERF du 4 décembre 2026)",
+   "auteurs": "Stefan Kerbl",
+   "institutions": "Oesterreichische Nationalbank (OeNB)",
+   "date_publication": "2026-12-04",
+   "url": "https://www.suerf.org/wp-content/uploads/2026/07/Stefan-Kerbl_-Good-AI-Bad-for-Banks_.pdf",
+   "doi": "",
+   "type": "présentation (diapositives)",
+   "langue": "anglais",
+   "perimetre_geographique": "Europe et États-Unis",
+   "methodologie": "Reprise de l'article OeNB FSR 50 (2025) et de sa version de travail (DOC-VEI-0163, 0164) : synthèse de cinq institutions, classement des risques, quatre scénarios, régressions sur le cours de Nvidia et étude d'événements. Seuls les éléments absents des versions de 2025 sont repris ici.",
+   "population_etudiee": "",
+   "conclusions_principales": "[scénario prospectif] Scénario 2 (IA rapide et puissante) : déplacement de travailleurs plus rapide que leur reconversion, demande soutenue par l'investissement dans les centres de données ; d'où, selon l'auteur, une inflation plus élevée à chaque niveau de chômage. L'auteur précise que les effets sur l'offre de travail et l'inflation sont des hypothèses de scénario. | [opinion d'expert] Argument de l'auteur sur l'exposition des banques : l'IA progresse le plus vite dans les domaines vérifiables (mathématiques, code), et les banques sont du logiciel, du numérique et de la confiance. | [résultat d'expérimentation] Résultat empirique résumé : preuves mixtes, le marché lui-même paraît incertain ; les petites banques européennes plutôt pénalisées. | [opinion d'expert] Une société qui s'adapte à la technologie est mieux placée pour transformer les gains de productivité en production supplémentaire, ce qui sert la stabilité financière.",
+   "limites_methodologiques": "Diapositives d'un travail publié en 2025 ; aucune nouvelle estimation empirique (données arrêtées en 2024-2025). Le graphique sur la durée des tâches réussies par l'IA reprend des valeurs METR dont les plus récentes sont, selon la diapositive elle-même, déduites via le site AI 2027 Tracker : non repris.",
+   "incertitudes": "Le canal d'inflation est une hypothèse de scénario, pas une estimation.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-VEI-OESTERREICHISCHE-NATIONALBANK-OENB | ACT-VEI-STEFAN-KERBL | ACT-VEI-SUERF-THE-EUROPEAN-MONEY-AND-FINANCE-FOR",
+   "scenarios_associes": "SC-020 | SC-108 | SC-144",
+   "statut_acces": "acquis (diapositives publiées en entier par SUERF)",
+   "transcription": "non (diapositives seulement ; intervention orale non enregistrée exploitable)",
+   "conditions_reutilisation": "Diapositives publiées par SUERF ; droits des auteurs ; citation courte",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "SUERF-JOUR2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0204",
+   "titre": "AI adoption, productivity and employment: Evidence from European firms (diapositives, conférence MES–SUERF du 4 décembre 2026)",
+   "auteurs": "Iñaki Aldasoro | Leonardo Gambacorta | Rozalia Pal | Debora Revoltella | Christoph Weiss | Marcin Wolski",
+   "institutions": "Banque européenne d'investissement (BEI) | BRI",
+   "date_publication": "2026-12-04",
+   "url": "https://www.suerf.org/wp-content/uploads/2026/07/Marcin-Wolski.pdf",
+   "doi": "",
+   "type": "présentation (diapositives)",
+   "langue": "anglais",
+   "perimetre_geographique": "UE et États-Unis",
+   "methodologie": "Enquête BEI sur l'investissement (EIBIS, environ 12 500 entreprises, UE-27, Royaume-Uni et États-Unis) appariée à ORBIS ; adoption de l'IA des entreprises de l'UE approchée par celle de cinq pairs américains comparables ; tests placebo ; scénarios illustratifs d'adoption nulle, actuelle ou totale. Complète le document de travail déjà dans la base (DOC-VEI-0108, 0179), lu jusqu'ici par extraits.",
+   "population_etudiee": "Entreprises non financières de 5 salariés et plus (NACE C-J)",
+   "conclusions_principales": "[résultat d'expérimentation] Les entreprises qui adoptent l'IA ont une productivité du travail supérieure d'environ 4 %. | [scénario prospectif] Ordre de grandeur agrégé (scénarios illustratifs, 2019-2024) : avec l'adoption effective, environ 0,3 point de productivité du travail par an ; si toutes les entreprises adoptaient, environ 1,2 point par an. | [résultat d'expérimentation] Les gains se concentrent dans les entreprises moyennes et grandes, avec un risque de fragmentation économique et régionale accrue. | [résultat d'expérimentation] Les dividendes de l'IA dépendent de l'investissement immatériel complémentaire, surtout l'intégration logicielle et la formation. | [résultat d'expérimentation] Première estimation sur l'IA générative (enquête EIBIS 2026) : effet sur la productivité présenté par taille d'entreprise, visiblement concentré dans les grandes entreprises (valeurs lues sur le graphique, non reprises). | [donnée statistique] Les dirigeants interrogés à l'été 2026 au Royaume-Uni, aux États-Unis, en Australie et en Allemagne attendent de l'IA des effets légèrement négatifs sur leurs effectifs à trois ans (enquêtes citées : « Firm Data on AI », Yotzov et al., octobre 2026). | [opinion d'expert] Lecture des auteurs : un gain significatif mais réaliste, dans la moyenne des prévisions macroéconomiques plutôt que « révolutionnaire » ; pas de recul net de l'emploi à court terme.",
+   "limites_methodologiques": "Productivité mesurée en chiffre d'affaires par salarié ; identification par les pairs américains (hypothèse d'exogénéité) ; effets de long terme non estimés ; scénarios agrégés illustratifs. Les chiffres d'enquêtes auprès des dirigeants sont des attentes, pas des mesures.",
+   "incertitudes": "Les auteurs rappellent que les estimations de l'effet de l'IA sur la productivité varient fortement d'une étude à l'autre.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-FIN-BRI | ACT-VEI-BANQUE-EUROPEENNE-D-INVESTISSEMENT-BEI | ACT-VEI-INAKI-ALDASORO | ACT-VEI-MARCIN-WOLSKI | ACT-VEI-SUERF-THE-EUROPEAN-MONEY-AND-FINANCE-FOR",
+   "scenarios_associes": "SC-013 | SC-016 | SC-101 | SC-118",
+   "statut_acces": "acquis (diapositives publiées en entier par SUERF)",
+   "transcription": "non (diapositives seulement ; intervention orale non enregistrée exploitable)",
+   "conditions_reutilisation": "Diapositives publiées par SUERF ; droits des auteurs ; citation courte",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "SUERF-JOUR2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0205",
+   "titre": "The Macroeconomics of AI Diffusion (diapositives, conférence MES–SUERF du 4 décembre 2026)",
+   "auteurs": "Helen Popper | Christoph Schult",
+   "institutions": "Santa Clara University | Institut de Halle pour la recherche économique (IWH)",
+   "date_publication": "2026-12-04",
+   "url": "https://www.suerf.org/wp-content/uploads/2026/07/Helen-Popper-AI-Macro-ESM.pdf",
+   "doi": "",
+   "type": "présentation (diapositives)",
+   "langue": "anglais",
+   "perimetre_geographique": "Modèle théorique (sans pays)",
+   "methodologie": "Modèle d'équilibre général où un producteur d'IA choisit la part de son IA qu'il garde pour son propre laboratoire (apprentissage qui baisse ses coûts futurs) et le prix auquel il vend le reste ; simulations de transition.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait observé] Point de départ cité par les auteurs : selon le prospectus d'introduction en bourse d'Anthropic (17 novembre 2026), chaque version de Claude aide à construire la suivante, et Claude aurait écrit plus de 90 % des contributions au code d'Anthropic en septembre (affirmation de l'entreprise, non vérifiée). | [scénario prospectif] Dans le modèle, l'apprentissage pousse le producteur à garder davantage d'IA pour lui-même : l'IA peut devenir moins chère et pourtant se diffuser lentement. | [scénario prospectif] Dans les simulations, les profits du producteur d'IA réagissent beaucoup plus que les salaires : avec des intrants substituables, profits multipliés par plus de cinq sur la période simulée, prime salariale des spécialistes en hausse d'environ 12 %. | [scénario prospectif] Le taux d'intérêt réel monte davantage quand l'adoption est plus rapide.",
+   "limites_methodologiques": "Modèle théorique calibré à titre d'exemple ; périodes non datées ; papier non public (à demander aux auteurs). La statistique sur le code d'Anthropic vient de l'entreprise elle-même.",
+   "incertitudes": "Les résultats dépendent des élasticités supposées entre intrants.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-VEI-HELEN-POPPER | ACT-VEI-SUERF-THE-EUROPEAN-MONEY-AND-FINANCE-FOR",
+   "scenarios_associes": "SC-005 | SC-013 | SC-016 | SC-092",
+   "statut_acces": "acquis (diapositives publiées en entier par SUERF)",
+   "transcription": "non (diapositives seulement ; intervention orale non enregistrée exploitable)",
+   "conditions_reutilisation": "Diapositives publiées par SUERF ; droits des auteurs ; citation courte",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "SUERF-JOUR2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0206",
+   "titre": "AI and SMEs: Technology Diffusion and Investment Intentions in Irish firms (diapositives, conférence MES–SUERF du 4 décembre 2026)",
+   "auteurs": "Tara McIndoe-Calder | Marta Alvaro-Taus | Yvonne Hayden",
+   "institutions": "Economic and Social Research Institute (ESRI, Irlande) | Enterprise Ireland | Ministère irlandais de l'Entreprise",
+   "date_publication": "2026-12-04",
+   "url": "https://www.suerf.org/wp-content/uploads/2026/07/Tara-McIndoe-Calder.pdf",
+   "doi": "",
+   "type": "présentation (diapositives)",
+   "langue": "anglais",
+   "perimetre_geographique": "Irlande (comparaison UE-27)",
+   "methodologie": "Enquête sur la demande de crédit (Credit Demand Survey) 2024 et 2025 du ministère irlandais des Finances, module IA ; échantillon représentatif de 3 008 micro, petites et moyennes entreprises ; modèles probit.",
+   "population_etudiee": "Micro, petites et moyennes entreprises irlandaises (moins de 250 salariés)",
+   "conclusions_principales": "[donnée statistique] L'adoption de l'IA par les PME irlandaises a progressé d'environ 70 % entre 2024 et 2025, plus vite que leurs intentions d'investir, qui atteignent 3 entreprises sur 10. | [donnée statistique] L'écart d'adoption entre grandes et petites entreprises persiste ; il se réduit lentement. | [résultat d'expérimentation] Les obstacles de connaissance (comprendre les bénéfices, usage par les pairs) pèsent sur l'adoption ; les obstacles opérationnels (réglementation, sécurité, compétences) pèsent surtout sur l'investissement. | [résultat d'expérimentation] Les entreprises qui utilisent l'IA plus intensément l'ont plus souvent formalisée et en sont plus souvent satisfaites.",
+   "limites_methodologiques": "Enquête déclarative ; un seul pays ; deux vagues seulement ; association statistique, pas causalité. Recherche financée par le ministère irlandais de l'Entreprise.",
+   "incertitudes": "non documenté",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-VEI-SUERF-THE-EUROPEAN-MONEY-AND-FINANCE-FOR | ACT-VEI-TARA-CALDER",
+   "scenarios_associes": "SC-016 | SC-137",
+   "statut_acces": "acquis (diapositives publiées en entier par SUERF)",
+   "transcription": "non (diapositives seulement ; intervention orale non enregistrée exploitable)",
+   "conditions_reutilisation": "Diapositives publiées par SUERF ; droits des auteurs ; citation courte",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "SUERF-JOUR2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0207",
+   "titre": "Artificial Intelligence, Human Capital Risk and Household Portfolio Choice (diapositives, conférence MES–SUERF du 4 décembre 2026)",
+   "auteurs": "Kristoffer Berg | Jane Danyu-Zhang | Luigi Dante Gaviano | Constantine Yannelis",
+   "institutions": "University of Cambridge | University of Oslo | University of Oxford | University of Oregon",
+   "date_publication": "2026-12-04",
+   "url": "https://www.suerf.org/wp-content/uploads/2026/07/Luigi-Dante-Gaviano.pdf",
+   "doi": "",
+   "type": "présentation (diapositives)",
+   "langue": "anglais",
+   "perimetre_geographique": "Norvège",
+   "methodologie": "Registres administratifs norvégiens reliés (2017-2024, 4,6 millions d'observations travailleur-année) ; exposition à l'IA par métier (Hampole et al., 2025) ; étude d'événement autour de la sortie de ChatGPT. Complète le document de travail déjà dans la base (DOC-VEI-0180), lu jusqu'ici par son résumé.",
+   "population_etudiee": "Salariés du secteur privé norvégien",
+   "conclusions_principales": "[résultat d'expérimentation] Les travailleurs des métiers plus exposés à l'IA détiennent plus souvent des actions (+0,9 point) et en plus grande quantité (+1,8 %), surtout les jeunes (+1,0 point contre +0,4 pour les plus âgés). | [résultat d'expérimentation] Les plus riches se couvrent davantage : la couverture par les actions est très inégale. | [résultat d'expérimentation] Après ChatGPT, les travailleurs plus exposés passent davantage vers des secteurs moins exposés (+0,43 point) et vers la direction (+0,48 point). | [résultat d'expérimentation] Pas encore de réaction des portefeuilles en 2022 (données d'actions arrêtées à 2022). | [opinion d'expert] Là où la couverture privée reste incomplète, le risque de déplacement retombe sur l'assurance publique et les finances publiques. | [donnée statistique] Enquête Pew 2026 citée par les auteurs : 60 % des Français interrogés pensent que l'IA entraînera moins d'emplois dans leur pays d'ici vingt ans, contre 4 % qui en attendent plus (71 % contre 5 % aux États-Unis).",
+   "limites_methodologiques": "Corrélations descriptives pour la détention d'actions (exposition non aléatoire) ; données d'actions arrêtées à 2022 ; un seul pays. Chiffres Pew repris d'une diapositive, enquête originale non consultée.",
+   "incertitudes": "Les auteurs prévoient de prolonger l'étude sur 2023-2025.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-VEI-DANTE-GAVIANO | ACT-VEI-SUERF-THE-EUROPEAN-MONEY-AND-FINANCE-FOR",
+   "scenarios_associes": "SC-016 | SC-117 | SC-138",
+   "statut_acces": "acquis (diapositives publiées en entier par SUERF)",
+   "transcription": "non (diapositives seulement ; intervention orale non enregistrée exploitable)",
+   "conditions_reutilisation": "Diapositives publiées par SUERF ; droits des auteurs ; citation courte",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "SUERF-JOUR2",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -9753,6 +9892,102 @@
    "scenario": "SC-119",
    "lien": "documente",
    "explication": "La BCE décrit une transmission en deux temps : d'abord investissement et prix, ensuite productivité"
+  },
+  {
+   "document": "DOC-VEI-0203",
+   "scenario": "SC-144",
+   "lien": "documente",
+   "explication": "Dans le scénario d'IA rapide, l'auteur ajoute un canal d'inflation (plus d'inflation à chômage donné) aux effets sur les débiteurs des banques"
+  },
+  {
+   "document": "DOC-VEI-0203",
+   "scenario": "SC-020",
+   "lien": "documente",
+   "explication": "Canal d'inflation par déplacement d'emplois et investissement massif : hypothèse de scénario de l'auteur"
+  },
+  {
+   "document": "DOC-VEI-0203",
+   "scenario": "SC-108",
+   "lien": "renforce",
+   "explication": "Les banques sont du logiciel et du numérique, domaines où l'IA progresse le plus vite selon l'auteur"
+  },
+  {
+   "document": "DOC-VEI-0204",
+   "scenario": "SC-101",
+   "lien": "renforce",
+   "explication": "Environ 0,3 point de productivité par an avec l'adoption effective, jusqu'à 1,2 point si toutes les entreprises adoptaient (BEI, 2019-2024)"
+  },
+  {
+   "document": "DOC-VEI-0204",
+   "scenario": "SC-118",
+   "lien": "renforce",
+   "explication": "Productivité des adoptants supérieure d'environ 4 %, sans recul net de l'emploi à court terme"
+  },
+  {
+   "document": "DOC-VEI-0204",
+   "scenario": "SC-013",
+   "lien": "renforce",
+   "explication": "Gain jugé réaliste par les auteurs, dans la moyenne des prévisions plutôt que révolutionnaire"
+  },
+  {
+   "document": "DOC-VEI-0204",
+   "scenario": "SC-016",
+   "lien": "renforce",
+   "explication": "Gains concentrés dans les moyennes et grandes entreprises, risque de fragmentation économique et régionale"
+  },
+  {
+   "document": "DOC-VEI-0205",
+   "scenario": "SC-005",
+   "lien": "documente",
+   "explication": "Un laboratoire qui utilise sa propre IA pour produire la suivante garde davantage d'IA pour lui (modèle) ; affirmation d'Anthropic sur plus de 90 % de son code écrit par Claude"
+  },
+  {
+   "document": "DOC-VEI-0205",
+   "scenario": "SC-016",
+   "lien": "renforce",
+   "explication": "Dans le modèle, les profits du producteur d'IA montent bien plus que les salaires"
+  },
+  {
+   "document": "DOC-VEI-0205",
+   "scenario": "SC-013",
+   "lien": "documente",
+   "explication": "L'IA peut devenir moins chère et se diffuser lentement (modèle)"
+  },
+  {
+   "document": "DOC-VEI-0205",
+   "scenario": "SC-092",
+   "lien": "documente",
+   "explication": "Le taux réel monte davantage quand l'adoption est rapide, ce qui pèse sur la charge de la dette (modèle)"
+  },
+  {
+   "document": "DOC-VEI-0206",
+   "scenario": "SC-016",
+   "lien": "renforce",
+   "explication": "L'écart d'adoption entre grandes et petites entreprises persiste (Irlande, 2024-2025)"
+  },
+  {
+   "document": "DOC-VEI-0206",
+   "scenario": "SC-137",
+   "lien": "documente",
+   "explication": "Usage de l'IA souvent ponctuel plutôt que formalisé dans les PME ; formalisation plus fréquente quand l'usage est intensif"
+  },
+  {
+   "document": "DOC-VEI-0207",
+   "scenario": "SC-016",
+   "lien": "renforce",
+   "explication": "Les ménages qui peuvent se couvrir contre le risque IA par les actions sont surtout les plus riches"
+  },
+  {
+   "document": "DOC-VEI-0207",
+   "scenario": "SC-117",
+   "lien": "renforce",
+   "explication": "Après ChatGPT, les travailleurs exposés se repositionnent vers des secteurs moins exposés et la direction"
+  },
+  {
+   "document": "DOC-VEI-0207",
+   "scenario": "SC-138",
+   "lien": "renforce",
+   "explication": "Majorités pessimistes sur l'emploi : 60 % des Français et 71 % des Américains attendent moins d'emplois d'ici vingt ans (Pew 2026, cité)"
   }
  ],
  "acteurs_connaissances": [
@@ -14415,9 +14650,9 @@
    "date_attendue": "non documenté",
    "canal": "SUERF / OeNB",
    "url_a_surveiller": "https://www.suerf.org/events/artificial-intelligence-innovation-and-debt-sustainability-in-the-euro-area/",
-   "statut": "attendue (non acquise)",
+   "statut": "sans objet : les diapositives du 4 décembre 2026 citent la version 2025 (OeNB FSR 50), pas de version 2026",
    "famille_de_veille": "SUERF",
-   "date_de_verification": "2026-12-01"
+   "date_de_verification": "2026-12-04"
   },
   {
    "titre": "Papiers Popper & Schult et Calder (ESRI) présentés à la conférence",
@@ -14451,7 +14686,7 @@
    "date_attendue": "2026-12-04",
    "canal": "page de la conférence SUERF",
    "url_a_surveiller": "https://www.suerf.org/events/artificial-intelligence-innovation-and-debt-sustainability-in-the-euro-area/",
-   "statut": "attendue (non acquise)",
+   "statut": "acquise le 2026-12-04 (lot SUERF-JOUR2)",
    "famille_de_veille": "SUERF-JOUR1",
    "date_de_verification": "2026-12-04"
   }
@@ -15505,6 +15740,13 @@
    "contre": "Si les taux montent tout de suite et la croissance tarde ou ne vient pas, la dette monte (+2,2 points) (L. Lambertini). | La rente de l'IA arrive en zone euro comme revenu du capital étranger, mal capté par l'impôt (L. Lambertini). | Le ratio impôts/PIB peut baisser avec la part du travail (R. de Mooij). | « Ne pas compter dessus » (F. Smets, BRI).",
    "sources": "DOC-VEI-0196 | DOC-VEI-0198 | DOC-VEI-0200",
    "famille_de_veille": "SUERF-JOUR1"
+  },
+  {
+   "hypothese": "L'IA réduit déjà les effectifs des entreprises.",
+   "pour": "Les dirigeants interrogés à l'été 2026 (Royaume-Uni, États-Unis, Australie, Allemagne) attendent un léger recul de leurs effectifs à trois ans (enquêtes citées par la BEI).",
+   "contre": "Sur les données d'entreprises européennes 2019-2024, pas de recul net de l'emploi à court terme chez les adoptants (BEI/BRI).",
+   "sources": "DOC-VEI-0204",
+   "famille_de_veille": "SUERF-JOUR2"
   }
  ],
  "scenarios_emergents": [
@@ -17676,6 +17918,22 @@
    ],
    "propagations": [
     "Perte de liquidité sur la dette publique : amplificateur d'un choc de financement (BRI)."
+   ]
+  },
+  "SUERF-JOUR2": {
+   "individuelle": [
+    "Les travailleurs exposés se couvrent par les actions, surtout les plus riches (Norvège)."
+   ],
+   "entreprises": [
+    "Environ 4 % de productivité en plus chez les adoptants européens, surtout moyens et grands (BEI).",
+    "PME irlandaises : adoption en forte hausse, écart avec les grandes qui persiste."
+   ],
+   "collective": [
+    "Productivité agrégée : environ 0,3 point par an avec l'adoption actuelle (BEI, illustratif).",
+    "Sans couverture privée, le risque retombe sur les finances publiques (Gaviano et al.)."
+   ],
+   "propagations": [
+    "L'IA peut baisser de prix et se diffuser lentement si son producteur la garde pour lui (modèle Popper-Schult)."
    ]
   }
  }
