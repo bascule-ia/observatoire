@@ -11,6 +11,7 @@
    "INTL",
    "NUIT-2026-12-04",
    "NUIT-B-2026-12-04",
+   "NUIT-C-2026-12-04",
    "OCDE",
    "SENAT",
    "SOIR-2026-12-04",
@@ -98,6 +99,14 @@
     "objet": "Rapport OCDE « The employment impact of AI » (1/12/2026) lu en source primaire : fiche DOC-VEI-0115 complétée sans nouvel identifiant, 5 données, 4 liens de scénarios. Non versés faute de source primaire lisible : OCDE Digital Economy and Society Outlook 2026, primer OCDE concurrence et IA, suivi du Budget Lab de Yale, note Goldman Sachs (208 000).",
     "controle_des_passages": {
      "donnée : passage retrouvé": 5
+    }
+   },
+   {
+    "date": "2026-12-04",
+    "famille": "NUIT-C-2026-12-04",
+    "objet": "Deux sources illisibles au lot NUIT-B-2026-12-04 lues en source primaire et versées : DOC-VEI-0218 (OCDE, Digital Economy and Society Outlook 2026, PDF officiel reposté par tralac, oecd.org en 403) et DOC-VEI-0219 (Budget Lab de Yale, suivi IA et marché du travail, mise à jour du 1/12/2026) ; 6 données, 4 liens de scénarios.",
+    "controle_des_passages": {
+     "passage retrouvé": 15
     }
    }
   ]
@@ -5744,6 +5753,58 @@
    "date_derniere_verification": "2026-12-04",
    "familles_de_veille": "NUIT-2026-12-04",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0218",
+   "titre": "OECD Digital Economy and Society Outlook 2026",
+   "auteurs": "OCDE (auteur collectif)",
+   "institutions": "OCDE",
+   "date_publication": "2026-11-05",
+   "url": "https://www.tralac.org/documents/news/8111-oecd-digital-economy-and-society-outlook-2026/file.html",
+   "doi": "10.1787/022ed474-en",
+   "type": "rapport",
+   "langue": "anglais",
+   "perimetre_geographique": "Pays de l'OCDE",
+   "methodologie": "Rapport biennal de l'OCDE (approuvé par le Comité de la politique numérique le 4 septembre 2026), statistiques officielles d'usage du numérique par les entreprises et les personnes en 2025, projections à 2030. Lu en source primaire : PDF officiel OCDE reposté par tralac (oecd.org renvoie 403) ; passages cités du résumé (p. 11-12) et des chapitres sur l'adoption par les entreprises, l'IA générative et les personnes âgées.",
+   "population_etudiee": "Entreprises et personnes des pays de l'OCDE",
+   "conclusions_principales": "[statistique officielle] Adoption de l'IA plus limitée que celle du cloud en 2025 : 20 % de l'ensemble des entreprises et 52 % des grandes entreprises. | [projection] À l'horizon 2030, l'adoption de l'IA resterait probablement concentrée dans les grandes entreprises sans soutien accru à l'adoption. | [statistique officielle] 37 % des personnes utilisent l'IA générative en 2025, davantage chez les jeunes, les plus diplômés et les plus hauts revenus. | [statistique officielle] Les personnes âgées restent en retrait : 14 % utilisent l'IA contre 68 % des 16-24 ans ; 43 % des personnes âgées n'en voient pas l'utilité (25 % des 16-24 ans).",
+   "limites_methodologiques": "Moyennes OCDE masquant de forts écarts entre pays ; l'adoption mesure un usage déclaré, pas son intensité ; projections 2030 conditionnelles aux politiques de soutien ; lu sur une copie repostée par tralac, empreinte du PDF consignée.",
+   "incertitudes": "Rythme de convergence entre petites et grandes entreprises ; évolution de l'écart d'usage entre générations.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-016 | SC-142",
+   "statut_acces": "acquis (PDF officiel OCDE lu pour les passages cités, copie repostée par tralac ; oecd.org renvoie 403)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "CC BY 4.0 (OCDE)",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "NUIT-C-2026-12-04",
+   "sha256_piece": "bf0236af89442d0197a41152d94fe999a70de005dfcaaa1034fa7f76bccbbd7d"
+  },
+  {
+   "document": "DOC-VEI-0219",
+   "titre": "Tracking the Impact of AI on the Labor Market",
+   "auteurs": "The Budget Lab at Yale",
+   "institutions": "The Budget Lab at Yale | Yale University",
+   "date_publication": "2026-12-01 (mise à jour)",
+   "url": "https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market",
+   "doi": "",
+   "type": "suivi statistique",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Suivi régulier du marché du travail américain : évolution de la structure des métiers, rapprochement entre mesures d'usage de l'IA et emploi ou chômage, analyse en doubles différences synthétiques selon l'exposition à l'IA. Lu en source primaire : page HTML (« Key Takeaways » de la mise à jour du 1er décembre 2026).",
+   "population_etudiee": "Actifs américains",
+   "conclusions_principales": "[analyse statistique] La structure des métiers ne change pas encore d'une façon nettement liée à l'arrivée de l'IA. | [analyse statistique] Les mesures d'usage de l'IA ne montrent aucun lien avec les évolutions de l'emploi ou du chômage. | [analyse statistique] Une analyse en doubles différences synthétiques de l'exposition à l'IA ne fait pas encore apparaître d'empreinte nette de l'IA sur le marché du travail.",
+   "limites_methodologiques": "Seuls les constats de synthèse de la page sont lus (graphiques interactifs non extraits) ; absence d'effet visible à ce jour ne vaut pas absence d'effet futur ; États-Unis seulement.",
+   "incertitudes": "Effets possibles encore trop récents ou trop diffus pour apparaître dans les séries ; mises à jour annoncées.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-VEI-THE-BUDGET-LAB-AT-YALE",
+   "scenarios_associes": "SC-118 | SC-129",
+   "statut_acces": "acquis (page lue en source primaire)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "citation courte",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "NUIT-C-2026-12-04",
+   "sha256_piece": "d2fc78634c3801e312b025dda4a42dc6abc2ab72c65f294cc8af7973ea383e69"
   }
  ],
  "donnees_quantitatives": [
@@ -8298,6 +8359,72 @@
    "nature": "donnée d'enquête",
    "passage": "16% of workers say they are extremely or very worried about",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0218",
+   "grandeur": "Entreprises utilisant l'IA (toutes tailles)",
+   "valeur": "20",
+   "unite": "%",
+   "territoire": "OCDE",
+   "periode": "2025",
+   "nature": "statistique officielle",
+   "passage": "at 20% for all firms and 52% for large firms",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0218",
+   "grandeur": "Grandes entreprises utilisant l'IA",
+   "valeur": "52",
+   "unite": "%",
+   "territoire": "OCDE",
+   "periode": "2025",
+   "nature": "statistique officielle",
+   "passage": "at 20% for all firms and 52% for large firms",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0218",
+   "grandeur": "Personnes utilisant l'IA générative",
+   "valeur": "37",
+   "unite": "%",
+   "territoire": "OCDE",
+   "periode": "2025",
+   "nature": "statistique officielle",
+   "passage": "generative AI use reached 37% in 2025",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0218",
+   "grandeur": "Personnes âgées utilisant l'IA",
+   "valeur": "14",
+   "unite": "%",
+   "territoire": "OCDE",
+   "periode": "2025",
+   "nature": "statistique officielle",
+   "passage": "Older adults also trail in AI adoption (14% versus 68% for 16–24-year-olds).",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0218",
+   "grandeur": "16-24 ans utilisant l'IA",
+   "valeur": "68",
+   "unite": "%",
+   "territoire": "OCDE",
+   "periode": "2025",
+   "nature": "statistique officielle",
+   "passage": "Older adults also trail in AI adoption (14% versus 68% for 16–24-year-olds).",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0218",
+   "grandeur": "Personnes âgées ne voyant pas l'utilité de l'IA (« no need for AI »)",
+   "valeur": "43",
+   "unite": "%",
+   "territoire": "OCDE",
+   "periode": "2025",
+   "nature": "statistique officielle",
+   "passage": "43% perceived no need for AI",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -10736,6 +10863,30 @@
    "scenario": "SC-138",
    "lien": "renforce",
    "explication": "OCDE (1/12/2026) : 16 % des travailleurs très ou extrêmement inquiets de perdre leur emploi à cause de l'IA dans l'année ; les non-utilisateurs plus inquiets que les utilisateurs."
+  },
+  {
+   "document": "DOC-VEI-0218",
+   "scenario": "SC-142",
+   "lien": "renforce",
+   "explication": "OCDE (Digital Economy and Society Outlook 2026, 5/11/2026) : en 2025, 14 % des personnes âgées utilisent l'IA contre 68 % des 16-24 ans, et 43 % des âgés n'en voient pas l'utilité ; l'usage suit moins vite que la technique."
+  },
+  {
+   "document": "DOC-VEI-0218",
+   "scenario": "SC-016",
+   "lien": "documente",
+   "explication": "OCDE (5/11/2026) : 20 % des entreprises et 52 % des grandes utilisent l'IA en 2025 ; à l'horizon 2030, l'adoption resterait probablement concentrée dans les grandes entreprises sans soutien accru."
+  },
+  {
+   "document": "DOC-VEI-0219",
+   "scenario": "SC-129",
+   "lien": "renforce",
+   "explication": "Budget Lab de Yale (mise à jour du 1/12/2026) : « The occupational mix is not yet changing in ways that clearly align with the introduction of AI into the workforce. »"
+  },
+  {
+   "document": "DOC-VEI-0219",
+   "scenario": "SC-118",
+   "lien": "renforce",
+   "explication": "Budget Lab de Yale (1/12/2026) : « Measures of AI usage show no connection to changes in employment or unemployment. » ; doubles différences synthétiques sans empreinte nette de l'IA."
   }
  ],
  "acteurs_connaissances": [
