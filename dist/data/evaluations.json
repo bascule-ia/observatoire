@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "660b68e281f4cd55265e26144065bee999256815a5d1cdc05a2affa87f15c6af",
+  "canonical_sha256": "55260a4f20e20dadb12a28f3555e73a79c3b3180ba87b3d662f684f3cf9e3024",
   "hash_normalization": "CRLF to LF",
-  "scope": "Évaluation éditoriale individuelle des 137 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
+  "scope": "Évaluation éditoriale individuelle des 139 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
   "probability_rule": "Les quatre chiffres hérités sont conservés dans la base originale mais aucun n’est utilisé pour la sélection ; leurs limites propres sont explicitées.",
   "counts": {
-    "S": 79,
+    "S": 81,
     "A": 33,
     "D": 25
   },
@@ -318,6 +318,18 @@
         "url": "https://arxiv.org/abs/2507.14355",
         "scope": "Résumés et résultats principaux consultés le 04/12/2026",
         "finding": "Attributs personnels inférés de texte jusqu'à 85 % au premier essai ; personnalité r = 0,29 sur réseaux sociaux ; r maximal 0,27 sur 555 entretiens transcrits (faible)."
+      },
+      "b6-rejet-ia": {
+        "title": "Lot B6 du 29/11/2026 : sondages répétés (Odoxa, Ipsos, CRÉDOC, Eurobaromètre 554, Pew), contestations de centres de données, conflits sociaux, votes",
+        "url": "https://www.pewresearch.org/global/2025/10/15/how-people-around-the-world-view-ai/",
+        "scope": "36 passages retrouvés dans leurs pièces ; 23 pages lues en ligne",
+        "finding": "Hausse de l'inquiétude en France (Odoxa) et aux États-Unis (Pew, puis plateau), stabilité ailleurs (Ipsos, Eurobaromètre) ; contestations locales motivées par l'urbanisme ou l'environnement ; aucune mesure de la part propre au rejet de l'IA."
+      },
+      "b7-materiel-ia": {
+        "title": "Lot B7 du 29/11/2026 : bancs d'essai de conception de cartes et de puces, adoption dans les outils de conception électronique, robots",
+        "url": "https://arxiv.org/abs/2611.08175",
+        "scope": "Résumés arXiv et pages d'éditeurs lus ; tableaux complets non relus",
+        "finding": "Taux de réussite de 0 à 100 % selon des bancs non comparables ; plus de 100 puces en fabrication avec DSO.ai ; aucune série à banc constant pour dater la progression."
       }
     },
     "access_limits": [
@@ -4597,6 +4609,66 @@
       "family_ids": [],
       "review_date": "2026-12-04",
       "reviewer": "Claude (Anthropic) — hypothèse de Clément du 04/12/2026, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-138",
+      "title": "La défiance envers l'IA monte si elle n'est pas prise en charge",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "hypothese_observatoire",
+      "nature_label": "Hypothèse de l’observatoire",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Une défiance envers l'IA et les robots traverserait tous les scénarios et se renforcerait faute de prise en charge ; dimension transversale plutôt que chemin distinct.",
+      "objection_or_limit": "Sondages contrastés (hausse en France et aux États-Unis, stabilité dans l'Eurobaromètre et chez Ipsos) ; adoption en forte hausse ; les contestations de centres de données sont motivées par l'urbanisme ou l'environnement, et la part propre au rejet de l'IA n'est pas mesurée.",
+      "proposed_signal": "Sondages répétés à formulation constante ; recensement des conflits sociaux, recours et contestations liés à l'IA ; votes et moratoires obtenus.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Prévoir la prise en charge des inquiétudes dans tout projet de déploiement ; ne pas lire une contestation locale comme un rejet de l'IA sans en vérifier le motif.",
+      "evidence_links": [
+        {
+          "id": "b6-rejet-ia",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-04",
+      "reviewer": "Claude (Anthropic) — vision de Clément du 29/11/2026, intégrée sur son accord du 04/12/2026, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-139",
+      "title": "L'IA conçoit le matériel, pas seulement le texte et le code",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "hypothese_observatoire",
+      "nature_label": "Hypothèse de l’observatoire",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Les modèles d'IA conçoivent déjà cartes électroniques et blocs de puces ; si leur taux de réussite monte vite, le monde matériel est touché au même titre que le travail intellectuel.",
+      "objection_or_limit": "Taux de réussite publiés sur des bancs non comparables, très bas sur les bancs proches de la production ; aucune série à banc constant ne permet de dater le saut annoncé en six mois.",
+      "proposed_signal": "Résultats répétés sur un même banc d'essai ; part des conceptions de cartes et de puces passées en fabrication avec des outils d'IA ; écart entre laboratoire et production.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Suivre l'adoption dans les outils de conception électronique avant de réviser compétences et capacités industrielles.",
+      "evidence_links": [
+        {
+          "id": "b7-materiel-ia",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-04",
+      "reviewer": "Claude (Anthropic) — vision de Clément du 29/11/2026, intégrée sur son accord du 04/12/2026, analyse éditoriale révisable"
     }
   ]
 }
