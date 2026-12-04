@@ -1,12 +1,12 @@
 # Évaluation et sélection des futurs possibles — 25 novembre 2026
 
-Évaluation éditoriale individuelle des 140 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
+Évaluation éditoriale individuelle des 142 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
 
 D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.
 
 **Décider ne signifie pas prévoir :** le statut D propose un usage limité du dossier pour éclairer une décision, pas l’adoption du futur comme certain. Les contre-arguments et signaux ci-dessous sont des propositions d’analyse, pas des observations nouvellement mesurées. Le bilan historique et les probabilités de réalisation restent inconnus lorsqu’ils ne sont pas établis.
 
-Répartition : 25 à prendre en compte pour décider, 82 à surveiller, 33 à documenter avant utilisation.
+Répartition : 25 à prendre en compte pour décider, 84 à surveiller, 33 à documenter avant utilisation.
 
 ## Sélection par sujet
 
@@ -1725,6 +1725,30 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [UEFA (finances des clubs européens 2025) ; S. Szymanski (survie et insolvabilité des clubs) ; LSEG, FactSet, UBS (financement de l'IA par la dette, 2026) ; Fortune (durée de vie du matériel, 2026)](https://ecfil.uefa.com/2025) · source du dossier · Pages et résumés consultés le 04/12/2026 ; rapports complets non relus.
+
+### SC-141 — L'ADN métier devient explicite
+
+**À surveiller** · Hypothèse de l’observatoire.
+
+- **Plausibilité et conditions :** Le savoir-faire d'une organisation, jusqu'ici tacite (savoir-faire, savoir-être, outils, données), devient explicite : structuration rapide des données et des processus, explications tirées des données, enregistrement des gestes et des répétitions.
+- **Objection ou limite :** La formalisation réelle dans les organisations n'est pas mesurée ; une seule étude de terrain mesure la diffusion d'un savoir tacite (service client, +30 % pour les moins qualifiés) ; le savoir capturé peut s'appauvrir quand les meilleurs suivent l'IA ; la captation des gestes peut servir à surveiller ou à remplacer.
+- **Conséquences et décision :** Décider qui possède et qui rémunère le savoir-faire capturé ; annoncer et encadrer tout enregistrement des gestes (Code du travail, CSE, RGPD).
+- **Signal proposé :** Enquêtes sur la formalisation du savoir-faire par l'IA ; volumes de gestes enregistrés pour la robotique ; accords ou contentieux sur la propriété et la rémunération du savoir capturé.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [Brynjolfsson, Li et Raymond, Generative AI at Work (QJE 2025) ; MIT Technology Review (1er avril 2026) ; Fortune (10 novembre 2026) ; Autor, paradoxe de Polanyi (NBER w20485)](https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf) · source du dossier · Article et reportages lus le 04/12/2026 ; Autor et eWeek à relire.
+
+### SC-142 — Temps technique, temps humain : un écart qui se creuse
+
+**À surveiller** · Hypothèse de l’observatoire.
+
+- **Plausibilité et conditions :** Le temps technique raccourcit (l'IA générative se diffuse plus vite que l'ordinateur et internet) alors que le temps humain de compréhension et de mise en œuvre reste lent : l'écart entre les deux se creuse et perd des gens.
+- **Objection ou limite :** L'écart lui-même n'est pas mesuré ; au travail, l'IA générative ne s'est pas diffusée plus vite que l'ordinateur (27 % contre 25 %) ; un délai de mise en œuvre long laisse aussi du temps pour s'adapter.
+- **Conséquences et décision :** Investir dans le temps humain (formation, explication, accompagnement) au rythme du changement, pas après lui.
+- **Signal proposé :** Mesures de formation et de compréhension rapportées à la vitesse d'adoption ; écart d'usage en profondeur entre personnes et organisations ; indices de décrochage.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [Bick, Blandin et Deming (NBER w32966, 2024) ; Comin et Mestieri (NBER w16379, 2010) ; Brynjolfsson, Rock et Syverson, courbe en J (2021)](https://www.nber.org/papers/w32966) · source du dossier · Textes NBER lus le 04/12/2026 ; courbe en J à relire.
 
 ## Limites de lecture
 
