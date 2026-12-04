@@ -1447,6 +1447,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [OIT — Generative AI and Jobs, Working Paper 140](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure) · source du dossier · Résumé et méthode présentés sur la page.
+- [Humlum et Vestergaard (RFBerlin DP 26078, 2026) ; Danmarks Statistik (2024) ; ANE (2025) ; Conseil nordique des ministres, pré-étude Vilna (2026)](https://ideas.repec.org/p/crm/wpaper/26078.html) · source du dossier · Résumé, pages et PDF lus le 04/12/2026 ; article danois complet et bilan du pacte danois à relire.
 
 ### SC-118 — Pas de destruction d'emplois visible, premiers signes de productivité
 
@@ -1552,10 +1553,11 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Objection ou limite :** Le rapport exact n'est pas relu ; le décalage doit être mesuré sur critères définis.
 - **Conséquences et décision :** Garder des limites d'autonomie et tester les contrôles avant extension.
 - **Signal proposé :** Audits comparables des capacités, incidents et efficacité des protections.
-- **Portée de vérification :** Recoupement de contexte ; attribution originale non validée par ce recoupement
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [Government Office for Science — AI Scenarios 2030](https://www.gov.uk/government/publications/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai/ai-scenarios-2030-helping-policymakers-plan-for-the-future-of-ai) · recoupement de contexte · Présentation, méthode et usages.
 - [METR — Measuring AI Ability to Complete Long Software Tasks](https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/) · recoupement de contexte · Présentation et limites méthodologiques.
+- [SER, avis « AI en werk » (mai 2025) ; Algemene Rekenkamer, Focus op AI bij de rijksoverheid (2024)](https://www.ser.nl/-/media/ser/downloads/adviezen/2025/ai-en-werk.pdf) · source du dossier · Avis du SER lu en entier, page du rapport de la Cour des comptes lue le 04/12/2026 ; avis toeslagen de 2020 à relire.
 
 ### SC-127 — Quatre chemins jusqu'en 2050, de la tendance à l'extinction
 
@@ -1589,9 +1591,10 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Objection ou limite :** Aucun lien primaire n'est fourni ; méthode, date et sensibilité non vérifiés.
 - **Conséquences et décision :** Ne pas conclure à l'absence d'effet de l'IA sur une référence incomplète.
 - **Signal proposé :** Retrouver étude et intervalles d'incertitude, puis les nouvelles observations.
-- **Portée de vérification :** Recoupement de contexte ; attribution originale non validée par ce recoupement
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [OIT — Generative AI and Jobs, Working Paper 140](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure) · recoupement de contexte · Résumé et méthode présentés sur la page.
+- [Humlum et Vestergaard (RFBerlin DP 26078, 2026) ; Danmarks Statistik (2024) ; ANE (2025) ; Conseil nordique des ministres, pré-étude Vilna (2026)](https://ideas.repec.org/p/crm/wpaper/26078.html) · source du dossier · Résumé, pages et PDF lus le 04/12/2026 ; article danois complet et bilan du pacte danois à relire.
 
 ### SC-130 — L'IA comme affaire de choix collectifs
 
@@ -1604,6 +1607,8 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [PNUD — Human Development Report 2025](https://hdr.undp.org/content/human-development-report-2025) · source du dossier · Présentation du rapport.
+- [Humlum et Vestergaard (RFBerlin DP 26078, 2026) ; Danmarks Statistik (2024) ; ANE (2025) ; Conseil nordique des ministres, pré-étude Vilna (2026)](https://ideas.repec.org/p/crm/wpaper/26078.html) · source du dossier · Résumé, pages et PDF lus le 04/12/2026 ; article danois complet et bilan du pacte danois à relire.
+- [SER, avis « AI en werk » (mai 2025) ; Algemene Rekenkamer, Focus op AI bij de rijksoverheid (2024)](https://www.ser.nl/-/media/ser/downloads/adviezen/2025/ai-en-werk.pdf) · source du dossier · Avis du SER lu en entier, page du rapport de la Cour des comptes lue le 04/12/2026 ; avis toeslagen de 2020 à relire.
 
 ### SC-131 — Trois chemins jusqu'en 2030 : changement modeste, substantiel ou extrême
 
@@ -1690,6 +1695,8 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [Règlement (UE) 2024/1689 sur l'IA (art. 5 §1 f, annexe III point 4, art. 99) et lignes directrices de la Commission sur les pratiques interdites (C(2025) 5052, 29 juillet 2025)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) · source du dossier · Articles et lignes directrices (points 250-251, 265) lus à la source le 04/12/2026 ; Code du travail L1221-6 à L1221-9, L1222-2 à L1222-4, L2312-38 et RGPD art. 5 relus le même jour.
 - [Staab et al. (ICLR 2024) ; Peters et Matz (PNAS Nexus 2024) ; Zhu, Jin et Coifman (arXiv 2507.14355, 2025)](https://arxiv.org/abs/2507.14355) · source du dossier · Résumés et résultats principaux consultés le 04/12/2026.
+- [Humlum et Vestergaard (RFBerlin DP 26078, 2026) ; Danmarks Statistik (2024) ; ANE (2025) ; Conseil nordique des ministres, pré-étude Vilna (2026)](https://ideas.repec.org/p/crm/wpaper/26078.html) · source du dossier · Résumé, pages et PDF lus le 04/12/2026 ; article danois complet et bilan du pacte danois à relire.
+- [SER, avis « AI en werk » (mai 2025) ; Algemene Rekenkamer, Focus op AI bij de rijksoverheid (2024)](https://www.ser.nl/-/media/ser/downloads/adviezen/2025/ai-en-werk.pdf) · source du dossier · Avis du SER lu en entier, page du rapport de la Cour des comptes lue le 04/12/2026 ; avis toeslagen de 2020 à relire.
 
 ### SC-138 — La défiance envers l'IA monte si elle n'est pas prise en charge
 

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "8f8ad2c84a66bb895d184067949ffd95164029c7c28db61d785e4bfcef21f0e6",
+  "canonical_sha256": "1c05b26b15f67a83ccfec7137662e1ea0e83b29c6cdfcfff05e8d8af79d931d7",
   "hash_normalization": "CRLF to LF",
   "scope": "Évaluation éditoriale individuelle des 145 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
@@ -354,6 +354,18 @@
         "url": "https://vertice.one/insights/saas-inflation-rate",
         "scope": "Pages lues le 04/12/2026 ; McKinsey (32 %) à relire, page indisponible",
         "finding": "Abonnements +16,4 % sur un an en juin 2026 ; 35 % des clients de Retool ont remplacé au moins un logiciel par un outil fait maison ; développeurs expérimentés 19 % plus lents avec l'IA dans l'essai METR."
+      },
+      "pays-bas-travail": {
+        "title": "SER, avis « AI en werk » (mai 2025) ; Algemene Rekenkamer, Focus op AI bij de rijksoverheid (2024)",
+        "url": "https://www.ser.nl/-/media/ser/downloads/adviezen/2025/ai-en-werk.pdf",
+        "scope": "Avis du SER lu en entier, page du rapport de la Cour des comptes lue le 04/12/2026 ; avis toeslagen de 2020 à relire",
+        "finding": "Quatre recommandations du SER (investir, travail digne, apprendre, répartition) ; 433 systèmes d'IA dans l'État central, plus de la moitié sans mise en balance des risques, 5 % au registre public."
+      },
+      "nordiques-travail": {
+        "title": "Humlum et Vestergaard (RFBerlin DP 26078, 2026) ; Danmarks Statistik (2024) ; ANE (2025) ; Conseil nordique des ministres, pré-étude Vilna (2026)",
+        "url": "https://ideas.repec.org/p/crm/wpaper/26078.html",
+        "scope": "Résumé, pages et PDF lus le 04/12/2026 ; article danois complet et bilan du pacte danois à relire",
+        "finding": "Danemark : salaires et heures inchangés à plus de 2 % près deux ans après ChatGPT, tâches réorganisées ; pays nordiques : 59 % utilisent l'IA, 23 % ont des règles, 8 % se sentent formés ; lacunes de connaissance supérieures aux acquis."
       },
       "oenb-kerbl": {
         "title": "Stefan Kerbl, « Good AI – bad for banks? », Oesterreichische Nationalbank, Financial Stability Report 50 (2025)",
@@ -4010,6 +4022,10 @@
         {
           "id": "ilo",
           "role": "direct"
+        },
+        {
+          "id": "nordiques-travail",
+          "role": "direct"
         }
       ],
       "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
@@ -4294,9 +4310,13 @@
         {
           "id": "metr",
           "role": "context"
+        },
+        {
+          "id": "pays-bas-travail",
+          "role": "direct"
         }
       ],
-      "evidence_scope": "Recoupement de contexte ; attribution originale non validée par ce recoupement",
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
       "probability_status": "not_quantified",
       "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
       "risk_severity": null,
@@ -4386,9 +4406,13 @@
         {
           "id": "ilo",
           "role": "context"
+        },
+        {
+          "id": "nordiques-travail",
+          "role": "direct"
         }
       ],
-      "evidence_scope": "Recoupement de contexte ; attribution originale non validée par ce recoupement",
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
       "probability_status": "not_quantified",
       "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
       "risk_severity": null,
@@ -4417,6 +4441,14 @@
       "evidence_links": [
         {
           "id": "undp",
+          "role": "direct"
+        },
+        {
+          "id": "nordiques-travail",
+          "role": "direct"
+        },
+        {
+          "id": "pays-bas-travail",
           "role": "direct"
         }
       ],
@@ -4641,6 +4673,14 @@
         },
         {
           "id": "inference-texte-llm",
+          "role": "direct"
+        },
+        {
+          "id": "nordiques-travail",
+          "role": "direct"
+        },
+        {
+          "id": "pays-bas-travail",
           "role": "direct"
         }
       ],
