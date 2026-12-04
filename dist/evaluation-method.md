@@ -1,12 +1,12 @@
 # Évaluation et sélection des futurs possibles — 25 novembre 2026
 
-Évaluation éditoriale individuelle des 142 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
+Évaluation éditoriale individuelle des 145 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
 
 D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.
 
 **Décider ne signifie pas prévoir :** le statut D propose un usage limité du dossier pour éclairer une décision, pas l’adoption du futur comme certain. Les contre-arguments et signaux ci-dessous sont des propositions d’analyse, pas des observations nouvellement mesurées. Le bilan historique et les probabilités de réalisation restent inconnus lorsqu’ils ne sont pas établis.
 
-Répartition : 25 à prendre en compte pour décider, 84 à surveiller, 33 à documenter avant utilisation.
+Répartition : 25 à prendre en compte pour décider, 87 à surveiller, 33 à documenter avant utilisation.
 
 ## Sélection par sujet
 
@@ -1750,6 +1750,42 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [Bick, Blandin et Deming (NBER w32966, 2024) ; Comin et Mestieri (NBER w16379, 2010) ; Brynjolfsson, Rock et Syverson, courbe en J (2021)](https://www.nber.org/papers/w32966) · source du dossier · Textes NBER lus le 04/12/2026 ; courbe en J à relire.
+
+### SC-143 — IA modérée : choc de confiance bancaire
+
+**À surveiller** · Scénarios contrastés.
+
+- **Plausibilité et conditions :** Même sans IA générale, des contenus synthétiques trompeurs ou une fraude peuvent provoquer une réaction de marché ou une perte de confiance dans une banque avant toute vérification.
+- **Objection ou limite :** Variante illustrative d'un article de banque centrale, sans fréquence ni taille de choc ; la rapidité d'un démenti crédible et les réserves de la banque comptent ; distincte de SC-108 (agents qui déplacent les dépôts avec des informations exactes).
+- **Conséquences et décision :** Tester la communication de crise et la validation des informations en parallèle des réserves de liquidité, sans annoncer une panique bancaire.
+- **Signal proposé :** Incidents confirmés de fraude ou de fausse information liés à l'IA visant une banque, et délai entre leur diffusion et une correction vérifiée.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [Stefan Kerbl, « Good AI – bad for banks? », Oesterreichische Nationalbank, Financial Stability Report 50 (2025)](https://www.oenb.at/dam/jcr%3Ab5f7c75b-c6f5-464f-a0b8-c1ea05394cc6/FSR-50_Good-AI-bad-for-banks.pdf) · source du dossier · Sections 3.1 à 3.4 relues par Dot (GPT) le 03/12/2026 ; fiches reprises le 04/12/2026.
+
+### SC-144 — IA puissante et rapide : choc du crédit
+
+**À surveiller** · Scénarios contrastés.
+
+- **Plausibilité et conditions :** Si les agents autonomes se diffusent plus vite que les entreprises et l'emploi ne s'adaptent, licenciements et faillites peuvent accroître les défauts de remboursement des ménages et des entreprises, donc les pertes des banques.
+- **Objection ou limite :** Variante illustrative sans probabilité ; l'effet passe par les débiteurs, pas par les banques elles-mêmes ; aucune hausse des défauts liée à l'IA n'est mesurée aujourd'hui.
+- **Conséquences et décision :** Inclure ce canal dans les tests de résistance du crédit, comme hypothèse et non comme prévision.
+- **Signal proposé :** Défauts et provisions par secteur exposé à l'IA, comparés aux secteurs peu exposés, dans les données de supervision.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [Stefan Kerbl, « Good AI – bad for banks? », Oesterreichische Nationalbank, Financial Stability Report 50 (2025)](https://www.oenb.at/dam/jcr%3Ab5f7c75b-c6f5-464f-a0b8-c1ea05394cc6/FSR-50_Good-AI-bad-for-banks.pdf) · source du dossier · Sections 3.1 à 3.4 relues par Dot (GPT) le 03/12/2026 ; fiches reprises le 04/12/2026.
+
+### SC-145 — IA générale ou superintelligence : choc de gouvernance
+
+**À surveiller** · Scénarios contrastés.
+
+- **Plausibilité et conditions :** Si des systèmes égalent ou dépassent largement les experts sur un ensemble de tâches économiques, leur contrôle et les tensions géopolitiques pourraient primer sur la supervision financière telle qu'elle existe.
+- **Objection ou limite :** Hypothèse la plus spéculative de l'article ; ni définition opérationnelle de l'IA générale ni échéance ; recoupe SC-098 (perte de contrôle) et SC-003 (course géopolitique), vus ici depuis la supervision financière.
+- **Conséquences et décision :** Clarifier qui supervise les fournisseurs d'IA dont dépend le système financier, sans tenir l'IA générale pour acquise.
+- **Signal proposé :** Mandats et moyens donnés aux superviseurs sur les fournisseurs d'IA critiques ; incidents de supervision liés à des systèmes autonomes.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [Stefan Kerbl, « Good AI – bad for banks? », Oesterreichische Nationalbank, Financial Stability Report 50 (2025)](https://www.oenb.at/dam/jcr%3Ab5f7c75b-c6f5-464f-a0b8-c1ea05394cc6/FSR-50_Good-AI-bad-for-banks.pdf) · source du dossier · Sections 3.1 à 3.4 relues par Dot (GPT) le 03/12/2026 ; fiches reprises le 04/12/2026.
 
 ## Limites de lecture
 

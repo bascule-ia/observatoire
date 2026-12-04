@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "2af1ed1d2afc4f6143fd011ba7029a3d641748ae85d832855a4c746ec9593d13",
+  "canonical_sha256": "8f8ad2c84a66bb895d184067949ffd95164029c7c28db61d785e4bfcef21f0e6",
   "hash_normalization": "CRLF to LF",
-  "scope": "Évaluation éditoriale individuelle des 142 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
+  "scope": "Évaluation éditoriale individuelle des 145 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
   "probability_rule": "Les quatre chiffres hérités sont conservés dans la base originale mais aucun n’est utilisé pour la sélection ; leurs limites propres sont explicitées.",
   "counts": {
-    "S": 84,
+    "S": 87,
     "A": 33,
     "D": 25
   },
@@ -354,6 +354,12 @@
         "url": "https://vertice.one/insights/saas-inflation-rate",
         "scope": "Pages lues le 04/12/2026 ; McKinsey (32 %) à relire, page indisponible",
         "finding": "Abonnements +16,4 % sur un an en juin 2026 ; 35 % des clients de Retool ont remplacé au moins un logiciel par un outil fait maison ; développeurs expérimentés 19 % plus lents avec l'IA dans l'essai METR."
+      },
+      "oenb-kerbl": {
+        "title": "Stefan Kerbl, « Good AI – bad for banks? », Oesterreichische Nationalbank, Financial Stability Report 50 (2025)",
+        "url": "https://www.oenb.at/dam/jcr%3Ab5f7c75b-c6f5-464f-a0b8-c1ea05394cc6/FSR-50_Good-AI-bad-for-banks.pdf",
+        "scope": "Sections 3.1 à 3.4 relues par Dot (GPT) le 03/12/2026 ; fiches reprises le 04/12/2026",
+        "finding": "Quatre variantes illustratives (IA modérée, IA puissante et rapide, IA générale, hiver de l'IA), sans probabilité ni taille de choc ; l'auteur juge que capital, liquidité et cadre de résolution restent les garde-fous."
       }
     },
     "access_limits": [
@@ -4798,6 +4804,96 @@
       "family_ids": [],
       "review_date": "2026-12-04",
       "reviewer": "Claude (Anthropic) — hypothèse de Clément du 04/12/2026, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-143",
+      "title": "IA modérée : choc de confiance bancaire",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "scenario",
+      "nature_label": "Scénarios contrastés",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Même sans IA générale, des contenus synthétiques trompeurs ou une fraude peuvent provoquer une réaction de marché ou une perte de confiance dans une banque avant toute vérification.",
+      "objection_or_limit": "Variante illustrative d'un article de banque centrale, sans fréquence ni taille de choc ; la rapidité d'un démenti crédible et les réserves de la banque comptent ; distincte de SC-108 (agents qui déplacent les dépôts avec des informations exactes).",
+      "proposed_signal": "Incidents confirmés de fraude ou de fausse information liés à l'IA visant une banque, et délai entre leur diffusion et une correction vérifiée.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Tester la communication de crise et la validation des informations en parallèle des réserves de liquidité, sans annoncer une panique bancaire.",
+      "evidence_links": [
+        {
+          "id": "oenb-kerbl",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-04",
+      "reviewer": "Claude (Anthropic) — fiches bancaires de Dot (GPT) du 03/12/2026 d'après S. Kerbl (OeNB), renumérotées, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-144",
+      "title": "IA puissante et rapide : choc du crédit",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "scenario",
+      "nature_label": "Scénarios contrastés",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Si les agents autonomes se diffusent plus vite que les entreprises et l'emploi ne s'adaptent, licenciements et faillites peuvent accroître les défauts de remboursement des ménages et des entreprises, donc les pertes des banques.",
+      "objection_or_limit": "Variante illustrative sans probabilité ; l'effet passe par les débiteurs, pas par les banques elles-mêmes ; aucune hausse des défauts liée à l'IA n'est mesurée aujourd'hui.",
+      "proposed_signal": "Défauts et provisions par secteur exposé à l'IA, comparés aux secteurs peu exposés, dans les données de supervision.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Inclure ce canal dans les tests de résistance du crédit, comme hypothèse et non comme prévision.",
+      "evidence_links": [
+        {
+          "id": "oenb-kerbl",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-04",
+      "reviewer": "Claude (Anthropic) — fiches bancaires de Dot (GPT) du 03/12/2026 d'après S. Kerbl (OeNB), renumérotées, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-145",
+      "title": "IA générale ou superintelligence : choc de gouvernance",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "scenario",
+      "nature_label": "Scénarios contrastés",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Si des systèmes égalent ou dépassent largement les experts sur un ensemble de tâches économiques, leur contrôle et les tensions géopolitiques pourraient primer sur la supervision financière telle qu'elle existe.",
+      "objection_or_limit": "Hypothèse la plus spéculative de l'article ; ni définition opérationnelle de l'IA générale ni échéance ; recoupe SC-098 (perte de contrôle) et SC-003 (course géopolitique), vus ici depuis la supervision financière.",
+      "proposed_signal": "Mandats et moyens donnés aux superviseurs sur les fournisseurs d'IA critiques ; incidents de supervision liés à des systèmes autonomes.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Clarifier qui supervise les fournisseurs d'IA dont dépend le système financier, sans tenir l'IA générale pour acquise.",
+      "evidence_links": [
+        {
+          "id": "oenb-kerbl",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-04",
+      "reviewer": "Claude (Anthropic) — fiches bancaires de Dot (GPT) du 03/12/2026 d'après S. Kerbl (OeNB), renumérotées, analyse éditoriale révisable"
     }
   ]
 }
