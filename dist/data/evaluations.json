@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "d1d35fdedbc968a3dc11d9d7ce7381d15bfac0a8733befeaa1162f767d51c580",
+  "canonical_sha256": "815269f48ca59d76d5497993dd423516e9026448a60a0d6f48a38ada3e61bc11",
   "hash_normalization": "CRLF to LF",
-  "scope": "Évaluation éditoriale individuelle des 140 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
+  "scope": "Évaluation éditoriale individuelle des 142 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
   "probability_rule": "Les quatre chiffres hérités sont conservés dans la base originale mais aucun n’est utilisé pour la sélection ; leurs limites propres sont explicitées.",
   "counts": {
-    "S": 82,
+    "S": 84,
     "A": 33,
     "D": 25
   },
@@ -336,6 +336,18 @@
         "url": "https://ecfil.uefa.com/2025",
         "scope": "Pages et résumés consultés le 04/12/2026 ; rapports complets non relus",
         "finding": "Football européen en perte chronique mais clubs rarement liquidés ; financement de l'IA par la dette en forte hausse, chiffres non comparables ; durée de vie économique des puces contestée (3 à 6 ans)."
+      },
+      "adn-metier": {
+        "title": "Brynjolfsson, Li et Raymond, Generative AI at Work (QJE 2025) ; MIT Technology Review (1er avril 2026) ; Fortune (10 novembre 2026) ; Autor, paradoxe de Polanyi (NBER w20485)",
+        "url": "https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf",
+        "scope": "Article et reportages lus le 04/12/2026 ; Autor et eWeek à relire",
+        "finding": "Savoir tacite des meilleurs capturé et diffusé (+15 %, +30 % pour les moins qualifiés) ; gestes filmés à grande échelle pour la robotique ; revers : appauvrissement possible du savoir, captation sans consentement réel."
+      },
+      "temps-technique-humain": {
+        "title": "Bick, Blandin et Deming (NBER w32966, 2024) ; Comin et Mestieri (NBER w16379, 2010) ; Brynjolfsson, Rock et Syverson, courbe en J (2021)",
+        "url": "https://www.nber.org/papers/w32966",
+        "scope": "Textes NBER lus le 04/12/2026 ; courbe en J à relire",
+        "finding": "IA générative à 39,5 % après deux ans contre 20 % pour internet et l'ordinateur ; au travail 27 % contre 25 % ; délais d'adoption de 45 ans en moyenne, en baisse, sans convergence de l'intensité d'usage."
       }
     },
     "access_limits": [
@@ -4692,6 +4704,66 @@
       "evidence_links": [
         {
           "id": "course-au-titre",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-04",
+      "reviewer": "Claude (Anthropic) — hypothèse de Clément du 04/12/2026, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-141",
+      "title": "L'ADN métier devient explicite",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "hypothese_observatoire",
+      "nature_label": "Hypothèse de l’observatoire",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Le savoir-faire d'une organisation, jusqu'ici tacite (savoir-faire, savoir-être, outils, données), devient explicite : structuration rapide des données et des processus, explications tirées des données, enregistrement des gestes et des répétitions.",
+      "objection_or_limit": "La formalisation réelle dans les organisations n'est pas mesurée ; une seule étude de terrain mesure la diffusion d'un savoir tacite (service client, +30 % pour les moins qualifiés) ; le savoir capturé peut s'appauvrir quand les meilleurs suivent l'IA ; la captation des gestes peut servir à surveiller ou à remplacer.",
+      "proposed_signal": "Enquêtes sur la formalisation du savoir-faire par l'IA ; volumes de gestes enregistrés pour la robotique ; accords ou contentieux sur la propriété et la rémunération du savoir capturé.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Décider qui possède et qui rémunère le savoir-faire capturé ; annoncer et encadrer tout enregistrement des gestes (Code du travail, CSE, RGPD).",
+      "evidence_links": [
+        {
+          "id": "adn-metier",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-04",
+      "reviewer": "Claude (Anthropic) — hypothèse de Clément du 04/12/2026, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-142",
+      "title": "Temps technique, temps humain : un écart qui se creuse",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "hypothese_observatoire",
+      "nature_label": "Hypothèse de l’observatoire",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Le temps technique raccourcit (l'IA générative se diffuse plus vite que l'ordinateur et internet) alors que le temps humain de compréhension et de mise en œuvre reste lent : l'écart entre les deux se creuse et perd des gens.",
+      "objection_or_limit": "L'écart lui-même n'est pas mesuré ; au travail, l'IA générative ne s'est pas diffusée plus vite que l'ordinateur (27 % contre 25 %) ; un délai de mise en œuvre long laisse aussi du temps pour s'adapter.",
+      "proposed_signal": "Mesures de formation et de compréhension rapportées à la vitesse d'adoption ; écart d'usage en profondeur entre personnes et organisations ; indices de décrochage.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Investir dans le temps humain (formation, explication, accompagnement) au rythme du changement, pas après lui.",
+      "evidence_links": [
+        {
+          "id": "temps-technique-humain",
           "role": "direct"
         }
       ],
