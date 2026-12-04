@@ -1682,7 +1682,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 **À surveiller** · Hypothèse de l’observatoire.
 
 - **Plausibilité et conditions :** Une capacité disponible, bon marché et invisible (inférer émotions, comportements et réactions à partir de transcriptions) peut être utilisée officieusement malgré l'interdit ; le danger est l'écart entre usage déclaré et usage réel.
-- **Objection ou limite :** L'usage officieux n'est pas mesuré ; selon la Commission, l'interdit ne vise que les données biométriques, et l'inférence de personnalité sur des entretiens transcrits reste peu fiable (r ≤ 0,27).
+- **Objection ou limite :** L'usage officieux n'est pas mesuré ; l'interdit du règlement sur l'IA ne vise que les données biométriques, mais une collecte cachée reste interdite par le Code du travail (L1221-9, L1222-4) et le RGPD ; l'inférence de personnalité sur des entretiens transcrits reste peu fiable (r ≤ 0,27).
 - **Conséquences et décision :** Ne pas tenir l'interdit pour une protection suffisante ; exiger traçabilité et information des personnes sur tout traitement de transcriptions.
 - **Signal proposé :** Contrôles et sanctions publiés au titre de l'article 5 ; enquêtes auprès de candidats et de recruteurs sur les inférences non déclarées ; contentieux d'accès aux données d'évaluation.
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées

@@ -14086,7 +14086,7 @@
       "signals": [
         "2026-12-04 · Capacité disponible à partir de texte : des modèles de langage infèrent lieu, revenu ou sexe à partir de messages Reddit avec jusqu'à 85 % de réussite au premier essai ; l'anonymisation du texte ne protège pas. — Staab, Vero, Balunović, Vechev, Beyond Memorization: Violating Privacy via Inference with Large Language Models (ICLR 2024)",
         "2026-12-04 · Traits de personnalité inférés de publications sur les réseaux sociaux : corrélation moyenne r = 0,29 avec les traits déclarés, comparable aux modèles spécialisés. — Peters et Matz, PNAS Nexus (2024)",
-        "2026-12-04 · Périmètre de l'interdit : selon la Commission, l'interdiction de l'article 5 §1 f ne vise que l'inférence fondée sur des données biométriques ; l'inférence d'émotions à partir d'un texte écrit n'en relève pas. — Lignes directrices sur les pratiques d'IA interdites (4 février 2025)"
+        "2026-12-04 · Périmètre de l'interdit : selon la Commission, l'interdiction de l'article 5 §1 f ne vise que l'inférence fondée sur des données biométriques ; l'inférence d'émotions à partir d'un texte écrit n'en relève pas. — Lignes directrices sur les pratiques d'IA interdites (4 février 2025) Elle n'est pas permise pour autant : en France, aucune information personnelle sur un candidat ou un salarié ne peut être collectée par un dispositif qui ne lui a pas été annoncé (Code du travail, L1221-9 et L1222-4), et le RGPD impose loyauté et transparence. Le risque porte sur l'effectivité du contrôle, pas sur un vide juridique."
       ],
       "counterevidence": [
         "2026-12-04 · Sur 555 entretiens réels transcrits, la personnalité inférée par des modèles de langage corrèle faiblement avec la personnalité déclarée (r maximal 0,27) : la capacité existe mais reste peu fiable sur des entretiens. — Zhu, Jin et Coifman, Can LLMs Infer Personality from Real-World Conversations? (arXiv 2507.14355, 2025)",
@@ -14145,6 +14145,15 @@
           "reading": "a_relire",
           "consulted": "2026-12-04",
           "note": "Fragilise la fiabilité de l'inférence sur des entretiens transcrits ; prépublication."
+        },
+        {
+          "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006189415/",
+          "author": "République française (Légifrance)",
+          "title": "Code du travail, articles L1221-6 à L1221-9 (recrutement) et L1222-4 (salariés)",
+          "date": "en vigueur",
+          "reading": "a_relire",
+          "consulted": "2026-12-04",
+          "note": "Collecte d'informations par un dispositif non annoncé interdite ; texte de L1221-9 lu sur une base juridique secondaire."
         }
       ],
       "tracking": [
@@ -14169,8 +14178,14 @@
         "date": "2026-12-04",
         "by": "Claude (Anthropic), hypothèse de Clément du 04/12/2026, par PR"
       },
-      "changes": [],
-      "note": "Quand une capacité est disponible, bon marché et invisible à l'usage (inférer émotions, comportements et réactions, déjà à partir de transcriptions texte), l'interdire officiellement n'empêche pas l'usage officieux. Le danger est l'écart entre usage déclaré et usage réel : une décision peut être influencée par une inférence que personne ne déclare, donc que personne ne peut contester. Image de Clément : avoir froid avec un tas de bois interdit dans le jardin.",
+      "changes": [
+        {
+          "date": "2026-12-04",
+          "by": "Claude (Anthropic), précision demandée par Clément le 04/12/2026, par PR",
+          "what": "signals, note, secondary_sources (cadre légal hors règlement sur l'IA). Formulation précédente du signal : 2026-12-04 · Périmètre de l'interdit : selon la Commission, l'interdiction de l'article 5 §1 f ne vise que l'inférence fondée sur des données biométriques ; l'inférence d'émotions à partir d'un texte écrit n'en relève pas. — Lignes directrices sur les pratiques d'IA interdites (4 février 2025)"
+        }
+      ],
+      "note": "Quand une capacité est disponible, bon marché et invisible à l'usage (inférer émotions, comportements et réactions, déjà à partir de transcriptions texte), l'interdire officiellement n'empêche pas l'usage officieux. Le danger est l'écart entre usage déclaré et usage réel : une décision peut être influencée par une inférence que personne ne déclare, donc que personne ne peut contester. Image de Clément : avoir froid avec un tas de bois interdit dans le jardin. Cette hypothèse décrit un risque ; elle ne dit pas que la pratique serait permise : le Code du travail (L1221-9, L1222-4) et le RGPD interdisent déjà une collecte cachée.",
       "audit": {
         "date": "2026-12-04",
         "by": "Claude (Anthropic), hypothèse de Clément du 04/12/2026, par PR",
@@ -14739,6 +14754,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), hypothèse de Clément du 04/12/2026, par PR",
       "summary": "Ajout de SC-140 « La course au titre : beaucoup investissent, peu amortissent », hypothèse signée de Clément (analogie des clubs de football ; les puces comme consommable). Sources : UEFA, Szymanski, LSEG, FactSet, UBS, Fortune. Non mesuré ; aucune probabilité ni échéance."
+    },
+    {
+      "date": "2026-12-04",
+      "version": "0.5",
+      "by": "Claude (Anthropic), précision demandée par Clément le 04/12/2026, par PR",
+      "summary": "SC-137 : précision que la pratique décrite n'est pas permise (Code du travail L1221-9 et L1222-4, RGPD) ; le risque porte sur l'effectivité du contrôle. Formulation précédente gardée dans l'historique de l'entrée."
     }
   ],
   "ranking": {
