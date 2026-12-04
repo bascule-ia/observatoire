@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "4b11e4f3ac47ae25dcf61d12f229c200aad4889d1f7d156857f346d7f8b06947",
+  "canonical_sha256": "b998c457ad31eff93bf28ea5a661c6346a4070aeeb6b4397eded41d6b8f0e71d",
   "hash_normalization": "CRLF to LF",
   "scope": "Évaluation éditoriale individuelle des 136 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
@@ -300,6 +300,12 @@
         "url": "https://diplab.eu/wp-content/uploads/2026/10/Surveillance_at_scale_diplab_october_2026-1.pdf",
         "scope": "Texte intégral lu lors de la veille du 01/12/2026",
         "finding": "Enquête qualitative auprès de 35 travailleurs dans 13 pays européens ; échantillon non représentatif ; les auteurs sont parties à une action fondée sur le RGPD."
+      },
+      "imf-wp26-220": {
+        "title": "FMI — How is Labor Demand Changing as AI Improves? New Global Evidence (WP/26/220)",
+        "url": "https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf",
+        "scope": "Document refusé au robot (403) ; résumé secondaire et présentation orale de D. Kirti du 02/12/2026 (transcription), veille du 04/12/2026",
+        "finding": "Offres d'emploi en ligne de 110 économies : recul général dans les métiers exposés, sans recul nettement plus fort des offres juniors ni effet visible sur les salaires affichés."
       }
     },
     "access_limits": [
@@ -3757,11 +3763,19 @@
       "nature_label": "Prédiction à vérifier",
       "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
       "mechanism_and_conditions": "Une substitution de tâches d'entrée pourrait réduire certaines embauches juniors.",
-      "objection_or_limit": "L'annonce de dirigeant et les associations d'embauche ne prouvent pas une disparition générale.",
+      "objection_or_limit": "Des reculs d'embauche des débutants sont mesurés dans les métiers exposés (France, États-Unis), mais sans commune mesure avec « la moitié des emplois » ; les offres de 110 économies ne montrent pas de recul propre aux juniors (FMI, 2026) ; causalité et calendrier contestés (conjoncture, télétravail, recul antérieur à ChatGPT).",
       "proposed_signal": "Embauches par âge, métier et exposition avec facteurs conjoncturels contrôlés.",
       "signal_status": "proposition_de_suivi_non_observation",
       "consequences_and_decision": "Protéger l'apprentissage et suivre l'accès au premier poste sans annoncer sa fin.",
       "evidence_links": [
+        {
+          "id": "lift-gel-embauches",
+          "role": "direct"
+        },
+        {
+          "id": "imf-wp26-220",
+          "role": "direct"
+        },
         {
           "id": "ilo",
           "role": "context"
@@ -3771,7 +3785,7 @@
           "role": "context"
         }
       ],
-      "evidence_scope": "Recoupement de contexte ; attribution originale non validée par ce recoupement",
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
       "probability_status": "not_quantified",
       "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
       "risk_severity": null,
@@ -3781,8 +3795,19 @@
       "family_ids": [
         "emploi"
       ],
-      "review_date": "2026-11-25",
-      "reviewer": "GPT via Codex — analyse éditoriale révisable"
+      "review_date": "2026-12-04",
+      "reviewer": "Claude (Anthropic) — réexamen du 04/12/2026 après nouvelles données (règle de Clément), analyse éditoriale révisable",
+      "previous_reviews": [
+        {
+          "review_date": "2026-11-25",
+          "reviewer": "GPT via Codex — analyse éditoriale révisable",
+          "objection_or_limit": "L'annonce de dirigeant et les associations d'embauche ne prouvent pas une disparition générale.",
+          "evidence_links": [
+            "~ilo",
+            "~imf-jobs"
+          ]
+        }
+      ]
     },
     {
       "id": "SC-113",
