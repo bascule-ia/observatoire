@@ -1,12 +1,12 @@
 # Évaluation et sélection des futurs possibles — 25 novembre 2026
 
-Évaluation éditoriale individuelle des 137 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
+Évaluation éditoriale individuelle des 139 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
 
 D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.
 
 **Décider ne signifie pas prévoir :** le statut D propose un usage limité du dossier pour éclairer une décision, pas l’adoption du futur comme certain. Les contre-arguments et signaux ci-dessous sont des propositions d’analyse, pas des observations nouvellement mesurées. Le bilan historique et les probabilités de réalisation restent inconnus lorsqu’ils ne sont pas établis.
 
-Répartition : 25 à prendre en compte pour décider, 79 à surveiller, 33 à documenter avant utilisation.
+Répartition : 25 à prendre en compte pour décider, 81 à surveiller, 33 à documenter avant utilisation.
 
 ## Sélection par sujet
 
@@ -1689,6 +1689,30 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [Règlement (UE) 2024/1689 sur l'IA (art. 5 §1 f, annexe III point 4, art. 99) et lignes directrices de la Commission sur les pratiques interdites (4 février 2025)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) · source du dossier · Texte officiel ; lignes directrices lues à travers des résumés juridiques, à relire dans le document.
 - [Staab et al. (ICLR 2024) ; Peters et Matz (PNAS Nexus 2024) ; Zhu, Jin et Coifman (arXiv 2507.14355, 2025)](https://arxiv.org/abs/2507.14355) · source du dossier · Résumés et résultats principaux consultés le 04/12/2026.
+
+### SC-138 — La défiance envers l'IA monte si elle n'est pas prise en charge
+
+**À surveiller** · Hypothèse de l’observatoire.
+
+- **Plausibilité et conditions :** Une défiance envers l'IA et les robots traverserait tous les scénarios et se renforcerait faute de prise en charge ; dimension transversale plutôt que chemin distinct.
+- **Objection ou limite :** Sondages contrastés (hausse en France et aux États-Unis, stabilité dans l'Eurobaromètre et chez Ipsos) ; adoption en forte hausse ; les contestations de centres de données sont motivées par l'urbanisme ou l'environnement, et la part propre au rejet de l'IA n'est pas mesurée.
+- **Conséquences et décision :** Prévoir la prise en charge des inquiétudes dans tout projet de déploiement ; ne pas lire une contestation locale comme un rejet de l'IA sans en vérifier le motif.
+- **Signal proposé :** Sondages répétés à formulation constante ; recensement des conflits sociaux, recours et contestations liés à l'IA ; votes et moratoires obtenus.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [Lot B6 du 29/11/2026 : sondages répétés (Odoxa, Ipsos, CRÉDOC, Eurobaromètre 554, Pew), contestations de centres de données, conflits sociaux, votes](https://www.pewresearch.org/global/2025/10/15/how-people-around-the-world-view-ai/) · source du dossier · 36 passages retrouvés dans leurs pièces ; 23 pages lues en ligne.
+
+### SC-139 — L'IA conçoit le matériel, pas seulement le texte et le code
+
+**À surveiller** · Hypothèse de l’observatoire.
+
+- **Plausibilité et conditions :** Les modèles d'IA conçoivent déjà cartes électroniques et blocs de puces ; si leur taux de réussite monte vite, le monde matériel est touché au même titre que le travail intellectuel.
+- **Objection ou limite :** Taux de réussite publiés sur des bancs non comparables, très bas sur les bancs proches de la production ; aucune série à banc constant ne permet de dater le saut annoncé en six mois.
+- **Conséquences et décision :** Suivre l'adoption dans les outils de conception électronique avant de réviser compétences et capacités industrielles.
+- **Signal proposé :** Résultats répétés sur un même banc d'essai ; part des conceptions de cartes et de puces passées en fabrication avec des outils d'IA ; écart entre laboratoire et production.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [Lot B7 du 29/11/2026 : bancs d'essai de conception de cartes et de puces, adoption dans les outils de conception électronique, robots](https://arxiv.org/abs/2611.08175) · source du dossier · Résumés arXiv et pages d'éditeurs lus ; tableaux complets non relus.
 
 ## Limites de lecture
 
