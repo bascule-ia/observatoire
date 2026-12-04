@@ -1687,7 +1687,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Signal proposé :** Contrôles et sanctions publiés au titre de l'article 5 ; enquêtes auprès de candidats et de recruteurs sur les inférences non déclarées ; contentieux d'accès aux données d'évaluation.
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
-- [Règlement (UE) 2024/1689 sur l'IA (art. 5 §1 f, annexe III point 4, art. 99) et lignes directrices de la Commission sur les pratiques interdites (4 février 2025)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) · source du dossier · Texte officiel ; lignes directrices lues à travers des résumés juridiques, à relire dans le document.
+- [Règlement (UE) 2024/1689 sur l'IA (art. 5 §1 f, annexe III point 4, art. 99) et lignes directrices de la Commission sur les pratiques interdites (C(2025) 5052, 29 juillet 2025)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) · source du dossier · Articles et lignes directrices (points 250-251, 265) lus à la source le 04/12/2026 ; Code du travail L1221-6 à L1221-9, L1222-2 à L1222-4, L2312-38 et RGPD art. 5 relus le même jour.
 - [Staab et al. (ICLR 2024) ; Peters et Matz (PNAS Nexus 2024) ; Zhu, Jin et Coifman (arXiv 2507.14355, 2025)](https://arxiv.org/abs/2507.14355) · source du dossier · Résumés et résultats principaux consultés le 04/12/2026.
 
 ### SC-138 — La défiance envers l'IA monte si elle n'est pas prise en charge

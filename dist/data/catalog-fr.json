@@ -16734,11 +16734,11 @@
         "signals": [
           "2026-12-04 · Capacité disponible à partir de texte : des modèles de langage infèrent lieu, revenu ou sexe à partir de messages Reddit avec jusqu'à 85 % de réussite au premier essai ; l'anonymisation du texte ne protège pas. — Staab, Vero, Balunović, Vechev, Beyond Memorization: Violating Privacy via Inference with Large Language Models (ICLR 2024)",
           "2026-12-04 · Traits de personnalité inférés de publications sur les réseaux sociaux : corrélation moyenne r = 0,29 avec les traits déclarés, comparable aux modèles spécialisés. — Peters et Matz, PNAS Nexus (2024)",
-          "2026-12-04 · Périmètre de l'interdit : selon la Commission, l'interdiction de l'article 5 §1 f ne vise que l'inférence fondée sur des données biométriques ; l'inférence d'émotions à partir d'un texte écrit n'en relève pas. — Lignes directrices sur les pratiques d'IA interdites (4 février 2025) Elle n'est pas permise pour autant : en France, aucune information personnelle sur un candidat ou un salarié ne peut être collectée par un dispositif qui ne lui a pas été annoncé (Code du travail, L1221-9 et L1222-4), et le RGPD impose loyauté et transparence. Le risque porte sur l'effectivité du contrôle, pas sur un vide juridique."
+          "2026-12-04 · Périmètre de l'interdit : l'article 5 §1 f interdit l'inférence des émotions au travail et à l'école ; selon la Commission, il ne vise que les systèmes de reconnaissance des émotions, définis comme fondés sur des données biométriques (article 3, point 39). Visage, voix, gestes et même rythme de frappe au clavier en relèvent ; un texte écrit, non. Analyser la voix d'un entretien est donc interdit ; analyser sa transcription écrite échappe à cet interdit précis. — Lignes directrices de la Commission C(2025) 5052 du 29 juillet 2025, points 250-251 et 265 (non contraignantes : seule la Cour de justice tranche). L'analyse cachée d'une transcription n'est pas permise pour autant : en France, aucune information personnelle sur un candidat ou un salarié ne peut être collectée par un dispositif qui ne lui a pas été annoncé (Code du travail, L1221-9 et L1222-4) ; il doit être informé à l'avance des méthodes de recrutement ou d'évaluation utilisées (L1221-8, L1222-3), le comité social et économique aussi (L2312-38), et le RGPD impose loyauté et transparence (article 5). Le risque porte sur l'effectivité du contrôle, pas sur un vide juridique."
         ],
         "counterevidence": [
           "2026-12-04 · Sur 555 entretiens réels transcrits, la personnalité inférée par des modèles de langage corrèle faiblement avec la personnalité déclarée (r maximal 0,27) : la capacité existe mais reste peu fiable sur des entretiens. — Zhu, Jin et Coifman, Can LLMs Infer Personality from Real-World Conversations? (arXiv 2507.14355, 2025)",
-          "2026-12-04 · Le recrutement est classé à haut risque (annexe III, point 4) : traçabilité, information des personnes et contrôle humain peuvent réduire l'écart entre usage déclaré et usage réel ; obligations reportées au 2 décembre 2027 (omnibus numérique, règlement (UE) 2026/1744, selon des sources secondaires). Effet non mesuré."
+          "2026-12-04 · Le recrutement est classé à haut risque (annexe III, point 4) : traçabilité, information des personnes et contrôle humain peuvent réduire l'écart entre usage déclaré et usage réel ; obligations reportées au 2 décembre 2027 (omnibus numérique, règlement (UE) 2026/1744 ; date lue dans l'article 113 consolidé publié par la Commission). Effet non mesuré."
         ],
         "impacts": {
           "individual": null,
@@ -16761,11 +16761,11 @@
           {
             "url": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2025-08/guidelines_on_prohibited_artificial_intelligence_practices_established_by_regulation_eu_20241689_ai_act_english_ied3r5nwo50xggpcfmwckm3nuc_112367-1.PDF",
             "author": "Commission européenne",
-            "title": "Guidelines on prohibited artificial intelligence practices established by Regulation (EU) 2024/1689",
-            "date": "2025-02-04",
-            "reading": "a_relire",
+            "title": "Guidelines on prohibited artificial intelligence practices established by Regulation (EU) 2024/1689 — C(2025) 5052 final, 29 juillet 2025",
+            "date": "2025-07-29",
+            "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Interprétation non contraignante : l'interdiction vise l'inférence fondée sur des données biométriques ; le texte écrit est exclu. Passage repris de résumés juridiques (CMS, Deloitte), à relire dans le document."
+            "note": "Interprétation non contraignante (point 5). Lu dans le document le 04/12/2026 : seule l'inférence sur données biométriques est visée (point 250) ; le rythme de frappe en est, le texte écrit non (point 251) ; hors interdit, le droit des données reste applicable (point 266)."
           },
           {
             "url": "https://arxiv.org/abs/2310.07298",
@@ -16797,11 +16797,20 @@
           {
             "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006189415/",
             "author": "République française (Légifrance)",
-            "title": "Code du travail, articles L1221-6 à L1221-9 (recrutement) et L1222-4 (salariés)",
+            "title": "Code du travail, articles L1221-6, L1221-8, L1221-9 (candidats), L1222-2 à L1222-4 (salariés), L2312-38 (CSE)",
             "date": "en vigueur",
-            "reading": "a_relire",
+            "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Collecte d'informations par un dispositif non annoncé interdite ; texte de L1221-9 lu sur une base juridique secondaire."
+            "note": "Textes lus le 04/12/2026 sur le Code du travail numérique du ministère du Travail (code.travail.gouv.fr), Légifrance refusant la lecture automatique. Collecte par un dispositif non annoncé interdite ; information préalable des personnes et du CSE sur les méthodes de recrutement et d'évaluation."
+          },
+          {
+            "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113",
+            "author": "Commission européenne (service d'assistance sur le règlement IA)",
+            "title": "Règlement (UE) 2024/1689, article 113 consolidé après l'omnibus numérique : annexe III applicable au 2 décembre 2027",
+            "date": "en vigueur",
+            "reading": "primaire",
+            "consulted": "2026-12-04",
+            "note": "Version consolidée publiée par la Commission ; le Journal officiel (EUR-Lex) n'a pas pu être lu automatiquement."
           }
         ],
         "tracking": [
@@ -16831,6 +16840,11 @@
             "date": "2026-12-04",
             "by": "Claude (Anthropic), précision demandée par Clément le 04/12/2026, par PR",
             "what": "signals, note, secondary_sources (cadre légal hors règlement sur l'IA). Formulation précédente du signal : 2026-12-04 · Périmètre de l'interdit : selon la Commission, l'interdiction de l'article 5 §1 f ne vise que l'inférence fondée sur des données biométriques ; l'inférence d'émotions à partir d'un texte écrit n'en relève pas. — Lignes directrices sur les pratiques d'IA interdites (4 février 2025)"
+          },
+          {
+            "date": "2026-12-04",
+            "by": "Claude (Anthropic), vérification des textes demandée par Clément le 04/12/2026, par PR",
+            "what": "signals, counterevidence, secondary_sources (textes relus à la source). Formulation précédente du signal : 2026-12-04 · Périmètre de l'interdit : selon la Commission, l'interdiction de l'article 5 §1 f ne vise que l'inférence fondée sur des données biométriques ; l'inférence d'émotions à partir d'un texte écrit n'en relève pas. — Lignes directrices sur les pratiques d'IA interdites (4 février 2025) Elle n'est pas permise pour autant : en France, aucune information personnelle sur un candidat ou un salarié ne peut être collectée par un dispositif qui ne lui a pas été annoncé (Code du travail, L1221-9 et L1222-4), et le RGPD impose loyauté et transparence. Le risque porte sur l'effectivité du contrôle, pas sur un vide juridique."
           }
         ],
         "note": "Quand une capacité est disponible, bon marché et invisible à l'usage (inférer émotions, comportements et réactions, déjà à partir de transcriptions texte), l'interdire officiellement n'empêche pas l'usage officieux. Le danger est l'écart entre usage déclaré et usage réel : une décision peut être influencée par une inférence que personne ne déclare, donc que personne ne peut contester. Image de Clément : avoir froid avec un tas de bois interdit dans le jardin. Cette hypothèse décrit un risque ; elle ne dit pas que la pratique serait permise : le Code du travail (L1221-9, L1222-4) et le RGPD interdisent déjà une collecte cachée.",
