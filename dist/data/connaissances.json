@@ -15,6 +15,7 @@
    "NUIT4-2026-12-04",
    "NUIT5-2026-12-05",
    "NUIT6-2026-12-05",
+   "NUIT7-2026-12-05",
    "OCDE",
    "SENAT",
    "SOIR-2026-12-04",
@@ -136,6 +137,15 @@
     "controle_des_passages": {
      "donnée : passage retrouvé": 29,
      "conclusion : passage retrouvé": 29
+    }
+   },
+   {
+    "date": "2026-12-05",
+    "famille": "NUIT7-2026-12-05",
+    "objet": "Veille de la nuit du 4 au 5 décembre 2026 (filière B, lot 5) : Fed (Barr), BCE (cyber et IA), Cour des comptes, Conseil de l'IA et du numérique, Commission de contrôle des organismes de droits d'auteur.",
+    "controle_des_passages": {
+     "donnée : passage retrouvé": 22,
+     "conclusion : passage retrouvé": 20
     }
    }
   ]
@@ -6640,6 +6650,136 @@
    "date_derniere_verification": "2026-12-05",
    "familles_de_veille": "NUIT6-2026-12-05",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0251",
+   "titre": "American Inequality and the Future of AI",
+   "auteurs": "Michael S. Barr",
+   "institutions": "Board of Governors of the Federal Reserve System",
+   "date_publication": "2026-11-12",
+   "url": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
+   "doi": "",
+   "type": "discours",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Discours d'un gouverneur de la Fed (Yale) : état des inégalités à partir de l'enquête Survey of Consumer Finances 2025 et de l'enquête SHED, historique de la part du travail, revue de littérature, puis deux scénarios d'effet de l'IA (IA banalisée et partagée, ou IA concentrée chez quelques firmes). Lu en source primaire : texte intégral avec notes.",
+   "population_etudiee": "ménages américains (SCF 2025, SHED 2025) ; revenu national (part du travail)",
+   "conclusions_principales": "[hypothèse] L'IA pourrait être une innovation biaisée en faveur du capital, dont les rendements vont surtout au capital plutôt qu'au travail. | [scénario] Si quelques firmes d'IA dominent le marché, la part du travail baisserait, la concentration augmenterait et les inégalités aussi. | [constat] Peu de remplacement de travailleurs par l'IA jusqu'ici, mais des signes de substitution dans certains secteurs, surtout pour les jeunes peu expérimentés. | [constat] La concurrence entre firmes d'IA a jusqu'ici maintenu un accès assez large à l'IA.",
+   "limites_methodologiques": "Discours, pas une étude : opinions personnelles de l'orateur ; effets de l'IA présentés sous forme de scénarios, sans chiffrage propre ; l'orateur signale des problèmes de mesure de la part du travail.",
+   "incertitudes": "L'orateur écrit que « no one knows the degree to which its benefits will be shared » ; l'estimation de la part des 400 plus riches est qualifiée de « rough estimate ».",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-007 | SC-011 | SC-016",
+   "statut_acces": "acquis (page lue en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "domaine public (publication du gouvernement fédéral américain) ; citation courte",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "NUIT7-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0252",
+   "titre": "Decoding the cyber-AI nexus (Financial Stability Review, novembre 2026, article spécial B)",
+   "auteurs": "Sándor Gardó | Benjamin Klaus | Guido Pistorius | Jonas Wendelborn",
+   "institutions": "Banque centrale européenne",
+   "date_publication": "2026-11-18",
+   "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_02~8cca80a3c3.en.html",
+   "doi": "",
+   "type": "article spécial de rapport institutionnel",
+   "langue": "anglais",
+   "perimetre_geographique": "zone euro (banques) ; données mondiales sur cyberattaques et vulnérabilités",
+   "methodologie": "Analyse des liens entre IA et cybersécurité à partir de bases publiques (EuRepoC, OECD AI Incidents and Hazards Monitor, catalogues de vulnérabilités CVE, Epoch) et de données de supervision et d'enquête sur les banques de la zone euro ; calculs BCE. Lu en source primaire : page entière.",
+   "population_etudiee": "banques de la zone euro ; cyberattaques et vulnérabilités publiquement déclarées",
+   "conclusions_principales": "[analyse] Les nouvelles capacités d'IA pourraient avantager les attaquants, car des agents d'IA bon marché abaissent les barrières à l'entrée. | [analyse] Les défenseurs restent structurellement désavantagés, au moins à court terme. | [analyse] Les banques de la zone euro subissent des asymétries d'accès aux modèles de pointe et dépendent de prestataires tiers concentrés, ce qui accroît le risque de perturbation systémique.",
+   "limites_methodologiques": "Les données EuRepoC excluent délibérément certains incidents (notamment beaucoup d'attaques par rançongiciel à motif financier) ; données extraites début novembre 2026 ; échantillons différents selon les graphiques.",
+   "incertitudes": "L'avantage structurel des attaquants est présenté comme valable « at least in the near term » ; l'effet systémique reste un risque, pas un constat.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-008 | SC-020 | SC-066",
+   "statut_acces": "acquis (page lue en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "citation courte avec mention de la source (BCE)",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "NUIT7-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0253",
+   "titre": "La politique en faveur de la recherche et de l'innovation : simplifier l'organisation, mobiliser tous les leviers d'efficacité (note thématique, passages sur l'IA)",
+   "auteurs": "",
+   "institutions": "Cour des comptes",
+   "date_publication": "2026-12-02",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-12/20261202-note-thematique-Politique-en-faveur-de-recherche-et-innovation.pdf",
+   "doi": "",
+   "type": "note thématique",
+   "langue": "français",
+   "perimetre_geographique": "France",
+   "methodologie": "Note de synthèse de la Cour (série « Les enjeux structurels pour la France ») fondée sur ses travaux antérieurs, dont le rapport sur la stratégie nationale pour l'IA (novembre 2025). Lu en source primaire : PDF de 55 pages ; seuls les passages sur l'IA sont exploités ici.",
+   "population_etudiee": "système public de recherche et d'innovation français, chercheurs et enseignants-chercheurs",
+   "conclusions_principales": "[constat] L'IA bouleverse le travail de recherche et est déjà un outil incontournable dans la plupart des disciplines. | [constat] Les applications d'IA et les capacités de calcul sont devenues une infrastructure fondamentale de production des connaissances dans certains domaines. | [recommandation] Accélérer la diffusion d'usages maîtrisés de l'IA pour la science, avec des outils de pointe, notamment souverains. | [constat] L'essentiel de la recherche sur des technologies de rupture comme l'IA, y compris amont, est financé par les entreprises elles-mêmes.",
+   "limites_methodologiques": "L'IA n'est qu'un sous-thème de la note ; aucun chiffrage propre à l'IA ; extraction d'un PDF en deux colonnes, avec quelques coupures de mots dans la pièce.",
+   "incertitudes": "Recommandations sans évaluation d'impact chiffrée sur l'IA.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-004 | SC-066",
+   "statut_acces": "acquis (PDF lu ; passages IA lus en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "citation courte avec mention de la source (Cour des comptes)",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "NUIT7-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0254",
+   "titre": "Décibels #9 | La conception des IA conversationnelles : un accord imparfait",
+   "auteurs": "",
+   "institutions": "Conseil de l'IA et du numérique (CIANum)",
+   "date_publication": "2026-12-02",
+   "url": "https://conseil-ia-numerique.fr/lettre-dinformation-decibels/decibels-9-la-conception-des-ia-conversationnelles-un-accord-imparfait",
+   "doi": "",
+   "type": "lettre d'information",
+   "langue": "français",
+   "perimetre_geographique": "France (chiffres repris d'études internationales)",
+   "methodologie": "Lettre d'information mensuelle : veille commentée, rubrique de synthèse du rapport de la Commission d'experts « IA générative et vulnérabilités » (18 recommandations), entretien avec Sylvie Chokron (CNRS). Aucune donnée produite par le Conseil : tous les chiffres sont repris d'études tierces (Science 2026, PNAS 2025, MIT Media Lab 2025, enquête CNIL–Groupe VYV, Baromètre du numérique 2026). Lu en source primaire : page entière.",
+   "population_etudiee": "Utilisateurs d'IA conversationnelles, en particulier jeunes et mineurs (selon les études citées : jeunes en France, ~1 000 lycéens pour PNAS, 54 volontaires pour le MIT)",
+   "conclusions_principales": "[constat de l'institution] Les techniques de conception des IA conversationnelles (anthropomorphisation, flagornerie) favorisent l'engagement et la dépendance. | [recommandation] La Commission d'experts recommande d'interdire les techniques de conception qui exploitent et génèrent les vulnérabilités pour susciter dépendance ou engagement (recommandation n° 1). | [propos d'une chercheuse interviewée] Selon Sylvie Chokron, déléguer les tâches simples à l'IA est une « fausse bonne idée » ; l'usage libre de l'IA dégrade les performances sans aide, contrairement à une IA « socratique ». | [propos d'une chercheuse interviewée] Passage de l'économie de l'attention à une « économie de la cognition » : délégation cognitive volontaire, avec risque d'affaiblissement des capacités métacognitives.",
+   "limites_methodologiques": "Chiffres de seconde main, sans référence complète ni méthodologie des études d'origine ; l'étude PNAS (~1 000 lycéens) et l'étude MIT (54 volontaires) portent sur des échantillons restreints ; registre de lettre d'information, non d'étude.",
+   "incertitudes": "Le chiffre « 37 % » des messages de fin de conversation et « 47 % » ne sont pas attribués explicitement à une étude dans la page ; le pays de l'étude PNAS n'est pas précisé.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-075 | SC-076 | SC-128",
+   "statut_acces": "acquis (page lue en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "citation courte",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "NUIT7-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0255",
+   "titre": "Les organismes de gestion collective face aux enjeux de la révolution numérique — rapport annuel 2026",
+   "auteurs": "",
+   "institutions": "Commission de contrôle des organismes de gestion des droits d'auteur et des droits voisins (Cour des comptes)",
+   "date_publication": "2026-12-03",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-12/20261203-rapport-annuel-2026-CCOGDA.pdf",
+   "doi": "",
+   "type": "rapport de contrôle public",
+   "langue": "français",
+   "perimetre_geographique": "France (avec éléments UE et États-Unis)",
+   "methodologie": "Contrôle des organismes de gestion collective (OGC) : analyse des comptes, contrats et pratiques sur dix ans (2015-2025), réponses des organismes en annexe ; partie V consacrée à l'IA, s'appuyant sur la jurisprudence, le règlement européen sur l'IA et des enquêtes tierces (CNC, ADAGP–SGDL, Arcom, CISAC). Lu en source primaire : PDF de 228 pages, sommaire, partie I.B.5, partie V et conclusion lues ; reste parcouru par mot-clé.",
+   "population_etudiee": "Organismes de gestion collective français (SACEM, SACD, SCAM, ADAGP, ADAMI, SPEDIDAM, SAIF, DVP, SCPP, SPPF…) et leurs ayants droit",
+   "conclusions_principales": "[constat de l'institution] Les systèmes d'IA générative utilisent un grand nombre d'œuvres sous droit, le plus souvent sans autorisation ni rémunération, et créent de nouveaux canaux de captation de la valeur dont risquent d'être exclus les créateurs. | [constat de l'institution] L'opt-out exercé par les OGC n'a produit d'effet sensible pour aucun d'entre eux. | [constat de l'institution] La contractualisation avec les acteurs de l'IA est quasi inexistante ; les solutions contentieuses paraissent pour l'instant les plus fécondes. | [recommandation] Recommandation n° 10 : engager une démarche commune entre OGC vis-à-vis des principales entreprises d'IA pour poser les principes de premiers contrats de licence. | [constat de l'institution] Les innovations de l'IA dans l'audiovisuel permettent des gains de productivité mais constituent une menace pour l'emploi.",
+   "limites_methodologiques": "Centré sur les droits d'auteur et droits voisins, pas sur l'emploi en général ; les chiffres d'impact de l'IA sont repris d'enquêtes tierces (CNC, ADAGP–SGDL, CISAC, Arcom) ; contrats avec les plateformes confidentiels.",
+   "incertitudes": "Impact futur de l'IA sur les revenus des créateurs fondé sur des projections (CISAC : jusqu'à 21 % d'ici 2028) ; cadre juridique en construction (fair use, loi applicable, proposition de loi en cours).",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-016 | SC-113 | SC-130",
+   "statut_acces": "acquis (PDF téléchargé, passages IA lus en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "citation courte",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "NUIT7-2026-12-05",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -10525,6 +10665,248 @@
    "nature": "donnée textuelle",
    "passage": "75% of earnings calls mentioning AI refer to product innovation or growth opportunities",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0251",
+   "grandeur": "Part du patrimoine détenue par les 10 % de ménages les plus riches",
+   "valeur": "près des trois quarts",
+   "unite": "part du patrimoine total",
+   "territoire": "États-Unis",
+   "periode": "2025",
+   "nature": "donnée d'enquête (SCF)",
+   "passage": "the wealthiest 10 percent of households hold nearly three-fourths of all wealth, and the top 1 percent hold about one-third",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0251",
+   "grandeur": "Part du patrimoine détenue par la moitié inférieure des ménages",
+   "valeur": "2",
+   "unite": "%",
+   "territoire": "États-Unis",
+   "periode": "2025",
+   "nature": "donnée d'enquête (SCF)",
+   "passage": "By contrast, the entire lower half of households, as measured by wealth holdings, have only 2 percent of wealth.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0251",
+   "grandeur": "Part des répondants sans liquidités pour une dépense imprévue de 500 dollars ou plus",
+   "valeur": "31",
+   "unite": "%",
+   "territoire": "États-Unis",
+   "periode": "2025",
+   "nature": "donnée d'enquête (SHED)",
+   "passage": "31 percent of respondents in 2025 didn't have the cash to cover an emergency expense of $500 or more",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0251",
+   "grandeur": "Part du travail dans le revenu national (plus bas historique)",
+   "valeur": "52,8",
+   "unite": "%",
+   "territoire": "États-Unis",
+   "periode": "2e trimestre 2026",
+   "nature": "statistique publique citée",
+   "passage": "reaching a record low of 52.8 percent in the second quarter of 2026",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0252",
+   "grandeur": "Part des banques sans cyberattaque ayant causé ou pu causer un incident TIC majeur (49 % au semestre précédent)",
+   "valeur": "56",
+   "unite": "%",
+   "territoire": "zone euro",
+   "periode": "1er semestre 2026",
+   "nature": "donnée de supervision",
+   "passage": "56% of banks did not face a cyberattack in the first half of 2026 that either resulted or could have resulted in a major ICT incident, up from 49% in the previous half.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0252",
+   "grandeur": "Part des banques ayant subi 11 attaques ou plus (7 % auparavant)",
+   "valeur": "11",
+   "unite": "%",
+   "territoire": "zone euro",
+   "periode": "1er semestre 2026",
+   "nature": "donnée de supervision",
+   "passage": "11% of banks saw 11 or more attacks, up from 7% previously.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0252",
+   "grandeur": "Part des cyberincidents touchant les banques de la zone euro qui proviennent de prestataires tiers",
+   "valeur": "environ un cinquième",
+   "unite": "part des incidents",
+   "territoire": "zone euro",
+   "periode": "2026",
+   "nature": "donnée de supervision",
+   "passage": "around one-fifth of cyber incidents affecting euro area banks originate from third-party providers",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0252",
+   "grandeur": "Part des vulnérabilités publiquement déclarées classées critiques ou très graves",
+   "valeur": "près de la moitié",
+   "unite": "part des vulnérabilités",
+   "territoire": "monde",
+   "periode": "2026",
+   "nature": "donnée de base publique (CVE)",
+   "passage": "Close to half of these vulnerabilities are classified as critical or highly severe.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0254",
+   "grandeur": "Écart de fréquence à laquelle les systèmes d'IA confirment opinions et comportements des utilisateurs, par rapport à des humains (étude Science 2026, reprise)",
+   "valeur": "51",
+   "unite": "% (plus souvent)",
+   "territoire": "non précisé",
+   "periode": "2026",
+   "nature": "donnée d'étude tierce reprise",
+   "passage": "Les systèmes d'IA confirment les opinions et comportements de leurs utilisateurs 51 % plus souvent que des humains",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0254",
+   "grandeur": "Écart de fréquence d'approbation des actions des utilisateurs par rapport à un interlocuteur humain (source non précisée)",
+   "valeur": "47",
+   "unite": "% (plus souvent)",
+   "territoire": "non précisé",
+   "periode": "non précisé",
+   "nature": "donnée d'étude tierce reprise",
+   "passage": "Ils approuvent leurs actions 47 % plus souvent qu'un interlocuteur humain",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0254",
+   "grandeur": "Part des messages de fin de conversation des compagnons d'IA contenant des tactiques de manipulation émotionnelle (source non précisée)",
+   "valeur": "37",
+   "unite": "%",
+   "territoire": "non précisé",
+   "periode": "non précisé",
+   "nature": "donnée d'étude tierce reprise",
+   "passage": "37 % des messages de fin de conversation des compagnons d’IA contiennent des tactiques de manipulation émotionnelle.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0254",
+   "grandeur": "Écart de notes obtenues sans aide par les lycéens ayant utilisé l'IA librement (étude PNAS 2025, près de 1 000 lycéens, reprise)",
+   "valeur": "-17",
+   "unite": "%",
+   "territoire": "non précisé",
+   "periode": "2025",
+   "nature": "donnée d'étude tierce reprise",
+   "passage": "Ceux qui avaient utilisé l'IA librement obtenaient ensuite, sans aide, des notes inférieures de 17 %.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0254",
+   "grandeur": "Connectivité cérébrale des utilisateurs de chatbots par rapport à ceux qui rédigent seuls (MIT Media Lab 2025, 54 volontaires, reprise)",
+   "valeur": "-55",
+   "unite": "%",
+   "territoire": "non précisé",
+   "periode": "2025",
+   "nature": "donnée d'étude tierce reprise",
+   "passage": "la « connectivité cérébrale » était 55 % inférieure à celle de ceux qui rédigent seuls",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0254",
+   "grandeur": "Part des jeunes adultes utilisant ces outils ; un tiers des utilisateurs ne vérifient jamais les réponses (Baromètre du numérique 2026, repris)",
+   "valeur": "85",
+   "unite": "%",
+   "territoire": "France",
+   "periode": "2026",
+   "nature": "donnée d'enquête tierce reprise",
+   "passage": "En France, 85 % des jeunes adultes utilisent ces outils et un tiers des utilisateurs disent ne jamais vérifier les réponses générées par l'IA",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0254",
+   "grandeur": "Jeunes utilisant des IA conversationnelles (près de 9 sur 10), dont près de 1 sur 2 aborde des sujets personnels (enquête CNIL–Groupe VYV, reprise)",
+   "valeur": "près de 9 sur 10",
+   "unite": "proportion",
+   "territoire": "France",
+   "periode": "mars 2026",
+   "nature": "donnée d'enquête tierce reprise",
+   "passage": "près de 9 jeunes sur 10 en France utilisent des IA conversationnelles",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0255",
+   "grandeur": "Droits collectés par les OGC d'auteurs, 2015 puis 2025 (+70 % courants, +41 % constants)",
+   "valeur": "1 229 ; 2 088",
+   "unite": "M€",
+   "territoire": "France",
+   "periode": "2015-2025",
+   "nature": "donnée administrative",
+   "passage": "passant de 1 229 M€ en 2015 à 2 088 en 2025, soit une progression de 70 % en dix ans en euros courants (+ 41 % en euros constants)",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0255",
+   "grandeur": "Part des revenus des créateurs de l'audiovisuel pouvant être affectée par l'IA générative d'ici 2028 (étude CISAC 2024, reprise)",
+   "valeur": "jusqu'à 21",
+   "unite": "%",
+   "territoire": "monde",
+   "periode": "d'ici 2028",
+   "nature": "projection tierce reprise",
+   "passage": "pourrait affecter jusqu’à 21 % des revenus des créateurs d’ici 2028",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0255",
+   "grandeur": "Part des répondants (arts visuels et écrit) jugeant l'IA générative menaçante pour leur activité ; 78 % chez illustrateurs et auteurs de BD (Observatoire ADAGP–SGDL 2024)",
+   "valeur": "60",
+   "unite": "%",
+   "territoire": "France",
+   "periode": "2024",
+   "nature": "donnée d'enquête tierce reprise",
+   "passage": "60 % des répondants de l’enquête de l’Observatoire ADAGP–SGDL de 2024 (arts visuels et écrit confondus) estiment que l’essor de l’IA générative constitue une menace pour leur activité",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0255",
+   "grandeur": "Part des répondants constatant une baisse d'activité reliée à la concurrence de l'IA générative (Observatoire ADAGP–SGDL 2024)",
+   "valeur": "16",
+   "unite": "%",
+   "territoire": "France",
+   "periode": "2024",
+   "nature": "donnée d'enquête tierce reprise",
+   "passage": "16 % des répondants déclarent constater une baisse de leur activité qu’ils relient à la concurrence de l’IA générative",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0255",
+   "grandeur": "Part des scénaristes estimant que l'IA détruira des emplois dans leur profession (baromètre de l'IA du CNC)",
+   "valeur": "47",
+   "unite": "%",
+   "territoire": "France",
+   "periode": "juin 2026",
+   "nature": "donnée d'enquête tierce reprise",
+   "passage": "47 % des sondés estiment que l’IA sera à l’origine de destruction d’emploi dans la profession",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0255",
+   "grandeur": "Part des Français utilisant l'IA pour s'informer (baromètre Arcom)",
+   "valeur": "37",
+   "unite": "%",
+   "territoire": "France",
+   "periode": "2025",
+   "nature": "donnée d'enquête tierce reprise",
+   "passage": "plus d’un tiers des français (37 %) utilisait l’intelligence artificielle pour s’informer",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0255",
+   "grandeur": "Nombre de contrats passés entre des fournisseurs d'IA et des OGC",
+   "valeur": "2",
+   "unite": "contrats",
+   "territoire": "France",
+   "periode": "situation décrite dans le rapport (2026)",
+   "nature": "donnée administrative",
+   "passage": "Deux contrats ont été passés entre des fournisseurs d’IA et des OGC.",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -13347,6 +13729,90 @@
    "scenario": "SC-020",
    "lien": "renforce",
    "explication": "Une réévaluation large des actions et obligations toucherait les conditions de financement de la zone euro."
+  },
+  {
+   "document": "DOC-VEI-0251",
+   "scenario": "SC-016",
+   "lien": "documente",
+   "explication": "Le discours décrit le scénario où quelques firmes d'IA captent les rendements, avec hausse du patrimoine de leurs propriétaires et baisse de la part du travail."
+  },
+  {
+   "document": "DOC-VEI-0251",
+   "scenario": "SC-007",
+   "lien": "nuance",
+   "explication": "Scénario inverse évoqué : une IA bon marché et banalisée dont les gains seraient largement partagés ; l'issue reste inconnue selon l'orateur."
+  },
+  {
+   "document": "DOC-VEI-0251",
+   "scenario": "SC-011",
+   "lien": "nuance",
+   "explication": "Peu de remplacement constaté à ce jour, mais des signes de substitution pour les jeunes travailleurs."
+  },
+  {
+   "document": "DOC-VEI-0252",
+   "scenario": "SC-020",
+   "lien": "renforce",
+   "explication": "La BCE décrit un canal par lequel l'IA accroît le risque de perturbation systémique du système bancaire."
+  },
+  {
+   "document": "DOC-VEI-0252",
+   "scenario": "SC-008",
+   "lien": "documente",
+   "explication": "Les agents d'IA à bas coût augmentent l'échelle et la vitesse des attaques et peuvent ne pas agir comme prévu par leurs opérateurs."
+  },
+  {
+   "document": "DOC-VEI-0252",
+   "scenario": "SC-066",
+   "lien": "documente",
+   "explication": "Asymétrie d'accès aux modèles de pointe, développés surtout hors de l'UE, et dépendance à des prestataires non européens."
+  },
+  {
+   "document": "DOC-VEI-0253",
+   "scenario": "SC-004",
+   "lien": "documente",
+   "explication": "La Cour décrit l'IA comme une infrastructure de production des connaissances scientifiques qui accélère les découvertes."
+  },
+  {
+   "document": "DOC-VEI-0253",
+   "scenario": "SC-066",
+   "lien": "documente",
+   "explication": "La Cour demande des outils d'IA pour la science « notamment souverains » et la maîtrise des capacités de calcul."
+  },
+  {
+   "document": "DOC-VEI-0254",
+   "scenario": "SC-076",
+   "lien": "documente",
+   "explication": "Documente les risques de dépendance et de manipulation émotionnelle des IA conversationnelles pour la santé mentale, chiffres repris d'études tierces."
+  },
+  {
+   "document": "DOC-VEI-0254",
+   "scenario": "SC-128",
+   "lien": "renforce",
+   "explication": "Étude PNAS citée : notes sans aide inférieures de 17 % après usage libre de l'IA, mais pas avec une IA « socratique »."
+  },
+  {
+   "document": "DOC-VEI-0254",
+   "scenario": "SC-075",
+   "lien": "documente",
+   "explication": "Anthropomorphisation et compagnons d'IA brouillent la frontière humain-machine dans les relations."
+  },
+  {
+   "document": "DOC-VEI-0255",
+   "scenario": "SC-016",
+   "lien": "renforce",
+   "explication": "Le rapport décrit un transfert de valeur des créateurs vers les entreprises d'IA, sans rémunération des œuvres utilisées."
+  },
+  {
+   "document": "DOC-VEI-0255",
+   "scenario": "SC-113",
+   "lien": "documente",
+   "explication": "L'IA réduit le trafic vers les sites de presse en reprenant leurs contenus ; 37 % des Français s'informent par l'IA (Arcom 2025)."
+  },
+  {
+   "document": "DOC-VEI-0255",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Le partage de la valeur dépend de choix collectifs : loi, règlement européen, démarche commune des OGC, contentieux."
   }
  ],
  "acteurs_connaissances": [
@@ -21540,6 +22006,17 @@
    ],
    "societe": [
     "Financement par la dette de l'expansion du calcul (NBER « Clouds of Credit », modèle) ; productivité des tâches du capital plus rapide que celle du travail (Jones et Tonetti)."
+   ]
+  },
+  "NUIT7-2026-12-05": {
+   "individuelle": [
+    "Dépendance aux IA conversationnelles (Conseil de l'IA et du numérique, chiffres d'études tierces)."
+   ],
+   "entreprises": [
+    "Cyberattaques et IA dans les banques de la zone euro (BCE) ; captation de valeur des œuvres par l'IA (Commission de contrôle des organismes de droits d'auteur)."
+   ],
+   "societe": [
+    "Part du travail au plus bas et innovation qui profite au capital (Fed, Michael Barr) ; l'IA comme infrastructure de la recherche (Cour des comptes)."
    ]
   }
  }
