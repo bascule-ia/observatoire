@@ -10,6 +10,7 @@
    "HEC",
    "INTL",
    "NUIT-2026-12-04",
+   "NUIT-B-2026-12-04",
    "OCDE",
    "SENAT",
    "SOIR-2026-12-04",
@@ -89,6 +90,14 @@
     "controle_des_passages": {
      "donnée : passage retrouvé": 8,
      "conclusion : passage retrouvé": 8
+    }
+   },
+   {
+    "date": "2026-12-04",
+    "famille": "NUIT-B-2026-12-04",
+    "objet": "Rapport OCDE « The employment impact of AI » (1/12/2026) lu en source primaire : fiche DOC-VEI-0115 complétée sans nouvel identifiant, 5 données, 4 liens de scénarios. Non versés faute de source primaire lisible : OCDE Digital Economy and Society Outlook 2026, primer OCDE concurrence et IA, suivi du Budget Lab de Yale, note Goldman Sachs (208 000).",
+    "controle_des_passages": {
+     "donnée : passage retrouvé": 5
     }
    }
   ]
@@ -3060,8 +3069,8 @@
   },
   {
    "document": "DOC-VEI-0115",
-   "titre": "The employment impact of AI",
-   "auteurs": "OECD (auteur collectif selon Crossref)",
+   "titre": "The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers",
+   "auteurs": "OCDE (auteur collectif)",
    "institutions": "OCDE",
    "date_publication": "2026-12-01",
    "url": "https://doi.org/10.1787/2d7de510-en",
@@ -3069,20 +3078,20 @@
    "type": "rapport",
    "langue": "anglais",
    "perimetre_geographique": "pays de l'OCDE",
-   "methodologie": "non documenté (texte intégral non lu)",
-   "population_etudiee": "non documenté",
-   "conclusions_principales": "[fait observé] Le DOI annoncé par la consigne correspond à un rapport OCDE intitulé « The employment impact of AI », daté du 1er décembre 2026 dans Crossref (enregistrement créé le 27 novembre 2026). Contenu non lu : page d'atterrissage oecd.org protégée par un défi Cloudflare (HTTP 403).",
-   "limites_methodologiques": "Texte intégral non accessible ; seules les métadonnées Crossref sont vérifiées.",
-   "incertitudes": "Conclusions, méthode et données : non documentées à ce stade.",
+   "methodologie": "Enquêtes OCDE 2026 sur l'IA auprès des employeurs et des travailleurs : plus de 8 000 employeurs et plus de 22 000 travailleurs dans 13 pays de l'OCDE (dont Allemagne, Espagne, Italie, Royaume-Uni, États-Unis) ; données comparables et représentatives. Lu en source primaire : PDF complet (9 pages), passages cités p. 1-3, 5 et 7.",
+   "population_etudiee": "Employeurs et travailleurs de 13 pays de l'OCDE (Belgique et Pologne : travailleurs seulement)",
+   "conclusions_principales": "[donnée d'enquête] L'IA n'a pas été un moteur majeur de pertes d'emplois : 11 % des employeurs qui adoptent l'IA déclarent une baisse d'effectifs sur un an, et 9 % d'entre eux seulement attribuent un rôle majeur à l'IA (environ 1 % des adoptants). | [donnée d'enquête] Les employeurs adoptants sont plus de trois fois plus nombreux à déclarer une hausse d'effectifs (39 %) qu'une baisse (11 %). | [donnée d'enquête] Quand des réductions liées à l'IA ont lieu, elles touchent davantage les débutants et les moins qualifiés, mais cela ne concerne que 1,7 % des employeurs adoptants. | [donnée d'enquête] 16 % des travailleurs sont extrêmement ou très inquiets de perdre leur emploi à cause de l'IA dans l'année ; les non-utilisateurs sont plus inquiets que les utilisateurs.",
+   "limites_methodologiques": "Déclarations d'employeurs et de travailleurs, pas une mesure de l'emploi ; entreprises disparues non interrogées ; sous-échantillon des réductions touchant les débutants trop petit pour une analyse par pays ou secteur.",
+   "incertitudes": "Écart possible entre inquiétude des travailleurs et pertes observées ; effets futurs non mesurés.",
    "sources_contradictoires": "",
    "acteurs_associes": "ACT-VEI-ORGANISATION-DE-COOPERATION-ET-DE-DEVELO",
-   "scenarios_associes": "SC-118 | SC-129",
-   "statut_acces": "accès refusé",
+   "scenarios_associes": "SC-112 | SC-118 | SC-129 | SC-138",
+   "statut_acces": "acquis (PDF lu en entier, version directe sur oecd.org)",
    "transcription": "sans objet",
-   "conditions_reutilisation": "non documenté (licence non lue)",
-   "date_derniere_verification": "2026-12-01",
-   "familles_de_veille": "OCDE",
-   "sha256_piece": "0b253ebbbe9f3dbbe3a0601c925b2139dbcec132ac4a3ca68e76bb0c8cf6a4f7"
+   "conditions_reutilisation": "Publication OCDE ; citation courte",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "OCDE | NUIT-B-2026-12-04",
+   "sha256_piece": "c7665516b00a00a9ff3c9365c08af5e2cfc18bf8c42ed17b5d8151ffb24633ac"
   },
   {
    "document": "DOC-VEI-0116",
@@ -8234,6 +8243,61 @@
    "nature": "donnée administrative",
    "passage": "représentent ensemble 40,52% des suffrages pris en compte pour la validité de l'accord. Le seuil de 50% n'a donc pas été atteint",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0115",
+   "grandeur": "Employeurs adoptant l'IA déclarant une baisse d'effectifs sur un an",
+   "valeur": "11",
+   "unite": "%",
+   "territoire": "13 pays OCDE",
+   "periode": "2025-2026",
+   "nature": "donnée d'enquête",
+   "passage": "Just 11% of AI-adopting",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0115",
+   "grandeur": "Employeurs adoptant l'IA déclarant une hausse d'effectifs sur un an",
+   "valeur": "39",
+   "unite": "%",
+   "territoire": "13 pays OCDE",
+   "periode": "2025-2026",
+   "nature": "donnée d'enquête",
+   "passage": "More than three times as many report an increase (39%) than a decrease (11%).",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0115",
+   "grandeur": "Employeurs adoptant l'IA attribuant un rôle majeur à l'IA dans une baisse d'effectifs",
+   "valeur": "environ 1",
+   "unite": "%",
+   "territoire": "13 pays OCDE",
+   "periode": "2025-2026",
+   "nature": "donnée d'enquête",
+   "passage": "That just 1% of AI-adopting employers say that AI played a",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0115",
+   "grandeur": "Employeurs adoptants dont les réductions liées à l'IA ont surtout touché les débutants",
+   "valeur": "1,7",
+   "unite": "%",
+   "territoire": "13 pays OCDE",
+   "periode": "2025-2026",
+   "nature": "donnée d'enquête",
+   "passage": "only 1.7% of AI-adopting employers report",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0115",
+   "grandeur": "Travailleurs extrêmement ou très inquiets de perdre leur emploi à cause de l'IA dans l'année",
+   "valeur": "16",
+   "unite": "%",
+   "territoire": "13 pays OCDE",
+   "periode": "2026",
+   "nature": "donnée d'enquête",
+   "passage": "16% of workers say they are extremely or very worried about",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -10648,6 +10712,30 @@
    "scenario": "SC-130",
    "lien": "documente",
    "explication": "Projet d'accord-cadre V5 (publié le 4/12/2026, non signé) : registre des systèmes d'IA, analyse d'impact préalable, « l'IA est un outil d'assistance » ; garanties abandonnées au niveau national faute de majorité."
+  },
+  {
+   "document": "DOC-VEI-0115",
+   "scenario": "SC-118",
+   "lien": "renforce",
+   "explication": "OCDE (1/12/2026), enquêtes employeurs : 39 % des adoptants de l'IA augmentent leurs effectifs contre 11 % qui les réduisent ; environ 1 % attribuent un rôle majeur à l'IA dans une baisse."
+  },
+  {
+   "document": "DOC-VEI-0115",
+   "scenario": "SC-129",
+   "lien": "renforce",
+   "explication": "OCDE (1/12/2026) : l'IA n'a pas été un moteur majeur de pertes d'emplois selon plus de 8 000 employeurs de 13 pays."
+  },
+  {
+   "document": "DOC-VEI-0115",
+   "scenario": "SC-112",
+   "lien": "documente",
+   "explication": "OCDE (1/12/2026) : quand l'IA entraîne des réductions, les débutants sont plus touchés (47 % des cas), mais cela ne concerne que 1,7 % des employeurs adoptants."
+  },
+  {
+   "document": "DOC-VEI-0115",
+   "scenario": "SC-138",
+   "lien": "renforce",
+   "explication": "OCDE (1/12/2026) : 16 % des travailleurs très ou extrêmement inquiets de perdre leur emploi à cause de l'IA dans l'année ; les non-utilisateurs plus inquiets que les utilisateurs."
   }
  ],
  "acteurs_connaissances": [
@@ -15175,9 +15263,9 @@
    "date_attendue": "publié le 2026-12-01 selon Crossref ; texte non acquis",
    "canal": "OECD.AI Papers & Publications ; RePEc (oec) ; Crossref",
    "url_a_surveiller": "https://doi.org/10.1787/2d7de510-en",
-   "statut": "attendue (non acquise)",
+   "statut": "acquise le 2026-12-04 (lot NUIT-B-2026-12-04)",
    "famille_de_veille": "OCDE",
-   "date_de_verification": "2026-12-01"
+   "date_de_verification": "2026-12-04"
   },
   {
    "titre": "OECD primer on competition and AI inputs for G7 jurisdictions",
@@ -16150,6 +16238,30 @@
    "url": "https://esd.wa.gov/media/pdf/5377/20261119-labor-market-impact-ai-wa-statepdf/download",
    "cause": "Réponse 403 Forbidden (Varnish) au téléchargement du 4/12/2026, non contourné. Chiffres signalés à vérifier à la source : 25 % (874 600 emplois) ; incohérence interne signalée (26 % dans le résumé, 23 % dans le tableau), non vérifiée faute d'accès.",
    "famille_de_veille": "NUIT-2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "url": "https://www.oecd.org/en/publications/oecd-digital-economy-and-society-outlook-2026_022ed474-en/full-report.html",
+   "cause": "Défi anti-robot (« Just a moment... »), non contourné ; aucun PDF direct trouvé",
+   "famille_de_veille": "NUIT-B-2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "url": "https://www.oecd.org/en/publications/oecd-primer-on-competition-and-ai-inputs-for-g7-jurisdictions_30a34951-en.html",
+   "cause": "Défi anti-robot (« Just a moment... »), non contourné ; date Crossref 2026-12-04 vérifiée, contenu non lu",
+   "famille_de_veille": "NUIT-B-2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "url": "https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market",
+   "cause": "accès refusé (403, adresse bloquée par le site), non contourné",
+   "famille_de_veille": "NUIT-B-2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "url": "Goldman Sachs Research, note de S. Dong (208 000 suppressions attribuées à l’IA depuis 2023)",
+   "cause": "note réservée aux clients : aucune source primaire publique trouvée sur goldmansachs.com ; chiffre connu par la presse seulement",
+   "famille_de_veille": "NUIT-B-2026-12-04",
    "date": "2026-12-04"
   }
  ],
