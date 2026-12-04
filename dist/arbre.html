@@ -454,6 +454,7 @@ function sheetHTML(e,dec,wide){
     <details><summary>${pl(e.act.length,'acteur')} et leurs leviers</summary><ul class="src" style="margin-top:8px">${e.act.map(a=>`<li><b style="font-weight:500">${esc(nomActeurLecteur(a.n))}</b>, ${esc(a.r)}${a.l?`<span class="lim">Levier : ${esc(a.l)}</span>`:''}</li>`).join('')}</ul></details>
     <h3>Sources</h3>
     <details ${wide?'':'open'}><summary>${pl(e.src.length,'source')}, avec leur nature et leurs limites</summary><ul class="src" style="margin-top:8px">${src}</ul></details>
+    ${/^EV[TP]-/.test(e.id||'')?`<p style="margin-top:12px"><a href="/evenements/${esc(e.id.toLowerCase())}">Page de l’événement, à partager ou citer</a></p>`:''}
 
   </div>`;
   return wide?`<h2>${esc(e.t)}</h2>${a}${b}`:a+b;
