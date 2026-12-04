@@ -51,7 +51,7 @@ Règles du modèle (reprises de `exports-v13/observatoire.json`, champ `meta.reg
 | Acteur | `ACT-…` (`ACT-VEI-…` pour les acteurs ajoutés par la veille) | `acteurs.csv`, clé `acteur` ; fiches de connaissance dans `acteurs_connaissances.csv` |
 | Document de la veille | `DOC-VEI-…` | `documents.csv`, clé `document` |
 | Source de référence | `REF-…` | `evenement_sources.csv`, champ `code` |
-| Scénario prospectif | `SC-001` à `SC-142` (pas des rangs) | `referentiel/scenarios-top100.json`, `dist/data/scenarios.json` |
+| Scénario prospectif | `SC-001` à `SC-145` (pas des rangs) | `referentiel/scenarios-top100.json`, `dist/data/scenarios.json` |
 
 Limite connue : dans la couche affichée, les acteurs (`act`) sont numérotés par position. Pour un renvoi durable, utiliser `ACT-…` dans `acteurs.csv`.
 
