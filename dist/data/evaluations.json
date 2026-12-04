@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "b998c457ad31eff93bf28ea5a661c6346a4070aeeb6b4397eded41d6b8f0e71d",
+  "canonical_sha256": "660b68e281f4cd55265e26144065bee999256815a5d1cdc05a2affa87f15c6af",
   "hash_normalization": "CRLF to LF",
-  "scope": "Évaluation éditoriale individuelle des 136 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
+  "scope": "Évaluation éditoriale individuelle des 137 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
   "probability_rule": "Les quatre chiffres hérités sont conservés dans la base originale mais aucun n’est utilisé pour la sélection ; leurs limites propres sont explicitées.",
   "counts": {
-    "S": 78,
+    "S": 79,
     "A": 33,
     "D": 25
   },
@@ -306,6 +306,18 @@
         "url": "https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf",
         "scope": "Document refusé au robot (403) ; résumé secondaire et présentation orale de D. Kirti du 02/12/2026 (transcription), veille du 04/12/2026",
         "finding": "Offres d'emploi en ligne de 110 économies : recul général dans les métiers exposés, sans recul nettement plus fort des offres juniors ni effet visible sur les salaires affichés."
+      },
+      "ai-act-art5-texte": {
+        "title": "Règlement (UE) 2024/1689 sur l'IA (art. 5 §1 f, annexe III point 4, art. 99) et lignes directrices de la Commission sur les pratiques interdites (4 février 2025)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+        "scope": "Texte officiel ; lignes directrices lues à travers des résumés juridiques, à relire dans le document",
+        "finding": "Inférence des émotions interdite au travail et à l'école depuis le 2 février 2025 ; selon la Commission, seulement sur données biométriques (le texte écrit est exclu). Recrutement classé à haut risque."
+      },
+      "inference-texte-llm": {
+        "title": "Staab et al. (ICLR 2024) ; Peters et Matz (PNAS Nexus 2024) ; Zhu, Jin et Coifman (arXiv 2507.14355, 2025)",
+        "url": "https://arxiv.org/abs/2507.14355",
+        "scope": "Résumés et résultats principaux consultés le 04/12/2026",
+        "finding": "Attributs personnels inférés de texte jusqu'à 85 % au premier essai ; personnalité r = 0,29 sur réseaux sociaux ; r maximal 0,27 sur 555 entretiens transcrits (faible)."
       }
     },
     "access_limits": [
@@ -4551,6 +4563,40 @@
       "family_ids": [],
       "review_date": "2026-12-01",
       "reviewer": "Claude (Anthropic) — décision de Clément du 01/12/2026 sur les scénarios émergents, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-137",
+      "title": "L'interdit officiel, l'usage officieux",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "hypothese_observatoire",
+      "nature_label": "Hypothèse de l’observatoire",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Une capacité disponible, bon marché et invisible (inférer émotions, comportements et réactions à partir de transcriptions) peut être utilisée officieusement malgré l'interdit ; le danger est l'écart entre usage déclaré et usage réel.",
+      "objection_or_limit": "L'usage officieux n'est pas mesuré ; selon la Commission, l'interdit ne vise que les données biométriques, et l'inférence de personnalité sur des entretiens transcrits reste peu fiable (r ≤ 0,27).",
+      "proposed_signal": "Contrôles et sanctions publiés au titre de l'article 5 ; enquêtes auprès de candidats et de recruteurs sur les inférences non déclarées ; contentieux d'accès aux données d'évaluation.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Ne pas tenir l'interdit pour une protection suffisante ; exiger traçabilité et information des personnes sur tout traitement de transcriptions.",
+      "evidence_links": [
+        {
+          "id": "ai-act-art5-texte",
+          "role": "direct"
+        },
+        {
+          "id": "inference-texte-llm",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-04",
+      "reviewer": "Claude (Anthropic) — hypothèse de Clément du 04/12/2026, analyse éditoriale révisable"
     }
   ]
 }
