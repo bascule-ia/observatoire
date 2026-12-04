@@ -1,0 +1,960 @@
+{
+ "famille": "NUIT2-2026-12-04",
+ "date_exploration": "2026-12-04",
+ "documents": [
+  {
+   "transcription": "sans objet",
+   "population_etudiee": "160 entreprises de l'IA émettrices d'obligations (18 économies, environ 2 350 émissions) et 1 345 emprunteuses sur le marché des prêts (40 économies, environ 3 200 facilités), jusqu'à juin 2026",
+   "doi": "",
+   "conditions_reutilisation": "courts extraits reproductibles avec mention de la source (BRI)",
+   "id": "DOC-NUIT2-B1",
+   "titre": "AI firms' FX borrowing (BIS Bulletin No 142)",
+   "auteurs": [
+    "Adam Cap",
+    "Sebastian Doerr",
+    "Kumar Rishabh"
+   ],
+   "institutions": [
+    "Banque des règlements internationaux"
+   ],
+   "date_publication": "2026-12-04",
+   "url": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing.pdf",
+   "type": "note de recherche",
+   "langue": "anglais",
+   "perimetre_geographique": "monde (États-Unis, zone euro, Asie, reste du monde)",
+   "methodologie": "Appariement S&P Global, Capital IQ et PitchBook sur la liste d'entreprises de l'IA de Rishabh et Shreeti (2026) ; part des emprunts en devises, comparaison avec les entreprises non-IA ; projection de l'empreinte sur les marchés obligataires à partir des scénarios de l'OCDE (2026) ; corrélation entre part de dette en devises et variation des CDS. Lu en source primaire : PDF entier.",
+   "limites_methodologiques": "Définition des « entreprises de l'IA » large (semi-conducteurs, centres de données, développeurs de modèles). Données PitchBook non revues par PitchBook. Projections fondées sur les plans de dépenses annoncés et le mélange de devises actuel. Relation CDS sur 17 entreprises américaines et 7 non américaines : association, pas causalité. Couverture des risques de change mal connue.",
+   "incertitudes": "La part en devises de 2024 tient à quelques grosses émissions ; hors trois plus gros émetteurs, elle passe de 6 % à 12 %. Les auteurs relèvent peu de débordements à ce jour sur les autres emprunteurs.",
+   "statut_acces": "acquis (PDF lu en entier)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Émissions obligataires brutes des entreprises de l'IA, par semestre",
+     "valeur": "48 → 300",
+     "unite": "milliards de dollars",
+     "territoire": "monde",
+     "periode": "S1 2024 → S1 2026",
+     "nature": "donnée statistique",
+     "passage": "Gross issuance rose more than sixfold between the first half of 2024 and first half of 2026, from USD 48 billion to USD 300 billion",
+     "fichier_local": "pieces/bri-ia-endettement-devises-2026-12-04.txt"
+    },
+    {
+     "grandeur": "Émissions obligataires que les grandes entreprises de l'IA pourraient faire sur 2026-2030 (scénarios de l'OCDE)",
+     "valeur": "1 200 à 2 100",
+     "unite": "milliards de dollars",
+     "territoire": "monde",
+     "periode": "2026-2030",
+     "nature": "projection",
+     "passage": "Major AI firms could issue between USD 1.2 trillion and USD 2.1 trillion of bonds over 2026–30",
+     "fichier_local": "pieces/bri-ia-endettement-devises-2026-12-04.txt"
+    },
+    {
+     "grandeur": "Émissions cumulées en euros rapportées à l'encours d'obligations d'entreprises non financières en euros (2025)",
+     "valeur": "7 à 13",
+     "unite": "%",
+     "territoire": "zone euro",
+     "periode": "2026-2030",
+     "nature": "projection",
+     "passage": "cumulative euro issuance would thus amount to 7–13% of euro-denominated NFC bonds outstanding",
+     "fichier_local": "pieces/bri-ia-endettement-devises-2026-12-04.txt"
+    },
+    {
+     "grandeur": "Part des entreprises de l'IA non américaines à flux de trésorerie disponible négatif",
+     "valeur": "38",
+     "unite": "%",
+     "territoire": "hors États-Unis",
+     "periode": "2025",
+     "nature": "donnée statistique",
+     "passage": "Among non-US AI firms with available data, 38% report negative free cash flow in 2025",
+     "fichier_local": "pieces/bri-ia-endettement-devises-2026-12-04.txt"
+    },
+    {
+     "grandeur": "Obligations des entreprises de l'IA américaines arrivant à échéance en 2027-2029",
+     "valeur": "plus de 220 (un cinquième de l'encours), dont près de 30 en devises",
+     "unite": "milliards de dollars",
+     "territoire": "États-Unis",
+     "periode": "2027-2029",
+     "nature": "donnée statistique",
+     "passage": "For US AI firms, bonds due total over USD 220 billion, equivalent to one fifth of their total bonds outstanding.",
+     "fichier_local": "pieces/bri-ia-endettement-devises-2026-12-04.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Les entreprises de l'IA financent de plus en plus leur investissement par la dette en devises ; un afflux d'émissions pourrait renchérir le financement des autres emprunteurs si la demande ne suit pas.",
+     "nature": "analyse",
+     "passage": "If investor demand does not expand alongside issuance, other borrowers in these markets could face higher yields or may need to adjust their borrowing plans.",
+     "fichier_local": "pieces/bri-ia-endettement-devises-2026-12-04.txt"
+    },
+    {
+     "texte": "Les marchés semblent réévaluer le risque des entreprises de l'IA plus endettées en devises ; l'exposition commune aux mêmes emprunteurs pourrait synchroniser les portefeuilles si les bénéfices de l'IA déçoivent.",
+     "nature": "analyse",
+     "passage": "Growing exposure to the same AI borrowers could, however, make bond portfolios across currency markets more synchronised and vulnerable if AI earnings disappoint.",
+     "fichier_local": "pieces/bri-ia-endettement-devises-2026-12-04.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-115",
+     "lien": "documente",
+     "explication": "BRI (4/12/2026) : émissions obligataires des entreprises de l'IA passées de 48 à 300 milliards de dollars par semestre (S1 2024 → S1 2026), 1 200 à 2 100 milliards possibles sur 2026-2030 ; 38 % des entreprises de l'IA non américaines ont un flux de trésorerie disponible négatif : le financement du boom repose de plus en plus sur la dette, y compris en devises."
+    },
+    {
+     "id": "SC-020",
+     "lien": "documente",
+     "explication": "BRI (4/12/2026) : échéances de 220 milliards de dollars pour les entreprises américaines de l'IA en 2027-2029, écarts de CDS plus élevés pour les plus endettées en devises ; les auteurs notent peu de débordements à ce jour : canal de risque documenté, pas réalisé."
+    },
+    {
+     "id": "SC-093",
+     "lien": "documente",
+     "explication": "BRI (4/12/2026) : l'exposition commune aux mêmes emprunteurs de l'IA rendrait les portefeuilles obligataires plus vulnérables si les bénéfices de l'IA déçoivent."
+    }
+   ]
+  },
+  {
+   "transcription": "sans objet",
+   "population_etudiee": "sans objet (analyse macroéconomique, économie américaine)",
+   "doi": "",
+   "conditions_reutilisation": "citation courte",
+   "id": "DOC-NUIT2-B2",
+   "titre": "What Pushes Back If AI Busts",
+   "auteurs": [
+    "Jason Furman"
+   ],
+   "institutions": [
+    "Peterson Institute for International Economics"
+   ],
+   "date_publication": "2026-11-30",
+   "url": "https://www.piie.com/blogs/realtime-economics/2026/what-pushes-back-if-ai-busts",
+   "type": "billet d'analyse",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Dernier de cinq billets sur les conséquences macroéconomiques du boom de l'investissement dans l'IA : comparaison avec les booms des télécoms (années 1990) et du logement (années 2000), contenu importé, emploi, marges de manœuvre monétaire et budgétaire. Lu en source primaire : page entière (billet republié par le PIIE depuis Econvitals.org).",
+   "limites_methodologiques": "Billet d'opinion d'un économiste, rédigé avec l'aide de l'IA selon l'auteur ; comparaisons d'emploi qualifiées par l'auteur de « rough and imperfect » ; chiffrages des billets précédents repris sans leur méthode détaillée ; risques financiers non chiffrés.",
+   "incertitudes": "L'auteur ne chiffre pas les risques venant du système financier ; l'effet sur le dollar est de signe incertain ; la relance budgétaire dépend de la politique.",
+   "statut_acces": "acquis (page lue en entier)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Effet de l'arrêt de l'investissement dans l'IA sur le niveau du PIB",
+     "valeur": "-0,3",
+     "unite": "point de pourcentage",
+     "territoire": "États-Unis",
+     "periode": "à terme",
+     "nature": "estimation",
+     "passage": "Ending AI investment would take about 0.3 percentage point off the level of GDP over time",
+     "fichier_local": "pieces/piie-furman-eclatement-bulle-ia-2026-11-30.txt"
+    },
+    {
+     "grandeur": "Part des dépenses du boom de l'IA consacrée à des biens étrangers",
+     "valeur": "environ 75",
+     "unite": "%",
+     "territoire": "États-Unis",
+     "periode": "2026",
+     "nature": "estimation",
+     "passage": "About 75 percent of the money going into the AI buildout is being spent on foreign goods",
+     "fichier_local": "pieces/piie-furman-eclatement-bulle-ia-2026-11-30.txt"
+    },
+    {
+     "grandeur": "Emplois ajoutés par le boom de l'IA (construction, matériel électrique) contre 1,7 % pour le boom télécoms et informatique des années 1990",
+     "valeur": "environ 130 000 (0,1 % des emplois)",
+     "unite": "emplois",
+     "territoire": "États-Unis",
+     "periode": "fin 2023 à 2026",
+     "nature": "estimation",
+     "passage": "the AI boom has added only about 130,000 jobs—0.1 percent of all jobs, as compared to 1.7 percent in the telecom and computer boom of the 1990s",
+     "fichier_local": "pieces/piie-furman-eclatement-bulle-ia-2026-11-30.txt"
+    },
+    {
+     "grandeur": "Variation de l'emploi dans les industries technologiques de base depuis fin 2023",
+     "valeur": "environ -230 000",
+     "unite": "emplois",
+     "territoire": "États-Unis",
+     "periode": "fin 2023 à 2026",
+     "nature": "donnée statistique",
+     "passage": "Employment in the core technology industries is actually down about 230,000 since the end of 2023",
+     "fichier_local": "pieces/piie-furman-eclatement-bulle-ia-2026-11-30.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Un éclatement de la bulle de l'IA aurait un premier effet sur le PIB et l'emploi plus faible qu'un éclatement d'investissement habituel, parce que le boom mobilise peu de capital et de travail domestiques.",
+     "nature": "analyse",
+     "passage": "But overall the first-round effect of the bust, both on GDP and on employment, would be smaller than in the usual capital bust scenario.",
+     "fichier_local": "pieces/piie-furman-eclatement-bulle-ia-2026-11-30.txt"
+    },
+    {
+     "texte": "L'IA peut être une bulle même si la technique est réelle et améliore la productivité, faute de monétisation suffisante.",
+     "nature": "analyse",
+     "passage": "That is true even if the technology is real and adds meaningfully to productivity growth but cannot be sufficiently monetized to justify the massive scale of investments.",
+     "fichier_local": "pieces/piie-furman-eclatement-bulle-ia-2026-11-30.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-114",
+     "lien": "nuance",
+     "explication": "Furman (PIIE, 30/11/2026) : l'arrêt de l'investissement dans l'IA retirerait environ 0,3 point au niveau du PIB américain ; environ 75 % des dépenses vont à des biens importés et le boom n'a ajouté qu'environ 130 000 emplois (0,1 %) : l'effet direct d'un éclatement serait moindre que lors des booms passés, risques financiers non chiffrés."
+    },
+    {
+     "id": "SC-093",
+     "lien": "documente",
+     "explication": "Furman (PIIE, 30/11/2026) : l'IA peut être une bulle même si la technique améliore la productivité, faute de monétisation suffisante."
+    },
+    {
+     "id": "SC-115",
+     "lien": "nuance",
+     "explication": "Furman (PIIE, 30/11/2026) : en cas de retournement, logement, baisse des taux et stabilisateurs budgétaires joueraient en sens inverse ; dommage net moindre que le dommage brut."
+    }
+   ]
+  },
+  {
+   "transcription": "sans objet",
+   "population_etudiee": "17 développeurs recrutés, 14 retenus (7 par modèle), expérience médiane de programmation de 4 à 8 ans ; 5 agents autonomes par modèle ; 9 experts de 2024 en comparaison",
+   "doi": "",
+   "conditions_reutilisation": "citation courte",
+   "id": "DOC-NUIT2-B3",
+   "titre": "Measuring AI Uplift on a Fixed Research Task (research note)",
+   "auteurs": [
+    "Michal Bravansky",
+    "Khalid Mahamud"
+   ],
+   "institutions": [
+    "METR"
+   ],
+   "date_publication": "2026-11-30",
+   "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+   "type": "note de recherche",
+   "langue": "anglais",
+   "perimetre_geographique": "sans objet (expérience contrôlée)",
+   "methodologie": "Essai pilote à affectation aléatoire : participants dotés de Fable 5 ou d'Opus 4.6, huit heures de travail actif pour réduire le temps d'exécution d'un script d'ajustement de modèle (tâche RE-Bench) ; comparaison avec des agents autonomes et une référence d'experts de fin 2024 ; dépenses de calcul et salaires à 150 dollars de l'heure. Lu en source primaire : page entière.",
+   "limites_methodologiques": "Échantillon très réduit (7 participants par modèle) ; écarts non significatifs ; une seule tâche, plus proche de l'ingénierie logicielle que de la recherche ; participants non spécialistes de l'apprentissage automatique ; échafaudage des agents non optimisé ; note non relue au niveau des publications principales de METR.",
+   "incertitudes": "Intervalles de confiance à 95 % incluant 1 ; la comparaison avec 2024 mesure surtout qu'une tâche devient faisable, pas une valeur produite proportionnelle (selon les auteurs).",
+   "statut_acces": "acquis (page lue en entier)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Gain de vitesse (temps humain actif pour atteindre la performance d'Opus 4.6 à huit heures), Fable 5 contre Opus 4.6",
+     "valeur": "1,81 (IC 95 % : 0,98-3,70)",
+     "unite": "facteur",
+     "territoire": "sans objet",
+     "periode": "pilote publié le 30/11/2026",
+     "nature": "résultat expérimental",
+     "passage": "1.81x speed-up, 95% CI: 0.98–3.70x",
+     "fichier_local": "pieces/metr-gain-productivite-recherche-ia-2026-11-30.txt"
+    },
+    {
+     "grandeur": "Performance après huit heures, équipes humain + IA comparées aux experts de fin 2024 (Opus 4.6 ; Fable 5)",
+     "valeur": "5,9 ; 11,9",
+     "unite": "facteur (exécution plus rapide)",
+     "territoire": "sans objet",
+     "periode": "fin 2024 → 2026",
+     "nature": "résultat expérimental",
+     "passage": "with Opus 4.6 solutions running 5.9x faster and Fable 5 solutions 11.9x faster after eight active hours",
+     "fichier_local": "pieces/metr-gain-productivite-recherche-ia-2026-11-30.txt"
+    },
+    {
+     "grandeur": "Dépense à partir de laquelle les équipes humain + IA atteignent la performance finale des agents autonomes, salaires compris (Opus 4.6 ; Fable 5)",
+     "valeur": "1 100 ; 2 100",
+     "unite": "dollars",
+     "territoire": "sans objet",
+     "periode": "pilote 2026",
+     "nature": "résultat expérimental",
+     "passage": "hybrid runs reach the autonomous agents’ final performance at roughly $1,100 for Opus 4.6 and $2,100 for Fable 5",
+     "fichier_local": "pieces/metr-gain-productivite-recherche-ia-2026-11-30.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Aux faibles budgets, l'intervention humaine rend l'ensemble moins rentable sur ce type de tâche, et le seuil où l'humain apporte de la valeur monte vite.",
+     "nature": "résultat expérimental",
+     "passage": "we may already be past the centaur stage on tasks like this one, where human involvement makes the overall system less cost-effective",
+     "fichier_local": "pieces/metr-gain-productivite-recherche-ia-2026-11-30.txt"
+    },
+    {
+     "texte": "Un gain d'environ 2 entre deux modèles sortis à quatre mois d'écart, sans significativité statistique.",
+     "nature": "résultat expérimental",
+     "passage": "we find it quite striking that we observe roughly 2x uplift between models released only four months apart",
+     "fichier_local": "pieces/metr-gain-productivite-recherche-ia-2026-11-30.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-005",
+     "lien": "documente",
+     "explication": "METR (30/11/2026), pilote : gain de vitesse de 1,81 (IC 0,98-3,70) entre deux modèles sortis à quatre mois d'écart sur une tâche de recherche en IA ; non significatif, 7 participants par modèle : mesure de l'accélération de la recherche, pas preuve d'explosion."
+    },
+    {
+     "id": "SC-008",
+     "lien": "renforce",
+     "explication": "METR (30/11/2026) : aux faibles budgets, les agents autonomes font mieux que les équipes humain + IA ; seuil de dépense où l'humain ajoute de la valeur multiplié par environ 3 en quatre mois (350 dollars puis au moins 1 000), sur une seule tâche."
+    },
+    {
+     "id": "SC-142",
+     "lien": "documente",
+     "explication": "METR (30/11/2026) : 5,9 à 11,9 fois mieux qu'un groupe d'experts de fin 2024 sur la même tâche en huit heures : mesure de la vitesse du temps technique sur une tâche."
+    }
+   ]
+  },
+  {
+   "transcription": "sans objet",
+   "population_etudiee": "membres du Consortium IA de la Banque d'Angleterre et de la FCA ; enquête auprès de praticiens des services financiers (premier semestre 2026), non représentative",
+   "doi": "",
+   "conditions_reutilisation": "citation courte",
+   "id": "DOC-NUIT2-B4",
+   "titre": "Artificial Intelligence Consortium Report 2026",
+   "auteurs": [
+    "Consortium IA de la Banque d'Angleterre et de la Financial Conduct Authority (auteur collectif)"
+   ],
+   "institutions": [
+    "Banque d'Angleterre",
+    "Financial Conduct Authority"
+   ],
+   "date_publication": "2026-12-03",
+   "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
+   "type": "rapport",
+   "langue": "anglais",
+   "perimetre_geographique": "Royaume-Uni (services financiers)",
+   "methodologie": "Quatre ateliers public-privé (explicabilité, cas limites, risque de concentration, contagion) et enquête qualitative auprès de praticiens. Lu en source primaire : page entière.",
+   "limites_methodologiques": "Ne représente pas la position de la Banque d'Angleterre ni de la FCA ; enquête non conçue pour être statistiquement représentative ; aucun chiffre publié dans le texte de la page.",
+   "incertitudes": "Situation du marché au premier semestre 2026 ; la croissance des modèles ouverts a pu élargir les alternatives tout en créant de nouvelles dépendances communes (selon le rapport).",
+   "statut_acces": "acquis (page lue en entier)",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "texte": "Les services financiers dépendent fortement de quelques familles de modèles de grands développeurs commerciaux, avec peu de recours à d'autres fournisseurs.",
+     "nature": "analyse qualitative",
+     "passage": "The workshop survey showed heavy reliance on model families from leading commercial AI developers, with more limited use of alternative providers.",
+     "fichier_local": "pieces/banque-angleterre-consortium-ia-2026-12-03.txt"
+    },
+    {
+     "texte": "La substituabilité ne progresse pas au rythme de l'adoption ; des firmes bien gérées individuellement peuvent laisser le secteur collectivement vulnérable.",
+     "nature": "analyse qualitative",
+     "passage": "Individual firms may therefore manage their own exposure while leaving the sector collectively vulnerable.",
+     "fichier_local": "pieces/banque-angleterre-consortium-ia-2026-12-03.txt"
+    },
+    {
+     "texte": "La concentration existe à plusieurs étages de la pile de l'IA.",
+     "nature": "analyse qualitative",
+     "passage": "Concentration exists across multiple layers of the AI stack, and substitutability may not be developing at the same pace as adoption.",
+     "fichier_local": "pieces/banque-angleterre-consortium-ia-2026-12-03.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-094",
+     "lien": "documente",
+     "explication": "Consortium IA Banque d'Angleterre-FCA (3/12/2026) : forte dépendance à quelques familles de modèles et fournisseurs de nuage ; défaillance commune possible chez de nombreuses firmes à la fois (« monoculture correlation ») ; analyse qualitative, sans chiffre."
+    },
+    {
+     "id": "SC-016",
+     "lien": "documente",
+     "explication": "Consortium IA Banque d'Angleterre-FCA (3/12/2026) : concentration à plusieurs étages de la pile de l'IA et substituabilité qui ne suit pas l'adoption, dans les services financiers britanniques."
+    },
+    {
+     "id": "SC-020",
+     "lien": "documente",
+     "explication": "Consortium IA Banque d'Angleterre-FCA (3/12/2026) : l'automatisation et les dépendances communes peuvent modifier la vitesse et l'ampleur de propagation des perturbations dans le système financier ; canal décrit, non observé."
+    }
+   ]
+  },
+  {
+   "transcription": "sans objet",
+   "population_etudiee": "sans objet (actualité institutionnelle résumant des notes d'analyse du JRC pour l'Observatoire européen des compétences)",
+   "doi": "",
+   "conditions_reutilisation": "citation courte (réutilisation autorisée avec mention de la source, politique de la Commission européenne)",
+   "id": "DOC-NUIT2-C1",
+   "titre": "European Skills Observatory: JRC evidence helps define trends and forecast",
+   "auteurs": [
+    "Joint Research Centre (auteur collectif)"
+   ],
+   "institutions": [
+    "Commission européenne, Centre commun de recherche (JRC)"
+   ],
+   "date_publication": "2026-12-02",
+   "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/european-skills-observatory-jrc-evidence-helps-define-trends-and-forecast-2026-12-02_en",
+   "type": "actualité institutionnelle",
+   "langue": "anglais",
+   "perimetre_geographique": "Union européenne",
+   "methodologie": "Article du JRC présentant l'Observatoire européen des compétences (lancé avec le paquet d'automne du Semestre européen 2027) et résumant ses notes d'analyse au Conseil de haut niveau sur les compétences, dont une note « AI and Skills ». Lu en source primaire : page entière. La note « AI and Skills » elle-même (dépôt JRC148616) n'a pas pu être lue (accès refusé).",
+   "limites_methodologiques": "Texte de communication : aucun chiffre sur l'IA, seulement un constat qualitatif (exposition à l'IA plus rapide que son usage, formations courtes pour adultes presque absentes). Les chiffres cités (79 % des entreprises, population en âge de travailler) viennent d'autres sources non détaillées ici.",
+   "incertitudes": "Le constat sur l'IA n'est pas chiffré ici ; la note d'appui n'a pas été lue.",
+   "statut_acces": "acquis (page lue en entier) ; note d'appui « AI and Skills » inaccessible",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part des entreprises de l'UE déclarant qu'un manque de personnel qualifié freine l'investissement",
+     "valeur": "79",
+     "unite": "%",
+     "territoire": "Union européenne",
+     "periode": "non précisée dans la page",
+     "nature": "donnée d'enquête",
+     "passage": "Some 79% of EU firms say a lack of skilled staff holds back investment.",
+     "fichier_local": "pieces/jrc-observatoire-competences-2026-12-02.txt"
+    },
+    {
+     "grandeur": "Population en âge de travailler de l'UE, projection",
+     "valeur": "260 → 236",
+     "unite": "millions de personnes",
+     "territoire": "Union européenne",
+     "periode": "2025 à 2050",
+     "nature": "projection",
+     "passage": "The working-age population is projected to fall from 260 million in 2025 to 236 million by 2050, according to a brief compiled by JRC scientists.",
+     "fichier_local": "pieces/jrc-observatoire-competences-2026-12-02.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "L'IA transforme les besoins de compétences, mais l'exposition des travailleurs à l'IA progresse plus vite que leur usage effectif, et les formations courtes pour adultes en emploi restent largement absentes.",
+     "nature": "analyse institutionnelle",
+     "passage": "AI is reshaping skills needs across the economy, yet workers' exposure to AI is outpacing their actual use of it, and short courses for working adults remain largely missing.",
+     "fichier_local": "pieces/jrc-observatoire-competences-2026-12-02.txt"
+    },
+    {
+     "texte": "Ces analyses ont nourri la proposition de recommandation du Conseil sur le capital humain présentée avec le paquet d'automne.",
+     "nature": "fait observé",
+     "passage": "It supports the Board's advice to the Commission and has informed the Commission's proposal for a Council Recommendation on human capital",
+     "fichier_local": "pieces/jrc-observatoire-competences-2026-12-02.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-117",
+     "lien": "nuance",
+     "explication": "JRC (2/12/2026) : l'exposition des travailleurs européens à l'IA progresse plus vite que leur usage et les formations courtes pour adultes en emploi manquent : la transformation des emplois n'est pas accompagnée de formation (constat qualitatif, non chiffré dans la page)."
+    },
+    {
+     "id": "SC-072",
+     "lien": "documente",
+     "explication": "JRC (2/12/2026) : population en âge de travailler de l'UE projetée de 260 millions (2025) à 236 millions (2050) ; 79 % des entreprises disent que le manque de personnel qualifié freine l'investissement. Contexte démographique, sans lien causal avec l'IA."
+    }
+   ]
+  },
+  {
+   "transcription": "sans objet",
+   "population_etudiee": "emploi salarié de l'État de Washington par profession (OEWS 2026 ; projections de l'ESD, base 2024)",
+   "doi": "",
+   "conditions_reutilisation": "citation courte",
+   "id": "DOC-NUIT2-D1",
+   "titre": "Brief: Labor Market Impact of AI in Washington state",
+   "auteurs": [
+    "Washington State Employment Security Department (auteur collectif)"
+   ],
+   "institutions": [
+    "Washington State Employment Security Department"
+   ],
+   "date_publication": "2026-11-19",
+   "url": "https://esd.wa.gov/media/pdf/5377/20261119-labor-market-impact-ai-wa-statepdf/download",
+   "type": "note statistique",
+   "langue": "anglais",
+   "perimetre_geographique": "État de Washington (États-Unis)",
+   "methodologie": "Score d'exposition des professions aux grands modèles de langage selon Eloundou et al. (2024), appliqué aux données d'emploi OEWS 2026 et aux projections de l'ESD ; profession « exposée » si score > 0,5 (147 professions OEWS, 136 professions de projection sur environ 800). Lu en source primaire : PDF entier (6 pages), téléchargé le 4/12/2026 par l'outil de lecture web après le refus 403 de la veille.",
+   "limites_methodologiques": "Mesure d'exposition potentielle, pas de pertes ni de créations d'emplois (le document le dit) ; notation en partie faite par GPT-4, qui peut surestimer sa propre utilité ; 11 % des emplois sans score d'exposition ; incohérence interne sur la part exposée (25 %, 26 %, 23 %) ; numérotation des pages incohérente (« 2 of 3 », « 3 of 4 », « 4 of 5 », « 5 of 6 »).",
+   "incertitudes": "Les 23 % du tableau régional viennent des projections de l'ESD (base 2024), les 25 % de l'OEWS 2026 : deux sources et deux années, ce qui peut expliquer une partie de l'écart, mais le document ne le signale pas ; les 26 % du résumé ne correspondent à aucun chiffre du corps.",
+   "statut_acces": "acquis (PDF lu en entier)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part de l'emploi dans des professions exposées à l'IA",
+     "valeur": "25",
+     "unite": "%",
+     "territoire": "État de Washington",
+     "periode": "2026 (OEWS)",
+     "nature": "estimation",
+     "passage": "According to the OEWS 2026 release, 25% of the state’s employment (874,600 jobs) is in AI-exposed occupations.",
+     "fichier_local": "pieces/esd-wa-labor-market-impact-ai-2026-11-19.txt"
+    },
+    {
+     "grandeur": "Emplois dans des professions exposées à l'IA",
+     "valeur": "874 600",
+     "unite": "emplois",
+     "territoire": "État de Washington",
+     "periode": "2026 (OEWS)",
+     "nature": "estimation",
+     "passage": "That’s 874,600 jobs.",
+     "fichier_local": "pieces/esd-wa-labor-market-impact-ai-2026-11-19.txt"
+    },
+    {
+     "grandeur": "Part des emplois à exposition faible ou nulle",
+     "valeur": "64",
+     "unite": "%",
+     "territoire": "État de Washington",
+     "periode": "2026 (OEWS)",
+     "nature": "estimation",
+     "passage": "64% of jobs were considered low or no exposure, and 11% of jobs were in occupations with no exposure rating.",
+     "fichier_local": "pieces/esd-wa-labor-market-impact-ai-2026-11-19.txt"
+    },
+    {
+     "grandeur": "Part de l'emploi exposé à l'IA, Seattle-King County (maximum régional)",
+     "valeur": "30",
+     "unite": "%",
+     "territoire": "Seattle-King County",
+     "periode": "2024 (projections ESD)",
+     "nature": "estimation",
+     "passage": "the highest percentage of jobs in AI-exposed occupations in 2024 was in Seattle-King County (30%)",
+     "fichier_local": "pieces/esd-wa-labor-market-impact-ai-2026-11-19.txt"
+    },
+    {
+     "grandeur": "Part des entreprises utilisant l'IA pour une fonction quelconque",
+     "valeur": "23,7 (Washington) ; 20,6 (États-Unis)",
+     "unite": "%",
+     "territoire": "État de Washington ; États-Unis",
+     "periode": "fin juin 2026 (BTOS)",
+     "nature": "donnée d'enquête",
+     "passage": "in late June 2026 20.6% of firms nationally and 23.7% of firms in Washington reported using AI for any business function",
+     "fichier_local": "pieces/esd-wa-labor-market-impact-ai-2026-11-19.txt"
+    },
+    {
+     "grandeur": "Emplois de développeurs logiciels (première profession exposée)",
+     "valeur": "107 030",
+     "unite": "emplois",
+     "territoire": "État de Washington",
+     "periode": "2026 (OEWS)",
+     "nature": "donnée statistique",
+     "passage": "software developers (107,030 jobs), office clerks (49,050 jobs), and customer service representatives (39,760 jobs)",
+     "fichier_local": "pieces/esd-wa-labor-market-impact-ai-2026-11-19.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "L'emploi exposé à l'IA se concentre dans les métiers administratifs et informatiques, surtout à Seattle-King County.",
+     "nature": "estimation",
+     "passage": "AI-exposed employment is concentrated in office and administrative and in computer and math occupations. It is most prevalent in the Seattle-King County region.",
+     "fichier_local": "pieces/esd-wa-labor-market-impact-ai-2026-11-19.txt"
+    },
+    {
+     "texte": "Les mesures d'exposition ne prédisent ni pertes ni créations d'emplois.",
+     "nature": "avertissement méthodologique",
+     "passage": "exposure measures do not attempt to predict or model job loss or creation",
+     "fichier_local": "pieces/esd-wa-labor-market-impact-ai-2026-11-19.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-117",
+     "lien": "nuance",
+     "explication": "ESD de l'État de Washington (19/11/2026) : 25 % de l'emploi (874 600 emplois) dans des professions exposées selon la méthode Eloundou, mesure d'exposition qui ne prédit ni pertes ni créations d'emplois ; ordre de grandeur proche d'« un travailleur sur quatre », sur un seul État et avec un chiffre incohérent dans le document (25 %, 26 %, 23 %)."
+    }
+   ]
+  },
+  {
+   "transcription": "sans objet",
+   "population_etudiee": "132 travailleurs interrogés et 318 titulaires évaluateurs dans six professions américaines (aides à domicile, développeurs logiciels, enseignants du primaire, urgentistes, plongeurs, avocats)",
+   "doi": "",
+   "conditions_reutilisation": "citation courte",
+   "id": "DOC-NUIT2-D2",
+   "titre": "TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale",
+   "auteurs": [
+    "Jennifer Wang",
+    "Andreas Haupt",
+    "Isaac Robinson",
+    "Phil Lewis",
+    "Erik Brynjolfsson",
+    "Diyi Yang"
+   ],
+   "institutions": [
+    "Stanford University",
+    "National Center for O*NET Development",
+    "Mercor",
+    "NBER"
+   ],
+   "date_publication": "2026-11",
+   "url": "https://www.nber.org/papers/w35987",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis (six professions)",
+   "methodologie": "Entretiens menés par une IA (TaskNet Interviewer), listes de tâches individuelles agrégées en inventaires par profession, validation par analystes O*NET, 7 923 notations par 318 titulaires, comparaison avec O*NET 31.0 et avec des offres d'emploi, puis recalcul de l'exposition à l'IA (Eloundou-β et faisabilité par apprentissage par renforcement). Lu en source primaire : PDF NBER entier (112 pages), résumé, introduction et sections 7 et 8 lus.",
+   "limites_methodologiques": "Six professions seulement ; recrutement par une plateforme de données pour l'IA (Mercor, employeur d'un coauteur) ; le document ne peut pas séparer l'effet de la méthode, de la période et de l'échantillon ; non relu par les pairs (document de travail NBER).",
+   "incertitudes": "Une tâche « nouvelle » est souvent une tâche ancienne non documentée ; forte exposition des tâches de coordination qui peut signaler une complémentarité autant qu'une substitution (hypothèse des auteurs).",
+   "statut_acces": "acquis (PDF lu ; résumé et sections principales)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Couverture des tâches O*NET publiées par TaskNet",
+     "valeur": "75 (des 118 tâches O*NET)",
+     "unite": "%",
+     "territoire": "six professions américaines",
+     "periode": "2026",
+     "nature": "résultat d'étude",
+     "passage": "TaskNet covers 75% of the 118 published O*NET tasks and adds 79 tasks with no O*NET counterpart and 58 that refine existing statements",
+     "fichier_local": "pieces/nber-w35987-tasknet-2026-11.txt"
+    },
+    {
+     "grandeur": "Couverture des tâches citées par des travailleurs tenus à l'écart, TaskNet contre O*NET",
+     "valeur": "89 contre 79",
+     "unite": "%",
+     "territoire": "six professions américaines",
+     "periode": "2026",
+     "nature": "résultat d'étude",
+     "passage": "It covers 89% of tasks reported by held-out workers, compared with 79% for O*NET",
+     "fichier_local": "pieces/nber-w35987-tasknet-2026-11.txt"
+    },
+    {
+     "grandeur": "Couverture des activités décrites dans les offres d'emploi, TaskNet contre O*NET",
+     "valeur": "72,5 contre 70,2",
+     "unite": "%",
+     "territoire": "six professions américaines",
+     "periode": "2026",
+     "nature": "résultat d'étude",
+     "passage": "a larger share of the activities described in employer job postings (72.5% vs. 70.2%)",
+     "fichier_local": "pieces/nber-w35987-tasknet-2026-11.txt"
+    },
+    {
+     "grandeur": "Écart d'exposition à l'IA TaskNet moins O*NET (faisabilité RL ; Eloundou-β), avocats",
+     "valeur": "+9,6 ; +0,16",
+     "unite": "points sur 100 ; points sur 1",
+     "territoire": "États-Unis (avocats)",
+     "periode": "2026",
+     "nature": "estimation",
+     "passage": "Lawyers show the largest differences (9.6 in RL feasibility and 0.16 in Eloundou-β ), followed by Software Developers (9.1 and 0.07)",
+     "fichier_local": "pieces/nber-w35987-tasknet-2026-11.txt"
+    },
+    {
+     "grandeur": "Écart d'exposition à l'IA TaskNet moins O*NET (faisabilité RL ; Eloundou-β), aides à domicile",
+     "valeur": "-6,5 ; -0,11",
+     "unite": "points sur 100 ; points sur 1",
+     "territoire": "États-Unis (aides à domicile)",
+     "periode": "2026",
+     "nature": "estimation",
+     "passage": "while Personal Care Aides score lower (−6.5 and −0.11)",
+     "fichier_local": "pieces/nber-w35987-tasknet-2026-11.txt"
+    },
+    {
+     "grandeur": "Écart d'exposition à l'IA moyen des six professions (faisabilité RL ; Eloundou-β)",
+     "valeur": "+3,7 ; +0,05",
+     "unite": "points sur 100 ; points sur 1",
+     "territoire": "six professions américaines",
+     "periode": "2026",
+     "nature": "estimation",
+     "passage": "Pooled across occupations, the net difference is 3.7 points in RL feasibility and 0.05 in Eloundou-β",
+     "fichier_local": "pieces/nber-w35987-tasknet-2026-11.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "L'inventaire des tâches change l'estimation de l'exposition à l'IA dans les deux sens : hausse pour avocats et développeurs, baisse pour les aides à domicile.",
+     "nature": "résultat d'étude",
+     "passage": "TaskNet changes AI exposure estimates in both directions, raising them for Software Developers and Lawyers",
+     "fichier_local": "pieces/nber-w35987-tasknet-2026-11.txt"
+    },
+    {
+     "texte": "Les tâches nouvellement documentées de coordination et de supervision, très exposées, relèvent peut-être autant de la complémentarité que de la substitution.",
+     "nature": "hypothèse des auteurs",
+     "passage": "their reliance on human accountability and tacit knowledge suggests that such exposure may reflect complementarity as much as substitution",
+     "fichier_local": "pieces/nber-w35987-tasknet-2026-11.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-117",
+     "lien": "nuance",
+     "explication": "TaskNet (Stanford, NBER w35987, novembre 2026) : les mesures d'exposition dépendent de l'inventaire de tâches ; avec des tâches recueillies auprès des travailleurs, l'exposition monte pour avocats et développeurs et baisse pour les aides à domicile, et les tâches nouvelles très exposées peuvent relever de la complémentarité."
+    },
+    {
+     "id": "SC-102",
+     "lien": "nuance",
+     "explication": "TaskNet (novembre 2026) : les chiffres de part d'emplois exposés reposent sur O*NET, qui omet des tâches ; sur six professions l'exposition moyenne change de +0,05 (Eloundou-β), dans les deux sens selon le métier."
+    }
+   ]
+  },
+  {
+   "transcription": "sans objet",
+   "population_etudiee": "proches aidants de 5 ans ou plus aidant régulièrement une personne de 5 ans ou plus vivant en logement ordinaire (6 000 aidants interrogés)",
+   "doi": "",
+   "conditions_reutilisation": "citation courte (droits Drees ; reproduction avec mention de la source selon les usages de la statistique publique, non vérifié sur le document)",
+   "id": "DOC-NUIT2-E1",
+   "titre": "Trois aidants sur dix accompagnent seuls leur proche, six sur dix sont en activité ou étudiants (Études et Résultats n° 1358)",
+   "auteurs": [
+    "Annelore Verhagen"
+   ],
+   "institutions": [
+    "Drees",
+    "Institut des politiques publiques",
+    "Paris School of Economics"
+   ],
+   "date_publication": "2025-12",
+   "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/ER1358%20trois%20aidants.pdf",
+   "type": "étude statistique",
+   "langue": "français",
+   "perimetre_geographique": "France métropolitaine",
+   "methodologie": "Volet Aidants de l'enquête Autonomie-Ménages 2022 (Drees) : aidants identifiés par les personnes aidées ; aide à la vie quotidienne, soutien moral ou aide financière ou matérielle. Lu en source primaire : PDF entier (7 pages), récupéré par l'outil de lecture web ; le téléchargement direct par curl renvoie un défi anti-robot, non contourné. Page de présentation : https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/251217-ER-etudes-et-resultats/proches-aidants (17/12/2025).",
+   "limites_methodologiques": "Définition large (soutien moral et aide financière compris) : 7,1 millions non comparable aux 9,3 millions de VQS 2021 (champ plus large, autre repérage, encadré 2) ni aux 5,3 millions d'aidants à la vie quotidienne de 16 ans ou plus (ER n° 1377). Logement ordinaire seulement. Aucun contenu sur l'IA.",
+   "incertitudes": "Les 58 % de femmes et les 58 % d'aidants actifs ou étudiants sont deux chiffres distincts ; le 65 % est un taux d'emploi des aidants de 15 à 64 ans (contre 67 % dans l'ensemble de cette population).",
+   "statut_acces": "acquis (lu en entier)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Proches aidants (aide régulière à un proche handicapé ou en perte d'autonomie)",
+     "valeur": "7,1",
+     "unite": "millions de personnes de 5 ans ou plus",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2022",
+     "nature": "donnée statistique",
+     "passage": "En 2022, 7,1 millions de personnes soutiennent un parent, un conjoint, un enfant ou un ami",
+     "fichier_local": "pieces/drees-er1358-2025-12.txt"
+    },
+    {
+     "grandeur": "Part des proches aidants dans la population de 5 ans ou plus",
+     "valeur": "11",
+     "unite": "%",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2022",
+     "nature": "donnée statistique",
+     "passage": "Ces proches aidants (soit 11 % à l’échelle nationale)",
+     "fichier_local": "pieces/drees-er1358-2025-12.txt"
+    },
+    {
+     "grandeur": "Part des femmes parmi les proches aidants",
+     "valeur": "58",
+     "unite": "%",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2022",
+     "nature": "donnée statistique",
+     "passage": "Les aidants sont majoritairement des femmes (58 %) et ont en moyenne 52 ans et 11 mois.",
+     "fichier_local": "pieces/drees-er1358-2025-12.txt"
+    },
+    {
+     "grandeur": "Part des proches aidants qui travaillent, cherchent un emploi ou étudient (78 % parmi ceux d'âge actif)",
+     "valeur": "58",
+     "unite": "%",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2022",
+     "nature": "donnée statistique",
+     "passage": "En 2022, 58 % des proches aidants exercent une activité professionnelle, recherchent un emploi ou suivent des études, soit",
+     "fichier_local": "pieces/drees-er1358-2025-12.txt"
+    },
+    {
+     "grandeur": "Taux d'emploi des proches aidants de 15 à 64 ans (contre 67 % dans l'ensemble de la population de cet âge)",
+     "valeur": "65",
+     "unite": "%",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2022",
+     "nature": "donnée statistique",
+     "passage": "emploi (65 %, contre 67 % dans l’ensemble de la population en",
+     "fichier_local": "pieces/drees-er1358-2025-12.txt"
+    },
+    {
+     "grandeur": "Jeunes aidants de 5 à 24 ans",
+     "valeur": "642 000",
+     "unite": "personnes",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2022",
+     "nature": "donnée statistique",
+     "passage": "En 2022, 642 000 jeunes âgés de 5 à 24 ans aident un proche vivant",
+     "fichier_local": "pieces/drees-er1358-2025-12.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Trois fois sur dix, l'aide est assumée par l'aidant seul, sans autre aidant ni professionnel.",
+     "nature": "donnée statistique",
+     "passage": "Trois fois sur dix, cette aide dite « informelle » est assumée par l’aidant seul, sans autres",
+     "fichier_local": "pieces/drees-er1358-2025-12.txt"
+    },
+    {
+     "texte": "Six aidants sur dix travaillent, cherchent un emploi ou étudient ; près de la moitié de ceux d'âge actif ont aussi un enfant à charge.",
+     "nature": "donnée statistique",
+     "passage": "Enfin, six aidants sur dix travaillent, sont en recherche d’emploi ou étudiants, soit huit sur dix",
+     "fichier_local": "pieces/drees-er1358-2025-12.txt"
+    }
+   ],
+   "scenarios_associes": []
+  },
+  {
+   "transcription": "sans objet",
+   "population_etudiee": "proches aidants de 16 ans ou plus apportant une aide régulière à la vie quotidienne d'une personne de 5 ans ou plus vivant en logement ordinaire",
+   "doi": "",
+   "conditions_reutilisation": "citation courte",
+   "id": "DOC-NUIT2-E2",
+   "titre": "Le nombre de proches aidants à la vie quotidienne baisse de 6 % entre 2008 et 2022, et l'aide apportée s'intensifie (Études et Résultats n° 1377)",
+   "auteurs": [
+    "Annelore Verhagen"
+   ],
+   "institutions": [
+    "Drees",
+    "Institut des politiques publiques",
+    "Paris School of Economics"
+   ],
+   "date_publication": "2026-06-24",
+   "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-06/ER1377_Proches_aidants.pdf",
+   "type": "étude statistique",
+   "langue": "français",
+   "perimetre_geographique": "France métropolitaine",
+   "methodologie": "Comparaison sur un champ commun du volet Aidants informels de l'enquête Handicap-Santé 2008 et du volet Aidants de l'enquête Autonomie-Ménages 2022 : évolution du nombre, du profil, des tâches et des heures des aidants à la vie quotidienne, avec estimations à caractéristiques comparables. Lu en source primaire : PDF entier (6 pages), récupéré par l'outil de lecture web (défi anti-robot au téléchargement direct, non contourné). Date du 24/06/2026 lue sur la page de présentation Drees ; le PDF porte « juin 2026 ».",
+   "limites_methodologiques": "Champ restreint à l'aide à la vie quotidienne (soins personnels, tâches domestiques, mobilité), sans soutien moral ni aide financière : 5,3 millions non comparable aux 7,1 millions de l'ER n° 1358. Deux enquêtes différentes à quatorze ans d'écart. Aucun contenu sur l'IA.",
+   "incertitudes": "L'explication de la baisse (structures familiales, hausse de l'emploi des 50-64 ans) est une interprétation des auteurs ; à besoins comparables, les heures n'augmentent pas significativement.",
+   "statut_acces": "acquis (lu en entier)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Proches aidants à la vie quotidienne de 16 ans ou plus",
+     "valeur": "5,3 (5,6 en 2008)",
+     "unite": "millions de personnes",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2008-2022",
+     "nature": "donnée statistique",
+     "passage": "commun aux deux enquêtes (encadré 2), en 2022, 5,3 millions2",
+     "fichier_local": "pieces/drees-er1377-2026-06.txt"
+    },
+    {
+     "grandeur": "Variation du nombre de proches aidants à la vie quotidienne",
+     "valeur": "-340 000 (-6 %)",
+     "unite": "personnes",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2008-2022",
+     "nature": "donnée statistique",
+     "passage": "leur proche, diminue de 340 000 (soit -6 %). Sur ce champ",
+     "fichier_local": "pieces/drees-er1377-2026-06.txt"
+    },
+    {
+     "grandeur": "Part de ces aidants dans la population de 16 ans ou plus",
+     "valeur": "8,9 (10,1 en 2008)",
+     "unite": "%",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2008-2022",
+     "nature": "donnée statistique",
+     "passage": "de personnes de 16 ans ou plus (soit 8,9 % de la population) sont",
+     "fichier_local": "pieces/drees-er1377-2026-06.txt"
+    },
+    {
+     "grandeur": "Personnes à domicile déclarant avoir besoin d'aide pour la vie quotidienne",
+     "valeur": "2,1 → 2,2 (+80 000)",
+     "unite": "millions de personnes",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2008-2022",
+     "nature": "donnée statistique",
+     "passage": "de 2,1 millions à 2,2 millions (+80 000 personnes). Le nombre de",
+     "fichier_local": "pieces/drees-er1377-2026-06.txt"
+    },
+    {
+     "grandeur": "Part des aidants consacrant 35 heures ou plus par semaine",
+     "valeur": "13 (8 en 2008)",
+     "unite": "%",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2008-2022",
+     "nature": "donnée statistique",
+     "passage": "13 %, contre 8 % en 20087. Cependant, à besoins des aidés comparables, le nombre d’heures n’augmente pas significativement",
+     "fichier_local": "pieces/drees-er1377-2026-06.txt"
+    },
+    {
+     "grandeur": "Part des aidants à la vie quotidienne actifs ou étudiants",
+     "valeur": "53",
+     "unite": "%",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2008 et 2022",
+     "nature": "donnée statistique",
+     "passage": "En 2022 comme en 2008, 53 % des proches aidants doivent concilier leur rôle d’aidant avec les contraintes d’une activité professionnelle",
+     "fichier_local": "pieces/drees-er1377-2026-06.txt"
+    },
+    {
+     "grandeur": "Part des aidants à la vie quotidienne en emploi",
+     "valeur": "44 (45 en 2008)",
+     "unite": "%",
+     "territoire": "France métropolitaine (logement ordinaire)",
+     "periode": "2008-2022",
+     "nature": "donnée statistique",
+     "passage": "emploi, contre 45 % en 2008.",
+     "fichier_local": "pieces/drees-er1377-2026-06.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Le nombre d'aidants baisse alors que les besoins d'aide à domicile augmentent ; la baisse est attribuée aux structures familiales et à l'emploi.",
+     "nature": "interprétation des auteurs",
+     "passage": "Cette diminution s’explique par l’évolution des structures familiales et de l’emploi, et non par une",
+     "fichier_local": "pieces/drees-er1377-2026-06.txt"
+    },
+    {
+     "texte": "Les aidants vieillissent : 55 ans et 4 mois en moyenne en 2022 contre 52 ans et 11 mois en 2008.",
+     "nature": "donnée statistique",
+     "passage": "Dans le même temps, la population des proches aidants vieillit : leur âge moyen atteint 55 ans",
+     "fichier_local": "pieces/drees-er1377-2026-06.txt"
+    },
+    {
+     "texte": "L'aide s'intensifie (plus de tâches, plus de temps) et devient moins genrée.",
+     "nature": "donnée statistique",
+     "passage": "L’aide à la vie quotidienne s’intensifie : en moyenne, les aidants contribuent à davantage de tâches",
+     "fichier_local": "pieces/drees-er1377-2026-06.txt"
+    }
+   ],
+   "scenarios_associes": []
+  }
+ ],
+ "acteurs": [],
+ "relations": [],
+ "ressources_attendues": [],
+ "canaux_veille": [],
+ "inaccessibles": [
+  {
+   "url": "https://cepr.org/voxeu/columns/updating-our-picture-work-age-ai",
+   "cause": "Défi anti-robot Cloudflare (403 « Attention Required ») le 4/12/2026, non contourné. Colonne VoxEU du 2/12/2026 signalée par le Stanford Digital Economy Lab ; contenu et auteurs non vérifiés."
+  },
+  {
+   "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "cause": "403 Access Denied le 4/12/2026, non contourné : rapport sur l'emploi de novembre 2026 non lu ; mention éventuelle de l'IA non vérifiée."
+  },
+  {
+   "url": "https://www.imf.org/en/Blogs",
+   "cause": "403 le 4/12/2026 sur le site du FMI (blogs, liste et flux des working papers), non contourné : publications du FMI de la semaine non vérifiées, dont l'intervention de Kristalina Georgieva au colloque BPC-FMI de Shanghai du 3/12/2026 (connue par une source secondaire seulement)."
+  },
+  {
+   "url": "https://www.bls.gov/feed/empsit.rss",
+   "cause": "403 le 4/12/2026, non contourné."
+  },
+  {
+   "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC148616",
+   "cause": "Note JRC « AI and Skills » (citée par l'actualité du 2/12/2026) : page et PDF (bitstream JRC148616_01.pdf) renvoient « Request Rejected » (pare-feu applicatif) le 4/12/2026, non contourné. Date de publication de la note non vérifiée."
+  },
+  {
+   "url": "https://dares.travail-emploi.gouv.fr/publications",
+   "cause": "Liste des publications de la Dares : « Request Rejected » (pare-feu applicatif) le 4/12/2026, non contourné ; aucune publication Dares IA de la période repérée par recherche web."
+  },
+  {
+   "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications",
+   "cause": "Réponse 403 le 4/12/2026 (aussi pour Bloc-notes Éco), non contourné ; aucune publication IA de la période repérée par recherche web."
+  },
+  {
+   "url": "https://www.eurofound.europa.eu/en/publications",
+   "cause": "Réponse 429 (trop de requêtes) le 4/12/2026, non contourné."
+  },
+  {
+   "url": "https://www.cedefop.europa.eu/en/news",
+   "cause": "Réponse 403 le 4/12/2026, non contourné."
+  },
+  {
+   "url": "https://www.europarl.europa.eu/thinktank/en/research/advanced-search",
+   "cause": "Recherche EPRS : réponse 403 le 4/12/2026, non contourné ; page d'accueil du Think Tank lisible mais sans publication IA-travail de la période."
+  },
+  {
+   "url": "https://www.senat.fr/rapports/",
+   "cause": "Réponse 403 le 4/12/2026, non contourné (la page senat.fr/rap/index.html était lisible, sans rapport IA de la période)."
+  },
+  {
+   "url": "https://www.apec.fr/tendances-emploi-cadre.html",
+   "cause": "Réponse 403 le 4/12/2026, non contourné."
+  },
+  {
+   "url": "https://www.oecd.org/en/publications/oecd-primer-on-competition-and-ai-inputs-for-g7-jurisdictions_30a34951-en.html",
+   "cause": "OCDE, « OECD primer on competition and AI inputs for G7 jurisdictions » (DOI 10.1787/30a34951-en, Crossref : 4/12/2026, auteur OECD, 15 pages selon un moteur de recherche). Réponse 403 Forbidden le 4/12/2026 sur la page oecd.org (curl et outil de lecture web), sur /full-report.html, sur read.oecd-ilibrary.org et sur oecd-ilibrary.org/doi ; URL du PDF introuvable sans accès à la page (chemin content/dam inconnu). Non contourné. Troisième passage infructueux."
+  }
+ ],
+ "contradictions": [
+  {
+   "hypothese": "Un quart de l'emploi de l'État de Washington est dans des professions exposées à l'IA.",
+   "pour": [
+    "ESD Washington : 25 % de l'emploi (874 600 emplois), OEWS 2026, dans l'encadré et le corps du texte."
+   ],
+   "contre": [
+    "Même document : « approximately 26% » dans le texte du résumé, et 23 % pour l'ensemble de l'État dans le tableau par zone (projections ESD, base 2024), sans explication de l'écart."
+   ],
+   "sources": [
+    "DOC-NUIT2-D1"
+   ]
+  }
+ ],
+ "suivi": [],
+ "trois_echelles": {
+  "individuelle": [
+   "Proches aidants : 7,1 M en 2022, 58 % de femmes, 65 % en emploi chez les 15-64 ans (Drees ER 1358) ; aide plus intense qu'en 2008 (ER 1377). Sans lien établi avec l'IA."
+  ],
+  "entreprises": [
+   "Endettement des entreprises de l'IA en forte hausse (BRI) ; gain de vitesse mesuré sur une tâche de recherche, essai pilote non significatif (METR) ; dépendance à quelques fournisseurs de modèles dans la finance britannique (Banque d'Angleterre-FCA)."
+  ],
+  "societe": [
+   "Effet macroéconomique limité d'un arrêt de l'investissement IA aux États-Unis selon Furman (PIIE) ; 25 % de l'emploi de l'État de Washington exposé, chiffres internes incohérents (ESD) ; exposition à l'IA plus rapide que l'usage en Europe (JRC)."
+  ]
+ },
+ "bilan": "Veille du soir du 4 décembre 2026 (filière B, 20 h 37) : 9 documents lus en source primaire (BRI, PIIE/Furman, METR, Banque d'Angleterre-FCA, JRC, Washington ESD, NBER TaskNet, Drees ER 1358 et 1377) ; 13 sources inaccessibles ; aucune probabilité modifiée."
+}

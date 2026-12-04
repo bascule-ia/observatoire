@@ -1,0 +1,218 @@
+{
+ "famille": "NUIT3-2026-12-04",
+ "date_exploration": "2026-12-04",
+ "documents": [
+  {
+   "transcription": "sans objet",
+   "population_etudiee": "utilisateurs de ChatGPT Business et ChatGPT Enterprise (échantillon non chiffré dans la page), 20 avril au 22 novembre 2026",
+   "doi": "",
+   "conditions_reutilisation": "citation courte",
+   "id": "DOC-NUIT3-F1",
+   "titre": "The demand for frontier intelligence",
+   "auteurs": [
+    "Elliott Mokski",
+    "Suproteem Sarkar"
+   ],
+   "institutions": [
+    "OpenAI (Economic Research)"
+   ],
+   "date_publication": "2026-12-02",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+   "type": "note de recherche",
+   "langue": "anglais",
+   "perimetre_geographique": "utilisateurs professionnels de ChatGPT (international, non précisé)",
+   "methodologie": "Analyse des requêtes des utilisateurs professionnels autour de trois sorties de modèles (GPT-5.5 en avril, GPT-5.6 en juillet, GPT-6 début septembre) ; usage comparé par secteur et département ; corrélation entre gains au banc d'essai GDPval et croissance de l'usage, sur 19 départements. Lu en source primaire : page entière (le rapport complet, s'il existe, n'a pas été lu).",
+   "limites_methodologiques": "Texte d'une entreprise d'IA sur l'usage de ses propres outils (conflit d'intérêts) ; données internes non vérifiables ; taille d'échantillon non donnée ; mesure un volume de requêtes, pas un gain de productivité ni un effet sur l'emploi ; GDPval est un banc d'essai conçu par OpenAI.",
+   "incertitudes": "Corrélation modérée (0,34) sur 19 départements seulement ; l'appariement aux secteurs et départements ne porte que sur un sous-ensemble d'entreprises et d'utilisateurs.",
+   "statut_acces": "acquis (page lue en entier)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Multiplication des requêtes hebdomadaires aux modèles de raisonnement de pointe par utilisateur professionnel actif (contre ×1,4 pour l'ensemble des requêtes)",
+     "valeur": "3,5",
+     "unite": "multiplicateur",
+     "territoire": "utilisateurs ChatGPT Business et Enterprise",
+     "periode": "20 avril au 22 novembre 2026",
+     "nature": "donnée d'usage (interne à l'éditeur)",
+     "passage": "we found that weekly frontier-model requests per active business user increased 3.5x, while overall requests per active user increased 1.4x",
+     "fichier_local": "pieces/openai-demande-modeles-frontiere-2026-12-02.txt"
+    },
+    {
+     "grandeur": "Part des messages envoyés aux modèles de pointe par un utilisateur d'un département Recherche, rapportée à l'utilisateur professionnel moyen",
+     "valeur": "1,18",
+     "unite": "ratio",
+     "territoire": "utilisateurs ChatGPT Business et Enterprise",
+     "periode": "2026",
+     "nature": "donnée d'usage (interne à l'éditeur)",
+     "passage": "the share of messages sent to frontier models by the average user in a Research department is 1.18 times the share of messages sent to frontier models by the average business user",
+     "fichier_local": "pieces/openai-demande-modeles-frontiere-2026-12-02.txt"
+    },
+    {
+     "grandeur": "Corrélation entre gain de capacité (GDPval, GPT-5.6) et croissance de l'usage des modèles de pointe, par département",
+     "valeur": "0,34",
+     "unite": "coefficient de corrélation",
+     "territoire": "19 départements",
+     "periode": "2026",
+     "nature": "donnée d'usage (interne à l'éditeur)",
+     "passage": "Across the 19 studied departments, the correlation between capability growth and usage growth was 0.34.",
+     "fichier_local": "pieces/openai-demande-modeles-frontiere-2026-12-02.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Les métiers techniques (ingénierie, informatique) recourent davantage aux modèles de pointe que l'administration ou la vente.",
+     "nature": "donnée d'usage (interne à l'éditeur)",
+     "passage": "Users in technical fields, including engineering and IT, used large reasoning models more often than users in other fields such as administration and sales.",
+     "fichier_local": "pieces/openai-demande-modeles-frontiere-2026-12-02.txt"
+    },
+    {
+     "texte": "Les auteurs reconnaissent que les bancs d'essai n'expliquent qu'une partie de l'usage.",
+     "nature": "interprétation des auteurs",
+     "passage": "benchmarks do not fully account for all of the factors that influence usage",
+     "fichier_local": "pieces/openai-demande-modeles-frontiere-2026-12-02.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-021",
+     "lien": "documente",
+     "explication": "OpenAI Economic Research (2/12/2026) : les requêtes hebdomadaires aux modèles de raisonnement de pointe par utilisateur professionnel ont été multipliées par 3,5 entre avril et novembre 2026 (×1,4 pour l'ensemble) : diffusion rapide des outils avancés dans le travail, mesurée par l'éditeur lui-même, sans mesure de productivité."
+    }
+   ]
+  },
+  {
+   "transcription": "sans objet",
+   "population_etudiee": "travailleurs interrogés dans plusieurs pays (enquête ADP Research ; taille et pays non précisés dans la page)",
+   "doi": "",
+   "conditions_reutilisation": "citation courte",
+   "id": "DOC-NUIT3-F2",
+   "titre": "Can AI help close the promotion gender gap?",
+   "auteurs": [
+    "Mary Hayes",
+    "Jared Northup"
+   ],
+   "institutions": [
+    "ADP Research"
+   ],
+   "date_publication": "2026-12-02",
+   "url": "https://www.adpresearch.com/research/can-ai-help-close-the-promotion-gender-gap",
+   "type": "note de recherche",
+   "langue": "anglais",
+   "perimetre_geographique": "échantillon mondial (pays non précisés)",
+   "methodologie": "Enquête déclarative auprès de travailleurs : promotion récente, fréquence d'usage de l'IA au travail, sentiment d'avoir les compétences pour progresser, croisés par genre et âge. Lu en source primaire : page entière (notes de bas de page numérotées mais non affichées).",
+   "limites_methodologiques": "Déclaratif ; taille d'échantillon, pays et dates d'enquête non donnés dans la page ; association, pas causalité (les auteurs écrivent « might be associated ») ; ADP vend des services RH et de paie, sans être un éditeur d'IA.",
+   "incertitudes": "Les taux de promotion par fréquence d'usage de l'IA ne sont donnés qu'en graphique, non chiffrés dans le texte ; « promotion récente » non défini.",
+   "statut_acces": "acquis (page lue en entier)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part déclarant une promotion récente, hommes puis femmes",
+     "valeur": "45 ; 37",
+     "unite": "%",
+     "territoire": "échantillon mondial",
+     "periode": "2026 (date d'enquête non précisée)",
+     "nature": "donnée d'enquête",
+     "passage": "men had the edge over women, at 45 percent and 37 percent, respectively",
+     "fichier_local": "pieces/adp-ia-promotions-genre-2026-12-02.txt"
+    },
+    {
+     "grandeur": "Part utilisant l'IA presque chaque jour, hommes puis femmes",
+     "valeur": "21 ; 19",
+     "unite": "%",
+     "territoire": "échantillon mondial",
+     "periode": "2026",
+     "nature": "donnée d'enquête",
+     "passage": "Men were only slightly more likely than women to use AI nearly every day – 21 percent versus 19 percent.",
+     "fichier_local": "pieces/adp-ia-promotions-genre-2026-12-02.txt"
+    },
+    {
+     "grandeur": "Part se disant tout à fait d'accord d'avoir les compétences pour progresser (ensemble ; plus de 40 % chez les plus gros utilisateurs d'IA)",
+     "valeur": "26",
+     "unite": "%",
+     "territoire": "échantillon mondial",
+     "periode": "2026",
+     "nature": "donnée d'enquête",
+     "passage": "In our global sample, 26 percent of workers strongly agreed they have the skills needed to advance in their career. When we sorted respondents by their AI use, the share rose to more than 40 percent among the most frequent users.",
+     "fichier_local": "pieces/adp-ia-promotions-genre-2026-12-02.txt"
+    },
+    {
+     "grandeur": "Part déclarant une promotion récente (ensemble) ; part en attendant une dans l'année : 40 %",
+     "valeur": "42",
+     "unite": "%",
+     "territoire": "échantillon mondial",
+     "periode": "2026",
+     "nature": "donnée d'enquête",
+     "passage": "Across our global sample, 42 percent of respondents said they received a promotion recently, and 40 percent are expecting one in the year ahead.",
+     "fichier_local": "pieces/adp-ia-promotions-genre-2026-12-02.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "texte": "Chez les utilisateurs quasi quotidiens de l'IA, l'écart de promotion entre hommes et femmes se resserre ; il réapparaît quand l'usage diminue.",
+     "nature": "donnée d'enquête",
+     "passage": "As AI use became less frequent, reported promotion rates declined, and the traditional gender gap reemerged.",
+     "fichier_local": "pieces/adp-ia-promotions-genre-2026-12-02.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-011",
+     "lien": "nuance",
+     "explication": "ADP Research (2/12/2026) : les utilisateurs les plus fréquents de l'IA déclarent le plus de promotions (42 % de promotions récentes dans l'ensemble ; écart hommes-femmes 45 % contre 37 %, resserré chez les utilisateurs quasi quotidiens) : association déclarative, sans effet causal, qui ne va pas dans le sens d'une disparition du travail rémunéré à ce stade."
+    }
+   ]
+  }
+ ],
+ "acteurs": [],
+ "relations": [],
+ "ressources_attendues": [],
+ "canaux_veille": [],
+ "inaccessibles": [
+  {
+   "url": "https://www.mckinsey.com/mgi/our-research",
+   "cause": "Aucune réponse (délai dépassé, code 000) le 4/12/2026, non contourné ; publications MGI de la période non vérifiées."
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/worklab",
+   "cause": "Aucune réponse (délai dépassé, code 000) le 4/12/2026, non contourné ; Work Trend non vérifié. La page AI Economy Institute (AI diffusion) ne montre aucun rapport daté de la période."
+  },
+  {
+   "url": "https://www.metaculus.com/notebooks/",
+   "cause": "404 le 4/12/2026 ; Metaculus non vérifié."
+  },
+  {
+   "url": "https://doi.org/10.1787/2d7de510-en",
+   "cause": "The employment impact of AI (OCDE, publié le 1/12/2026 selon Crossref) : la page oecd.org répond 403 le 4/12/2026, non contourné. Texte non acquis."
+  },
+  {
+   "url": "https://doi.org/10.1787/30a34951-en",
+   "cause": "OECD primer on competition and AI inputs for G7 jurisdictions : oecd.org répond 403 le 4/12/2026, non contourné."
+  },
+  {
+   "url": "https://www.ifo.de/en/cesifo/event/2026-12-03/cesifo-transform-workshop-economic-and-societal-impacts-ai",
+   "cause": "Défi JavaScript (« Client Challenge ») le 4/12/2026, non contourné : programme et keynote de J. Gans non vérifiés."
+  },
+  {
+   "url": "https://www.cedefop.europa.eu/en/events/ai-skills-competitive-advantage-europe",
+   "cause": "Réponse 403 le 4/12/2026, non contourné."
+  },
+  {
+   "url": "https://live.ilo.org/event/disposable-workers-transformation-employment-2026-12-04",
+   "cause": "Replay paru (mention « Replay », bouton « Show Transcript ») mais la transcription se charge en JavaScript et n'a pas été lue dans le temps imparti : non acquise (vidéo sans transcription lue)."
+  },
+  {
+   "url": "https://wp.oecd.ai/digital-trust/",
+   "cause": "Réponse 200 vide (0 octet) le 4/12/2026."
+  }
+ ],
+ "contradictions": [],
+ "suivi": [],
+ "trois_echelles": {
+  "individuelle": [
+   "Écart de promotion hommes-femmes (45 % contre 37 %) plus étroit chez les utilisateurs quasi quotidiens de l'IA (ADP, déclaratif)."
+  ],
+  "entreprises": [
+   "Requêtes aux modèles de pointe par utilisateur professionnel multipliées par 3,5 d'avril à novembre 2026 (OpenAI, éditeur de l'outil)."
+  ],
+  "societe": []
+ },
+ "bilan": "Veille du 4 décembre 2026, lot 3 du soir (filière B) : 2 documents lus en source primaire (OpenAI Economic Research, ADP Research) ; supports de la conférence MES-SUERF déjà en base (DOC-VEI-0196 à 0207), ressource attendue passée à acquise ; aucune probabilité modifiée."
+}
