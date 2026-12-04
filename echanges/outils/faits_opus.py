@@ -26,6 +26,7 @@ FAITS = {
         'base': 'Le montant suivi par l’observatoire est passé de 269 M€ en 2021 à 516 M€ en 2025 (+34 % sur la dernière année) et sa part dans la fraude totale de 21,6 % à 41,6 % ; la mesure est approchée (carte avec authentification forte et virement en ligne). Il faudrait encore +26 % en deux ans ; l’observatoire écrit seulement que l’IA « pourrait contribuer ».',
         'contre': {'Évolution antérieure non relevée ici.': ''},
     },
+    'EVP-PJ3-B1': {'base': 'Quatorze décisions recensées en douze mois (3 décembre 2025 – 27 novembre 2026), dont huit en décembre 2025 et janvier 2026, puis six de février à août 2026 ; aucune décision postérieure au 31 août 2026 n’était recensée au 27 novembre 2026 (délai d’enregistrement probable). D’autres décisions connues, citées par un cabinet, ne figurent pas encore dans la base.'},
     'EVT-RES-C1': {'prefixe': 'Précédent dans un autre domaine que les centres de données : '},
     'EVT-EMP-A5': {'pour': {'Un plan de 2 400 départs annoncé chez un grand prestataire en 2026 (E1031).': 'Un plan de 2 400 départs annoncé en 2026 chez un grand prestataire ; la direction invoque d’abord la baisse d’activité de ses clients industriels, puis les évolutions technologiques « comme l’IA » (E1031).'}},
     'EVP-PD3-C1': {'pour': {'Premiers plans français citant l’IA.': 'Premiers plans français citant l’IA, en second motif après la baisse d’activité des clients (E1031).'}},
@@ -54,7 +55,7 @@ def main():
     d, fin = json.JSONDecoder().raw_decode(t[i:])
     d['faits'] = FAITS
     d['refs_corrigees'] = REFS
-    d['reexamen'] = sorted(r['événement'] for rel in REVUES for r in csv.DictReader(open(LOT / rel, encoding='utf-8'), delimiter=';') if r['conclusion'] == 'proposition de révision séparée')
+    d['reexamen'] = sorted(r['événement'] for rel in REVUES for r in csv.DictReader(open(LOT / rel, encoding='utf-8'), delimiter=';') if r['conclusion'] == 'proposition de révision séparée' and r['événement'] not in d.get('rechiffrage', {}))
     d['reexamen_texte'] = REEXAMEN
     d['faits_source'] = 'Opus pro, blocs A1 (écarts T4), A2 et A4 du 29 novembre 2026, sur pièces ; non indépendant. Probabilités, seuils et définitions inchangés.'
     DATA.write_text(t[:i] + json.dumps(d, ensure_ascii=False) + t[i + fin:], encoding='utf-8')

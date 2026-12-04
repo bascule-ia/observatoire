@@ -167,7 +167,7 @@ def page(ev, ctx, nav, pied):
     if act:
         h.append('<section><h2>Acteurs qui peuvent l’orienter</h2><ul>' + ''.join(
             f'<li>{e(x.get("role"))}' + (f' : {e(x["titulaire_affiche"])}' if x.get('titulaire_affiche') and x['titulaire_affiche'] != 'titulaire non vérifié' else '')
-            + (f'<span class="fnote"> · vérifié le {e(date_fr(x["date_de_verification"]))}</span>' if x.get('date_de_verification') else '') + '</li>' for x in act) + '</ul></section>')
+            + (f'<span class="fnote"> · {e(x["mention"])}</span>' if x.get('mention') else (f'<span class="fnote"> · vérifié le {e(date_fr(x["date_de_verification"]))}</span>' if x.get('date_de_verification') else '')) + '</li>' for x in act) + '</ul></section>')
 
     src = ev.get('sources') or []
     if src:
@@ -214,9 +214,51 @@ def index(evs, ctx, nav, pied):
     return tete + nav + '<main class="standalone">' + ''.join(h) + '</main>' + pied + '</body></html>\n'
 
 
+def corrections():
+    t = (DIST / 'corrections-finales-data.js').read_text(encoding='utf-8')
+    return json.JSONDecoder().raw_decode(t[t.index('{'):])[0]
+
+
+def corriger(ev, H, C):
+    """Applique la couche de corrections du site (déjà appliquée par l'accueil, dist/explorateur-horizontal-data.json) :
+    titres, estimations réexaminées, faits corrigés, valeurs masquées, titulaires retirés ou ramenés au rôle, sources requalifiées.
+    Les données brutes restent la référence téléchargeable ; la page publique ne doit pas montrer ce que le site a retiré."""
+    h = H.get(ev['id'])
+    if not h:
+        return ev
+    ev = dict(ev)
+    ev['titre'] = h['t']
+    est = dict(ev.get('estimation_actuelle') or {})
+    if est:
+        est.update({'centrale_pct': h['p'], 'fourchette_de_jugement_pct': h['r'], 'date': h['dt']})
+        ev['estimation_actuelle'] = est
+    if ev.get('estimations_par_seuil'):
+        ev['estimations_par_seuil'] = [{'seuil': x['s'], 'centrale_pct': x['p']} for x in h['is']]
+    r = dict(ev.get('raisonnement') or {})
+    fa = (C.get('faits') or {}).get(ev['id']) or {}
+    b = r.get('frequence_de_base')
+    if fa.get('base'):
+        r['frequence_de_base'] = fa['base']
+    elif fa.get('prefixe') and b:
+        r['frequence_de_base'] = fa['prefixe'] + b[:1].lower() + b[1:]
+    r.update({'pour': h['pour'], 'contre': h['contre'], 'ferait_monter': h['up'], 'ferait_baisser': h['dn']})
+    ev['raisonnement'] = r
+    a = dict(ev.get('ampleur_si_l_evenement_survient') or {})
+    a.update({'qui': h['qui'], 'quand': h['quand'], 'comment': h['comment'],
+              'combien': [{'grandeur': g['g'], 'valeur': g['v'], 'unite': g['u'], 'nature': g['n'], 'note': g.get('note')} for g in h['gr']]})
+    ev['ampleur_si_l_evenement_survient'] = a
+    ev['ce_qui_reste_inconnu'] = h['inc']
+    ev['acteurs'] = [{'role': x['r'], 'titulaire_affiche': '' if re.match(r'(?i)titulaires? non vérifié|titulaire non confirmé', x['n'] or '') else x['n'],
+                      'mention': x.get('vm') or ''} for x in h['act']]
+    ev['sources'] = [{'libelle': s['l'], 'organisme_ou_source': s['o'], 'nature': s['n'], 'limite': s['lim']} for s in h['src']]
+    return ev
+
+
 if __name__ == '__main__':
     d = json.loads((DIST / 'exports-v13' / 'observatoire.json').read_text(encoding='utf-8'))
-    evs = list(d['evenements'].values())
+    H = json.loads((DIST / 'explorateur-horizontal-data.json').read_text(encoding='utf-8'))['ev']
+    C = corrections()
+    evs = [corriger(x, H, C) for x in d['evenements'].values()]
     ctx = contexte(d)
     nav, pied = blocs_communs()
     DOSSIER.mkdir(exist_ok=True)

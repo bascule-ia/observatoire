@@ -4,11 +4,14 @@ const fs=require('fs'),vm=require('vm'),assert=require('assert');
 const raw=JSON.parse(fs.readFileSync('dist/exports-v13/observatoire.json','utf8'));
 const data=JSON.parse(fs.readFileSync('dist/explorateur-horizontal-data.json','utf8'));
 assert.deepEqual(Object.keys(data.ev).sort(),Object.keys(raw.evenements).sort());
+// Estimations réexaminées et seuils corrigés (décisions de Clément du 4 décembre 2026) : seule la couche de corrections change le chiffre.
+const CF0=(()=>{const s=fs.readFileSync('dist/corrections-finales-data.js','utf8');return JSON.parse(s.slice(s.indexOf('{'),s.lastIndexOf('}')+1));})();
+const RC=id=>CF0.rechiffrage?.[id]?.fourchette?CF0.rechiffrage[id]:null,SR=(id,s)=>CF0.seuils_rechiffres?.[id]?.[s.seuil],SL=(id,s)=>CF0.seuils_libelles?.[id]?.[s.seuil]||s.seuil;
 let issues=0;
 for(const [id,e]of Object.entries(raw.evenements)){
-  const actual=data.ev[id];assert.equal(actual.p,e.estimation_actuelle?.centrale_pct??null,id);
+  const actual=data.ev[id];assert.equal(actual.p,RC(id)?RC(id).centrale:(e.estimation_actuelle?.centrale_pct??null),id);if(RC(id))assert.deepEqual(actual.r,RC(id).fourchette,id);
   const expected=e.estimations_par_seuil||[];assert.equal(actual.is.length,expected.length,id);
-  expected.forEach((s,i)=>{assert.equal(actual.is[i].s,s.seuil,id);assert.equal(actual.is[i].p,s.centrale_pct,id);assert.equal(actual.is[i].lo,s.basse_pct,id);assert.equal(actual.is[i].hi,s.haute_pct,id);issues++;});
+  expected.forEach((s,i)=>{const v=SR(id,s)||[s.centrale_pct,s.basse_pct,s.haute_pct];assert.equal(actual.is[i].s,SL(id,s),id);assert.equal(actual.is[i].p,v[0],id);assert.equal(actual.is[i].lo,v[1],id);assert.equal(actual.is[i].hi,v[2],id);issues++;});
 }
 assert.equal(issues,42);
 const ctx={window:{}};vm.runInNewContext(fs.readFileSync('dist/fiches-consolidees-data.js','utf8'),ctx);
@@ -40,7 +43,7 @@ let ret=0;for(const [k,v] of Object.entries(CF.titulaires_retires)){const [id,co
 assert.equal(ret,73);
 {const f=k=>{const [id,c]=k.split('|');return data.ev[id].act.find(x=>x.c===c)};assert(!JSON.stringify(f('EVT-AUT-A1|ACT-LAB-OPENAI')).includes('Sam Altman'));assert(!JSON.stringify(f('EVT-POU-D1|ACT-MIN-MEAE')).includes('Chappaz'));assert(/source officielle du 17 novembre 2026/.test(f('EVT-EMP-T1|ACT-MIN-ECO').vm),'mention datée absente');assert.equal(f('EVT-EMP-A1|ACT-DGEFP').vm,'Nom retiré faute de source officielle datée : rôle seul.');}
 // Décision de Clément du 29/11 : réserve « estimation en réexamen » sur 45 estimations, chiffres inchangés.
-{const rx=Object.values(data.ev).filter(e=>e.rx);assert.equal(rx.length,45);assert(data.ev['EVT-RES-A3'].rx.startsWith('Estimation en réexamen'));}
+{const rx=Object.values(data.ev).filter(e=>e.rx);assert.equal(rx.length,0);assert.equal(Object.values(CF0.rechiffrage).filter(x=>x.fourchette).length,36);assert.equal(data.ev['EVT-SAN-B1'].p,60);assert.equal(data.ev['EVT-RES-A3'].p,15);assert.equal(data.ev['EVT-POU-A1'].p,55);}
 // Faits affichés corrigés sur pièces (Opus pro A1/A4, 29/11), probabilités inchangées.
 {const e=id=>data.ev[id];assert(!e('EVT-FIN-C2').contre.includes('Évolution antérieure non relevée ici.'));assert(e('EVT-EMP-A5').pour.some(x=>x.includes('comme l’IA')));const s=e('EVT-EDU-C2').src.find(x=>x.c==='REF-V-EDU-ASSIST-20M');assert.equal(s.n,'annonce');assert(!/Académie de Bordeaux$/.test(s.o));assert(!e('EVT-EMP-B2').src.find(x=>x.c==='REF-V-4J-PART').l.includes('Dares'));}
 const vu=JSON.stringify(data);for(const n of CF.noms_retires)assert(!vu.includes(n),'nom retiré encore présent sur l’accueil : '+n);assert.equal(CF.noms_retires.length,14);
