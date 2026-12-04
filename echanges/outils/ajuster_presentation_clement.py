@@ -9,7 +9,8 @@ ROOT = Path(__file__).resolve().parents[2]
 p = ROOT / 'dist/qui-je-suis.html'
 html = p.read_text(encoding='utf-8')
 
-INTRO = '<section class="author-intro"><div><p class="eyebrow">Qui je suis</p><h1>Clément RICHIN</h1></div></section>'
+# Photo ajoutée à la demande de Clément le 2 décembre 2026.
+INTRO = '<section class="author-intro"><div><p class="eyebrow">Qui je suis</p><h1>Clément RICHIN</h1></div><img src="clement-richin.jpg" alt="Clément RICHIN" width="480" height="480" style="width:min(240px,45vw);height:auto;border-radius:50%;justify-self:center"></section>'
 TEXTE = '''<div class="author-reading">
 <section>
 <p>Ces derniers mois, j’ai vu des éditeurs de logiciels courir derrière la technologie et investir dans l’IA en calculant leur retour sur investissement avec les repères d’hier : le prix d’une licence, le coût d’une journée de travail, la durée d’un projet. Ce sont précisément ces repères que l’IA est en train de faire bouger.</p>

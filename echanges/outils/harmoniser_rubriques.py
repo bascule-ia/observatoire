@@ -12,7 +12,7 @@ AUTEUR = 'Clément RICHIN'
 # L'ancien accueil (arbre en six colonnes) est gardé sous ce nom depuis le 1er décembre 2026.
 EXPLORATEUR = 'arbre.html'
 PARCOURS = '<p class="bascule-parcours" id="parcours-guides">Ou suivre un <a href="parcours.html">parcours guidé</a> : trois exemples commentés, de la pratique jusqu’aux acteurs.</p>'
-PERSONNE = '<script type="application/ld+json" data-bascule-auteur>{"@context":"https://schema.org","@type":"Person","name":"Clément Richin","jobTitle":"Expert en IA, COO","description":"Ingénieur généraliste spécialisé en logistique, expert en IA et COO, à l’origine de l’observatoire Bascule IA.","homeLocation":{"@type":"Place","name":"Bordeaux"},"knowsAbout":["Intelligence artificielle","Impacts de l’IA","Logistique","Opérations"]}</script>'
+PERSONNE = '<script type="application/ld+json" data-bascule-auteur>{"@context":"https://schema.org","@type":"Person","name":"Clément Richin","image":"https://bascule-ia.org/clement-richin.jpg","jobTitle":"Expert en IA, COO","description":"Ingénieur généraliste spécialisé en logistique, expert en IA et COO, à l’origine de l’observatoire Bascule IA.","homeLocation":{"@type":"Place","name":"Bordeaux"},"knowsAbout":["Intelligence artificielle","Impacts de l’IA","Logistique","Opérations"]}</script>'
 
 # Décision de Clément du 30 novembre : MIT pour le code, CC BY 4.0 pour les textes et les données,
 # signalés en pied de chaque page et expliqués sur la page « La démarche ».
