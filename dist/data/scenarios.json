@@ -2868,7 +2868,7 @@
       "title": "Décentralisation",
       "reference_lead": "Tapscott",
       "status": "audited_first_pass",
-      "rank": 130,
+      "rank": 131,
       "probability": null,
       "primary_sources": [
         {
@@ -3555,7 +3555,7 @@
       "title": "Reprogrammation",
       "reference_lead": "Sinclair",
       "status": "audited_first_pass",
-      "rank": 132,
+      "rank": 133,
       "probability": null,
       "primary_sources": [
         {
@@ -3944,7 +3944,7 @@
       "title": "Interfaces cérébrales",
       "reference_lead": "Neuralink",
       "status": "audited_first_pass",
-      "rank": 129,
+      "rank": 130,
       "probability": null,
       "primary_sources": [
         {
@@ -4431,7 +4431,7 @@
       "title": "Relocalisation",
       "reference_lead": "BCG",
       "status": "audited_first_pass",
-      "rank": 131,
+      "rank": 132,
       "probability": null,
       "primary_sources": [
         {
@@ -5394,7 +5394,7 @@
       "title": "Mines spatiales",
       "reference_lead": "Diamandis",
       "status": "audited_first_pass",
-      "rank": 135,
+      "rank": 136,
       "probability": null,
       "primary_sources": [
         {
@@ -7458,7 +7458,7 @@
       "title": "Communautés réseau",
       "reference_lead": "Srinivasan",
       "status": "audited_first_pass",
-      "rank": 134,
+      "rank": 135,
       "probability": null,
       "primary_sources": [
         {
@@ -8992,7 +8992,7 @@
       "title": "Civilisation spatiale",
       "reference_lead": "O’Neill",
       "status": "audited_first_pass",
-      "rank": 133,
+      "rank": 134,
       "probability": null,
       "primary_sources": [
         {
@@ -14061,6 +14061,130 @@
         "note": "Sources principales parties à l'action (association de contentieux, chercheurs du programme) ; échantillon qualitatif non représentatif. Issue juridique incertaine, à suivre par les décisions.",
         "ranking_value": 44.2
       }
+    },
+    {
+      "id": "SC-137",
+      "theme": "Société",
+      "title": "L'interdit officiel, l'usage officieux",
+      "reference_lead": "Clément Richin, hypothèse de l'observatoire",
+      "status": "audited_first_pass",
+      "rank": 129,
+      "probability": null,
+      "primary_sources": [
+        {
+          "url": null,
+          "cap_document": "docs/contexte-cap/references/2026-12-04-interdit-officiel-usage-officieux.md",
+          "author": "Clément Richin",
+          "title": "Thèse de l'observatoire",
+          "date": "2026-12-04",
+          "reading": "primaire",
+          "consulted": "2026-12-04"
+        }
+      ],
+      "historical_audit": null,
+      "horizon": null,
+      "signals": [
+        "2026-12-04 · Capacité disponible à partir de texte : des modèles de langage infèrent lieu, revenu ou sexe à partir de messages Reddit avec jusqu'à 85 % de réussite au premier essai ; l'anonymisation du texte ne protège pas. — Staab, Vero, Balunović, Vechev, Beyond Memorization: Violating Privacy via Inference with Large Language Models (ICLR 2024)",
+        "2026-12-04 · Traits de personnalité inférés de publications sur les réseaux sociaux : corrélation moyenne r = 0,29 avec les traits déclarés, comparable aux modèles spécialisés. — Peters et Matz, PNAS Nexus (2024)",
+        "2026-12-04 · Périmètre de l'interdit : selon la Commission, l'interdiction de l'article 5 §1 f ne vise que l'inférence fondée sur des données biométriques ; l'inférence d'émotions à partir d'un texte écrit n'en relève pas. — Lignes directrices sur les pratiques d'IA interdites (4 février 2025)"
+      ],
+      "counterevidence": [
+        "2026-12-04 · Sur 555 entretiens réels transcrits, la personnalité inférée par des modèles de langage corrèle faiblement avec la personnalité déclarée (r maximal 0,27) : la capacité existe mais reste peu fiable sur des entretiens. — Zhu, Jin et Coifman, Can LLMs Infer Personality from Real-World Conversations? (arXiv 2507.14355, 2025)",
+        "2026-12-04 · Le recrutement est classé à haut risque (annexe III, point 4) : traçabilité, information des personnes et contrôle humain peuvent réduire l'écart entre usage déclaré et usage réel ; obligations reportées au 2 décembre 2027 (omnibus numérique, règlement (UE) 2026/1744, selon des sources secondaires). Effet non mesuré."
+      ],
+      "impacts": {
+        "individual": null,
+        "public": null,
+        "private": null
+      },
+      "title_fr": "L'interdit officiel, l'usage officieux",
+      "title_en": "Officially banned, unofficially used",
+      "author_type": "observatory_hypothesis",
+      "secondary_sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "author": "Parlement européen et Conseil",
+          "title": "Règlement (UE) 2024/1689 sur l'intelligence artificielle : article 5 §1 f (émotions au travail et à l'école, interdit depuis le 2 février 2025), annexe III point 4 (emploi, haut risque), article 99 (sanctions jusqu'à 35 M€ ou 7 % du chiffre d'affaires)",
+          "date": "2024-06-13",
+          "reading": "primaire",
+          "consulted": "2026-12-04",
+          "note": "Texte officiel : fixe l'interdit et le haut risque."
+        },
+        {
+          "url": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2025-08/guidelines_on_prohibited_artificial_intelligence_practices_established_by_regulation_eu_20241689_ai_act_english_ied3r5nwo50xggpcfmwckm3nuc_112367-1.PDF",
+          "author": "Commission européenne",
+          "title": "Guidelines on prohibited artificial intelligence practices established by Regulation (EU) 2024/1689",
+          "date": "2025-02-04",
+          "reading": "a_relire",
+          "consulted": "2026-12-04",
+          "note": "Interprétation non contraignante : l'interdiction vise l'inférence fondée sur des données biométriques ; le texte écrit est exclu. Passage repris de résumés juridiques (CMS, Deloitte), à relire dans le document."
+        },
+        {
+          "url": "https://arxiv.org/abs/2310.07298",
+          "author": "Robin Staab, Mark Vero, Mislav Balunović, Martin Vechev (ETH Zurich)",
+          "title": "Beyond Memorization: Violating Privacy via Inference with Large Language Models (ICLR 2024)",
+          "date": "2023-10-11",
+          "reading": "a_relire",
+          "consulted": "2026-12-04",
+          "note": "Attributs personnels inférés de textes Reddit ; ne porte pas sur les émotions ni sur le recrutement."
+        },
+        {
+          "url": "https://arxiv.org/abs/2309.08631",
+          "author": "Heinrich Peters, Sandra Matz",
+          "title": "Large language models can infer psychological dispositions of social media users (PNAS Nexus, 2024)",
+          "date": "2024",
+          "reading": "a_relire",
+          "consulted": "2026-12-04",
+          "note": "Chiffres repris de la version arXiv."
+        },
+        {
+          "url": "https://arxiv.org/abs/2507.14355",
+          "author": "Jianfeng Zhu, Ruoming Jin, Karin G. Coifman",
+          "title": "Can LLMs Infer Personality from Real-World Conversations?",
+          "date": "2025-07",
+          "reading": "a_relire",
+          "consulted": "2026-12-04",
+          "note": "Fragilise la fiabilité de l'inférence sur des entretiens transcrits ; prépublication."
+        }
+      ],
+      "tracking": [
+        {
+          "date": "2026-12-04",
+          "verdict": "non_mesurable",
+          "observation": "Usage officieux non mesuré : aucune donnée sur l'inférence d'émotions ou de traits hors outil déclaré. Effectivité des contrôles non mesurée : aucune sanction publique vérifiée au titre de l'article 5 au 4 décembre 2026.",
+          "cap_indicator": null,
+          "source": null
+        }
+      ],
+      "links": {
+        "cap_indicators": [],
+        "functions": [
+          "f-rh-et-recrutement",
+          "f-direction"
+        ],
+        "blind_spots": []
+      },
+      "attribution_check": null,
+      "added": {
+        "date": "2026-12-04",
+        "by": "Claude (Anthropic), hypothèse de Clément du 04/12/2026, par PR"
+      },
+      "changes": [],
+      "note": "Quand une capacité est disponible, bon marché et invisible à l'usage (inférer émotions, comportements et réactions, déjà à partir de transcriptions texte), l'interdire officiellement n'empêche pas l'usage officieux. Le danger est l'écart entre usage déclaré et usage réel : une décision peut être influencée par une inférence que personne ne déclare, donc que personne ne peut contester. Image de Clément : avoir froid avec un tas de bois interdit dans le jardin.",
+      "audit": {
+        "date": "2026-12-04",
+        "by": "Claude (Anthropic), hypothèse de Clément du 04/12/2026, par PR",
+        "level": "premier_passage",
+        "criteria": {
+          "source": 1,
+          "ampleur": 2,
+          "proximite": 1.0,
+          "concordance": 1.5
+        },
+        "ranking_value": 44.2,
+        "polarity": "neg",
+        "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur, poids de source faible tant qu'elle n'a pas de bilan. Ampleur moyenne faute de mesure de l'usage officieux."
+      }
     }
   ],
   "fields_added_in_0_2": {
@@ -14122,6 +14246,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), réexamen du 04/12/2026 par PR",
       "summary": "Réexamen de SC-112 (Disparition du premier emploi) avec les données des 1er et 4 décembre : verdict de suivi « en retard » ajouté, « compatible » du 24 novembre conservé ; relecture du dossier mise à jour. Probabilité inchangée (non chiffrée) ; rang de lecture recalculé par l'outil (concordance plus faible : 84 → 101, hors des 100 premiers ; 17 scénarios remontent d'une place)."
+    },
+    {
+      "date": "2026-12-04",
+      "version": "0.5",
+      "by": "Claude (Anthropic), hypothèse de Clément du 04/12/2026, par PR",
+      "summary": "Ajout de SC-137 « L'interdit officiel, l'usage officieux », hypothèse signée de Clément : une capacité disponible reste tentante même interdite ; le danger est l'écart entre usage déclaré et usage réel (inférence d'émotions et de traits au travail et au recrutement). Sources : règlement (UE) 2024/1689, lignes directrices de la Commission, études d'inférence à partir de texte. Non mesuré ; aucune probabilité ni échéance."
     }
   ],
   "ranking": {

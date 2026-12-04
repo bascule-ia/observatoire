@@ -1,12 +1,12 @@
 # Évaluation et sélection des futurs possibles — 25 novembre 2026
 
-Évaluation éditoriale individuelle des 136 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
+Évaluation éditoriale individuelle des 137 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
 
 D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.
 
 **Décider ne signifie pas prévoir :** le statut D propose un usage limité du dossier pour éclairer une décision, pas l’adoption du futur comme certain. Les contre-arguments et signaux ci-dessous sont des propositions d’analyse, pas des observations nouvellement mesurées. Le bilan historique et les probabilités de réalisation restent inconnus lorsqu’ils ne sont pas établis.
 
-Répartition : 25 à prendre en compte pour décider, 78 à surveiller, 33 à documenter avant utilisation.
+Répartition : 25 à prendre en compte pour décider, 79 à surveiller, 33 à documenter avant utilisation.
 
 ## Sélection par sujet
 
@@ -1378,11 +1378,13 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 **À surveiller** · Prédiction à vérifier.
 
 - **Plausibilité et conditions :** Une substitution de tâches d'entrée pourrait réduire certaines embauches juniors.
-- **Objection ou limite :** L'annonce de dirigeant et les associations d'embauche ne prouvent pas une disparition générale.
+- **Objection ou limite :** Des reculs d'embauche des débutants sont mesurés dans les métiers exposés (France, États-Unis), mais sans commune mesure avec « la moitié des emplois » ; les offres de 110 économies ne montrent pas de recul propre aux juniors (FMI, 2026) ; causalité et calendrier contestés (conjoncture, télétravail, recul antérieur à ChatGPT).
 - **Conséquences et décision :** Protéger l'apprentissage et suivre l'accès au premier poste sans annoncer sa fin.
 - **Signal proposé :** Embauches par âge, métier et exposition avec facteurs conjoncturels contrôlés.
-- **Portée de vérification :** Recoupement de contexte ; attribution originale non validée par ce recoupement
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [HEC Paris (LIFT) — IA générative : un gel des embauches de jeunes dans les métiers exposés (Policy Paper 2026-02)](https://heclift.github.io/website/files/papers/LIFT_PolicyPaper_2026-02.pdf) · source du dossier · Texte intégral lu lors de la veille du 01/12/2026, passages chiffrés retrouvés mot pour mot.
+- [FMI — How is Labor Demand Changing as AI Improves? New Global Evidence (WP/26/220)](https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf) · source du dossier · Document refusé au robot (403) ; résumé secondaire et présentation orale de D. Kirti du 02/12/2026 (transcription), veille du 04/12/2026.
 - [OIT — Generative AI and Jobs, Working Paper 140](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure) · recoupement de contexte · Résumé et méthode présentés sur la page.
 - [FMI — AI Will Transform the Global Economy](https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity) · recoupement de contexte · Article institutionnel et définition de l'exposition.
 
@@ -1674,6 +1676,19 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [DiPLab, Reversing.Works et Intérêt à agir — Surveillance at Scale: How AI Training Platforms Gather Personal Data from European Workers](https://diplab.eu/wp-content/uploads/2026/10/Surveillance_at_scale_diplab_october_2026-1.pdf) · source du dossier · Texte intégral lu lors de la veille du 01/12/2026.
+
+### SC-137 — L'interdit officiel, l'usage officieux
+
+**À surveiller** · Hypothèse de l’observatoire.
+
+- **Plausibilité et conditions :** Une capacité disponible, bon marché et invisible (inférer émotions, comportements et réactions à partir de transcriptions) peut être utilisée officieusement malgré l'interdit ; le danger est l'écart entre usage déclaré et usage réel.
+- **Objection ou limite :** L'usage officieux n'est pas mesuré ; selon la Commission, l'interdit ne vise que les données biométriques, et l'inférence de personnalité sur des entretiens transcrits reste peu fiable (r ≤ 0,27).
+- **Conséquences et décision :** Ne pas tenir l'interdit pour une protection suffisante ; exiger traçabilité et information des personnes sur tout traitement de transcriptions.
+- **Signal proposé :** Contrôles et sanctions publiés au titre de l'article 5 ; enquêtes auprès de candidats et de recruteurs sur les inférences non déclarées ; contentieux d'accès aux données d'évaluation.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [Règlement (UE) 2024/1689 sur l'IA (art. 5 §1 f, annexe III point 4, art. 99) et lignes directrices de la Commission sur les pratiques interdites (4 février 2025)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) · source du dossier · Texte officiel ; lignes directrices lues à travers des résumés juridiques, à relire dans le document.
+- [Staab et al. (ICLR 2024) ; Peters et Matz (PNAS Nexus 2024) ; Zhu, Jin et Coifman (arXiv 2507.14355, 2025)](https://arxiv.org/abs/2507.14355) · source du dossier · Résumés et résultats principaux consultés le 04/12/2026.
 
 ## Limites de lecture
 
