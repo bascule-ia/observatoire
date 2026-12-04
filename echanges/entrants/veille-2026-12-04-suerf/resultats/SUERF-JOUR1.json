@@ -1,0 +1,630 @@
+{
+ "famille": "SUERF-JOUR1",
+ "date_exploration": "2026-12-04",
+ "pages_entree": [
+  "https://www.suerf.org/events/artificial-intelligence-innovation-and-debt-sustainability-in-the-euro-area/"
+ ],
+ "documents": [
+  {
+   "type": "présentation (diapositives)",
+   "langue": "anglais",
+   "statut_acces": "acquis (diapositives publiées en entier par SUERF)",
+   "transcription": "non (diapositives seulement ; intervention orale non enregistrée exploitable)",
+   "conditions_reutilisation": "Diapositives publiées par SUERF ; droits des auteurs ; citation courte",
+   "population_etudiee": "",
+   "id": "DOC-SUERF-01",
+   "titre": "The fiscal impact of the AI shock: a macro-international view from the euro area (diapositives, conférence MES–SUERF du 3 décembre 2026)",
+   "auteurs": [
+    "Luisa Lambertini"
+   ],
+   "institutions": [
+    "École polytechnique fédérale de Lausanne (EPFL)"
+   ],
+   "date_publication": "2026-12-03",
+   "url": "https://www.suerf.org/wp-content/uploads/2026/07/Luisa-Lambertini.pdf",
+   "perimetre_geographique": "Zone euro, États-Unis",
+   "methodologie": "Calculs de l'autrice sur données publiques (Eurostat, FRED, OCDE, Epoch AI) et simulation simple de la dette publique sur dix ans (dette 88 % du PIB, 1/8 de la dette refinancée par an, solde primaire figé).",
+   "conclusions_principales": [
+    {
+     "texte": "Le calendrier décide du signe : si les taux montent tout de suite et la croissance plus tard, le ratio de dette publique monte à moyen terme.",
+     "nature": "estimation",
+     "passage": "Timing decides the sign: the same AI gain can lower or raise debt",
+     "fichier_local": "pieces/suerf-luisa-lambertini.txt"
+    },
+    {
+     "texte": "La dette devrait monter davantage dans les pays déjà très endettés et qui adoptent peu l'IA.",
+     "nature": "opinion d'expert",
+     "passage": "Debt to GDP is likely to go up more in countries with already high debt and low AI adoption rates",
+     "fichier_local": "pieces/suerf-luisa-lambertini.txt"
+    },
+    {
+     "texte": "Pour la zone euro, l'IA est un choc externe : produite ailleurs, détenue via des portefeuilles, financée mondialement, adoptée inégalement. Le PIB n'est pas le revenu national : la rente de l'IA arrive comme revenu étranger et repart en paiements de propriété intellectuelle.",
+     "nature": "opinion d'expert",
+     "passage": "AI rent reaches the euro area as foreign income; leaves it as IP payments",
+     "fichier_local": "pieces/suerf-luisa-lambertini.txt"
+    },
+    {
+     "texte": "Les États-Unis reçoivent l'IA sous forme de croissance ; la zone euro, sous forme de revenus d'intérêts et de patrimoine en dollars, que l'impôt fondé sur la résidence capte mal.",
+     "nature": "opinion d'expert",
+     "passage": "The US gets AI as growth; the euro area gets it interest income and wealth, in US dollars.",
+     "fichier_local": "pieces/suerf-luisa-lambertini.txt"
+    },
+    {
+     "texte": "Six pays membres n'imposent pas du tout les plus-values sur titres cotés détenus longtemps, alors que les géants américains de la tech rémunèrent surtout par des plus-values.",
+     "nature": "donnée statistique",
+     "passage": "Six members do not tax long-held",
+     "fichier_local": "pieces/suerf-luisa-lambertini.txt"
+    }
+   ],
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Écart du ratio de dette après 10 ans, IA rapide (+0,5 pt de croissance), taux inchangés",
+     "valeur": "-4,3",
+     "unite": "points de PIB",
+     "territoire": "Zone euro (pays type)",
+     "periode": "10 ans",
+     "nature": "estimation",
+     "passage": "Fast AI (+0.5 pp growth), rates unchanged −4.3",
+     "fichier_local": "pieces/suerf-luisa-lambertini.txt"
+    },
+    {
+     "grandeur": "Écart du ratio de dette après 10 ans, taux +0,5 pt tout de suite, croissance des années 4 à 8",
+     "valeur": "-0,1",
+     "unite": "points de PIB",
+     "territoire": "Zone euro (pays type)",
+     "periode": "10 ans",
+     "nature": "estimation",
+     "passage": "Rate +0.5 pp now, growth in years 4–8 −0.1",
+     "fichier_local": "pieces/suerf-luisa-lambertini.txt"
+    },
+    {
+     "grandeur": "Écart du ratio de dette après 10 ans, taux +0,5 pt, la croissance ne vient jamais",
+     "valeur": "+2,2",
+     "unite": "points de PIB",
+     "territoire": "Zone euro (pays type)",
+     "periode": "10 ans",
+     "nature": "estimation",
+     "passage": "Rate +0.5 pp, growth never comes +2.2",
+     "fichier_local": "pieces/suerf-luisa-lambertini.txt"
+    },
+    {
+     "grandeur": "Paiements de la zone euro aux États-Unis pour l'usage de propriété intellectuelle",
+     "valeur": "22 → 182",
+     "unite": "milliards d'euros",
+     "territoire": "Zone euro",
+     "periode": "2013 → 2024",
+     "nature": "donnée statistique",
+     "passage": "Euro area total: €22bn (2013) → €182bn (2024), ×8",
+     "fichier_local": "pieces/suerf-luisa-lambertini.txt"
+    },
+    {
+     "grandeur": "Solde des revenus primaires de la zone euro avec les États-Unis",
+     "valeur": "+13 → -54",
+     "unite": "milliards d'euros",
+     "territoire": "Zone euro",
+     "periode": "2016 → 2024",
+     "nature": "donnée statistique",
+     "passage": "Total balance: +€13bn (2016) → −€54bn (2024)",
+     "fichier_local": "pieces/suerf-luisa-lambertini.txt"
+    },
+    {
+     "grandeur": "Écart OAT–Bund à 10 ans",
+     "valeur": "82 → 147",
+     "unite": "points de base",
+     "territoire": "France",
+     "periode": "septembre 2025 → octobre 2026",
+     "nature": "donnée statistique",
+     "passage": "Spread: OAT–Bund 82 → 147 bp",
+     "fichier_local": "pieces/suerf-luisa-lambertini.txt"
+    }
+   ],
+   "limites_methodologiques": "Simulation de dette illustrative (paramètres fixés par l'autrice, solde primaire figé) ; diapositives sans texte d'accompagnement ; les données de flux mélangent plusieurs causes (Irlande, prix de transfert).",
+   "incertitudes": "La hausse des taux attribuée à l'IA (r* tiré par le boom d'investissement) reste une interprétation ; d'autres causes jouent sur les écarts souverains (France).",
+   "acteurs_associes": [
+    "ACT-VEI-SUERF-THE-EUROPEAN-MONEY-AND-FINANCE-FOR",
+    "ACT-VEI-MECANISME-EUROPEEN-DE-STABILITE-ESM"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-092",
+     "lien": "renforce",
+     "explication": "Si les taux montent avant les gains de croissance, l'IA peut alourdir la dette publique (+2,2 points en dix ans si la croissance ne vient pas)"
+    },
+    {
+     "id": "SC-016",
+     "lien": "renforce",
+     "explication": "La rente de l'IA est captée hors de la zone euro et y revient comme revenu du capital, peu imposé"
+    },
+    {
+     "id": "SC-119",
+     "lien": "documente",
+     "explication": "Gains de PTF de l'IA en zone euro estimés à +0,2 à +0,4 point par an (personnel de la BCE), effet net sur la dette dépendant du calendrier des taux"
+    }
+   ]
+  },
+  {
+   "type": "présentation (diapositives)",
+   "langue": "anglais",
+   "statut_acces": "acquis (diapositives publiées en entier par SUERF)",
+   "transcription": "non (diapositives seulement ; intervention orale non enregistrée exploitable)",
+   "conditions_reutilisation": "Diapositives publiées par SUERF ; droits des auteurs ; citation courte",
+   "population_etudiee": "",
+   "id": "DOC-SUERF-02",
+   "titre": "Can Europe afford to fall behind (again)? AI, productivity divergence and debt sustainability in the euro area (diapositives, conférence MES–SUERF du 3 décembre 2026)",
+   "auteurs": [
+    "Rolf Strauch"
+   ],
+   "institutions": [
+    "Mécanisme européen de stabilité (MES)"
+   ],
+   "date_publication": "2026-12-03",
+   "url": "https://www.suerf.org/wp-content/uploads/2026/07/Rolf-Strauch.pdf",
+   "perimetre_geographique": "Zone euro",
+   "methodologie": "Calculs du MES (AMECO, Eurostat isoc_eb_ai, OCDE) ; régression de panel des écarts de taux souverains sur la croissance relative ; document de travail MES 75 sur les consolidations budgétaires.",
+   "conclusions_principales": [
+    {
+     "texte": "L'écart d'adoption de l'IA entre pays en tête et pays en retard a presque triplé depuis 2023, et cinq des six pays très endettés sont parmi les retardataires.",
+     "nature": "donnée statistique",
+     "passage": "five of the six high-debt members are among the laggards",
+     "fichier_local": "pieces/suerf-rolf-strauch.txt"
+    },
+    {
+     "texte": "Recommandation : traiter les gains de productivité de l'IA comme des scénarios favorables, pas comme un dividende garanti dans les analyses de soutenabilité de la dette.",
+     "nature": "opinion d'expert",
+     "passage": "Treat AI productivity",
+     "fichier_local": "pieces/suerf-rolf-strauch.txt"
+    },
+    {
+     "texte": "Piège budgétaire : la R&D et les compétences sont les postes les plus faciles à couper lors d'une consolidation, ce qui affaiblit la croissance qui réduit la dette.",
+     "nature": "résultat d'expérimentation",
+     "passage": "R&D and skills are the easiest items to cut",
+     "fichier_local": "pieces/suerf-rolf-strauch.txt"
+    },
+    {
+     "texte": "Dans la zone euro, rien n'absorbe un retard de croissance, et en crise les écarts de taux l'amplifient.",
+     "nature": "donnée statistique",
+     "passage": "Within the euro area: nothing absorbs a growth shortfall, and in crises spreads amplify it.",
+     "fichier_local": "pieces/suerf-rolf-strauch.txt"
+    }
+   ],
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Écart d'adoption de l'IA entre pays en tête et pays en retard (entreprises de 10 salariés et plus)",
+     "valeur": "11 → 29",
+     "unite": "points de pourcentage",
+     "territoire": "Zone euro",
+     "periode": "2023 → 2025",
+     "nature": "donnée statistique",
+     "passage": "from 11 to 29 pp",
+     "fichier_local": "pieces/suerf-rolf-strauch.txt"
+    },
+    {
+     "grandeur": "Réaction de l'écart de taux à 10 ans pour 1 point de croissance relative en moins",
+     "valeur": "+124",
+     "unite": "points de base",
+     "territoire": "Zone euro (10 pays)",
+     "periode": "2008-2014",
+     "nature": "estimation",
+     "passage": "2008–2014 +124 bp",
+     "fichier_local": "pieces/suerf-rolf-strauch.txt"
+    },
+    {
+     "grandeur": "Part du financement public de la R&D venant des budgets nationaux",
+     "valeur": "92",
+     "unite": "%",
+     "territoire": "Union européenne",
+     "periode": "2023",
+     "nature": "donnée statistique",
+     "passage": "of public R&D funding in the EU came from national budgets in 2023",
+     "fichier_local": "pieces/suerf-rolf-strauch.txt"
+    }
+   ],
+   "limites_methodologiques": "Diapositives ; régression descriptive (pas de lien causal établi entre IA et écarts de taux) ; adoption mesurée par l'enquête Eurostat (au moins une des sept technologies d'IA).",
+   "incertitudes": "L'effet de l'IA sur la divergence est une hypothèse de travail ; la vague des TIC sert d'analogie.",
+   "acteurs_associes": [
+    "ACT-VEI-MECANISME-EUROPEEN-DE-STABILITE-ESM",
+    "ACT-VEI-SUERF-THE-EUROPEAN-MONEY-AND-FINANCE-FOR"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-092",
+     "lien": "renforce",
+     "explication": "Adoption inégale : les pays très endettés adoptent moins l'IA, et en crise un retard de croissance se paie en écarts de taux"
+    },
+    {
+     "id": "SC-119",
+     "lien": "fragilise",
+     "explication": "Le chef économiste du MES demande de ne pas inscrire les gains de l'IA dans les scénarios de base de la dette, seulement comme hypothèse favorable"
+    }
+   ]
+  },
+  {
+   "type": "présentation (diapositives)",
+   "langue": "anglais",
+   "statut_acces": "acquis (diapositives publiées en entier par SUERF)",
+   "transcription": "non (diapositives seulement ; intervention orale non enregistrée exploitable)",
+   "conditions_reutilisation": "Diapositives publiées par SUERF ; droits des auteurs ; citation courte",
+   "population_etudiee": "",
+   "id": "DOC-SUERF-03",
+   "titre": "Taxation in the Age of AI (diapositives, conférence MES–SUERF du 3 décembre 2026)",
+   "auteurs": [
+    "Ruud de Mooij"
+   ],
+   "institutions": [
+    "Fonds monétaire international (département des finances publiques)"
+   ],
+   "date_publication": "2026-12-03",
+   "url": "https://www.suerf.org/wp-content/uploads/2026/07/Ruud-de-Mooij-_-Tax-and-AI-presentation-ESM_nn.pdf",
+   "perimetre_geographique": "Économies avancées et en développement",
+   "methodologie": "Revue de littérature et calcul d'ordre de grandeur : variation du ratio impôts/PIB = (taux effectif sur le travail − taux effectif sur le capital) × variation de la part du travail.",
+   "conclusions_principales": [
+    {
+     "texte": "Les études divergent : hausse des recettes avec la croissance (Budget Lab de Yale, octobre 2026) ou baisse des recettes sur le travail avec les suppressions d'emplois (Windfall Trust, mai 2026).",
+     "nature": "opinion d'expert",
+     "passage": "Different studies – different messages",
+     "fichier_local": "pieces/suerf-ruud-de.txt"
+    },
+    {
+     "texte": "Les recettes peuvent augmenter alors que le ratio impôts/PIB baisse, si la part du travail recule et que le travail est plus taxé que le capital.",
+     "nature": "estimation",
+     "passage": "Tax revenues ↑ while tax-to-GDP ratio ↓",
+     "fichier_local": "pieces/suerf-ruud-de.txt"
+    },
+    {
+     "texte": "La plupart des économistes attendent une baisse de la part du travail due à l'IA ; son ampleur dépendra des institutions du marché du travail.",
+     "nature": "opinion d'expert",
+     "passage": "Most economists expect a decline in the labor share due to AI",
+     "fichier_local": "pieces/suerf-ruud-de.txt"
+    },
+    {
+     "texte": "Plutôt qu'un impôt spécifique sur l'IA, celle-ci devrait surtout transformer les impôts existants.",
+     "nature": "opinion d'expert",
+     "passage": "More likely: AI will reshape existing taxes",
+     "fichier_local": "pieces/suerf-ruud-de.txt"
+    }
+   ],
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Baisse du ratio impôts/PIB si la part du travail recule de 5 points (écart de taux effectif 0,2)",
+     "valeur": "-1",
+     "unite": "point de PIB",
+     "territoire": "Économies avancées",
+     "periode": "non précisée",
+     "nature": "estimation",
+     "passage": "Tax-GDP ratio falls by 1%-point",
+     "fichier_local": "pieces/suerf-ruud-de.txt"
+    },
+    {
+     "grandeur": "Baisse du ratio impôts/PIB si la part du travail recule de 2 points (écart de taux effectif 0,05)",
+     "valeur": "-0,1",
+     "unite": "point de PIB",
+     "territoire": "Économies en développement",
+     "periode": "non précisée",
+     "nature": "estimation",
+     "passage": "Tax-GDP ratio falls by 0.1%-point",
+     "fichier_local": "pieces/suerf-ruud-de.txt"
+    }
+   ],
+   "limites_methodologiques": "Calcul d'ordre de grandeur (« back of the envelope ») avec des hypothèses fixées ; avis des auteurs, pas du FMI.",
+   "incertitudes": "Ampleur et durée de la baisse de la part du travail inconnues.",
+   "acteurs_associes": [
+    "ACT-VEI-FONDS-MONETAIRE-INTERNATIONAL-FMI",
+    "ACT-VEI-SUERF-THE-EUROPEAN-MONEY-AND-FINANCE-FOR"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-016",
+     "lien": "renforce",
+     "explication": "Recul attendu de la part du travail ; dans les économies avancées, il pourrait faire baisser le ratio impôts/PIB d'environ 1 point"
+    },
+    {
+     "id": "SC-092",
+     "lien": "documente",
+     "explication": "Effet de l'IA sur les recettes publiques incertain : hausse en volume possible, baisse en part du PIB"
+    }
+   ]
+  },
+  {
+   "type": "présentation (diapositives)",
+   "langue": "anglais",
+   "statut_acces": "acquis (diapositives publiées en entier par SUERF)",
+   "transcription": "non (diapositives seulement ; intervention orale non enregistrée exploitable)",
+   "conditions_reutilisation": "Diapositives publiées par SUERF ; droits des auteurs ; citation courte",
+   "population_etudiee": "",
+   "id": "DOC-SUERF-04",
+   "titre": "AI: a productivity miracle or a major disruption? (diapositives, conférence MES–SUERF du 3 décembre 2026)",
+   "auteurs": [
+    "Tomasz Koźluk"
+   ],
+   "institutions": [
+    "OCDE (conseiller de l'économiste en chef)"
+   ],
+   "date_publication": "2026-12-03",
+   "url": "https://www.suerf.org/wp-content/uploads/2026/07/Tomasz-Kozluk-Luxembourg_SUERF_clean_final1.pdf",
+   "perimetre_geographique": "OCDE, G20",
+   "methodologie": "Synthèse d'estimations publiées, résultats préliminaires de l'enquête mondiale de l'OCDE sur l'IA (Global Economic Survey on AI), comparaisons d'adoption avec les technologies passées.",
+   "conclusions_principales": [
+    {
+     "texte": "Peu d'entreprises ont adopté l'IA de façon productive ; l'usage général est répandu mais l'usage intensif au travail reste limité (résultats préliminaires).",
+     "nature": "donnée statistique",
+     "passage": "Overall AI use is widespread, but intensive use for work is still limited",
+     "fichier_local": "pieces/suerf-tomasz-kozluk.txt"
+    },
+    {
+     "texte": "Les gains mesurés tâche par tâche sont importants, mais restent ouverts : baisse de coûts ou hausse de production, gagnants et perdants, recettes fiscales.",
+     "nature": "opinion d'expert",
+     "passage": "Productivity gains – cost reductions vs. output increases?",
+     "fichier_local": "pieces/suerf-tomasz-kozluk.txt"
+    },
+    {
+     "texte": "Une diffusion inégale entre secteurs et une réallocation lente peuvent freiner les gains (effet Baumol).",
+     "nature": "estimation",
+     "passage": "Sectoral unevenness and sluggish reallocation can weigh on productivity gains through a Baumol effect",
+     "fichier_local": "pieces/suerf-tomasz-kozluk.txt"
+    },
+    {
+     "texte": "Les marchés semblent mesurer le risque du pari : écarts de CDS des grandes entreprises d'IA comparés à ceux des autres entreprises.",
+     "nature": "donnée statistique",
+     "passage": "Markets seem to appreciate the riskiness of the bet",
+     "fichier_local": "pieces/suerf-tomasz-kozluk.txt"
+    }
+   ],
+   "donnees_quantitatives": [],
+   "limites_methodologiques": "Résultats d'enquête préliminaires ; diapositives sans texte d'accompagnement ; avis de l'auteur, pas de l'OCDE.",
+   "incertitudes": "La conversion des gains par tâche en gains macroéconomiques n'est pas mesurée.",
+   "acteurs_associes": [
+    "ACT-VEI-SUERF-THE-EUROPEAN-MONEY-AND-FINANCE-FOR"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-125",
+     "lien": "renforce",
+     "explication": "Usage intensif encore limité et gains par tâche qui ne se traduisent pas automatiquement en gains macroéconomiques"
+    },
+    {
+     "id": "SC-013",
+     "lien": "renforce",
+     "explication": "Diffusion lente et effet Baumol peuvent limiter les gains agrégés"
+    }
+   ]
+  },
+  {
+   "type": "présentation (diapositives)",
+   "langue": "anglais",
+   "statut_acces": "acquis (diapositives publiées en entier par SUERF)",
+   "transcription": "non (diapositives seulement ; intervention orale non enregistrée exploitable)",
+   "conditions_reutilisation": "Diapositives publiées par SUERF ; droits des auteurs ; citation courte",
+   "population_etudiee": "",
+   "id": "DOC-SUERF-05",
+   "titre": "Public debt in a changing financial and real environment (diapositives du discours d'ouverture, conférence MES–SUERF du 3 décembre 2026)",
+   "auteurs": [
+    "Frank Smets"
+   ],
+   "institutions": [
+    "Banque des règlements internationaux (BRI)"
+   ],
+   "date_publication": "2026-12-03",
+   "url": "https://www.suerf.org/wp-content/uploads/2026/07/Frank-Smets_ESM_Suerf_keynote-2026-12-03.pdf",
+   "perimetre_geographique": "Économies avancées",
+   "methodologie": "Graphiques de la BRI sur la dette publique, les institutions financières non bancaires et le financement de l'IA ; travaux BRI 2025-2026 cités.",
+   "conclusions_principales": [
+    {
+     "texte": "Un nouveau lien entre finances publiques et stabilité financière : avec des institutions non bancaires très endettées, un stress peut se propager vite par les marchés de financement.",
+     "nature": "opinion d'expert",
+     "passage": "means stress can now spread rapidly and more widely",
+     "fichier_local": "pieces/suerf-frank-smets.txt"
+    },
+    {
+     "texte": "Les chocs de risque budgétaire sont plus forts sur des marchés peu liquides, et les mauvaises nouvelles budgétaires réduisent la liquidité.",
+     "nature": "donnée statistique",
+     "passage": "Fiscal risk shocks are larger in illiquid markets",
+     "fichier_local": "pieces/suerf-frank-smets.txt"
+    },
+    {
+     "texte": "L'IA peut-elle venir au secours des finances publiques ? Réponse de l'orateur : ne pas compter dessus (gains incertains et inégaux, chaîne d'approvisionnement concentrée, risques financiers et cyber en hausse).",
+     "nature": "opinion d'expert",
+     "passage": "Don’t count on it.",
+     "fichier_local": "pieces/suerf-frank-smets.txt"
+    },
+    {
+     "texte": "Les besoins de refinancement des États arrivent alors que les émissions obligataires des hyperscalers ont fortement augmenté.",
+     "nature": "donnée statistique",
+     "passage": "as hyperscalers’ bond issuance has increased sharply",
+     "fichier_local": "pieces/suerf-frank-smets.txt"
+    }
+   ],
+   "donnees_quantitatives": [],
+   "limites_methodologiques": "Diapositives (graphiques sans valeurs exploitables en texte) ; plusieurs graphiques déjà présents dans le rapport annuel 2026 de la BRI (DOC-VEI-0171).",
+   "incertitudes": "Le lien entre perte de liquidité et crise de financement est un risque, pas une prévision ; aucune causalité IA → crise n'est établie.",
+   "acteurs_associes": [
+    "ACT-FIN-BRI",
+    "ACT-VEI-SUERF-THE-EUROPEAN-MONEY-AND-FINANCE-FOR"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-092",
+     "lien": "renforce",
+     "explication": "Dette élevée et poids des institutions non bancaires augmentent le risque de dysfonctionnement grave du marché de la dette publique"
+    },
+    {
+     "id": "SC-094",
+     "lien": "renforce",
+     "explication": "Le stress se propage plus vite entre banques et non-banques, par les marchés de financement et entre pays"
+    },
+    {
+     "id": "SC-115",
+     "lien": "renforce",
+     "explication": "Endettement croissant des entreprises de l'IA et financements circulaires, en concurrence avec les besoins de refinancement des États"
+    }
+   ]
+  },
+  {
+   "type": "présentation (diapositives)",
+   "langue": "anglais",
+   "statut_acces": "acquis (diapositives publiées en entier par SUERF)",
+   "transcription": "non (diapositives seulement ; intervention orale non enregistrée exploitable)",
+   "conditions_reutilisation": "Diapositives publiées par SUERF ; droits des auteurs ; citation courte",
+   "population_etudiee": "",
+   "id": "DOC-SUERF-06",
+   "titre": "The productivity shock that hasn't arrived – yet (diapositives, conférence MES–SUERF du 3 décembre 2026)",
+   "auteurs": [
+    "Hanifeh Khayyeri"
+   ],
+   "institutions": [
+    "QuTwo"
+   ],
+   "date_publication": "2026-12-03",
+   "url": "https://www.suerf.org/wp-content/uploads/2026/07/Hanifeh-Khayyeri.pdf",
+   "perimetre_geographique": "Europe, États-Unis, Chine",
+   "methodologie": "Présentation d'une praticienne (développement commercial) ; chiffres de sources tierces (Stanford AI Index, BofA Fund Manager Survey, Bruegel, Burning Glass Institute) ; calendrier des capacités selon son appréciation.",
+   "conclusions_principales": [
+    {
+     "texte": "Le risque de l'Europe n'est pas le chômage de masse mais d'importer la perturbation sans la valeur.",
+     "nature": "opinion d'expert",
+     "passage": "It is importing the disruption without the value.",
+     "fichier_local": "pieces/suerf-hanifeh-khayyeri.txt"
+    },
+    {
+     "texte": "Le premier signal à surveiller est l'embauche, pas le chômage : les jeunes le montrent en premier.",
+     "nature": "opinion d'expert",
+     "passage": "Watch hiring, not unemployment – the young show it first.",
+     "fichier_local": "pieces/suerf-hanifeh-khayyeri.txt"
+    },
+    {
+     "texte": "52 % des gérants interrogés par BofA en novembre 2026 attendent une baisse des investissements d'un hyperscaler dans les six mois.",
+     "nature": "donnée statistique",
+     "passage": "52 % expect a hyperscaler capex cut within six months",
+     "fichier_local": "pieces/suerf-hanifeh-khayyeri.txt"
+    }
+   ],
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Gérants de fonds anticipant une baisse des investissements d'un hyperscaler dans les six mois (enquête BofA)",
+     "valeur": "52",
+     "unite": "%",
+     "territoire": "Monde",
+     "periode": "novembre 2026",
+     "nature": "donnée statistique",
+     "passage": "52 % expect a hyperscaler capex cut within six months",
+     "fichier_local": "pieces/suerf-hanifeh-khayyeri.txt"
+    },
+    {
+     "grandeur": "Part de la puissance de calcul IA mondiale",
+     "valeur": "78 / 11 / 5",
+     "unite": "% (États-Unis / Chine / UE)",
+     "territoire": "Monde",
+     "periode": "2026",
+     "nature": "donnée statistique",
+     "passage": "United States 78 % China 11 %",
+     "fichier_local": "pieces/suerf-hanifeh-khayyeri.txt"
+    }
+   ],
+   "limites_methodologiques": "Intervenante issue d'une entreprise, chiffres de seconde main non vérifiés à leur source ; échéances des capacités = appréciation personnelle.",
+   "incertitudes": "Chiffres d'emploi des jeunes dans les pays nordiques présentés sans attribution précise par pays : non repris.",
+   "acteurs_associes": [
+    "ACT-VEI-SUERF-THE-EUROPEAN-MONEY-AND-FINANCE-FOR"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-115",
+     "lien": "renforce",
+     "explication": "Une majorité de gérants (52 %, BofA, novembre 2026) attend une baisse des investissements d'un hyperscaler dans les six mois"
+    },
+    {
+     "id": "SC-134",
+     "lien": "renforce",
+     "explication": "Signal à surveiller : l'embauche des jeunes plutôt que le chômage"
+    }
+   ]
+  },
+  {
+   "type": "présentation (diapositives)",
+   "langue": "anglais",
+   "statut_acces": "acquis (diapositives publiées en entier par SUERF)",
+   "transcription": "non (diapositives seulement ; intervention orale non enregistrée exploitable)",
+   "conditions_reutilisation": "Diapositives publiées par SUERF ; droits des auteurs ; citation courte",
+   "population_etudiee": "",
+   "id": "DOC-SUERF-07",
+   "titre": "A central banking perspective on AI and the euro area economy (diapositives, conférence MES–SUERF du 3 décembre 2026)",
+   "auteurs": [
+    "Oscar Arce"
+   ],
+   "institutions": [
+    "Banque centrale européenne (BCE)"
+   ],
+   "date_publication": "2026-12-03",
+   "url": "https://www.suerf.org/wp-content/uploads/2026/07/Oscar-Arce.pdf",
+   "perimetre_geographique": "Zone euro, États-Unis",
+   "methodologie": "Enquêtes BCE (CES, SAFE), modèle NAWM, projections locales sur un choc financier lié à l'IA aux États-Unis.",
+   "conclusions_principales": [
+    {
+     "texte": "Les effets macroéconomiques des chocs liés à l'IA devraient se dérouler par étapes (d'abord investissement et prix, puis productivité).",
+     "nature": "opinion d'expert",
+     "passage": "AI-related shocks on the macroeconomy are likely to unfold in stages",
+     "fichier_local": "pieces/suerf-oscar-arce.txt"
+    }
+   ],
+   "donnees_quantitatives": [],
+   "limites_methodologiques": "Diapositives surtout graphiques ; valeurs non lisibles en texte, donc non reprises.",
+   "incertitudes": "Les estimations à horizon long sont plus incertaines (selon la diapositive).",
+   "acteurs_associes": [
+    "ACT-FIN-BCE",
+    "ACT-VEI-SUERF-THE-EUROPEAN-MONEY-AND-FINANCE-FOR"
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-119",
+     "lien": "documente",
+     "explication": "La BCE décrit une transmission en deux temps : d'abord investissement et prix, ensuite productivité"
+    }
+   ]
+  }
+ ],
+ "acteurs": [],
+ "relations": [],
+ "scenarios_emergents": [],
+ "contradictions": [
+  {
+   "hypothese": "Les gains de l'IA amélioreront les finances publiques de la zone euro.",
+   "pour": [
+    "Avec une IA rapide et des taux inchangés, le ratio de dette baisse de 4,3 points en dix ans (L. Lambertini, simulation).",
+    "Le Budget Lab de Yale prévoit une hausse des recettes avec la croissance (cité par R. de Mooij, FMI)."
+   ],
+   "contre": [
+    "Si les taux montent tout de suite et la croissance tarde ou ne vient pas, la dette monte (+2,2 points) (L. Lambertini).",
+    "La rente de l'IA arrive en zone euro comme revenu du capital étranger, mal capté par l'impôt (L. Lambertini).",
+    "Le ratio impôts/PIB peut baisser avec la part du travail (R. de Mooij).",
+    "« Ne pas compter dessus » (F. Smets, BRI)."
+   ],
+   "sources": [
+    "DOC-SUERF-01",
+    "DOC-SUERF-03",
+    "DOC-SUERF-05"
+   ]
+  }
+ ],
+ "ressources_attendues": [
+  {
+   "titre": "Diapositives du 2e jour (BEI : adoption, productivité, emploi ; S. Kerbl, OeNB : « Good AI, bad for banks? » ; H. Popper ; T. Calder ; D. Gaviano)",
+   "date_attendue": "2026-12-04",
+   "canal": "page de la conférence SUERF",
+   "url_a_surveiller": "https://www.suerf.org/events/artificial-intelligence-innovation-and-debt-sustainability-in-the-euro-area/"
+  }
+ ],
+ "canaux_veille": [],
+ "inaccessibles": [],
+ "trois_echelles": {
+  "individuelle": [],
+  "entreprises": [
+   "Usage de l'IA répandu, usage intensif au travail encore limité (OCDE, préliminaire)."
+  ],
+  "collective": [
+   "Le calendrier taux/croissance décide si l'IA allège ou alourdit la dette publique.",
+   "La valeur de l'IA arrive en Europe comme revenu du capital étranger, peu imposé."
+  ],
+  "propagations": [
+   "Perte de liquidité sur la dette publique : amplificateur d'un choc de financement (BRI)."
+  ]
+ },
+ "bilan": "Conférence MES–SUERF, jour 1 (3 décembre 2026) : 7 diapositives publiées, 7 documents ; une contradiction sur l'effet de l'IA sur les finances publiques ; aucune probabilité modifiée. Jour 2 attendu."
+}
