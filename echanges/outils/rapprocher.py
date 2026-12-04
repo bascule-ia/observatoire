@@ -461,6 +461,11 @@ def etape2(rows):
 
 
 AJOUTS_SCENARIOS = ROOT / 'echanges/retours/2026-11-29-controle-global/SCENARIOS-A-AJOUTER.csv'
+# Empreintes admises du référentiel des scénarios : celle de la préparation (29/11), puis chaque version décidée par Clément.
+REFERENTIELS_ADMIS = {
+    'd0f32e5dc40841ecdab220e0150b805c883a4cf9c6618883b3ab6f4d6da41a20': 'préparation Codex du 29/11 (133 scénarios)',
+    'b7b84a3093ef11abf4873048650c8c18db333e5953491e24066452fd4d875efb': 'décision de Clément du 01/12 : SC-134 à SC-136 ajoutés, 5 propositions versées',
+}
 
 
 def scenarios(rows, fields):
@@ -477,10 +482,18 @@ def scenarios(rows, fields):
     if AJOUTS_SCENARIOS.exists():
         deja = {r['objet_id'] for r in rows if r['type_objet'] == 'scenario_source'}
         for r in csv.DictReader(open(AJOUTS_SCENARIOS, encoding='utf-8')):
-            assert 'sha256=' + empreinte in r['preuve_ou_lot'], 'référentiel des scénarios modifié depuis la préparation'
+            # Les lignes préparées portent l'empreinte du 29/11 ; le référentiel n'a changé depuis que par décision de Clément.
+            assert empreinte in REFERENTIELS_ADMIS and any('sha256=' + s in r['preuve_ou_lot'] for s in REFERENTIELS_ADMIS), 'référentiel des scénarios modifié depuis la préparation'
             assert r['objet_id'] in entrees and r['objet_id'] not in deja, r['objet_id']
             nouveaux.append({k: r.get(k, '') for k in fields})
-    for r in [x for x in rows if x['type_objet'] == 'scenario_source'] + nouveaux:
+    # Scénarios ajoutés au référentiel après la préparation (décision de Clément du 01/12 : SC-134 à SC-136).
+    connus = {r['objet_id'] for r in rows if r['type_objet'] == 'scenario_source'} | {r['objet_id'] for r in nouveaux}
+    ref = next((r['reference_sha256'] for r in rows if r['type_objet'] == 'scenario_source'), '')
+    decides = [{**{k: '' for k in fields}, 'objet_id': i, 'type_objet': 'scenario_source', 'parent': e.get('theme', ''), 'titre': e.get('title_fr') or e.get('title', ''),
+                'dimension': 'scenario', 'responsable': 'Fable', 'passage_retrouve': 'non_evalue', 'calcul_refait': 'non_evalue',
+                'interpretation_relue': 'non_evalue', 'rendu_controle': 'non_evalue', 'reference_sha256': ref}
+               for i, e in entrees.items() if i not in connus]
+    for r in [x for x in rows if x['type_objet'] == 'scenario_source'] + nouveaux + decides:
         e = entrees[r['objet_id']]
         a = e.get('audit') or {}
         r['etat_realisation'] = 'en_cours'
@@ -490,9 +503,12 @@ def scenarios(rows, fields):
         if e.get('status') != 'audited_first_pass':
             r['blocage'] = 'statut ' + str(e.get('status')) + ' : source primaire à retrouver'
         r['prochaine_action'] = 'Vérifier la source primaire, la date et l’attribution, puis le rattachement aux événements (Fable) ; l’audit de premier passage ne vaut pas vérification.'
+        if r in decides:
+            r['traitement_provisoire'] = 'Scénario ajouté le ' + '/'.join(reversed(str((e.get('added') or {}).get('date', '')).split('-'))) + ' sur décision de Clément (scénarios émergents de la veille). ' + r['traitement_provisoire']
+    nouveaux = nouveaux + decides
     for r in rows:
         if r['objet_id'] == 'TRANS-SCENARIOS':
-            r['prochaine_action'] = 'Décomposé dans cette matrice : ' + str(len(entrees)) + ' scenario_source (44 rattachés aux pratiques, ' + str(len(nouveaux)) + ' ajoutés le 29/11).'
+            r['prochaine_action'] = 'Décomposé dans cette matrice : ' + str(len(entrees)) + ' scenario_source (44 rattachés aux pratiques, ' + str(len(nouveaux)) + ' ajoutés depuis le 29/11).'
     return nouveaux
 
 
@@ -631,7 +647,8 @@ def recus_opus_29(rows):
             revue[x['événement']] = (rel, x['conclusion'])
     a3 = {x['événement'] for x in lit('BASCULE-OPUS-A3-2026-11-29/PROPOSITION-PAR-LIGNE-427.csv')}
     t = (ROOT / 'dist/corrections-finales-data.js').read_text(encoding='utf-8')
-    faits = set(json.JSONDecoder().raw_decode(t[t.index('{'):])[0].get('faits', {}))
+    cf = json.JSONDecoder().raw_decode(t[t.index('{'):])[0]
+    faits, rechiffre = set(cf.get('faits', {})), cf.get('rechiffrage', {})
     for r in rows:
         oid, typ, dim = r['objet_id'], r['type_objet'], r['dimension']
         if typ != 'evenement':
@@ -640,7 +657,11 @@ def recus_opus_29(rows):
             rel, c = revue[oid]
             note(r, 'preuve_ou_lot', 'echanges/entrants/' + op + rel)
             note(r, 'traitement_provisoire', 'Revue sur pièces Opus pro 29/11 : ' + c + ' ; valeur inchangée (non indépendant).')
-            if c == 'proposition de révision séparée':
+            if c == 'proposition de révision séparée' and oid in rechiffre:
+                v = rechiffre[oid]
+                note(r, 'traitement_provisoire', ('Rechiffrée le 04/12 : ' + str(v['centrale']) + ' %' if v['fourchette'] else 'Réexaminée le 04/12 : estimation inchangée') + ' (validé par Clément ; chiffre proposé par Claude, non indépendant).')
+                r['prochaine_action'] = 'Suivre les signaux de révision ; contrôler l’aperçu hébergé (Codex).'
+            elif c == 'proposition de révision séparée':
                 note(r, 'traitement_provisoire', 'Réserve « estimation en réexamen » affichée (décision de Clément du 29/11).')
                 r['prochaine_action'] = 'Rechiffrage argumenté par Opus pro, puis validation de Clément ; valeur affichée inchangée d’ici là.'
             elif c != 'défendable sur pièces':

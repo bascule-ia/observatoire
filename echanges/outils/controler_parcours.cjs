@@ -8,6 +8,7 @@ const ROOT = path.resolve(__dirname, '../..');
 const URL = process.env.BASCULE_URL || 'http://localhost:8765/exploration-detaillee.html';
 const DATE = process.env.BASCULE_DATE || '2026-11-29';
 const raw = JSON.parse(fs.readFileSync(path.join(ROOT, 'dist/exports-v13/observatoire.json'), 'utf8')).evenements;
+const REEX = Object.fromEntries(fs.readFileSync(path.join(ROOT, 'dist/exports-v13/estimations_reexaminees.csv'), 'utf8').trim().split('\n').slice(1).map(l => l.split(';')).map(c => [c[0], Number(c[3])]));
 const PARCOURS = [
   { id: 'emploi', etapes: [{ vue: 'paths', theme: 'TH-EMPLOI' }] },
   { id: 'pilotage', etapes: [{ vue: 'activity', fonction: 'FN-DIRECTION' }, { vue: 'paths', theme: 'TH-ORGANISATIONS' }] },
@@ -52,13 +53,14 @@ const fmt = v => new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 }).fo
         const retirees = C.data.corrections.filter(c => c.evenement === id && /grandeur/.test(c.champ) && c.ancien_texte_exact !== c.nouveau_texte_exact).map(c => c.ancien_texte_exact);
         const issues = (e.raw && e.raw.estimations_par_seuil) || [];
         const carte = [...document.querySelectorAll('.prob-card')].find(c => c.dataset.open === id);
-        return { titre: document.getElementById('dialog-title').textContent === C.title(e), big, pct: e.estimation_bascule?.centrale_pct, active: e.prevision_active,
+        return { titre: document.getElementById('dialog-title').textContent === C.title(e), big, pct: (C.estimation?.(e) || e.estimation_bascule)?.centrale_pct, active: e.prevision_active,
           issues: issues.length, issueNommee: !issues.length || text.includes('Ce pourcentage porte sur'),
           retirees: retirees.filter(t => tables.includes(t)), historique: !e.prevision_active || /Construction du jugement|Historique des estimations/.test(text),
           propre: !/\[object Object\]|undefined|NaN/.test(html),
           complements: (!window.BasculeFiches?.byEvent[id] || html.includes('data-fiche=')) && !(C.data.notes[id] || []).some(n => !text.includes(n.slice(0, 60))), carteTexte: carte ? carte.querySelector('.prob-number').textContent : null };
       }, id);
-      const x = raw[id]?.estimation_actuelle?.centrale_pct;
+      // Export de référence corrigé par les estimations réexaminées publiées à part (exports-v13/estimations_reexaminees.csv, 4 décembre 2026).
+      const x = REEX[id] ?? raw[id]?.estimation_actuelle?.centrale_pct;
       const probOk = !r.active || (x != null && r.big === fmt(x) + ' %' && x === r.pct && (r.carteTexte === null || r.carteTexte === r.big));
       const ok = { carte: visibles.has(id) || !!pc.evenements, titre: r.titre, prob: probOk, issue: r.issueNommee, ret: !r.retirees.length, hist: r.historique, propre: r.propre, complements: r.complements };
       const res = Object.values(ok).every(Boolean) ? 'conforme' : 'écart';

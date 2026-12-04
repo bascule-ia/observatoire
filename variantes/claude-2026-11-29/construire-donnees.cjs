@@ -43,8 +43,8 @@ for(const [id,e] of Object.entries(E)){
   const est=e.estimation_actuelle||{}; const amp=e.ampleur_si_l_evenement_survient||{};
   const au=A[id];
   ev[id]={id,t:fix(C.titres,id,e.titre),d:e.definition.evenement,ech:e.definition.echeance,pop:e.definition.population,ter:e.definition.territoire,crit:e.definition.critere_de_constat,
-    etat:e.etat,rx:(C.reexamen||[]).includes(id)?C.reexamen_texte:'',p:est.centrale_pct??null,r:est.fourchette_de_jugement_pct||null,cf:est.confiance||null,dt:est.date||null,
-    is:(e.estimations_par_seuil||[]).map(x=>({s:x.seuil,p:x.centrale_pct,lo:x.basse_pct,hi:x.haute_pct,cf:x.confiance,pt:x.partition==='oui'})),
+    etat:e.etat,rx:(C.reexamen||[]).includes(id)?C.reexamen_texte:'',p:BC.rechiffre(id)?BC.rechiffre(id).centrale:(est.centrale_pct??null),r:BC.rechiffre(id)?BC.rechiffre(id).fourchette:(est.fourchette_de_jugement_pct||null),cf:est.confiance||null,dt:BC.rechiffre(id)?C.rechiffrage_date:(est.date||null),
+    is:BC.seuils(id,e.estimations_par_seuil||[]).map(x=>({s:x.seuil,p:x.centrale_pct,lo:x.basse_pct,hi:x.haute_pct,cf:x.confiance,pt:x.partition==='oui'})),
     ch:(e.estimations_selon_un_choix||[]).map(c=>({c:c.choix,p:c.centrale_pct,n:c.note})),
     pour:BC.args(id,'pour',(e.raisonnement||{}).pour),contre:BC.args(id,'contre',(e.raisonnement||{}).contre),up:(e.raisonnement||{}).ferait_monter||[],dn:(e.raisonnement||{}).ferait_baisser||[],
     pos:e.consequences.filter(c=>c.sens.startsWith('pos')).map(c=>({id:c.id,t:c.texte,w:c.population_concernee,st:ST[c.id]||''})),neg:e.consequences.filter(c=>c.sens.startsWith('n')&&!LIMITES.has(c.id)).map(c=>({id:c.id,t:c.texte,w:c.population_concernee,mx:MIXTES.has(c.id),st:ST[c.id]||''})),
