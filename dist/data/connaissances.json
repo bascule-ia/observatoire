@@ -11,7 +11,8 @@
    "INTL",
    "OCDE",
    "SENAT",
-   "SUERF"
+   "SUERF",
+   "WEBINAIRES"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -40,7 +41,18 @@
    "veille_inaccessibles.csv": "exports-v13/veille_inaccessibles.csv",
    "contradictions.csv": "exports-v13/contradictions.csv",
    "scenarios_emergents.csv": "exports-v13/scenarios_emergents.csv"
-  }
+  },
+  "complements": [
+   {
+    "date": "2026-12-04",
+    "famille": "WEBINAIRES",
+    "objet": "Webinaires des 1er et 2 décembre 2026 (Banque mondiale/Georgetown, Budget Lab/FMI) : 9 documents, dont 4 sources de données ; une contradiction sur les débutants ; aucune probabilité modifiée.",
+    "controle_des_passages": {
+     "donnée : passage retrouvé": 12,
+     "conclusion : passage retrouvé": 25
+    }
+   }
+  ]
  },
  "documents": [
   {
@@ -4878,6 +4890,240 @@
    "date_derniere_verification": "2026-12-01",
    "familles_de_veille": "SUERF",
    "sha256_piece": "544b36b4648d6aeea49dc256676c587725338a638b112f51c746d1189f9952a8"
+  },
+  {
+   "document": "DOC-VEI-0187",
+   "titre": "How is Labor Demand Changing as AI Improves? New Global Evidence (FMI, document de travail WP/26/220)",
+   "auteurs": "Sakai Ando | Divya Kirti | Willa Lin | Assyifa Szami Ilman",
+   "institutions": "Fonds monétaire international",
+   "date_publication": "2026-10",
+   "url": "https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf",
+   "doi": "",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "110 économies",
+   "methodologie": "Offres d'emploi en ligne (novembre 2021 – avril 2026) ; comparaison des métiers plus et moins exposés à l'IA au sein d'un même pays, secteur et mois.",
+   "population_etudiee": "Environ 700 millions d'offres d'emploi en ligne",
+   "conclusions_principales": "[donnée statistique] Les offres d'emploi des métiers plus exposés à l'IA reculent d'environ 6 % en moyenne par rapport aux métiers moins exposés ; l'écart estimé approche 10 % en fin de période. | [donnée statistique] Le recul relatif s'est largement stabilisé malgré les progrès des modèles les plus avancés. | [donnée statistique] Le recul est plus marqué dans les métiers où l'IA peut se substituer aux tâches que dans ceux où elle peut compléter le travail humain. | [donnée statistique] La demande de 51 compétences IA émergentes augmente vite, surtout dans les métiers exposés. | [donnée statistique] Présentation orale de D. Kirti (2 décembre 2026) : pas de recul nettement plus fort des offres juniors, ni d'effet visible sur les salaires affichés.",
+   "limites_methodologiques": "Texte original non lu : le PDF du FMI et la tribune VoxEU des auteurs ont répondu « accès refusé » (403). Chiffres repris d'un résumé de presse spécialisée (The Policy Edge, 22 octobre 2026) et de la présentation orale de D. Kirti au webinaire du 2 décembre 2026. Les offres en ligne mesurent la demande de recrutement, surtout formelle : ni embauches réalisées, ni stock d'emplois, ni licenciements.",
+   "incertitudes": "Estimation conditionnelle : un choc non mesuré touchant les métiers exposés au même moment peut être confondu avec l'IA.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-VEI-FONDS-MONETAIRE-INTERNATIONAL-FMI",
+   "scenarios_associes": "SC-112 | SC-117 | SC-129 | SC-134",
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Droits du FMI ; seuls des extraits courts sont repris.",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "WEBINAIRES",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0188",
+   "titre": "The Rapid Adoption of AI by Firms",
+   "auteurs": "Joshua Kendall | Ryan Nunn",
+   "institutions": "The Budget Lab at Yale",
+   "date_publication": "2026-12-01",
+   "url": "https://budgetlab.yale.edu/research/rapid-adoption-ai-firms",
+   "doi": "",
+   "type": "article",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Enquête BTOS du Census Bureau (usage de l'IA dans les deux dernières semaines) rapprochée des taux d'embauche et de licenciement JOLTS par secteur.",
+   "population_etudiee": "Entreprises américaines employeuses",
+   "conclusions_principales": "[donnée statistique] L'adoption de l'IA par les entreprises atteint 25,5 % fin septembre 2026 (part d'entreprises, pas de salariés). | [fait observé] Une partie ou la totalité de la hausse entre le troisième et le quatrième trimestre 2025 vient d'un changement de formulation de la question en novembre 2025. | [opinion d'expert] La hausse de l'adoption coïncide avec une baisse modérée des embauches, mais d'autres facteurs, comme le resserrement monétaire, en sont probablement responsables. | [donnée statistique] 10,2 % des entreprises déjà utilisatrices s'attendent à ne plus utiliser l'IA dans six mois (Bonney et al., 2026).",
+   "limites_methodologiques": "Rupture de série en novembre 2025 (formulation de la question). Part d'entreprises, distincte de la part de salariés utilisateurs. Rapprochement sectoriel descriptif, non causal.",
+   "incertitudes": "Lien entre adoption et embauches jugé probablement fortuit par les auteurs.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-VEI-THE-BUDGET-LAB-AT-YALE",
+   "scenarios_associes": "SC-118 | SC-129 | SC-134",
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Droits du Budget Lab ; extraits courts.",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "WEBINAIRES",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0189",
+   "titre": "GenAI Adoption Tracker (données d’août 2026)",
+   "auteurs": "Alexander Bick | Adam Blandin | David Deming | Kerry McKittrick",
+   "institutions": "Federal Reserve Bank of St. Louis | Vanderbilt University | Harvard (Project on Workforce)",
+   "date_publication": "2026-08 (dernières données)",
+   "url": "https://www.genaiadoptiontracker.com/",
+   "doi": "",
+   "type": "jeu de données",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Real-Time Population Survey : enquêtes représentatives des 18-64 ans (9 vagues, plus de 40 000 répondants).",
+   "population_etudiee": "Adultes américains de 18 à 64 ans",
+   "conclusions_principales": "[donnée statistique] 60,8 % des 18-64 ans utilisent l'IA générative, mais elle ne représente que 5,3 % des heures de travail : la diffusion est large, l'usage encore peu profond. | [donnée statistique] Le temps économisé grâce à l'IA générative représente 2,1 % des heures de travail.",
+   "limites_methodologiques": "Usage et gains de temps déclarés par les répondants. Financement documenté : Walmart et Harvard Business School AI Institute.",
+   "incertitudes": "Le taux d’utilisateurs ne mesure ni la part du travail automatisée, ni la qualité produite.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-013 | SC-129",
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Conditions du site ; chiffres cités avec leur source.",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "WEBINAIRES",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0190",
+   "titre": "Webinaire Budget Lab (Yale) et FMI sur l'IA et l'emploi, 2 décembre 2026 (enregistrement)",
+   "auteurs": "Ryan Nunn | Divya Kirti | David Deming | Natasha Sarin",
+   "institutions": "The Budget Lab at Yale | Fonds monétaire international | Harvard",
+   "date_publication": "2026-12-02",
+   "url": "",
+   "doi": "",
+   "type": "vidéo",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis et monde",
+   "methodologie": "Présentations puis discussion. Transcription automatique produite par un agent (Codex, Whisper) à partir de l'enregistrement de Clément ; locuteurs rattachés d'après les incrustations, sans diarisation complète.",
+   "population_etudiee": "sans objet",
+   "conclusions_principales": "[opinion d'expert] D. Deming : une petite baisse du recrutement total peut représenter un choc important pour les nouveaux entrants ; la part due à l'IA reste à établir. | [opinion d'expert] D. Deming cite un travail (Lambert et Schindler) situant le début du recul des embauches juniors début 2022, avant ChatGPT, lié au télétravail. | [opinion d'expert] D. Deming : dans un scénario de forte suppression d'emplois qualifiés, la priorité serait de garder les personnes en emploi, notamment par une assurance salaire qui compense une partie de la perte de rémunération. | [opinion d'expert] D. Deming : se préparer à plusieurs scénarios (forte perturbation, gains classiques, adoption insuffisante) et suivre les données.",
+   "limites_methodologiques": "Transcription automatique sans réécoute complète ; les chiffres cités oralement ne sont pas repris comme faits. L'enregistrement s'arrête vers 58 minutes de parole.",
+   "incertitudes": "Propos et hypothèses des intervenants, non vérifiés ici.",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-VEI-FONDS-MONETAIRE-INTERNATIONAL-FMI | ACT-VEI-THE-BUDGET-LAB-AT-YALE",
+   "scenarios_associes": "SC-112 | SC-130 | SC-131",
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "produite par un agent",
+   "conditions_reutilisation": "Enregistrement privé ; transcription conservée dans CAP, non republiée.",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "WEBINAIRES",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0191",
+   "titre": "Who Does What? AI, Trade and Work — conférence AI in Action (Banque mondiale et Georgetown), 1er décembre 2026 (programme)",
+   "auteurs": "",
+   "institutions": "Banque mondiale | Georgetown University, Center for Business and Public Policy",
+   "date_publication": "2026-12-01 (événement)",
+   "url": "https://www.worldbank.org/en/events/2026/12/01/who-does-what-ai-trade-and-work",
+   "doi": "",
+   "type": "programme",
+   "langue": "anglais",
+   "perimetre_geographique": "monde",
+   "methodologie": "Programme officiel. Cinq vidéos enregistrées par Clément et transcrites par un agent (Codex) restent sur son ordinateur, non jointes ici.",
+   "population_etudiee": "sans objet",
+   "conclusions_principales": "[fait observé] La conférence porte sur la nouvelle répartition des tâches entre pays, entreprises, personnes et machines (commerce, délocalisation de services, avantage comparatif des travailleurs face aux machines).",
+   "limites_methodologiques": "Programme seulement ; pas de replay ni de transcription officielle trouvés. Les analyses des interventions faites dans CAP (analyse des webinaires des 1er et 2 décembre) ne sont pas reprises ici comme faits.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-VEI-BANQUE-MONDIALE-GROUPE-DE-LA-BANQUE-MOND | ACT-VEI-GEORGETOWN-UNIVERSITY-CENTER-FOR-BUSINES",
+   "scenarios_associes": "SC-063 | SC-135",
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "produite par un agent",
+   "conditions_reutilisation": "Page publique de la Banque mondiale.",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "WEBINAIRES",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0192",
+   "titre": "What Makes New Work Different from More Work? (NBER w34986)",
+   "auteurs": "David Autor | Caroline Chin | Anna M. Salomons | Bryan Seegmiller",
+   "institutions": "NBER",
+   "date_publication": "2026-03",
+   "url": "https://www.nber.org/papers/w34986",
+   "doi": "10.3386/w34986",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Recensements complets de 1940 et 1950 et American Community Survey 2011-2023 (données confidentielles).",
+   "population_etudiee": "Actifs américains",
+   "conclusions_principales": "[donnée statistique] Les nouveaux métiers sont occupés de façon disproportionnée par des actifs plus jeunes et plus diplômés. | [donnée statistique] Leurs primes salariales diminuent d'une génération de métiers à l'autre à mesure que l'expertise se diffuse. | [hypothèse] Les auteurs voient dans le travail nouveau une force qui contrebalance les pertes d'emplois dues à l'automatisation, en créant de nouveaux domaines d'expertise.",
+   "limites_methodologiques": "Résultats historiques sur les États-Unis : ils ne garantissent pas que la transition actuelle compensera chaque perte, ni assez vite.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-011 | SC-117",
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Résumé public du NBER.",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "WEBINAIRES",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0193",
+   "titre": "The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market",
+   "auteurs": "Xiang Hui | Oren Reshef | Luofeng Zhou",
+   "institutions": "Washington University in St. Louis | CESifo",
+   "date_publication": "2023 (CESifo WP 10601) ; Organization Science, 2024",
+   "url": "https://www.cesifo.org/DocDL/cesifo1_wp10601.pdf",
+   "doi": "",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "plateforme Upwork (monde)",
+   "methodologie": "Différence de différences sur les indépendants d'Upwork, métiers plus ou moins touchés, avant et après ChatGPT et les modèles d'image.",
+   "population_etudiee": "Indépendants de la plateforme Upwork",
+   "conclusions_principales": "[résultat d'expérimentation] Les indépendants des métiers les plus touchés perdent à la fois des missions et des revenus après l'arrivée de l'IA générative. | [résultat d'expérimentation] Un bon historique de missions ne protège pas de cette baisse.",
+   "limites_methodologiques": "Court terme, marché de plateforme, tâches vendues à la pièce ; ne vaut pas pour tous les indépendants.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-117 | SC-129",
+   "statut_acces": "acquis (lu en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Document de travail CESifo.",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "WEBINAIRES",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0194",
+   "titre": "Lost in Translation: Artificial Intelligence and the Demand for Foreign Language Skills",
+   "auteurs": "Pedro Llanos-Paredes | Carl Benedikt Frey",
+   "institutions": "Oxford Martin School",
+   "date_publication": "2025",
+   "url": "https://www.oxfordmartin.ox.ac.uk/publications/lost-in-translation-artificial-intelligence-and-the-demand-for-foreign-language-skills",
+   "doi": "",
+   "type": "working paper",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis (695 marchés locaux du travail)",
+   "methodologie": "Différences d'adoption de Google Translate entre marchés locaux après 2010, variable instrumentale et tests placebo.",
+   "population_etudiee": "Traducteurs et offres demandant des langues étrangères",
+   "conclusions_principales": "[donnée statistique] Plus l'adoption de la traduction automatique est forte, moins l'emploi de traducteurs progresse. | [donnée statistique] Les progrès de la traduction automatique réduisent la demande de toutes les compétences linguistiques étudiées.",
+   "limites_methodologiques": "Il s'agit surtout d'emplois non créés par rapport à un contrefactuel, pas de licenciements directement comptés.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-117 | SC-134",
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "Résumé public de l’Oxford Martin School.",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "WEBINAIRES",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0195",
+   "titre": "Metadata-Driven AI: An Architectural Pattern for Sustainable Data Analysis with LLMs",
+   "auteurs": "Renaud Pawlak | Armen Sulejmani | Jordi Cabot",
+   "institutions": "",
+   "date_publication": "2026-11-18",
+   "url": "https://arxiv.org/abs/2611.24661",
+   "doi": "10.48550/arXiv.2611.24661",
+   "type": "article",
+   "langue": "anglais",
+   "perimetre_geographique": "sans objet",
+   "methodologie": "Proposition d'architecture, modèle de coût et banc d'essai sur jeux de données publics.",
+   "population_etudiee": "sans objet",
+   "conclusions_principales": "[hypothèse] Seules les métadonnées, pas les données, sont envoyées au modèle ; le programme produit tourne à côté des données et est conservé. | [résultat d'expérimentation] Un petit modèle hébergé localement peut servir de générateur selon le banc d'essai des auteurs.",
+   "limites_methodologiques": "Prépublication non relue par des pairs ; résumé seul lu.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-026 | SC-030",
+   "statut_acces": "acquis (extraits)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "arXiv.",
+   "date_derniere_verification": "2026-12-04",
+   "familles_de_veille": "WEBINAIRES",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -6860,6 +7106,138 @@
    "nature": "donnée statistique",
    "passage": "In Q2 2026 alone, the US received over USD400bn of foreign equity capital, well above any previous quarter.",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0187",
+   "grandeur": "Offres d'emploi en ligne étudiées",
+   "valeur": "700 millions",
+   "unite": "offres",
+   "territoire": "110 économies",
+   "periode": "2021-11 à 2026-04",
+   "nature": "donnée statistique",
+   "passage": "About 700 million job postings across 110 economies",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0187",
+   "grandeur": "Écart d'offres d'emploi, métiers plus exposés à l'IA par rapport aux moins exposés (moyenne, modèle préféré)",
+   "valeur": "-6",
+   "unite": "% (relatif)",
+   "territoire": "110 économies",
+   "periode": "2022-11 à 2026-04",
+   "nature": "estimation",
+   "passage": "Postings fell by about 6% on average relative to less-exposed occupations in the preferred model",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0188",
+   "grandeur": "Entreprises ayant utilisé l'IA dans les deux dernières semaines",
+   "valeur": "25,5",
+   "unite": "% des entreprises",
+   "territoire": "États-Unis",
+   "periode": "fin septembre 2026",
+   "nature": "donnée statistique",
+   "passage": "stands at 25.5% of businesses in late September 2026",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0188",
+   "grandeur": "Adoption de l'IA pondérée par l'emploi",
+   "valeur": "36,0",
+   "unite": "% (pondéré par les effectifs)",
+   "territoire": "États-Unis",
+   "periode": "fin septembre 2026",
+   "nature": "donnée statistique",
+   "passage": "late September 2026 adoption is 36.0%",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0188",
+   "grandeur": "Adoption de l'IA, entreprises de 250 salariés ou plus",
+   "valeur": "51,9",
+   "unite": "% des entreprises",
+   "territoire": "États-Unis",
+   "periode": "fin septembre 2026",
+   "nature": "donnée statistique",
+   "passage": "51.9% of businesses with at least 250 employees report using AI in the last two weeks",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0188",
+   "grandeur": "Adoption de l'IA, secteur de l'information / agriculture",
+   "valeur": "52,5 / 9,5",
+   "unite": "% des entreprises",
+   "territoire": "États-Unis",
+   "periode": "fin septembre 2026",
+   "nature": "donnée statistique",
+   "passage": "ranging from 9.5% (Agriculture, forestry, fishing and hunting) to 52.5% (Information)",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0189",
+   "grandeur": "Adultes de 18 à 64 ans utilisant l'IA générative",
+   "valeur": "60,8",
+   "unite": "%",
+   "territoire": "États-Unis",
+   "periode": "2026-08",
+   "nature": "donnée statistique",
+   "passage": "60.8% of the U.S. population aged 18-64 uses genAI",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0189",
+   "grandeur": "Actifs occupés utilisant l'IA générative pour le travail",
+   "valeur": "40,5",
+   "unite": "%",
+   "territoire": "États-Unis",
+   "periode": "2026-08",
+   "nature": "donnée statistique",
+   "passage": "40.5% of the employed respondents used genAI for work",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0189",
+   "grandeur": "Part des heures de travail passées à utiliser l'IA générative",
+   "valeur": "5,3",
+   "unite": "% des heures",
+   "territoire": "États-Unis",
+   "periode": "2026-08",
+   "nature": "donnée statistique",
+   "passage": "5.3% of total work hours spent using genAI",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0189",
+   "grandeur": "Temps économisé grâce à l'IA générative",
+   "valeur": "2,1",
+   "unite": "% des heures de travail",
+   "territoire": "États-Unis",
+   "periode": "2026-08",
+   "nature": "estimation",
+   "passage": "2.1% time saved out of total work hours",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0193",
+   "grandeur": "Évolution du nombre mensuel de missions des indépendants des métiers d'écriture les plus touchés, après ChatGPT",
+   "valeur": "-2",
+   "unite": "%",
+   "territoire": "Upwork",
+   "periode": "court terme après novembre 2022",
+   "nature": "résultat d'expérimentation",
+   "passage": "experienced a decrease of 2% in the number of monthly jobs",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0193",
+   "grandeur": "Évolution des revenus mensuels de ces indépendants",
+   "valeur": "-5,2",
+   "unite": "%",
+   "territoire": "Upwork",
+   "periode": "court terme après novembre 2022",
+   "nature": "résultat d'expérimentation",
+   "passage": "decrease of 5.2% in monthly earnings on the platform",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -8818,6 +9196,138 @@
    "scenario": "SC-115",
    "lien": "documente",
    "explication": "Durabilité du boom IA."
+  },
+  {
+   "document": "DOC-VEI-0187",
+   "scenario": "SC-134",
+   "lien": "renforce",
+   "explication": "Recul relatif des offres de recrutement dans les métiers exposés, mesuré dans 110 économies : un effet sur les flux d'embauche plutôt que sur le stock d'emplois."
+  },
+  {
+   "document": "DOC-VEI-0187",
+   "scenario": "SC-112",
+   "lien": "fragilise",
+   "explication": "Pas de recul nettement plus fort des offres juniors dans ce corpus mondial (présentation orale de D. Kirti)."
+  },
+  {
+   "document": "DOC-VEI-0187",
+   "scenario": "SC-117",
+   "lien": "documente",
+   "explication": "Montée des compétences IA demandées dans les métiers exposés : signe de transformation des postes, sans compenser le recul des offres."
+  },
+  {
+   "document": "DOC-VEI-0187",
+   "scenario": "SC-129",
+   "lien": "documente",
+   "explication": "Effet relatif sur les offres, qui ne se voit pas forcément dans les agrégats d'emploi."
+  },
+  {
+   "document": "DOC-VEI-0188",
+   "scenario": "SC-129",
+   "lien": "renforce",
+   "explication": "Adoption en forte hausse sans rupture d'emploi attribuable à l'IA : les auteurs jugent la coïncidence avec la baisse des embauches probablement fortuite."
+  },
+  {
+   "document": "DOC-VEI-0188",
+   "scenario": "SC-134",
+   "lien": "documente",
+   "explication": "Économie à faibles embauches et faibles licenciements, sans attribution établie à l'IA."
+  },
+  {
+   "document": "DOC-VEI-0188",
+   "scenario": "SC-118",
+   "lien": "documente",
+   "explication": "Mesure officielle de l'adoption par les entreprises américaines, base pour suivre les premiers effets."
+  },
+  {
+   "document": "DOC-VEI-0189",
+   "scenario": "SC-013",
+   "lien": "renforce",
+   "explication": "Gain de temps déclaré de 2,1 % des heures de travail : un ordre de grandeur compatible avec des gains modestes à court terme."
+  },
+  {
+   "document": "DOC-VEI-0189",
+   "scenario": "SC-129",
+   "lien": "documente",
+   "explication": "Diffusion large (60,8 % des adultes) mais faible profondeur d'usage (5,3 % des heures)."
+  },
+  {
+   "document": "DOC-VEI-0190",
+   "scenario": "SC-112",
+   "lien": "documente",
+   "explication": "Les intervenants divergent : choc possible pour les entrants (Deming), pas de recul plus fort des offres juniors (Kirti), début du recul avant ChatGPT selon un travail cité."
+  },
+  {
+   "document": "DOC-VEI-0190",
+   "scenario": "SC-130",
+   "lien": "renforce",
+   "explication": "Les réponses proposées (assurance salaire, financement public) relèvent de choix collectifs à préparer avant la rupture."
+  },
+  {
+   "document": "DOC-VEI-0190",
+   "scenario": "SC-131",
+   "lien": "documente",
+   "explication": "Préparer plusieurs trajectoires plutôt que parier sur une seule."
+  },
+  {
+   "document": "DOC-VEI-0191",
+   "scenario": "SC-063",
+   "lien": "documente",
+   "explication": "Programme consacré à la manière dont l'IA redistribue les tâches entre pays et à la délocalisation des services."
+  },
+  {
+   "document": "DOC-VEI-0191",
+   "scenario": "SC-135",
+   "lien": "documente",
+   "explication": "Panel « AI for All? » sur commerce et inégalités entre pays."
+  },
+  {
+   "document": "DOC-VEI-0192",
+   "scenario": "SC-117",
+   "lien": "renforce",
+   "explication": "Mécanisme historique de création de travail nouveau, porteur de primes d'expertise."
+  },
+  {
+   "document": "DOC-VEI-0192",
+   "scenario": "SC-011",
+   "lien": "fragilise",
+   "explication": "Sur 80 ans, le travail nouveau a contrebalancé l'automatisation ; résultat historique, pas une garantie pour l'IA."
+  },
+  {
+   "document": "DOC-VEI-0193",
+   "scenario": "SC-129",
+   "lien": "fragilise",
+   "explication": "Effet de substitution mesuré sur un marché précis, même sans rupture des agrégats."
+  },
+  {
+   "document": "DOC-VEI-0193",
+   "scenario": "SC-117",
+   "lien": "fragilise",
+   "explication": "Pour ces indépendants, l'effet observé est une perte de missions et de revenus, pas une transformation."
+  },
+  {
+   "document": "DOC-VEI-0194",
+   "scenario": "SC-117",
+   "lien": "fragilise",
+   "explication": "Une profession entière voit sa croissance freinée par une technologie de langage."
+  },
+  {
+   "document": "DOC-VEI-0194",
+   "scenario": "SC-134",
+   "lien": "renforce",
+   "explication": "L'effet passe par moins de postes créés plutôt que par des licenciements."
+  },
+  {
+   "document": "DOC-VEI-0195",
+   "scenario": "SC-026",
+   "lien": "documente",
+   "explication": "Architecture qui garde les données hors du modèle et rend un petit modèle local suffisant."
+  },
+  {
+   "document": "DOC-VEI-0195",
+   "scenario": "SC-030",
+   "lien": "documente",
+   "explication": "Contrôle des données par l'organisation qui les détient."
   }
  ],
  "acteurs_connaissances": [
@@ -12316,6 +12826,52 @@
    "date_source": "2026-12-01",
    "familles_de_veille": "SUERF",
    "date_de_verification": "2026-12-01"
+  },
+  {
+   "acteur": "ACT-VEI-THE-BUDGET-LAB-AT-YALE",
+   "nom": "The Budget Lab at Yale",
+   "deja_au_registre": "non",
+   "nature": "think tank",
+   "pays_perimetre": "États-Unis",
+   "rattachement": "Yale University",
+   "role_ecosysteme_ia": "Suivi public de l'adoption de l'IA et de ses effets sur le marché du travail américain.",
+   "domaines_expertise": "marché du travail | adoption de l’IA | politique budgétaire",
+   "publications_principales": "The Rapid Adoption of AI by Firms (2026-12-01) https://budgetlab.yale.edu/research/rapid-adoption-ai-firms",
+   "donnees_produites": "",
+   "conferences_interventions": "Webinaire Budget Lab et FMI, 2026-12-02 : IA et emploi : adoption et marché du travail (Ryan Nunn)",
+   "financement_documente": "",
+   "positions_publiques": "",
+   "desaccords_documentes": "",
+   "scenarios_associes": "",
+   "site_officiel": "https://budgetlab.yale.edu/",
+   "canaux_suivi": "page publications : https://budgetlab.yale.edu/topics/artificial-intelligence",
+   "source_identification": "https://budgetlab.yale.edu/research/rapid-adoption-ai-firms",
+   "date_source": "2026-12-01",
+   "familles_de_veille": "WEBINAIRES",
+   "date_de_verification": "2026-12-04"
+  },
+  {
+   "acteur": "ACT-VEI-GEORGETOWN-UNIVERSITY-CENTER-FOR-BUSINES",
+   "nom": "Georgetown University, Center for Business and Public Policy",
+   "deja_au_registre": "non",
+   "nature": "université",
+   "pays_perimetre": "États-Unis",
+   "rattachement": "Georgetown McDonough School of Business",
+   "role_ecosysteme_ia": "Co-organisateur de la série de conférences AI in Action avec la Banque mondiale.",
+   "domaines_expertise": "politique publique | économie numérique",
+   "publications_principales": "",
+   "donnees_produites": "",
+   "conferences_interventions": "Who Does What? AI, Trade and Work, 2026-12-01 : co-organisation",
+   "financement_documente": "",
+   "positions_publiques": "",
+   "desaccords_documentes": "",
+   "scenarios_associes": "",
+   "site_officiel": "https://cbpp.georgetown.edu/",
+   "canaux_suivi": "calendrier : https://cbpp.georgetown.edu/events/ai-in-action-conference/",
+   "source_identification": "https://cbpp.georgetown.edu/events/ai-in-action-conference/",
+   "date_source": "2026-12-04",
+   "familles_de_veille": "WEBINAIRES",
+   "date_de_verification": "2026-12-04"
   }
  ],
  "acteurs_relations": [
@@ -13022,6 +13578,14 @@
    "source": "https://www.esrb.europa.eu/news/schedule/2025/pdf/2025-06-30-awg-mpag8-annual-workshop-session-4-paper-stefan-kerbl.pdf",
    "passage": "and psychological nature of herding – it is not evident that AI will significantly worsen the",
    "date_de_verification": "2026-12-01"
+  },
+  {
+   "de": "ACT-VEI-GEORGETOWN-UNIVERSITY-CENTER-FOR-BUSINES",
+   "type": "programme commun",
+   "vers": "ACT-VEI-BANQUE-MONDIALE-GROUPE-DE-LA-BANQUE-MOND",
+   "source": "https://cbpp.georgetown.edu/events/ai-in-action-conference/",
+   "passage": "co-hosted by Georgetown McDonough’s Center for Business and Public Policy and the World Bank",
+   "date_de_verification": "2026-12-04"
   }
  ],
  "veille_ressources_attendues": [
@@ -13447,6 +14011,15 @@
    "statut": "attendue (non acquise)",
    "famille_de_veille": "SUERF",
    "date_de_verification": "2026-12-01"
+  },
+  {
+   "titre": "Replay ou transcription officielle de la conférence AI in Action du 1er décembre 2026",
+   "date_attendue": "non annoncée",
+   "canal": "Banque mondiale",
+   "url_a_surveiller": "https://www.worldbank.org/en/region/eap/brief/ai-in-action-all-events",
+   "statut": "attendue (non acquise)",
+   "famille_de_veille": "WEBINAIRES",
+   "date_de_verification": "2026-12-04"
   }
  ],
  "veille_canaux": [
@@ -13851,6 +14424,18 @@
    "type": "page publications",
    "url": "https://www.oenb.at/en/Publications/Financial-Market/Financial-Stability-Report.html",
    "famille_de_veille": "SUERF"
+  },
+  {
+   "acteur": "ACT-VEI-THE-BUDGET-LAB-AT-YALE",
+   "type": "page publications",
+   "url": "https://budgetlab.yale.edu/topics/artificial-intelligence",
+   "famille_de_veille": "WEBINAIRES"
+  },
+  {
+   "acteur": "GenAI Adoption Tracker",
+   "type": "données ouvertes",
+   "url": "https://www.genaiadoptiontracker.com/",
+   "famille_de_veille": "WEBINAIRES"
   }
  ],
  "veille_inaccessibles": [
@@ -14201,6 +14786,30 @@
    "cause": "introuvable en accès direct ; connue par la presse",
    "famille_de_veille": "SUERF",
    "date": "2026-12-01"
+  },
+  {
+   "url": "https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf",
+   "cause": "accès refusé (403)",
+   "famille_de_veille": "WEBINAIRES",
+   "date": "2026-12-04"
+  },
+  {
+   "url": "https://cepr.org/voxeu/columns/how-labour-demand-changing-ai-improves",
+   "cause": "accès refusé (403)",
+   "famille_de_veille": "WEBINAIRES",
+   "date": "2026-12-04"
+  },
+  {
+   "url": "https://cepr.org/voxeu/columns/beyond-exposure-predicting-ai-adoption-based-comparative-advantage",
+   "cause": "accès refusé (403)",
+   "famille_de_veille": "WEBINAIRES",
+   "date": "2026-12-04"
+  },
+  {
+   "url": "https://budgetlab.yale.edu/research/what-we-do-and-dont-know-about-how-ai-affecting-labor-market",
+   "cause": "accès refusé (403)",
+   "famille_de_veille": "WEBINAIRES",
+   "date": "2026-12-04"
   }
  ],
  "contradictions": [
@@ -14448,6 +15057,13 @@
    "contre": "BRI Bulletin 120 : risques macro et de stabilité « modérés » (DOC-VEI-0178) | Revenus cloud +48 % sur un an au T2 2026 : demande réelle (DOC-VEI-0177)",
    "sources": "DOC-VEI-0173 | DOC-VEI-0174 | DOC-VEI-0177 | DOC-VEI-0178",
    "famille_de_veille": "SUERF"
+  },
+  {
+   "hypothese": "Les débutants sont les premiers touchés par l'IA sur le marché du travail.",
+   "pour": "Une petite baisse du recrutement total peut peser fortement sur les nouveaux entrants (D. Deming, webinaire du 2 décembre 2026).",
+   "contre": "Pas de recul nettement plus fort des offres juniors dans 110 économies (FMI, WP/26/220, présentation de D. Kirti). | Recul des embauches juniors commencé début 2022, avant ChatGPT, selon un travail cité par D. Deming (Lambert et Schindler).",
+   "sources": "DOC-VEI-0187 | DOC-VEI-0190",
+   "famille_de_veille": "WEBINAIRES"
   }
  ],
  "scenarios_emergents": [
@@ -16368,6 +16984,32 @@
    "personnes_affectees_non_representees": "",
    "ce_qui_n_est_pas_etabli": "Fiche issue de la veille du 1er décembre 2026 : compétence formelle et pouvoir réel non examinés.",
    "date_de_verification": "2026-12-01"
+  },
+  {
+   "acteur": "ACT-VEI-THE-BUDGET-LAB-AT-YALE",
+   "role": "The Budget Lab at Yale",
+   "institution": "Yale University",
+   "niveau": "think tank",
+   "competence_formelle": "",
+   "levier_ou_decision_disponible": "Suivi public de l'adoption de l'IA et de ses effets sur le marché du travail américain.",
+   "pouvoir_reel_et_contraintes": "",
+   "actes_documentes": "IA et emploi : adoption et marché du travail (Ryan Nunn)",
+   "personnes_affectees_non_representees": "",
+   "ce_qui_n_est_pas_etabli": "Fiche issue de la veille du 4 décembre 2026 (webinaires) : compétence formelle et pouvoir réel non examinés.",
+   "date_de_verification": "2026-12-04"
+  },
+  {
+   "acteur": "ACT-VEI-GEORGETOWN-UNIVERSITY-CENTER-FOR-BUSINES",
+   "role": "Georgetown University, Center for Business and Public Policy",
+   "institution": "Georgetown McDonough School of Business",
+   "niveau": "université",
+   "competence_formelle": "",
+   "levier_ou_decision_disponible": "Co-organisateur de la série de conférences AI in Action avec la Banque mondiale.",
+   "pouvoir_reel_et_contraintes": "",
+   "actes_documentes": "co-organisation",
+   "personnes_affectees_non_representees": "",
+   "ce_qui_n_est_pas_etabli": "Fiche issue de la veille du 4 décembre 2026 (webinaires) : compétence formelle et pouvoir réel non examinés.",
+   "date_de_verification": "2026-12-04"
   }
  ],
  "trois_echelles": {
@@ -16566,6 +17208,20 @@
     "Correction des valorisations IA, puis effet richesse et chute de l'investissement aux États-Unis, puis demande extérieure et pertes des investisseurs européens, puis finances publiques (DOC-VEI-0181, DOC-VEI-0177).",
     "Dette IA émise en euros, puis exposition directe des fonds et assureurs de la zone euro (DOC-VEI-0173, DOC-VEI-0177).",
     "Agents d'optimisation des dépôts, puis perte de dépôts stables, puis financement bancaire (hypothèse, DOC-VEI-0168)."
+   ]
+  },
+  "WEBINAIRES": {
+   "individuelle": [
+    "Un bon historique ne protège pas un indépendant d'une baisse de demande (Upwork)."
+   ],
+   "entreprises": [
+    "Adoption de 25,5 % des entreprises américaines, 51,9 % des plus grandes."
+   ],
+   "collective": [
+    "Assurance salaire proposée pour amortir les transitions (opinion d'expert)."
+   ],
+   "propagations": [
+    "Recul des offres dans les métiers exposés, stabilisé, avec montée des compétences IA demandées."
    ]
   }
  }
