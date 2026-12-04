@@ -1,12 +1,12 @@
 # Évaluation et sélection des futurs possibles — 25 novembre 2026
 
-Évaluation éditoriale individuelle des 139 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
+Évaluation éditoriale individuelle des 140 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
 
 D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.
 
 **Décider ne signifie pas prévoir :** le statut D propose un usage limité du dossier pour éclairer une décision, pas l’adoption du futur comme certain. Les contre-arguments et signaux ci-dessous sont des propositions d’analyse, pas des observations nouvellement mesurées. Le bilan historique et les probabilités de réalisation restent inconnus lorsqu’ils ne sont pas établis.
 
-Répartition : 25 à prendre en compte pour décider, 81 à surveiller, 33 à documenter avant utilisation.
+Répartition : 25 à prendre en compte pour décider, 82 à surveiller, 33 à documenter avant utilisation.
 
 ## Sélection par sujet
 
@@ -1713,6 +1713,18 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [Lot B7 du 29/11/2026 : bancs d'essai de conception de cartes et de puces, adoption dans les outils de conception électronique, robots](https://arxiv.org/abs/2611.08175) · source du dossier · Résumés arXiv et pages d'éditeurs lus ; tableaux complets non relus.
+
+### SC-140 — La course au titre : beaucoup investissent, peu amortissent
+
+**À surveiller** · Hypothèse de l’observatoire.
+
+- **Plausibilité et conditions :** Comme dans un tournoi sportif, chaque acteur investit pour être premier alors que peu amortiront ; ceux qui financent la course par la dette sans devenir premiers se fragilisent, d'autant qu'une part de la dépense (les puces) s'use en quelques années.
+- **Objection ou limite :** Le marché de l'IA n'a pas forcément un seul gagnant ; les plus gros investisseurs financent surtout sur d'autres bénéfices ; les perdants sont souvent absorbés plutôt que liquidés ; chiffres de dette non comparables entre sources.
+- **Conséquences et décision :** Évaluer un engagement lié à l'IA sur la durée de vie réelle du matériel ; distinguer les acteurs financés par leurs bénéfices de ceux financés par la dette.
+- **Signal proposé :** Part de l'investissement financée par la dette ; dépréciations et durées d'amortissement revues ; défaillances, rachats ou fusions d'acteurs de l'IA de pointe.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [UEFA (finances des clubs européens 2025) ; S. Szymanski (survie et insolvabilité des clubs) ; LSEG, FactSet, UBS (financement de l'IA par la dette, 2026) ; Fortune (durée de vie du matériel, 2026)](https://ecfil.uefa.com/2025) · source du dossier · Pages et résumés consultés le 04/12/2026 ; rapports complets non relus.
 
 ## Limites de lecture
 

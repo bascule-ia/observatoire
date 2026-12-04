@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "55260a4f20e20dadb12a28f3555e73a79c3b3180ba87b3d662f684f3cf9e3024",
+  "canonical_sha256": "d467aa1ccec1110acc4a26f6fed3eb526af68f2a63f28d1e72782521c289a115",
   "hash_normalization": "CRLF to LF",
-  "scope": "Évaluation éditoriale individuelle des 139 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
+  "scope": "Évaluation éditoriale individuelle des 140 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
   "probability_rule": "Les quatre chiffres hérités sont conservés dans la base originale mais aucun n’est utilisé pour la sélection ; leurs limites propres sont explicitées.",
   "counts": {
-    "S": 81,
+    "S": 82,
     "A": 33,
     "D": 25
   },
@@ -330,6 +330,12 @@
         "url": "https://arxiv.org/abs/2611.08175",
         "scope": "Résumés arXiv et pages d'éditeurs lus ; tableaux complets non relus",
         "finding": "Taux de réussite de 0 à 100 % selon des bancs non comparables ; plus de 100 puces en fabrication avec DSO.ai ; aucune série à banc constant pour dater la progression."
+      },
+      "course-au-titre": {
+        "title": "UEFA (finances des clubs européens 2025) ; S. Szymanski (survie et insolvabilité des clubs) ; LSEG, FactSet, UBS (financement de l'IA par la dette, 2026) ; Fortune (durée de vie du matériel, 2026)",
+        "url": "https://ecfil.uefa.com/2025",
+        "scope": "Pages et résumés consultés le 04/12/2026 ; rapports complets non relus",
+        "finding": "Football européen en perte chronique mais clubs rarement liquidés ; financement de l'IA par la dette en forte hausse, chiffres non comparables ; durée de vie économique des puces contestée (3 à 6 ans)."
       }
     },
     "access_limits": [
@@ -4669,6 +4675,36 @@
       "family_ids": [],
       "review_date": "2026-12-04",
       "reviewer": "Claude (Anthropic) — vision de Clément du 29/11/2026, intégrée sur son accord du 04/12/2026, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-140",
+      "title": "La course au titre : beaucoup investissent, peu amortissent",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "hypothese_observatoire",
+      "nature_label": "Hypothèse de l’observatoire",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Comme dans un tournoi sportif, chaque acteur investit pour être premier alors que peu amortiront ; ceux qui financent la course par la dette sans devenir premiers se fragilisent, d'autant qu'une part de la dépense (les puces) s'use en quelques années.",
+      "objection_or_limit": "Le marché de l'IA n'a pas forcément un seul gagnant ; les plus gros investisseurs financent surtout sur d'autres bénéfices ; les perdants sont souvent absorbés plutôt que liquidés ; chiffres de dette non comparables entre sources.",
+      "proposed_signal": "Part de l'investissement financée par la dette ; dépréciations et durées d'amortissement revues ; défaillances, rachats ou fusions d'acteurs de l'IA de pointe.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Évaluer un engagement lié à l'IA sur la durée de vie réelle du matériel ; distinguer les acteurs financés par leurs bénéfices de ceux financés par la dette.",
+      "evidence_links": [
+        {
+          "id": "course-au-titre",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-04",
+      "reviewer": "Claude (Anthropic) — hypothèse de Clément du 04/12/2026, analyse éditoriale révisable"
     }
   ]
 }
