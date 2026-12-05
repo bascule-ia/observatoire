@@ -1,0 +1,483 @@
+{
+ "famille": "ASIE-A-2026-12-05",
+ "date_exploration": "2026-12-05",
+ "documents": [
+  {
+   "id": "DOC-ASIE-A1",
+   "titre": "AI4SE 行业现状调查报告（2026 年）",
+   "titre_fr": "Rapport d'enquête sur l'état du secteur AI4SE (IA pour le génie logiciel), édition 2026",
+   "auteurs": [
+    "中国信息通信研究院人工智能研究所 (auteurs individuels non nommés)"
+   ],
+   "institutions": [
+    "中国信息通信研究院 (CAICT), Institut de l’intelligence artificielle"
+   ],
+   "date_publication": "2026-03 (daté « 2026年3月 » ; PDF mis en ligne dans le dossier 202604, fichier du 2026-04-02)",
+   "url": "https://www.caict.ac.cn/kxyj/qwfb/ztbg/202604/P020260402599647343221.pdf",
+   "type": "rapport institutionnel (enquête)",
+   "langue": "zh",
+   "perimetre_geographique": "Chine (entreprises répondantes)",
+   "methodologie": "Questionnaire en ligne : 2443 réponses, 2109 retenues, collecte du 11/12/2025 au 15/01/2026 ; troisième édition annuelle, comparaisons 2023-2025 ; indicateurs : taux de pénétration des outils, « taux d’adoption » du code généré (代码生成采纳率) et du code versé au dépôt (代码入库采纳率), gains d’efficacité déclarés.",
+   "limites_methodologiques": "Échantillon auto-sélectionné (entreprises en contact avec le CAICT, sur-représentation des grandes structures : plus de 70 % ont plus de 100 salariés) ; chiffres déclarés par les répondants, non audités ; le « taux d’adoption » mesure la part des suggestions acceptées, pas la part du code total écrit par l’IA ; données de 2025, pas de l’après-septembre 2026.",
+   "statut_acces": "acquis (lu (PDF intégral téléchargé, texte extrait))",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Taux moyen d’adoption du code généré par IA (代码生成采纳率)",
+     "valeur": 42.61,
+     "unite": "%",
+     "territoire": "Chine (entreprises enquêtées)",
+     "periode": "2025",
+     "nature": "mesuré (enquête déclarative)",
+     "passage": "代码生成采纳率2025 年平均值为 42.61%，同比提升 55.17%，其中采纳率超过 40%的企业占比接近 40%",
+     "traduction_fr": "Le taux d’adoption du code généré atteint en moyenne 42,61 % en 2025, en hausse de 55,17 % sur un an ; près de 40 % des entreprises dépassent 40 %.",
+     "fichier_local": "pieces/caict-ai4se-2026-03.txt"
+    },
+    {
+     "grandeur": "Taux moyen d’adoption du code versé au dépôt (代码入库采纳率)",
+     "valeur": 40.67,
+     "unite": "%",
+     "territoire": "Chine (entreprises enquêtées)",
+     "periode": "2025",
+     "nature": "mesuré (enquête déclarative)",
+     "passage": "代码入库采纳率 2025 年平均值为40.67%，同比增长 74.32%",
+     "traduction_fr": "Le taux d’adoption du code effectivement versé au dépôt atteint en moyenne 40,67 % en 2025, en hausse de 74,32 % sur un an.",
+     "fichier_local": "pieces/caict-ai4se-2026-03.txt"
+    },
+    {
+     "grandeur": "Évolution du taux d’adoption 2023→2025",
+     "valeur": "26.81 → 42.61",
+     "unite": "%",
+     "territoire": "Chine (entreprises enquêtées)",
+     "periode": "2023-2025",
+     "nature": "mesuré (enquête déclarative)",
+     "passage": "从 2023 年至 2025 年，代码采纳率从 26.81%提升至 42.61%，开发环节的效率提升从 23.68%提升至32.63%",
+     "traduction_fr": "De 2023 à 2025, le taux d’adoption du code est passé de 26,81 % à 42,61 %, et le gain d’efficacité en phase de développement de 23,68 % à 32,63 %.",
+     "fichier_local": "pieces/caict-ai4se-2026-03.txt"
+    },
+    {
+     "grandeur": "Part des entreprises où plus de 90 % des développeurs utilisent un outil d’IA",
+     "valeur": "5.71 → 27.65",
+     "unite": "% des entreprises",
+     "territoire": "Chine (entreprises enquêtées)",
+     "periode": "2024→2025",
+     "nature": "mesuré (enquête déclarative)",
+     "passage": "几乎所有开发人员（90%以上）均应用了智能开发工具的企业占比从 5.71%大幅增长至 27.65%",
+     "traduction_fr": "La part des entreprises où presque tous les développeurs (plus de 90 %) utilisent des outils de développement intelligents passe de 5,71 % à 27,65 %.",
+     "fichier_local": "pieces/caict-ai4se-2026-03.txt"
+    },
+    {
+     "grandeur": "Principal obstacle cité : pénurie de talents spécialisés",
+     "valeur": 34.02,
+     "unite": "% des répondants",
+     "territoire": "Chine (entreprises enquêtées)",
+     "periode": "2025",
+     "nature": "mesuré (enquête déclarative)",
+     "passage": "一是专业人才短缺仍居首位，2025 年占比达 34.02%；二是投入成本高，短期投入产出比不明确，关注度升至 26.85%",
+     "traduction_fr": "Premier obstacle : la pénurie de talents spécialisés (34,02 % en 2025) ; second : le coût élevé et un retour sur investissement à court terme incertain (26,85 %).",
+     "fichier_local": "pieces/caict-ai4se-2026-03.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "affirmation institutionnelle",
+     "texte": "Le CAICT considère que l’essor du codage autonome (Agentic Coding) fait basculer le développement vers un modèle où l’IA exécute et l’humain conçoit et relit.",
+     "passage": "自主编程（Agentic Coding）的兴起使软件研发逐步演进为以 AI 自主执行为主、人工设计与审核为辅的新型模式",
+     "traduction_fr": "L’essor de la programmation autonome (Agentic Coding) fait évoluer progressivement le développement logiciel vers un nouveau modèle dominé par l’exécution autonome par l’IA, la conception et la revue humaines n’étant plus que complémentaires.",
+     "fichier_local": "pieces/caict-ai4se-2026-03.txt"
+    },
+    {
+     "nature": "prévision",
+     "texte": "Le rapport annonce une « montée de masse des pan-développeurs » qui remettrait en cause le modèle centralisé de production logicielle par les services informatiques.",
+     "passage": "“泛开发者”群体的大规模崛起将对软件生态产生结构性影响，传统以 IT 部门为中心的集中式软件供给模式将面临根本性挑战",
+     "traduction_fr": "L’essor massif des « pan-développeurs » aura un impact structurel sur l’écosystème logiciel ; le modèle traditionnel d’approvisionnement logiciel centralisé autour des services informatiques fera face à un défi fondamental.",
+     "fichier_local": "pieces/caict-ai4se-2026-03.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-146",
+     "lien": "renforce",
+     "explication": "Mesure chinoise indépendante des sources américaines : en 2025 déjà, plus de 40 % du code proposé par l’IA est accepté en moyenne et la diffusion des outils devient quasi totale dans un quart des entreprises."
+    },
+    {
+     "id": "SC-008",
+     "lien": "renforce",
+     "explication": "L’institution publique de référence décrit explicitement le passage à un modèle où l’IA exécute et l’humain relit."
+    },
+    {
+     "id": "SC-111",
+     "lien": "renforce",
+     "explication": "La prévision des « pan-développeurs » et la fin du modèle centralisé de fourniture logicielle vont dans le sens d’un logiciel produit et payé à l’usage plutôt qu’au poste."
+    },
+    {
+     "id": "SC-112",
+     "lien": "nuance",
+     "explication": "Le premier obstacle déclaré par les entreprises est la pénurie de talents, pas l’excédent de développeurs."
+    }
+   ]
+  },
+  {
+   "id": "DOC-ASIE-A2",
+   "titre": "工业和信息化部关于印发《“人工智能+软件”专项行动实施方案》的通知（工信部信发〔2026〕209号）",
+   "titre_fr": "Avis du ministère de l’Industrie et des Technologies de l’information portant publication du « Plan de mise en œuvre de l’action spéciale IA+logiciel »",
+   "auteurs": [
+    "工业和信息化部 (MIIT)"
+   ],
+   "institutions": [
+    "工业和信息化部",
+    "中国政府网 (diffusion)"
+   ],
+   "date_publication": "2026-09-02 (date de rédaction officielle) ; mis en ligne sur gov.cn le 2026-09-11",
+   "url": "https://www.gov.cn/zhengce/zhengceku/202609/content_7080773.htm",
+   "type": "texte officiel (plan d’action ministériel)",
+   "langue": "zh",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Texte normatif : objectifs chiffrés 2028 et 2030, déclinaison sectorielle du plan « IA+ » du Conseil des affaires de l’État (août 2025).",
+   "limites_methodologiques": "Objectifs de politique publique, pas des mesures ; aucun indicateur de base publié ; « couverture de 20 000 entreprises » ne dit rien de l’intensité d’usage.",
+   "statut_acces": "acquis (lu (page gov.cn et pièce jointe PDF intégrale))",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Entreprises logicielles « de taille désignée » couvertes par les outils de programmation intelligente",
+     "valeur": 20000,
+     "unite": "entreprises",
+     "territoire": "Chine",
+     "periode": "objectif 2028",
+     "nature": "prévision",
+     "passage": "培育一批高水平智能编程工具和智能开发平台，推广应用覆盖 2 万家规模以上软件企业",
+     "traduction_fr": "Faire émerger un ensemble d’outils de programmation intelligente et de plateformes de développement intelligent de haut niveau, dont l’usage couvrira 20 000 entreprises logicielles au-dessus du seuil statistique.",
+     "fichier_local": "pieces/miit-ia-plus-logiciel-2026-09-02.txt"
+    },
+    {
+     "grandeur": "Applications phares de logiciels-agents dans les secteurs clés",
+     "valeur": 100,
+     "unite": "applications",
+     "territoire": "Chine",
+     "periode": "objectif 2028",
+     "nature": "prévision",
+     "passage": "在重点行业打造 100 个智能体软件标杆应用",
+     "traduction_fr": "Créer 100 applications phares de logiciels à base d’agents dans les secteurs clés.",
+     "fichier_local": "pieces/miit-ia-plus-logiciel-2026-09-02.txt"
+    },
+    {
+     "grandeur": "Projets open source de qualité incubés",
+     "valeur": 5,
+     "unite": "projets (au moins)",
+     "territoire": "Chine",
+     "periode": "objectif 2028",
+     "nature": "prévision",
+     "passage": "孵化 5 个以上优质开源项目",
+     "traduction_fr": "Incuber au moins 5 projets open source de qualité.",
+     "fichier_local": "pieces/miit-ia-plus-logiciel-2026-09-02.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "orientation officielle",
+     "texte": "L’État fixe comme priorité des outils de programmation pilotés par agents capables de développer de façon autonome au niveau d’un projet entier.",
+     "passage": "发展智能体驱动的智能编程工具，面向软件开发场景深度优化，提升项目级、全流程的自主开发能力",
+     "traduction_fr": "Développer des outils de programmation intelligente pilotés par des agents, optimisés pour le développement logiciel, et renforcer la capacité de développement autonome au niveau du projet et de l’ensemble du processus.",
+     "fichier_local": "pieces/miit-ia-plus-logiciel-2026-09-02.txt"
+    },
+    {
+     "nature": "orientation officielle",
+     "texte": "Le plan reconnaît un risque pour l’emploi des développeurs : il demande une « orientation favorable à l’emploi », la reconversion des postes et une évaluation de l’impact de l’IA sur l’emploi du secteur.",
+     "passage": "坚持就业友好导向，引导软件企业在提升智能化水平的同时，优化人机协同的生产组织方式，同步实施岗位改造与技能培训，积极开发新型岗位",
+     "traduction_fr": "Maintenir une orientation favorable à l’emploi : guider les entreprises logicielles, tout en élevant leur niveau d’automatisation intelligente, à optimiser l’organisation de la production homme-machine, à mener en parallèle la transformation des postes et la formation, et à créer activement de nouveaux postes.",
+     "fichier_local": "pieces/miit-ia-plus-logiciel-2026-09-02.txt"
+    },
+    {
+     "nature": "orientation officielle",
+     "texte": "Le texte demande explicitement une évaluation de l’impact de l’IA sur l’emploi logiciel et un mécanisme de réponse aux risques.",
+     "passage": "加强人工智能对软件领域就业影响评估，完善风险应对机制",
+     "traduction_fr": "Renforcer l’évaluation de l’impact de l’IA sur l’emploi dans le secteur logiciel et améliorer les mécanismes de réponse aux risques.",
+     "fichier_local": "pieces/miit-ia-plus-logiciel-2026-09-02.txt"
+    },
+    {
+     "nature": "orientation officielle",
+     "texte": "La sécurité du code généré par IA (revue, injection d’instructions malveillantes, propriété intellectuelle) est traitée comme un chantier à part.",
+     "passage": "加强人工智能生成代码安全审查，防范智能编程工具恶意指令注入等新型攻击",
+     "traduction_fr": "Renforcer la revue de sécurité du code généré par l’IA et prévenir les nouvelles attaques, comme l’injection d’instructions malveillantes dans les outils de programmation intelligente.",
+     "fichier_local": "pieces/miit-ia-plus-logiciel-2026-09-02.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-146",
+     "lien": "renforce",
+     "explication": "La bascule du code devient une politique industrielle d’État en Chine, avec des cibles chiffrées pour 2028."
+    },
+    {
+     "id": "SC-061",
+     "lien": "renforce",
+     "explication": "Le plan vise à « s’emparer du sommet de la chaîne de valeur mondiale » du logiciel, inscrivant la programmation par IA dans la rivalité technologique."
+    },
+    {
+     "id": "SC-003",
+     "lien": "renforce",
+     "explication": "Le logiciel assisté par IA devient un levier explicite de la course technologique nationale."
+    },
+    {
+     "id": "SC-027",
+     "lien": "renforce",
+     "explication": "Le plan fixe des objectifs open source (projets, communautés à rayonnement international)."
+    },
+    {
+     "id": "SC-008",
+     "lien": "renforce",
+     "explication": "L’objectif affiché est le développement autonome « au niveau du projet et du processus complet » par des agents."
+    },
+    {
+     "id": "SC-112",
+     "lien": "nuance",
+     "explication": "L’État anticipe un risque pour l’emploi et prescrit reconversion et évaluation, ce qui signale une inquiétude sans en mesurer l’ampleur."
+    }
+   ]
+  },
+  {
+   "id": "DOC-ASIE-A4",
+   "titre": "DeepSeek-V4 预览版发布 ; DeepSeek V4.1 Flash：更强、更快、更普惠",
+   "titre_fr": "Lancement de la préversion DeepSeek-V4 ; DeepSeek V4.1 Flash : plus puissant, plus rapide, plus accessible",
+   "auteurs": [
+    "DeepSeek"
+   ],
+   "institutions": [
+    "DeepSeek (杭州深度求索)"
+   ],
+   "date_publication": "2026-04-24 (V4 préversion) ; 2026-09-10 (V4.1 Flash)",
+   "url": "https://api-docs.deepseek.com/zh-cn/news/news260424/",
+   "type": "annonce d’entreprise (notes de version officielles)",
+   "langue": "zh",
+   "perimetre_geographique": "Chine / mondial (modèle ouvert)",
+   "methodologie": "Notes de version de l’entreprise ; résultats de bancs d’essai fournis sous forme d’images (non extraits ici) ; évaluation interne qualitative.",
+   "limites_methodologiques": "Auto-évaluation de l’entreprise ; les scores SWE-bench ne figurent qu’en image et n’ont pas été recopiés ; les scores cités par la presse (80,6 % SWE-bench Verified pour V4-Pro) ne sont pas repris faute de passage textuel primaire. Deuxième URL : https://api-docs.deepseek.com/zh-cn/news/news260910/",
+   "statut_acces": "acquis (lu (pages officielles api-docs.deepseek.com))",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Besoin en mémoire HBM de V4.1 Flash par rapport à la génération précédente",
+     "valeur": 0.25,
+     "unite": "fraction (1/4)",
+     "territoire": "mondial",
+     "periode": "septembre 2026",
+     "nature": "déclaré",
+     "passage": "与上一代模型相比，对 HBM 的需求减少到 1/4，对 SSD 的需求减少到 1/8",
+     "traduction_fr": "Par rapport au modèle précédent, le besoin en HBM tombe à 1/4 et le besoin en SSD à 1/8.",
+     "fichier_local": "pieces/deepseek-v4-v41-2026.txt"
+    },
+    {
+     "grandeur": "Réduction cumulée du cache KV depuis le premier modèle",
+     "valeur": 437,
+     "unite": "fois",
+     "territoire": "mondial",
+     "periode": "2023-septembre 2026",
+     "nature": "déclaré",
+     "passage": "相对于初代模型，KV Cache 已经缩小了 437 倍",
+     "traduction_fr": "Par rapport au modèle initial, le cache KV a été réduit d’un facteur 437.",
+     "fichier_local": "pieces/deepseek-v4-v41-2026.txt"
+    },
+    {
+     "grandeur": "Paramètres de V4.1 Flash (activés en entrée / sortie)",
+     "valeur": "552B (8B / 16B)",
+     "unite": "paramètres",
+     "territoire": "mondial",
+     "periode": "septembre 2026",
+     "nature": "déclaré",
+     "passage": "DeepSeek V4.1 Flash 为 552B 参数的 MoE 模型，采用了全新的 Causal-Encoder-Decoder 结构，输入和输出不对称，输入激活只有 8B，输出激活 16B",
+     "traduction_fr": "DeepSeek V4.1 Flash est un modèle MoE de 552 milliards de paramètres, avec une nouvelle architecture Causal-Encoder-Decoder asymétrique : 8 milliards de paramètres activés en entrée, 16 milliards en sortie.",
+     "fichier_local": "pieces/deepseek-v4-v41-2026.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "déclaré",
+     "texte": "DeepSeek utilise V4 comme modèle de codage agentique pour ses propres employés, mais reconnaît un écart persistant avec le meilleur modèle américain en mode réflexion.",
+     "passage": "目前 DeepSeek-V4 已成为公司内部员工使用的 Agentic Coding 模型，据评测反馈使用体验优于 Sonnet 4.5，交付质量接近 Opus 4.6 非思考模式，但仍与 Opus 4.6 思考模式存在一定差距。",
+     "traduction_fr": "DeepSeek-V4 est désormais le modèle de codage agentique utilisé par les employés de l’entreprise ; selon les retours d’évaluation, l’expérience est meilleure que Sonnet 4.5 et la qualité de livraison proche d’Opus 4.6 sans réflexion, mais un certain écart subsiste avec Opus 4.6 en mode réflexion.",
+     "fichier_local": "pieces/deepseek-v4-v41-2026.txt"
+    },
+    {
+     "nature": "déclaré",
+     "texte": "DeepSeek optimise ses modèles pour les agents de code concurrents, américains comme chinois (Claude Code, OpenCode, CodeBuddy).",
+     "passage": "DeepSeek-V4 针对 Claude Code 、OpenClaw、OpenCode、CodeBuddy 等主流的 Agent 产品进行了适配和优化",
+     "traduction_fr": "DeepSeek-V4 a été adapté et optimisé pour les principaux produits d’agents comme Claude Code, OpenClaw, OpenCode et CodeBuddy.",
+     "fichier_local": "pieces/deepseek-v4-v41-2026.txt"
+    },
+    {
+     "nature": "déclaré",
+     "texte": "Le petit modèle V4.1 Flash remplace le modèle phare V4 Pro, jugé dépassé sur la performance, le coût et la vitesse.",
+     "passage": "经多方测试，V4.1 Flash 在性能、费用、速度、总用时等各项指标上已全面超越 V4 Pro，因此我们计划有序下线 V4 Pro 模型",
+     "traduction_fr": "Après des tests multiples, V4.1 Flash dépasse entièrement V4 Pro en performance, coût, vitesse et durée totale ; nous prévoyons donc de retirer progressivement le modèle V4 Pro.",
+     "fichier_local": "pieces/deepseek-v4-v41-2026.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-007",
+     "lien": "renforce",
+     "explication": "La baisse revendiquée des besoins mémoire (HBM ÷4) et le remplacement du modèle phare par un petit modèle moins cher illustrent la chute du coût de l’intelligence pour les agents."
+    },
+    {
+     "id": "SC-027",
+     "lien": "renforce",
+     "explication": "Les modèles sont publiés en poids ouverts et ajustés pour les agents de code du marché."
+    },
+    {
+     "id": "SC-061",
+     "lien": "nuance",
+     "explication": "DeepSeek lui-même reconnaît un écart avec le meilleur modèle américain en mode réflexion : rattrapage rapide mais pas parité revendiquée."
+    },
+    {
+     "id": "SC-146",
+     "lien": "renforce",
+     "explication": "Un laboratoire chinois de premier plan code désormais en interne avec son propre agent."
+    }
+   ]
+  },
+  {
+   "id": "DOC-ASIE-A5",
+   "titre": "The World's Most Practical Agentic-Driven Digital Service Groups 2026",
+   "titre_fr": "Les groupes de services numériques pilotés par agents les plus pratiques au monde, 2026 (Omdia, page Tencent Cloud)",
+   "auteurs": [
+    "Omdia (Raymond Zhan, analyste principal Cloud & AI)"
+   ],
+   "institutions": [
+    "Omdia",
+    "Tencent Cloud (hébergeur de la page)"
+   ],
+   "date_publication": "2026-05-20",
+   "url": "https://www.tencentcloud.com/analyst/detail/101179",
+   "type": "rapport d’analyste publié par l’entreprise",
+   "langue": "en",
+   "perimetre_geographique": "Tencent (Chine)",
+   "methodologie": "Page de synthèse d’un rapport d’analyste reprenant des indicateurs internes de Tencent ; pas de méthode décrite.",
+   "limites_methodologiques": "Chiffres internes de Tencent relayés sans audit ; « 50 % du nouveau code généré par IA » ne précise ni le périmètre ni la méthode de comptage ; page rendue en JavaScript, passages obtenus par l’outil de lecture web en segments coupés. Le propos plus fort du vice-président Tang Daosheng (juin 2026, « la majeure partie du code de Tencent est générée par l’IA cette année ») n’a été trouvé que dans la presse (Sina, Jiemian), sans source primaire.",
+   "statut_acces": "acquis (lu partiellement (page JavaScript, segments))",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part des ingénieurs de Tencent couverts par CodeBuddy",
+     "valeur": "> 90",
+     "unite": "%",
+     "territoire": "Tencent",
+     "periode": "2025-2026",
+     "nature": "déclaré",
+     "passage": "The deployment of Tencent's CodeBuddy assistant has successfully covered over 90% of engineers",
+     "traduction_fr": "Le déploiement de l’assistant CodeBuddy de Tencent couvre plus de 90 % des ingénieurs.",
+     "fichier_local": "pieces/tencentcloud-omdia-agentic-2026-05-20.txt"
+    },
+    {
+     "grandeur": "Part du nouveau code généré par IA chez Tencent",
+     "valeur": 50,
+     "unite": "%",
+     "territoire": "Tencent",
+     "periode": "2025-2026",
+     "nature": "déclaré",
+     "passage": "with 50% of new code being AI-generated, leading to a 40% reduction in coding time",
+     "traduction_fr": "50 % du nouveau code est généré par l’IA, ce qui réduit de 40 % le temps de codage.",
+     "fichier_local": "pieces/tencentcloud-omdia-agentic-2026-05-20.txt"
+    },
+    {
+     "grandeur": "Gain d’efficacité global de la R&D",
+     "valeur": 20,
+     "unite": "%",
+     "territoire": "Tencent",
+     "periode": "2025-2026",
+     "nature": "déclaré",
+     "passage": "a 20% increase in overall R&D efficiency.",
+     "traduction_fr": "Une hausse de 20 % de l’efficacité globale de la R&D.",
+     "fichier_local": "pieces/tencentcloud-omdia-agentic-2026-05-20.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "déclaré",
+     "texte": "Tencent revendique une généralisation de son assistant de code et une division par deux de l’écriture humaine du nouveau code, mais un gain global de R&D bien plus modeste (20 %).",
+     "passage": "with 50% of new code being AI-generated, leading to a 40% reduction in coding time",
+     "traduction_fr": "50 % du nouveau code est généré par l’IA, ce qui réduit de 40 % le temps de codage.",
+     "fichier_local": "pieces/tencentcloud-omdia-agentic-2026-05-20.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-146",
+     "lien": "renforce",
+     "explication": "Un des plus grands employeurs de développeurs chinois revendique la moitié du nouveau code produite par IA."
+    },
+    {
+     "id": "SC-021",
+     "lien": "renforce",
+     "explication": "Tencent revendique plus de 1000 agents internes et CodeBuddy pour presque tous ses ingénieurs."
+    },
+    {
+     "id": "SC-001",
+     "lien": "nuance",
+     "explication": "Un gain de productivité global de 20 % malgré 50 % de code généré montre que l’écriture du code n’est pas le goulot principal."
+    }
+   ]
+  }
+ ],
+ "inaccessibles": [
+  {
+   "url": "https://data.stats.gov.cn/easyquery.htm?zb=A0E01",
+   "cause": "403 Forbidden (pare-feu applicatif) : impossible de lire le taux de chômage des 16-24 ans hors étudiants pour septembre-octobre 2026 ; les 17,2 % pour octobre relayés par la presse (World Journal, Jiemian) ne sont pas confirmés par une source primaire lue."
+  },
+  {
+   "url": "https://kanzhun.gcs-web.com/news-releases/news-release-details/kanzhun-limited-announces-first-quarter-2026-financial-results",
+   "cause": "403 Forbidden : communiqué de BOSS Zhipin (Kanzhun) inaccessible ; la hausse de 10,9 % des offres actives d’ingénieurs logiciel (janv.-avr. 2026) n’est connue que par Caixin et des résumés de conférence."
+  },
+  {
+   "url": "https://www.liepin.com (rapport 《AI时代程序员转型趋势报告》, 24/10/2026)",
+   "cause": "Aucune publication primaire de Liepin trouvée (probablement diffusée sur WeChat) ; chiffres connus seulement par la presse : 26,4 % de programmeurs en réorientation, offres de postes de programmeur traditionnels -8 % sur un an, nouveaux postes techniques +20,4 %."
+  },
+  {
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202609301830015410_1.pdf (CAICT, 《驾驭工程：赋能智能原生软件工程研究报告（2026年）》, sept. 2026)",
+   "cause": "Rapport introuvable sur caict.ac.cn ; seule une copie miroir (Eastmoney) et des articles de presse existent (67,3 % des entreprises logicielles ayant mis l’IA en production à mai 2026) ; non cité faute de source primaire lue."
+  },
+  {
+   "url": "https://finance.sina.cn/2026-06-05/detail-iniaiqkv1838867.d.html",
+   "cause": "Source secondaire (presse) : propos de Tang Daosheng, Tencent, 05/06/2026, « 今年腾讯大部分代码都是由 AI生成 » ; aucune transcription officielle Tencent trouvée."
+  },
+  {
+   "url": "https://www.vals.ai/benchmarks/swebench",
+   "cause": "Classement tiers américain, non chinois, et marqué archivé (banc saturé) ; non retenu. Scores de modèles chinois (DeepSeek, GLM, Kimi, Qwen) sur SWE-bench Verified non vérifiés sur pages primaires des laboratoires."
+  }
+ ],
+ "contradictions": [
+  {
+   "texte": "Le CAICT et Tencent décrivent une diffusion massive de l’IA dans l’écriture du code, et le MIIT juge nécessaire d’évaluer l’impact sur l’emploi des développeurs ; mais le Bureau national des statistiques affirme que l’emploi dans le logiciel et les services informatiques a « nettement augmenté » en 2026, et que la hausse estivale du chômage des jeunes a été plus faible qu’en 2025.",
+   "sources": [
+    "DOC-ASIE-A1",
+    "DOC-ASIE-A2",
+    "DOC-ASIE-A3",
+    "DOC-ASIE-A5"
+   ]
+  },
+  {
+   "texte": "Les entreprises interrogées par le CAICT citent d’abord la pénurie de talents spécialisés (34,02 %), pas un excédent de développeurs : la bascule crée d’abord une demande de compétences nouvelles.",
+   "sources": [
+    "DOC-ASIE-A1"
+   ]
+  },
+  {
+   "texte": "Écart entre part de code et productivité : Tencent revendique 50 % du nouveau code généré par IA mais seulement 20 % de gain d’efficacité global de la R&D ; le CAICT mesure un gain de 32,63 % en phase de développement pour 42,61 % d’adoption.",
+   "sources": [
+    "DOC-ASIE-A1",
+    "DOC-ASIE-A5"
+   ]
+  },
+  {
+   "texte": "Sur la rivalité Chine-USA, DeepSeek reconnaît dans sa propre annonce un écart persistant avec Claude Opus 4.6 en mode réflexion pour le codage agentique, et optimise ses modèles pour des agents américains (Claude Code, Codex).",
+   "sources": [
+    "DOC-ASIE-A4"
+   ]
+  }
+ ],
+ "bilan": [
+  "Établi (mesuré, enquête CAICT) : en 2025, le taux moyen d’adoption du code généré par IA dans les entreprises chinoises enquêtées atteint 42,61 % (26,81 % en 2023), et plus d’un quart des entreprises font utiliser l’IA à plus de 90 % de leurs développeurs.",
+  "Établi (texte officiel) : le MIIT a fait de la programmation par agents une politique industrielle (plan IA+logiciel du 2 septembre 2026, 20 000 entreprises couvertes en 2028) en demandant d’évaluer l’impact sur l’emploi.",
+  "Déclaré par les entreprises : Tencent revendique 50 % du nouveau code généré par IA et 90 % d’ingénieurs équipés ; DeepSeek code en interne avec son modèle et divise ses coûts mémoire, tout en reconnaissant un écart avec le meilleur modèle américain.",
+  "Nuance forte : la statistique officielle (BNS, oct.-nov. 2026) ne montre aucune rupture : emploi logiciel en « nette croissance », chômage global stable, hausse estivale du chômage des jeunes plus faible qu’en 2025.",
+  "Manque : chiffre primaire du chômage des 16-24 ans pour sept.-oct. 2026 (base BNS bloquée), rapports primaires Liepin, BOSS Zhipin et Zhaopin sur les offres de développeurs, scores SWE-bench des modèles chinois publiés en texte par les laboratoires, données Alibaba, Baidu, ByteDance et Huawei sur leur part de code IA, publications Tsinghua, Pékin ou Académie des sciences."
+ ],
+ "doublons": [
+  "DOC-ASIE-A3 retiré à l'intégration : même note du BNS que DOC-ASIE-B3 et même conférence que DOC-ASIE-B2."
+ ]
+}
