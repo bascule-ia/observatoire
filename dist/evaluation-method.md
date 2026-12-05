@@ -1,12 +1,12 @@
 # Évaluation et sélection des futurs possibles — 25 novembre 2026
 
-Évaluation éditoriale individuelle des 145 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
+Évaluation éditoriale individuelle des 146 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
 
 D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.
 
 **Décider ne signifie pas prévoir :** le statut D propose un usage limité du dossier pour éclairer une décision, pas l’adoption du futur comme certain. Les contre-arguments et signaux ci-dessous sont des propositions d’analyse, pas des observations nouvellement mesurées. Le bilan historique et les probabilités de réalisation restent inconnus lorsqu’ils ne sont pas établis.
 
-Répartition : 25 à prendre en compte pour décider, 87 à surveiller, 33 à documenter avant utilisation.
+Répartition : 25 à prendre en compte pour décider, 88 à surveiller, 33 à documenter avant utilisation.
 
 ## Sélection par sujet
 
@@ -1365,7 +1365,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 **À surveiller** · Hypothèse de l’observatoire.
 
 - **Plausibilité et conditions :** L'usage d'agents pourrait déplacer la tarification du siège vers la tâche.
-- **Objection ou limite :** Intégration, données et contrats peuvent maintenir d'autres modèles économiques ; construire soi-même n'est pas gratuit (développeurs expérimentés 19 % plus lents avec l'IA dans un essai randomisé) et les enquêtes de remplacement viennent d'acteurs intéressés ; le prix des abonnements, lui, monte (+16,4 % sur un an en juin 2026).
+- **Objection ou limite :** Intégration, données et contrats peuvent maintenir d'autres modèles économiques ; le coût complet du fait-maison (maintenance, sécurité, relecture) n'est pas mesuré (l'essai randomisé de 2025, développeurs 19 % plus lents, porte sur des outils dépassés depuis la bascule de 2026) et les enquêtes de remplacement viennent d'acteurs intéressés ; le prix des abonnements, lui, monte (+16,4 % sur un an en juin 2026).
 - **Conséquences et décision :** Comparer des contrats complets et la possibilité de sortie.
 - **Signal proposé :** Contrats signés et coût par résultat réussi avec coûts annexes.
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
@@ -1793,6 +1793,18 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [Stefan Kerbl, « Good AI – bad for banks? », Oesterreichische Nationalbank, Financial Stability Report 50 (2025)](https://www.oenb.at/dam/jcr%3Ab5f7c75b-c6f5-464f-a0b8-c1ea05394cc6/FSR-50_Good-AI-bad-for-banks.pdf) · source du dossier · Sections 3.1 à 3.4 relues par Dot (GPT) le 03/12/2026 ; fiches reprises le 04/12/2026.
+
+### SC-146 — La bascule du code de 2026
+
+**À surveiller** · Hypothèse de l’observatoire.
+
+- **Plausibilité et conditions :** En 2026, l'écriture de logiciels change d'échelle : le premier jet est confié à des agents (plus de 40 % des pull requests sur GitHub en septembre, 17 % en mars) et les humains relisent ; les mesures antérieures sont datées.
+- **Objection ou limite :** Selon METR, la bascule est continue sur 2026 plutôt que due à un seul modèle ; le jugement des agents reste en retrait sans retour empirique clair ; aucune mesure indépendante de productivité, d'emploi ou de qualité du code après septembre 2026.
+- **Conséquences et décision :** Dater toute mesure de productivité du code ; investir dans la relecture et le jugement humains plutôt que dans la frappe.
+- **Signal proposé :** Part des pull requests commencées par un agent ; essais de productivité sur les modèles de l'automne 2026 ; incidents et coûts de maintenance du code produit par agents ; offres d'emploi de développeurs.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [GitHub, Octoverse 2026 (28/10/2026) ; METR (22/09, 05/11, 20/11 et 30/11/2026)](https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/) · source du dossier · Pages lues le 05/12/2026.
 
 ## Limites de lecture
 
