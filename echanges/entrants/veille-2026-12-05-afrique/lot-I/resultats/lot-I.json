@@ -1,0 +1,820 @@
+{
+ "famille": "AFRIQUE-I-2026-12-05",
+ "date_exploration": "2026-12-05",
+ "documents": [
+  {
+   "id": "DOC-AFR-I1",
+   "titre": "Africa Economic Update, October 2026: Building AI Readiness",
+   "titre_fr": "Point sur l'économie africaine, octobre 2026 : se préparer à l'IA",
+   "auteurs": [
+    "Bureau de l'économiste en chef, région Afrique, Banque mondiale"
+   ],
+   "institutions": [
+    "Banque mondiale"
+   ],
+   "date_publication": "2026-10-06",
+   "url": "https://www.worldbank.org/en/region/afr/publication/africa-economic-update",
+   "type": "rapport économique régional semestriel (section spéciale IA)",
+   "langue": "anglais",
+   "perimetre_geographique": "Afrique subsaharienne (48 pays), comparaisons mondiales",
+   "methodologie": "Synthèse macroéconomique et section 2 consacrée à l'IA : taux de diffusion de l'IA générative (rapports Microsoft Global AI Diffusion, T1 2026), enquêtes d'entreprises (Kenya, Nigeria vs États-Unis, entreprises de 20 salariés et plus), registres de marchés publics, enquête auprès de 15 agences numériques, offres d'emploi Lightcast, indices d'exposition OIT-Banque mondiale (Gmyrek, Viollaz, Winkler 2026), données de capacité des centres de données.",
+   "limites_methodologiques": "La diffusion repose sur la télémétrie d'un fournisseur privé (Microsoft) ; enquête d'entreprises limitée à 2 pays et aux entreprises de 20 salariés et plus (2,6 % des entreprises de la région) ; exposition théorique, pas de mesure d'effets sur l'emploi ; deux ordres de grandeur d'automatisation coexistent dans le texte (2,6 % pour l'Afrique subsaharienne, 4,5 % pour les économies en développement).",
+   "statut_acces": "acquis (PDF complet de 61 pages lu, section IA en bonne partie)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part de la population d'âge actif utilisant l'IA générative",
+     "valeur": "7,2 (Rwanda) à 23,1 (Afrique du Sud)",
+     "unite": "% de la population 15-64 ans",
+     "territoire": "Afrique subsaharienne",
+     "periode": "T1 2026",
+     "nature": "mesuré (télémétrie Microsoft reprise par la Banque mondiale)",
+     "passage": "In the first quarter of\n2026, the share of the working-age population\nusing generative AI ranged from 7.2 percent in\nRwanda to 23.1 percent in South Africa, with\n16 countries below 10 percent.",
+     "traduction_fr": "Au premier trimestre 2026, la part de la population d'âge actif utilisant l'IA générative allait de 7,2 % au Rwanda à 23,1 % en Afrique du Sud, 16 pays étant sous 10 %.",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    },
+    {
+     "grandeur": "Progression de la diffusion de l'IA (S1 2025 à T1 2026)",
+     "valeur": "+1,35 (Afrique subsaharienne) contre +1,93 (Asie du Sud) et +1,65 (Asie de l'Est-Pacifique)",
+     "unite": "points de pourcentage",
+     "territoire": "Afrique subsaharienne",
+     "periode": "S1 2025 – T1 2026",
+     "nature": "mesuré",
+     "passage": "average diffusion\nin Sub-Saharan Africa increased by 1.35 percentage\npoints, compared to 1.93 percentage points in the\nSouth Asia region and 1.65 percentage points in the\nEast Asia and Pacific region",
+     "traduction_fr": "la diffusion moyenne en Afrique subsaharienne a progressé de 1,35 point, contre 1,93 point en Asie du Sud et 1,65 point en Asie de l'Est-Pacifique",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    },
+    {
+     "grandeur": "Part des entreprises de 20 salariés et plus utilisant l'IA",
+     "valeur": "44 (Kenya et Nigeria) contre 61 (États-Unis)",
+     "unite": "%",
+     "territoire": "Kenya, Nigeria, États-Unis",
+     "periode": "2026",
+     "nature": "mesuré (enquête d'entreprises)",
+     "passage": "61 percent of surveyed U.S.\nfirms reported using AI technologies, compared to\nan average of 44 percent across Kenya and Nigeria.",
+     "traduction_fr": "61 % des entreprises américaines interrogées déclarent utiliser l'IA, contre 44 % en moyenne au Kenya et au Nigeria.",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    },
+    {
+     "grandeur": "Systèmes d'IA publics à usage interne (back-office)",
+     "valeur": "90,8 ; IA générative : 1,4",
+     "unite": "% des systèmes recensés par les marchés publics",
+     "territoire": "Afrique subsaharienne",
+     "periode": "2026",
+     "nature": "mesuré (registres de marchés publics)",
+     "passage": "90.8 percent of AI\nsystems identified through procurement\nrecords supported internal functions, 88.9\npercent relied on predictive or optimization\nmodels, and only 1.4 percent employed\ngenerative AI.",
+     "traduction_fr": "90,8 % des systèmes d'IA identifiés par les marchés publics servent des fonctions internes, 88,9 % reposent sur des modèles prédictifs ou d'optimisation et 1,4 % seulement utilisent l'IA générative.",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    },
+    {
+     "grandeur": "Emplois à risque d'automatisation à court terme / potentiel d'augmentation",
+     "valeur": "2,6 contre 14,2 dans les pays à haut revenu ; augmentation 15,2",
+     "unite": "% des emplois",
+     "territoire": "Afrique subsaharienne",
+     "periode": "2026",
+     "nature": "prévision (indice d'exposition)",
+     "passage": "Near-term automation risk\nin Sub-Saharan Africa is low (2.6 percent\nof jobs versus 14.2 percent in high-income\neconomies), while augmentation potential\nis more relevant (15.2 percent)",
+     "traduction_fr": "Le risque d'automatisation à court terme en Afrique subsaharienne est faible (2,6 % des emplois contre 14,2 % dans les économies à haut revenu), le potentiel d'augmentation étant plus pertinent (15,2 %).",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    },
+    {
+     "grandeur": "Travailleurs à la fois exposés à l'IA générative et ayant accès à internet (Mali)",
+     "valeur": "1,2",
+     "unite": "% des travailleurs",
+     "territoire": "Mali",
+     "periode": "2026",
+     "nature": "mesuré (croisement exposition × accès internet)",
+     "passage": "just 12 percent of jobs are exposed to GenAI and\n10 percent of those workers have internet access,\nonly 1.2 percent of workers are exposed to GenAI\nand can make practical use of it.",
+     "traduction_fr": "seuls 12 % des emplois sont exposés à l'IA générative et 10 % de ces travailleurs ont accès à internet : 1,2 % seulement des travailleurs sont exposés et peuvent s'en servir.",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    },
+    {
+     "grandeur": "Femmes / hommes hors agriculture en métiers exposés (Kenya)",
+     "valeur": "53 contre 38",
+     "unite": "%",
+     "territoire": "Kenya",
+     "periode": "2026",
+     "nature": "mesuré (analyse d'exposition)",
+     "passage": "outside agriculture, 53 percent\nof women are in exposed occupations against 38\npercent of men",
+     "traduction_fr": "hors agriculture, 53 % des femmes occupent des métiers exposés contre 38 % des hommes",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    },
+    {
+     "grandeur": "Part de la capacité mondiale des centres de données",
+     "valeur": "0,6 (pour 18 % de la population mondiale) ; 5 % des centres africains prêts pour l'IA",
+     "unite": "%",
+     "territoire": "Afrique",
+     "periode": "2026",
+     "nature": "mesuré",
+     "passage": "the continent has 18 percent\nof the world’s population but just 0.6 percent\nof global data center capacity; and only about\n5 percent of African data centers are AI-ready.",
+     "traduction_fr": "le continent compte 18 % de la population mondiale mais 0,6 % de la capacité mondiale des centres de données, et environ 5 % seulement des centres africains sont prêts pour l'IA.",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    },
+    {
+     "grandeur": "Offres d'emploi mentionnant des compétences IA",
+     "valeur": "moins de 2",
+     "unite": "% des offres",
+     "territoire": "Afrique subsaharienne (échantillon Lightcast)",
+     "periode": "2025",
+     "nature": "mesuré",
+     "passage": "While over half of job postings require intermediate\nor higher digital skills, less than 2 percent mention\nAI-specific skills.",
+     "traduction_fr": "Plus de la moitié des offres exigent des compétences numériques intermédiaires ou supérieures, mais moins de 2 % mentionnent des compétences propres à l'IA.",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    },
+    {
+     "grandeur": "Gain de PIB cumulé de l'IA sur dix ans au niveau de préparation actuel",
+     "valeur": "0,2 à 4 (contre 1 000 milliards $ et 35-40 millions d'emplois numériques en scénario « full activation » de la BAD)",
+     "unite": "% du PIB cumulé",
+     "territoire": "Afrique subsaharienne",
+     "periode": "2026-2035",
+     "nature": "prévision",
+     "passage": "At current preparedness levels, however, AI\nintegration in Sub-Saharan Africa is estimated\nto add only 0.2 to 4 percent of cumulative GDP\nover the next decade",
+     "traduction_fr": "Au niveau de préparation actuel, l'intégration de l'IA en Afrique subsaharienne ajouterait seulement 0,2 à 4 % de PIB cumulé sur la prochaine décennie",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "conclusion de l'institution",
+     "texte": "À court terme, l'IA complète plus qu'elle ne remplace les travailleurs africains, faute d'emplois cognitifs nombreux, et l'effet passera surtout par l'augmentation de productivité.",
+     "passage": "AI is more likely to complement workers than\nreplace them in the near term.",
+     "traduction_fr": "L'IA est plus susceptible de compléter que de remplacer les travailleurs à court terme.",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    },
+    {
+     "nature": "conclusion de l'institution",
+     "texte": "Le risque principal n'est pas un chômage de masse mais une captation des gains par les plus instruits, les entreprises formelles et les ménages urbains aisés.",
+     "passage": "the immediate risk for most African\neconomies is not mass displacement of poor\nworkers by AI, but rather that the productivity\ngains from AI accrue almost entirely to highly\neducated workers, formal firms, and richer urban\nhouseholds",
+     "traduction_fr": "le risque immédiat pour la plupart des économies africaines n'est pas un déplacement massif des travailleurs pauvres par l'IA, mais que les gains de productivité aillent presque entièrement aux travailleurs très instruits, aux entreprises formelles et aux ménages urbains plus riches",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    },
+    {
+     "nature": "mesuré",
+     "texte": "L'usage de l'IA est concentré au Kenya, au Nigeria et en Afrique du Sud.",
+     "passage": "AI activity is\nheavily concentrated in Kenya, Nigeria, and",
+     "traduction_fr": "L'activité d'IA est fortement concentrée au Kenya, au Nigeria et [en Afrique du Sud].",
+     "fichier_local": "pieces/banque-mondiale-africa-economic-update-2026-10.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-135",
+     "lien": "renforce",
+     "explication": "Au Mali, 12 % des emplois sont exposés mais 1,2 % seulement des travailleurs sont exposés et connectés : la perturbation peut précéder le dividende."
+    },
+    {
+     "id": "SC-129",
+     "lien": "renforce",
+     "explication": "Risque d'automatisation à court terme de 2,6 % des emplois en Afrique subsaharienne contre 14,2 % dans les pays riches : pas de rupture visible attendue."
+    },
+    {
+     "id": "SC-124",
+     "lien": "renforce",
+     "explication": "0,6 % de la capacité mondiale des centres de données pour 18 % de la population : la fracture mondiale du calcul est chiffrée."
+    },
+    {
+     "id": "SC-066",
+     "lien": "renforce",
+     "explication": "5 % seulement des centres de données africains sont prêts pour l'IA."
+    },
+    {
+     "id": "SC-116",
+     "lien": "nuance",
+     "explication": "Le scénario BAD à 1 000 milliards $ coexiste avec une estimation de 0,2 à 4 % de PIB cumulé sur dix ans au niveau de préparation actuel."
+    },
+    {
+     "id": "SC-142",
+     "lien": "renforce",
+     "explication": "La diffusion progresse de 1,35 point en Afrique subsaharienne contre 1,93 en Asie du Sud entre S1 2025 et T1 2026."
+    },
+    {
+     "id": "SC-055",
+     "lien": "renforce",
+     "explication": "La faiblesse des réseaux électriques est citée comme frein à l'extension des centres de données IA (5 % prêts pour l'IA)."
+    }
+   ]
+  },
+  {
+   "id": "DOC-AFR-I2",
+   "titre": "Building the Youth Economy in SA: Services, Skills, and the AI Transition (Breaking Barriers, Quarterly Report, February 2026)",
+   "titre_fr": "Bâtir l'économie des jeunes en Afrique du Sud : services, compétences et transition vers l'IA",
+   "auteurs": [
+    "Harambee Youth Employment Accelerator"
+   ],
+   "institutions": [
+    "Harambee Youth Employment Accelerator"
+   ],
+   "date_publication": "2026-02-18",
+   "url": "https://www.harambee.co.za/building-the-youth-economy-in-sa-services-skills-and-the-ai-transition/",
+   "type": "rapport trimestriel d'une organisation d'insertion des jeunes",
+   "langue": "anglais",
+   "perimetre_geographique": "Afrique du Sud",
+   "methodologie": "Synthèse fondée sur les données QLFS de Stats SA, les données d'enquêtes de revenus de Harambee (4 508 participants en emploi), une recherche Harambee-Bridgespan et des données sectorielles (BPESA).",
+   "limites_methodologiques": "Document de plaidoyer ; le chiffre « plus de 40 % des tâches » des BPO africains est repris d'une source non détaillée ; la projection tourisme (1,28 million d'emplois en 2030) est un scénario sans méthode publiée sur la page.",
+   "statut_acces": "acquis (page complète lue)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Tâches des secteurs BPO et services informatiques africains susceptibles d'être automatisées",
+     "valeur": "plus de 40",
+     "unite": "% des tâches actuelles",
+     "territoire": "Afrique",
+     "periode": "2026",
+     "nature": "prévision (exposition théorique, reprise d'une source tierce)",
+     "passage": "in Africa’s Business Process Outsourcing (BPO) and IT Enabled Services sectors are susceptible to automation.",
+     "traduction_fr": "dans les secteurs africains de l'externalisation des processus métier (BPO) et des services informatiques [plus de 40 % des tâches actuelles] sont susceptibles d'être automatisés.",
+     "fichier_local": "pieces/harambee-youth-economy-ai-2026-02.txt"
+    },
+    {
+     "grandeur": "Croissance du marché sud-africain de l'IA",
+     "valeur": "31",
+     "unite": "% sur un an",
+     "territoire": "Afrique du Sud",
+     "periode": "2023-2024",
+     "nature": "déclaré (source tierce)",
+     "passage": "South Africa’s AI market grew 31% year-on-year between 2023 and 2024.",
+     "traduction_fr": "Le marché sud-africain de l'IA a crû de 31 % sur un an entre 2023 et 2024.",
+     "fichier_local": "pieces/harambee-youth-economy-ai-2026-02.txt"
+    },
+    {
+     "grandeur": "Emplois du tourisme soutenus par l'IA en 2030",
+     "valeur": "jusqu'à 1,28 million, dont 75 000 emplois directs de plus que sans investissement IA",
+     "unite": "emplois",
+     "territoire": "Afrique du Sud",
+     "periode": "2030",
+     "nature": "prévision",
+     "passage": "widespread AI integration anticipated to support up to 1.28 million jobs in the tourism sector by 2030— 75,000 more direct jobs than if no AI investment took place.",
+     "traduction_fr": "une intégration généralisée de l'IA devrait soutenir jusqu'à 1,28 million d'emplois dans le tourisme d'ici 2030, soit 75 000 emplois directs de plus qu'en l'absence d'investissement en IA.",
+     "fichier_local": "pieces/harambee-youth-economy-ai-2026-02.txt"
+    },
+    {
+     "grandeur": "Offres d'emploi en ligne acceptant des candidats sans baccalauréat (matric)",
+     "valeur": "5",
+     "unite": "% des offres",
+     "territoire": "Afrique du Sud",
+     "periode": "2025-2026",
+     "nature": "mesuré",
+     "passage": "Only 5% of online job postings accept non‑matric applicants",
+     "traduction_fr": "Seulement 5 % des offres d'emploi en ligne acceptent des candidats sans matric",
+     "fichier_local": "pieces/harambee-youth-economy-ai-2026-02.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "conclusion de l'institution",
+     "texte": "L'IA transforme le travail d'entrée de gamme plutôt qu'elle ne le supprime, mais les postes juniors répétitifs (service client, saisie, administration) où se concentrent femmes et jeunes sont les plus exposés.",
+     "passage": "Insight 2. AI is reshaping entry-level work rather than eliminating it.",
+     "traduction_fr": "Constat 2. L'IA transforme le travail d'entrée de gamme plutôt qu'elle ne le supprime.",
+     "fichier_local": "pieces/harambee-youth-economy-ai-2026-02.txt"
+    },
+    {
+     "nature": "conclusion de l'institution",
+     "texte": "Deux scénarios : l'IA augmente les travailleurs, ou elle sert à réduire les coûts en retirant les humains ; sans action coordonnée, le second est plus probable et les emplois d'entrée seraient automatisés.",
+     "passage": "AI is used to cut costs by taking humans out of the equation altogether.",
+     "traduction_fr": "[Second scénario :] l'IA est utilisée pour réduire les coûts en retirant complètement les humains de l'équation.",
+     "fichier_local": "pieces/harambee-youth-economy-ai-2026-02.txt"
+    },
+    {
+     "nature": "conclusion de l'institution",
+     "texte": "L'impact de l'IA est inévitable, son caractère inclusif ne l'est pas.",
+     "passage": "Across the economy, AI’s impact is inevitable. Its inclusivity is not.",
+     "traduction_fr": "Dans toute l'économie, l'impact de l'IA est inévitable. Son caractère inclusif ne l'est pas.",
+     "fichier_local": "pieces/harambee-youth-economy-ai-2026-02.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "renforce",
+     "explication": "Plus de 40 % des tâches des BPO africains seraient automatisables, concentrées sur des postes juniors occupés par des jeunes et des femmes."
+    },
+    {
+     "id": "SC-130",
+     "lien": "renforce",
+     "explication": "Harambee pose explicitement deux scénarios (augmentation ou remplacement) dont l'issue dépend de choix coordonnés."
+    },
+    {
+     "id": "SC-021",
+     "lien": "nuance",
+     "explication": "La supervision humaine des agents IA reste jugée essentielle dans le service client complexe, avantage revendiqué par l'Afrique du Sud."
+    }
+   ]
+  },
+  {
+   "id": "DOC-AFR-I3",
+   "titre": "Can the Global Business Services Sector Generate Decent Work in South Africa? (GBS Learning Report)",
+   "titre_fr": "Le secteur des services d'affaires mondiaux peut-il créer du travail décent en Afrique du Sud ?",
+   "auteurs": [
+    "Harambee Youth Employment Accelerator"
+   ],
+   "institutions": [
+    "Harambee Youth Employment Accelerator"
+   ],
+   "date_publication": "2025-11",
+   "url": "https://www.harambee.co.za/wp-content/uploads/2026/04/Can-the-GBS-Sector-Generate-Decent-Work-in-SA.20260211095121648.pdf",
+   "type": "rapport d'étude (méthodes mixtes)",
+   "langue": "anglais",
+   "perimetre_geographique": "Afrique du Sud",
+   "methodologie": "Méthodes mixtes selon les quatre piliers du travail décent de l'OIT : enquête auprès de jeunes placés dans le secteur entre 2023 et 2025, entretiens avec des employeurs, données BPESA.",
+   "limites_methodologiques": "Produit par un intermédiaire qui place des jeunes dans le secteur ; données d'IA uniquement qualitatives (témoignages d'employeurs) ; publié en novembre 2025, avant la montée des agents en 2026.",
+   "statut_acces": "acquis (PDF complet de 14 pages lu)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Croissance de l'emploi dans le secteur GBS",
+     "valeur": "421",
+     "unite": "% de hausse",
+     "territoire": "Afrique du Sud",
+     "periode": "2015-2023",
+     "nature": "mesuré (source Breaking Barriers 2025)",
+     "passage": "The sector has experienced a 421% increase",
+     "traduction_fr": "Le secteur a connu une hausse de 421 % [de l'emploi entre 2015 et 2023].",
+     "fichier_local": "pieces/harambee-gbs-decent-work-2025-11.txt"
+    },
+    {
+     "grandeur": "Nouveaux emplois GBS en 2024",
+     "valeur": "20 518, presque tous pour des jeunes",
+     "unite": "emplois",
+     "territoire": "Afrique du Sud",
+     "periode": "2024",
+     "nature": "déclaré (BPESA, association professionnelle)",
+     "passage": "In 2024 alone,\n20,518 new jobs were added, nearly all of\nthem going to young people (BPESA, 2025).",
+     "traduction_fr": "Pour la seule année 2024, 20 518 nouveaux emplois ont été ajoutés, presque tous occupés par des jeunes (BPESA, 2025).",
+     "fichier_local": "pieces/harambee-gbs-decent-work-2025-11.txt"
+    },
+    {
+     "grandeur": "Taux de chômage élargi des 18-35 ans",
+     "valeur": "55,7",
+     "unite": "%",
+     "territoire": "Afrique du Sud",
+     "periode": "T2 2025",
+     "nature": "mesuré (Stats SA)",
+     "passage": "By the second quarter of\n2025, 55.7% of young people aged 18 to 35\nyears were unemployed",
+     "traduction_fr": "Au deuxième trimestre 2025, 55,7 % des jeunes de 18 à 35 ans étaient au chômage",
+     "fichier_local": "pieces/harambee-gbs-decent-work-2025-11.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "déclaré par des entreprises",
+     "texte": "Selon les employeurs, la numérisation fait passer le secteur des rôles vocaux à des services numériques et d'IA, et des agents de centres d'appel deviennent ingénieurs IA après formation.",
+     "passage": "Our AI engineers\nstarted as contact centre agents.",
+     "traduction_fr": "Nos ingénieurs IA ont commencé comme agents de centre d'appels.",
+     "fichier_local": "pieces/harambee-gbs-decent-work-2025-11.txt"
+    },
+    {
+     "nature": "objectif politique",
+     "texte": "Le plan directeur GBS vise 500 000 emplois en 2030.",
+     "passage": "With the GBS Masterplan targeting 500,000\njobs by 2030",
+     "traduction_fr": "Le plan directeur GBS vise 500 000 emplois d'ici 2030",
+     "fichier_local": "pieces/harambee-gbs-decent-work-2025-11.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "nuance",
+     "explication": "Le secteur reste en 2024 le premier pourvoyeur de premiers emplois formels (20 518 emplois, presque tous jeunes) et les employeurs décrivent une montée vers des rôles IA plutôt qu'une disparition."
+    },
+    {
+     "id": "SC-129",
+     "lien": "renforce",
+     "explication": "Fin 2025, aucune destruction d'emplois liée à l'IA n'est rapportée dans l'externalisation sud-africaine."
+    }
+   ]
+  },
+  {
+   "id": "DOC-AFR-I4",
+   "titre": "AI Made in Africa: Voices from AI businesses across Africa",
+   "titre_fr": "IA fabriquée en Afrique : la parole des entreprises d'IA du continent",
+   "auteurs": [
+    "Abraham Kuuku Sam",
+    "Yonas Gebremichael Difer",
+    "Saba Tiku Beyene",
+    "Hangyul Lee-Song",
+    "Keertana Anandraj",
+    "Brian Muriiki",
+    "Audrey Chebet",
+    "Faith Omoniyi"
+   ],
+   "institutions": [
+    "GIZ (bureau Union africaine, projet AI Made in Africa)",
+    "Briter Bridges"
+   ],
+   "date_publication": "2026-10",
+   "url": "https://www.giz.de/sites/default/files/media/els-document/2026-10/ai-made-africa-voices-ai-businesses-across-africa.pdf",
+   "type": "rapport d'enquête",
+   "langue": "anglais",
+   "perimetre_geographique": "Afrique (5 régions UA)",
+   "methodologie": "Cartographie de 311 entreprises d'IA ; African AI Business Survey 2026 (60 questions, en ligne, 4 langues), réponses d'avril à juillet 2026 : 85 entreprises retenues sur 102 réponses ; entretiens semi-directifs et session de validation avec 16 organisations.",
+   "limites_methodologiques": "Échantillon non exhaustif et auto-sélectionné (75 % d'entreprises « natives IA » contre 44 % dans la cartographie) ; Afrique du Nord et centrale sous-représentées ; nombre de réponses variable selon les questions.",
+   "statut_acces": "acquis (PDF complet lu en bonne partie)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Entreprises citant le coût du cloud et du calcul comme premier poste de coût",
+     "valeur": "65",
+     "unite": "% des entreprises interrogées",
+     "territoire": "Afrique",
+     "periode": "avril-juillet 2026",
+     "nature": "déclaré par les entreprises",
+     "passage": "65% of surveyed\nAI businesses cite cloud and compute costs\nas their single highest cost ahead of data\nacquisition.",
+     "traduction_fr": "65 % des entreprises d'IA interrogées citent le coût du cloud et du calcul comme leur premier poste de coût, devant l'acquisition de données.",
+     "fichier_local": "pieces/giz-ai-made-in-africa-2026-10.txt"
+    },
+    {
+     "grandeur": "Entreprises citant la confiance et la culture IA des clients comme frein",
+     "valeur": "65",
+     "unite": "% des entreprises interrogées",
+     "territoire": "Afrique",
+     "periode": "2026",
+     "nature": "déclaré par les entreprises",
+     "passage": "65% of businesses cite customer trust/literacy as the top barrier to scaling.",
+     "traduction_fr": "65 % des entreprises citent la confiance et la culture IA des clients comme premier frein à leur croissance.",
+     "fichier_local": "pieces/giz-ai-made-in-africa-2026-10.txt"
+    },
+    {
+     "grandeur": "Entreprises d'IA employant 250 personnes ou plus",
+     "valeur": "2",
+     "unite": "% des entreprises interrogées",
+     "territoire": "Afrique",
+     "periode": "2026",
+     "nature": "déclaré par les entreprises",
+     "passage": "only 2% employ 250 or\nmore people.",
+     "traduction_fr": "seulement 2 % emploient 250 personnes ou plus.",
+     "fichier_local": "pieces/giz-ai-made-in-africa-2026-10.txt"
+    },
+    {
+     "grandeur": "Demande de subventions R&D et calcul",
+     "valeur": "62 ; harmonisation des flux de données transfrontaliers 49",
+     "unite": "% des entreprises interrogées",
+     "territoire": "Afrique",
+     "periode": "2026",
+     "nature": "déclaré par les entreprises",
+     "passage": "R&D and compute\nsubsidies (62%) and cross-border data harmonisation (49%) are two of the highest priority interventions.",
+     "traduction_fr": "les subventions à la R&D et au calcul (62 %) et l'harmonisation des données transfrontalières (49 %) sont deux des interventions les plus prioritaires.",
+     "fichier_local": "pieces/giz-ai-made-in-africa-2026-10.txt"
+    },
+    {
+     "grandeur": "Taille de l'échantillon analysé",
+     "valeur": "85 sur 102",
+     "unite": "réponses",
+     "territoire": "Afrique",
+     "periode": "avril-juillet 2026",
+     "nature": "mesuré",
+     "passage": "out of 102 responses, 85 responses from unique\nAI businesses operating in Africa were used for\nanalysis.",
+     "traduction_fr": "sur 102 réponses, 85 réponses d'entreprises d'IA distinctes opérant en Afrique ont été analysées.",
+     "fichier_local": "pieces/giz-ai-made-in-africa-2026-10.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "conclusion des auteurs",
+     "texte": "L'essentiel du calcul se fait sur des serveurs étrangers facturés en devises, ce qui crée une asymétrie entre coûts mondiaux et prix de vente locaux.",
+     "passage": "the vast majority of\nAI computation is happening on foreign\nservers, and access to them is denominated\nin foreign currencies.",
+     "traduction_fr": "la grande majorité des calculs d'IA s'effectue sur des serveurs étrangers, dont l'accès est libellé en devises étrangères.",
+     "fichier_local": "pieces/giz-ai-made-in-africa-2026-10.txt"
+    },
+    {
+     "nature": "conclusion des auteurs",
+     "texte": "La pénurie de talents IA est structurelle : l'Afrique détient 1 à 3 % du vivier mondial.",
+     "passage": "AI talent scarcity is a structural\nproblem. Africa holds just 1–3% of the\nglobal AI talent pool",
+     "traduction_fr": "La pénurie de talents en IA est un problème structurel. L'Afrique ne détient que 1 à 3 % du vivier mondial de talents en IA",
+     "fichier_local": "pieces/giz-ai-made-in-africa-2026-10.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-066",
+     "lien": "renforce",
+     "explication": "65 % des entreprises d'IA africaines déclarent le cloud et le calcul, surtout hébergés à l'étranger, comme premier coût."
+    },
+    {
+     "id": "SC-027",
+     "lien": "renforce",
+     "explication": "Les entreprises en croissance superposent données propres et réglages à des fondations open source pour maîtriser les coûts."
+    },
+    {
+     "id": "SC-138",
+     "lien": "renforce",
+     "explication": "65 % des entreprises citent le manque de confiance et de culture IA des clients comme premier frein."
+    },
+    {
+     "id": "SC-124",
+     "lien": "renforce",
+     "explication": "Moins de 1 % de la capacité mondiale des centres de données pour environ 18 % de la population, selon le rapport."
+    }
+   ]
+  },
+  {
+   "id": "DOC-AFR-I5",
+   "titre": "National Artificial Intelligence Strategy (September 2025)",
+   "titre_fr": "Stratégie nationale d'intelligence artificielle du Nigeria (septembre 2025)",
+   "auteurs": [
+    "Federal Ministry of Communications, Innovation and Digital Economy (FMCIDE)"
+   ],
+   "institutions": [
+    "FMCIDE",
+    "NITDA",
+    "NCAIR"
+   ],
+   "date_publication": "2025-09-19",
+   "url": "https://ncair.nitda.gov.ng/wp-content/uploads/2025/09/National-Artificial-Intelligence-Strategy-19092025.pdf",
+   "type": "texte officiel de stratégie",
+   "langue": "anglais",
+   "perimetre_geographique": "Nigeria",
+   "methodologie": "Document de politique publique élaboré avec ateliers, entretiens et contributions (Lagos Business School, Data Science Nigeria, NITDA, NCC).",
+   "limites_methodologiques": "Objectifs politiques sans données de suivi publiées ; de nombreux chiffres repris de cabinets (PwC, McKinsey, IFC) ; aucun rapport de mise en œuvre 2026 trouvé.",
+   "statut_acces": "acquis (PDF de 81 pages lu en partie : objectifs, emploi, énergie)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Objectif de baisse du chômage par la formation IA des jeunes",
+     "valeur": "−5 points de chômage ; 70 % des 16-35 ans formés",
+     "unite": "points de pourcentage / % des jeunes actifs",
+     "territoire": "Nigeria",
+     "periode": "horizon de la stratégie",
+     "nature": "objectif politique",
+     "passage": "Nigeria aims to reduce unemployment by five percentage points by equipping at least 70% of\nNigeria’s young workforce (16-35 years, including 50% of women",
+     "traduction_fr": "Le Nigeria vise à réduire le chômage de cinq points en dotant au moins 70 % de sa main-d'œuvre jeune (16-35 ans, dont 50 % de femmes) de compétences en IA",
+     "fichier_local": "pieces/nigeria-nais-2025-09.txt"
+    },
+    {
+     "grandeur": "Professionnels de l'informatique spécialisés en IA et robotique",
+     "valeur": "3",
+     "unite": "% des professionnels IT",
+     "territoire": "Nigeria",
+     "periode": "non daté",
+     "nature": "déclaré (entretien du président de la Nigeria Computer Society)",
+     "passage": "only 3% of IT professionals focus on AI and robotics.",
+     "traduction_fr": "seulement 3 % des professionnels de l'informatique se consacrent à l'IA et à la robotique.",
+     "fichier_local": "pieces/nigeria-nais-2025-09.txt"
+    },
+    {
+     "grandeur": "Plafond de dépendance des grappes de calcul IA au réseau national",
+     "valeur": "moins de 50",
+     "unite": "% de l'électricité nécessaire",
+     "territoire": "Nigeria",
+     "periode": "horizon de la stratégie",
+     "nature": "objectif politique",
+     "passage": "existing national grid to less than 50% of the power needed for each cluster",
+     "traduction_fr": "[maintenir la dépendance au] réseau national existant à moins de 50 % de l'électricité nécessaire à chaque grappe",
+     "fichier_local": "pieces/nigeria-nais-2025-09.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "objectif politique",
+     "texte": "La stratégie prévoit une étude prospective des métiers les plus exposés à l'automatisation et des réformes protégeant les travailleurs (reconversion, allocations chômage, partage du travail, réduction du temps de travail).",
+     "passage": "Examples include protecting workers' rights through\nretraining programmes, tailored unemployment benefits, and policies encouraging job sharing\nand reduced work hours.",
+     "traduction_fr": "Exemples : protéger les droits des travailleurs par des programmes de reconversion, des allocations chômage adaptées et des politiques favorisant le partage du travail et la réduction du temps de travail.",
+     "fichier_local": "pieces/nigeria-nais-2025-09.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-055",
+     "lien": "renforce",
+     "explication": "La stratégie limite à moins de 50 % la part du réseau national dans l'alimentation des grappes de calcul IA, signe d'un réseau jugé insuffisant."
+    },
+    {
+     "id": "SC-073",
+     "lien": "renforce",
+     "explication": "Le Nigeria fonde sa stratégie sur sa jeunesse et vise 70 % des 16-35 ans formés à l'IA."
+    },
+    {
+     "id": "SC-130",
+     "lien": "renforce",
+     "explication": "La stratégie inscrit le partage du travail et la réduction du temps de travail parmi les réponses possibles."
+    }
+   ]
+  },
+  {
+   "id": "DOC-AFR-I6",
+   "titre": "The Mobile Economy Africa 2026",
+   "titre_fr": "L'économie mobile en Afrique 2026",
+   "auteurs": [
+    "GSMA Intelligence"
+   ],
+   "institutions": [
+    "GSMA"
+   ],
+   "date_publication": "2026-06-16",
+   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/wp-content/uploads/2026/06/The-Mobile-Economy-Africa-2026.pdf",
+   "type": "rapport d'une association professionnelle (synthèse publique)",
+   "langue": "anglais",
+   "perimetre_geographique": "Afrique",
+   "methodologie": "Estimations GSMA Intelligence (couverture, connexions, contribution économique), enquête GSMA auprès d'opérateurs.",
+   "limites_methodologiques": "Association des opérateurs, intérêt à valoriser le secteur ; le PDF public ne contient que la synthèse (6 pages), le rapport complet est derrière une inscription ; aucune mesure d'usage de l'IA par la population.",
+   "statut_acces": "acquis (partiel (synthèse publique de 6 pages lue en entier ; rapport complet non lu))",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Écart d'usage : population couverte par le haut débit mobile mais non connectée",
+     "valeur": "63",
+     "unite": "% de la population",
+     "territoire": "Afrique",
+     "periode": "2025",
+     "nature": "mesuré (estimation GSMA)",
+     "passage": "63% of the population covered by mobile broadband but not yet\nonline.",
+     "traduction_fr": "63 % de la population est couverte par le haut débit mobile mais n'est pas encore en ligne.",
+     "fichier_local": "pieces/gsma-mobile-economy-africa-2026.txt"
+    },
+    {
+     "grandeur": "Contribution du mobile à l'économie",
+     "valeur": "240 milliards $ (7,8 % du PIB), 13 millions d'emplois",
+     "unite": "milliards $ / emplois",
+     "territoire": "Afrique",
+     "periode": "2025",
+     "nature": "mesuré (estimation GSMA)",
+     "passage": "In 2025, mobile\ntechnologies and services generated $240 billion in economic\nvalue across Africa (equivalent to 7.8% of regional GDP), supporting\napproximately 13 million jobs",
+     "traduction_fr": "En 2025, les technologies et services mobiles ont généré 240 milliards $ de valeur économique en Afrique (7,8 % du PIB régional) et soutenu environ 13 millions d'emplois",
+     "fichier_local": "pieces/gsma-mobile-economy-africa-2026.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "déclaré par des entreprises",
+     "texte": "Les opérateurs codéveloppent des modèles de langue africains, la plupart des plus de 2 000 langues du continent étant absentes des systèmes d'IA mondiaux.",
+     "passage": "with over 2,000 languages that are mostly absent\nfrom global AI systems.",
+     "traduction_fr": "avec plus de 2 000 langues en grande partie absentes des systèmes d'IA mondiaux.",
+     "fichier_local": "pieces/gsma-mobile-economy-africa-2026.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-124",
+     "lien": "renforce",
+     "explication": "63 % de la population couverte n'est pas en ligne : la fracture d'usage précède celle de l'IA."
+    },
+    {
+     "id": "SC-142",
+     "lien": "renforce",
+     "explication": "Le principal frein n'est plus la couverture mais l'usage (63 % couverts non connectés contre 9 % non couverts)."
+    }
+   ]
+  },
+  {
+   "id": "DOC-AFR-I7",
+   "titre": "AI and the African Gig Economy: Assessing the Applicability of Employment Laws for Data Annotators and Platform Workers",
+   "titre_fr": "L'IA et l'économie des petits boulots en Afrique : le droit du travail s'applique-t-il aux annotateurs de données et aux travailleurs des plateformes ?",
+   "auteurs": [
+    "CIPIT (Irene Makau, Natasha Karanja ; édition Florence Ogonjo)"
+   ],
+   "institutions": [
+    "Centre for Intellectual Property and Information Technology Law (CIPIT), Strathmore University"
+   ],
+   "date_publication": "2025-11",
+   "url": "https://cipit.org/wp-content/uploads/2025/11/AI-and-the-African-Gig-Economy.pdf",
+   "type": "rapport d'analyse juridique",
+   "langue": "anglais",
+   "perimetre_geographique": "Kenya, Nigeria",
+   "methodologie": "Analyse du droit du travail kényan et nigérian, jurisprudence et études de cas, avec données de seconde main (KEPSA 2023, TIME 2023, Ajira).",
+   "limites_methodologiques": "Pas d'enquête propre ; chiffres repris d'autres sources, certains anciens (2019-2023) ; date antérieure à 2026.",
+   "statut_acces": "acquis (PDF lu en bonne partie)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Main-d'œuvre numérique à la tâche au Kenya",
+     "valeur": "638 400 (2019) à plus de 2,4 millions (2023), 60 % de jeunes",
+     "unite": "travailleurs",
+     "territoire": "Kenya",
+     "periode": "2019-2023",
+     "nature": "mesuré (source KEPSA, reprise)",
+     "passage": "The dig-\nital gig workforce in Kenya grew from\napproximately 638,400 workers in 2019\nto over 2.4 million in 2023, with 60%\nbeing the youth",
+     "traduction_fr": "La main-d'œuvre numérique à la tâche au Kenya est passée d'environ 638 400 travailleurs en 2019 à plus de 2,4 millions en 2023, dont 60 % de jeunes",
+     "fichier_local": "pieces/cipit-ai-african-gig-economy-2025.txt"
+    },
+    {
+     "grandeur": "Annotateurs de données disposant d'une protection contractuelle formelle",
+     "valeur": "10 (contre plus de 80 % des travailleurs de plateforme dans l'UE)",
+     "unite": "%",
+     "territoire": "Afrique (comparaison UE)",
+     "periode": "2025",
+     "nature": "déclaré (source tierce)",
+     "passage": "data annotators lags. Only 10% of such\nhave formal protection in contract,",
+     "traduction_fr": "[la protection des] annotateurs de données est en retard. Seuls 10 % d'entre eux ont une protection contractuelle formelle,",
+     "fichier_local": "pieces/cipit-ai-african-gig-economy-2025.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "conclusion des auteurs",
+     "texte": "La requalification des annotateurs en indépendants les exclut du salaire minimum, des congés et de la sécurité sociale ; leur protection est une condition d'une IA éthique.",
+     "passage": "Central to this is the misclassification of\ngig workers as independent contractors",
+     "traduction_fr": "Au cœur de ce problème se trouve la classification erronée des travailleurs à la tâche comme entrepreneurs indépendants",
+     "fichier_local": "pieces/cipit-ai-african-gig-economy-2025.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-136",
+     "lien": "renforce",
+     "explication": "Seuls 10 % des annotateurs auraient une protection contractuelle et la majorité est classée indépendante."
+    }
+   ]
+  }
+ ],
+ "inaccessibles": [
+  {
+   "url": "https://www.imf.org/-/media/files/publications/dp/2026/english/upaiea.pdf",
+   "cause": "403 au téléchargement direct, fichier trop volumineux pour la lecture indirecte. Document repéré : FMI, Departmental Paper 2026/013, « Unlocking the Potential: AI in Sub-Saharan Africa », 21/07/2026 ; seuls le titre, les auteurs et la question centrale ont été vus."
+  },
+  {
+   "url": "https://www.imf.org/fr/news/articles/2026/07/21/cf-africa-can-grow-faster-with-ai-if-it-moves-now",
+   "cause": "403 au téléchargement direct ; lecture indirecte sous forme de résumé seulement (0,2 % de PIB sur dix ans aux conditions actuelles, environ 4 % dans le scénario optimiste), texte exact non obtenu."
+  },
+  {
+   "url": "https://www.imf.org/en/publications/reo/ssa",
+   "cause": "Perspectives économiques régionales FMI d'octobre 2026 (« Resilient Growth, Clouded Outlook ») : aucun chapitre IA trouvé, connu seulement par la presse."
+  },
+  {
+   "url": "https://repository.uneca.org/server/api/core/bitstreams/c39103cd-b983-491f-b342-3980ee2ad649/content",
+   "cause": "Échec du certificat TLS du site de la CEA. Economic Report on Africa 2026 (« Growth through Innovation: Harnessing Data and Frontier Technologies », avril 2026) non lu."
+  },
+  {
+   "url": "https://www.afdb.org/en/knowledge/publications/african-economic-outlook",
+   "cause": "African Economic Outlook 2026 (mai 2026) consacré au financement du développement : aucune publication IA trouvée dans l'AEO 2026. Le chiffre BAD de 1 000 milliards $ et de 35 à 40 millions d'emplois (scénario « full activation », rapport 2025) n'est lu qu'à travers la Banque mondiale."
+  },
+  {
+   "url": "https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf",
+   "cause": "Échec du certificat TLS, puis erreur 503. Economic Survey 2026 du KNBS non lu. La presse cite 822 100 emplois créés en 2025, dont plus de 87 % informels, et une baisse des emplois liés au programme Jitume (8 062 à 6 200)."
+  },
+  {
+   "url": "https://www.centralbank.go.ke/uploads/banking_sector_reports/595566510_Survey%20on%20Artificial%20Intelligence%20in%20the%20Banking%20Sector.pdf",
+   "cause": "404 ou redirection. Enquête de la Banque centrale du Kenya sur l'IA dans le secteur bancaire (juillet 2025) non lue."
+  },
+  {
+   "url": "https://moc.gov.gh/2026/04/24/ghana-launches-national-ai-strategy-to-drive-digital-transformation-and-economic-growth/",
+   "cause": "Erreur SSL, puis 503. La stratégie nationale d'IA du Ghana 2025-2035 (lancée le 24/04/2026) n'a pas été lue."
+  },
+  {
+   "url": "https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use",
+   "cause": "403. PNUD, infrastructures locales de calcul IA dans six pays africains : non lu."
+  },
+  {
+   "url": "https://www.afrobarometer.org/",
+   "cause": "Aucune publication trouvée sur l'IA (enquêtes 2026 sur le numérique et la sécurité en ligne sans question IA). Seul document lié : des règles internes d'usage de l'IA par les auteurs (octobre 2026). Communiqué consulté et conservé : pieces/afrobarometer-digital-safety-2026-02.txt."
+  },
+  {
+   "url": "https://researchictafrica.net/2026/06/24/after-access-surveys-what-to-expect-in-2026/",
+   "cause": "Résultats non encore publiés. Le volet After Access 2026 (Kenya, Rwanda) comporte le premier module IA, sur la fréquence d'usage, la compétence et la perception des pertes d'emplois, mais les données sont annoncées pour plus tard (pieces/ria-after-access-2026.txt)."
+  },
+  {
+   "url": "https://au.int/en/documents/20240809/continental-artificial-intelligence-strategy",
+   "cause": "Aucune publication trouvée sur un suivi 2026 de la stratégie continentale d'IA de l'UA. Un indice africain de préparation et une revue à mi-parcours sont annoncés pour 2027."
+  },
+  {
+   "url": "https://smartafrica.org/",
+   "cause": "Aucune publication trouvée sur l'IA en 2026 (Smart Africa, AUDA-NEPAD)."
+  },
+  {
+   "url": "https://www.resbank.co.za/en/home/publications/working-papers",
+   "cause": "Aucune publication trouvée sur l'IA et l'emploi à la Banque de réserve sud-africaine en 2026 (seul document voisin : un working paper 2026 sur le climat et le marché du travail)."
+  },
+  {
+   "url": "https://www.statssa.gov.za/publications/P0211/",
+   "cause": "QLFS T3 2026 (10/11/2026) non lu à la source. Selon la presse : chômage de 33,7 % et 47,3 % chez les jeunes. Stats SA ne publie aucune mesure de l'IA."
+  },
+  {
+   "url": "https://www.bpesa.org.za/",
+   "cause": "Aucun rapport primaire de la BPESA sur l'IA trouvé. Ses chiffres (26 346 emplois offshore en 2025, conférence de novembre 2026) ne sont connus que par la presse."
+  },
+  {
+   "url": "https://www.ilo.org/publications/disruption-without-dividend-how-digital-divide-and-task-differences-split",
+   "cause": "Lu (OIT WP 166, mars 2026) mais non retenu comme document du lot : étude mondiale, probablement déjà à l'origine de SC-135. Ses données africaines (Mali) sont reprises par la Banque mondiale (DOC-AFR-I1)."
+  },
+  {
+   "url": "https://www.ncs.gov.ng/ ; https://nigerianstat.gov.ng/ ; https://www.cbn.gov.ng/",
+   "cause": "Aucune publication trouvée sur l'IA en 2026 au Nigeria (NBS, Banque centrale), dans le temps imparti."
+  }
+ ],
+ "contradictions": [
+  {
+   "texte": "Ampleur du dividende de l'IA : le scénario « full activation » de la BAD (1 000 milliards $ de PIB en 2035, 35 à 40 millions d'emplois numériques) contre 0,2 à 4 % de PIB cumulé sur dix ans au niveau de préparation actuel (FMI, repris par la Banque mondiale). Le second reconnaît qu'il suppose déjà une adoption plus rapide que ce que permettent les infrastructures.",
+   "sources": [
+    "DOC-AFR-I1"
+   ]
+  },
+  {
+   "texte": "Exposition de l'externalisation : Harambee juge plus de 40 % des tâches des BPO africains automatisables, alors que la Banque mondiale estime à 2,6 % les emplois subsahariens à risque d'automatisation à court terme. Les deux mesures n'ont pas la même échelle (secteur ou ensemble de l'emploi, tâches ou emplois), mais les messages divergent.",
+   "sources": [
+    "DOC-AFR-I2",
+    "DOC-AFR-I1"
+   ]
+  },
+  {
+   "texte": "Dans la Banque mondiale elle-même, le risque d'automatisation est de 2,6 % des emplois dans la synthèse (Afrique subsaharienne) et de 4,5 % dans le corps du texte (économies en développement), avec un potentiel d'augmentation de 15,2 % ou de 16,2 %.",
+   "sources": [
+    "DOC-AFR-I1"
+   ]
+  },
+  {
+   "texte": "Les employeurs de l'externalisation sud-africaine décrivent une montée des agents vers des rôles IA (DOC-AFR-I3), alors que Harambee, en 2026, voit les postes juniors répétitifs comme les plus exposés et juge le scénario de remplacement plus probable sans action coordonnée (DOC-AFR-I2).",
+   "sources": [
+    "DOC-AFR-I3",
+    "DOC-AFR-I2"
+   ]
+  }
+ ],
+ "bilan": [
+  "Établi (mesuré) : au T1 2026, 7,2 % (Rwanda) à 23,1 % (Afrique du Sud) des 15-64 ans utilisaient l'IA générative, et la diffusion progresse moins vite qu'en Asie (+1,35 point contre +1,93).",
+  "Établi : la fracture du calcul est chiffrée : 0,6 % de la capacité mondiale des centres de données pour 18 % de la population, 5 % de centres prêts pour l'IA, 65 % des entreprises d'IA africaines payant d'abord le cloud étranger.",
+  "Établi (prévision d'institutions) : la Banque mondiale juge le risque d'automatisation faible (2,6 % des emplois) et voit d'abord le risque d'une captation des gains par les plus instruits et connectés (au Mali, 1,2 % des travailleurs sont exposés et connectés).",
+  "Manquant : aucune mesure publique africaine d'un effet de l'IA sur l'emploi, ni sur l'externalisation (BPESA, Stats SA, KNBS, banques centrales), ni sur le travail des données en 2026 en dehors de l'enquête WageIndicator déjà lue. Le premier module IA d'une enquête représentative (RIA After Access, Kenya et Rwanda) n'est pas encore publié.",
+  "Manquant : aucune publication trouvée sur l'IA chez Afrobarometer, Smart Africa, AUDA-NEPAD ni dans l'African Economic Outlook 2026, et aucun suivi 2026 de la stratégie continentale de l'UA. Les textes du FMI, de la CEA, du KNBS, de la Banque centrale du Kenya et du Ghana sont restés inaccessibles (blocages 403 ou TLS)."
+ ]
+}
