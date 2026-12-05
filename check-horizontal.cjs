@@ -51,6 +51,9 @@ assert.equal(ret,73);
 {const AJ=CF0.ajouts_2026_12_05||{};let n=0;for(const [id,l] of Object.entries(AJ.liens||{})){assert.deepEqual(data.ev[id].vei.map(x=>x.d),l.map(x=>x.document),id);n+=l.length;}
  assert.equal(Object.values(data.ev).reduce((a,e)=>a+(e.vei||[]).length,0),n);
  const de=fs.existsSync('dist/exports-v13/documents_evenements.csv')?fs.readFileSync('dist/exports-v13/documents_evenements.csv','utf8').split(/\r?\n/).filter(x=>/;2026-12-05$/.test(x)).length:0;assert.equal(de,n,'documents_evenements.csv');
+ {let m=0;for(const [id,l] of Object.entries(AJ.contradictions||{})){assert.deepEqual(data.ev[id].ctr.map(x=>x.c),l.map(x=>x.contradiction),id);m+=l.length;}
+  assert.equal(Object.values(data.ev).reduce((a,e)=>a+(e.ctr||[]).length,0),m);
+  const ce=fs.existsSync('dist/exports-v13/contradictions_evenements.csv')?fs.readFileSync('dist/exports-v13/contradictions_evenements.csv','utf8').split(/\r?\n/).filter(x=>/;2026-12-05$/.test(x)).length:0;assert.equal(ce,m,'contradictions_evenements.csv');}
  for(const [id,l] of Object.entries(AJ.sources||{}))for(const s of l)assert(data.ev[id].src.some(x=>x.c===s.code&&x.aj),id+' '+s.code);
  for(const [id,l] of Object.entries(AJ.consequences||{}))for(const c of l)assert(data.ev[id][c.sens==='positive'?'pos':'neg'].some(x=>x.id===c.id&&x.t===c.texte),c.id);
  for(const [id,l] of Object.entries(AJ.ampleurs||{}))for(const g of l)assert(data.ev[id].gr.some(x=>x.g===g.grandeur&&x.v===g.valeur&&x.aj),id+' '+g.grandeur);

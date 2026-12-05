@@ -101,7 +101,7 @@
    "niveau_de_la_population",
    "nature"
   ],
-  "lignes": 444
+  "lignes": 454
  },
  "impacts_chiffres.csv": {
   "champs": [
@@ -113,7 +113,7 @@
    "formule",
    "note"
   ],
-  "lignes": 259
+  "lignes": 265
  },
  "evenement_acteurs.csv": {
   "champs": [
@@ -166,7 +166,7 @@
    "url",
    "fichier"
   ],
-  "lignes": 1136
+  "lignes": 1167
  },
  "informations_manquantes.csv": {
   "champs": [
@@ -570,7 +570,20 @@
    "explication",
    "date"
   ],
-  "lignes": 349,
+  "lignes": 396,
   "description": "Liens entre documents de la veille et événements (renforce, fragilise, nuance, mesure directe, contexte), avec passage vérifié."
+ },
+ "contradictions_evenements.csv": {
+  "champs": [
+   "contradiction",
+   "famille_de_veille",
+   "hypothese",
+   "evenement",
+   "comparabilite",
+   "explication",
+   "date"
+  ],
+  "lignes": 60,
+  "description": "Contradictions (hypothèses confrontées aux sources, contradictions.csv) rattachées aux événements qu’elles touchent."
  }
 }

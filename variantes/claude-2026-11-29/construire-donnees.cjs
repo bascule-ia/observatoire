@@ -57,7 +57,9 @@ for(const [id,e] of Object.entries(E)){
     attr:e.part_attribuable_a_l_ia,inc:fix(C.inconnu,id,e.ce_qui_reste_inconnu),dur:e.duree_des_effets,
     act:(e.acteurs||[]).map(a=>{const m=pickActor(a,e);m.rows.forEach(i=>usedRows.add(i));const x=D.actors[m.row]||{};return {c:a.code,r:a.role,n:TIT_RET(id,a.code,a.titulaire_affiche),l:x.levier_ou_decision_disponible||'',v:a.date_de_verification,row:m.row,mt:m.mt,dv:RET(id,a.code)?[]:[...new Set(m.dv.map(SANS_NOM))],alt:RET(id,a.code)?[]:m.alt,ret:RET(id,a.code)?1:0,vm:MENTION(id,a.code,TIT_RET(id,a.code,a.titulaire_affiche))}}),
     src:BC.refs({id},e.sources).map(s=>{const k=refIdx[s.code]||{};const rr=LIEN_RETIRE(k.u);return {c:s.code,l:s.libelle,o:s.organisme_ou_source,n:s.nature,lim:s.limite,u:rr?null:(k.u||null),ur:rr?1:0}}).concat(AJ(id).sources.map(s=>({c:s.code,l:s.libelle,o:s.organisme_ou_source,n:s.nature,lim:s.limite,u:LIEN_RETIRE(s.url)?null:(s.url||null),ur:LIEN_RETIRE(s.url)?1:0,aj:s.date}))),
-    vei:AJ(id).liens.map(l=>({d:l.document,t:l.titre,u:l.url||null,l:l.lien,g:l.grandeur,v:l.valeur,un:l.unite,n:l.nature,te:l.territoire,cp:l.comparabilite,p:l.passage,x:l.explication,aj:l.date}))};
+    vei:AJ(id).liens.map(l=>({d:l.document,t:l.titre,u:l.url||null,l:l.lien,g:l.grandeur,v:l.valeur,un:l.unite,n:l.nature,te:l.territoire,cp:l.comparabilite,p:l.passage,x:l.explication,aj:l.date})),
+    // Contradictions de contradictions.csv rattachées à l'événement (contradictions_evenements.csv, lot I du 5 décembre 2026).
+    ctr:(AJ(id).contradictions||[]).map(c=>({c:c.contradiction,h:c.hypothese,f:c.famille_de_veille,po:c.pour,co:c.contre,cp:c.comparabilite,x:c.explication,aj:c.date}))};
 }
 // chemins
 const chem={};const evChem={};
