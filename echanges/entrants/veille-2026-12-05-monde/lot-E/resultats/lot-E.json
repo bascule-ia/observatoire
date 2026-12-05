@@ -1,0 +1,873 @@
+{
+ "famille": "MONDE-E-2026-12-05",
+ "date_exploration": "2026-12-05",
+ "documents": [
+  {
+   "id": "DOC-MONDE-E1",
+   "titre": "Índice Latinoamericano de Inteligencia Artificial (ILIA) 2026",
+   "titre_fr": "Indice latino-américain de l'intelligence artificielle (ILIA) 2026",
+   "auteurs": [
+    "Álvaro Soto",
+    "Rodrigo Durán",
+    "Antonia Moreno",
+    "Sandra Peralta",
+    "Sebastián Rovira",
+    "Valeria Jordán",
+    "Laura Poveda (coord.)"
+   ],
+   "institutions": [
+    "CEPAL (Commission économique pour l'Amérique latine et les Caraïbes)",
+    "CENIA (Centre national d'intelligence artificielle, Chili)"
+   ],
+   "date_publication": "2026-10-20",
+   "url": "https://repositorio.cepal.org/server/api/core/bitstreams/7fa5f56a-cc23-4468-ad32-089c7c5ccbdc/content",
+   "type": "indice composite / rapport institutionnel (Documentos de Proyectos LC/TS.2026/97)",
+   "langue": "espagnol",
+   "perimetre_geographique": "20 pays d'Amérique latine et des Caraïbes, comparés à Allemagne, Espagne, Estonie, Portugal, Singapour",
+   "methodologie": "Indice composite de 126 sous-indicateurs (27 nouveaux) en trois dimensions (facteurs habilitants ; recherche, développement et adoption ; gouvernance), agrégeant statistiques officielles, données LinkedIn, GitHub, enquêtes d'entreprises nationales ; encadré CENIA-Workhelix sur le potentiel d'accélération par l'IA générative des 100 professions les plus courantes (Argentine, Chili, Colombie, Uruguay, Mexique).",
+   "limites_methodologiques": "L'adoption en entreprise est une moyenne simple d'estimations nationales hétérogènes ; le talent IA est mesuré via LinkedIn (biais de couverture) ; l'encadré sur le travail mesure un potentiel d'accélération, pas un effet observé ; date de publication tirée du communiqué cité par la recherche (non relu, site cepal.org bloqué).",
+   "statut_acces": "acquis (PDF complet de 276 p. téléchargé depuis le dépôt CEPAL ; résumé exécutif, principaux résultats et encadré travail lus)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Score ILIA 2026 du Chili (1er)",
+     "valeur": "71,4",
+     "unite": "points sur 100",
+     "territoire": "Chili",
+     "periode": "2026",
+     "nature": "mesuré (indice composite)",
+     "passage": "Chile\n\n71,4",
+     "traduction_fr": "Chili 71,4",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "grandeur": "Score ILIA 2026 du Brésil (2e)",
+     "valeur": "68,4",
+     "unite": "points sur 100",
+     "territoire": "Brésil",
+     "periode": "2026",
+     "nature": "mesuré (indice composite)",
+     "passage": "Brasil\n\n68,4",
+     "traduction_fr": "Brésil 68,4",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "grandeur": "Part des GPU de la région situées au Brésil",
+     "valeur": "87,7",
+     "unite": "%",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "mesuré",
+     "passage": "Brasil concentra el 87,7% de las GPU y",
+     "traduction_fr": "Le Brésil concentre 87,7 % des GPU et",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "grandeur": "GPU par million d'habitants dans les pays extrarégionaux comparés, rapporté à la région",
+     "valeur": "29",
+     "unite": "fois plus",
+     "territoire": "pays de comparaison vs ALC",
+     "periode": "2026",
+     "nature": "mesuré",
+     "passage": "cerca de 29 veces más GPU por millón de habitantes",
+     "traduction_fr": "environ 29 fois plus de GPU par million d'habitants",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "grandeur": "Adoption de l'IA par les grandes entreprises",
+     "valeur": "27,6",
+     "unite": "% des grandes entreprises",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "mesuré (agrégation d'enquêtes nationales)",
+     "passage": "Mientras el 27,6% de las grandes empresas ha incorporado IA",
+     "traduction_fr": "Alors que 27,6 % des grandes entreprises ont intégré l'IA",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "grandeur": "Adoption de l'IA par les petites entreprises",
+     "valeur": "6,8",
+     "unite": "% des petites entreprises",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "mesuré (agrégation d'enquêtes nationales)",
+     "passage": "proporción disminuye al 12,8% entre las medianas y al 6,8% entre las pequeñas",
+     "traduction_fr": "la proportion tombe à 12,8 % chez les moyennes et 6,8 % chez les petites",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "grandeur": "Adoption de l'IA par les entreprises, moyenne simple des estimations nationales",
+     "valeur": "9,1",
+     "unite": "% des entreprises",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "mesuré (agrégation d'enquêtes nationales)",
+     "passage": "estimaciones nacionales alcanza el 9,1% de las empresas",
+     "traduction_fr": "les estimations nationales atteignent 9,1 % des entreprises",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "grandeur": "Population de 15 à 64 ans utilisant activement l'IA générative",
+     "valeur": "16,1",
+     "unite": "% (moyenne) ; 25,1 % au Costa Rica",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "mesuré",
+     "passage": "el 16,1%\nde la población de 15 a 64 años utiliza activamente estas herramientas",
+     "traduction_fr": "16,1 % de la population de 15 à 64 ans utilise activement ces outils",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "grandeur": "Compétences IA dans la population active inscrite sur LinkedIn",
+     "valeur": "0,27",
+     "unite": "% (0,17 % chez les femmes)",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "mesuré (données LinkedIn)",
+     "passage": "las habilidades en IA alcanzan en promedio al 0,27% de",
+     "traduction_fr": "les compétences en IA atteignent en moyenne 0,27 % de",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "grandeur": "Pays dotés d'une stratégie nationale d'IA en vigueur ou en préparation",
+     "valeur": "85",
+     "unite": "% des 20 pays",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "mesuré (recensement des textes)",
+     "passage": "El 85% de los países cuenta con una estrategia nacional de",
+     "traduction_fr": "85 % des pays disposent d'une stratégie nationale",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "grandeur": "Usage de Claude Code par des chercheurs et développeurs de la communauté CENIA",
+     "valeur": "31,9",
+     "unite": "% des 47 répondants",
+     "territoire": "Chili (communauté CENIA)",
+     "periode": "2026",
+     "nature": "déclaré (petite enquête non représentative)",
+     "passage": "Claude Code (31,9%)",
+     "traduction_fr": "Claude Code (31,9 %)",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "mesuré",
+     "texte": "L'adoption progresse plus vite chez les personnes que dans les entreprises, et décroît avec la taille de l'entreprise.",
+     "passage": "En adopción, el avance es más\nrápido entre las personas que en las empresas",
+     "traduction_fr": "En matière d'adoption, les progrès sont plus rapides chez les personnes que dans les entreprises",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "nature": "mesuré",
+     "texte": "Seuls le Brésil et la Colombie précisent un budget pour exécuter leur stratégie d'IA ; l'enjeu passe de la formulation à la mise en œuvre.",
+     "passage": "Sin embargo, solo Brasil y Colombia especifican un presupuesto",
+     "traduction_fr": "Cependant, seuls le Brésil et la Colombie précisent un budget",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "nature": "prévision",
+     "texte": "L'intérêt pour les agents d'IA croît plus vite que la capacité des organisations à les intégrer.",
+     "passage": "El interés por los agentes de IA crece más rápido que",
+     "traduction_fr": "L'intérêt pour les agents d'IA croît plus vite que",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "nature": "mesuré",
+     "texte": "Les développeurs de logiciels, analystes systèmes, comptables et avocats figurent dans tous les pays parmi les professions au plus fort potentiel d'accélération par l'IA générative ; le Mexique est le moins exposé.",
+     "passage": "Contadores, abogados, analistas de sistemas, desarrolladores de software y ocupaciones administrativas aparecen",
+     "traduction_fr": "Comptables, avocats, analystes systèmes, développeurs de logiciels et professions administratives apparaissent",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "nature": "prévision",
+     "texte": "Le risque dominant dans la région n'est pas le chômage de masse mais la dissipation du temps libéré par l'IA dans des économies très informelles.",
+     "passage": "Por el momento, el riesgo dominante en la región no parece ser el desempleo masivo, sino esta",
+     "traduction_fr": "Pour l'instant, le risque dominant dans la région ne semble pas être le chômage de masse, mais cette",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    },
+    {
+     "nature": "mesuré",
+     "texte": "Dans l'emploi formel apparaissent des signes de ralentissement de l'embauche et d'automatisation de tâches d'entrée pour les postes juniors, preuve encore naissante.",
+     "passage": "no se observa un reemplazo masivo de trabajadores, comienzan a advertirse señales de ralentización en la contratación",
+     "traduction_fr": "on n'observe pas de remplacement massif de travailleurs, des signes de ralentissement de l'embauche commencent à apparaître",
+     "fichier_local": "pieces/cepal-cenia-ilia-2026.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-124",
+     "lien": "renforce",
+     "explication": "La fracture du calcul est nette : le Brésil détient 87,7 % des GPU de la région et les pays de comparaison ont environ 29 fois plus de GPU par habitant."
+    },
+    {
+     "id": "SC-066",
+     "lien": "renforce",
+     "explication": "Le calcul concentré au Brésil (92 % de la capacité de traitement régionale) fait de l'accès partagé au calcul un enjeu de souveraineté régionale."
+    },
+    {
+     "id": "SC-142",
+     "lien": "renforce",
+     "explication": "Seules 6,8 % des petites entreprises ont adopté l'IA contre 16,1 % de la population qui utilise l'IA générative : la diffusion productive retarde sur l'usage individuel."
+    },
+    {
+     "id": "SC-112",
+     "lien": "renforce",
+     "explication": "L'encadré CENIA signale dans l'emploi formel des premiers signes de ralentissement de l'embauche et d'automatisation des tâches d'entrée des postes juniors."
+    },
+    {
+     "id": "SC-129",
+     "lien": "renforce",
+     "explication": "Le risque dominant identifié n'est pas le chômage de masse mais la dissipation du temps libéré ; aucun remplacement massif n'est observé."
+    },
+    {
+     "id": "SC-130",
+     "lien": "renforce",
+     "explication": "85 % des pays ont une stratégie d'IA mais seuls 2 (Brésil, Colombie) l'ont budgétée : l'issue dépend de choix d'exécution."
+    },
+    {
+     "id": "SC-008",
+     "lien": "nuance",
+     "explication": "Les agents suscitent un intérêt qui dépasse la capacité d'intégration des organisations (supervision, cas d'usage, mesure de la valeur)."
+    }
+   ]
+  },
+  {
+   "id": "DOC-MONDE-E2",
+   "titre": "Panorama económico de América Latina y el Caribe, octubre 2026: Aprovechando la transición de la IA (Latin America & the Caribbean Economic Update: Harnessing the AI Transition)",
+   "titre_fr": "Perspectives économiques de l'Amérique latine et des Caraïbes, octobre 2026 : tirer parti de la transition de l'IA",
+   "auteurs": [
+    "Bureau de l'économiste en chef pour l'Amérique latine et les Caraïbes, Banque mondiale"
+   ],
+   "institutions": [
+    "Banque mondiale"
+   ],
+   "date_publication": "2026-10-06",
+   "url": "https://openknowledge.worldbank.org/bitstreams/fb6bee0f-9921-4032-a179-430132422925/download",
+   "type": "rapport régional semestriel (chapitre thématique IA) + communiqué",
+   "langue": "espagnol (version anglaise et portugaise disponibles au même handle 10986/45623) ; communiqué en anglais",
+   "perimetre_geographique": "Amérique latine et Caraïbes",
+   "methodologie": "Taxonomie nouvelle classant chaque emploi selon ce qui limiterait son automatisation avec accès illimité au logiciel et à la robotique (436 codes d'emploi, microdonnées SEDLAC) ; enquêtes d'entreprises sur l'adoption de l'IA (Banque mondiale 2026, enquête de São Paulo, Mexique, Chili, Costa Rica) ; enquêtes d'usage de l'IA générative.",
+   "limites_methodologiques": "La taxonomie mesure une exposition théorique, pas des effets observés ; les enquêtes d'entreprises ne sont pas harmonisées entre pays ; l'horizon 2035–2040 de l'automatisation physique est une projection.",
+   "statut_acces": "acquis (PDF complet en espagnol téléchargé depuis Open Knowledge Repository ; résumé et sections emploi/adoption lus ; communiqué lu)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part de la population active dans l'économie tangible (travail physique)",
+     "valeur": "78,1",
+     "unite": "%",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "mesuré (classement des emplois)",
+     "passage": "En ALC, el 78,1 por ciento de la fuerza",
+     "traduction_fr": "En ALC, 78,1 % de la main-d'œuvre",
+     "fichier_local": "pieces/banque-mondiale-panorama-lac-oct-2026.txt"
+    },
+    {
+     "grandeur": "Travailleurs cognitifs non routiniers très qualifiés, augmentés par l'IA générative",
+     "valeur": "8,4",
+     "unite": "% de la main-d'œuvre",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "mesuré (classement des emplois)",
+     "passage": "ciento de la fuerza laboral de ALC) se beneficiarán",
+     "traduction_fr": "pour cent de la main-d'œuvre d'ALC) en bénéficieront",
+     "fichier_local": "pieces/banque-mondiale-panorama-lac-oct-2026.txt"
+    },
+    {
+     "grandeur": "Travailleurs cognitifs routiniers exposés à l'automatisation par l'IA générative",
+     "valeur": "9,5",
+     "unite": "% de la main-d'œuvre",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "mesuré (classement des emplois)",
+     "passage": "Sin embargo, los trabajadores cognitivos rutinarios (9,5 por ciento) se",
+     "traduction_fr": "Cependant, les travailleurs cognitifs routiniers (9,5 %)",
+     "fichier_local": "pieces/banque-mondiale-panorama-lac-oct-2026.txt"
+    },
+    {
+     "grandeur": "Travailleurs manuels routiniers exposés à la robotique",
+     "valeur": "26,8",
+     "unite": "% de la main-d'œuvre",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "mesuré (classement des emplois)",
+     "passage": "Estos trabajadores (el 26,8 por ciento de la fuerza",
+     "traduction_fr": "Ces travailleurs (26,8 % de la main-d'œuvre)",
+     "fichier_local": "pieces/banque-mondiale-panorama-lac-oct-2026.txt"
+    },
+    {
+     "grandeur": "Entreprises adoptantes d'IA ne déclarant aucune perte d'emploi",
+     "valeur": "plus de 90",
+     "unite": "% des entreprises adoptantes",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "déclaré par les entreprises (enquêtes)",
+     "passage": "que explica por qué más del 90 por ciento de las",
+     "traduction_fr": "ce qui explique pourquoi plus de 90 % des",
+     "fichier_local": "pieces/banque-mondiale-panorama-lac-oct-2026.txt"
+    },
+    {
+     "grandeur": "Adultes en âge de travailler utilisant des outils d'IA générative (médiane)",
+     "valeur": "17",
+     "unite": "%",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2026",
+     "nature": "mesuré (enquêtes)",
+     "passage": "a median of 17% of working-age adults across the region report using GenAI tolls, roughly half the rate in the US and Canada",
+     "traduction_fr": "une médiane de 17 % des adultes en âge de travailler déclarent utiliser des outils d'IA générative, environ la moitié du taux des États-Unis et du Canada",
+     "fichier_local": "pieces/banque-mondiale-lac-update-oct-2026.txt"
+    },
+    {
+     "grandeur": "Entreprises adoptantes brésiliennes ayant étendu ou étendant l'usage de l'IA",
+     "valeur": "28",
+     "unite": "% des entreprises adoptantes",
+     "territoire": "Brésil (échantillon)",
+     "periode": "2026",
+     "nature": "déclaré par les entreprises",
+     "passage": "apenas el 28 por\nciento está escalando su uso o ya lo ha escalado por",
+     "traduction_fr": "seulement 28 % sont en train d'étendre ou ont étendu leur usage",
+     "fichier_local": "pieces/banque-mondiale-panorama-lac-oct-2026.txt"
+    },
+    {
+     "grandeur": "Entreprises adoptantes mexicaines classées « expérimentales »",
+     "valeur": "56",
+     "unite": "% des entreprises adoptantes",
+     "territoire": "Mexique",
+     "periode": "2026",
+     "nature": "déclaré par les entreprises",
+     "passage": "La encuesta clasifica al 56 por\nciento de las empresas adoptantes como “experimentales”",
+     "traduction_fr": "L'enquête classe 56 % des entreprises adoptantes comme « expérimentales »",
+     "fichier_local": "pieces/banque-mondiale-panorama-lac-oct-2026.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "mesuré",
+     "texte": "Le débat mondial souffre d'un « biais d'écran » : il ignore que l'essentiel de la main-d'œuvre latino-américaine fait un travail physique, exposé à terme à la robotique.",
+     "passage": "Los debates sobre la IA en todo el mundo adolecen\nde un profundo “sesgo de pantalla”",
+     "traduction_fr": "Les débats sur l'IA dans le monde souffrent d'un profond « biais d'écran »",
+     "fichier_local": "pieces/banque-mondiale-panorama-lac-oct-2026.txt"
+    },
+    {
+     "nature": "mesuré",
+     "texte": "L'adoption reste superficielle, faute de capital managérial ; c'est ce qui explique l'absence de pertes d'emploi déclarées jusqu'ici, un bouclier temporaire.",
+     "passage": "Esta fricción actúa como\nun escudo temporal",
+     "traduction_fr": "Cette friction agit comme un bouclier temporaire",
+     "fichier_local": "pieces/banque-mondiale-panorama-lac-oct-2026.txt"
+    },
+    {
+     "nature": "prévision",
+     "texte": "La substitution capital-travail passe surtout par la contraction des embauches, ce qui pénalise d'abord les jeunes (« double contraction »).",
+     "passage": "opera casi en su totalidad a través\nde una fuerte contracción en el margen de contratación",
+     "traduction_fr": "elle opère presque entièrement par une forte contraction à la marge de l'embauche",
+     "fichier_local": "pieces/banque-mondiale-panorama-lac-oct-2026.txt"
+    },
+    {
+     "nature": "prévision",
+     "texte": "Si les gains de l'IA restent confinés aux enclaves à haute productivité, ils pèseront peu sur la productivité agrégée et pourraient creuser les écarts.",
+     "passage": "limitaran a este pequeño núcleo, no contribuirían\ndemasiado a la productividad agregada y podrían\nampliar las brechas existentes",
+     "traduction_fr": "s'ils restaient limités à ce petit noyau, ils contribueraient peu à la productivité agrégée et pourraient creuser les écarts existants",
+     "fichier_local": "pieces/banque-mondiale-panorama-lac-oct-2026.txt"
+    },
+    {
+     "nature": "mesuré",
+     "texte": "Les principaux freins à l'usage productif ne sont ni le coût ni l'accès, mais le savoir-faire managérial, les compétences et la capacité de réorganisation.",
+     "passage": "the main barriers to productive use are not cost or access, but managerial know-how, workforce skills, and firms’ capacity to reorganize around new tools",
+     "traduction_fr": "les principaux obstacles à un usage productif ne sont ni le coût ni l'accès, mais le savoir-faire managérial, les compétences de la main-d'œuvre et la capacité des entreprises à se réorganiser",
+     "fichier_local": "pieces/banque-mondiale-lac-update-oct-2026.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-135",
+     "lien": "renforce",
+     "explication": "Les gains risquent de rester confinés aux enclaves productives alors que 26,8 % des travailleurs (routiniers manuels) et 9,5 % (cognitifs routiniers) sont exposés."
+    },
+    {
+     "id": "SC-129",
+     "lien": "renforce",
+     "explication": "Plus de 90 % des entreprises adoptantes ne déclarent aucune perte d'emploi, faute d'adoption profonde."
+    },
+    {
+     "id": "SC-134",
+     "lien": "renforce",
+     "explication": "Le rapport prévoit que l'ajustement passe par la contraction des embauches plutôt que par des licenciements."
+    },
+    {
+     "id": "SC-112",
+     "lien": "renforce",
+     "explication": "La « double contraction » projetée vise les jeunes d'ALC, bloqués à l'entrée du marché du travail."
+    },
+    {
+     "id": "SC-117",
+     "lien": "nuance",
+     "explication": "Seuls 8,4 % + 9,5 % des travailleurs relèvent de l'économie cognitive touchée par l'IA générative, mais 78,1 % travaillent dans l'économie tangible exposée à terme à la robotique."
+    },
+    {
+     "id": "SC-142",
+     "lien": "renforce",
+     "explication": "Médiane de 17 % d'adultes utilisateurs d'IA générative, moitié du niveau nord-américain, et adoption « expérimentale » dans 56 % des entreprises adoptantes mexicaines."
+    }
+   ]
+  },
+  {
+   "id": "DOC-MONDE-E3",
+   "titre": "Opinión empresarial sobre la adopción de inteligencia artificial en México y su impacto en el empleo y la productividad (Reporte sobre las Economías Regionales Abril–Junio 2026, Recuadro 4)",
+   "titre_fr": "Opinion des entreprises sur l'adoption de l'IA au Mexique et son impact sur l'emploi et la productivité (Rapport sur les économies régionales avril–juin 2026, encadré 4)",
+   "auteurs": [
+    "Banco de México"
+   ],
+   "institutions": [
+    "Banco de México (Banxico)"
+   ],
+   "date_publication": "2026-09-10",
+   "url": "https://www.banxico.org.mx/publicaciones-y-prensa/reportes-sobre-las-economias-regionales/recuadros/%7BA51F5D48-C7C5-5E8A-1193-0E54C54068E0%7D.pdf",
+   "type": "encadré de rapport de banque centrale (enquête d'opinion)",
+   "langue": "espagnol",
+   "perimetre_geographique": "Mexique, établissements de plus de 100 salariés",
+   "methodologie": "Module spécial de l'enquête mensuelle EMAER (juin 2026), représentative des établissements de plus de 100 salariés, questions alignées sur Yotzov et al. (2026) ; comparaison avec septembre 2025 ; productivité approchée par les ventes par salarié.",
+   "limites_methodologiques": "Opinion déclarée des entreprises ; formulation des questions différente entre 2025 et 2026 ; ne mesure ni l'intensité d'usage ni la profondeur d'intégration ; exclut les entreprises de moins de 100 salariés et l'informel.",
+   "statut_acces": "acquis (encadré complet de 5 pages lu)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Entreprises de plus de 100 salariés utilisant au moins une technologie d'IA",
+     "valeur": "48.5",
+     "unite": "%",
+     "territoire": "Mexique",
+     "periode": "juin 2026 (24,3 % en septembre 2025)",
+     "nature": "déclaré par les entreprises (enquête représentative)",
+     "passage": "El 48.5% de las empresas de más de 100 trabajadores en el nivel nacional",
+     "traduction_fr": "48,5 % des entreprises de plus de 100 salariés au niveau national",
+     "fichier_local": "pieces/banxico-recuadro4-emaer-ia-2026.txt"
+    },
+    {
+     "grandeur": "Entreprises anticipant d'utiliser l'IA dans les trois ans",
+     "valeur": "64.8",
+     "unite": "%",
+     "territoire": "Mexique",
+     "periode": "2026-2029",
+     "nature": "prévision déclarée par les entreprises",
+     "passage": "para los próximos tres años 64.8% de las empresas anticipa emplear inteligencia artificial",
+     "traduction_fr": "pour les trois prochaines années, 64,8 % des entreprises prévoient d'employer l'IA",
+     "fichier_local": "pieces/banxico-recuadro4-emaer-ia-2026.txt"
+    },
+    {
+     "grandeur": "Adoption selon la taille : plus de 1 000 salariés vs 101-250 salariés",
+     "valeur": "69.9 / 43.7",
+     "unite": "%",
+     "territoire": "Mexique",
+     "periode": "juin 2026",
+     "nature": "déclaré par les entreprises",
+     "passage": "la adopción alcanzó 69.9%\nentre las empresas con más de 1,000 trabajadores, frente a 43.7%",
+     "traduction_fr": "l'adoption atteint 69,9 % dans les entreprises de plus de 1 000 salariés contre 43,7 %",
+     "fichier_local": "pieces/banxico-recuadro4-emaer-ia-2026.txt"
+    },
+    {
+     "grandeur": "Entreprises utilisatrices ne percevant aucun effet significatif sur l'emploi (3 dernières années)",
+     "valeur": "67.5",
+     "unite": "% des entreprises utilisatrices",
+     "territoire": "Mexique",
+     "periode": "2023-2026",
+     "nature": "déclaré par les entreprises",
+     "passage": "la mayoría de las empresas (67.5%) reportó no haber percibido efectos significativos",
+     "traduction_fr": "la majorité des entreprises (67,5 %) déclare n'avoir perçu aucun effet significatif",
+     "fichier_local": "pieces/banxico-recuadro4-emaer-ia-2026.txt"
+    },
+    {
+     "grandeur": "Entreprises déclarant un effet positif sur les ventes par salarié",
+     "valeur": "39.1",
+     "unite": "% des entreprises utilisatrices",
+     "territoire": "Mexique",
+     "periode": "2023-2026",
+     "nature": "déclaré par les entreprises",
+     "passage": "39.1% señaló impactos positivos, en su mayoría de\nmagnitud pequeña",
+     "traduction_fr": "39,1 % ont signalé des effets positifs, pour la plupart de faible ampleur",
+     "fichier_local": "pieces/banxico-recuadro4-emaer-ia-2026.txt"
+    },
+    {
+     "grandeur": "Entreprises anticipant un effet positif sur les ventes par salarié",
+     "valeur": "60.2",
+     "unite": "%",
+     "territoire": "Mexique",
+     "periode": "2026-2029",
+     "nature": "prévision déclarée par les entreprises",
+     "passage": "la mayoría de las empresas prevé impactos positivos (60.2%)",
+     "traduction_fr": "la majorité des entreprises prévoit des effets positifs (60,2 %)",
+     "fichier_local": "pieces/banxico-recuadro4-emaer-ia-2026.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "déclaré par une entreprise",
+     "texte": "Selon les entreprises elles-mêmes, l'IA compléterait le travail plus qu'elle ne le remplacerait.",
+     "passage": "estas tecnologías podrían complementar\nel trabajo de las personas más que sustituirlo",
+     "traduction_fr": "ces technologies pourraient compléter le travail des personnes plus que le remplacer",
+     "fichier_local": "pieces/banxico-recuadro4-emaer-ia-2026.txt"
+    },
+    {
+     "nature": "mesuré",
+     "texte": "Banxico juge probable que l'intégration profonde de l'IA dans les processus productifs reste à un stade précoce, même chez les entreprises utilisatrices.",
+     "passage": "la integración profunda en los\nprocesos productivos se encuentre todavía en una etapa relativamente temprana",
+     "traduction_fr": "l'intégration profonde dans les processus productifs se trouve encore à un stade relativement précoce",
+     "fichier_local": "pieces/banxico-recuadro4-emaer-ia-2026.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-118",
+     "lien": "renforce",
+     "explication": "67,5 % des entreprises utilisatrices ne perçoivent pas d'effet sur l'emploi tandis que 39,1 % voient de petits gains de ventes par salarié."
+    },
+    {
+     "id": "SC-129",
+     "lien": "renforce",
+     "explication": "L'adoption déclarée a doublé (24,3 % à 48,5 %) sans effet perçu sur l'emploi pour deux tiers des entreprises."
+    },
+    {
+     "id": "SC-142",
+     "lien": "nuance",
+     "explication": "L'adoption déclarée par les grandes entreprises mexicaines (48,5 %) progresse vite, mais Banxico la juge encore peu profonde."
+    }
+   ]
+  },
+  {
+   "id": "DOC-MONDE-E4",
+   "titre": "Relatório Perspectivas do Mercado de Trabalho do Macrossetor TIC (maio de 2026)",
+   "titre_fr": "Rapport Perspectives du marché du travail du macrosecteur des TIC (mai 2026)",
+   "auteurs": [
+    "Brasscom"
+   ],
+   "institutions": [
+    "Brasscom (Associação das Empresas de Tecnologia da Informação e Comunicação e de Tecnologias Digitais)"
+   ],
+   "date_publication": "2026-05",
+   "url": "https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf",
+   "type": "présentation d'étude d'association professionnelle",
+   "langue": "portugais",
+   "perimetre_geographique": "Brésil, macrosecteur des TIC",
+   "methodologie": "Analyse statistique Brasscom à partir de RAIS, Novo Caged, IBGE (PNAD Contínua), INEP, Receita Federal ; projection par apprentissage automatique sur 12 mois (12/2025 à 12/2026) ; enquêtes « Prospection des postes d'entrée » et « Écoute des jeunes ».",
+   "limites_methodologiques": "Association patronale (intérêt à la baisse du coût du travail formel) ; projection sur le seul emploi CLT ; l'effet de l'IA n'est pas mesuré mais repris d'études étrangères (Anthropic Economic Index, WEF) ; présentation, pas rapport complet.",
+   "statut_acces": "acquis (présentation PDF complète lue)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Hausse projetée de l'emploi formel CLT dans les TIC jusqu'à décembre 2026",
+     "valeur": "33 000",
+     "unite": "emplois",
+     "territoire": "Brésil",
+     "periode": "déc. 2025 - déc. 2026",
+     "nature": "prévision",
+     "passage": "O Macrossetor TIC tem potencial de gerar 33 mil empregos CLT em 2026,",
+     "traduction_fr": "Le macrosecteur des TIC a le potentiel de créer 33 000 emplois CLT en 2026,",
+     "fichier_local": "pieces/brasscom-mercado-trabalho-2026.txt"
+    },
+    {
+     "grandeur": "Hausse réelle des professionnels de la tech (CLT, informels, MEI), dont seulement 23 700 CLT",
+     "valeur": "125 400",
+     "unite": "professionnels",
+     "territoire": "Brésil",
+     "periode": "sept. 2024 - déc. 2025",
+     "nature": "mesuré (registres administratifs)",
+     "passage": "Apenas 23,7 mil CLT",
+     "traduction_fr": "Seulement 23 700 CLT",
+     "fichier_local": "pieces/brasscom-mercado-trabalho-2026.txt"
+    },
+    {
+     "grandeur": "Croissance du macrosecteur TIC hors CLT",
+     "valeur": "101 800",
+     "unite": "professionnels",
+     "territoire": "Brésil",
+     "periode": "sept. 2024 - déc. 2025",
+     "nature": "mesuré",
+     "passage": "O crescimento no Macrossetor TIC se materializou fora do vínculo CLT com 101,8 mil",
+     "traduction_fr": "La croissance du macrosecteur TIC s'est matérialisée hors du lien CLT avec 101 800",
+     "fichier_local": "pieces/brasscom-mercado-trabalho-2026.txt"
+    },
+    {
+     "grandeur": "Création nette d'emplois CLT dans les TIC",
+     "valeur": "51 800 (2024) puis 31 400 (2025)",
+     "unite": "emplois",
+     "territoire": "Brésil",
+     "periode": "2024-2025",
+     "nature": "mesuré (Caged)",
+     "passage": "31,4 mil empregos com",
+     "traduction_fr": "31 400 emplois avec",
+     "fichier_local": "pieces/brasscom-mercado-trabalho-2026.txt"
+    },
+    {
+     "grandeur": "Diplômés du supérieur en technologie",
+     "valeur": "200 700",
+     "unite": "personnes",
+     "territoire": "Brésil",
+     "periode": "déc. 2022 - déc. 2024",
+     "nature": "mesuré (INEP)",
+     "passage": "200,7 mil",
+     "traduction_fr": "200 700",
+     "fichier_local": "pieces/brasscom-mercado-trabalho-2026.txt"
+    },
+    {
+     "grandeur": "Entreprises estimant que la majorité des nouveaux postes seront de niveau d'entrée",
+     "valeur": "46",
+     "unite": "%",
+     "territoire": "Brésil",
+     "periode": "2026",
+     "nature": "déclaré par les entreprises",
+     "passage": "Estimam que maior parte das novas vagas será",
+     "traduction_fr": "estiment que la majorité des nouveaux postes sera",
+     "fichier_local": "pieces/brasscom-mercado-trabalho-2026.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "déclaré par une entreprise",
+     "texte": "Brasscom affirme, en citant l'Anthropic Economic Index, qu'il n'y a pas de chômage systémique causé par l'IA et que l'impact porte d'abord sur les tâches.",
+     "passage": "• Não há evidência de desemprego sistêmico causado por IA",
+     "traduction_fr": "Il n'y a pas de preuve de chômage systémique causé par l'IA",
+     "fichier_local": "pieces/brasscom-mercado-trabalho-2026.txt"
+    },
+    {
+     "nature": "mesuré",
+     "texte": "La croissance de l'emploi tech brésilien passe surtout par les micro-entrepreneurs (MEI) et l'informel, pas par l'emploi salarié formel.",
+     "passage": "O mercado cresce, mas prioriza",
+     "traduction_fr": "Le marché croît, mais privilégie (des liens plus flexibles)",
+     "fichier_local": "pieces/brasscom-mercado-trabalho-2026.txt"
+    },
+    {
+     "nature": "déclaré par une entreprise",
+     "texte": "Le goulot d'étranglement n'est ni la demande ni l'offre de diplômés mais le chemin vers l'emploi formel (expérience, coût du CLT, besoin de seniors).",
+     "passage": "O gargalo do mercado de trabalho em tecnologia no Brasil não está na demanda e nem",
+     "traduction_fr": "Le goulot du marché du travail tech au Brésil n'est ni dans la demande ni",
+     "fichier_local": "pieces/brasscom-mercado-trabalho-2026.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-134",
+     "lien": "renforce",
+     "explication": "Sur 125 400 professionnels tech supplémentaires, seuls 23 700 sont des emplois CLT : l'embauche formelle ralentit (31 400 en 2025 contre 51 800 en 2024)."
+    },
+    {
+     "id": "SC-112",
+     "lien": "nuance",
+     "explication": "46 % des entreprises disent que les nouveaux postes seront surtout d'entrée, mais les jeunes citent le manque d'expérience et 54 % n'obtiennent pas d'entretien."
+    },
+    {
+     "id": "SC-146",
+     "lien": "nuance",
+     "explication": "Le principal syndicat patronal brésilien du numérique ne mentionne pas d'effet des agents de code et attribue le ralentissement CLT surtout à la réimposition des charges sociales."
+    }
+   ]
+  },
+  {
+   "id": "DOC-MONDE-E5",
+   "titre": "Inteligência artificial generativa e mercado de trabalho no Brasil: evidências iniciais sobre ocupação e renda",
+   "titre_fr": "IA générative et marché du travail au Brésil : premiers résultats sur l'emploi et le revenu",
+   "auteurs": [
+    "Daniel Duque"
+   ],
+   "institutions": [
+    "FGV IBRE (Instituto Brasileiro de Economia, Fundação Getulio Vargas)"
+   ],
+   "date_publication": "2026-04-27",
+   "url": "https://blogdoibre.fgv.br/posts/inteligencia-artificial-generativa-e-mercado-de-trabalho-no-brasil-evidencias-iniciais-sobre",
+   "type": "note de recherche (blog institutionnel) avec PDF associé",
+   "langue": "portugais",
+   "perimetre_geographique": "Brésil",
+   "methodologie": "PNAD Contínua trimestrielle 2022T1-2025T2 en coupes répétées ; différences de différences dynamiques avec dose continue d'exposition, exposition figée en 2022T3 (avant ChatGPT) ; indice d'exposition OIT repris de Peruchetti, Barbosa Filho et Feijó.",
+   "limites_methodologiques": "Période post-choc courte ; coupes répétées et non panel ; les coefficients (environ -5 % d'emploi et -7 % de revenu chez les 18-29 ans selon la presse) n'ont pas pu être vérifiés dans le PDF, inaccessible ; opinion de l'auteur, pas position de la FGV.",
+   "statut_acces": "acquis (partiel (page de présentation lue ; PDF du texte complet inaccessible))",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Travailleurs dans des professions exposées à l'IA générative",
+     "valeur": "près de 30 millions (29,6 %)",
+     "unite": "travailleurs ; % de la population occupée",
+     "territoire": "Brésil",
+     "periode": "3e trimestre 2025",
+     "nature": "mesuré (exposition potentielle, indice OIT)",
+     "passage": "No terceiro trimestre de 2025, quase 30 milhões de trabalhadores no Brasil estavam em ocupações com algum grau de exposição à IA generativa, o equivalente a 29,6% da população ocupada.",
+     "traduction_fr": "Au 3e trimestre 2025, près de 30 millions de travailleurs au Brésil étaient dans des professions présentant un certain degré d'exposition à l'IA générative, soit 29,6 % de la population occupée.",
+     "fichier_local": "pieces/fgv-ibre-duque-ia-generativa-2026.txt"
+    },
+    {
+     "grandeur": "Travailleurs au gradient d'exposition le plus élevé",
+     "valeur": "5,2",
+     "unite": "millions",
+     "territoire": "Brésil",
+     "periode": "3e trimestre 2025",
+     "nature": "mesuré (exposition potentielle)",
+     "passage": "cerca de 5,2 milhões estavam no gradiente mais elevado de exposição",
+     "traduction_fr": "environ 5,2 millions étaient au gradient d'exposition le plus élevé",
+     "fichier_local": "pieces/fgv-ibre-duque-ia-generativa-2026.txt"
+    },
+    {
+     "grandeur": "Occupés combinant forte exposition et faible complémentarité (selon le FMI)",
+     "valeur": "environ 20",
+     "unite": "% des occupés",
+     "territoire": "Brésil",
+     "periode": "2024-2025",
+     "nature": "prévision / estimation d'exposition",
+     "passage": "algo em torno de 20% dos ocupados combina alta exposição com baixa complementaridade",
+     "traduction_fr": "environ 20 % des occupés combinent forte exposition et faible complémentarité",
+     "fichier_local": "pieces/fgv-ibre-duque-ia-generativa-2026.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "mesuré",
+     "texte": "Les effets négatifs de la diffusion de l'IA générative sur l'emploi et le revenu se concentrent sur les 18-29 ans, ce qui pointe vers la substitution des tâches des fonctions d'entrée.",
+     "passage": "com efeitos concentrados em jovens de 18 a 29 anos, resultando em queda na ocupação e renda. A análise aponta para a substituição de tarefas em funções de entrada.",
+     "traduction_fr": "avec des effets concentrés sur les jeunes de 18 à 29 ans, entraînant une baisse de l'emploi et du revenu. L'analyse pointe vers la substitution de tâches dans les fonctions d'entrée.",
+     "fichier_local": "pieces/fgv-ibre-duque-ia-generativa-2026.txt"
+    },
+    {
+     "nature": "mesuré",
+     "texte": "L'auteur rappelle qu'une exposition potentielle n'est pas un impact réalisé.",
+     "passage": "Mas exposição potencial não é impacto realizado.",
+     "traduction_fr": "Mais exposition potentielle n'est pas impact réalisé.",
+     "fichier_local": "pieces/fgv-ibre-duque-ia-generativa-2026.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "renforce",
+     "explication": "Premier effet causal estimé au Brésil : baisse de l'emploi et du revenu des 18-29 ans dans les professions exposées (29,6 % des occupés exposés)."
+    },
+    {
+     "id": "SC-117",
+     "lien": "renforce",
+     "explication": "29,6 % de la population occupée brésilienne est exposée à l'IA générative, soit plus d'un travailleur sur quatre."
+    }
+   ]
+  },
+  {
+   "id": "DOC-MONDE-E6",
+   "titre": "Empleo juvenil ante la IA: nuevos desafíos para una transición al trabajo decente",
+   "titre_fr": "L'emploi des jeunes face à l'IA : nouveaux défis pour une transition vers le travail décent",
+   "auteurs": [
+    "OIT, Bureau régional pour l'Amérique latine et les Caraïbes"
+   ],
+   "institutions": [
+    "Organisation internationale du travail (OIT)"
+   ],
+   "date_publication": "2026-08-11",
+   "url": "https://www.ilo.org/es/resource/articulo/empleo-juvenil-ante-la-ia-nuevos-desafios-para-una-transicion-al-trabajo",
+   "type": "article d'analyse institutionnel (synthèse de « Tendances mondiales de l'emploi des jeunes 2026 » et « Juventud en cambio »)",
+   "langue": "espagnol",
+   "perimetre_geographique": "Amérique latine et Caraïbes",
+   "methodologie": "Synthèse qualitative d'études OIT ; indicateurs du marché du travail des 15-24 ans.",
+   "limites_methodologiques": "Article de synthèse sans chiffre propre sur l'IA ; la date (11 ou 13 août 2026) est lue dans les métadonnées de la page ; pas de mesure de l'effet de l'IA.",
+   "statut_acces": "acquis (article lu en entier)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Rapport du taux de chômage des 15-24 ans à celui des adultes",
+     "valeur": "3",
+     "unite": "fois",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2025-2026",
+     "nature": "mesuré",
+     "passage": "su tasa de desocupación es tres veces superior a la de los adultos",
+     "traduction_fr": "leur taux de chômage est trois fois supérieur à celui des adultes",
+     "fichier_local": "pieces/oit-amerique-latine-emploi-jeunes-ia-2026.txt"
+    },
+    {
+     "grandeur": "Jeunes ni en études ni en emploi rémunéré",
+     "valeur": "1 sur 4",
+     "unite": "jeunes",
+     "territoire": "Amérique latine et Caraïbes",
+     "periode": "2025-2026",
+     "nature": "mesuré",
+     "passage": "uno de cada cuatro jóvenes no estudia ni trabaja remuneradamente",
+     "traduction_fr": "un jeune sur quatre n'étudie ni ne travaille contre rémunération",
+     "fichier_local": "pieces/oit-amerique-latine-emploi-jeunes-ia-2026.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "prévision",
+     "texte": "L'insertion des jeunes pourrait ralentir si l'automatisation réduit l'embauche dans les professions qui servent traditionnellement de porte d'entrée.",
+     "passage": "esta pudiera volverse más lenta si la automatización y la transformación de tareas reducen la disponibilidad o la contratación",
+     "traduction_fr": "celle-ci pourrait devenir plus lente si l'automatisation et la transformation des tâches réduisent la disponibilité ou l'embauche",
+     "fichier_local": "pieces/oit-amerique-latine-emploi-jeunes-ia-2026.txt"
+    },
+    {
+     "nature": "objectif politique",
+     "texte": "L'avenir de l'emploi des jeunes dépendra des décisions des gouvernements, employeurs et syndicats, plus que de la technologie.",
+     "passage": "Dependerá, sobre todo, de las decisiones que gobiernos, empleadores y organizaciones de trabajadores adopten hoy",
+     "traduction_fr": "Il dépendra surtout des décisions que les gouvernements, employeurs et organisations de travailleurs prennent aujourd'hui",
+     "fichier_local": "pieces/oit-amerique-latine-emploi-jeunes-ia-2026.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "renforce",
+     "explication": "L'OIT décrit un « paradoxe » : les jeunes, au chômage trois fois plus que les adultes, entrent par des tâches exposées à l'IA."
+    },
+    {
+     "id": "SC-130",
+     "lien": "renforce",
+     "explication": "L'OIT fait dépendre l'issue des décisions tripartites prises aujourd'hui, pas de la seule technologie."
+    }
+   ]
+  }
+ ],
+ "inaccessibles": [
+  {
+   "url": "https://www.cepal.org/es/node/91486",
+   "cause": "Communiqué CEPAL ILIA 2026 : Cloudflare 403 (le PDF complet a été obtenu par le dépôt institutionnel)"
+  },
+  {
+   "url": "https://www.iadb.org/es/noticias/una-amplia-adopcion-de-la-ia-puede-aumentar-el-pib-de-america-latina-y-el-caribe-un-51-en-una-decada",
+   "cause": "BID, communiqué Desarrollo en las Américas 2026 : 403 (curl et WebFetch)"
+  },
+  {
+   "url": "https://publications.iadb.org/publications/spanish/document/De-la-digitalizacion-a-la-inteligencia-artificial-como-transformar-las-promesas-en-productividad.pdf",
+   "cause": "BID, rapport phare 2026 (+5,1 % de PIB en dix ans selon la presse) : page de défi anti-robot, non lu"
+  },
+  {
+   "url": "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/bcch-publica-ipom-septiembre-2026",
+   "cause": "Banco Central de Chile, IPoM septembre 2026 (encadré sur l'exposition à l'automatisation) : protection Incapsula, contenu vide"
+  },
+  {
+   "url": "https://blogdoibre.fgv.br/sites/blogdoibre.fgv.br/files/u139/inteligencia_artificial_generativa_e_mercado_de_trabalho_no_brasil_0.pdf",
+   "cause": "PDF complet de l'étude FGV IBRE : renvoie une page HTML d'erreur"
+  },
+  {
+   "url": "https://www.camara.leg.br/propostas-legislativas/2535442",
+   "cause": "PL 2338/2023 (cadre légal brésilien de l'IA) : pas de source primaire confirmant un vote en 2026 ; seules des sources de presse (mars et mai 2026) évoquent des reports"
+  }
+ ],
+ "contradictions": [
+  {
+   "texte": "Adoption de l'IA par les entreprises : Banxico mesure 48,5 % des entreprises mexicaines de plus de 100 salariés en juin 2026, l'ILIA donne une moyenne régionale de 9,1 % des entreprises (27,6 % des grandes) et place le Mexique en retrait, et la Banque mondiale juge l'adoption mexicaine « superficielle » (56 % d'adoptantes « expérimentales »). Les écarts tiennent au champ (taille), à la définition (usage d'un outil ou intégration) et à la date.",
+   "sources": [
+    "DOC-MONDE-E3",
+    "DOC-MONDE-E1",
+    "DOC-MONDE-E2"
+   ]
+  },
+  {
+   "texte": "Emploi des jeunes : la Banque mondiale note que plus de 90 % des entreprises adoptantes ne déclarent pas de pertes d'emploi et Brasscom affirme qu'il n'y a pas de chômage systémique dû à l'IA, alors que l'étude FGV IBRE estime déjà une baisse de l'emploi et du revenu des 18-29 ans exposés au Brésil et que l'encadré CENIA de l'ILIA signale un ralentissement de l'embauche junior. Les deux constats sont compatibles si l'ajustement passe par les embauches plutôt que les licenciements, comme le prévoit la Banque mondiale.",
+   "sources": [
+    "DOC-MONDE-E2",
+    "DOC-MONDE-E4",
+    "DOC-MONDE-E5",
+    "DOC-MONDE-E1"
+   ]
+  },
+  {
+   "texte": "Exposition : la Banque mondiale classe 8,4 % + 9,5 % des travailleurs latino-américains dans l'économie cognitive touchée par l'IA générative, l'étude brésilienne en compte 29,6 % exposés au Brésil (indice OIT) ; les mesures et le champ diffèrent.",
+   "sources": [
+    "DOC-MONDE-E2",
+    "DOC-MONDE-E5"
+   ]
+  }
+ ],
+ "bilan": [
+  "Établi : en Amérique latine, l'usage individuel de l'IA générative (16 à 17 % des adultes) progresse plus vite que l'adoption productive par les entreprises (9,1 % en moyenne, 6,8 % des petites), selon la CEPAL et la Banque mondiale.",
+  "Établi : la capacité de calcul est très concentrée (Brésil : 87,7 % des GPU régionales) et seuls le Brésil et la Colombie ont budgété leur stratégie d'IA.",
+  "Établi : aucune destruction d'emplois massive n'est déclarée par les entreprises (Mexique : 67,5 % sans effet perçu ; région : plus de 90 % des adoptantes sans pertes), mais les premiers signaux portent sur l'embauche des jeunes (Brésil, Chili).",
+  "Établi : au Brésil, la croissance de l'emploi tech passe désormais surtout par le statut de micro-entrepreneur et l'informel (23 700 CLT sur 125 400 professionnels supplémentaires), sans que l'IA soit identifiée comme cause.",
+  "Manquant : aucune source primaire latino-américaine lue ne mesure la bascule du code par les agents ni son effet sur les services informatiques exportés (nearshoring) ; le rapport phare du BID 2026, l'encadré du Banco Central de Chile et le texte complet FGV n'ont pas pu être lus."
+ ]
+}
