@@ -42,3 +42,5 @@ acteurs_relations.csv;vers;plusieurs pour un;acteurs.csv;acteur;
 veille_canaux.csv;acteur;plusieurs pour un;acteurs.csv;acteur;Vide ou nom libre si l’acteur n’est pas au registre.
 documents_evenements.csv;document;plusieurs pour un;documents.csv;document;Un seul lien par couple document–événement.
 documents_evenements.csv;evenement;plusieurs pour un;evenements.csv;evenement;"Lien sourcé par un passage vérifié ; ne modifie pas l’estimation."
+contradictions_evenements.csv;contradiction;plusieurs pour un;contradictions.csv;famille_de_veille + hypothese;"contradictions.csv n’a pas de clé : CTR- + 8 premiers caractères hexadécimaux du SHA-1 de « famille_de_veille|hypothese » ; un seul rattachement par couple contradiction–événement."
+contradictions_evenements.csv;evenement;plusieurs pour un;evenements.csv;evenement;"Rattachement relu (lot I) ; ne modifie pas l’estimation."

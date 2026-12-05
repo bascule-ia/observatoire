@@ -1,0 +1,674 @@
+{
+ "lot": "K",
+ "liens": [
+  {
+   "document": "DOC-VEI-0009",
+   "evenement": "EVT-ORG-A3",
+   "lien": "mesure_directe",
+   "grandeur": "Diagnostics Data IA engagés (septembre 2026)",
+   "valeur": "70",
+   "unite": "diagnostics",
+   "nature": "donnée administrative déclarée par le ministère",
+   "territoire": "France",
+   "comparabilite": "meme_champ",
+   "passage": "À ce jour, 70 diagnostics ont été engagés",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-01/pieces/BERCY/dge-osez-bilan.txt",
+   "explication": "Point d'étape du critère (1 000 diagnostics d'IA financés réalisés) : 70 engagés après un an, au 3 septembre 2026 ; la même pièce annonce « le déploiement de 1 000 Diagnostics Data IA » pour la nouvelle étape. Engagés n'est pas réalisés."
+  },
+  {
+   "document": "DOC-VEI-0008",
+   "evenement": "EVP-PD4-A1",
+   "lien": "contexte",
+   "grandeur": "TPE-PME utilisant l'IA pour analyser ou classifier des documents (2026)",
+   "valeur": "13",
+   "unite": "%",
+   "nature": "enquête déclarative publiée par l'administration",
+   "territoire": "France",
+   "comparabilite": "autre_champ",
+   "passage": "13 % pour analyser ou classifier des documents (+7 points) et 11 % pour automatiser des tâches (+6 points)",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-01/pieces/BERCY/dge-francenum.txt",
+   "explication": "Usages d'IA proches de la gestion dans les TPE-PME (baromètre France Num 2026, plus de 9 000 entreprises) ; autre champ que le critère (Eurostat, 10 à 49 personnes, usage pour l'administration ou la gestion), à ne pas comparer directement."
+  },
+  {
+   "document": "DOC-VEI-0008",
+   "evenement": "EVP-PFC4-A1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "unite": "",
+   "nature": "enquête déclarative publiée par l'administration",
+   "territoire": "France",
+   "comparabilite": "autre_champ",
+   "passage": "13 % pour analyser ou classifier des documents (+7 points) et 11 % pour automatiser des tâches (+6 points)",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-01/pieces/BERCY/dge-francenum.txt",
+   "explication": "Même baromètre : usages d'analyse de documents et d'automatisation, dont la comptabilité est un débouché probable mais non isolé ; autre champ que l'indicateur Eurostat de l'événement."
+  },
+  {
+   "document": "DOC-VEI-0008",
+   "evenement": "EVP-PFC4-E1",
+   "lien": "contexte",
+   "grandeur": "TPE-PME citant la facture électronique comme priorité numérique",
+   "valeur": "39",
+   "unite": "%",
+   "nature": "enquête déclarative publiée par l'administration",
+   "territoire": "France",
+   "comparabilite": "autre_champ",
+   "passage": "La réforme de la facturation électronique arrive en tête de leurs priorités (39 %)",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-01/pieces/BERCY/dge-francenum.txt",
+   "explication": "Les TPE-PME placent la facture électronique en tête de leurs projets numériques 2026-2027 : la réforme est attendue et préparée ; ne dit pas si l'échéance sera tenue."
+  },
+  {
+   "document": "DOC-VEI-0236",
+   "evenement": "EVP-PCV4-C1",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "unite": "",
+   "nature": "étude d'une organisation internationale",
+   "territoire": "monde",
+   "comparabilite": "autre_pays",
+   "passage": "Software developers, ICT systems analysts, accountants, sales managers, and call center agents are among the most sought-after occupations across income groups.",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit5/pieces/bm-virtual-labor-mobility-2026-11.txt",
+   "explication": "Banque mondiale : les téléconseillers sont parmi les métiers les plus demandés en travail à distance transfrontalier ; une baisse des effectifs des centres d'appels en France peut venir de la délocalisation, pas seulement de l'IA. Champ mondial."
+  },
+  {
+   "document": "DOC-VEI-0018",
+   "evenement": "EVP-PCV1-E2",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "unite": "",
+   "nature": "synthèse de travaux expérimentaux",
+   "territoire": "Europe",
+   "comparabilite": "autre_champ",
+   "passage": "Algorithms do not inherently promote collusion or increase competition",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-01/pieces/CESIFO/econpol_forum_2_2026_AI.txt",
+   "explication": "Résultats expérimentaux résumés dans l'EconPol Forum : les algorithmes ne favorisent pas par nature la collusion ; une affaire de prix coordonnés par algorithme reste une question de conception et de marché."
+  },
+  {
+   "document": "DOC-VEI-0058",
+   "evenement": "EVT-VAL-C3",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "unite": "",
+   "nature": "déclaration d'un expert en audition parlementaire",
+   "territoire": "France",
+   "comparabilite": "meme_champ",
+   "passage": "Je ne crois pas à l’hypothèse d’un revenu universel, car le travail reste un vecteur essentiel de cohésion, mais un revenu contributif me paraît une piste plus structurante.",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-01/pieces/DAUPHINE/rebond/an-CR-audition-ferguson-2026.txt",
+   "explication": "Audition à l'Assemblée nationale (avril 2026) : un chercheur entendu par les députés écarte le revenu universel et propose un revenu contributif ; position d'un expert, pas décision."
+  },
+  {
+   "document": "DOC-VEI-0119",
+   "evenement": "EVT-IND-B4",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "unite": "",
+   "nature": "scénario d'une organisation internationale",
+   "territoire": "G7",
+   "comparabilite": "autre_pays",
+   "passage": "As AI is more deeply integrated with robotics technologies – including manufacturing assembly lines, autonomous vehicles as well as more humanoid robots –, physical, manual intensive tasks will also be more exposed to AI.",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-01/pieces/OCDE/productivity_g7_2025.txt",
+   "explication": "OCDE : scénario où l'IA intégrée aux robots, y compris humanoïdes, étend l'exposition aux tâches physiques de l'industrie ; scénario, pas observation de robots humanoïdes en France."
+  },
+  {
+   "document": "DOC-VEI-0198",
+   "evenement": "EVT-VAL-C2",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "unite": "",
+   "nature": "calcul illustratif d'une institution internationale",
+   "territoire": "économies avancées",
+   "comparabilite": "autre_pays",
+   "passage": "Labor share drops 5pp",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-04-suerf/pieces/suerf-ruud-de.txt",
+   "explication": "FMI (Affaires fiscales) : calcul d'ordre de grandeur pour une économie avancée, une baisse de 5 points de la part du travail réduit le ratio impôts/PIB d'environ 1 point, le travail étant plus taxé que le capital ; subventionner l'automatisation accentue cet écart. Calcul illustratif, pas la France."
+  },
+  {
+   "document": "DOC-VEI-0198",
+   "evenement": "EVT-STA-C2",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "unite": "",
+   "nature": "calcul illustratif d'une institution internationale",
+   "territoire": "économies avancées",
+   "comparabilite": "autre_pays",
+   "passage": "Labor share drops 5pp",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-04-suerf/pieces/suerf-ruud-de.txt",
+   "explication": "Même calcul du FMI : si l'IA réduit la part du travail, les recettes fiscales reculent (environ 1 point de PIB pour 5 points de part du travail dans une économie avancée), ce qui pèse sur le déficit. Illustratif, non mesuré pour la France."
+  }
+ ],
+ "references_nouvelles": [
+  {
+   "code": "REF-IND-ENT-C-10A19-FR-2024",
+   "indicateur": "Nombre d'entreprises de l'industrie manufacturière (NACE C), classe de 10 à 19 personnes occupées",
+   "valeur": "13901",
+   "unite": "entreprises",
+   "date_ou_periode": "2024",
+   "territoire": "France",
+   "population_et_champ": "Entreprises de l'industrie manufacturière (NACE C)",
+   "definition_et_denominateur": "Nombre d'entreprises (ENT_NR) de la classe de taille",
+   "source": "Eurostat, statistiques structurelles d'entreprises (sbs_sc_ovw)",
+   "organisme": "Eurostat",
+   "date_publication": "2026-09-30",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?geo=FR&nace_r2=C&indic_sbs=ENT_NR&format=JSON&lang=en",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-sbs_sc_ovw-C-FR-2026-12-05.txt",
+   "repere_dans_le_fichier": "passage : « A ; ENT_NR ; C ; 10-19 ; FR ; 2024 ; 13901 »",
+   "nature": "donnée observée (statistique publique)",
+   "limite": "Nombre d'entreprises des statistiques structurelles (SBS), pas la population de l'enquête TIC dont viennent les parts d'usage de l'IA ; année 2024 appliquée à des parts 2025.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "industrie",
+   "lot": "branches-2026-12-05-lot-K",
+   "evenements": [
+    "EVT-IND-A4",
+    "EVP-PPO2-A1"
+   ],
+   "_passage": "A ; ENT_NR ; C ; 10-19 ; FR ; 2024 ; 13901",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-sbs_sc_ovw-C-FR-2026-12-05.txt"
+  },
+  {
+   "code": "REF-IND-ENT-C-20A49-FR-2024",
+   "indicateur": "Nombre d'entreprises de l'industrie manufacturière (NACE C), classe de 20 à 49 personnes occupées",
+   "valeur": "7970",
+   "unite": "entreprises",
+   "date_ou_periode": "2024",
+   "territoire": "France",
+   "population_et_champ": "Entreprises de l'industrie manufacturière (NACE C)",
+   "definition_et_denominateur": "Nombre d'entreprises (ENT_NR) de la classe de taille",
+   "source": "Eurostat, statistiques structurelles d'entreprises (sbs_sc_ovw)",
+   "organisme": "Eurostat",
+   "date_publication": "2026-09-30",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?geo=FR&nace_r2=C&indic_sbs=ENT_NR&format=JSON&lang=en",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-sbs_sc_ovw-C-FR-2026-12-05.txt",
+   "repere_dans_le_fichier": "passage : « A ; ENT_NR ; C ; 20-49 ; FR ; 2024 ; 7970 »",
+   "nature": "donnée observée (statistique publique)",
+   "limite": "Nombre d'entreprises des statistiques structurelles (SBS), pas la population de l'enquête TIC dont viennent les parts d'usage de l'IA ; année 2024 appliquée à des parts 2025.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "industrie",
+   "lot": "branches-2026-12-05-lot-K",
+   "evenements": [
+    "EVT-IND-A4",
+    "EVP-PPO2-A1"
+   ],
+   "_passage": "A ; ENT_NR ; C ; 20-49 ; FR ; 2024 ; 7970",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-sbs_sc_ovw-C-FR-2026-12-05.txt"
+  },
+  {
+   "code": "REF-IND-ENT-C-50A249-FR-2024",
+   "indicateur": "Nombre d'entreprises de l'industrie manufacturière (NACE C), classe de 50 à 249 personnes occupées",
+   "valeur": "4636",
+   "unite": "entreprises",
+   "date_ou_periode": "2024",
+   "territoire": "France",
+   "population_et_champ": "Entreprises de l'industrie manufacturière (NACE C)",
+   "definition_et_denominateur": "Nombre d'entreprises (ENT_NR) de la classe de taille",
+   "source": "Eurostat, statistiques structurelles d'entreprises (sbs_sc_ovw)",
+   "organisme": "Eurostat",
+   "date_publication": "2026-09-30",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?geo=FR&nace_r2=C&indic_sbs=ENT_NR&format=JSON&lang=en",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-sbs_sc_ovw-C-FR-2026-12-05.txt",
+   "repere_dans_le_fichier": "passage : « A ; ENT_NR ; C ; 50-249 ; FR ; 2024 ; 4636 »",
+   "nature": "donnée observée (statistique publique)",
+   "limite": "Nombre d'entreprises des statistiques structurelles (SBS), pas la population de l'enquête TIC dont viennent les parts d'usage de l'IA ; année 2024 appliquée à des parts 2025.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "industrie",
+   "lot": "branches-2026-12-05-lot-K",
+   "evenements": [
+    "EVT-IND-A4",
+    "EVP-PPO2-A1"
+   ],
+   "_passage": "A ; ENT_NR ; C ; 50-249 ; FR ; 2024 ; 4636",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-sbs_sc_ovw-C-FR-2026-12-05.txt"
+  },
+  {
+   "code": "REF-IND-ENT-C-GE250-FR-2024",
+   "indicateur": "Nombre d'entreprises de l'industrie manufacturière (NACE C), classe de 250 et plus personnes occupées",
+   "valeur": "1535",
+   "unite": "entreprises",
+   "date_ou_periode": "2024",
+   "territoire": "France",
+   "population_et_champ": "Entreprises de l'industrie manufacturière (NACE C)",
+   "definition_et_denominateur": "Nombre d'entreprises (ENT_NR) de la classe de taille",
+   "source": "Eurostat, statistiques structurelles d'entreprises (sbs_sc_ovw)",
+   "organisme": "Eurostat",
+   "date_publication": "2026-09-30",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?geo=FR&nace_r2=C&indic_sbs=ENT_NR&format=JSON&lang=en",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-sbs_sc_ovw-C-FR-2026-12-05.txt",
+   "repere_dans_le_fichier": "passage : « A ; ENT_NR ; C ; GE250 ; FR ; 2024 ; 1535 »",
+   "nature": "donnée observée (statistique publique)",
+   "limite": "Nombre d'entreprises des statistiques structurelles (SBS), pas la population de l'enquête TIC dont viennent les parts d'usage de l'IA ; année 2024 appliquée à des parts 2025.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "industrie",
+   "lot": "branches-2026-12-05-lot-K",
+   "evenements": [
+    "EVT-IND-A4",
+    "EVP-PPO2-A1"
+   ],
+   "_passage": "A ; ENT_NR ; C ; GE250 ; FR ; 2024 ; 1535",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-sbs_sc_ovw-C-FR-2026-12-05.txt"
+  },
+  {
+   "code": "REF-PL-AT-INC-H52-FR-2024",
+   "indicateur": "Taux d'incidence des accidents du travail non mortels, entreposage et services auxiliaires des transports (NACE H52)",
+   "valeur": "3507.91",
+   "unite": "accidents pour 100 000 personnes occupées",
+   "date_ou_periode": "2024",
+   "territoire": "France",
+   "population_et_champ": "Personnes occupées de la NACE H52",
+   "definition_et_denominateur": "Accidents non mortels (plus de 3 jours d'absence) pour 100 000 personnes occupées",
+   "source": "Eurostat, accidents du travail (hsw_n2_01)",
+   "organisme": "Eurostat",
+   "date_publication": "2026-10-21",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_n2_01?geo=FR&sex=T&time=2024&unit=RT_INC&format=JSON&lang=en",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-hsw_n2_01-FR-2024-2026-12-05.txt",
+   "repere_dans_le_fichier": "passage : « A ; RT_INC ; H52 ; T ; FR ; 2024 ; 3507.91 »",
+   "nature": "donnée observée (statistique publique)",
+   "limite": "Accidents non mortels de plus de 3 jours d'arrêt (méthodologie SEAT), toutes causes ; taux par activité de l'employeur : les intérimaires sont comptés dans l'activité N78 (agences), pas dans le secteur utilisateur ; aucun lien avec l'IA mesuré. H52 est plus large que la manutention et l'entreposage (NAF 52.1, 52.24) de l'événement.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "logistique",
+   "lot": "branches-2026-12-05-lot-K",
+   "evenements": [
+    "EVP-PL1-C1"
+   ],
+   "_passage": "A ; RT_INC ; H52 ; T ; FR ; 2024 ; 3507.91",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-hsw_n2_01-FR-2024-2026-12-05.txt"
+  },
+  {
+   "code": "REF-PL-AT-INC-N78-FR-2024",
+   "indicateur": "Taux d'incidence des accidents du travail non mortels, activités liées à l'emploi (NACE N78, dont travail temporaire)",
+   "valeur": "4470.96",
+   "unite": "accidents pour 100 000 personnes occupées",
+   "date_ou_periode": "2024",
+   "territoire": "France",
+   "population_et_champ": "Personnes occupées de la NACE N78 (agences d'emploi et de travail temporaire, intérimaires compris)",
+   "definition_et_denominateur": "Accidents non mortels (plus de 3 jours d'absence) pour 100 000 personnes occupées",
+   "source": "Eurostat, accidents du travail (hsw_n2_01)",
+   "organisme": "Eurostat",
+   "date_publication": "2026-10-21",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_n2_01?geo=FR&sex=T&time=2024&unit=RT_INC&format=JSON&lang=en",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-hsw_n2_01-FR-2024-2026-12-05.txt",
+   "repere_dans_le_fichier": "passage : « A ; RT_INC ; N78 ; T ; FR ; 2024 ; 4470.96 »",
+   "nature": "donnée observée (statistique publique)",
+   "limite": "Accidents non mortels de plus de 3 jours d'arrêt (méthodologie SEAT), toutes causes ; taux par activité de l'employeur : les intérimaires sont comptés dans l'activité N78 (agences), pas dans le secteur utilisateur ; aucun lien avec l'IA mesuré. Taux de tous les intérimaires, pas de ceux des transports et de l'entreposage.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "logistique",
+   "lot": "branches-2026-12-05-lot-K",
+   "evenements": [
+    "EVP-PL3-C1"
+   ],
+   "_passage": "A ; RT_INC ; N78 ; T ; FR ; 2024 ; 4470.96",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-hsw_n2_01-FR-2024-2026-12-05.txt"
+  },
+  {
+   "code": "REF-PL-AT-INC-TOTAL-FR-2024",
+   "indicateur": "Taux d'incidence des accidents du travail non mortels, toutes activités",
+   "valeur": "2621.94",
+   "unite": "accidents pour 100 000 personnes occupées",
+   "date_ou_periode": "2024",
+   "territoire": "France",
+   "population_et_champ": "Personnes occupées, toutes activités NACE",
+   "definition_et_denominateur": "Accidents non mortels (plus de 3 jours d'absence) pour 100 000 personnes occupées",
+   "source": "Eurostat, accidents du travail (hsw_n2_01)",
+   "organisme": "Eurostat",
+   "date_publication": "2026-10-21",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_n2_01?geo=FR&sex=T&time=2024&unit=RT_INC&format=JSON&lang=en",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-hsw_n2_01-FR-2024-2026-12-05.txt",
+   "repere_dans_le_fichier": "passage : « A ; RT_INC ; TOTAL ; T ; FR ; 2024 ; 2621.94 »",
+   "nature": "donnée observée (statistique publique)",
+   "limite": "Accidents non mortels de plus de 3 jours d'arrêt (méthodologie SEAT), toutes causes ; taux par activité de l'employeur : les intérimaires sont comptés dans l'activité N78 (agences), pas dans le secteur utilisateur ; aucun lien avec l'IA mesuré.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "logistique",
+   "lot": "branches-2026-12-05-lot-K",
+   "evenements": [
+    "EVP-PL1-C1",
+    "EVP-PL3-C1"
+   ],
+   "_passage": "A ; RT_INC ; TOTAL ; T ; FR ; 2024 ; 2621.94",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-hsw_n2_01-FR-2024-2026-12-05.txt"
+  },
+  {
+   "code": "REF-IND-GES-C-FR-2024",
+   "indicateur": "Émissions de gaz à effet de serre de l'industrie manufacturière (NACE C)",
+   "valeur": "66844.57738",
+   "unite": "milliers de tonnes équivalent CO2",
+   "date_ou_periode": "2024",
+   "territoire": "France",
+   "population_et_champ": "Unités résidentes de l'industrie manufacturière",
+   "definition_et_denominateur": "Comptes des émissions atmosphériques, GES en équivalent CO2",
+   "source": "Eurostat, comptes des émissions atmosphériques par activité (env_ac_ainah_r2)",
+   "organisme": "Eurostat",
+   "date_publication": "2026-11-30",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_ac_ainah_r2?geo=FR&airpol=GHG&unit=THS_T&nace_r2=C&nace_r2=TOTAL_HH&nace_r2=TOTAL&time=2022&time=2023&time=2024&format=JSON&lang=en",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-env_ac_ainah_r2-GES-FR-2026-12-05.txt",
+   "repere_dans_le_fichier": "passage : « A ; GHG ; C ; THS_T ; FR ; 2024 ; 66844.57738 »",
+   "nature": "donnée observée (statistique publique)",
+   "limite": "Émissions directes des unités résidentes (comptes d'émissions), hors ménages pour TOTAL ; ne comptent pas les émissions importées ; aucun lien avec l'IA.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "industrie",
+   "lot": "branches-2026-12-05-lot-K",
+   "evenements": [
+    "EVT-IND-B3"
+   ],
+   "_passage": "A ; GHG ; C ; THS_T ; FR ; 2024 ; 66844.57738",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-env_ac_ainah_r2-GES-FR-2026-12-05.txt"
+  },
+  {
+   "code": "REF-IND-GES-TOTAL-FR-2024",
+   "indicateur": "Émissions de gaz à effet de serre de toutes les activités (NACE, hors ménages)",
+   "valeur": "303375.15071",
+   "unite": "milliers de tonnes équivalent CO2",
+   "date_ou_periode": "2024",
+   "territoire": "France",
+   "population_et_champ": "Unités résidentes, toutes activités",
+   "definition_et_denominateur": "Comptes des émissions atmosphériques, GES en équivalent CO2",
+   "source": "Eurostat, comptes des émissions atmosphériques par activité (env_ac_ainah_r2)",
+   "organisme": "Eurostat",
+   "date_publication": "2026-11-30",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_ac_ainah_r2?geo=FR&airpol=GHG&unit=THS_T&nace_r2=C&nace_r2=TOTAL_HH&nace_r2=TOTAL&time=2022&time=2023&time=2024&format=JSON&lang=en",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-env_ac_ainah_r2-GES-FR-2026-12-05.txt",
+   "repere_dans_le_fichier": "passage : « A ; GHG ; TOTAL ; THS_T ; FR ; 2024 ; 303375.15071 »",
+   "nature": "donnée observée (statistique publique)",
+   "limite": "Émissions directes des unités résidentes (comptes d'émissions), hors ménages pour TOTAL ; ne comptent pas les émissions importées ; aucun lien avec l'IA.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "industrie",
+   "lot": "branches-2026-12-05-lot-K",
+   "evenements": [
+    "EVT-IND-B3"
+   ],
+   "_passage": "A ; GHG ; TOTAL ; THS_T ; FR ; 2024 ; 303375.15071",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/eurostat-env_ac_ainah_r2-GES-FR-2026-12-05.txt"
+  },
+  {
+   "code": "REF-PSC-DDD-DEMAT-10M",
+   "indicateur": "Personnes mises à l'écart par la dématérialisation des démarches selon le Défenseur des droits",
+   "valeur": "10",
+   "unite": "millions de personnes",
+   "date_ou_periode": "2023 (rapport annuel d'activité 2023, repris en 2024)",
+   "territoire": "France",
+   "population_et_champ": "Usagers des services publics",
+   "definition_et_denominateur": "Ordre de grandeur publié, sans dénominateur ni méthode dans la pièce",
+   "source": "Défenseur des droits, « Algorithmes, systèmes d'IA et services publics : quels droits pour les usagers ? »",
+   "organisme": "Défenseur des droits",
+   "date_publication": "2024-11",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/296845.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/ddd-algorithmes-ia-services-publics-2024.txt",
+   "repere_dans_le_fichier": "passage : « la dématérialisation qui met à l’écart dix millions de personnes »",
+   "nature": "ordre de grandeur publié par une autorité administrative indépendante",
+   "limite": "Chiffre arrondi repris du rapport 2023 ; porte sur la dématérialisation en général, pas sur les agents conversationnels ; pièce de 2024 (pas de version 2025-2026 trouvée sur ce point).",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "services",
+   "lot": "branches-2026-12-05-lot-K",
+   "evenements": [
+    "EVP-PSC3-B1"
+   ],
+   "_passage": "la dématérialisation qui met à l’écart dix millions de personnes",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/ddd-algorithmes-ia-services-publics-2024.txt"
+  },
+  {
+   "code": "REF-PSC-DDD-INDIC-RENTA",
+   "indicateur": "Mise en garde du Défenseur des droits contre un pilotage des systèmes algorithmiques publics par des indicateurs de rentabilité",
+   "valeur": "",
+   "unite": "(texte)",
+   "date_ou_periode": "2024",
+   "territoire": "France",
+   "population_et_champ": "Administrations déployant des systèmes algorithmiques",
+   "definition_et_denominateur": "Recommandation qualitative",
+   "source": "Défenseur des droits, « Algorithmes, systèmes d'IA et services publics : quels droits pour les usagers ? »",
+   "organisme": "Défenseur des droits",
+   "date_publication": "2024-11",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/296845.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/ddd-algorithmes-ia-services-publics-2024.txt",
+   "repere_dans_le_fichier": "passage : « de ne pas laisser l’administration se concentrer, notamment s’agissant du déploiement des systèmes algorithmiques, sur des objectifs prioritaires de réduction des coûts et de personnel et sur des indicateurs de rentabilité »",
+   "nature": "recommandation d'une autorité administrative indépendante",
+   "limite": "Position de principe, sans mesure ; antérieure à l'événement.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "services",
+   "lot": "branches-2026-12-05-lot-K",
+   "evenements": [
+    "EVP-PSC3-B1"
+   ],
+   "_passage": "de ne pas laisser l’administration se concentrer, notamment s’agissant du déploiement des systèmes algorithmiques, sur des objectifs prioritaires de réduction des coûts et de personnel et sur des indicateurs de rentabilité",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-K/pieces/ddd-algorithmes-ia-services-publics-2024.txt"
+  }
+ ],
+ "consequences_nouvelles": [
+  {
+   "evenement": "EVP-PL1-C1",
+   "sens": "positive",
+   "consequence": "Moins de salariés exposés à un secteur à forte accidentalité : en 2024, l'entreposage et les services auxiliaires des transports comptent 3 508 accidents du travail non mortels pour 100 000 personnes occupées, contre 2 622 toutes activités (1,34 fois plus). Un emploi qui se retourne réduit mécaniquement le nombre d'accidents, à taux constant ; effet de l'IA ou de la robotisation sur ce taux non mesuré.",
+   "population_concernee": "Salariés de la manutention et de l'entreposage",
+   "niveau_de_la_population": "France",
+   "nature": "mécanisme d'exposition fondé sur une donnée observée (effet propre de l'événement non mesuré)",
+   "documents": [
+    "REF-PL-AT-INC-H52-FR-2024",
+    "REF-PL-AT-INC-TOTAL-FR-2024"
+   ]
+  },
+  {
+   "evenement": "EVP-PL3-C1",
+   "sens": "positive",
+   "consequence": "Moins de personnes dans l'activité salariée la plus accidentogène parmi les grands secteurs de services : en 2024, les activités liées à l'emploi (dont le travail temporaire) comptent 4 471 accidents du travail non mortels pour 100 000 personnes occupées, 1,7 fois la moyenne (2 622). Moins d'intérim en logistique, c'est moins de missions exposées, à taux constant ; reclassement des intérimaires non mesuré.",
+   "population_concernee": "Intérimaires des transports et de l'entreposage",
+   "niveau_de_la_population": "France",
+   "nature": "mécanisme d'exposition fondé sur une donnée observée (taux de l'ensemble des intérimaires ; effet propre non mesuré)",
+   "documents": [
+    "REF-PL-AT-INC-N78-FR-2024",
+    "REF-PL-AT-INC-TOTAL-FR-2024"
+   ]
+  },
+  {
+   "evenement": "EVT-IND-B3",
+   "sens": "negative",
+   "consequence": "Plus d'émissions sur le territoire à technologie inchangée : l'industrie manufacturière émet 22 % des gaz à effet de serre des activités productives françaises en 2024 (66,8 millions de tonnes équivalent CO2 sur 303,4) pour environ 11 % de la valeur ajoutée ; une part plus forte de l'industrie relocalise des émissions aujourd'hui importées, sauf décarbonation des procédés.",
+   "population_concernee": "Ensemble de la population (émissions nationales)",
+   "niveau_de_la_population": "France",
+   "nature": "mécanisme fondé sur une donnée observée (intensité d'émission ; effet de l'événement non mesuré)",
+   "documents": [
+    "REF-IND-GES-C-FR-2024",
+    "REF-IND-GES-TOTAL-FR-2024",
+    "REF-IND-VA-MANUF-PART-FR-2025"
+   ]
+  },
+  {
+   "evenement": "EVP-PSC3-B1",
+   "sens": "negative",
+   "consequence": "Un bilan réduit au taux de résolution peut servir d'indicateur de rentabilité : le Défenseur des droits demande de ne pas laisser l'administration piloter ses systèmes algorithmiques sur des objectifs de réduction des coûts et de personnel, et rappelle que la dématérialisation met déjà à l'écart dix millions de personnes ; un bilan qui ne compte pas les usagers renvoyés ou découragés donnerait une image flatteuse.",
+   "population_concernee": "Usagers éloignés du numérique",
+   "niveau_de_la_population": "France",
+   "nature": "mise en garde d'une autorité administrative indépendante (2024), non mesurée pour l'événement",
+   "documents": [
+    "REF-PSC-DDD-INDIC-RENTA",
+    "REF-PSC-DDD-DEMAT-10M"
+   ]
+  },
+  {
+   "evenement": "EVP-PD4-A1",
+   "sens": "negative",
+   "consequence": "Données de gestion confiées à des outils dans des entreprises déjà exposées : 39 % des TPE-PME déclarent un incident de cybersécurité en douze mois et 53 % des dirigeants craignent de perdre ou de se faire pirater leurs données (baromètre France Num 2026) ; la part de ce risque qui tient à l'IA n'est pas mesurée.",
+   "population_concernee": "TPE et PME",
+   "niveau_de_la_population": "France",
+   "nature": "donnée observée de contexte (enquête déclarative ; lien avec l'IA non mesuré)",
+   "documents": [
+    "DOC-VEI-0008"
+   ]
+  },
+  {
+   "evenement": "EVP-PFC4-A1",
+   "sens": "negative",
+   "consequence": "Données comptables confiées à des outils dans des entreprises déjà exposées : 39 % des TPE-PME déclarent un incident de cybersécurité en douze mois (baromètre France Num 2026) ; même constat que pour l'IA de gestion (EVP-PD4-A1), à ne pas additionner ; part tenant à l'IA non mesurée.",
+   "population_concernee": "Petites entreprises",
+   "niveau_de_la_population": "France",
+   "nature": "donnée observée de contexte (enquête déclarative ; lien avec l'IA non mesuré)",
+   "documents": [
+    "DOC-VEI-0008"
+   ]
+  }
+ ],
+ "ampleurs": [
+  {
+   "evenement": "EVT-IND-A4",
+   "grandeur": "Entreprises manufacturières de 10 personnes ou plus utilisant l'IA pour leurs processus de production (ordre de grandeur, 2025)",
+   "valeur": 981.47,
+   "unite": "entreprises",
+   "nature": "calcul Bascule",
+   "formule": "ref('REF-IND-IA-C-PPP-FR-2025')/100*(ref('REF-IND-ENT-C-10A19-FR-2024')+ref('REF-IND-ENT-C-20A49-FR-2024')+ref('REF-IND-ENT-C-50A249-FR-2024')+ref('REF-IND-ENT-C-GE250-FR-2024'))",
+   "note": "Part Eurostat 2025 (3,5 %) appliquée aux 28 042 entreprises manufacturières de 10 personnes ou plus (SBS 2024) ; deux sources de champ voisin, ordre de grandeur seulement.",
+   "documents": [
+    "REF-IND-IA-C-PPP-FR-2025",
+    "REF-IND-ENT-C-10A19-FR-2024",
+    "REF-IND-ENT-C-20A49-FR-2024",
+    "REF-IND-ENT-C-50A249-FR-2024",
+    "REF-IND-ENT-C-GE250-FR-2024"
+   ]
+  },
+  {
+   "evenement": "EVP-PPO2-A1",
+   "grandeur": "Entreprises manufacturières de 10 personnes ou plus utilisant l'apprentissage automatique pour l'analyse de données (ordre de grandeur, 2025)",
+   "valeur": 1029.14,
+   "unite": "entreprises",
+   "nature": "calcul Bascule",
+   "formule": "ref('REF-PPO-IA-TML-C-FR-2025')/100*(ref('REF-IND-ENT-C-10A19-FR-2024')+ref('REF-IND-ENT-C-20A49-FR-2024')+ref('REF-IND-ENT-C-50A249-FR-2024')+ref('REF-IND-ENT-C-GE250-FR-2024'))",
+   "note": "Part Eurostat 2025 (3,67 %) appliquée aux 28 042 entreprises manufacturières de 10 personnes ou plus (SBS 2024) ; ordre de grandeur.",
+   "documents": [
+    "REF-PPO-IA-TML-C-FR-2025",
+    "REF-IND-ENT-C-10A19-FR-2024",
+    "REF-IND-ENT-C-20A49-FR-2024",
+    "REF-IND-ENT-C-50A249-FR-2024",
+    "REF-IND-ENT-C-GE250-FR-2024"
+   ]
+  },
+  {
+   "evenement": "EVT-IND-B3",
+   "grandeur": "Part de l'industrie manufacturière dans les émissions de gaz à effet de serre des activités productives (2024)",
+   "valeur": 22.03,
+   "unite": "%",
+   "nature": "calcul Bascule",
+   "formule": "ref('REF-IND-GES-C-FR-2024')/ref('REF-IND-GES-TOTAL-FR-2024')*100",
+   "note": "À rapprocher des 11,2 % de la valeur ajoutée : intensité d'émission environ double de la moyenne.",
+   "documents": [
+    "REF-IND-GES-C-FR-2024",
+    "REF-IND-GES-TOTAL-FR-2024"
+   ]
+  },
+  {
+   "evenement": "EVP-PSC3-B1",
+   "grandeur": "Personnes mises à l'écart par la dématérialisation selon le Défenseur des droits",
+   "valeur": 10,
+   "unite": "millions de personnes",
+   "nature": "ordre de grandeur publié",
+   "formule": "ref('REF-PSC-DDD-DEMAT-10M')",
+   "note": "Population la plus exposée à un agent conversationnel substitué au guichet ; dématérialisation en général, pas les agents conversationnels.",
+   "documents": [
+    "REF-PSC-DDD-DEMAT-10M"
+   ]
+  }
+ ],
+ "estimations": [],
+ "references_limites": [],
+ "documents_maj": [],
+ "non_relies": [],
+ "recherches_sans_resultat": [
+  {
+   "document": "(recherche web)",
+   "raison": "ANSSI, Panorama de la cybermenace 2025 : page cyber.gouv.fr bloquée par un pare-feu applicatif (aucune pièce déposée) ; chiffres repris par la presse non utilisés."
+  },
+  {
+   "document": "(recherche web)",
+   "raison": "Assurance Maladie – Risques professionnels, rapport annuel 2024 (18/11/2025) : PDF officiel non trouvé, copie académique en erreur 502, Vie publique protégé par JavaScript ; remplacé par les taux d'incidence Eurostat (hsw_n2_01, 2024)."
+  },
+  {
+   "document": "(recherche web)",
+   "raison": "AMF : aucune mesure 2025-2026 de la part du trading algorithmique ou à haute fréquence sur Euronext Paris (dernière étude : 2017) ; EVT-FIN-C1 reste sans ampleur."
+  },
+  {
+   "document": "(recherche web)",
+   "raison": "DINUM : aucune évaluation publiée de l'Assistant IA (expérimentation auprès de 10 000 agents jusqu'en juin 2026, bilan annoncé pour l'été 2026) ; EVP-PD4-B1 reste sans ampleur ni négative."
+  },
+  {
+   "document": "(recherche web)",
+   "raison": "Défenseur des droits, rapport annuel 2025 : rien de spécifique sur les agents conversationnels ; seul le rapport de 2024 sur les algorithmes publics a été déposé."
+  }
+ ],
+ "bilan": "Lot K (3e vague, 5/12/2026) : événements toujours sans document de veille, sans ampleur ou dont un sens n'est que « non mesuré », dans les branches faibles (CQ-STABILITE, INDUSTRIE, ORGANISATIONS, REVENUS ; FN-ACHATS, LOGISTIQUE, FINANCE-COMPTA, JURIDIQUE). Mesure de départ sur dist/explorateur-horizontal-data.json : 90 événements sans document de veille, 55 sans ampleur, 36 sans négative et 29 sans positive autres que « non mesuré » (84 événements de ces branches ont au moins un manque). Pièces déposées dans lot-K/pieces (en-tête URL, organisme, dates ; SHA-256 dans SOURCES-ET-SHA256.txt) : trois jeux Eurostat lus par l'API (nombre d'entreprises manufacturières par taille 2024, taux d'incidence des accidents du travail par activité 2024, émissions de gaz à effet de serre par activité 2024) et le rapport du Défenseur des droits « Algorithmes, systèmes d'IA et services publics » (2024). 6 recherches web sur environ 10 prévues. Propositions : 10 liens vers des DOC-VEI existants (passages retrouvés) qui relient 10 événements jusque-là sans document (EVT-ORG-A3 en mesure directe : 70 diagnostics engagés sur 1 000 ; EVP-PD4-A1, EVP-PFC4-A1, EVP-PFC4-E1 par France Num 2026 ; EVP-PCV4-C1, EVP-PCV1-E2, EVT-VAL-C3, EVT-IND-B4, EVT-VAL-C2, EVT-STA-C2, en contexte ou nuance) ; 11 références (codes REF-<FAMILLE>-…) ; 6 conséquences sourcées qui comblent un sens seulement « non mesuré » (positives : EVP-PL1-C1, EVP-PL3-C1 ; négatives : EVT-IND-B3, EVP-PSC3-B1, EVP-PD4-A1, EVP-PFC4-A1, ces deux dernières sur le même constat, à ne pas additionner) ; 7 ampleurs recalculées, 7 concordantes (dont 3 qui comblent une absence : EVT-IND-A4 et EVP-PPO2-A1 par le nombre d'entreprises utilisant l'IA, EVP-PSC3-B1). Effet attendu si tout est intégré : sans document de veille 90 → 80, sans ampleur 55 → 52, sans négative mesurée 36 → 32, sans positive mesurée 29 → 27. Vigilance : les conséquences logistiques et industrielles sont des mécanismes d'exposition à taux constant (accidents, émissions), pas des effets mesurés de l'IA ; les taux Eurostat portent sur des champs plus larges (H52, N78) ; les nombres d'entreprises viennent des statistiques structurelles, pas de l'enquête TIC ; le chiffre de 10 millions du Défenseur des droits porte sur la dématérialisation en général et vient du rapport 2023. Les liens France Num et FMI sont de contexte, autre champ. Restent sans source : ampleur d'EVT-FIN-C1, EVT-STA-C1 (ANSSI inaccessible), EVP-PD4-B1 (pas d'évaluation DINUM publiée) ; positives d'EVT-IND-B1, EVT-IND-B2, EVT-STA-C1, EVT-STA-C2, EVT-VAL-A2, EVP-PCV4-C1, EVP-PMC1-C1, EVP-PI3-C1, EVP-PD3-C1 ; négatives d'EVT-VAL-B1, EVT-EMP-B4, EVT-LIE-B3, EVP-PA*, EVP-PPO1-A1, EVP-PPO4-E1, EVP-PL2-B1, EVP-PRR2-E1, EVP-PSC2-C1, EVP-PJ3-A1, EVP-PAS2-E1. Aucune estimation proposée, aucune étiquette globale.",
+ "ampleurs_retirees_par_integrateur": [
+  {
+   "evenement": "EVP-PL1-C1",
+   "grandeur": "Accidents du travail non mortels en moins par an si l'emploi revient au seuil de 150 000, à taux d'incidence constant",
+   "valeur": 87.7,
+   "unite": "accidents par an",
+   "nature": "calcul Bascule",
+   "formule": "(ref('REF-PL-EMP-H521-2025T4')-150)*1000*ref('REF-PL-AT-INC-H52-FR-2024')/100000",
+   "note": "HYPOTHÈSE : taux 2024 de la NACE H52 (plus large que le champ de l'événement) appliqué aux 2 500 emplois d'écart au seuil ; effet mécanique, pas un effet mesuré de l'IA.",
+   "documents": [
+    "REF-PL-EMP-H521-2025T4",
+    "REF-PL-AT-INC-H52-FR-2024"
+   ],
+   "raison": "Calcul à taux constant sous hypothèse, ne mesure pas un effet de l'IA : retiré le 5/12 par l'intégrateur"
+  },
+  {
+   "evenement": "EVP-PL3-C1",
+   "grandeur": "Accidents du travail non mortels en moins par an si l'intérim du secteur passe au seuil de 95 000, à taux d'incidence constant",
+   "valeur": 263.79,
+   "unite": "accidents par an",
+   "nature": "calcul Bascule",
+   "formule": "(ref('REF-PL-INTERIM-HZ-2025T4')-95)*1000*ref('REF-PL-AT-INC-N78-FR-2024')/100000",
+   "note": "HYPOTHÈSE : taux 2024 de l'ensemble du travail temporaire (NACE N78) appliqué aux 5 900 intérimaires d'écart au seuil (intérim en équivalents emplois, CVS) ; effet mécanique.",
+   "documents": [
+    "REF-PL-INTERIM-HZ-2025T4",
+    "REF-PL-AT-INC-N78-FR-2024"
+   ],
+   "raison": "Calcul à taux constant sous hypothèse, ne mesure pas un effet de l'IA : retiré le 5/12 par l'intégrateur"
+  },
+  {
+   "evenement": "EVT-IND-B3",
+   "grandeur": "Émissions supplémentaires si la part de l'industrie passe à 12 % de la valeur ajoutée, à intensité d'émission inchangée",
+   "valeur": 4774.61,
+   "unite": "milliers de tonnes équivalent CO2 par an",
+   "nature": "calcul Bascule",
+   "formule": "ref('REF-IND-GES-C-FR-2024')*(12/ref('REF-IND-VA-MANUF-PART-FR-2025')-1)",
+   "note": "HYPOTHÈSE : émissions proportionnelles à la valeur ajoutée, économie de taille inchangée, émissions 2024 et part de 2025 ; environ 1,6 % des émissions des activités productives.",
+   "documents": [
+    "REF-IND-GES-C-FR-2024",
+    "REF-IND-VA-MANUF-PART-FR-2025"
+   ],
+   "raison": "Calcul à taux constant sous hypothèse, ne mesure pas un effet de l'IA : retiré le 5/12 par l'intégrateur"
+  }
+ ]
+}

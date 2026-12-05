@@ -11,7 +11,8 @@
    "references_limites": 0,
    "documents_maj": 0,
    "non_relies": 0,
-   "historique_rechiffrage": 36
+   "historique_rechiffrage": 36,
+   "contradictions_evenements": 0
   },
   "A": {
    "fichier": "lot-A/resultats/lot-A.json",
@@ -23,7 +24,8 @@
    "references_limites": 0,
    "documents_maj": 0,
    "non_relies": 52,
-   "historique_rechiffrage": 0
+   "historique_rechiffrage": 0,
+   "contradictions_evenements": 0
   },
   "B": {
    "fichier": "lot-B/resultats/lot-B.json",
@@ -35,7 +37,8 @@
    "references_limites": 1,
    "documents_maj": 0,
    "non_relies": 24,
-   "historique_rechiffrage": 0
+   "historique_rechiffrage": 0,
+   "contradictions_evenements": 0
   },
   "C": {
    "fichier": "lot-C/resultats/lot-C.json",
@@ -47,7 +50,8 @@
    "references_limites": 5,
    "documents_maj": 0,
    "non_relies": 40,
-   "historique_rechiffrage": 0
+   "historique_rechiffrage": 0,
+   "contradictions_evenements": 0
   },
   "E": {
    "fichier": "lot-E/resultats/lot-E.json",
@@ -59,7 +63,8 @@
    "references_limites": 18,
    "documents_maj": 8,
    "non_relies": 0,
-   "historique_rechiffrage": 0
+   "historique_rechiffrage": 0,
+   "contradictions_evenements": 0
   },
   "G": {
    "fichier": "lot-G/resultats/lot-G.json",
@@ -71,7 +76,8 @@
    "references_limites": 0,
    "documents_maj": 0,
    "non_relies": 0,
-   "historique_rechiffrage": 0
+   "historique_rechiffrage": 0,
+   "contradictions_evenements": 0
   },
   "H": {
    "fichier": "lot-H/resultats/lot-H.json",
@@ -83,18 +89,72 @@
    "references_limites": 0,
    "documents_maj": 0,
    "non_relies": 0,
-   "historique_rechiffrage": 0
+   "historique_rechiffrage": 0,
+   "contradictions_evenements": 0
+  },
+  "I": {
+   "fichier": "lot-I/resultats/lot-I.json",
+   "liens": 0,
+   "references_nouvelles": 0,
+   "consequences_nouvelles": 0,
+   "ampleurs": 0,
+   "estimations": 0,
+   "references_limites": 0,
+   "documents_maj": 0,
+   "non_relies": 0,
+   "historique_rechiffrage": 0,
+   "contradictions_evenements": 60
+  },
+  "J": {
+   "fichier": "lot-J/resultats/lot-J.json",
+   "liens": 37,
+   "references_nouvelles": 3,
+   "consequences_nouvelles": 4,
+   "ampleurs": 2,
+   "estimations": 0,
+   "references_limites": 0,
+   "documents_maj": 0,
+   "non_relies": 84,
+   "historique_rechiffrage": 0,
+   "contradictions_evenements": 0
+  },
+  "K": {
+   "fichier": "lot-K/resultats/lot-K.json",
+   "liens": 10,
+   "references_nouvelles": 11,
+   "consequences_nouvelles": 6,
+   "ampleurs": 4,
+   "estimations": 0,
+   "references_limites": 0,
+   "documents_maj": 0,
+   "non_relies": 0,
+   "historique_rechiffrage": 0,
+   "contradictions_evenements": 0
+  },
+  "L": {
+   "fichier": "lot-L/resultats/lot-L.json",
+   "liens": 0,
+   "references_nouvelles": 10,
+   "consequences_nouvelles": 0,
+   "ampleurs": 0,
+   "estimations": 0,
+   "references_limites": 27,
+   "documents_maj": 0,
+   "non_relies": 0,
+   "historique_rechiffrage": 0,
+   "contradictions_evenements": 0
   }
  },
  "retenus": {
-  "passages_controles": 453,
-  "references": 99,
+  "passages_controles": 521,
+  "references": 123,
   "references_sans_evenement": 16,
-  "references_limites": 23,
+  "references_limites": 50,
   "references_limites_completees": 1,
-  "liens": 349,
-  "consequences": 74,
-  "ampleurs": 68,
+  "liens": 396,
+  "contradictions_evenements": 60,
+  "consequences": 84,
+  "ampleurs": 74,
   "formules_remplacees": 2,
   "historique": 36,
   "documents_maj": 8,
@@ -466,6 +526,6 @@
  ],
  "erreurs_ecartees": [],
  "formules": {
-  "concordant_006": 70
+  "concordant_006": 76
  }
 }

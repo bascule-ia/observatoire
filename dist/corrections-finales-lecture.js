@@ -18,7 +18,7 @@ function detail(id){const notes=f.notes[id]||[];if(!notes.length&&id!=='EVP-PD4-
 if(id==='EVP-PD4-B1'){const a=f.assistant;body+='<p>'+esc(a.protocole)+'</p><div style="overflow-x:auto"><table class="impact-table"><thead><tr><th>Tâche</th><th>Sans IA</th><th>Avec IA</th><th>Gain moyen publié</th><th>Note sans IA</th><th>Note avec IA</th></tr></thead><tbody>'+a.resultats.map(r=>'<tr><td>'+esc(r.tache)+'</td><td>'+esc(r.sans)+'</td><td>'+esc(r.avec)+'</td><td>'+esc(r.gain_publie)+'</td><td>'+esc(r.note_sans)+'</td><td>'+esc(r.note_avec)+'</td></tr>').join('')+'</tbody></table></div><p>'+esc(a.limite)+'</p><a href="'+esc(a.source)+'" target="_blank" rel="noopener noreferrer">Lire l’évaluation de juin 2026</a>';}
 if(id==='EVT-FIN-A1')body+='<p>Les modalités transitoires doivent être prises en compte ; une date d’application ne prouve pas un effet observé.</p><a href="corrections-finales/sources/pieces/oj_L_202601744_en.xhtml">Texte officiel conservé dans les pièces</a>';
 return body+'</section>';}
-// Ajouts des branches complètes du 5 décembre 2026 (integrer_branches.py) : sources, conséquences, ampleurs et liens vers la veille, par événement.
-function ajouts(id){return {liens:(AJ.liens||{})[id]||[],sources:(AJ.sources||{})[id]||[],consequences:(AJ.consequences||{})[id]||[],ampleurs:(AJ.ampleurs||{})[id]||[]};}
+// Ajouts des branches complètes du 5 décembre 2026 (integrer_branches.py) : sources, conséquences, ampleurs, liens vers la veille et contradictions rattachées, par événement.
+function ajouts(id){return {liens:(AJ.liens||{})[id]||[],sources:(AJ.sources||{})[id]||[],consequences:(AJ.consequences||{})[id]||[],ampleurs:(AJ.ampleurs||{})[id]||[],contradictions:(AJ.contradictions||{})[id]||[]};}
 window.BasculeCorrections={ajouts,title,refs,rechiffre,seuils,historique,reexamen,args,base,estimation,reference,label,masque,nature,detail,data:f};
 })();

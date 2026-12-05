@@ -1,0 +1,491 @@
+{
+ "lot": "L",
+ "date": "2026-12-05",
+ "liens": [],
+ "references_nouvelles": [
+  {
+   "code": "REF-ORG-PANNE-CROWDSTRIKE-MSFT-2024",
+   "indicateur": "Appareils Windows touchés par la mise à jour défectueuse de CrowdStrike (19 juillet 2024)",
+   "valeur": "8.5",
+   "unite": "millions d’appareils",
+   "date_ou_periode": "2024-07-19 (estimation du 20 juillet 2024)",
+   "territoire": "Monde",
+   "population_et_champ": "appareils sous Windows",
+   "definition_et_denominateur": "Estimation de Microsoft, « moins de 1 % » de toutes les machines Windows",
+   "source": "Helping our customers through the CrowdStrike outage (Official Microsoft Blog)",
+   "organisme": "Microsoft",
+   "date_publication": "2024-07-20",
+   "url": "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/microsoft-blog-crowdstrike-2024-07-20.txt",
+   "repere_dans_le_fichier": "passage : « We currently estimate that CrowdStrike’s update affected 8.5 million Windows devices, or less than one percent of all Windows machines. »",
+   "nature": "estimation publiée",
+   "limite": "Estimation de l’éditeur, à un jour de la panne ; nombre d’entreprises et de pays touchés non donné ; remplace la reprise du Congressional Research Service (REF-ORG-PANNE-CROWDSTRIKE-APPAREILS-2024), même valeur.",
+   "controle_session_principale": "source primaire lue le 5 décembre 2026 (lot L, revérification des sources fragiles)",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "organisations",
+   "lot": "branches-2026-12-05-lot-L",
+   "evenements": [
+    "EVT-ORG-C1"
+   ],
+   "_passage": "We currently estimate that CrowdStrike’s update affected 8.5 million Windows devices, or less than one percent of all Windows machines.",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/microsoft-blog-crowdstrike-2024-07-20.txt"
+  },
+  {
+   "code": "REF-IND-ROBOTS-USAGE-C-FR-2022",
+   "indicateur": "Part des entreprises de 10 salariés ou plus utilisant des robots industriels ou de service (industrie manufacturière)",
+   "valeur": "25.70",
+   "unite": "% des entreprises",
+   "date_ou_periode": "2022 (23,26 % en 2018 ; 23,10 % en 2020)",
+   "territoire": "France",
+   "population_et_champ": "entreprises de 10 salariés ou plus, industrie manufacturière (NACE C)",
+   "definition_et_denominateur": "Indicateur E_RBT, unité PC_ENT ; « b » : rupture de série en 2022",
+   "source": "3D printing and robotics by NACE Rev. 2 activity (isoc_eb_p3dn2)",
+   "organisme": "Eurostat (enquête TIC entreprises, Insee pour la France)",
+   "date_publication": "2025-12-11",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_eb_p3dn2/A..C.E_RBT+E_RBTI.PC_ENT.FR+EU27_2020/?format=TSV&compressed=false",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/eurostat-isoc_eb_p3dn2-robots-industrie-FR-UE-2026-12-05.txt",
+   "repere_dans_le_fichier": "passage : « A,GE10,C,E_RBT,PC_ENT,FR\t23.26 \t23.10 \t25.70 b »",
+   "nature": "donnée observée",
+   "limite": "Usage déclaré (au moins un robot), pas nombre de robots ni installations ; rupture de série en 2022 ; dernière année 2022. Champ industriel, contrairement à E119 (tous secteurs, 7,3 %).",
+   "controle_session_principale": "source primaire lue le 5 décembre 2026 (lot L, revérification des sources fragiles)",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "industrie",
+   "lot": "branches-2026-12-05-lot-L",
+   "evenements": [
+    "EVT-IND-A2"
+   ],
+   "_passage": "A,GE10,C,E_RBT,PC_ENT,FR\t23.26 \t23.10 \t25.70 b",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/eurostat-isoc_eb_p3dn2-robots-industrie-FR-UE-2026-12-05.txt"
+  },
+  {
+   "code": "REF-IND-ROBOTS-USAGE-C-UE-2022",
+   "indicateur": "Part des entreprises de 10 salariés ou plus utilisant des robots industriels ou de service (industrie manufacturière)",
+   "valeur": "17.62",
+   "unite": "% des entreprises",
+   "date_ou_periode": "2022 (18,05 % en 2018 ; 19,11 % en 2020)",
+   "territoire": "UE-27",
+   "population_et_champ": "entreprises de 10 salariés ou plus, industrie manufacturière (NACE C)",
+   "definition_et_denominateur": "Indicateur E_RBT, unité PC_ENT",
+   "source": "3D printing and robotics by NACE Rev. 2 activity (isoc_eb_p3dn2)",
+   "organisme": "Eurostat (enquête TIC entreprises)",
+   "date_publication": "2025-12-11",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_eb_p3dn2/A..C.E_RBT+E_RBTI.PC_ENT.FR+EU27_2020/?format=TSV&compressed=false",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/eurostat-isoc_eb_p3dn2-robots-industrie-FR-UE-2026-12-05.txt",
+   "repere_dans_le_fichier": "passage : « A,GE10,C,E_RBT,PC_ENT,EU27_2020\t18.05 \t19.11 \t17.62 »",
+   "nature": "donnée observée",
+   "limite": "Usage déclaré, pas nombre de robots ; dernière année 2022.",
+   "controle_session_principale": "source primaire lue le 5 décembre 2026 (lot L, revérification des sources fragiles)",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "industrie",
+   "lot": "branches-2026-12-05-lot-L",
+   "evenements": [
+    "EVT-IND-A2"
+   ],
+   "_passage": "A,GE10,C,E_RBT,PC_ENT,EU27_2020\t18.05 \t19.11 \t17.62",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/eurostat-isoc_eb_p3dn2-robots-industrie-FR-UE-2026-12-05.txt"
+  },
+  {
+   "code": "REF-POU-DNR-CHATBOTS-INFO-FR-2026",
+   "indicateur": "Part des internautes utilisant un agent conversationnel d’IA comme source d’information dans la semaine (France)",
+   "valeur": "5",
+   "unite": "% des répondants (+1 point sur un an)",
+   "date_ou_periode": "enquête début 2026",
+   "territoire": "France",
+   "population_et_champ": "échantillon en ligne France (2 011 répondants)",
+   "definition_et_denominateur": "Page France du rapport : « AI chatbots 5% (+1) » parmi les sources d’information de la semaine",
+   "source": "Digital News Report 2026",
+   "organisme": "Reuters Institute for the Study of Journalism (YouGov)",
+   "date_publication": "2026-06",
+   "url": "https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-06/DNR%202026%20FINAL_2.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/reuters-institute-dnr-2026-extraits.txt",
+   "repere_dans_le_fichier": "passage : « AI chatbots                  5% (+1) »",
+   "nature": "donnée observée",
+   "limite": "Panel en ligne (sous-représente les non-internautes) ; usage pour s’informer, pas usage général de l’IA ; +1 point : la mention antérieure « sans hausse en France » est inexacte. Au moment de l’enquête, les AI Overviews de Google n’étaient pas déployés en France (note 27 du rapport).",
+   "controle_session_principale": "source primaire lue le 5 décembre 2026 (lot L, revérification des sources fragiles)",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "pouvoir",
+   "lot": "branches-2026-12-05-lot-L",
+   "evenements": [
+    "EVT-POU-A1",
+    "EVT-POU-B2"
+   ],
+   "_passage": "AI chatbots                  5% (+1)",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/reuters-institute-dnr-2026-extraits.txt"
+  },
+  {
+   "code": "REF-POU-DNR-CHATBOTS-INFO-MONDE-2026",
+   "indicateur": "Part des répondants utilisant un agent conversationnel d’IA pour s’informer dans la semaine (ensemble des marchés)",
+   "valeur": "10",
+   "unite": "% des répondants (7 % un an plus tôt ; 17 % des 18-24 ans)",
+   "date_ou_periode": "enquête début 2026",
+   "territoire": "Ensemble des marchés couverts (48)",
+   "population_et_champ": "échantillons en ligne de tous les marchés",
+   "definition_et_denominateur": "Moyenne de l’ensemble des marchés",
+   "source": "Digital News Report 2026",
+   "organisme": "Reuters Institute for the Study of Journalism (YouGov)",
+   "date_publication": "2026-06",
+   "url": "https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-06/DNR%202026%20FINAL_2.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/reuters-institute-dnr-2026-extraits.txt",
+   "repere_dans_le_fichier": "passage : « chatbots for news, up from 7% to 10% globally since last year, »",
+   "nature": "donnée observée",
+   "limite": "Moyenne mondiale portée par l’Asie, l’Afrique, l’Amérique latine ; ne pas appliquer à la France (5 %, REF-POU-DNR-CHATBOTS-INFO-FR-2026).",
+   "controle_session_principale": "source primaire lue le 5 décembre 2026 (lot L, revérification des sources fragiles)",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "pouvoir",
+   "lot": "branches-2026-12-05-lot-L",
+   "evenements": [
+    "EVT-POU-A1",
+    "EVT-POU-B2"
+   ],
+   "_passage": "chatbots for news, up from 7% to 10% globally since last year,",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/reuters-institute-dnr-2026-extraits.txt"
+  },
+  {
+   "code": "REF-RES-DC-PETITLANDAU-CONSO-M2A-2026",
+   "indicateur": "Consommation électrique annuelle estimée du centre de données Microsoft de Petit-Landau",
+   "valeur": "1500",
+   "unite": "GWh par an (maximum)",
+   "date_ou_periode": "projet (dossier d’autorisation environnementale 2026)",
+   "territoire": "Haut-Rhin (Petit-Landau et Hombourg)",
+   "population_et_champ": "un projet non construit",
+   "definition_et_denominateur": "« environ 1500 GWh maximum, soit 1,5 TWh/an » (réponse au point soulevé par la MRAe, reprise par la délibération)",
+   "source": "Projet de centre de données à Petit-Landau et Hombourg : avis sur la demande d’autorisation environnementale (délibération 2026/161C/2.1.2)",
+   "organisme": "Mulhouse Alsace Agglomération",
+   "date_publication": "2026-06-22",
+   "url": "https://www.m2a.fr/wp-content/uploads/2026/06/2026_06_22_99_DE-2026-161C.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/m2a-deliberation-2026-06-22-centre-donnees-petit-landau.txt",
+   "repere_dans_le_fichier": "passage : « Estimée à environ 1500 GWh maximum, soit 1,5 TWh/an, cette consommation »",
+   "nature": "estimation publiée",
+   "limite": "Valeur du dossier (porteur de projet), donnée comme maximum, alors que le communiqué de la MRAe (E1904) écrit « plus de 1 500 GWh » ; avis délibéré de la MRAe non retrouvé ; la délibération confirme les insuffisances « majeures » relevées par la MRAe et un avis favorable de l’agglomération.",
+   "controle_session_principale": "source primaire lue le 5 décembre 2026 (lot L, revérification des sources fragiles)",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "ressources",
+   "lot": "branches-2026-12-05-lot-L",
+   "evenements": [
+    "EVT-RES-A1"
+   ],
+   "_passage": "Estimée à environ 1500 GWh maximum, soit 1,5 TWh/an, cette consommation",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/m2a-deliberation-2026-06-22-centre-donnees-petit-landau.txt"
+  },
+  {
+   "code": "REF-ORG-BPI-PROFIL-INNOVATEURS-2025",
+   "indicateur": "Part des dirigeants de PME-ETI au profil « innovateur » face à l’IA (Bpifrance Le Lab)",
+   "valeur": "28",
+   "unite": "% des dirigeants interrogés",
+   "date_ou_periode": "15 octobre-16 décembre 2024",
+   "territoire": "France",
+   "population_et_champ": "1 209 dirigeants de PME et ETI ; TPE de moins de 10 salariés exclues",
+   "definition_et_denominateur": "Typologie en 4 profils : sceptiques 27 %, bloqués 26 %, expérimentateurs 19 %, innovateurs 28 %",
+   "source": "L’IA dans les PME et ETI françaises : une révolution tranquille (présentation France Num de l’étude Bpifrance Le Lab)",
+   "organisme": "Bpifrance Le Lab, présenté par France Num (DGE)",
+   "date_publication": "2025-08-28",
+   "url": "https://www.francenum.gouv.fr/magazine-du-numerique/lia-dans-les-pme-et-eti-francaises-une-revolution-tranquille",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/francenum-bpifrance-ia-pme-eti-2025.txt",
+   "repere_dans_le_fichier": "passage : « Les \"Innovateurs\" (28 %) sont des dirigeants à la tête d'entreprises hautement digitalisées »",
+   "nature": "donnée observée (typologie d’enquête)",
+   "limite": "Rapport de 74 p. inaccessible (HTTP 403) ; Bpifrance finance aussi l’accompagnement à l’IA ; profil d’attitude, pas adoption mesurée. Le Sénat (E1028) inverse les deux profils et les présente comme des parts de dirigeants jeunes.",
+   "controle_session_principale": "source primaire lue le 5 décembre 2026 (lot L, revérification des sources fragiles)",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "organisations",
+   "lot": "branches-2026-12-05-lot-L",
+   "evenements": [
+    "EVT-ORG-A1"
+   ],
+   "_passage": "Les \"Innovateurs\" (28 %) sont des dirigeants à la tête d'entreprises hautement digitalisées",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/francenum-bpifrance-ia-pme-eti-2025.txt"
+  },
+  {
+   "code": "REF-ORG-BPI-PROFIL-EXPERIMENTATEURS-2025",
+   "indicateur": "Part des dirigeants de PME-ETI au profil « expérimentateur » face à l’IA (Bpifrance Le Lab)",
+   "valeur": "19",
+   "unite": "% des dirigeants interrogés",
+   "date_ou_periode": "15 octobre-16 décembre 2024",
+   "territoire": "France",
+   "population_et_champ": "1 209 dirigeants de PME et ETI ; TPE de moins de 10 salariés exclues",
+   "definition_et_denominateur": "Typologie en 4 profils (voir REF-ORG-BPI-PROFIL-INNOVATEURS-2025)",
+   "source": "L’IA dans les PME et ETI françaises : une révolution tranquille (présentation France Num de l’étude Bpifrance Le Lab)",
+   "organisme": "Bpifrance Le Lab, présenté par France Num (DGE)",
+   "date_publication": "2025-08-28",
+   "url": "https://www.francenum.gouv.fr/magazine-du-numerique/lia-dans-les-pme-et-eti-francaises-une-revolution-tranquille",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/francenum-bpifrance-ia-pme-eti-2025.txt",
+   "repere_dans_le_fichier": "passage : « Les \"Expérimentateurs\" (19 %) sont des dirigeants ouverts à l'IA »",
+   "nature": "donnée observée (typologie d’enquête)",
+   "limite": "Même limite que REF-ORG-BPI-PROFIL-INNOVATEURS-2025.",
+   "controle_session_principale": "source primaire lue le 5 décembre 2026 (lot L, revérification des sources fragiles)",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "organisations",
+   "lot": "branches-2026-12-05-lot-L",
+   "evenements": [
+    "EVT-ORG-A1"
+   ],
+   "_passage": "Les \"Expérimentateurs\" (19 %) sont des dirigeants ouverts à l'IA",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/francenum-bpifrance-ia-pme-eti-2025.txt"
+  },
+  {
+   "code": "REF-PCV-SIGNALCONSO-DEMARCHAGE-2025",
+   "indicateur": "Signalements relatifs au démarchage abusif enregistrés sur SignalConso",
+   "valeur": "113926",
+   "unite": "signalements",
+   "date_ou_periode": "2025",
+   "territoire": "France",
+   "population_et_champ": "SignalConso seul (hors Bloctel)",
+   "definition_et_denominateur": "Chiffre cité au conditionnel (« auraient été enregistrés ») dans une question écrite",
+   "source": "Question écrite n° 18261 (Appels frauduleux : quels moyens pour protéger les consommateurs ?)",
+   "organisme": "Assemblée nationale (question de M. Guillaume Bigot)",
+   "date_publication": "2026-09-22",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE18261.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/an-question-ecrite-18261-demarchage-2026.txt",
+   "repere_dans_le_fichier": "passage : « En 2025, 113 926 signalements relatifs au démarchage »",
+   "nature": "donnée observée (rapportée)",
+   "limite": "Chiffre d’un député, au conditionnel, sans réponse ministérielle à cette date ; champ SignalConso seul, alors que les 287 000 (REF-PCV-34) cumulent SignalConso et Bloctel ; à confirmer par une publication DGCCRF.",
+   "controle_session_principale": "source primaire lue le 5 décembre 2026 (lot L, revérification des sources fragiles)",
+   "pratique": "f-commercial-et-vente-cas-2,f-commercial-et-vente-cas-4",
+   "dimension": "E",
+   "pratiques_concernees": "",
+   "thematique": "commercial",
+   "lot": "branches-2026-12-05-lot-L",
+   "evenements": [
+    "EVP-PCV4-D1"
+   ],
+   "_passage": "En 2025, 113 926 signalements relatifs au démarchage",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/an-question-ecrite-18261-demarchage-2026.txt"
+  },
+  {
+   "code": "REF-PCV-BLOCTEL-FIN-2026",
+   "indicateur": "Date de fin d’activité de Bloctel (passage au consentement préalable au démarchage)",
+   "valeur": "2026-08-11",
+   "unite": "date",
+   "date_ou_periode": "11 août 2026",
+   "territoire": "France",
+   "population_et_champ": "dispositif d’opposition au démarchage téléphonique",
+   "definition_et_denominateur": "Loi n° 2025-594 du 30 juin 2025, en vigueur le 11 août 2026",
+   "source": "Question écrite n° 18261",
+   "organisme": "Assemblée nationale",
+   "date_publication": "2026-09-22",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE18261.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/an-question-ecrite-18261-demarchage-2026.txt",
+   "repere_dans_le_fichier": "passage : « Bloctel a, de ce fait, cessé son activité à cette même date. »",
+   "nature": "texte (fait juridique rapporté)",
+   "limite": "Rupture de série : à partir du 11 août 2026, les signalements ne passent plus par Bloctel ; les totaux 2027 ne seront pas comparables aux 287 000 de 2025.",
+   "controle_session_principale": "source primaire lue le 5 décembre 2026 (lot L, revérification des sources fragiles)",
+   "pratique": "f-commercial-et-vente-cas-2,f-commercial-et-vente-cas-4",
+   "dimension": "E",
+   "pratiques_concernees": "",
+   "thematique": "commercial",
+   "lot": "branches-2026-12-05-lot-L",
+   "evenements": [
+    "EVP-PCV4-D1"
+   ],
+   "_passage": "Bloctel a, de ce fait, cessé son activité à cette même date.",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-L/pieces/an-question-ecrite-18261-demarchage-2026.txt"
+  }
+ ],
+ "consequences_nouvelles": [],
+ "ampleurs": [],
+ "estimations": [],
+ "references_limites": [
+  {
+   "code": "REF-ORG-PANNE-CROWDSTRIKE-APPAREILS-2024",
+   "ajout_limite": "Chiffre conforme à la source primaire (Microsoft, 20 juillet 2024 : 8,5 millions d’appareils, moins de 1 % des machines Windows) ; remplacée par la source primaire",
+   "remplacee_par": "REF-ORG-PANNE-CROWDSTRIKE-MSFT-2024"
+  },
+  {
+   "code": "E119",
+   "ajout_limite": "Revérifiée conforme dans Eurostat isoc_eb_p3d le 5/12/2026 (E_RBT, 10 salariés ou plus, France : 7,77 % en 2018, 8,10 % en 2020, 7,30 % b en 2022 ; 6,00 % chez les 10-49, 23,98 % chez les 250 et plus ; UE-27 6,26 %) ; le jeu de données s’intitule « 3D printing and robotics » ; champ différent de l’industrie : 25,70 % des entreprises manufacturières en 2022 (REF-IND-ROBOTS-USAGE-C-FR-2022)",
+   "remplacee_par": ""
+  },
+  {
+   "code": "E1381",
+   "ajout_limite": "Revérifiée dans le rapport : 7 % à 10 % dans l’ensemble des marchés et 17 % chez les 18-24 ans conformes ; France : 5 % (+1 point), donc pas « sans hausse » ; remplacée pour la France par la page France du rapport",
+   "remplacee_par": "REF-POU-DNR-CHATBOTS-INFO-FR-2026"
+  },
+  {
+   "code": "E1382",
+   "ajout_limite": "Même rapport que E1381 : valeur France lue sur la page France (5 %, +1 point), voir REF-POU-DNR-CHATBOTS-INFO-FR-2026",
+   "remplacee_par": ""
+  },
+  {
+   "code": "E1904",
+   "ajout_limite": "Champ de la valeur : la délibération de Mulhouse Alsace Agglomération du 22/06/2026 reprend une consommation « estimée à environ 1500 GWh maximum » (dossier du porteur), alors que le communiqué de la MRAe écrit « plus de 1 500 GWh » ; avis délibéré de la MRAe non retrouvé en ligne",
+   "remplacee_par": ""
+  },
+  {
+   "code": "E1028",
+   "ajout_limite": "Chiffres faux pour l’usage qui en est fait : dans l’étude Bpifrance Le Lab présentée par France Num, les « expérimentateurs » sont 19 % et les « innovateurs » 28 % de l’ensemble des dirigeants interrogés (le Sénat inverse les deux et les présente comme des profils où les dirigeants jeunes sont surreprésentés) ; champ : 1 209 dirigeants de PME et ETI, TPE exclues, pas TPE-PME ; surreprésentation des jeunes et retrait des femmes non vérifiables (rapport complet inaccessible, HTTP 403)",
+   "remplacee_par": "REF-ORG-BPI-PROFIL-INNOVATEURS-2025"
+  },
+  {
+   "code": "E1024",
+   "ajout_limite": "Chiffre non retrouvé dans la source primaire : le Sénat cite le baromètre de conjoncture de Bpifrance Le Lab de janvier 2026 (inaccessible, HTTP 403) ; d’après la presse spécialisée, les 55 % (31 % un an plus tôt) portent sur les dirigeants de TPE-PME qui utilisent l’IA générative, pas sur les entreprises ; ne pas rapprocher des seuils TIC : 18,16 % des entreprises de 10 salariés ou plus en 2025 (REF-IA-ENT-TANY-EUROSTAT-2025), 15,0 % des 10-49 ; les 9 % et 15 % de salariés équipés et formés n’ont pas de source citée dans le rapport",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-PCV-34",
+   "ajout_limite": "Chiffre non retrouvé dans une publication primaire de la DGCCRF (dépêche AFP seulement) ; champ : SignalConso et Bloctel cumulés ; une question écrite (n° 18261) cite 113 926 signalements SignalConso relatifs au démarchage abusif en 2025 (REF-PCV-SIGNALCONSO-DEMARCHAGE-2025) ; Bloctel a cessé le 11 août 2026 (REF-PCV-BLOCTEL-FIN-2026) : rupture de série pour 2027",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-PCV-35",
+   "ajout_limite": "Chiffre non retrouvé dans une publication primaire de la DGCCRF ; même champ cumulé SignalConso et Bloctel et même rupture de série que REF-PCV-34",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-PRR-035",
+   "ajout_limite": "Revérifié dans le communiqué de Eurofound du 29/10/2026 (salle de presse officielle) : « Nearly 20 % of EU employees » ; enquête EWCS 2024 ; valeur France absente du communiqué, rapport complet inaccessible (HTTP 429) ; extrêmes : Belgique 31 %, Allemagne 10 %",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-POP-CNUM-BUDGET-2026",
+   "ajout_limite": "Revérifiée conforme le 5/12/2026 dans la réponse ministérielle (« 40 M€ en 2025 puis 13,8M€ en 2026 ») ; source déjà primaire, fragilité de champ (crédits, pas dépense)",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-SAN-CNIL-AUT-2024",
+   "ajout_limite": "Revérifiée conforme le 5/12/2026 sur la page de la CNIL (397 autorisations délivrées, 65 % des demandes)",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-PAS-01",
+   "ajout_limite": "Revérifiée conforme le 5/12/2026 dans les Chiffres clés 2026 de la DGAFP (5,85 millions d’agents publics)",
+   "remplacee_par": ""
+  },
+  {
+   "code": "E1031",
+   "ajout_limite": "Revérifiée conforme le 5/12/2026 dans la fiche ERM 204481 (2 400 départs volontaires, 2 409 selon les syndicats, 600 reclassements, 7 % de l’effectif en France, IA citée parmi les motifs avec la baisse d’activité automobile) ; la fiche ERM est elle-même compilée à partir de la presse",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-PD-07",
+   "ajout_limite": "Revérifiée conforme le 5/12/2026 sur la page France Num (57 %) ; champ : 1 209 dirigeants de PME et ETI, TPE de moins de 10 salariés exclues ; rapport complet inaccessible (HTTP 403)",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-PSC-30",
+   "ajout_limite": "Source primaire non lue : le communiqué Gartner du 9 juillet 2024 existe (titre « 64 percent of customers would prefer that companies didn’t use AI for customer service », relevé par moteur de recherche) mais la page renvoie HTTP 403 ; chiffre non vérifié dans la source primaire",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-PA-32",
+   "ajout_limite": "Source primaire non retrouvée le 5/12/2026 : aucun communiqué DGFiP ou impots.gouv donnant 70 % d’entreprises ayant désigné leur plateforme trouvé par recherche ; la page impots.gouv citée renvoie 404",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-PA-19",
+   "ajout_limite": "Source primaire non retrouvée : publication OECP sur economie.gouv.fr inaccessible (HTTP 403) ; la page Seban relue écrit « 60 % des marchés conclus mais seulement 25 % de leur montant total »",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-PA-25",
+   "ajout_limite": "Source primaire identifiée mais non lue : brochure DAE « Brochure_etat_acheteur_2025 » sur economie.gouv.fr, HTTP 403 le 5/12/2026",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-PA-36",
+   "ajout_limite": "Source primaire non lue : la page d’étude AgileBuyer citée par Weka renvoie 404 le 5/12/2026",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-PAS-08",
+   "ajout_limite": "Source primaire non retrouvée : aucun communiqué de la DINUM ne donne les 43 000 utilisateurs d’août 2026 (chiffre transmis à Acteurs publics seulement)",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-PRR-030",
+   "ajout_limite": "Source primaire identifiée mais non lue : « Le compte personnel de formation en 2025 » (Dares), page protégée par une vérification anti-robot le 5/12/2026",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-LIE-PSYCHIATRES-2026",
+   "ajout_limite": "Source primaire identifiée mais non lue : jeu de données Drees « Démographie des professionnels de santé au 1er janvier 2026 » (2 juillet 2026), site injoignable le 5/12/2026",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-V-ORG-NIS2",
+   "ajout_limite": "Source primaire non retrouvée : le scrutin de l’Assemblée nationale donnant 464 voix n’a pas été retrouvé (recherche du 5/12/2026) ; LCP reste la seule source",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-POU-CARTES-PRESSE-2024",
+   "ajout_limite": "Source primaire non lue : site de la CCIJP injoignable le 5/12/2026",
+   "remplacee_par": ""
+  },
+  {
+   "code": "PUB-METAC-01",
+   "ajout_limite": "Source primaire non lue : la question Metaculus n’a pas été lue ; le billet relu le 5/12/2026 contient bien « Currently, Metaculus forecasters expect it to fall by roughly the same amount » (auteur du billet : compte « postreal », lien avec Metaculus non établi)",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-POU-TRAFIC-TOP20-ACPM-2026-10",
+   "ajout_limite": "Classement ACPM non lu (page renvoie 404 le 5/12/2026) ; le Digital News Report 2026 confirme que les AI Overviews n’étaient pas déployés en France en mars 2026, cohérent avec un lancement le 22 juillet 2026",
+   "remplacee_par": ""
+  }
+ ],
+ "documents_maj": [],
+ "non_relies": [],
+ "alertes_estimation": [
+  {
+   "evenement": "EVT-ORG-A1",
+   "estimation_affichee": "50 % (confiance moyenne)",
+   "sources": [
+    "E1028",
+    "E1024"
+   ],
+   "constat": "E1028 inverse les profils « expérimentateurs » (19 %) et « innovateurs » (28 %) et change leur sens (parts de l’ensemble des dirigeants de PME-ETI, TPE exclues) ; E1024 (55 %) porte, d’après la presse spécialisée, sur les dirigeants qui utilisent l’IA générative, pas sur les entreprises. Le seuil (35 % des petites entreprises dans l’enquête TIC 2029) se compare à 15,0 % des 10-49 en 2025 (Eurostat).",
+   "effet_possible": "Si l’estimation s’appuie sur la dynamique 31 % → 55 %, elle surestime la pente de l’indicateur du critère : effet possible à la baisse. Aucune nouvelle probabilité proposée."
+  },
+  {
+   "evenement": "EVT-EMP-T1",
+   "estimation_affichee": "60 % (confiance moyenne)",
+   "sources": [
+    "E1024"
+   ],
+   "constat": "Même champ différent : 55 % de dirigeants utilisateurs d’IA générative contre 18,16 % des entreprises de 10 salariés ou plus utilisant au moins une technologie d’IA en 2025 (Eurostat, indicateur du critère : 40 % dans l’enquête TIC 2029).",
+   "effet_possible": "Effet possible à la baisse si E1024 a pesé dans l’estimation ; la série Eurostat (9,9 % en 2024, 18,2 % en 2025) est la seule mesure comparable au seuil."
+  },
+  {
+   "evenement": "EVP-PCV4-D1",
+   "estimation_affichee": "30 % (confiance faible)",
+   "sources": [
+    "REF-PCV-34",
+    "REF-PCV-35"
+   ],
+   "constat": "Le repère de 287 000 signalements (2025) cumule SignalConso et Bloctel ; Bloctel a cessé son activité le 11 août 2026. Les signalements de 2027 ne passeront plus que par SignalConso, qui comptait 113 926 signalements de démarchage abusif en 2025 selon une question écrite (chiffre au conditionnel).",
+   "effet_possible": "Le seuil de 150 000 signalements en 2027 peut être franchi par simple rupture de série, sans recul réel du démarchage : la probabilité de constat pourrait être sous-estimée, ou le critère devrait être redéfini (même champ qu’en 2025). Aucune nouvelle probabilité proposée."
+  },
+  {
+   "evenement": "EVT-POU-A1",
+   "estimation_affichee": "55 % (confiance moyenne)",
+   "sources": [
+    "E1381"
+   ],
+   "constat": "France : 5 % des internautes s’informent par un agent conversationnel chaque semaine (+1 point), pas « sans hausse » ; l’usage mondial (10 %) ne vaut pas pour la France.",
+   "effet_possible": "Effet faible ; la mesure du critère (usage général de l’IA générative, 60 % en 2029) n’est pas celle du rapport."
+  }
+ ],
+ "compteurs": {
+  "sources_traitees": 26,
+  "verifiees_conformes": 9,
+  "remplacees": 3,
+  "fausses_ou_autre_champ": 5,
+  "non_trouvees": 13,
+  "recherches_web": 9,
+  "pieces": 13
+ },
+ "bilan": "Lot L (5/12/2026) : 26 sources fragiles revérifiées sur les événements à confiance moyenne et probabilité ≥ 50 puis sur les repères des fonctions ; 9 recherches web, 13 sources primaires déposées dans lot-L/pieces (SOURCES-ET-SHA256.txt). Vérifiées conformes : 9 (CrowdStrike 8,5 millions, Eurostat robots E119, Digital News Report monde E1381, ERM Capgemini E1031, Eurofound 20 % REF-PRR-035, budget conseillers numériques, CNIL 397, DGAFP 5,85 millions, France Num 57 % REF-PD-07). Remplacées par la source primaire : 3 (CrowdStrike par le billet Microsoft ; E1381 pour la France par la page France du rapport ; E1028 par la typologie France Num). Fausses ou d’un autre champ : 5 — E1028 faux (profils 19 % et 28 % inversés par le Sénat, PME-ETI et non TPE-PME), E1024 autre champ (55 % de dirigeants utilisateurs d’IA générative, pas d’entreprises ; primaire inaccessible), REF-PCV-34 et -35 autre champ (SignalConso + Bloctel, Bloctel fermé le 11/08/2026), E1904 nuance (1 500 GWh « maximum » selon le dossier, « plus de » selon la MRAe) ; s’y ajoute E1381 France (+1 point, pas « sans hausse »). Non trouvées ou inaccessibles : 13 (Gartner 403, DGFiP 70 %, OECP 403, DAE 403, AgileBuyer 404, DINUM 43 000, Dares protégée, Drees injoignable, scrutin 464 voix, CCIJP, Metaculus, ACPM, baromètre Bpifrance 403). 10 références nouvelles (dont robots dans l’industrie manufacturière, 25,7 % en 2022, et la fin de Bloctel), 27 limites. Alertes d’estimation (clé alertes_estimation, aucune probabilité proposée) : EVT-ORG-A1 et EVT-EMP-T1 (champ de E1024 et E1028, effet possible à la baisse), EVP-PCV4-D1 (rupture de série Bloctel, le seuil de 150 000 peut être franchi mécaniquement), EVT-POU-A1 (effet faible)."
+}

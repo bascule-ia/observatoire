@@ -56,7 +56,8 @@
    "veille_inaccessibles.csv": "exports-v13/veille_inaccessibles.csv",
    "contradictions.csv": "exports-v13/contradictions.csv",
    "scenarios_emergents.csv": "exports-v13/scenarios_emergents.csv",
-   "documents_evenements.csv": "exports-v13/documents_evenements.csv"
+   "documents_evenements.csv": "exports-v13/documents_evenements.csv",
+   "contradictions_evenements.csv": "exports-v13/contradictions_evenements.csv"
   },
   "complements": [
    {
@@ -202,9 +203,9 @@
    {
     "date": "2026-12-05",
     "famille": "BRANCHES-2026-12-05",
-    "objet": "Branches complètes : documents de la veille reliés aux événements (349 liens), 8 documents mis à jour.",
+    "objet": "Branches complètes : documents de la veille reliés aux événements (396 liens), 8 documents mis à jour.",
     "controle_des_passages": {
-     "lien : passage retrouvé": 349
+     "lien : passage retrouvé": 396
     }
    }
   ]
@@ -29886,6 +29887,1018 @@
    "valeur": "",
    "passage": "AI could be what some researchers call capital-biased innovation, in which the returns go primarily to capital rather than to labor.",
    "explication": "Mécanisme : les gains de l’IA iraient surtout au capital, ce qui rend plausible que les économies soient promises aux actionnaires ; ne mesure pas les annonces des groupes français.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0004",
+   "evenement": "EVT-EMP-A1",
+   "lien": "renforce",
+   "grandeur": "Part des tâches exposées à l’automatisation, France",
+   "valeur": "16",
+   "passage": "Employment adjustments in AI‑exposed sectors, such as information ‑technology and information services, publishing, and head offices and management consulting, are concentrated among young workers (15–29 years, excluding apprentices)",
+   "explication": "Coface reprend la Note de conjoncture de l’Insee (mars 2026) : en France, les ajustements d’emploi dans les secteurs exposés à l’IA se concentrent sur les 15-29 ans. Même sens que l’événement, mais champ différent (secteurs et emploi total, non embauches en CDI des 21-29 ans par profession) ; source secondaire, la source primaire est l’Insee.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0010",
+   "evenement": "EVP-PAS1-A1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "garantir un accès à l'IA pour l'ensemble des agents, dans un cadre sécurisé et adapté aux besoins métiers",
+   "explication": "Création de la direction de l’IA et du numérique de Bercy (16 juin 2026) ; la feuille de route vise l’accès de tous les agents des ministères économiques à l’IA. Élargit la base d’utilisateurs potentiels de l’assistant de l’État, sans chiffre d’usage.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0013",
+   "evenement": "EVT-VAL-C2",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Il constitue, pour la France, la poursuite de la politique de soutien à l’offre d’IA en veillant à rapprocher numérique et industrie",
+   "explication": "Appel à projets du PIIEC IA (juillet 2026) : soutien public à l’offre d’IA industrielle. Autre instrument que le suramortissement « industrie 4.0 » visé par l’événement ; montre que la subvention à l’automatisation passe aussi par l’aide à l’offre.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0026",
+   "evenement": "EVT-VAL-C1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "The House bill would tax the value of tokens processed, or AI revenue where that is higher, at rates that rise with unemployment.",
+   "explication": "Une proposition de loi américaine taxerait les jetons traités par l’IA à un taux croissant avec le chômage : l’idée d’une contribution sur l’IA est discutée au Congrès. Le même papier conclut que, dans le cadre de référence (Diamond-Mirrlees), la taxe optimale sur l’usage de l’IA est nulle : argument contraire à l’événement.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0031",
+   "evenement": "EVT-SAN-B2",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "We study radiology, where AI has spread rapidly without increasing interpretations per radiologist.",
+   "explication": "En radiologie américaine (Medicare 2013-2024), l’IA s’est diffusée sans hausse des interprétations par radiologue ; elle déplace l’activité vers de grands marchés (télé-interprétation). Les « gains de productivité » qu’un tarif partagerait ne sont pas visibles par acte dans ces données.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0034",
+   "evenement": "EVT-AUT-A3",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "The results contrast with our 2024 experiment, in which AI-assisted teams performed similarly to human-only teams on most outcomes.",
+   "explication": "Expérience sur 276 chercheurs : l’aide de l’IA générative 2025-2026 améliore reproduction, détection d’erreurs et rapports, alors qu’en 2024 elle ne changeait presque rien. Indice d’un progrès rapide en un an sur du travail scientifique ; pas un panel d’experts.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0059",
+   "evenement": "EVP-PRR1-E1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Cet avis, adopté à l'unanimité par les représentants patronaux et syndicaux membres du CCTM, propose un cadre clair pour accompagner les milieux de travail dans cette transformation majeure.",
+   "explication": "Au Québec, consensus patronal et syndical unanime sur l’encadrement de l’IA au travail (avis du CCTM, avril 2026) : précédent étranger d’un texte paritaire ayant l’IA pour objet, mais avis consultatif, non accord collectif étendu.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0086",
+   "evenement": "EVT-EMP-T2",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "et ce retard se concentre en France dans l’intégration de l’IA aux processus internes",
+   "explication": "Note LIFT (juillet 2026) : les entreprises européennes déclarent 0,73 fonction utilisant l’IA contre 1,02 aux États-Unis ; en France, le retard porte sur l’intégration aux processus internes. Les gains d’IA y sont des projections de long terme (2035-2070) : frein au seuil de 1 % par an dès 2027-2030.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0096",
+   "evenement": "EVT-POU-D1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Entry-level clerical and administrative positions that historically served as pathways into decent work.",
+   "explication": "OIT (mars 2026) : dans les pays à revenu faible et intermédiaire, l’exposition à l’automatisation porte sur des emplois formels de services, souvent occupés par des femmes et des jeunes. Mécanisme de l’événement, sans chiffre philippin.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0097",
+   "evenement": "EVT-POU-D1",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "The labour market effects of artificial intelligence (AI) to date are modest and slow-moving, even in advanced economies",
+   "explication": "Note OIT (novembre 2026) : effets sur l’emploi modestes et lents jusqu’ici, exposition à court terme plus faible dans les pays en développement ; plaide contre une chute rapide, mais signale le risque de « disruption without dividend ».",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0104",
+   "evenement": "EVT-POU-D1",
+   "lien": "renforce",
+   "grandeur": "Baisse des emplois externalisés vers les pays en développement sur une grande plateforme de travail en ligne",
+   "valeur": "39",
+   "passage": "freelance platform reported that jobs outsourced to developing countries fell by 39 percent in 2025, especially in occupations that AI can easily replace.",
+   "explication": "Rapport sur le développement dans le monde 2026 (Banque mondiale) : −39 % d’emplois externalisés vers les pays en développement en 2025 sur une plateforme, surtout dans les métiers que l’IA remplace aisément ; le rapport ajoute que les preuves sont mitigées (certaines études trouvent une hausse ou aucun effet). Travail en ligne indépendant, pas les salariés de l’IT-BPM philippin.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0105",
+   "evenement": "EVT-POU-D1",
+   "lien": "renforce",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "In business process outsourcing (BPO) services, for example, the diffusion of AI has led to a significant decline in job postings (World Bank 2026a).",
+   "explication": "Note de fond du même rapport (Banque mondiale) : baisse significative des offres d’emploi dans l’externalisation de processus après la diffusion de l’IA. Même famille de sources que DOC-VEI-0104 et DOC-VEI-0236 : ne pas compter comme trois preuves indépendantes.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0106",
+   "evenement": "EVT-POU-D1",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "AI has yet to significantly impact automatable jobs, but it is already reshaping skills demand.",
+   "explication": "Banque mondiale, Asie de l’Est et Pacifique (octobre 2026, région qui inclut les Philippines) : l’IA n’a pas encore touché sensiblement les emplois automatisables. Va contre une baisse déjà engagée, à l’échelle régionale.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0120",
+   "evenement": "EVT-EMP-T2",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Similarly to earlier GPTs, generative AI may exhibit a productivity paradox, as productivity gains may not materialise immediately and may be dependent on workers’ skill development, the implementation of organisational changes and other complementary investments or innovations.",
+   "explication": "OCDE (juin 2025) : comme les technologies générales antérieures, l’IA générative peut connaître un paradoxe de productivité (courbe en J) ; les gains peuvent arriver avec retard, ce qui pèse sur un seuil de 1 % par an dès 2027-2030.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0122",
+   "evenement": "EVT-AUT-A2",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Evidence supports each indicator’s level and is used to describe the capabilities of current AI systems, which range between level 2 and level 3 across the indicators’ scales.",
+   "explication": "Indicateurs de capacités de l’OCDE (2025) : les systèmes actuels se situent aux niveaux 2 à 3 sur 5 selon les capacités humaines requises au travail. Autre mesure que l’indice de travail à distance de l’événement ; date de 2025.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0125",
+   "evenement": "EVT-AUT-C2",
+   "lien": "contexte",
+   "grandeur": "Incidents et dangers liés à l’IA rapportés par la presse",
+   "valeur": "92 (2022) ; 324 (2025)",
+   "passage": "Between 2022 and 2025, the number of AI incidents and hazards reported by the media rose steadily, from 92 to 324 per month on average",
+   "explication": "La base publique d’incidents de l’OCDE (AIM), citée par le critère de l’événement, compte 324 incidents et dangers par mois en 2025 contre 92 en 2022 ; la part dans l’actualité de l’IA baisse (3,2 % à 2,5 %). Tous types d’incidents, pas seulement des agents sortant de leur cadre.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0133",
+   "evenement": "EVT-EMP-A1",
+   "lien": "renforce",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Exposure to automation is higher in younger age groups and declines rapidly with age, as experience tends to complement AI.",
+   "explication": "OCDE (PIAAC) : l’exposition à l’automatisation est plus forte chez les jeunes et décroît vite avec l’âge. Mécanisme cohérent avec moins d’embauches de débutants ; exposition, pas embauches observées.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0135",
+   "evenement": "EVT-VAL-A1",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "The results provide no indication that AI has affected wage inequality between occupations so far (over the period 2014-2018).",
+   "explication": "OCDE : aucun effet de l’IA sur les inégalités salariales entre professions (2014-2018) et un possible resserrement au sein des professions. Données antérieures à l’IA générative ; va contre l’issue « écarts qui se creusent ».",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0149",
+   "evenement": "EVP-PRR4-D1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Workers are under constant surveillance and monitoring, as Outlier : carries out ID biometric verification procedures through Persona",
+   "explication": "Rapport DiPLab (2026) : les travailleurs européens (dont en France) de la plateforme d’annotation Outlier sont suivis en continu (vérification biométrique, traceurs) ; le rapport y voit de possibles violations du RGPD. Indépendants de plateforme, pas salariés d’un employeur ; aucune sanction à ce jour.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0155",
+   "evenement": "EVT-RES-C1",
+   "lien": "renforce",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "refondant la doctrine de RTE, en passant d’une logique « premier arrivé premier servi » à « premier prêt premier servi »",
+   "explication": "Rapport du Sénat (septembre 2026), recommandation n° 2 : passer de « premier arrivé premier servi » à « premier prêt premier servi » pour les raccordements. Soutien parlementaire à la règle visée ; la décision revient à la CRE.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0155",
+   "evenement": "EVT-RES-B2",
+   "lien": "renforce",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Prendre au plus vite le décret prévu par l’article 28 de la loi « Reen » de 2021, afin de récompenser les centres de données les plus vertueux par un tarif réduit sur la TICFE.",
+   "explication": "Recommandation n° 4 du Sénat : publier le décret conditionnant le tarif réduit d’accise à la vertu environnementale. Confirme qu’en septembre 2026 le décret n’était pas pris et qu’il est demandé.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0155",
+   "evenement": "EVT-RES-B3",
+   "lien": "renforce",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "confier à l’Arcep le soin de définir les données relatives à l’empreinte environnementale des modèles de langage que leurs fournisseurs seraient tenus de rendre publiques",
+   "explication": "Recommandation n° 12 du Sénat : charger l’Arcep de définir les données d’empreinte que les fournisseurs de modèles de langage devraient publier. Même objet que l’événement (extension de la collecte de l’Arcep).",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0155",
+   "evenement": "EVT-RES-T2",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Cette attractivité reste toutefois freinée par des délais de raccordement au réseau pouvant atteindre cinq à sept ans",
+   "explication": "Délais de raccordement de cinq à sept ans selon le Sénat : les sites annoncés pourraient être raccordés plus tard que prévu, ce qui retarde le franchissement des seuils de 1,5 et 3 GW.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0155",
+   "evenement": "EVT-RES-C3",
+   "lien": "fragilise",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Les rapporteurs proposent donc un « choc d’accélération » des raccordements et la levée des freins administratifs persistants.",
+   "explication": "La commission du Sénat plaide pour accélérer l’implantation des centres de données, non pour un moratoire ; les moratoires cités sont étrangers (Amsterdam, Singapour) et l’Ademe dit ne pas en préconiser.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0155",
+   "evenement": "EVT-RES-A3",
+   "lien": "contexte",
+   "grandeur": "Hausse de l’eau prélevée ou consommée par les centres de données",
+   "valeur": "+17 % (2021-2022) ; +19 % (2022-2023)",
+   "passage": "en France, même si le niveau d’eau prélevé ou consommé est en augmentation sensible (+ 17 % entre 2021 et 2022 ; + 19 % entre 2022 et 2023), les prélèvements d’eau par les centres de données restent très limités",
+   "explication": "Rythme de hausse de 17 à 19 % par an selon le Sénat, niveau absolu jugé très limité. Le champ (prélevé ou consommé) et la source du chiffre ne sont pas précisés dans le passage : comparabilité avec le panel Arcep à vérifier.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0163",
+   "evenement": "EVT-FIN-C1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Model opacity, herding, and cyber risk emerge as core concerns in all contributions.",
+   "explication": "Synthèse de cinq institutions (FMI, BRI, FSB, Banque d’Angleterre, BCE) : le comportement moutonnier des modèles est un risque central pour toutes. Mécanisme de l’événement, sans épisode attribué.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0167",
+   "evenement": "EVT-ORG-C2",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Financial institutions appropriately manage risks from third-party AI dependencies with a focus on performance, transparency, data quality, supply chain and concentration risks and business continuity.",
+   "explication": "Bonnes pratiques du FSB : gestion des dépendances aux fournisseurs tiers d’IA et du risque de concentration. Non contraignant et international ; prépare le terrain d’une désignation comme prestataire critique sans la faire.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0175",
+   "evenement": "EVT-FIN-C2",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Fraud risk continues to rise: Social engineering, stolen credentials and payment fraud are key channels, with AI making some scams more sophisticated.",
+   "explication": "Évaluation des risques de l’ABE (novembre 2026) : le risque de fraude continue de monter, l’IA rend certaines escroqueries plus sophistiquées. Banques de l’UE, pas le montant français de fraude par manipulation.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0177",
+   "evenement": "EVT-FIN-B3",
+   "lien": "contexte",
+   "grandeur": "Part des dépenses d’investissement en IA 2025-2028 nécessitant un financement externe",
+   "valeur": "1 500 sur 2 900",
+   "passage": "approximately $1.5 trillion requires external financing",
+   "explication": "Note SUERF (octobre 2026), d’après le bulletin 120 de la BRI : environ 1 500 milliards de dollars des 2 900 milliards d’investissement en IA prévus pour 2025-2028 doivent être financés à l’extérieur ; le régulateur américain a supprimé le plancher de rétention du risque sur les obligations de centres de données. Ordre de grandeur de la dette exposée, pas un défaut.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0196",
+   "evenement": "EVT-STA-C2",
+   "lien": "contexte",
+   "grandeur": "Écart de taux à 10 ans OAT–Bund",
+   "valeur": "82 → 147",
+   "passage": "Spread: OAT–Bund 82 → 147 bp; Spain barely moved.",
+   "explication": "Diapositives Lambertini (SUERF, décembre 2026) : l’écart OAT–Bund passe de 82 à 147 points de base ; la hausse de la charge d’intérêts pèse sur le déficit. Le lien avec l’IA est indirect (choc de taux commun lié à l’essor de l’IA selon l’auteure).",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0220",
+   "evenement": "EVP-PI2-B1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "We find that hybrid (human + AI) runs with Fable 5 reached Opus 4.6’s eight-hour performance after roughly 4.4 hours of active human work (1.8x speed-up, 95% CI: 0.98–3.7x)",
+   "explication": "Note METR (30 novembre 2026) : essai randomisé entre deux modèles, pas contre l’absence d’IA ; accélération de 1,8 fois dont l’intervalle inclut 1 (non significatif) ; tâche de recherche fixe, pas des développeurs sur leurs propres projets. Ne remplit pas le critère.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0234",
+   "evenement": "EVT-FIN-B1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "elevated values of the cyclically adjusted price-earnings (CAPE) ratio, a metric that can help judge whether the stock market is overvalued.",
+   "explication": "Fed de San Francisco (2026) : l’essor de l’IA partage les traits des booms technologiques passés, dont un ratio CAPE élevé. S&P 500, pas Nasdaq 100 ; signale une vulnérabilité, pas une baisse.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0236",
+   "evenement": "EVT-POU-D1",
+   "lien": "renforce",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "The World Development Report 2026 reinforces that VLM occupations may face greater near-term disruption than developing-country labor markets overall.",
+   "explication": "Banque mondiale (novembre 2026) : les métiers du travail à distance transfrontalier, dont l’IT-BPM philippin, seraient plus perturbés à court terme. Le rapport donne plus de 1,5 million de salariés pour l’IT-BPM philippin (World Bank 2024a), autre champ que les 1,9 million de l’association professionnelle : ne pas comparer au seuil.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0247",
+   "evenement": "EVT-POU-B3",
+   "lien": "contexte",
+   "grandeur": "Taux d’identification correcte des images générées par les modèles sortis depuis 2025",
+   "valeur": "54",
+   "passage": "participants correctly identify AI-generated images from the nine models released since 2025 54% of the time, slightly above the 50% expected from guessing.",
+   "explication": "Epoch AI : les images des modèles récents ne sont presque plus reconnues (54 %, contre 71 % pour les premiers modèles). Rend une ingérence par images générées plus difficile à repérer par le public ; ne dit rien d’une opération réelle.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0256",
+   "evenement": "EVT-EMP-C1",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "The findings document substantial differences in complementary capabilities relevant to AI and broader technological absorption, without identifying the performance effects of AI use itself.",
+   "explication": "FMI (novembre 2026), 100 000 entreprises : la capacité de mise en œuvre est associée à plus de croissance des ventes et de l’emploi, mais l’étude n’identifie pas l’effet de l’usage de l’IA lui-même (mentions explicites de l’IA : 0,6 % des entreprises). Pas une preuve pour l’événement.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0263",
+   "evenement": "EVT-LIE-B1",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "l’article 14 porte sur les obligations applicables aux compagnons IA et aux agents conversationnels généralistes, fondées notamment sur des impératifs de sécurité dès la conception",
+   "explication": "Rapport du Sénat (décembre 2026) sur le projet de règlement EU KIDS ACT : les compagnons d’IA pour mineurs seraient encadrés par un règlement européen (article 14), non par une loi ou un décret français ; les rapporteurs doutent aussi qu’une loi nationale aboutisse avant la présidentielle. L’encadrement avance, mais pas sous la forme du critère.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0287",
+   "evenement": "EVT-ORG-C1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "The global Microsoft 365 outage earlier this month is a prominent example of an operational shock from outside Australia hitting multiple sectors, albeit one that ultimately caused limited material disruption to the economy or financial system.",
+   "explication": "Banque de réserve d’Australie (30 novembre 2026) : panne mondiale de Microsoft 365 en novembre 2026, plusieurs secteurs touchés, effets limités. Durée non donnée ; antérieure à la fenêtre (2027-2030).",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0009",
+   "evenement": "EVT-ORG-A3",
+   "lien": "mesure_directe",
+   "grandeur": "Diagnostics Data IA engagés (septembre 2026)",
+   "valeur": "70",
+   "passage": "À ce jour, 70 diagnostics ont été engagés",
+   "explication": "Point d'étape du critère (1 000 diagnostics d'IA financés réalisés) : 70 engagés après un an, au 3 septembre 2026 ; la même pièce annonce « le déploiement de 1 000 Diagnostics Data IA » pour la nouvelle étape. Engagés n'est pas réalisés.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0008",
+   "evenement": "EVP-PD4-A1",
+   "lien": "contexte",
+   "grandeur": "TPE-PME utilisant l'IA pour analyser ou classifier des documents (2026)",
+   "valeur": "13",
+   "passage": "13 % pour analyser ou classifier des documents (+7 points) et 11 % pour automatiser des tâches (+6 points)",
+   "explication": "Usages d'IA proches de la gestion dans les TPE-PME (baromètre France Num 2026, plus de 9 000 entreprises) ; autre champ que le critère (Eurostat, 10 à 49 personnes, usage pour l'administration ou la gestion), à ne pas comparer directement.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0008",
+   "evenement": "EVP-PFC4-A1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "13 % pour analyser ou classifier des documents (+7 points) et 11 % pour automatiser des tâches (+6 points)",
+   "explication": "Même baromètre : usages d'analyse de documents et d'automatisation, dont la comptabilité est un débouché probable mais non isolé ; autre champ que l'indicateur Eurostat de l'événement.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0008",
+   "evenement": "EVP-PFC4-E1",
+   "lien": "contexte",
+   "grandeur": "TPE-PME citant la facture électronique comme priorité numérique",
+   "valeur": "39",
+   "passage": "La réforme de la facturation électronique arrive en tête de leurs priorités (39 %)",
+   "explication": "Les TPE-PME placent la facture électronique en tête de leurs projets numériques 2026-2027 : la réforme est attendue et préparée ; ne dit pas si l'échéance sera tenue.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0236",
+   "evenement": "EVP-PCV4-C1",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Software developers, ICT systems analysts, accountants, sales managers, and call center agents are among the most sought-after occupations across income groups.",
+   "explication": "Banque mondiale : les téléconseillers sont parmi les métiers les plus demandés en travail à distance transfrontalier ; une baisse des effectifs des centres d'appels en France peut venir de la délocalisation, pas seulement de l'IA. Champ mondial.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0018",
+   "evenement": "EVP-PCV1-E2",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Algorithms do not inherently promote collusion or increase competition",
+   "explication": "Résultats expérimentaux résumés dans l'EconPol Forum : les algorithmes ne favorisent pas par nature la collusion ; une affaire de prix coordonnés par algorithme reste une question de conception et de marché.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0058",
+   "evenement": "EVT-VAL-C3",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Je ne crois pas à l’hypothèse d’un revenu universel, car le travail reste un vecteur essentiel de cohésion, mais un revenu contributif me paraît une piste plus structurante.",
+   "explication": "Audition à l'Assemblée nationale (avril 2026) : un chercheur entendu par les députés écarte le revenu universel et propose un revenu contributif ; position d'un expert, pas décision.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0119",
+   "evenement": "EVT-IND-B4",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "As AI is more deeply integrated with robotics technologies – including manufacturing assembly lines, autonomous vehicles as well as more humanoid robots –, physical, manual intensive tasks will also be more exposed to AI.",
+   "explication": "OCDE : scénario où l'IA intégrée aux robots, y compris humanoïdes, étend l'exposition aux tâches physiques de l'industrie ; scénario, pas observation de robots humanoïdes en France.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0198",
+   "evenement": "EVT-VAL-C2",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Labor share drops 5pp",
+   "explication": "FMI (Affaires fiscales) : calcul d'ordre de grandeur pour une économie avancée, une baisse de 5 points de la part du travail réduit le ratio impôts/PIB d'environ 1 point, le travail étant plus taxé que le capital ; subventionner l'automatisation accentue cet écart. Calcul illustratif, pas la France.",
+   "date": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0198",
+   "evenement": "EVT-STA-C2",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Labor share drops 5pp",
+   "explication": "Même calcul du FMI : si l'IA réduit la part du travail, les recettes fiscales reculent (environ 1 point de PIB pour 5 points de part du travail dans une économie avancée), ce qui pèse sur le déficit. Illustratif, non mesuré pour la France.",
+   "date": "2026-12-05"
+  }
+ ],
+ "contradictions_evenements": [
+  {
+   "contradiction": "CTR-BF61EF6A",
+   "famille_de_veille": "BERCY",
+   "hypothese": "Les effets de l'IA sur l'emploi ne sont pas encore observables en France",
+   "evenement": "EVT-EMP-A8",
+   "comparabilite": "meme_champ",
+   "explication": "Hypothèse sur l'emploi en France : éclaire l'issue 2030 (A8) et le premier signal attendu, les débutants (A1).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-BF61EF6A",
+   "famille_de_veille": "BERCY",
+   "hypothese": "Les effets de l'IA sur l'emploi ne sont pas encore observables en France",
+   "evenement": "EVT-EMP-A1",
+   "comparabilite": "meme_champ",
+   "explication": "Hypothèse sur l'emploi en France : éclaire l'issue 2030 (A8) et le premier signal attendu, les débutants (A1).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-D5C9DFE2",
+   "famille_de_veille": "BERCY",
+   "hypothese": "Le choc touche d'abord les jeunes / débutants",
+   "evenement": "EVT-EMP-A1",
+   "comparabilite": "meme_champ",
+   "explication": "Débutants dans les métiers exposés (A1) ; chômage des sortants de formation (A2).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-D5C9DFE2",
+   "famille_de_veille": "BERCY",
+   "hypothese": "Le choc touche d'abord les jeunes / débutants",
+   "evenement": "EVT-EMP-A2",
+   "comparabilite": "meme_champ",
+   "explication": "Débutants dans les métiers exposés (A1) ; chômage des sortants de formation (A2).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-DF93E858",
+   "famille_de_veille": "BERCY",
+   "hypothese": "La France est en retard d'adoption de l'IA",
+   "evenement": "EVT-EMP-T1",
+   "comparabilite": "meme_champ",
+   "explication": "Retard d'adoption : diffusion générale (T1), petites entreprises (ORG-A1), écart selon la taille (ORG-A2).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-DF93E858",
+   "famille_de_veille": "BERCY",
+   "hypothese": "La France est en retard d'adoption de l'IA",
+   "evenement": "EVT-ORG-A1",
+   "comparabilite": "meme_champ",
+   "explication": "Retard d'adoption : diffusion générale (T1), petites entreprises (ORG-A1), écart selon la taille (ORG-A2).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-DF93E858",
+   "famille_de_veille": "BERCY",
+   "hypothese": "La France est en retard d'adoption de l'IA",
+   "evenement": "EVT-ORG-A2",
+   "comparabilite": "meme_champ",
+   "explication": "Retard d'adoption : diffusion générale (T1), petites entreprises (ORG-A1), écart selon la taille (ORG-A2).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-6214B1F2",
+   "famille_de_veille": "BERCY",
+   "hypothese": "L'IA produira des gains macroéconomiques importants",
+   "evenement": "EVT-EMP-T2",
+   "comparabilite": "meme_champ",
+   "explication": "Gains macroéconomiques : visibilité de la productivité dans les comptes.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-3D3735F5",
+   "famille_de_veille": "CESIFO",
+   "hypothese": "L'IA fait déjà disparaître le premier emploi des jeunes diplômés (SC-112)",
+   "evenement": "EVT-EMP-A1",
+   "comparabilite": "autre_pays",
+   "explication": "Premier emploi des jeunes diplômés (SC-112) ; sources surtout étrangères (CESifo).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-3D3735F5",
+   "famille_de_veille": "CESIFO",
+   "hypothese": "L'IA fait déjà disparaître le premier emploi des jeunes diplômés (SC-112)",
+   "evenement": "EVT-EMP-A2",
+   "comparabilite": "autre_pays",
+   "explication": "Premier emploi des jeunes diplômés (SC-112) ; sources surtout étrangères (CESifo).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-AC6BC6DA",
+   "famille_de_veille": "CESIFO",
+   "hypothese": "Les gains de productivité de l'IA sont déjà visibles et importants",
+   "evenement": "EVT-EMP-T2",
+   "comparabilite": "autre_champ",
+   "explication": "Gains de productivité visibles ; sources européennes, pas la comptabilité nationale française.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-B961D0C6",
+   "famille_de_veille": "CESIFO",
+   "hypothese": "Croissance sans emploi",
+   "evenement": "EVT-EMP-A8",
+   "comparabilite": "autre_champ",
+   "explication": "Croissance sans emploi : issue de l'emploi total (A8) et partage de la valeur ajoutée (B5).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-B961D0C6",
+   "famille_de_veille": "CESIFO",
+   "hypothese": "Croissance sans emploi",
+   "evenement": "EVT-EMP-B5",
+   "comparabilite": "autre_champ",
+   "explication": "Croissance sans emploi : pendant de partage de la valeur (B5, part des profits), qui n'est pas une mesure de l'emploi ; la ligne ne documente aucune mesure de croissance sans emploi.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-32D2DCEA",
+   "famille_de_veille": "CESIFO",
+   "hypothese": "Il faut taxer l'IA pour compenser les perdants",
+   "evenement": "EVT-VAL-C1",
+   "comparabilite": "autre_pays",
+   "explication": "Taxer l'IA : contribution sur l'IA ou les robots (C1), financement de la protection sociale (C4).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-32D2DCEA",
+   "famille_de_veille": "CESIFO",
+   "hypothese": "Il faut taxer l'IA pour compenser les perdants",
+   "evenement": "EVT-VAL-C4",
+   "comparabilite": "autre_pays",
+   "explication": "Taxer l'IA : contribution sur l'IA ou les robots (C1), financement de la protection sociale (C4).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-B4F5B71F",
+   "famille_de_veille": "DAUPHINE",
+   "hypothese": "L'IA générative est déjà intégrée en profondeur aux processus et décisions des entreprises (SC-021).",
+   "evenement": "EVT-EMP-T1",
+   "comparabilite": "meme_champ",
+   "explication": "Intégration de l'IA générative aux processus (SC-021).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-B4F5B71F",
+   "famille_de_veille": "DAUPHINE",
+   "hypothese": "L'IA générative est déjà intégrée en profondeur aux processus et décisions des entreprises (SC-021).",
+   "evenement": "EVT-ORG-A1",
+   "comparabilite": "meme_champ",
+   "explication": "Intégration de l'IA générative aux processus (SC-021).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-0159E6BC",
+   "famille_de_veille": "DAUPHINE",
+   "hypothese": "L'IA générative augmente la productivité des travailleurs qui l'utilisent (SC-101, SC-118).",
+   "evenement": "EVT-EMP-T2",
+   "comparabilite": "autre_champ",
+   "explication": "Gain individuel mesuré par des études de terrain ; T2 porte sur les comptes : ne pas transposer du micro au macro.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-0C1F0DAD",
+   "famille_de_veille": "DAUPHINE",
+   "hypothese": "Une part importante des emplois est menacée par l'IA générative (SC-102, SC-121).",
+   "evenement": "EVT-EMP-A8",
+   "comparabilite": "autre_champ",
+   "explication": "Exposition des emplois (SC-102, SC-121) ≠ destruction : issue 2030 (A8), employés administratifs (A3).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-0C1F0DAD",
+   "famille_de_veille": "DAUPHINE",
+   "hypothese": "Une part importante des emplois est menacée par l'IA générative (SC-102, SC-121).",
+   "evenement": "EVT-EMP-A3",
+   "comparabilite": "autre_champ",
+   "explication": "Exposition des emplois (SC-102, SC-121) ≠ destruction : issue 2030 (A8), employés administratifs (A3).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-D3F12C48",
+   "famille_de_veille": "DAUPHINE",
+   "hypothese": "Les plus menacés par l'IAG sont les métiers qualifiés de bureau.",
+   "evenement": "EVT-EMP-A3",
+   "comparabilite": "autre_champ",
+   "explication": "Métiers qualifiés de bureau : employés administratifs (A3), services informatiques (A5).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-D3F12C48",
+   "famille_de_veille": "DAUPHINE",
+   "hypothese": "Les plus menacés par l'IAG sont les métiers qualifiés de bureau.",
+   "evenement": "EVT-EMP-A5",
+   "comparabilite": "autre_champ",
+   "explication": "Métiers qualifiés de bureau : employés administratifs (A3), services informatiques (A5).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-E6742953",
+   "famille_de_veille": "FRANCE",
+   "hypothese": "L'IA détruit déjà massivement des emplois",
+   "evenement": "EVT-EMP-A8",
+   "comparabilite": "meme_champ",
+   "explication": "Destruction massive : emploi total (A8) et plans de départs invoquant l'IA (A6).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-E6742953",
+   "famille_de_veille": "FRANCE",
+   "hypothese": "L'IA détruit déjà massivement des emplois",
+   "evenement": "EVT-EMP-A6",
+   "comparabilite": "meme_champ",
+   "explication": "Destruction massive : emploi total (A8) et plans de départs invoquant l'IA (A6).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-16F0AE7F",
+   "famille_de_veille": "FRANCE",
+   "hypothese": "Le recul de l'emploi des jeunes dans les métiers exposés est causé par l'IA",
+   "evenement": "EVT-EMP-A1",
+   "comparabilite": "meme_champ",
+   "explication": "Causalité IA du recul de l'emploi des jeunes dans les métiers exposés.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-9B854416",
+   "famille_de_veille": "FRANCE",
+   "hypothese": "Croissance explosive / transformation macroéconomique en cours",
+   "evenement": "EVT-EMP-T2",
+   "comparabilite": "autre_champ",
+   "explication": "Croissance explosive : productivité visible (T2) ; jugement des experts sur la vitesse du progrès (AUT-A3).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-B90C8CFB",
+   "famille_de_veille": "FRANCE",
+   "hypothese": "La France est en retard d'adoption de l'IA",
+   "evenement": "EVT-EMP-T1",
+   "comparabilite": "meme_champ",
+   "explication": "Retard d'adoption, même hypothèse que la ligne 3 (famille BERCY) dans une autre famille de veille (FRANCE) : diffusion générale (T1), écart selon la taille (ORG-A2).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-B90C8CFB",
+   "famille_de_veille": "FRANCE",
+   "hypothese": "La France est en retard d'adoption de l'IA",
+   "evenement": "EVT-ORG-A2",
+   "comparabilite": "meme_champ",
+   "explication": "Retard d'adoption, même hypothèse que la ligne 3 (famille BERCY) dans une autre famille de veille (FRANCE) : diffusion générale (T1), écart selon la taille (ORG-A2).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-490F8210",
+   "famille_de_veille": "HEC",
+   "hypothese": "L'IA ne remplace pas les salariés, elle les augmente (discours des dirigeants à Adopt AI).",
+   "evenement": "EVT-EMP-C1",
+   "comparabilite": "meme_champ",
+   "explication": "Discours « augmenter, pas remplacer » : embauches des adoptants (C1) contre plans de départs (A6).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-490F8210",
+   "famille_de_veille": "HEC",
+   "hypothese": "L'IA ne remplace pas les salariés, elle les augmente (discours des dirigeants à Adopt AI).",
+   "evenement": "EVT-EMP-A6",
+   "comparabilite": "meme_champ",
+   "explication": "Discours « augmenter, pas remplacer » : embauches des adoptants (C1) contre plans de départs (A6).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-18F96B19",
+   "famille_de_veille": "HEC",
+   "hypothese": "Les effets d'emploi de l'IA sont faibles ou indétectables.",
+   "evenement": "EVT-EMP-A8",
+   "comparabilite": "meme_champ",
+   "explication": "Effets d'emploi faibles ou indétectables.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-18F96B19",
+   "famille_de_veille": "HEC",
+   "hypothese": "Les effets d'emploi de l'IA sont faibles ou indétectables.",
+   "evenement": "EVT-EMP-A1",
+   "comparabilite": "meme_champ",
+   "explication": "Effets d'emploi faibles ou indétectables.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-7B84F734",
+   "famille_de_veille": "HEC",
+   "hypothese": "L'adoption de l'IA produit déjà des gains de productivité.",
+   "evenement": "EVT-EMP-T2",
+   "comparabilite": "meme_champ",
+   "explication": "Gains de productivité déjà produits par l'adoption.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-76C837FD",
+   "famille_de_veille": "INTL",
+   "hypothese": "L'IA détruit déjà des emplois à grande échelle (fin du travail, croissance sans emploi).",
+   "evenement": "EVT-EMP-A8",
+   "comparabilite": "autre_pays",
+   "explication": "Fin du travail, croissance sans emploi (sources internationales).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-76C837FD",
+   "famille_de_veille": "INTL",
+   "hypothese": "L'IA détruit déjà des emplois à grande échelle (fin du travail, croissance sans emploi).",
+   "evenement": "EVT-EMP-B5",
+   "comparabilite": "autre_pays",
+   "explication": "Fin du travail, croissance sans emploi (BRI : gains de productivité au prix d'une croissance de l'emploi plus faible) : pendant de partage de la valeur (B5), pas une mesure de l'emploi.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-490539C9",
+   "famille_de_veille": "INTL",
+   "hypothese": "Disparition du premier emploi (jeunes).",
+   "evenement": "EVT-EMP-A1",
+   "comparabilite": "autre_pays",
+   "explication": "Disparition du premier emploi (sources internationales).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-0A38F4EC",
+   "famille_de_veille": "INTL",
+   "hypothese": "40 % des emplois exposés (FMI) contre un quart (OIT).",
+   "evenement": "EVT-EMP-A8",
+   "comparabilite": "autre_champ",
+   "explication": "Mesures d'exposition (FMI 40 %, OIT un quart) : contexte, pas un effet.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-0A38F4EC",
+   "famille_de_veille": "INTL",
+   "hypothese": "40 % des emplois exposés (FMI) contre un quart (OIT).",
+   "evenement": "EVT-EMP-A3",
+   "comparabilite": "autre_champ",
+   "explication": "Mesures d'exposition (FMI 40 %, OIT un quart) : contexte, pas un effet.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-81E38922",
+   "famille_de_veille": "OCDE",
+   "hypothese": "L'IA détruit déjà des emplois de façon mesurable",
+   "evenement": "EVT-EMP-A8",
+   "comparabilite": "autre_pays",
+   "explication": "Destruction mesurable (sources OCDE).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-81E38922",
+   "famille_de_veille": "OCDE",
+   "hypothese": "L'IA détruit déjà des emplois de façon mesurable",
+   "evenement": "EVT-EMP-A1",
+   "comparabilite": "autre_pays",
+   "explication": "Destruction mesurable (sources OCDE).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-F1548F95",
+   "famille_de_veille": "OCDE",
+   "hypothese": "L'IA provoquera une accélération forte de la productivité",
+   "evenement": "EVT-EMP-T2",
+   "comparabilite": "autre_pays",
+   "explication": "Accélération de la productivité (OCDE, G7).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-C000033A",
+   "famille_de_veille": "OCDE",
+   "hypothese": "L'IA creuse les inégalités salariales",
+   "evenement": "EVT-VAL-A1",
+   "comparabilite": "autre_pays",
+   "explication": "Inégalités salariales.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-EE0F6307",
+   "famille_de_veille": "SENAT",
+   "hypothese": "Le développement de l'IA en France est écologiquement coûteux en eau.",
+   "evenement": "EVT-RES-A3",
+   "comparabilite": "meme_champ",
+   "explication": "Coût en eau du développement de l'IA en France : prélèvements d'eau des centres de données.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-C5724EA6",
+   "famille_de_veille": "SENAT",
+   "hypothese": "Le besoin de travail humain d'annotation est durable.",
+   "evenement": "EVT-POU-D1",
+   "comparabilite": "autre_pays",
+   "explication": "Durabilité du travail humain d'annotation (substitution envisagée par des données synthétiques) : contexte seulement pour l'emploi des services externalisés des Philippines ; l'annotation n'est qu'une partie de ce secteur, aucun événement ne porte sur le travail de la donnée.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-D1AB6832",
+   "famille_de_veille": "SUERF",
+   "hypothese": "L'IA accélère les bank runs / aggrave le comportement moutonnier",
+   "evenement": "EVT-FIN-C1",
+   "comparabilite": "autre_pays",
+   "explication": "Comportement moutonnier, ruées bancaires : incident de marché attribué à l'IA (C1), krach (B1).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-6EAE1269",
+   "famille_de_veille": "SUERF",
+   "hypothese": "L'IA fragilise les banques (« Good AI, bad for banks »)",
+   "evenement": "EVT-FIN-B4",
+   "comparabilite": "autre_pays",
+   "explication": "Fragilisation des banques par l'IA : exigences des superviseurs (B4), incident de marché (C1).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-AF2A0B02",
+   "famille_de_veille": "SUERF",
+   "hypothese": "L'IA détruit des emplois ou produit déjà de forts gains de productivité agrégés",
+   "evenement": "EVT-EMP-A8",
+   "comparabilite": "autre_pays",
+   "explication": "Destruction d'emplois ou gains agrégés (conférence SUERF).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-AF2A0B02",
+   "famille_de_veille": "SUERF",
+   "hypothese": "L'IA détruit des emplois ou produit déjà de forts gains de productivité agrégés",
+   "evenement": "EVT-EMP-T2",
+   "comparabilite": "autre_pays",
+   "explication": "Destruction d'emplois ou gains agrégés (conférence SUERF).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-461BD281",
+   "famille_de_veille": "SUERF",
+   "hypothese": "Le boom IA est une bulle systémique",
+   "evenement": "EVT-FIN-B1",
+   "comparabilite": "autre_pays",
+   "explication": "Bulle systémique : krach (B1), défaut d'une dette de centres de données (B3), retrait d'investissement d'un grand groupe (B2).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-461BD281",
+   "famille_de_veille": "SUERF",
+   "hypothese": "Le boom IA est une bulle systémique",
+   "evenement": "EVT-FIN-B3",
+   "comparabilite": "autre_pays",
+   "explication": "Bulle systémique : krach (B1), défaut d'une dette de centres de données (B3), retrait d'investissement d'un grand groupe (B2).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-461BD281",
+   "famille_de_veille": "SUERF",
+   "hypothese": "Le boom IA est une bulle systémique",
+   "evenement": "EVT-FIN-B2",
+   "comparabilite": "autre_pays",
+   "explication": "Bulle systémique : krach (B1), défaut d'une dette de centres de données (B3), retrait d'investissement d'un grand groupe (B2).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-B9E183EE",
+   "famille_de_veille": "WEBINAIRES",
+   "hypothese": "Les débutants sont les premiers touchés par l'IA sur le marché du travail.",
+   "evenement": "EVT-EMP-A1",
+   "comparabilite": "autre_pays",
+   "explication": "Débutants premiers touchés.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-26B99959",
+   "famille_de_veille": "SUERF-JOUR1",
+   "hypothese": "Les gains de l'IA amélioreront les finances publiques de la zone euro.",
+   "evenement": "EVT-STA-C2",
+   "comparabilite": "autre_pays",
+   "explication": "Finances publiques : marge budgétaire (STA-C2), financement de la protection sociale moins dépendant du travail (VAL-C4) ; simulations de la zone euro.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-26B99959",
+   "famille_de_veille": "SUERF-JOUR1",
+   "hypothese": "Les gains de l'IA amélioreront les finances publiques de la zone euro.",
+   "evenement": "EVT-VAL-C4",
+   "comparabilite": "autre_pays",
+   "explication": "Finances publiques : marge budgétaire (STA-C2), financement de la protection sociale moins dépendant du travail (VAL-C4) ; simulations de la zone euro.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-6DD33632",
+   "famille_de_veille": "SUERF-JOUR2",
+   "hypothese": "L'IA réduit déjà les effectifs des entreprises.",
+   "evenement": "EVT-EMP-A6",
+   "comparabilite": "autre_pays",
+   "explication": "Réduction des effectifs des entreprises.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-6DD33632",
+   "famille_de_veille": "SUERF-JOUR2",
+   "hypothese": "L'IA réduit déjà les effectifs des entreprises.",
+   "evenement": "EVT-EMP-C1",
+   "comparabilite": "autre_pays",
+   "explication": "Réduction des effectifs des entreprises.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-698C4FF8",
+   "famille_de_veille": "SOIR-2026-12-04",
+   "hypothese": "L'IA provoque déjà des licenciements aux États-Unis.",
+   "evenement": "EVT-EMP-A6",
+   "comparabilite": "autre_pays",
+   "explication": "Licenciements attribués à l'IA aux États-Unis (Challenger) : précédent pour les plans de départs en France (A6).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-698C4FF8",
+   "famille_de_veille": "SOIR-2026-12-04",
+   "hypothese": "L'IA provoque déjà des licenciements aux États-Unis.",
+   "evenement": "EVT-EMP-A8",
+   "comparabilite": "autre_pays",
+   "explication": "Licenciements attribués à l'IA aux États-Unis (Challenger) : précédent pour les plans de départs en France (A6).",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-62DC81B9",
+   "famille_de_veille": "NUIT2-2026-12-04",
+   "hypothese": "Un quart de l'emploi de l'État de Washington est dans des professions exposées à l'IA.",
+   "evenement": "EVT-EMP-A3",
+   "comparabilite": "autre_pays",
+   "explication": "Exposition d'un quart de l'emploi de l'État de Washington, concentrée dans les métiers administratifs et informatiques (DOC-VEI-0223) : contexte d'exposition pour les employés administratifs, qui ne prédit ni pertes ni créations d'emplois.",
+   "date": "2026-12-05"
+  },
+  {
+   "contradiction": "CTR-62DC81B9",
+   "famille_de_veille": "NUIT2-2026-12-04",
+   "hypothese": "Un quart de l'emploi de l'État de Washington est dans des professions exposées à l'IA.",
+   "evenement": "EVT-EMP-A8",
+   "comparabilite": "autre_pays",
+   "explication": "Exposition d'un quart de l'emploi d'un État américain, chiffre incohérent dans le document même (23, 25 ou 26 %) : contexte d'exposition, pas un effet sur l'emploi.",
    "date": "2026-12-05"
   }
  ]

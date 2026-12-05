@@ -9,8 +9,11 @@ avec --ecrire seulement, écrit :
 - les conséquences (consequences.csv, numérotation -P<n>/-N<n> à la suite), les ampleurs (impacts_chiffres.csv), les estimations
   (estimations_reexaminees.csv) et les lignes « historique_rechiffrage » du lot D (estimations_historique.csv), toutes datées ;
 - documents.csv et connaissances.json : champs modifiés par documents_maj (ancienne valeur gardée dans la couche d'affichage) ;
-- dist/corrections-finales-data.js : clés ajouts_2026_12_05 (sources, conséquences, ampleurs, liens vers la veille, limites)
-  et rechiffrage_2026_12_05 (estimations) ; les autres clés ne sont pas touchées.
+- dist/exports-v13/contradictions_evenements.csv (lot I, 3e vague : clé « contradictions_evenements » des lots ; une ligne par
+  couple contradiction–événement), déclaré comme documents_evenements.csv ; identifiant des lignes de contradictions.csv : voir
+  id_contradiction() ;
+- dist/corrections-finales-data.js : clés ajouts_2026_12_05 (sources, conséquences, ampleurs, liens vers la veille, limites,
+  contradictions) et rechiffrage_2026_12_05 (estimations) ; les autres clés ne sont pas touchées.
 evenements.csv et observatoire.json restent strictement inchangés (contrôlé par empreinte).
 
 Règles de fusion : un seul lien par couple document–événement, une ampleur par événement et grandeur, une estimation par
@@ -51,6 +54,26 @@ DEF_DE = {
     'date': 'Date de l’ajout du lien.',
 }
 ROLE_DE = 'Liens entre documents de la veille et événements (renforce, fragilise, nuance, mesure directe, contexte), avec passage vérifié.'
+# Contradictions rattachées aux événements (lot I, 3e vague du 5 décembre 2026).
+CHAMPS_CE = ['contradiction', 'famille_de_veille', 'hypothese', 'evenement', 'comparabilite', 'explication', 'date']
+DEF_CE = {
+    'contradiction': 'Identifiant de la contradiction : CTR- suivi des 8 premiers caractères hexadécimaux (majuscules) du SHA-1 du texte UTF-8 '
+                     '« famille_de_veille|hypothese » de contradictions.csv (champs tels quels). Stable si l’ordre des lignes change ; '
+                     'change si l’hypothèse ou la famille est réécrite.',
+    'famille_de_veille': 'Famille de veille de la contradiction, recopiée de contradictions.csv (avec hypothese : clé de jointure).',
+    'hypothese': 'Hypothèse confrontée aux sources, recopiée de contradictions.csv.',
+    'evenement': 'Identifiant de l’événement que la contradiction touche (EVT-… ou EVP-…), clé de evenements.csv.',
+    'comparabilite': 'meme_champ, autre_champ (la contradiction porte sur une grandeur voisine) ou autre_pays.',
+    'explication': 'Ce que la contradiction éclaire dans l’événement, et les limites du rapprochement.',
+    'date': 'Date du rattachement.',
+}
+ROLE_CE = 'Contradictions (hypothèses confrontées aux sources, contradictions.csv) rattachées aux événements qu’elles touchent.'
+
+
+def id_contradiction(r):
+    """Identifiant déterministe d'une ligne de contradictions.csv (qui n'a pas de clé) : CTR-<8 hex du SHA-1 de « famille|hypothèse »>.
+    La famille est nécessaire : deux lignes ont la même hypothèse (« La France est en retard d'adoption de l'IA »)."""
+    return 'CTR-' + hashlib.sha1(('%s|%s' % (r['famille_de_veille'], r['hypothese'])).encode('utf-8')).hexdigest()[:8].upper()
 
 
 def charger(nom, chemin):
@@ -352,6 +375,38 @@ def main():
                         'explication': s(x.get('explication')), 'titre': d['titre'], 'url': d['url'], 'date': DATE, 'lot': lot}
             rapport['retenus']['liens'] += 1
 
+    # ---------- contradictions rattachées aux événements (lot I) ----------
+    # « contradiction » : identifiant CTR-… (id_contradiction) ou numéro de ligne de données de contradictions.csv (1 = première
+    # ligne après l'en-tête) ; si « hypothese » est donnée, elle doit être celle de la ligne (contrôle contre un décalage).
+    ctr_rows = lire(EXP + 'contradictions.csv')[2]
+    ctr_ids = [id_contradiction(r) for r in ctr_rows]
+    if len(set(ctr_ids)) != len(ctr_ids):
+        sys.exit('contradictions.csv : identifiant CTR- en double (même famille et même hypothèse sur deux lignes)')
+    ctr_par_id = dict(zip(ctr_ids, ctr_rows))
+    ctr_ev = collections.OrderedDict()
+    for lot, lotdir, R, _ in lots:
+        for x in R.get('contradictions_evenements') or []:
+            ref, ev = x.get('contradiction'), x.get('evenement')
+            cle = '%s|%s' % (s(ref), s(ev))
+            if isinstance(ref, int) or (isinstance(ref, str) and ref.isdigit()):
+                n = int(ref)
+                cid = ctr_ids[n - 1] if 1 <= n <= len(ctr_ids) else None
+            else:
+                cid = ref if ref in ctr_par_id else None
+            if cid is None or ev not in O:
+                erreur(lot, 'contradiction', cle, 'contradiction ou événement inconnu'); continue
+            r = ctr_par_id[cid]
+            if x.get('hypothese') and norm(s(x['hypothese'])) != norm(r['hypothese']):
+                erreur(lot, 'contradiction', cle, 'hypothèse différente de celle de la ligne visée de contradictions.csv'); continue
+            if s(x.get('comparabilite')) not in COMPARABILITE - {''} or not s(x.get('explication')).strip():
+                erreur(lot, 'contradiction', cle, 'comparabilité hors liste ou explication vide'); continue
+            if (cid, ev) in ctr_ev:
+                ecarte(lot, 'contradiction', cle, 'couple déjà rattaché par le lot ' + ctr_ev[(cid, ev)]['lot']); continue
+            ctr_ev[(cid, ev)] = {'contradiction': cid, 'famille_de_veille': r['famille_de_veille'], 'hypothese': r['hypothese'], 'evenement': ev,
+                                 'comparabilite': x['comparabilite'], 'explication': s(x['explication']).strip(), 'pour': r['pour'], 'contre': r['contre'],
+                                 'sources': r['sources'], 'date': DATE, 'lot': lot}
+            rapport['retenus']['contradictions_evenements'] += 1
+
     # ---------- conséquences ----------
     csq_exist = [r for r in T['consequences'][2] if MARQUE_CSQ not in r['nature']]
     num = collections.Counter()
@@ -592,7 +647,8 @@ def main():
 
     for lot, lotdir, R, f in lots:
         rapport['lots'][lot] = {'fichier': f, **{k: len(R.get(k) or []) for k in ('liens', 'references_nouvelles', 'consequences_nouvelles', 'ampleurs', 'estimations',
-                                                                                   'references_limites', 'documents_maj', 'non_relies', 'historique_rechiffrage')}}
+                                                                                   'references_limites', 'documents_maj', 'non_relies', 'historique_rechiffrage',
+                                                                                   'contradictions_evenements')}}
         rapport['bilans'][lot] = R.get('bilan', '')
         rapport['non_relies'] += [{'lot': lot, **x} for x in R.get('non_relies') or []]
     if remplace:
@@ -616,6 +672,11 @@ def main():
     anciens = lire(P)[2] if os.path.exists(P) else []
     rows_de = [r for r in anciens if r['date'] != DATE] + [{c: l[c] for c in CHAMPS_DE} for l in liens.values()]
     sortie[P] = texte_csv(CHAMPS_DE, rows_de, '\r\n')
+    # contradictions_evenements.csv : même règle (lignes d'autres dates conservées)
+    P = EXP + 'contradictions_evenements.csv'
+    anciens = lire(P)[2] if os.path.exists(P) else []
+    rows_ce = [r for r in anciens if r['date'] != DATE] + [{c: l[c] for c in CHAMPS_CE} for l in ctr_ev.values()]
+    sortie[P] = texte_csv(CHAMPS_CE, rows_ce, '\r\n')
 
     # sources_references.csv + atlas (objet identique) + evenement_sources.csv
     src, champs, rows = T['sources_references']
@@ -691,22 +752,29 @@ def main():
     # RELATIONS, DICTIONNAIRE, _fichiers.json
     rel = list(csv.reader(open(EXP + 'RELATIONS.csv', encoding='utf-8', newline=''), delimiter=';'))
     for l in (['documents_evenements.csv', 'document', 'plusieurs pour un', 'documents.csv', 'document', 'Un seul lien par couple document–événement.'],
-              ['documents_evenements.csv', 'evenement', 'plusieurs pour un', 'evenements.csv', 'evenement', 'Lien sourcé par un passage vérifié ; ne modifie pas l’estimation.']):
+              ['documents_evenements.csv', 'evenement', 'plusieurs pour un', 'evenements.csv', 'evenement', 'Lien sourcé par un passage vérifié ; ne modifie pas l’estimation.'],
+              ['contradictions_evenements.csv', 'contradiction', 'plusieurs pour un', 'contradictions.csv', 'famille_de_veille + hypothese',
+               'contradictions.csv n’a pas de clé : CTR- + 8 premiers caractères hexadécimaux du SHA-1 de « famille_de_veille|hypothese » ; un seul rattachement par couple contradiction–événement.'],
+              ['contradictions_evenements.csv', 'evenement', 'plusieurs pour un', 'evenements.csv', 'evenement', 'Rattachement relu (lot I) ; ne modifie pas l’estimation.']):
         if not any(r[:2] == l[:2] for r in rel):
             rel.append(l)
     o = io.StringIO(); csv.writer(o, delimiter=';').writerows(rel); sortie[EXP + 'RELATIONS.csv'] = o.getvalue()
-    comptes = {'documents_evenements.csv': len(rows_de), 'consequences.csv': len(cs), 'impacts_chiffres.csv': len(im), 'estimations_historique.csv': n_hist,
+    comptes = {'documents_evenements.csv': len(rows_de), 'contradictions_evenements.csv': len(rows_ce), 'consequences.csv': len(cs), 'impacts_chiffres.csv': len(im), 'estimations_historique.csv': n_hist,
                'evenement_sources.csv': n_es, 'documents.csv': len(rows), 'donnees_quantitatives.csv': len(dq_rows)}
     dico = list(csv.reader(open(EXP + 'DICTIONNAIRE-DES-CHAMPS.csv', encoding='utf-8', newline=''), delimiter=';'))
     for c in CHAMPS_DE:
         if not any(l[:3] == ['documents_evenements.csv', ROLE_DE, c] for l in dico):
             dico.append(['documents_evenements.csv', ROLE_DE, c, DEF_DE[c], ''])
+    for c in CHAMPS_CE:
+        if not any(l[:3] == ['contradictions_evenements.csv', ROLE_CE, c] for l in dico):
+            dico.append(['contradictions_evenements.csv', ROLE_CE, c, DEF_CE[c], ''])
     for l in dico[1:]:
         if l and l[0] in comptes and len(l) > 4:
             l[4] = str(comptes[l[0]])
     o = io.StringIO(); csv.writer(o, delimiter=';').writerows(dico); sortie[EXP + 'DICTIONNAIRE-DES-CHAMPS.csv'] = o.getvalue()
     fich = json.load(open(EXP + '_fichiers.json', encoding='utf-8'))
     fich['documents_evenements.csv'] = {'champs': CHAMPS_DE, 'lignes': len(rows_de), 'description': ROLE_DE}
+    fich['contradictions_evenements.csv'] = {'champs': CHAMPS_CE, 'lignes': len(rows_ce), 'description': ROLE_CE}
     for t, n in comptes.items():
         if isinstance(fich.get(t), dict) and 'lignes' in fich[t]:
             fich[t]['lignes'] = n
@@ -717,6 +785,8 @@ def main():
     k = json.load(open(KP, encoding='utf-8'))
     k['documents_evenements'] = rows_de
     k['meta'].setdefault('tables', {})['documents_evenements.csv'] = 'exports-v13/documents_evenements.csv'
+    k['contradictions_evenements'] = rows_ce
+    k['meta']['tables']['contradictions_evenements.csv'] = 'exports-v13/contradictions_evenements.csv'
     for d in k['documents']:
         if d['document'] in maj:
             d.update(maj[d['document']])
@@ -732,7 +802,7 @@ def main():
              'nature': r['nature'], 'limite': r['limite'], 'url': r['url'], 'date': DATE} for code, r in nouvelles.items() for ev in ref_evts[code]]
     C[CLE] = {'date': DATE,
               'source': 'Branches complètes du %s (lots %s), intégrées par echanges/entrants/branches-2026-12-05/integrer_branches.py : passages retrouvés dans les pièces, formules recalculées (tolérance 0,6 %%). Propositions de Claude, non indépendantes ; evenements.csv et observatoire.json inchangés.' % (DATE_TEXTE, ', '.join(l[0] for l in lots)),
-              'liens': par(list(liens.values())), 'sources': par(srcs), 'consequences': par(csq), 'ampleurs': par(list(amp.values())),
+              'liens': par(list(liens.values())), 'contradictions': par(list(ctr_ev.values())), 'sources': par(srcs), 'consequences': par(csq), 'ampleurs': par(list(amp.values())),
               'limites_refs': {c: {kk: v for kk, v in l.items() if kk != 'lot'} for c, l in limites.items()}, 'documents_maj': hist_maj,
               'documents_complements': complements, 'donnees_corrigees': dq_trace,
               'formules_remplacees': {fr['evenement'] + '|' + fr['grandeur']: {kk: v for kk, v in fr.items() if kk not in ('evenement', 'grandeur')} for fr in formules_remplacees},
