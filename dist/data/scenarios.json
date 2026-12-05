@@ -39,8 +39,13 @@
         "as_stated": "IA surhumaine en recherche : 50 % d'ici mai 2027 (révision de nov. 2026)",
         "stated_by": "auteurs, via presse"
       },
-      "signals": [],
-      "counterevidence": [],
+      "signals": [
+        "2026-12-05 · Accélération mesurée de la recherche en IA : Anthropic améliorerait ses modèles environ deux fois plus vite qu'entre mars 2024 et octobre 2025 (1,3 à 3 fois), majoritairement grâce à son propre usage de l'IA ; preuves en grande partie caviardées. — METR (05/11/2026)",
+        "2026-12-05 · L'horizon de tâche des modèles double environ tous les 3,6 mois sur les suites de METR ; METR juge que les preuves publiques ne permettent pas d'exclure une accélération drastique de la recherche en IA dans les deux prochaines années. — METR (20/11/2026)"
+      ],
+      "counterevidence": [
+        "2026-12-05 · Opus 5.5 « peu susceptible d'automatiser entièrement la R&D en IA » ; jugement et « goût » de chercheur encore en retrait des experts humains. — METR (22/09 et 20/11/2026)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -91,6 +96,33 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0271) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+          "author": "METR",
+          "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+          "date": "2026-11-05",
+          "reading": "primaire",
+          "consulted": "2026-12-05",
+          "note": "Lu le 05/12/2026 : progrès environ 2 fois plus rapide qu'entre mars 2024 et octobre 2025 (1,3 à 3 fois), majoritairement dû à l'usage de l'IA ; preuves en grande partie caviardées par Anthropic."
+        },
+        {
+          "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+          "author": "METR",
+          "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+          "date": "2026-11-20",
+          "reading": "primaire",
+          "consulted": "2026-12-05",
+          "note": "Lu le 05/12/2026 : modèles égalant ou dépassant souvent des humains qualifiés sur le code bien défini ; horizon doublant en ~3,6 mois ; jugement moins bon que des experts sans retour empirique clair."
+        },
+        {
+          "url": "https://metr.org/blog/2026-09-22-claude-opus-5-5/",
+          "author": "METR",
+          "title": "Summary of METR's predeployment evaluation of Claude Opus 5.5",
+          "date": "2026-09-22",
+          "reading": "primaire",
+          "consulted": "2026-12-05",
+          "note": "Lu le 05/12/2026 : amélioration progressive par rapport à Fable 5.1, pas un saut discontinu ; texte relu par Anthropic."
         }
       ],
       "tracking": [
@@ -139,6 +171,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), balayage du 24/11/2026 par PR",
           "what": "secondary_sources, tracking (balayage)"
+        },
+        {
+          "date": "2026-12-05",
+          "by": "Claude (Anthropic), mise à jour après la remarque de Clément du 05/12/2026 (études antérieures datées), par PR",
+          "what": "signals, counterevidence, secondary_sources"
         }
       ],
       "audit": {
@@ -816,7 +853,8 @@
         "stated_by": "auteur, à relire"
       },
       "signals": [
-        "2026-12-04 · METR (30/11/2026) : aux faibles budgets, les agents autonomes font mieux que les équipes humain + IA ; seuil de dépense où l'humain ajoute de la valeur multiplié par environ 3 en quatre mois (350 dollars puis au moins 1 000), sur une seule tâche. — Measuring AI Uplift on a Fixed Research Task (research note) (Michal Bravansky | Khalid Mahamud, 2026-11-30 ; DOC-VEI-0220)"
+        "2026-12-04 · METR (30/11/2026) : aux faibles budgets, les agents autonomes font mieux que les équipes humain + IA ; seuil de dépense où l'humain ajoute de la valeur multiplié par environ 3 en quatre mois (350 dollars puis au moins 1 000), sur une seule tâche. — Measuring AI Uplift on a Fixed Research Task (research note) (Michal Bravansky | Khalid Mahamud, 2026-11-30 ; DOC-VEI-0220)",
+        "2026-12-05 · Bascule de l'usage en six mois : plus de 40 % des pull requests sur GitHub commencent par un premier jet d'agent en septembre 2026, contre 17 % en mars (110 millions en septembre, environ six fois mars) ; acceptées aussi souvent que les autres (90 % fusionnées en deux semaines contre 86 %). Demandes, pas lignes de code ; agents détectés seulement. — GitHub, Octoverse 2026 (28/10/2026)"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Brookings (3/12/2026) : les compagnons conversationnels à IA pour jeunes enfants posent un risque de dépendance affective et de remplacement des interactions humaines ; 12 États américains ont adopté des garde-fous pour les mineurs, mais sans évaluation des effets sur le développement. — Not all AI is created equal: What policy for young children should ask (Sweta Shah | Kathy Hirsh-Pasek, 2026-12-03 ; DOC-VEI-0257)",
@@ -965,6 +1003,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0298) : nuance le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+          "author": "GitHub",
+          "title": "Octoverse 2026: commits, pushes reach new highs as developers build with agents",
+          "date": "2026-10-28",
+          "reading": "primaire",
+          "consulted": "2026-12-05",
+          "note": "Lu le 05/12/2026 : plus de 40 % des pull requests commencées par un agent en septembre 2026, 17 % en mars ; agents détectés seulement ; demandes, pas lignes de code."
         }
       ],
       "tracking": [
@@ -991,6 +1038,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-05",
+          "by": "Claude (Anthropic), mise à jour après la remarque de Clément du 05/12/2026 (études antérieures datées), par PR",
+          "what": "signals, secondary_sources"
         }
       ],
       "audit": {
@@ -2009,7 +2061,7 @@
       "title": "Post-travail",
       "reference_lead": "Aaron Bastani",
       "status": "audited_first_pass",
-      "rank": 131,
+      "rank": 132,
       "probability": null,
       "primary_sources": [
         {
@@ -3116,7 +3168,8 @@
         "stated_by": "auteur, à relire"
       },
       "signals": [
-        "2026-12-04 · Des outils faits maison avec l'IA remplacent des applications achetées : 35 % des équipes interrogées par Retool en ont déjà remplacé au moins une (enquête auprès de ses clients, intéressée au résultat). — Retool, 2026 Build vs. Buy Report"
+        "2026-12-04 · Des outils faits maison avec l'IA remplacent des applications achetées : 35 % des équipes interrogées par Retool en ont déjà remplacé au moins une (enquête auprès de ses clients, intéressée au résultat). — Retool, 2026 Build vs. Buy Report",
+        "2026-12-05 · Bascule de l'usage en six mois : plus de 40 % des pull requests sur GitHub commencent par un premier jet d'agent en septembre 2026, contre 17 % en mars (110 millions en septembre, environ six fois mars) ; acceptées aussi souvent que les autres (90 % fusionnées en deux semaines contre 86 %). Demandes, pas lignes de code ; agents détectés seulement. — GitHub, Octoverse 2026 (28/10/2026)"
       ],
       "counterevidence": [],
       "impacts": {
@@ -3244,6 +3297,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0291) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+          "author": "GitHub",
+          "title": "Octoverse 2026: commits, pushes reach new highs as developers build with agents",
+          "date": "2026-10-28",
+          "reading": "primaire",
+          "consulted": "2026-12-05",
+          "note": "Lu le 05/12/2026 : plus de 40 % des pull requests commencées par un agent en septembre 2026, 17 % en mars ; agents détectés seulement ; demandes, pas lignes de code."
         }
       ],
       "tracking": [
@@ -3275,6 +3337,11 @@
           "date": "2026-12-04",
           "by": "Claude (Anthropic), veille « acheter ou construire » du 04/12/2026 (règle de Clément), par PR",
           "what": "signals, counterevidence, secondary_sources"
+        },
+        {
+          "date": "2026-12-05",
+          "by": "Claude (Anthropic), mise à jour après la remarque de Clément du 05/12/2026 (études antérieures datées), par PR",
+          "what": "signals, secondary_sources"
         }
       ],
       "audit": {
@@ -3298,7 +3365,7 @@
       "title": "Entreprise individuelle milliardaire",
       "reference_lead": "Altman",
       "status": "audited_first_pass",
-      "rank": 125,
+      "rank": 126,
       "probability": null,
       "primary_sources": [
         {
@@ -3693,7 +3760,7 @@
       "title": "Décentralisation",
       "reference_lead": "Tapscott",
       "status": "audited_first_pass",
-      "rank": 139,
+      "rank": 140,
       "probability": null,
       "primary_sources": [
         {
@@ -4162,7 +4229,7 @@
       "title": "Contrôle données",
       "reference_lead": "Berners-Lee",
       "status": "audited_first_pass",
-      "rank": 112,
+      "rank": 113,
       "probability": null,
       "primary_sources": [
         {
@@ -4362,7 +4429,7 @@
       "title": "Réparation vieillissement",
       "reference_lead": "de Grey",
       "status": "audited_first_pass",
-      "rank": 113,
+      "rank": 114,
       "probability": {
         "value": 0.5,
         "event": "échappement de la longévité",
@@ -4449,7 +4516,7 @@
       "title": "Reprogrammation",
       "reference_lead": "Sinclair",
       "status": "audited_first_pass",
-      "rank": 141,
+      "rank": 142,
       "probability": null,
       "primary_sources": [
         {
@@ -4850,7 +4917,7 @@
       "title": "Interfaces cérébrales",
       "reference_lead": "Neuralink",
       "status": "audited_first_pass",
-      "rank": 138,
+      "rank": 139,
       "probability": null,
       "primary_sources": [
         {
@@ -5002,7 +5069,7 @@
       "title": "Numérisation esprit",
       "reference_lead": "Sandberg/Bostrom",
       "status": "audited_first_pass",
-      "rank": 123,
+      "rank": 124,
       "probability": null,
       "primary_sources": [
         {
@@ -5081,7 +5148,7 @@
       "title": "Humanoïdes",
       "reference_lead": "Musk",
       "status": "audited_first_pass",
-      "rank": 130,
+      "rank": 131,
       "probability": null,
       "primary_sources": [
         {
@@ -5160,7 +5227,7 @@
       "title": "IA physique",
       "reference_lead": "Huang",
       "status": "audited_first_pass",
-      "rank": 122,
+      "rank": 123,
       "probability": null,
       "primary_sources": [
         {
@@ -5337,7 +5404,7 @@
       "title": "Relocalisation",
       "reference_lead": "BCG",
       "status": "audited_first_pass",
-      "rank": 140,
+      "rank": 141,
       "probability": null,
       "primary_sources": [
         {
@@ -5435,7 +5502,7 @@
       "title": "Fabrication additive",
       "reference_lead": "Gershenfeld",
       "status": "audited_first_pass",
-      "rank": 124,
+      "rank": 125,
       "probability": null,
       "primary_sources": [
         {
@@ -5661,7 +5728,7 @@
       "title": "Construction robotisée",
       "reference_lead": "McKinsey Global Institute",
       "status": "audited_first_pass",
-      "rank": 132,
+      "rank": 133,
       "probability": null,
       "primary_sources": [
         {
@@ -6337,7 +6404,7 @@
       "title": "Mines spatiales",
       "reference_lead": "Diamandis",
       "status": "audited_first_pass",
-      "rank": 144,
+      "rank": 145,
       "probability": null,
       "primary_sources": [
         {
@@ -6873,7 +6940,7 @@
       "title": "Déclin américain",
       "reference_lead": "Dalio",
       "status": "audited_first_pass",
-      "rank": 114,
+      "rank": 115,
       "probability": null,
       "primary_sources": [
         {
@@ -7055,7 +7122,7 @@
       "title": "Multipolarité",
       "reference_lead": "Khanna",
       "status": "audited_first_pass",
-      "rank": 126,
+      "rank": 127,
       "probability": null,
       "primary_sources": [
         {
@@ -8686,7 +8753,7 @@
       "title": "Communautés réseau",
       "reference_lead": "Srinivasan",
       "status": "audited_first_pass",
-      "rank": 143,
+      "rank": 144,
       "probability": null,
       "primary_sources": [
         {
@@ -9060,7 +9127,7 @@
       "title": "Matériaux",
       "reference_lead": "GNoME",
       "status": "audited_first_pass",
-      "rank": 127,
+      "rank": 128,
       "probability": null,
       "primary_sources": [
         {
@@ -9212,7 +9279,7 @@
       "title": "Alimentation",
       "reference_lead": "Monbiot",
       "status": "audited_first_pass",
-      "rank": 133,
+      "rank": 134,
       "probability": null,
       "primary_sources": [
         {
@@ -9595,7 +9662,7 @@
       "title": "Révolution chimique",
       "reference_lead": "Amodei",
       "status": "audited_first_pass",
-      "rank": 115,
+      "rank": 116,
       "probability": null,
       "primary_sources": [
         {
@@ -10417,7 +10484,7 @@
       "title": "Civilisation spatiale",
       "reference_lead": "O’Neill",
       "status": "audited_first_pass",
-      "rank": 142,
+      "rank": 143,
       "probability": null,
       "primary_sources": [
         {
@@ -10765,7 +10832,7 @@
       "title": "Abondance écologique",
       "reference_lead": "Diamandis ; Raworth (deux thèses distinctes)",
       "status": "audited_first_pass",
-      "rank": 116,
+      "rank": 117,
       "probability": null,
       "primary_sources": [
         {
@@ -11614,7 +11681,7 @@
       "title": "Décider avec le référentiel d'hier",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 117,
+      "rank": 118,
       "probability": null,
       "primary_sources": [
         {
@@ -11724,7 +11791,7 @@
       "title": "Banques mises en concurrence par des agents",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 134,
+      "rank": 135,
       "probability": null,
       "primary_sources": [
         {
@@ -11895,7 +11962,7 @@
       "title": "Monopoles devenus contestables",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 135,
+      "rank": 136,
       "probability": null,
       "primary_sources": [
         {
@@ -11997,7 +12064,7 @@
       "title": "Convergence des agents d'achat",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 128,
+      "rank": 129,
       "probability": null,
       "primary_sources": [
         {
@@ -12085,7 +12152,7 @@
       "title": "Logiciel du siège payé à l'usage",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 129,
+      "rank": 130,
       "probability": null,
       "primary_sources": [
         {
@@ -12103,10 +12170,11 @@
       "signals": [
         "2026-12-04 · Les prix du logiciel par abonnement montent plus vite que l'inflation : +16,4 % sur un an en juin 2026 (record de l'indice), +14,3 % en septembre. — Vertice, indice d'inflation SaaS",
         "2026-12-04 · Construire plutôt qu'acheter : 35 % des équipes interrogées ont déjà remplacé au moins un logiciel par abonnement par un outil fait maison, 78 % prévoient d'en construire davantage en 2026 (enquête auprès de 817 clients d'un éditeur d'outils de construction). — Retool, 2026 Build vs. Buy Report",
-        "2026-12-04 · 32 % des organisations auraient renoncé à acheter au moins un logiciel ou une fonction parce qu'elles l'ont construit avec des agents de programmation. — McKinsey, State of AI 2026 (chiffre repris de résumés, à relire)"
+        "2026-12-04 · 32 % des organisations auraient renoncé à acheter au moins un logiciel ou une fonction parce qu'elles l'ont construit avec des agents de programmation. — McKinsey, State of AI 2026 (chiffre repris de résumés, à relire)",
+        "2026-12-05 · Bascule de l'usage en six mois : plus de 40 % des pull requests sur GitHub commencent par un premier jet d'agent en septembre 2026, contre 17 % en mars (110 millions en septembre, environ six fois mars) ; acceptées aussi souvent que les autres (90 % fusionnées en deux semaines contre 86 %). Demandes, pas lignes de code ; agents détectés seulement. — GitHub, Octoverse 2026 (28/10/2026)"
       ],
       "counterevidence": [
-        "2026-12-04 · Construire n'est pas gratuit : dans un essai randomisé, des développeurs expérimentés ont mis 19 % de temps en plus avec l'IA sur leurs propres projets, alors qu'ils pensaient gagner 20 %. — METR (2025)",
+        "2026-12-04 · Daté (outils de début 2025, dépassés selon les mesures d'usage de septembre 2026, voir SC-146) : dans un essai randomisé, des développeurs expérimentés ont mis 19 % de temps en plus avec l'IA sur leurs propres projets. Aucune mesure indépendante plus récente du coût complet du fait-maison (maintenance, sécurité, relecture). — METR (2025)",
         "2026-12-04 · Les annonces de remplacement se dégonflent : Klarna, présenté comme ayant remplacé Salesforce et Workday par l'IA, les a surtout remplacés par d'autres logiciels du marché, complétés en interne. Et 60 % des répondants de Retool ont construit hors du contrôle de l'informatique : maintenance, sécurité et coût complet non mesurés. — CX Today (2024) ; Retool (2026)"
       ],
       "impacts": {
@@ -12171,6 +12239,15 @@
           "reading": "a_relire",
           "consulted": "2026-12-04",
           "note": "Rectification de l'annonce de Klarna ; source secondaire."
+        },
+        {
+          "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+          "author": "GitHub",
+          "title": "Octoverse 2026: commits, pushes reach new highs as developers build with agents",
+          "date": "2026-10-28",
+          "reading": "primaire",
+          "consulted": "2026-12-05",
+          "note": "Lu le 05/12/2026 : plus de 40 % des pull requests commencées par un agent en septembre 2026, 17 % en mars ; agents détectés seulement ; demandes, pas lignes de code."
         }
       ],
       "tracking": [
@@ -12212,6 +12289,11 @@
           "date": "2026-12-04",
           "by": "Claude (Anthropic), veille « acheter ou construire » du 04/12/2026 (règle de Clément), par PR",
           "what": "signals, counterevidence, secondary_sources, tracking (suivi précédent gardé)"
+        },
+        {
+          "date": "2026-12-05",
+          "by": "Claude (Anthropic), mise à jour après la remarque de Clément du 05/12/2026 (études antérieures datées), par PR",
+          "what": "signals, counterevidence (essai METR 2025 marqué daté ; formulation précédente : 2026-12-04 · Construire n'est pas gratuit : dans un essai randomisé, des développeurs expérimentés ont mis 19 % de temps en plus avec l'IA sur leurs propres projets, alors qu'ils pensaient gagner 20 %. — METR (2025)), secondary_sources"
         }
       ],
       "note": "Le modèle par licence et par poste cède devant la facturation à l'usage ou au résultat ; chiffres SaaS à recouper.",
@@ -16737,7 +16819,7 @@
       "title": "La responsabilité remonte la chaîne de valeur de l'IA (travail des données)",
       "reference_lead": "Intérêt à agir et DiPLab (2026)",
       "status": "audited_first_pass",
-      "rank": 136,
+      "rank": 137,
       "probability": null,
       "primary_sources": [
         {
@@ -16833,7 +16915,7 @@
       "title": "L'interdit officiel, l'usage officieux",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 137,
+      "rank": 138,
       "probability": null,
       "primary_sources": [
         {
@@ -17030,7 +17112,7 @@
       "title": "La défiance envers l'IA monte si elle n'est pas prise en charge",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 118,
+      "rank": 119,
       "probability": null,
       "primary_sources": [
         {
@@ -17410,7 +17492,7 @@
       "title": "La course au titre : beaucoup investissent, peu amortissent",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 119,
+      "rank": 120,
       "probability": null,
       "primary_sources": [
         {
@@ -17553,7 +17635,7 @@
       "title": "L'ADN métier devient explicite",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 120,
+      "rank": 121,
       "probability": null,
       "primary_sources": [
         {
@@ -17686,7 +17768,7 @@
       "title": "Temps technique, temps humain : un écart qui se creuse",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 121,
+      "rank": 122,
       "probability": null,
       "primary_sources": [
         {
@@ -18102,6 +18184,130 @@
         "polarity": "neg",
         "note": "Banque centrale (OeNB), article de stabilité financière ; scénario illustratif, non chiffré ni daté."
       }
+    },
+    {
+      "id": "SC-146",
+      "theme": "IA",
+      "title": "La bascule du code de 2026",
+      "reference_lead": "Clément Richin, hypothèse de l'observatoire",
+      "status": "audited_first_pass",
+      "rank": 112,
+      "probability": null,
+      "primary_sources": [
+        {
+          "url": null,
+          "cap_document": "docs/contexte-cap/references/2026-12-05-bascule-du-code.md",
+          "author": "Clément Richin",
+          "title": "Thèse de l'observatoire",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-05"
+        }
+      ],
+      "historical_audit": null,
+      "horizon": null,
+      "signals": [
+        "2026-12-05 · Bascule de l'usage en six mois : plus de 40 % des pull requests sur GitHub commencent par un premier jet d'agent en septembre 2026, contre 17 % en mars (110 millions en septembre, environ six fois mars) ; acceptées aussi souvent que les autres (90 % fusionnées en deux semaines contre 86 %). Demandes, pas lignes de code ; agents détectés seulement. — GitHub, Octoverse 2026 (28/10/2026)",
+        "2026-12-05 · Les modèles publics jusqu'à Opus 5.5 et GPT-6 Astra égalent ou dépassent souvent des humains qualifiés sur des tâches de code bien définies ; Opus 5.5 réimplémente 77 % de programmes qui prendraient des semaines à des mois à des experts (MirrorCode) ; l'horizon de tâche double environ tous les 3,6 mois. — METR (20/11/2026)",
+        "2026-12-05 · Le code accélère la fabrication de l'IA : Anthropic améliorerait ses modèles environ deux fois plus vite qu'entre mars 2024 et octobre 2025 (1,3 à 3 fois), majoritairement grâce à son propre usage de l'IA. — METR (05/11/2026)"
+      ],
+      "counterevidence": [
+        "2026-12-05 · Pas le saut d'un seul modèle : METR juge Opus 5.5 « une amélioration progressive » par rapport à Fable 5.1, « plutôt qu'un saut discontinu » ; la bascule mesurée s'étale sur 2026 (17 % en mars, plus de 40 % en septembre). — METR (22/09/2026) ; GitHub (2026)",
+        "2026-12-05 · Le jugement reste en retrait : sans retour empirique clair, les agents jugent moins bien que des experts, et des modèles juges surestiment le travail d'un modèle aussi fort qu'eux ; la relecture humaine devient le goulet. Aucune mesure indépendante de productivité des développeurs après septembre 2026 (le dernier essai METR porte sur Fable 5 et Opus 4.6). — METR (20/11 et 30/11/2026)"
+      ],
+      "impacts": {
+        "individual": null,
+        "public": null,
+        "private": null
+      },
+      "title_fr": "La bascule du code de 2026",
+      "title_en": "The 2026 coding shift",
+      "author_type": "observatory_hypothesis",
+      "secondary_sources": [
+        {
+          "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+          "author": "GitHub",
+          "title": "Octoverse 2026: commits, pushes reach new highs as developers build with agents",
+          "date": "2026-10-28",
+          "reading": "primaire",
+          "consulted": "2026-12-05",
+          "note": "Lu le 05/12/2026 : plus de 40 % des pull requests commencées par un agent en septembre 2026, 17 % en mars ; agents détectés seulement ; demandes, pas lignes de code."
+        },
+        {
+          "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+          "author": "METR",
+          "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+          "date": "2026-11-20",
+          "reading": "primaire",
+          "consulted": "2026-12-05",
+          "note": "Lu le 05/12/2026 : modèles égalant ou dépassant souvent des humains qualifiés sur le code bien défini ; horizon doublant en ~3,6 mois ; jugement moins bon que des experts sans retour empirique clair."
+        },
+        {
+          "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+          "author": "METR",
+          "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+          "date": "2026-11-05",
+          "reading": "primaire",
+          "consulted": "2026-12-05",
+          "note": "Lu le 05/12/2026 : progrès environ 2 fois plus rapide qu'entre mars 2024 et octobre 2025 (1,3 à 3 fois), majoritairement dû à l'usage de l'IA ; preuves en grande partie caviardées par Anthropic."
+        },
+        {
+          "url": "https://metr.org/blog/2026-09-22-claude-opus-5-5/",
+          "author": "METR",
+          "title": "Summary of METR's predeployment evaluation of Claude Opus 5.5",
+          "date": "2026-09-22",
+          "reading": "primaire",
+          "consulted": "2026-12-05",
+          "note": "Lu le 05/12/2026 : amélioration progressive par rapport à Fable 5.1, pas un saut discontinu ; texte relu par Anthropic."
+        },
+        {
+          "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+          "author": "METR (Bravansky, Mahamud)",
+          "title": "Measuring AI Uplift on a Fixed Research Task",
+          "date": "2026-11-30",
+          "reading": "primaire",
+          "consulted": "2026-12-05",
+          "note": "Lu le 05/12/2026 : 17 développeurs, Fable 5 contre Opus 4.6 ; gain 1,8 fois non significatif ; modèles antérieurs à Opus 5.5."
+        }
+      ],
+      "tracking": [
+        {
+          "date": "2026-12-05",
+          "verdict": "compatible",
+          "observation": "Usage mesuré : plus de 40 % des pull requests commencées par un agent en septembre 2026 contre 17 % en mars (GitHub). Capacités mesurées au niveau d'humains qualifiés sur le code bien défini (METR). Productivité réelle, emploi et qualité du code après septembre 2026 non mesurés.",
+          "cap_indicator": null,
+          "source": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/"
+        }
+      ],
+      "links": {
+        "cap_indicators": [],
+        "functions": [
+          "f-informatique",
+          "f-direction"
+        ],
+        "blind_spots": []
+      },
+      "attribution_check": null,
+      "added": {
+        "date": "2026-12-05",
+        "by": "Claude (Anthropic), hypothèse de Clément du 05/12/2026, par PR"
+      },
+      "changes": [],
+      "note": "En 2026, l'écriture de logiciels change d'échelle : on confie le premier jet à des agents et on relit. Les mesures de productivité faites avant (essais de 2025, enquêtes de fin 2025 et de juin 2026) décrivent un monde dépassé et doivent être datées. Selon METR, la bascule est continue sur 2026 plutôt que due à un seul modèle.",
+      "audit": {
+        "date": "2026-12-05",
+        "by": "Claude (Anthropic), hypothèse de Clément du 05/12/2026, par PR",
+        "level": "premier_passage",
+        "criteria": {
+          "source": 1,
+          "ampleur": 3,
+          "proximite": 1.0,
+          "concordance": 2
+        },
+        "ranking_value": 55.0,
+        "polarity": "mix",
+        "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur. Usage et capacités mesurés par deux sources indépendantes l'une de l'autre ; effets sur la productivité et l'emploi non mesurés."
+      }
     }
   ],
   "fields_added_in_0_2": {
@@ -18307,6 +18513,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), veille de la nuit du 4 au 5/12/2026 (lot 12) par PR",
       "summary": "Veille de la nuit du 4 au 5 décembre 2026 (lot 12) (Bruegel, Banque du Japon, Fondation Jean-Jaurès, Commission européenne), lu en source primaire : 9 scénarios enrichis, 10 sources secondaires, 1 signaux, 3 éléments contradictoires ou nuances, 0 lignes de suivi datées. Aucun verdict, rang ni probabilité modifié."
+    },
+    {
+      "date": "2026-12-05",
+      "version": "0.5",
+      "by": "Claude (Anthropic), hypothèse de Clément du 05/12/2026, par PR",
+      "summary": "Ajout de SC-146 « La bascule du code de 2026 », hypothèse signée de Clément (études antérieures à l'automne 2026 jugées obsolètes). Sources lues : GitHub Octoverse 2026, METR (22/09, 05/11, 20/11, 30/11/2026). SC-111 : essai METR 2025 marqué daté. SC-021, SC-008, SC-001 enrichis. Aucune probabilité changée."
     }
   ],
   "ranking": {

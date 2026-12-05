@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "f51abf59493e0b327c22eafc3fb64d047295daf6de0f232416dd0784b01d3337",
+  "canonical_sha256": "a7cc1ca6c74da6e427d2db76af9b3390103d362ac2f3a8c4c46e885868a0ca1c",
   "hash_normalization": "CRLF to LF",
-  "scope": "Évaluation éditoriale individuelle des 145 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
+  "scope": "Évaluation éditoriale individuelle des 146 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
   "probability_rule": "Les quatre chiffres hérités sont conservés dans la base originale mais aucun n’est utilisé pour la sélection ; leurs limites propres sont explicitées.",
   "counts": {
-    "S": 87,
+    "S": 88,
     "A": 33,
     "D": 25
   },
@@ -372,6 +372,12 @@
         "url": "https://www.oenb.at/dam/jcr%3Ab5f7c75b-c6f5-464f-a0b8-c1ea05394cc6/FSR-50_Good-AI-bad-for-banks.pdf",
         "scope": "Sections 3.1 à 3.4 relues par Dot (GPT) le 03/12/2026 ; fiches reprises le 04/12/2026",
         "finding": "Quatre variantes illustratives (IA modérée, IA puissante et rapide, IA générale, hiver de l'IA), sans probabilité ni taille de choc ; l'auteur juge que capital, liquidité et cadre de résolution restent les garde-fous."
+      },
+      "bascule-code": {
+        "title": "GitHub, Octoverse 2026 (28/10/2026) ; METR (22/09, 05/11, 20/11 et 30/11/2026)",
+        "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+        "scope": "Pages lues le 05/12/2026",
+        "finding": "Plus de 40 % des pull requests commencées par un agent en septembre 2026 contre 17 % en mars ; modèles au niveau d'humains qualifiés sur le code bien défini ; horizon doublant en ~3,6 mois ; Opus 5.5 progressif, pas un saut ; jugement en retrait."
       }
     },
     "access_limits": [
@@ -3795,7 +3801,7 @@
       "nature_label": "Hypothèse de l’observatoire",
       "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
       "mechanism_and_conditions": "L'usage d'agents pourrait déplacer la tarification du siège vers la tâche.",
-      "objection_or_limit": "Intégration, données et contrats peuvent maintenir d'autres modèles économiques ; construire soi-même n'est pas gratuit (développeurs expérimentés 19 % plus lents avec l'IA dans un essai randomisé) et les enquêtes de remplacement viennent d'acteurs intéressés ; le prix des abonnements, lui, monte (+16,4 % sur un an en juin 2026).",
+      "objection_or_limit": "Intégration, données et contrats peuvent maintenir d'autres modèles économiques ; le coût complet du fait-maison (maintenance, sécurité, relecture) n'est pas mesuré (l'essai randomisé de 2025, développeurs 19 % plus lents, porte sur des outils dépassés depuis la bascule de 2026) et les enquêtes de remplacement viennent d'acteurs intéressés ; le prix des abonnements, lui, monte (+16,4 % sur un an en juin 2026).",
       "proposed_signal": "Contrats signés et coût par résultat réussi avec coûts annexes.",
       "signal_status": "proposition_de_suivi_non_observation",
       "consequences_and_decision": "Comparer des contrats complets et la possibilité de sortie.",
@@ -4934,6 +4940,36 @@
       "family_ids": [],
       "review_date": "2026-12-04",
       "reviewer": "Claude (Anthropic) — fiches bancaires de Dot (GPT) du 03/12/2026 d'après S. Kerbl (OeNB), renumérotées, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-146",
+      "title": "La bascule du code de 2026",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "hypothese_observatoire",
+      "nature_label": "Hypothèse de l’observatoire",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "En 2026, l'écriture de logiciels change d'échelle : le premier jet est confié à des agents (plus de 40 % des pull requests sur GitHub en septembre, 17 % en mars) et les humains relisent ; les mesures antérieures sont datées.",
+      "objection_or_limit": "Selon METR, la bascule est continue sur 2026 plutôt que due à un seul modèle ; le jugement des agents reste en retrait sans retour empirique clair ; aucune mesure indépendante de productivité, d'emploi ou de qualité du code après septembre 2026.",
+      "proposed_signal": "Part des pull requests commencées par un agent ; essais de productivité sur les modèles de l'automne 2026 ; incidents et coûts de maintenance du code produit par agents ; offres d'emploi de développeurs.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Dater toute mesure de productivité du code ; investir dans la relecture et le jugement humains plutôt que dans la frappe.",
+      "evidence_links": [
+        {
+          "id": "bascule-code",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-05",
+      "reviewer": "Claude (Anthropic) — hypothèse de Clément du 05/12/2026, analyse éditoriale révisable"
     }
   ]
 }
