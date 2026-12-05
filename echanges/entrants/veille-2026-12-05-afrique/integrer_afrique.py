@@ -13,6 +13,8 @@ ICI = os.path.dirname(os.path.abspath(__file__)) + '/'
 DATE = '2026-12-05'
 FAM = 'AFRIQUE-2026-12-05'
 LOTS = ('lot-H', 'lot-I')
+# Déjà versés par la passe MONDE2 du même jour sous une autre URL : non réintégrés, cités sous leur numéro existant.
+DOUBLONS = {'DOC-AFR-I1': 'DOC-VEI-0355', 'DOC-AFR-H1': 'DOC-VEI-0360'}
 COUVERT = ['CESAO-OIT', 'ITCEQ Tunisie', 'ITIDA Égypte', 'Stratégie IA de l\'Égypte', 'BCEAO', 'Bank Al-Maghrib', 'Policy Center for the New South', 'OIF',
            'Banque mondiale (Africa Economic Update)', 'Harambee', 'GIZ-Briter', 'Stratégie IA du Nigeria', 'GSMA', 'CIPIT Strathmore']
 LIMITES = ('Passe Afrique du 05/12/2026 : aucun institut statistique ni banque centrale africains lus ne publient de mesure de l\'usage de l\'IA ou de son effet '
@@ -47,6 +49,9 @@ def main():
         if not os.path.exists(f):
             print('absent :', lot); continue
         r = json.load(open(f, encoding='utf-8'))
+        r['documents'] = [d for d in r.get('documents') or [] if d['id'] not in DOUBLONS]
+        for c in r.get('contradictions') or []:
+            c['sources'] = [DOUBLONS.get(x, x) for x in c.get('sources') or []]
         for d in r.get('documents') or []:
             for x in (d.get('donnees_quantitatives') or []) + (d.get('conclusions_principales') or []):
                 x['fichier_local'] = lot + '/' + (x.get('fichier_local') or 'pieces/absent')
@@ -133,7 +138,7 @@ def main():
     print(json.dumps({'ajouts': {k: len(v) for k, v in ajout.items()}, 'controle': controle, 'rejets': rejets}, ensure_ascii=False, indent=1))
     if not a.ecrire:
         return
-    if controle['document déjà présent, ignoré']:
+    if not ajout['documents']:
         print('Lot déjà intégré : rien à écrire.'); return
     assert not rejets
     fichiers = json.load(open(EXP + '_fichiers.json', encoding='utf-8'))
