@@ -1,0 +1,51 @@
+{
+  "lot": "lot-N",
+  "date": "2026-12-05",
+  "estimations": [
+    {
+      "evenement": "EVT-EMP-B3",
+      "ancienne_centrale": 45,
+      "centrale": 35,
+      "fourchette": [20, 55],
+      "signal": "Échec de l'accord-cadre IA des trois fonctions publiques : signataires à 40,52 % des suffrages (seuil 50 %), le ministre met fin à la négociation par courrier du 1er décembre 2026 (article du 3/12/2026). C'est le signal « ferait baisser » inscrit dans la fiche.",
+      "motif": "Le signal à la baisse prévu par la fiche est atteint, après l'estimation du 27/11 : le projet qui portait l'idée de réinvestir « prioritairement » les gains disparaît, et avec lui le modèle le plus visible d'engagement négocié. La fonction publique n'entre pas dans le critère (accords d'entreprise ou de branche), d'où une baisse de 10 points et non davantage ; France Stratégie confirme par ailleurs que les accords sur l'IA restent rares. Ce qui pourrait inverser : ouverture d'une négociation interprofessionnelle, ou quelques grands groupes signant des clauses chiffrées d'ici 2030 (l'échéance reste lointaine).",
+      "sources": ["DOC-VEI-0216", "DOC-VEI-0075"]
+    },
+    {
+      "evenement": "EVT-EMP-T2",
+      "ancienne_centrale": 30,
+      "centrale": 25,
+      "fourchette": [15, 40],
+      "signal": "Nouvelles évaluations chiffrées de la contribution de l'IA à la productivité publiées début décembre 2026 : BCE (4/12/2026) +0,3 à 0,4 point par an en cas d'adoption rapide et large, moitié sinon ; OCDE, Perspectives de décembre 2026, 0,2 à 0,6 point de PGF par an. Aucune donnée de productivité 2026 publiée (comptes annuels en mai 2027).",
+      "motif": "Les deux évaluations récentes et indépendantes (BCE, OCDE) situent l'apport de l'IA à quelques dixièmes de point par an, et l'OCDE range les pays à adoption faible comme la France dans le bas de la fourchette : pour atteindre 1,0 % en moyenne sur 2027-2030, il faudrait en plus une tendance hors IA bien supérieure à celle observée depuis 2015 (productivité horaire stagnante). Les travaux datés sur la courbe en J (OCDE, juin 2025) et le retard français d'intégration aux processus (LIFT, juillet 2026) vont dans le même sens. Baisse limitée à 5 points : un rattrapage cyclique après la faiblesse de 2026 (PIB -0,2 % au 1er trimestre, puis stable) pourrait gonfler la moyenne, et l'avis médian d'experts (+1,5 point de PIB par an) reste une opinion, non une mesure.",
+      "sources": ["DOC-VEI-0231", "DOC-VEI-0208", "DOC-VEI-0119", "DOC-VEI-0080", "DOC-VEI-0120", "DOC-VEI-0086"]
+    },
+    {
+      "evenement": "EVT-EMP-C1",
+      "ancienne_centrale": 65,
+      "centrale": 60,
+      "fourchette": [45, 75],
+      "signal": "Relecture du passage exact de l'étude française LIFT-Banque de France (octobre 2026, données DSN jusqu'en mars 2026) : l'effectif total des entreprises à usage intensif ne diverge pas nettement, mais les estimations dérivent vers -2 à -3 % et les auteurs écrivent que cela ne prouve pas l'absence d'effet.",
+      "motif": "L'argument principal en faveur (E2202 : « les entreprises à usage intensif ne réduisent pas leur emploi total ») est plus fragile qu'écrit : la seule étude française sur données postérieures à 2023 penche légèrement vers le négatif, et une version publiée pourrait conclure en ce sens. À l'inverse, l'étude BRI-BEI sur entreprises européennes (janvier 2026, datée ; présentée à nouveau le 4/12/2026) ne trouve aucun effet négatif sur l'emploi des adoptants, mais elle n'est pas française et ses deux versions ne comptent qu'une fois. Baisse de 5 points ; l'échéance fin 2029 laisse place à d'autres études françaises.",
+      "sources": ["DOC-VEI-0081", "DOC-VEI-0108", "DOC-VEI-0179", "DOC-VEI-0204"]
+    }
+  ],
+  "inchanges": [
+    {
+      "evenement": "EVT-EMP-T1",
+      "centrale": 60,
+      "motif": "La seule mesure directe reste l'enquête TIC 2025 (18 %, série OCDE identique, à ne pas compter deux fois), déjà connue le 27/11 ; le millésime 2026 n'est pas publié (Eurostat attendu le 15/12/2026). Les autres pièces portent sur d'autres questions ou champs (EIBIS 67 % d'IA générative, Ipsos-BVA, BTOS américain) ou rappellent le retard français déjà pris en compte ; elles ne déplacent pas le jugement sur le seuil de 40 % en 2029."
+    },
+    {
+      "evenement": "EVT-EMP-A8",
+      "centrale": 15,
+      "motif": "Le chiffre affiché porte sur l'issue « baisse de 1 % ou plus » de l'emploi total, d'abord conjoncturelle. Les pièces reliées (OCDE décembre 2026, Brookings, études américaines et norvégienne) confirment l'absence d'effet agrégé de l'IA, déjà inscrite dans les arguments contraires, et les attentes des dirigeants (Yotzov et al.) recoupent PUB-FIRM-01 : rien de nouveau sur la trajectoire française de l'emploi."
+    },
+    {
+      "evenement": "EVT-EMP-C2",
+      "centrale": 60,
+      "motif": "Les pièces reliées sont américaines (embauches d'AI Engineer +71 %, industries technologiques -230 000) ou européennes et prospectives (besoins de compétences d'ici 2027) ; elles se compensent et ne mesurent pas le groupe ISCO 25 en France. La valeur 2026 d'Eurostat, seul signal décisif, n'est pas publiée (mi-2027)."
+    }
+  ],
+  "bilan": "Six événements emploi réexaminés à la lumière des documents reliés le 5/12/2026 ; aucun n'avait de rechiffrage le 4/12, l'ancienne valeur est donc celle d'evenements.csv. Un signal prévu par une fiche est réellement atteint : l'abandon de l'accord-cadre IA de la fonction publique (1/12/2026), qui fait passer les accords avec engagements (B3) de 45 à 35 %. Deux baisses de 5 points reposent sur des évaluations récentes ou une relecture exacte : productivité visible dans les comptes (T2, 30 à 25 %) et étude française sur l'emploi des adoptants (C1, 65 à 60 %). Adoption (T1), emploi total (A8) et métiers du numérique (C2) restent inchangés, faute de mesure directe nouvelle du critère."
+}
