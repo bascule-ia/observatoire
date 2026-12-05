@@ -1,0 +1,63 @@
+{
+ "ressources_attendues": [
+  "Rapport technique complet de l'AISI sur la surveillabilité (non lu ici)",
+  "Rapport technique de l'AISI sur l'environnement Zero Energy et note du NCSC pour les défenseurs",
+  "Guide complet HAS-CNIL « IA en contexte de soins » (99 pages)",
+  "Fichier Excel du modèle de la note du Shift Project (annoncé « à venir »)"
+ ],
+ "canaux_veille": [
+  "Flux RSS BCE (blog, discours, publications) : https://www.ecb.europa.eu/rss/blog.html",
+  "Flux RSS Banque d'Angleterre (publications, discours) : https://www.bankofengland.co.uk/rss/publications",
+  "Flux RSS BRI (documents de travail, discours de banquiers centraux) : https://www.bis.org/doclist/wppubls.rss",
+  "API Crossref par préfixe DOI (OCDE 10.1787, FMI 10.5089, Banque mondiale 10.1596) pour repérer les parutions quand les sites bloquent les robots",
+  {
+   "nom": "Flux RSS des rapports du Sénat",
+   "url": "https://www.senat.fr/rss/rapports.rss"
+  },
+  {
+   "nom": "Flux RSS du ministère du Travail",
+   "url": "https://travail-emploi.gouv.fr/rss.xml"
+  },
+  {
+   "nom": "API de recherche GOV.UK (filtre de date)",
+   "url": "https://www.gov.uk/api/search.json?q=artificial%20intelligence&filter_public_timestamp=from:2026-11-25",
+   "remarque": "Permet de repérer les publications britanniques datées ; a fourni les trois documents britanniques."
+  },
+  {
+   "nom": "Compte Presseportal de Destatis",
+   "url": "https://www.presseportal.de/nr/32102",
+   "remarque": "Texte intégral des communiqués quand destatis.de refuse l'accès automatisé."
+  },
+  "https://www.aisi.gov.uk/blog",
+  "https://theshiftproject.org/publications/",
+  "https://www.has-sante.fr/jcms/c_2796236/fr/actualites",
+  "https://www.enisa.europa.eu/news"
+ ],
+ "suivi": [
+  "Document de travail BCE annoncé : Borlescu et al. (2026), « AI diffusion in the euro area: Adoption, workplace effects and economic expectations » (cité comme mimeo dans le billet du 27/11).",
+  "Retenter les quatre publications OCDE ci-dessus par un navigateur (protection anti-robot).",
+  "Site de la Dares (publications) derrière un anti-robot le 2026-12-05 : aucune publication IA de la période n'a pu être repérée ni écartée.",
+  "Guide achats d'IA, volet 2 (clauses contractuelles, Conseil national de la commande publique) annoncé pour fin novembre 2026 : non trouvé en ligne.",
+  "« CFOs Meet LLMs » (Graham, Harvey, Jha ; NBER w36057, déjà versé par résumé) a son texte complet sur arXiv (https://arxiv.org/abs/2606.13812, version du 15 novembre 2026) ; non repris car il porte sur la simulation d'enquêtes de directeurs financiers, hors du périmètre travail-emploi.",
+  "Autres textes arXiv de la période repérés mais non traités : « Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work » (2612.00544), « Burning the Bridge: Agentification and Domestic Value Added » (2611.31518), « Resume optimization with large language models disrupts candidate rankings in recruitment » (2612.05930).",
+  "Microsoft AIEI annonce un livre « Beyond Adoption: Firms, Work, and Diffusion at the Frontier of the AI Economy » pour début 2027.",
+  "Vérifier la parution primaire du tracker Goldman Sachs et du sondage employeurs Gallup.",
+  {
+   "objet": "Évaluations cyber de l'AISI et premières normes volontaires pour l'IA de pointe annoncées « dans les semaines à venir »",
+   "source": "DOC-A5-F1"
+  },
+  {
+   "objet": "Plan national d'action cyber britannique annoncé pour le 9 décembre 2026",
+   "source": "DOC-A5-F2"
+  },
+  {
+   "objet": "Résultats Eurostat 2026 sur l'usage de l'IA générative par les particuliers dans l'UE, annoncés mi-décembre 2026",
+   "source": "DOC-A5-F4"
+  },
+  {
+   "objet": "Examen par le Conseil (EPSCO) de la recommandation sur le capital humain et du rapport conjoint sur l'emploi 2027",
+   "source": "DOC-A5-F3"
+  },
+  "Ce que dit l'AISI sur sa lettre au Premier ministre du 30 novembre 2026 et son introduction à l'automatisation de la R&D en IA (non traitées ici)"
+ ]
+}
