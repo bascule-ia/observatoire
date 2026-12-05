@@ -1,0 +1,615 @@
+{
+ "lot": "G",
+ "liens": [
+  {
+   "document": "DOC-VEI-0252",
+   "evenement": "EVT-STA-C1",
+   "lien": "renforce",
+   "grandeur": "",
+   "valeur": "",
+   "unite": "",
+   "nature": "jugement d’une autorité publique (BCE)",
+   "territoire": "zone euro",
+   "comparabilite": "autre_champ",
+   "passage": "Strong concentration among third-party providers could create single points of failure and reduce substitutability as a mitigating measure. Thus, a cyber incident at a third-party provider could simultaneously affect large parts of the euro area banking system.",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit7/pieces/bce-fsr-cyber-ia-2026-11.txt",
+   "explication": "Mécanisme de la panne de masse : la concentration des prestataires informatiques crée des points de défaillance uniques ; un incident chez un prestataire peut toucher simultanément une grande partie des banques. Champ bancaire de la zone euro, pas les services essentiels français dans leur ensemble."
+  },
+  {
+   "document": "DOC-VEI-0252",
+   "evenement": "EVT-STA-B2",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "unite": "",
+   "nature": "jugement d’une autorité publique (BCE)",
+   "territoire": "zone euro",
+   "comparabilite": "autre_champ",
+   "passage": "Also, outsourcing to non-EU providers creates critical dependencies that could expose euro area banks to risks emerging from geoeconomic fragmentation.",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit7/pieces/bce-fsr-cyber-ia-2026-11.txt",
+   "explication": "Réinvestir dans la sécurité en externalisant auprès de grands prestataires hors de l’Union crée des dépendances critiques exposées à la fragmentation géoéconomique ; la BCE ajoute un risque de verrouillage si ces prestataires offrent les solutions les plus sûres grâce à leur accès privilégié aux modèles d’IA de pointe."
+  },
+  {
+   "document": "DOC-VEI-0252",
+   "evenement": "EVP-PI3-B1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "unite": "",
+   "nature": "jugement d’une autorité publique (BCE)",
+   "territoire": "zone euro",
+   "comparabilite": "autre_pays",
+   "passage": "As organisations gain more experience of AI-related cyber incidents, both built-in guardrails and controls around AI agents will improve, enabling safer deployment in corporate environments.",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit7/pieces/bce-fsr-cyber-ia-2026-11.txt",
+   "explication": "Effet d’apprentissage attendu après des incidents liés à des agents : garde-fous et contrôles améliorés. Jugement, pas une mesure."
+  },
+  {
+   "document": "DOC-VEI-0103",
+   "evenement": "EVP-PPO2-A1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "unite": "",
+   "nature": "recommandations tripartites d’une organisation internationale",
+   "territoire": "monde",
+   "comparabilite": "autre_champ",
+   "passage": "Key recommendations include strengthening skills development and lifelong learning; creating an enabling environment for enterprises to seize AI's productivity potential; ensuring fundamental principles and rights at work, including occupational safety and health, in AI enabled manufacturing; ensuring decent working conditions; addressing regulatory frameworks in the context of AI; and strengthening social dialogue to manage the transformation.",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-01/pieces/INTL/ilo_manuf_news.txt",
+   "explication": "Conclusions tripartites de l’OIT (avril 2026) sur l’IA dans l’industrie manufacturière : cadre de la diffusion (compétences, santé et sécurité, dialogue social). Pas de mesure de diffusion."
+  },
+  {
+   "document": "DOC-VEI-0103",
+   "evenement": "EVP-PPO4-E1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "unite": "",
+   "nature": "recommandations tripartites d’une organisation internationale",
+   "territoire": "monde",
+   "comparabilite": "autre_champ",
+   "passage": "Adopted on 17 April following five days of discussions at the International Labour Organization (ILO), the conclusions set out recommendations to ensure that AI supports decent work, enhances productivity, and contributes to a just transition.",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-01/pieces/INTL/ilo_manuf_news.txt",
+   "explication": "Premières conclusions tripartites mondiales sur l’IA dans l’industrie manufacturière (employeurs, syndicats, gouvernements de 54 pays) : modèle possible pour un accord de branche de la métallurgie ; n’engage pas la branche française."
+  }
+ ],
+ "references_nouvelles": [
+  {
+   "code": "REF-STA-CNIL-PLAINTES-VIOL-2025",
+   "indicateur": "Plaintes reçues par la CNIL portant directement sur des violations de données",
+   "valeur": "1900",
+   "unite": "plaintes (environ)",
+   "date_ou_periode": "2025",
+   "territoire": "France",
+   "population_et_champ": "plaintes reçues par la CNIL",
+   "definition_et_denominateur": "Nombre approximatif publié (« environ ») ; sous-ensemble des 20 150 plaintes de 2025",
+   "source": "Rapport annuel : le bilan et les actions marquantes de la CNIL en 2025",
+   "organisme": "CNIL",
+   "date_publication": "2026-05-18",
+   "url": "https://cnil.fr/fr/rapport-annuel-2025",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/cnil-rapport-annuel-2025.txt",
+   "repere_dans_le_fichier": "passage : « Environ 1 900 plaintes concernent aussi directement les violations de données. »",
+   "nature": "donnée observée (activité administrative)",
+   "limite": "Valeur arrondie par la CNIL ; une plainte ne correspond pas à une violation notifiée (6 167 notifications en 2025, REF-STA-CNIL-VIOL-2025).",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "stabilite",
+   "lot": "branches-2026-12-05-lot-G",
+   "evenements": [
+    "EVT-STA-B3"
+   ],
+   "_passage": "Environ 1 900 plaintes concernent aussi directement les violations de données.",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/cnil-rapport-annuel-2025.txt"
+  },
+  {
+   "code": "REF-STA-CNIL-PLAINTES-2025",
+   "indicateur": "Plaintes reçues par la CNIL (toutes causes)",
+   "valeur": "20150",
+   "unite": "plaintes",
+   "date_ou_periode": "2025",
+   "territoire": "France",
+   "population_et_champ": "plaintes reçues par la CNIL",
+   "definition_et_denominateur": "Nombre total de plaintes de l’année ; +10 % sur 2024",
+   "source": "Rapport annuel : le bilan et les actions marquantes de la CNIL en 2025",
+   "organisme": "CNIL",
+   "date_publication": "2026-05-18",
+   "url": "https://cnil.fr/fr/rapport-annuel-2025",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/cnil-rapport-annuel-2025.txt",
+   "repere_dans_le_fichier": "passage : « 2025 a été marquée par un nouveau record de plaintes reçues par la CNIL, qui atteint 20 150, soit 10 % de plus qu’en 2024. »",
+   "nature": "donnée observée (activité administrative)",
+   "limite": "Toutes causes (travail, commerce, immobilier, réseaux sociaux…), pas seulement les violations de données.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "stabilite",
+   "lot": "branches-2026-12-05-lot-G",
+   "evenements": [
+    "EVT-STA-B3"
+   ],
+   "_passage": "2025 a été marquée par un nouveau record de plaintes reçues par la CNIL, qui atteint 20 150, soit 10 % de plus qu’en 2024.",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/cnil-rapport-annuel-2025.txt"
+  },
+  {
+   "code": "REF-STA-CNIL-CONTROLES-CYBER-2026",
+   "indicateur": "Part des contrôles et actions répressives de la CNIL consacrés à la sécurité des données en 2026 (programme annoncé)",
+   "valeur": "50",
+   "unite": "%",
+   "date_ou_periode": "2026 (programme)",
+   "territoire": "France",
+   "population_et_champ": "contrôles et actions répressives de la CNIL",
+   "definition_et_denominateur": "Objectif annoncé pour 2026 (« la moitié »), pas une réalisation",
+   "source": "Rapport annuel : le bilan et les actions marquantes de la CNIL en 2025",
+   "organisme": "CNIL",
+   "date_publication": "2026-05-18",
+   "url": "https://cnil.fr/fr/rapport-annuel-2025",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/cnil-rapport-annuel-2025.txt",
+   "repere_dans_le_fichier": "passage : « C’est pourquoi, en 2026, elle consacrera la moitié de ses contrôles et de ses actions répressives à la sécurité des données. »",
+   "nature": "intention déclarée par une autorité publique",
+   "limite": "Programme annoncé en mai 2026 ; la réalisation sera connue avec le rapport annuel 2026. En 2025, la cybersécurité représentait un tiers des contrôles et près de 30 % des sanctions (même page).",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "stabilite",
+   "lot": "branches-2026-12-05-lot-G",
+   "evenements": [
+    "EVT-STA-B3"
+   ],
+   "_passage": "C’est pourquoi, en 2026, elle consacrera la moitié de ses contrôles et de ses actions répressives à la sécurité des données.",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/cnil-rapport-annuel-2025.txt"
+  },
+  {
+   "code": "REF-STA-CARE-D2-ENGAGES-2026",
+   "indicateur": "Établissements de santé engagés dans le domaine 2 du programme CaRE (stratégie de continuité et de reprise d’activité, sauvegardes)",
+   "valeur": "1147",
+   "unite": "établissements",
+   "date_ou_periode": "candidatures de septembre-octobre 2025, bilan présenté en mai 2026",
+   "territoire": "France",
+   "population_et_champ": "établissements de santé éligibles au domaine 2 de CaRE (1 457)",
+   "definition_et_denominateur": "Candidats engagés ; taux de candidature publié : 79 % des éligibles",
+   "source": "Agora CaRE, Santexpo 2026 (bilan 2025-2026 du programme CaRE, diapositives)",
+   "organisme": "Agence du numérique en santé (programme CaRE, ministère de la Santé)",
+   "date_publication": "2026-05-21",
+   "url": "https://esante.gouv.fr/sites/default/files/media/document/Santexpo%20-%20Agora%20CaRE%202026%20-%20VF2.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/ans-agora-care-santexpo-2026.txt",
+   "repere_dans_le_fichier": "passage : « 1457 1147 candidats éligibles candidats engagés soit un taux de candidature de 79% »",
+   "nature": "donnée administrative (programme public)",
+   "limite": "Engagement, pas atteinte des objectifs (guichet de dépôt des objectifs fermé le 18 novembre 2026, résultats non publiés dans la pièce). Diapositives : chiffres extraits d’une mise en page où le nombre précède le libellé.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "stabilite",
+   "lot": "branches-2026-12-05-lot-G",
+   "evenements": [
+    "EVT-STA-B1"
+   ],
+   "_passage": "1457 1147 candidats éligibles candidats engagés soit un taux de candidature de 79%",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/ans-agora-care-santexpo-2026.txt"
+  },
+  {
+   "code": "REF-STA-CARE-D2-ELIGIBLES-2026",
+   "indicateur": "Établissements de santé éligibles au domaine 2 du programme CaRE",
+   "valeur": "1457",
+   "unite": "établissements",
+   "date_ou_periode": "2025-2026",
+   "territoire": "France",
+   "population_et_champ": "établissements de santé (GHT, établissements publics hors GHT, établissements privés)",
+   "definition_et_denominateur": "Dénominateur du taux de candidature de 79 %",
+   "source": "Agora CaRE, Santexpo 2026 (bilan 2025-2026 du programme CaRE, diapositives)",
+   "organisme": "Agence du numérique en santé (programme CaRE, ministère de la Santé)",
+   "date_publication": "2026-05-21",
+   "url": "https://esante.gouv.fr/sites/default/files/media/document/Santexpo%20-%20Agora%20CaRE%202026%20-%20VF2.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/ans-agora-care-santexpo-2026.txt",
+   "repere_dans_le_fichier": "passage : « 1457 1147 candidats éligibles candidats engagés soit un taux de candidature de 79% »",
+   "nature": "donnée administrative (programme public)",
+   "limite": "Diapositives ; même remarque de mise en page que REF-STA-CARE-D2-ENGAGES-2026.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "stabilite",
+   "lot": "branches-2026-12-05-lot-G",
+   "evenements": [
+    "EVT-STA-B1"
+   ],
+   "_passage": "1457 1147 candidats éligibles candidats engagés soit un taux de candidature de 79%",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/ans-agora-care-santexpo-2026.txt"
+  },
+  {
+   "code": "REF-PA-ODP-TRESO-PME-2024",
+   "indicateur": "Trésorerie supplémentaire dont auraient disposé les PME et microentreprises si les délais de paiement légaux avaient été respectés",
+   "valeur": "13",
+   "unite": "milliards d’euros",
+   "date_ou_periode": "2024",
+   "territoire": "France",
+   "population_et_champ": "PME et microentreprises",
+   "definition_et_denominateur": "Estimation de l’Observatoire à partir des données de la Banque de France (comptes 2024)",
+   "source": "Rapport annuel 2025 de l’Observatoire des délais de paiement",
+   "organisme": "Observatoire des délais de paiement (Banque de France)",
+   "date_publication": "2026-09-23",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/305125.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/odp-rapport-annuel-2025.txt",
+   "repere_dans_le_fichier": "passage : « En leur absence, les PME et les microentreprises auraient disposé de 13 milliards d’euros de trésorerie supplémentaire. »",
+   "nature": "estimation publiée par un observatoire public",
+   "limite": "Données 2024, antérieures à l’obligation de réception des factures électroniques (1er septembre 2026). L’Observatoire précise que la facture électronique « n’entraînera toutefois pas une réduction automatique des délais de paiement ».",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "organisations",
+   "lot": "branches-2026-12-05-lot-G",
+   "evenements": [
+    "EVP-PA3-B1",
+    "EVP-PFC4-B1"
+   ],
+   "_passage": "En leur absence, les PME et les microentreprises auraient disposé de 13 milliards d’euros de trésorerie supplémentaire.",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/odp-rapport-annuel-2025.txt"
+  },
+  {
+   "code": "REF-PA-ODP-PLATEFORMES-AGREEES-2026",
+   "indicateur": "Plateformes de facturation électronique immatriculées (agréées) par la DGFiP",
+   "valeur": "120",
+   "unite": "plateformes (environ)",
+   "date_ou_periode": "2026 (rapport publié en septembre 2026)",
+   "territoire": "France",
+   "population_et_champ": "plateformes agréées pour l’échange de factures électroniques entre entreprises",
+   "definition_et_denominateur": "Nombre approximatif publié (« près de 120 »)",
+   "source": "Rapport annuel 2025 de l’Observatoire des délais de paiement",
+   "organisme": "Observatoire des délais de paiement (Banque de France)",
+   "date_publication": "2026-09-23",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/305125.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/odp-rapport-annuel-2025.txt",
+   "repere_dans_le_fichier": "passage : « La DGFiP a immatriculé près de 120 plateformes agréées. »",
+   "nature": "donnée administrative rapportée par un observatoire public",
+   "limite": "Ordre de grandeur ; date exacte du décompte non précisée dans la pièce.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "organisations",
+   "lot": "branches-2026-12-05-lot-G",
+   "evenements": [
+    "EVP-PFC4-E1"
+   ],
+   "_passage": "La DGFiP a immatriculé près de 120 plateformes agréées.",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/odp-rapport-annuel-2025.txt"
+  },
+  {
+   "code": "REF-PPO-OIT-RYTHME-ALGO-2026",
+   "indicateur": "Effet du suivi algorithmique de la production sur les objectifs et le rythme de travail (synthèse OIT d’études de cas)",
+   "valeur": "",
+   "unite": "",
+   "date_ou_periode": "2026 (rapport de mars 2026)",
+   "territoire": "pays de l’OCDE (études de cas)",
+   "population_et_champ": "travailleurs de l’industrie manufacturière",
+   "definition_et_denominateur": "Constat qualitatif, sans mesure chiffrée",
+   "source": "AI in manufacturing: Challenges and opportunities for promoting decent work, productivity and a just transition (TMDWAI/2026)",
+   "organisme": "Organisation internationale du travail",
+   "date_publication": "2026-03-10",
+   "url": "https://www.ilo.org/sites/default/files/2026-03/TMDWAI-2026-EN%20-.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/oit-ia-industrie-manufacturiere-2026.txt",
+   "repere_dans_le_fichier": "passage : « Qualitative case studies of AI implementation in firms in several OECD countries report that, while AI can remove some repetitive tasks, it can also tighten performance targets and increase work pace when algorithms are used to monitor output and benchmark workers against one another. »",
+   "nature": "synthèse d’études de cas par une organisation internationale",
+   "limite": "Études de cas qualitatives (OCDE 2023) reprises par l’OIT ; aucune mesure française ; l’OIT juge la connaissance des effets de l’IA sur la santé et la sécurité au travail « at an early stage ».",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "production",
+   "lot": "branches-2026-12-05-lot-G",
+   "evenements": [
+    "EVP-PPO2-A1",
+    "EVP-PPO3-A1"
+   ],
+   "_passage": "Qualitative case studies of AI implementation in firms in several OECD countries report that, while AI can remove some repetitive tasks, it can also tighten performance targets and increase work pace when algorithms are used to monitor output and benchmark workers against one another.",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/oit-ia-industrie-manufacturiere-2026.txt"
+  },
+  {
+   "code": "REF-PPO-OIT-SURVEILLANCE-2026",
+   "indicateur": "Risques psychosociaux de la surveillance continue par capteurs, caméras ou objets connectés (OIT)",
+   "valeur": "",
+   "unite": "",
+   "date_ou_periode": "2026 (rapport de mars 2026)",
+   "territoire": "monde",
+   "population_et_champ": "travailleurs de l’industrie manufacturière",
+   "definition_et_denominateur": "Constat qualitatif, sans mesure chiffrée",
+   "source": "AI in manufacturing: Challenges and opportunities for promoting decent work, productivity and a just transition (TMDWAI/2026)",
+   "organisme": "Organisation internationale du travail",
+   "date_publication": "2026-03-10",
+   "url": "https://www.ilo.org/sites/default/files/2026-03/TMDWAI-2026-EN%20-.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/oit-ia-industrie-manufacturiere-2026.txt",
+   "repere_dans_le_fichier": "passage : « Continuous surveillance through sensors, cameras or wearables can heighten worker stress and anxiety, eroding autonomy and trust. »",
+   "nature": "jugement d’une organisation internationale (revue de littérature)",
+   "limite": "Énoncé général (« can »), non mesuré en France ; le même rapport décrit aussi les gains de prévention des accidents.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "production",
+   "lot": "branches-2026-12-05-lot-G",
+   "evenements": [
+    "EVP-PPO2-A1",
+    "EVP-PPO3-A1"
+   ],
+   "_passage": "Continuous surveillance through sensors, cameras or wearables can heighten worker stress and anxiety, eroding autonomy and trust.",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/oit-ia-industrie-manufacturiere-2026.txt"
+  },
+  {
+   "code": "REF-PL-CE-AFL-AMENDE-2025",
+   "indicateur": "Amende infligée à Amazon France Logistique pour le suivi de ses salariés d’entrepôt, après réformation par le Conseil d’État",
+   "valeur": "15000000",
+   "unite": "euros",
+   "date_ou_periode": "décision du 23 décembre 2025 (délibération CNIL du 27 décembre 2023 : 32 millions d’euros)",
+   "territoire": "France",
+   "population_et_champ": "Amazon France Logistique (entrepôts)",
+   "definition_et_denominateur": "Montant final de l’amende administrative",
+   "source": "Décision n° 492830 du 23 décembre 2025, Société Amazon France Logistique",
+   "organisme": "Conseil d’État",
+   "date_publication": "2025-12-23",
+   "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-12-23/492830",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/conseil-etat-492830-amazon-france-logistique-2025-12-23.txt",
+   "repere_dans_le_fichier": "passage : « Le montant de l'amende administrative prononcée à l'encontre de la société Amazon France Logistique par la délibération de la formation restreinte de la CNIL du 27 décembre 2023 est ramené à 15 000 000 euros. »",
+   "nature": "décision de justice",
+   "limite": "Indicateurs de suivi par scanner (lectures trop rapprochées, inactivité de plus de dix minutes, temps de latence) : outils de pilotage algorithmique, pas nécessairement de l’IA ; le Conseil d’État juge ces indicateurs non excessifs et réduit l’amende ; un seul employeur.",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "logistique",
+   "lot": "branches-2026-12-05-lot-G",
+   "evenements": [
+    "EVP-PL1-A1"
+   ],
+   "_passage": "Le montant de l'amende administrative prononcée à l'encontre de la société Amazon France Logistique par la délibération de la formation restreinte de la CNIL du 27 décembre 2023 est ramené à 15 000 000 euros.",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/conseil-etat-492830-amazon-france-logistique-2025-12-23.txt"
+  },
+  {
+   "code": "REF-IND-IFR-INST-UE-2025",
+   "indicateur": "Installations annuelles de robots industriels dans l’Union européenne",
+   "valeur": "60500",
+   "unite": "robots installés dans l’année",
+   "date_ou_periode": "2025",
+   "territoire": "Union européenne (27)",
+   "population_et_champ": "tous secteurs clients",
+   "definition_et_denominateur": "Installations de l’année ; −11 % sur 2024",
+   "source": "World Robotics 2026, communiqué Union européenne (EU-27)",
+   "organisme": "International Federation of Robotics",
+   "date_publication": "2026-09-14",
+   "url": "https://ifr.org/downloads/press_docs/EN-2026-SEP-14-IFR_Press_Release_WR-EU-27.pdf",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/ifr-eu27-installations-2025.txt",
+   "repere_dans_le_fichier": "passage : « Total installations fell to 60,500 units. »",
+   "nature": "donnée déclarée par une fédération professionnelle (World Robotics)",
+   "limite": "Statistique de fédération, non auditée ; même source que REF-IND-ROBINST-FR-2025 (4 500 en France).",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "industrie",
+   "lot": "branches-2026-12-05-lot-G",
+   "evenements": [
+    "EVT-IND-A2"
+   ],
+   "_passage": "Total installations fell to 60,500 units.",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/ifr-eu27-installations-2025.txt"
+  },
+  {
+   "code": "REF-IND-IFR-HUMANOIDES-POSITION-2025",
+   "indicateur": "Position de la fédération internationale de robotique sur les humanoïdes : besoin d’un « assistant universel » face aux pénuries de main-d’œuvre",
+   "valeur": "",
+   "unite": "",
+   "date_ou_periode": "2025",
+   "territoire": "monde",
+   "population_et_champ": "industrie et services des économies développées",
+   "definition_et_denominateur": "Constat qualitatif, sans mesure chiffrée",
+   "source": "New IFR position paper on humanoid robots published (Humanoid Robots – Vision and Reality)",
+   "organisme": "International Federation of Robotics",
+   "date_publication": "2025-07-17",
+   "url": "https://ifr.org/ifr-press-releases/news/new-ifr-position-paper-on-humanoid-robots-published",
+   "fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/ifr-humanoides-position-2025.txt",
+   "repere_dans_le_fichier": "passage : « The demand for a quick, universal helper to maintain manufacturing and services is evident given that most developed economies are experiencing persistent labor shortages and impending demographic shifts. »",
+   "nature": "position d’une fédération professionnelle (intérêt déclaré au développement du secteur)",
+   "limite": "Attente, pas une mesure ; la fédération représente les fabricants de robots ; le même document met en garde contre l’emballement (« separate vision and reality »).",
+   "controle_session_principale": "",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "industrie",
+   "lot": "branches-2026-12-05-lot-G",
+   "evenements": [
+    "EVT-IND-C2"
+   ],
+   "_passage": "The demand for a quick, universal helper to maintain manufacturing and services is evident given that most developed economies are experiencing persistent labor shortages and impending demographic shifts.",
+   "_fichier": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-G/pieces/ifr-humanoides-position-2025.txt"
+  }
+ ],
+ "consequences_nouvelles": [
+  {
+   "evenement": "EVT-STA-B3",
+   "sens": "positive",
+   "consequence": "Réaction de l’autorité de contrôle : après le record de 6 167 violations notifiées en 2025, la CNIL annonce consacrer en 2026 la moitié de ses contrôles et de ses actions répressives à la sécurité des données, en visant notamment les organismes touchés par une violation et ceux qui traitent des données en masse.",
+   "population_concernee": "Personnes dont les données sont détenues par des organismes publics ou privés ; organismes contrôlés",
+   "niveau_de_la_population": "France",
+   "nature": "intention déclarée par une autorité publique (effet sur les violations non mesuré)",
+   "documents": [
+    "REF-STA-CNIL-CONTROLES-CYBER-2026"
+   ]
+  },
+  {
+   "evenement": "EVT-STA-B1",
+   "sens": "positive",
+   "consequence": "Renforcement de la préparation des autres établissements : après les paralysies précédentes, un programme public finance le test des plans de continuité et de reprise d’activité et la sécurisation des sauvegardes ; 1 147 établissements de santé sur 1 457 éligibles s’y sont engagés (79 %). Aucune pièce ne mesure l’effet d’une nouvelle paralysie sur ces engagements.",
+   "population_concernee": "Établissements de santé et leurs patients",
+   "niveau_de_la_population": "France",
+   "nature": "réponse publique observée (engagements, pas résultats)",
+   "documents": [
+    "REF-STA-CARE-D2-ENGAGES-2026",
+    "REF-STA-CARE-D2-ELIGIBLES-2026"
+   ]
+  },
+  {
+   "evenement": "EVP-PI3-B1",
+   "sens": "positive",
+   "consequence": "Apprentissage après incident : selon la BCE, à mesure que les organisations accumulent l’expérience d’incidents liés à l’IA, les garde-fous intégrés et les contrôles autour des agents s’améliorent, ce qui rend les déploiements ultérieurs plus sûrs.",
+   "population_concernee": "Organisations qui déploient des agents d’IA et leurs clients",
+   "niveau_de_la_population": "zone euro",
+   "nature": "jugement d’une autorité publique (non mesuré)",
+   "documents": [
+    "DOC-VEI-0252"
+   ]
+  },
+  {
+   "evenement": "EVT-STA-B2",
+   "sens": "negative",
+   "consequence": "Dépendance accrue : selon la BCE, les solutions de sécurité les plus avancées viennent de quelques grands prestataires, souvent hors de l’Union, qui ont un accès privilégié aux modèles d’IA les plus capables ; externaliser auprès d’eux crée des dépendances critiques exposées à la fragmentation géoéconomique, un risque renforcé par des effets de verrouillage, et leur concentration peut créer des points de défaillance uniques.",
+   "population_concernee": "Entreprises qui achètent des services de cybersécurité ; banques de la zone euro d’abord",
+   "niveau_de_la_population": "zone euro",
+   "nature": "jugement d’une autorité publique (non mesuré pour les entreprises françaises)",
+   "documents": [
+    "DOC-VEI-0252"
+   ]
+  },
+  {
+   "evenement": "EVP-PPO2-A1",
+   "sens": "negative",
+   "consequence": "Intensification du travail : quand les algorithmes servent à suivre la production et à comparer les ouvriers entre eux, les objectifs de performance peuvent se durcir et le rythme de travail s’accélérer, selon des études de cas reprises par l’OIT ; la surveillance continue peut aussi accroître stress et anxiété.",
+   "population_concernee": "Ouvriers et opérateurs de l’industrie manufacturière",
+   "niveau_de_la_population": "pays de l’OCDE (études de cas ; aucune mesure française)",
+   "nature": "synthèse d’études de cas par une organisation internationale",
+   "documents": [
+    "REF-PPO-OIT-RYTHME-ALGO-2026",
+    "REF-PPO-OIT-SURVEILLANCE-2026"
+   ]
+  },
+  {
+   "evenement": "EVP-PPO3-A1",
+   "sens": "negative",
+   "consequence": "Surveillance des postes : lorsque des caméras et capteurs filment aussi les opérateurs, la surveillance continue peut accroître stress et anxiété et réduire l’autonomie, selon l’OIT ; les algorithmes de suivi de la production peuvent durcir les objectifs et accélérer le rythme.",
+   "population_concernee": "Opérateurs des lignes équipées de contrôle visuel automatisé",
+   "niveau_de_la_population": "monde (aucune mesure française)",
+   "nature": "jugement d’une organisation internationale (revue de littérature)",
+   "documents": [
+    "REF-PPO-OIT-SURVEILLANCE-2026",
+    "REF-PPO-OIT-RYTHME-ALGO-2026"
+   ]
+  },
+  {
+   "evenement": "EVP-PL1-A1",
+   "sens": "negative",
+   "consequence": "Suivi individuel des préparateurs : les outils de pilotage d’entrepôt produisent des indicateurs par salarié (lectures de codes-barres trop rapprochées, inactivité du scanner de plus de dix minutes) ; le Conseil d’État relève qu’ils ne sont pas dépourvus d’effet sur la vie privée, les salariés pouvant devoir justifier leurs interruptions, mais les juge non excessifs et ramène l’amende d’Amazon France Logistique de 32 à 15 millions d’euros. Ces indicateurs ne relèvent pas nécessairement de l’IA.",
+   "population_concernee": "Salariés et intérimaires des entrepôts",
+   "niveau_de_la_population": "France (un employeur)",
+   "nature": "décision de justice",
+   "documents": [
+    "REF-PL-CE-AFL-AMENDE-2025"
+   ]
+  },
+  {
+   "evenement": "EVT-IND-C2",
+   "sens": "positive",
+   "consequence": "Main-d’œuvre d’appoint : selon la fédération internationale de robotique, des robots polyvalents répondraient aux pénuries persistantes de main-d’œuvre et au vieillissement dans l’industrie et les services des pays développés. Attente déclarée, non mesurée ; la fédération représente les fabricants.",
+   "population_concernee": "Employeurs de l’industrie et des services confrontés à des pénuries de main-d’œuvre",
+   "niveau_de_la_population": "monde",
+   "nature": "attente déclarée par une fédération professionnelle",
+   "documents": [
+    "REF-IND-IFR-HUMANOIDES-POSITION-2025"
+   ]
+  }
+ ],
+ "ampleurs": [
+  {
+   "evenement": "EVT-STA-B3",
+   "grandeur": "Plaintes à la CNIL portant directement sur des violations de données en 2025",
+   "valeur": 1900,
+   "unite": "plaintes (environ)",
+   "nature": "donnée observée",
+   "formule": "ref('REF-STA-CNIL-PLAINTES-VIOL-2025')",
+   "note": "Valeur arrondie par la CNIL ; à distinguer des 6 167 violations notifiées.",
+   "documents": [
+    "REF-STA-CNIL-PLAINTES-VIOL-2025"
+   ]
+  },
+  {
+   "evenement": "EVT-STA-B3",
+   "grandeur": "Part des plaintes à la CNIL portant directement sur des violations de données en 2025",
+   "valeur": 9.43,
+   "unite": "%",
+   "nature": "calcul Bascule",
+   "formule": "ref('REF-STA-CNIL-PLAINTES-VIOL-2025')/ref('REF-STA-CNIL-PLAINTES-2025')*100",
+   "note": "Numérateur arrondi (« environ 1 900 ») : ordre de grandeur.",
+   "documents": [
+    "REF-STA-CNIL-PLAINTES-VIOL-2025",
+    "REF-STA-CNIL-PLAINTES-2025"
+   ]
+  },
+  {
+   "evenement": "EVT-STA-B1",
+   "grandeur": "Établissements de santé engagés dans le volet continuité et reprise d’activité du programme CaRE",
+   "valeur": 1147,
+   "unite": "établissements",
+   "nature": "donnée administrative",
+   "formule": "ref('REF-STA-CARE-D2-ENGAGES-2026')",
+   "note": "Engagement, pas atteinte des objectifs.",
+   "documents": [
+    "REF-STA-CARE-D2-ENGAGES-2026"
+   ]
+  },
+  {
+   "evenement": "EVT-STA-B1",
+   "grandeur": "Taux d’engagement des établissements éligibles au volet continuité et reprise d’activité de CaRE",
+   "valeur": 78.72,
+   "unite": "%",
+   "nature": "calcul Bascule",
+   "formule": "ref('REF-STA-CARE-D2-ENGAGES-2026')/ref('REF-STA-CARE-D2-ELIGIBLES-2026')*100",
+   "note": "Publié arrondi à 79 % par l’ANS.",
+   "documents": [
+    "REF-STA-CARE-D2-ENGAGES-2026",
+    "REF-STA-CARE-D2-ELIGIBLES-2026"
+   ]
+  },
+  {
+   "evenement": "EVP-PA3-B1",
+   "grandeur": "Trésorerie dont les retards de paiement privent les PME et microentreprises (2024)",
+   "valeur": 13,
+   "unite": "milliards d’euros",
+   "nature": "estimation publiée",
+   "formule": "ref('REF-PA-ODP-TRESO-PME-2024')",
+   "note": "Enjeu de la mesure : la facture électronique ne réduira pas automatiquement les délais selon l’Observatoire ; données 2024, avant la réforme.",
+   "documents": [
+    "REF-PA-ODP-TRESO-PME-2024"
+   ]
+  },
+  {
+   "evenement": "EVP-PFC4-E1",
+   "grandeur": "Plateformes de facturation électronique agréées par l’administration fiscale",
+   "valeur": 120,
+   "unite": "plateformes (environ)",
+   "nature": "donnée administrative",
+   "formule": "ref('REF-PA-ODP-PLATEFORMES-AGREEES-2026')",
+   "note": "Offre disponible pour les PME au moment de l’obligation de réception (1er septembre 2026) ; ordre de grandeur.",
+   "documents": [
+    "REF-PA-ODP-PLATEFORMES-AGREEES-2026"
+   ]
+  },
+  {
+   "evenement": "EVT-IND-A2",
+   "grandeur": "Part de la France dans les installations de robots industriels de l’Union en 2025",
+   "valeur": 7.44,
+   "unite": "%",
+   "nature": "calcul Bascule",
+   "formule": "ref('REF-IND-ROBINST-FR-2025')/ref('REF-IND-IFR-INST-UE-2025')*100",
+   "note": "L’IFR publie 7 % ; Allemagne 41 %.",
+   "documents": [
+    "REF-IND-ROBINST-FR-2025",
+    "REF-IND-IFR-INST-UE-2025"
+   ]
+  }
+ ],
+ "estimations": [],
+ "references_limites": [],
+ "documents_maj": [],
+ "non_relies": [],
+ "bilan": "Lot G (2e vague, 5/12/2026) : branches restées faibles (CQ-STABILITE, CQ-INDUSTRIE, CQ-ORGANISATIONS ; FN-ACHATS, FN-LOGISTIQUE, FN-PRODUCTION), 71 événements avec au moins un manque mesuré dans dist/explorateur-horizontal-data.json. 7 sources primaires lues et déposées dans lot-G/pieces/ (en-tête URL, organisme, dates ; SHA-256 de l'original dans SOURCES-ET-SHA256.txt) : CNIL rapport annuel 2025 (18/05/2026), ANS bilan CaRE Santexpo (21/05/2026), Observatoire des délais de paiement rapport 2025 (23/09/2026), OIT rapport IA dans l'industrie manufacturière (10/03/2026), Conseil d'État n° 492830 Amazon France Logistique (23/12/2025), IFR World Robotics UE (14/09/2026), IFR position humanoïdes (17/07/2025) ; plus deux documents de veille déjà en base (DOC-VEI-0252 BCE, DOC-VEI-0103 OIT). Propositions : 12 références (codes REF-<famille>-… descriptifs, forme admise ; passage contrôlé par _passage/_fichier), 8 conséquences documentées (5 positives là où il n'y avait rien ou seulement « non mesuré » : EVT-STA-B3, EVT-STA-B1, EVP-PI3-B1, EVT-IND-C2 ; 4 négatives : EVT-STA-B2, EVP-PPO2-A1, EVP-PPO3-A1, EVP-PL1-A1), 7 ampleurs recalculées (7 concordantes), 5 liens DOC-VEI (passages retrouvés). Essai à blanc : 0 erreur, 0 écarté pour le lot G. Points de vigilance : les conséquences OIT, BCE et IFR sont des jugements ou attentes, pas des mesures françaises (nature indiquée) ; les indicateurs Amazon jugés par le Conseil d'État ne relèvent pas nécessairement de l'IA et le juge les estime non excessifs (amende ramenée de 32 à 15 M€) ; les chiffres CaRE sont des engagements, pas des résultats ; l'ODP rappelle que la facture électronique ne réduira pas automatiquement les délais. Restent sans source : positives de EVT-STA-C1, EVT-STA-C2, EVP-PI3-C1, EVT-IND-B1, EVT-IND-B2, EVP-PL1-C1, EVP-PL3-C1, EVP-PCV4-C1, EVP-PMC1-C1, EVP-PD3-C1 ; négatives de EVP-PA1-A1, EVP-PA2-D1, EVP-PA2-E1, EVP-PA3-B1, EVP-PL2-B1, EVP-PPO1-A1, EVP-PPO4-E1, EVT-IND-B3 ; la loi résilience (EVT-STA-A1, EVT-ORG-C3) n'est pas promulguée selon les sources trouvées ; recensement 2025 de la commande publique et baromètre achats 2026 introuvables en source primaire. Aucune estimation proposée."
+}
