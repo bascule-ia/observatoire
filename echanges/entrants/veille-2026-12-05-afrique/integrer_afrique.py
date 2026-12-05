@@ -1,21 +1,23 @@
-"""Doubles numériques des personnes (5/12/2026, demande de Clément du 4/12 sur les « RH virtuels ») : recruteur virtuel, candidat virtuel, clone de salarié. Un lot (K). Copie de veille-2026-12-05-monde2/integrer_monde2.py.
-Historique du modèle : troisième passe mondiale du 5/12/2026 après-midi (Afrique, Maghreb-Moyen-Orient, Asie du Sud et du Sud-Est). Copie de veille-2026-12-05-monde/integrer_monde.py.
-Deuxième passe mondiale du 5/12/2026 (demande de Clément, 12 h 34 : « toutes les études sur le sujet à l'échelle monde »). Copie de veille-2026-12-05-asie/integrer_asie.py.
+"""Passe ciblée sur l'Afrique du 5/12/2026 (Clément, 14 h 55 : l'absence de l'Afrique, « ce grand trou dans la donnée », mérite-t-elle d'être creusée ?).
+Copie de veille-2026-12-05-monde/integrer_monde.py. Deuxième passe mondiale du 5/12/2026 (demande de Clément, 12 h 34).
 Première passe : chasse Chine et Asie du 5/12/2026 (demande de Clément, 12 h 11) : publications chinoises, japonaises, coréennes, indiennes, singapouriennes
 et régionales sur la bascule du code, l'emploi et la politique de l'IA. Trois lots (A Chine code, B Chine travail et politique, C reste de l'Asie),
 lus en source primaire par des agents de recherche ; passages contrôlés mot pour mot dans pieces/.
 Copie de veille-2026-12-05-nuit7/integrer_nuit7.py (fusion des trois lots, chemins des pièces par lot, liens « documente/contredit » acceptés).
 Idempotent. Aucune probabilité, aucun rang ni verdict modifié (contrôlé par assertion).
-Usage, depuis la racine de CAP : python3 -I bascule-ia/echanges/entrants/veille-2026-12-05-doubles-numeriques/integrer_doubles.py --cap . [--ecrire]
+Usage, depuis la racine de CAP : python3 -I bascule-ia/echanges/entrants/veille-2026-12-05-afrique/integrer_afrique.py --cap . [--ecrire]
 """
 import argparse, collections, csv, html, importlib.util, io, json, os, re
 
 ICI = os.path.dirname(os.path.abspath(__file__)) + '/'
 DATE = '2026-12-05'
-FAM = 'DOUBLES-2026-12-05'
-LOTS = ('lot-K',)
-COUVERT = ['arXiv (Jabarian-Henkel)', 'Semafor', 'KPMG UK', 'Greenhouse (2 communiqués)', 'Gartner', 'China Daily', 'Trend Micro', 'Californie (AB 2602)', 'Hunters Law']
-LIMITES = ('Doubles numériques du 05/12/2026 : rien de primaire en France (CNIL, juridictions, accords) ; fréquence des avatars de candidats non mesurée ; enquêtes d\'éditeurs intéressés.')
+FAM = 'AFRIQUE-2026-12-05'
+LOTS = ('lot-H', 'lot-I')
+COUVERT = ['CESAO-OIT', 'ITCEQ Tunisie', 'ITIDA Égypte', 'Stratégie IA de l\'Égypte', 'BCEAO', 'Bank Al-Maghrib', 'Policy Center for the New South', 'OIF',
+           'Banque mondiale (Africa Economic Update)', 'Harambee', 'GIZ-Briter', 'Stratégie IA du Nigeria', 'GSMA', 'CIPIT Strathmore']
+LIMITES = ('Passe Afrique du 05/12/2026 : aucun institut statistique ni banque centrale africains lus ne publient de mesure de l\'usage de l\'IA ou de son effet '
+           'sur l\'emploi (HCP, INS Tunisie, ANSD, Stats SA, SARB, NBS et CBN Nigeria) ; Afrobarometer sans question IA ; premier module IA de Research ICT Africa non publié ; '
+           'FMI (21/07/2026), CEA, KNBS, BAD (novembre 2026) bloqués ; usage de l\'IA générative mesuré seulement par la télémétrie de Microsoft reprise par la Banque mondiale.')
 LIEN = {'documente': 'renforce', 'contredit': 'fragilise'}
 # Ressources attendues que ce lot rend acquises (titre exact -> nouveau statut)
 ACQUISES = {}
@@ -80,7 +82,7 @@ def main():
         ajout['acteurs'].append({'acteur': cid, 'role': x['nom'], 'institution': x.get('rattachement') or x['nom'], 'niveau': x.get('nature', ''),
             'competence_formelle': '', 'levier_ou_decision_disponible': x.get('role_ecosysteme_ia', ''), 'pouvoir_reel_et_contraintes': '',
             'actes_documentes': j([c.get('titre_intervention') or c.get('evenement') for c in x.get('conferences_interventions') or []]),
-            'personnes_affectees_non_representees': '', 'ce_qui_n_est_pas_etabli': 'Fiche issue de la passe mondiale du 5 décembre 2026 : compétence formelle et pouvoir réel non examinés.',
+            'personnes_affectees_non_representees': '', 'ce_qui_n_est_pas_etabli': 'Fiche issue de la passe Afrique du 5 décembre 2026 : compétence formelle et pouvoir réel non examinés.',
             'date_de_verification': DATE})
         src = x.get('source_identification') or {}
         ajout['acteurs_connaissances'].append({'acteur': cid, 'nom': x['nom'], 'deja_au_registre': 'non', 'nature': x.get('nature', ''), 'pays_perimetre': x.get('pays_perimetre', ''),
@@ -127,7 +129,7 @@ def main():
     for x in R.get('inaccessibles') or []:
         ajout['veille_inaccessibles'].append({'url': x['url'], 'cause': x.get('cause') or x.get('raison', ''), 'famille_de_veille': FAM, 'date': DATE})
     for x in R.get('contradictions') or []:
-        ajout['contradictions'].append({'hypothese': x.get('hypothese') or x['texte'], 'pour': j(x.get('pour') or []), 'contre': j(x.get('contre') or []), 'sources': j([alias.get(s, s) for s in x['sources'] if s in alias or not s.startswith('DOC-DOUBLES')]), 'famille_de_veille': FAM})
+        ajout['contradictions'].append({'hypothese': x.get('hypothese') or x['texte'], 'pour': j(x.get('pour') or []), 'contre': j(x.get('contre') or []), 'sources': j([alias.get(s, s) for s in x['sources'] if s in alias or not s.startswith('DOC-ASIE')]), 'famille_de_veille': FAM})
     print(json.dumps({'ajouts': {k: len(v) for k, v in ajout.items()}, 'controle': controle, 'rejets': rejets}, ensure_ascii=False, indent=1))
     if not a.ecrire:
         return
@@ -197,7 +199,7 @@ def enrichir(CAP, ajout, suivi):
                 connus.add(d['url'])
                 aj['secondary_sources'].append({'url': d['url'], 'author': d['auteurs'] or d['institutions'], 'title': d['titre'], 'date': d['date_publication'],
                     'reading': 'primaire', 'consulted': DATE,
-                    'note': 'Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (%s) : %s. Fiche : exports-v13/documents.csv.' % (d['document'], {'renforce': 'renforce le scénario', 'fragilise': 'fragilise le scénario', 'nuance': 'nuance le scénario'}.get(l['lien'], 'documente le scénario'))})
+                    'note': 'Passe Afrique du 5 décembre 2026, lu en source primaire (%s) : %s. Fiche : exports-v13/documents.csv.' % (d['document'], {'renforce': 'renforce le scénario', 'fragilise': 'fragilise le scénario', 'nuance': 'nuance le scénario'}.get(l['lien'], 'documente le scénario'))})
         for kk, v in aj.items():
             if v:
                 e[kk] = (e.get(kk) or []) + v
@@ -210,13 +212,13 @@ def enrichir(CAP, ajout, suivi):
             continue
         assert x['verdict'] == verdict(e)[0], (x['scenario'], 'le verdict ne doit pas changer')
         e['tracking'] = (e.get('tracking') or []) + [{'date': x['date'], 'verdict': x['verdict'], 'observation': x['observation'], 'cap_indicator': None, 'source': x['source']}]
-    resume = ('Troisième passe mondiale du 5 décembre 2026 (' + ', '.join(COUVERT) + ')'
+    resume = ('Passe Afrique du 5 décembre 2026 (' + ', '.join(COUVERT) + ')'
               ', lu en source primaire : %d scénarios enrichis, %d sources secondaires, %d signaux, '
               '%d éléments contradictoires ou nuances, %d lignes de suivi datées. Aucun verdict, rang ni probabilité modifié.') % (
         len(enrichis), sum(len(v['secondary_sources']) for v in enrichis.values()), sum(len(v['signals']) for v in enrichis.values()), sum(len(v['counterevidence']) for v in enrichis.values()), len(suivi))
-    data['changelog'].append({'date': DATE, 'version': data.get('schema_version'), 'by': 'Claude (Anthropic), troisième passe mondiale du 5/12/2026 (Afrique, Asie du Sud ; demande de Clément) par PR', 'summary': resume})
+    data['changelog'].append({'date': DATE, 'version': data.get('schema_version'), 'by': 'Claude (Anthropic), passe Afrique du 5/12/2026 (demande de Clément) par PR', 'summary': resume})
     sw = data.get('sweep') or {}
-    data['sweep'] = {**sw, 'date': DATE, 'by': 'Claude (Anthropic), troisième passe mondiale du 5/12/2026 (Afrique, Asie du Sud ; demande de Clément) par PR',
+    data['sweep'] = {**sw, 'date': DATE, 'by': 'Claude (Anthropic), passe Afrique du 5/12/2026 (demande de Clément) par PR',
                      'covered': sorted(set(sw.get('covered') or []) | set(COUVERT)),
                      'result': resume,
                      'limits': (sw.get('limits') or '') + ' ' + LIMITES}
