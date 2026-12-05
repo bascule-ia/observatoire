@@ -3,6 +3,7 @@
   "nom": "Base de connaissances de la veille Bascule IA",
   "date": "2026-12-01",
   "familles": [
+   "ASIE-2026-12-05",
    "BERCY",
    "CESIFO",
    "DAUPHINE",
@@ -206,6 +207,15 @@
     "objet": "Branches complètes : documents de la veille reliés aux événements (396 liens), 8 documents mis à jour.",
     "controle_des_passages": {
      "lien : passage retrouvé": 396
+    }
+   },
+   {
+    "date": "2026-12-05",
+    "famille": "ASIE-2026-12-05",
+    "objet": "Établi (mesuré, enquête CAICT) : en 2025, le taux moyen d’adoption du code généré par IA dans les entreprises chinoises enquêtées atteint 42,61 % (26,81 % en 2023), et plus d’un quart des entreprises font utiliser l’IA à plus de 90 % de leurs développeurs. Établi (texte officiel) : le MIIT a fait de la programmation par agents une politique industrielle (plan IA+logiciel du 2 septembre 2026, 20 000 entreprises couvertes en 2028) en demandant d’évaluer l’impact sur l’emploi. Déclaré par les entreprises : Tencent revendique 50 % du nouveau code généré par IA et 90 % d’ingénieurs équipés ; DeepSeek code en interne avec son modèle et divise ses coûts mémoire, tout en reconnaissant un écart avec le meilleur modèle américain. Nuance forte : la statistique officielle (BNS, oct.-nov. 2026) ne montre aucune rupture : emploi logiciel en « nette croissance », chômage global stable, hausse estivale du chômage des jeunes plus faible qu’en 2025. Manque : chiffre primaire du chômage des 16-24 ans pour sept.-oct. 2026 (base BNS bloquée), rapports primaires Liepin, BOSS Zhipin et Zhaopin sur les offres de développeurs, scores SWE-bench des modèles chinois publiés en texte par les laboratoires, données Alibaba, Baidu, ByteDance et Huawei sur leur part de code IA, publications Tsinghua, Pékin ou Académie des sciences. Sept documents, dont cinq sources primaires officielles lues en ligne (gov.cn, stats.gov.cn, ndrc.gov.cn, nsd.pku.edu.cn) et un rapport CNNIC lu via une copie du PDF. Fait principal : le 23 octobre 2026, le Conseil des affaires de l'État publie un avis spécifique « IA et emploi » (évaluation du risque emploi, délai tampon avant licenciement, enquête spéciale). C'est une politique, pas une mesure. Mesuré : le chômage urbain est stable (5,1 % en octobre, 5,2 % de moyenne sur un an) et l'emploi du logiciel augmente nettement. Aucune destruction d'emplois liée à l'IA n'est visible dans les statistiques officielles. Adoption : plus de 700 millions d'utilisateurs d'IA générative (estimation, plus de 50 % de la population), contre un peu plus de 30 % des entreprises manufacturières (déclaré). La diffusion productive reste en retard sur l'usage grand public. Lacunes : le chiffre officiel du chômage des 16-24 ans en octobre, le texte primaire du projet de règlement sur les plateformes, et les rapports CAICT, CASS, Tsinghua et des plateformes d'emploi pour l'automne 2026 restent à obtenir. La mesure la plus forte vient de Corée : 285 000 emplois de jeunes perdus en quatre ans, dont 94 % dans les branches exposées à l'IA et -16,6 % dans la programmation, avec des quinquagénaires en hausse (Banque de Corée, 18 août 2026). L'Inde, premier exportateur de services informatiques, montre un double discours : NASSCOM déclare que l'IA comprime les postes débutants et découple revenus et effectifs (4 nov. 2026), mais ses données trimestrielles montrent des effectifs encore en hausse (+1,3 % à fin septembre 2026). Le gouvernement indien (NITI Aayog, février 2026) chiffre à 7,5-8 millions les professionnels de la tech, surtout juniors, exposés, et promeut une main-d'œuvre « humain + agent » : c'est une prévision et un objectif, pas une mesure. Singapour et le Japon nuancent : licenciements en hausse dans les TIC et la finance mais non attribuables à l'IA selon le ministère, taux non récessifs ; au Japon, diffusion massive mais usage d'efficacité bureautique et faible crainte pour l'emploi. Lacunes : METI, IPA, Banque du Japon, MSIT, KDI, RBI, MeitY, IMDA, MAS, BIS Asie et CESAP non explorés faute de temps ; aucun document asiatique trouvé ne mesure directement la part du code écrite par des agents.",
+    "controle_des_passages": {
+     "donnée : passage retrouvé": 48,
+     "conclusion : passage retrouvé": 53
     }
    }
   ]
@@ -8088,6 +8098,578 @@
    "date_derniere_verification": "2026-12-05",
    "familles_de_veille": "NUIT12-2026-12-05",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0304",
+   "titre": "AI4SE 行业现状调查报告（2026 年）",
+   "auteurs": "中国信息通信研究院人工智能研究所 (auteurs individuels non nommés)",
+   "institutions": "中国信息通信研究院 (CAICT), Institut de l’intelligence artificielle",
+   "date_publication": "2026-03 (daté « 2026年3月 » ; PDF mis en ligne dans le dossier 202604, fichier du 2026-04-02)",
+   "url": "https://www.caict.ac.cn/kxyj/qwfb/ztbg/202604/P020260402599647343221.pdf",
+   "doi": "",
+   "type": "rapport institutionnel (enquête)",
+   "langue": "zh",
+   "perimetre_geographique": "Chine (entreprises répondantes)",
+   "methodologie": "Questionnaire en ligne : 2443 réponses, 2109 retenues, collecte du 11/12/2025 au 15/01/2026 ; troisième édition annuelle, comparaisons 2023-2025 ; indicateurs : taux de pénétration des outils, « taux d’adoption » du code généré (代码生成采纳率) et du code versé au dépôt (代码入库采纳率), gains d’efficacité déclarés.",
+   "population_etudiee": "",
+   "conclusions_principales": "[affirmation institutionnelle] Le CAICT considère que l’essor du codage autonome (Agentic Coding) fait basculer le développement vers un modèle où l’IA exécute et l’humain conçoit et relit. | [prévision] Le rapport annonce une « montée de masse des pan-développeurs » qui remettrait en cause le modèle centralisé de production logicielle par les services informatiques.",
+   "limites_methodologiques": "Échantillon auto-sélectionné (entreprises en contact avec le CAICT, sur-représentation des grandes structures : plus de 70 % ont plus de 100 salariés) ; chiffres déclarés par les répondants, non audités ; le « taux d’adoption » mesure la part des suggestions acceptées, pas la part du code total écrit par l’IA ; données de 2025, pas de l’après-septembre 2026.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-008 | SC-111 | SC-112 | SC-146",
+   "statut_acces": "acquis (lu (PDF intégral téléchargé, texte extrait))",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0305",
+   "titre": "工业和信息化部关于印发《“人工智能+软件”专项行动实施方案》的通知（工信部信发〔2026〕209号）",
+   "auteurs": "工业和信息化部 (MIIT)",
+   "institutions": "工业和信息化部 | 中国政府网 (diffusion)",
+   "date_publication": "2026-09-02 (date de rédaction officielle) ; mis en ligne sur gov.cn le 2026-09-11",
+   "url": "https://www.gov.cn/zhengce/zhengceku/202609/content_7080773.htm",
+   "doi": "",
+   "type": "texte officiel (plan d’action ministériel)",
+   "langue": "zh",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Texte normatif : objectifs chiffrés 2028 et 2030, déclinaison sectorielle du plan « IA+ » du Conseil des affaires de l’État (août 2025).",
+   "population_etudiee": "",
+   "conclusions_principales": "[orientation officielle] L’État fixe comme priorité des outils de programmation pilotés par agents capables de développer de façon autonome au niveau d’un projet entier. | [orientation officielle] Le plan reconnaît un risque pour l’emploi des développeurs : il demande une « orientation favorable à l’emploi », la reconversion des postes et une évaluation de l’impact de l’IA sur l’emploi du secteur. | [orientation officielle] Le texte demande explicitement une évaluation de l’impact de l’IA sur l’emploi logiciel et un mécanisme de réponse aux risques. | [orientation officielle] La sécurité du code généré par IA (revue, injection d’instructions malveillantes, propriété intellectuelle) est traitée comme un chantier à part.",
+   "limites_methodologiques": "Objectifs de politique publique, pas des mesures ; aucun indicateur de base publié ; « couverture de 20 000 entreprises » ne dit rien de l’intensité d’usage.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-003 | SC-008 | SC-027 | SC-061 | SC-112 | SC-146",
+   "statut_acces": "acquis (lu (page gov.cn et pièce jointe PDF intégrale))",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0306",
+   "titre": "DeepSeek-V4 预览版发布 ; DeepSeek V4.1 Flash：更强、更快、更普惠",
+   "auteurs": "DeepSeek",
+   "institutions": "DeepSeek (杭州深度求索)",
+   "date_publication": "2026-04-24 (V4 préversion) ; 2026-09-10 (V4.1 Flash)",
+   "url": "https://api-docs.deepseek.com/zh-cn/news/news260424/",
+   "doi": "",
+   "type": "annonce d’entreprise (notes de version officielles)",
+   "langue": "zh",
+   "perimetre_geographique": "Chine / mondial (modèle ouvert)",
+   "methodologie": "Notes de version de l’entreprise ; résultats de bancs d’essai fournis sous forme d’images (non extraits ici) ; évaluation interne qualitative.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] DeepSeek utilise V4 comme modèle de codage agentique pour ses propres employés, mais reconnaît un écart persistant avec le meilleur modèle américain en mode réflexion. | [déclaré] DeepSeek optimise ses modèles pour les agents de code concurrents, américains comme chinois (Claude Code, OpenCode, CodeBuddy). | [déclaré] Le petit modèle V4.1 Flash remplace le modèle phare V4 Pro, jugé dépassé sur la performance, le coût et la vitesse.",
+   "limites_methodologiques": "Auto-évaluation de l’entreprise ; les scores SWE-bench ne figurent qu’en image et n’ont pas été recopiés ; les scores cités par la presse (80,6 % SWE-bench Verified pour V4-Pro) ne sont pas repris faute de passage textuel primaire. Deuxième URL : https://api-docs.deepseek.com/zh-cn/news/news260910/",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-007 | SC-027 | SC-061 | SC-146",
+   "statut_acces": "acquis (lu (pages officielles api-docs.deepseek.com))",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0307",
+   "titre": "The World's Most Practical Agentic-Driven Digital Service Groups 2026",
+   "auteurs": "Omdia (Raymond Zhan, analyste principal Cloud & AI)",
+   "institutions": "Omdia | Tencent Cloud (hébergeur de la page)",
+   "date_publication": "2026-05-20",
+   "url": "https://www.tencentcloud.com/analyst/detail/101179",
+   "doi": "",
+   "type": "rapport d’analyste publié par l’entreprise",
+   "langue": "en",
+   "perimetre_geographique": "Tencent (Chine)",
+   "methodologie": "Page de synthèse d’un rapport d’analyste reprenant des indicateurs internes de Tencent ; pas de méthode décrite.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] Tencent revendique une généralisation de son assistant de code et une division par deux de l’écriture humaine du nouveau code, mais un gain global de R&D bien plus modeste (20 %).",
+   "limites_methodologiques": "Chiffres internes de Tencent relayés sans audit ; « 50 % du nouveau code généré par IA » ne précise ni le périmètre ni la méthode de comptage ; page rendue en JavaScript, passages obtenus par l’outil de lecture web en segments coupés. Le propos plus fort du vice-président Tang Daosheng (juin 2026, « la majeure partie du code de Tencent est générée par l’IA cette année ») n’a été trouvé que dans la presse (Sina, Jiemian), sans source primaire.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-001 | SC-021 | SC-146",
+   "statut_acces": "acquis (lu partiellement (page JavaScript, segments))",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0308",
+   "titre": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见（国办发〔2026〕29号）",
+   "auteurs": "",
+   "institutions": "Bureau général du Conseil des affaires de l'État (国务院办公厅)",
+   "date_publication": "2026-10-23",
+   "url": "https://www.gov.cn/zhengce/content/202610/content_7084107.htm",
+   "doi": "",
+   "type": "texte politique officiel (avis gouvernemental)",
+   "langue": "zh",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Texte normatif en 18 mesures ; signé le 16 octobre 2026, publié le 23 octobre 2026 sur gov.cn.",
+   "population_etudiee": "",
+   "conclusions_principales": "[objectif politique] Le gouvernement chinois fixe comme objectif de réduire activement l'effet de remplacement de l'emploi par l'IA et de renforcer son effet créateur d'emplois. | [objectif politique] Dosage délibéré du rythme : l'État demande de maîtriser « avec prudence » l'ampleur, l'intensité et le rythme de l'IA dans les secteurs à forte intensité de main-d'œuvre, et encourage un « délai tampon » avant licenciement. | [objectif politique] Création d'une évaluation obligatoire du risque emploi pour les projets d'IA susceptibles d'un choc important dans les domaines d'accès au marché. | [objectif politique] Encadrement de l'IA dans la gestion des ressources humaines : lutte contre la discrimination algorithmique, les faux recrutements et les atteintes à la vie privée et au droit au repos. | [objectif politique] Le risque emploi lié à l'IA est intégré au dispositif de prévention du « chômage de masse », et une enquête spéciale sur l'impact de l'IA sur l'emploi est prévue : aveu implicite que la mesure manque encore. | [objectif politique] Lancement d'une enquête spéciale sur l'impact de l'IA (pénétration, création et remplacement de postes, compétences).",
+   "limites_methodologiques": "Aucun chiffre mesuré : texte d'orientation. Il reconnaît un effet de remplacement sans le quantifier.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-061 | SC-118 | SC-130 | SC-137 | SC-142",
+   "statut_acces": "acquis (lu intégralement sur gov.cn)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0309",
+   "titre": "10月份国民经济运行总体平稳、向新向优",
+   "auteurs": "",
+   "institutions": "Bureau national des statistiques (国家统计局)",
+   "date_publication": "2026-11-16",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html",
+   "doi": "",
+   "type": "communiqué statistique officiel",
+   "langue": "zh",
+   "perimetre_geographique": "Chine (urbain)",
+   "methodologie": "Enquête mensuelle sur la population active urbaine (taux de chômage enquêté) et statistiques industrielles.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Pas de rupture visible du chômage agrégé : taux stable à 5,1-5,2 % alors que l'automatisation (robots +26 %) progresse.",
+   "limites_methodologiques": "Aucune donnée spécifique à l'IA ; chômage urbain uniquement ; le taux des 16-24 ans d'octobre n'est pas dans ce communiqué (publié à part, non atteint sur le site source).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-101 | SC-118 | SC-129",
+   "statut_acces": "acquis (lu intégralement sur stats.gov.cn)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0310",
+   "titre": "国家统计局数据解读：前三季度就业形势",
+   "auteurs": "",
+   "institutions": "Bureau national des statistiques (国家统计局)",
+   "date_publication": "2026-10-20",
+   "url": "https://www.stats.gov.cn/sj/sjjd/202610/t20261019_1965632.html",
+   "doi": "",
+   "type": "note d'interprétation statistique officielle",
+   "langue": "zh",
+   "perimetre_geographique": "Chine (urbain)",
+   "methodologie": "Commentaire du BNS sur l'enquête mensuelle sur la population active.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] L'emploi dans les services informatiques et logiciels a « nettement augmenté » en 2026, selon le BNS. | [mesuré] Pour les 16-24 ans, la hausse estivale liée aux diplômés a été plus faible qu'en 2025 : pas de signe de dégradation supplémentaire, mais niveau non publié dans la note.",
+   "limites_methodologiques": "Ne donne pas le chiffre du chômage des 16-24 ans, seulement une tendance qualitative ; aucune attribution causale à l'IA.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-112 | SC-118 | SC-134",
+   "statut_acces": "acquis (lu intégralement sur stats.gov.cn)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0311",
+   "titre": "生成式人工智能应用发展报告（2026）",
+   "auteurs": "王常青 | 郝丽阳 | 郭悦 | 王辰禹 | 陈静 | 谭淑芬 | 颜永宁 | 侯娜 | 孟蕊 | 高爽",
+   "institutions": "Centre d'information du réseau Internet de Chine (CNNIC, 中国互联网络信息中心), Institut des politiques et de la coopération internationale",
+   "date_publication": "2026-09-29",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202610101830286186_1.pdf",
+   "doi": "",
+   "type": "rapport institutionnel",
+   "langue": "zh",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Estimation (« 据测算 ») du nombre d'utilisateurs ; usages tirés de la 57e enquête statistique CNNIC (questionnaires téléphonique et en ligne, arrêtés à décembre 2025) ; compilation de données ministérielles.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] Sur l'emploi, le rapport ne cite aucun licenciement chinois lié à l'IA : son seul exemple est une banque britannique (Standard Chartered). | [déclaré] L'IA générative passe du dialogue à l'exécution de tâches de bureau : les « agents de bureau » se multiplient depuis mars 2026 (open source OpenClaw, puis WorkBuddy, Qianwen, Doubao).",
+   "limites_methodologiques": "Le chiffre de 700 millions est une estimation sans méthode détaillée ; les pourcentages d'usage datent de décembre 2025 ; le taux d'adoption en industrie (>30 %) est repris du MIIT. Texte lu via une copie du PDF hébergée par un tiers (pdf.dfcfw.com, filigrane fxbaogao), le PDF n'ayant pas été trouvé sur cnnic.cn.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-027 | SC-066 | SC-118 | SC-142",
+   "statut_acces": "acquis (PDF intégral lu (copie hébergée par un tiers))",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0312",
+   "titre": "实施就业优先战略“十五五”规划（国发〔2026〕16号）",
+   "auteurs": "",
+   "institutions": "Conseil des affaires de l'État (国务院) | Commission nationale du développement et de la réforme (NDRC), mise en ligne",
+   "date_publication": "2026-09-28",
+   "url": "https://www.ndrc.gov.cn/fggz/fzzlgh/gjjzxgh/202609/t20260928_1407864_ext.html",
+   "doi": "",
+   "type": "plan quinquennal sectoriel",
+   "langue": "zh",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Plan normatif ; signé le 11 juin 2026, publié sur gov.cn le 17 juin 2026 (https://www.gov.cn/zhengce/content/202606/content_7072481.htm), mis en ligne par la NDRC le 28 septembre 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[objectif politique] Le plan fait de l'IA un levier de création d'emplois et de « nouvelles formes de travail homme-machine », sans objectif chiffré. | [objectif politique] Il exige d'évaluer l'effet sur l'emploi des grands projets et de « ne pas adopter à la légère » des politiques qui contractent l'emploi.",
+   "limites_methodologiques": "Pas de cible chiffrée sur l'IA ; publication initiale antérieure à septembre.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-123 | SC-130",
+   "statut_acces": "acquis (lu sur ndrc.gov.cn)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0313",
+   "titre": "人工智能技术进步如何影响不平等？来自劳动就业的视角",
+   "auteurs": "李力行 (Li Lixing) | 王安琪 (Wang Anqi)",
+   "institutions": "Université de Pékin, China Center for Economic Research / National School of Development (北京大学国家发展研究院)",
+   "date_publication": "2026-08-03",
+   "url": "https://www.nsd.pku.edu.cn/docs/2026-08/996780be0c2846dfafa75449e1f68e75.pdf",
+   "doi": "",
+   "type": "document de travail (revue de littérature)",
+   "langue": "zh",
+   "perimetre_geographique": "Chine et international",
+   "methodologie": "Revue de la littérature théorique et empirique, dont les études chinoises sur données de plateformes de recrutement (智联招聘, 前程无忧, 58同城, 猎聘).",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré (synthèse d'études)] Les études chinoises trouvent une croissance nette de la demande d'embauche liée à l'IA, contrairement aux études occidentales qui observent une chute des postes de débutants. | [mesuré (synthèse d'études)] En Chine, les entreprises relèvent plutôt les exigences de diplôme, d'expérience et de compétences, et recourent davantage à l'emploi flexible. | [prévision] Les auteurs jugent prioritaire de vérifier si l'IA générative réduit l'embauche de stagiaires, jeunes diplômés et cols blancs débutants en Chine.",
+   "limites_methodologiques": "Synthèse, pas de nouvelle donnée ; études chinoises surtout sur la diffusion « précoce » de l'IA ; publié en août (avant la fenêtre souhaitée).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-112 | SC-118 | SC-134",
+   "statut_acces": "acquis (PDF intégral lu sur nsd.pku.edu.cn)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0314",
+   "titre": "新华视点丨新就业形态劳动者权益保障新规回应哪些关切",
+   "auteurs": "张晓洁 (Xinhua)",
+   "institutions": "Agence Xinhua (新华社), sur un projet du ministère des Ressources humaines et de la Sécurité sociale (人力资源社会保障部)",
+   "date_publication": "2026-10-08",
+   "url": "https://www.news.cn/20261008/ebd03a5fc71a421e88d46f5cab519763/c.html",
+   "doi": "",
+   "type": "dépêche d'agence officielle sur un projet de règlement",
+   "langue": "zh",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Compte rendu du projet de règlement (54 articles, consultation du 8 octobre au 8 novembre 2026), avec commentaires d'experts (CASS, CUFE, Académie des sciences du travail).",
+   "population_etudiee": "",
+   "conclusions_principales": "[objectif politique (projet de règlement)] Les décisions lourdes (arrêt des commandes, blocage du compte) ne pourraient plus être prises par le seul algorithme ; obligation d'expliquer l'algorithme aux travailleurs. | [objectif politique (projet de règlement)] Réponse humaine obligatoire sous 48 heures aux contestations (rémunération, temps de travail, évaluation, blocage).",
+   "limites_methodologiques": "Source de seconde main : le texte du projet sur mohrss.gov.cn n'a pas été atteint. Projet, pas encore en vigueur. À remplacer par le texte officiel.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-067 | SC-130 | SC-137",
+   "statut_acces": "seconde main (dépêche Xinhua lue ; texte primaire du projet de règlement non atteint) : non versé aux scénarios",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0315",
+   "titre": "Who Moved the Career Ladder? AI and Youth Employment in Korea (BOK Issue Note No. 2026-19) / 청년고용 위축, AI 탓인가? 변화하는 경력 사다리와 대응 과제",
+   "auteurs": "Samil Oh (오삼일) | Youngsik Oh (오영식)",
+   "institutions": "Bank of Korea (한국은행), Research Department, Labor Market Research Team",
+   "date_publication": "2026-08-18",
+   "url": "https://www.bok.or.kr/eng/bbs/B0000354/view.do?depth=400409&menuNo=400409&nttId=11064434&oldMenuNo=400007&programType=newsDataEng&relate=Y",
+   "doi": "",
+   "type": "note de recherche de banque centrale (BOK Issue Note), versions anglaise et coréenne",
+   "langue": "en, ko",
+   "perimetre_geographique": "Corée du Sud",
+   "methodologie": "Données administratives des affiliés au régime national de pension (National Pension) et enquête sur la population active (Economically Active Population Survey) ; classement des branches par exposition à l'IA ; distinction usage d'automatisation / d'augmentation ; flux d'entrée et de sortie des jeunes (15-29 ans), juin 2022 à juin 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] La baisse de l'emploi des jeunes se concentre dans les branches exposées à l'IA, y compris la programmation, tandis que l'emploi des quinquagénaires y progresse. | [mesuré] L'effet dépend de l'usage : la baisse est plus forte là où l'IA automatise, pas là où elle augmente le travail humain. | [analyse des auteurs (prudence causale)] Les auteurs refusent d'attribuer la baisse à la seule IA : elle accélérerait des changements de recrutement déjà en cours. | [recommandation politique] Reconstruire l'échelle des carrières plutôt que préserver les postes débutants existants.",
+   "limites_methodologiques": "Corrélation entre exposition sectorielle et baisse de l'emploi des jeunes, pas d'identification causale ; les auteurs écrivent eux-mêmes que ces régularités n'établissent pas que l'IA est la cause ; l'exposition est une mesure technique, pas un taux d'adoption ; opinions des auteurs, pas position officielle de la BOK.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-112 | SC-118 | SC-129 | SC-134 | SC-146",
+   "statut_acces": "acquis (PDF intégral lu (anglais 19 p., coréen 24 p.))",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0316",
+   "titre": "Does AI Adoption Improve Productivity? Effects Over the First Three Years (BOK Issue Note No. 2026-12)",
+   "auteurs": "Donghyun Suh | Samil Oh | Jongwon Yoon",
+   "institutions": "Bank of Korea, Research Department, Labor Market Research Team",
+   "date_publication": "2026-06-08",
+   "url": "https://bok.or.kr/eng/bbs/B0000354/view.do?depth=400409&menuNo=400409&nttId=10098400&programType=newsDataEng&relate=Y",
+   "doi": "",
+   "type": "note de recherche de banque centrale",
+   "langue": "en",
+   "perimetre_geographique": "Corée du Sud",
+   "methodologie": "Enquête ménages représentative au niveau national ; estimation de l'effet de l'adoption de l'IA sur le temps de travail puis sur la production effective.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Le temps gagné ne se traduit pas en production : l'IA est au stade de l'efficacité, pas encore de la productivité. | [analyse des auteurs] Situation comparée au paradoxe de Solow et à la courbe en J.",
+   "limites_methodologiques": "Données déclaratives sur le temps gagné ; horizon de trois ans ; publiée avant septembre 2026 ; opinions des auteurs.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-101 | SC-129 | SC-146",
+   "statut_acces": "acquis (PDF intégral lu (16 p.))",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0317",
+   "titre": "Oral Answer to PQ on Retrenchment",
+   "auteurs": "Acting Minister for Manpower (Singapour)",
+   "institutions": "Ministry of Manpower (MOM), Singapour",
+   "date_publication": "2026-10-06",
+   "url": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/1006-oral-answer-to-pq-on-retrenchment",
+   "doi": "",
+   "type": "réponse ministérielle au Parlement (statistiques officielles commentées)",
+   "langue": "en",
+   "perimetre_geographique": "Singapour",
+   "methodologie": "Statistiques administratives du MOM (notifications obligatoires de licenciement, rapports trimestriels du marché du travail) et enquêtes d'entreprises du MOM sur l'adoption de l'IA.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaration officielle] Ralentissement visible dans l'information-communication et la finance (moins d'offres, plus de licenciements). | [déclaration officielle (enquêtes du MOM, non chiffrée ici)] Le rôle de l'IA dans les licenciements n'est pas établi ; seule une petite minorité d'entreprises adoptant l'IA a réduit ses effectifs. | [mesuré] Le retour à l'emploi recule surtout chez les jeunes de moins de 30 ans et les diplômés, notamment issus de l'information-communication.",
+   "limites_methodologiques": "Le MOM ne sait pas isoler l'IA comme cause de licenciement ; l'affirmation sur les entreprises qui réduisent leurs effectifs n'est pas chiffrée dans la réponse.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-112 | SC-118 | SC-129 | SC-134",
+   "statut_acces": "acquis (page intégrale lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0318",
+   "titre": "Written Answer to PQ on Drivers of Degree Holder Retrenchments ; Written Answer to PQ on AI-related Retrenchments",
+   "auteurs": "Acting Minister for Manpower (Singapour)",
+   "institutions": "Ministry of Manpower (MOM), Singapour",
+   "date_publication": "2026-08-05",
+   "url": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0804-written-answer-to-pq-on-drivers-of-degree-holder-retrenchments",
+   "doi": "",
+   "type": "réponses ministérielles écrites au Parlement",
+   "langue": "en",
+   "perimetre_geographique": "Singapour",
+   "methodologie": "Statistiques administratives de licenciement du MOM, 1er trimestre 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaration officielle] Les taux restent dans la fourchette non récessive de 2015-2019. | [déclaration officielle] L'IA n'est pas isolable comme cause de licenciement dans la statistique publique.",
+   "limites_methodologiques": "La catégorie « réorganisation ou restructuration » mélange IA, changement technique et autres causes ; pas de suivi par diplôme des causes.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-118 | SC-129",
+   "statut_acces": "acquis (pages intégrales lues (date « Last Updated: 05 August 2026 »))",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0319",
+   "titre": "AI Will Reshape, Not Replace, IT Services and BPM Businesses in India (et étude source : Technology Services Reinvention: AI Reshaping IT and BPM Services)",
+   "auteurs": "Nasscom Insights",
+   "institutions": "NASSCOM (fédération professionnelle de l'industrie technologique indienne)",
+   "date_publication": "2026-11-04",
+   "url": "https://community.nasscom.in/report/nasscom-insights/ai-will-reshape-not-replace-it-services-and-bpm-businesses-india",
+   "doi": "",
+   "type": "livre blanc d'une fédération professionnelle (synthèse d'une étude qualitative)",
+   "langue": "en",
+   "perimetre_geographique": "Inde (secteur des services informatiques et BPM)",
+   "methodologie": "Entretiens avec des dirigeants du secteur ; approche par hypothèses sur l'évolution des réservoirs de revenus à trois ans.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré par une organisation professionnelle] L'automatisation découple la croissance des revenus de celle des effectifs. | [déclaré par une organisation professionnelle] L'IA comprime l'effort routinier et les postes débutants ; la maintenance applicative se contracte, le développement logiciel s'étend. | [prévision] Période d'ajustement de 12 à 18 mois, croissance modérée. | [déclaré par une organisation professionnelle] Apparition de lignes de service inexistantes il y a trois ans (orchestration d'agents) ; petites équipes déployées chez le client.",
+   "limites_methodologiques": "Seules les pages de présentation ont été lues ; le rapport complet est derrière une inscription. Point de vue d'une organisation professionnelle (déclaratif), sans chiffre publié sur la page.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-021 | SC-111 | SC-112 | SC-135 | SC-146",
+   "statut_acces": "acquis (page de synthèse lue ; PDF complet non téléchargé (inscription requise))",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0320",
+   "titre": "Quarterly Industry Review – December 2026",
+   "auteurs": "Nasscom Insights",
+   "institutions": "NASSCOM",
+   "date_publication": "2026-12-04",
+   "url": "https://community.nasscom.in/report/nasscom-insights/quarterly-industry-review-december-2026",
+   "doi": "",
+   "type": "revue trimestrielle d'une fédération professionnelle (résultats publiés des grandes entreprises cotées)",
+   "langue": "en",
+   "perimetre_geographique": "Inde (grandes entreprises technologiques cotées)",
+   "methodologie": "Agrégation des résultats trimestriels publiés par les principales entreprises technologiques cotées.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré par les entreprises] Au trimestre juillet-septembre 2026, les effectifs des grandes entreprises indiennes augmentent encore, et plus vite qu'au trimestre précédent.",
+   "limites_methodologiques": "Échantillon d'entreprises cotées, pas l'ensemble du secteur ; page de synthèse seule lue ; effectifs bruts sans distinction débutants/expérimentés.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-118 | SC-134 | SC-146",
+   "statut_acces": "acquis (page de synthèse lue ; rapport complet non téléchargé (inscription requise))",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0321",
+   "titre": "Technology Sector in India: Strategic Review 2026 — Steering Through the Tides of Uncertainty (Executive Summary)",
+   "auteurs": "NASSCOM research",
+   "institutions": "NASSCOM",
+   "date_publication": "2026-02 (première impression février 2026 ; présentation publique le 24 février 2026 selon la presse)",
+   "url": "https://nasscom.in/modules/custom/nasscom_general/docs/Nasscom-Strategic%20Review-2026-Executive%20Summary.pdf",
+   "doi": "",
+   "type": "revue annuelle d'une fédération professionnelle",
+   "langue": "en",
+   "perimetre_geographique": "Inde",
+   "methodologie": "Estimations sectorielles de NASSCOM (exercice 2026 estimé, avril 2025 - mars 2026).",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré par une organisation professionnelle] Les stratégies de ressources humaines passent de la logique d'effectif à la logique de compétences. | [prévision] Les débutants seront recrutés sur la maîtrise de l'IA.",
+   "limites_methodologiques": "Chiffres estimés (FY26E), révisions fréquentes ; antérieur à septembre 2026.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-118 | SC-134",
+   "statut_acces": "acquis (PDF du résumé lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0322",
+   "titre": "India's Technology Services – Reimagination Ahead",
+   "auteurs": "NITI Frontier Tech Hub, avec un conseil d'experts (Persistent, Genpact, Tech Mahindra, KPIT, NASSCOM, McKinsey, Goldman Sachs)",
+   "institutions": "NITI Aayog (gouvernement de l'Inde)",
+   "date_publication": "2026-02",
+   "url": "https://niti.gov.in/sites/default/files/2026-02/Technology-Services-Reimagination-Ahead.pdf",
+   "doi": "",
+   "type": "feuille de route gouvernementale (groupe de réflexion du gouvernement)",
+   "langue": "en",
+   "perimetre_geographique": "Inde",
+   "methodologie": "Feuille de route fondée sur des sources secondaires et la consultation d'experts et de dirigeants du secteur.",
+   "population_etudiee": "",
+   "conclusions_principales": "[constat officiel] La croissance du secteur a ralenti à 4-5 % par an, l'automatisation par l'IA étant citée parmi les causes. | [objectif politique] Le gouvernement promeut une main-d'œuvre hybride humains + agents IA.",
+   "limites_methodologiques": "Le document précise que les données sont secondaires ; chiffres d'emplois à risque non sourcés en détail ; conseil d'experts composé de dirigeants du secteur ; antérieur à septembre 2026.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-008 | SC-112 | SC-116 | SC-135",
+   "statut_acces": "acquis (PDF intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0323",
+   "titre": "令和8年版 情報通信白書 第Ⅰ部 特集 AIの進展がもたらす多面的影響",
+   "auteurs": "総務省 (ministère des Affaires intérieures et des Communications)",
+   "institutions": "総務省 (MIC), Japon",
+   "date_publication": "2026-07 (令和8年7月, avant-propos du ministre)",
+   "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/html/nd121130.html",
+   "doi": "",
+   "type": "livre blanc gouvernemental (enquêtes en ligne auprès des personnes et des entreprises, Japon, États-Unis, Allemagne, Chine)",
+   "langue": "ja",
+   "perimetre_geographique": "Japon (comparaison avec trois autres pays)",
+   "methodologie": "Enquêtes en ligne du MIC (2026) « 国内外における最新の情報通信技術の研究開発及びデジタル活用の動向に関する調査研究 », menées janvier-février 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré (perception déclarée)] La crainte de perdre son emploi à cause de l'IA reste relativement faible au Japon et dans les trois autres pays. | [analyse du ministère] Au Japon, l'IA générative est surtout vue comme un outil d'efficacité, pas de transformation.",
+   "limites_methodologiques": "Usage déclaré par les entreprises (au moins une fonction), pas mesure d'intensité ; perceptions individuelles ; pas de mesure d'effet sur l'emploi ; antérieur à septembre 2026.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-071 | SC-129 | SC-146",
+   "statut_acces": "acquis (pages HTML des sections lues)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0324",
+   "titre": "Managing the AI Transition: Upskilling and Reskilling Asia's Workforce in the Age of Automation (ADBI Policy Brief No. 2026-15)",
+   "auteurs": "Subhasis Bera | Ishita Bera | Dil B. Rahut",
+   "institutions": "Asian Development Bank Institute (ADBI), Banque asiatique de développement",
+   "date_publication": "2026-10-05 (en ligne ; numérotée « No. 2026-15 (September) »)",
+   "url": "https://www.adb.org/adbi/publications/managing-the-ai-transition-upskilling-and-reskilling-asias-workforce-in-the-age-of-automation",
+   "doi": "",
+   "type": "note de politique publique d'une institution régionale",
+   "langue": "en",
+   "perimetre_geographique": "Asie en développement (pays membres de la BAD)",
+   "methodologie": "Revue de littérature et recommandations ; figure sur la part d'emplois vulnérables construite à partir de ADB (2018) et OIT (2021).",
+   "population_etudiee": "",
+   "conclusions_principales": "[analyse / constat qualitatif] Dans les services informatiques et l'externalisation (Inde, Philippines), l'IA appliquée au code de base provoque des déplacements. | [prévision conditionnelle] Si l'adoption dépasse l'adaptation, la croissance se découplera de l'emploi, avec un chômage de masse des jeunes.",
+   "limites_methodologiques": "Le chiffre de 77 % repose sur des estimations de 2018 et 2021, antérieures à l'IA générative ; aucune donnée mesurée de 2026 ; le scénario de chômage de masse des jeunes est conditionnel.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-102 | SC-116 | SC-135 | SC-146",
+   "statut_acces": "acquis (PDF intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0325",
+   "titre": "Navigating Generative AI's transformations in ASEAN labour markets",
+   "auteurs": "Phu Huynh | Felix Weidenkaff",
+   "institutions": "Organisation internationale du travail (OIT), équipe d'appui technique Asie de l'Est et du Sud-Est et Pacifique ; bureau de pays Viet Nam",
+   "date_publication": "2026-04-21",
+   "url": "https://www.ilo.org/resource/article/navigating-generative-ai%E2%80%99s-transformations-asean-labour-markets",
+   "doi": "",
+   "type": "article d'analyse (série Employment in Focus) fondé sur deux rapports OIT 2026 (Philippines, Viet Nam)",
+   "langue": "en",
+   "perimetre_geographique": "ASEAN (Indonésie, Philippines, Thaïlande, Viet Nam)",
+   "methodologie": "Indice d'exposition à l'IA générative par profession de l'OIT appliqué aux enquêtes emploi nationales (dernière année disponible).",
+   "population_etudiee": "",
+   "conclusions_principales": "[analyse des auteurs] L'IA générative transformera les tâches plus qu'elle ne supprimera les emplois.",
+   "limites_methodologiques": "Mesure d'exposition potentielle, pas d'effet observé ; avis des auteurs, pas position officielle de l'OIT ; antérieur à septembre 2026.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-102 | SC-118 | SC-135",
+   "statut_acces": "acquis (page intégrale lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-05",
+   "familles_de_veille": "ASIE-2026-12-05",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -14118,6 +14700,534 @@
    "nature": "donnée d'enquête",
    "passage": "Eighty-four percent of U.S. college students agree or strongly agree with",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0304",
+   "grandeur": "Taux moyen d’adoption du code généré par IA (代码生成采纳率)",
+   "valeur": 42.61,
+   "unite": "%",
+   "territoire": "Chine (entreprises enquêtées)",
+   "periode": "2025",
+   "nature": "mesuré (enquête déclarative)",
+   "passage": "代码生成采纳率2025 年平均值为 42.61%，同比提升 55.17%，其中采纳率超过 40%的企业占比接近 40%",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0304",
+   "grandeur": "Taux moyen d’adoption du code versé au dépôt (代码入库采纳率)",
+   "valeur": 40.67,
+   "unite": "%",
+   "territoire": "Chine (entreprises enquêtées)",
+   "periode": "2025",
+   "nature": "mesuré (enquête déclarative)",
+   "passage": "代码入库采纳率 2025 年平均值为40.67%，同比增长 74.32%",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0304",
+   "grandeur": "Évolution du taux d’adoption 2023→2025",
+   "valeur": "26.81 → 42.61",
+   "unite": "%",
+   "territoire": "Chine (entreprises enquêtées)",
+   "periode": "2023-2025",
+   "nature": "mesuré (enquête déclarative)",
+   "passage": "从 2023 年至 2025 年，代码采纳率从 26.81%提升至 42.61%，开发环节的效率提升从 23.68%提升至32.63%",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0304",
+   "grandeur": "Part des entreprises où plus de 90 % des développeurs utilisent un outil d’IA",
+   "valeur": "5.71 → 27.65",
+   "unite": "% des entreprises",
+   "territoire": "Chine (entreprises enquêtées)",
+   "periode": "2024→2025",
+   "nature": "mesuré (enquête déclarative)",
+   "passage": "几乎所有开发人员（90%以上）均应用了智能开发工具的企业占比从 5.71%大幅增长至 27.65%",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0304",
+   "grandeur": "Principal obstacle cité : pénurie de talents spécialisés",
+   "valeur": 34.02,
+   "unite": "% des répondants",
+   "territoire": "Chine (entreprises enquêtées)",
+   "periode": "2025",
+   "nature": "mesuré (enquête déclarative)",
+   "passage": "一是专业人才短缺仍居首位，2025 年占比达 34.02%；二是投入成本高，短期投入产出比不明确，关注度升至 26.85%",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0305",
+   "grandeur": "Entreprises logicielles « de taille désignée » couvertes par les outils de programmation intelligente",
+   "valeur": 20000,
+   "unite": "entreprises",
+   "territoire": "Chine",
+   "periode": "objectif 2028",
+   "nature": "prévision",
+   "passage": "培育一批高水平智能编程工具和智能开发平台，推广应用覆盖 2 万家规模以上软件企业",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0305",
+   "grandeur": "Applications phares de logiciels-agents dans les secteurs clés",
+   "valeur": 100,
+   "unite": "applications",
+   "territoire": "Chine",
+   "periode": "objectif 2028",
+   "nature": "prévision",
+   "passage": "在重点行业打造 100 个智能体软件标杆应用",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0305",
+   "grandeur": "Projets open source de qualité incubés",
+   "valeur": 5,
+   "unite": "projets (au moins)",
+   "territoire": "Chine",
+   "periode": "objectif 2028",
+   "nature": "prévision",
+   "passage": "孵化 5 个以上优质开源项目",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0306",
+   "grandeur": "Besoin en mémoire HBM de V4.1 Flash par rapport à la génération précédente",
+   "valeur": 0.25,
+   "unite": "fraction (1/4)",
+   "territoire": "mondial",
+   "periode": "septembre 2026",
+   "nature": "déclaré",
+   "passage": "与上一代模型相比，对 HBM 的需求减少到 1/4，对 SSD 的需求减少到 1/8",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0306",
+   "grandeur": "Réduction cumulée du cache KV depuis le premier modèle",
+   "valeur": 437,
+   "unite": "fois",
+   "territoire": "mondial",
+   "periode": "2023-septembre 2026",
+   "nature": "déclaré",
+   "passage": "相对于初代模型，KV Cache 已经缩小了 437 倍",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0306",
+   "grandeur": "Paramètres de V4.1 Flash (activés en entrée / sortie)",
+   "valeur": "552B (8B / 16B)",
+   "unite": "paramètres",
+   "territoire": "mondial",
+   "periode": "septembre 2026",
+   "nature": "déclaré",
+   "passage": "DeepSeek V4.1 Flash 为 552B 参数的 MoE 模型，采用了全新的 Causal-Encoder-Decoder 结构，输入和输出不对称，输入激活只有 8B，输出激活 16B",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0307",
+   "grandeur": "Part des ingénieurs de Tencent couverts par CodeBuddy",
+   "valeur": "> 90",
+   "unite": "%",
+   "territoire": "Tencent",
+   "periode": "2025-2026",
+   "nature": "déclaré",
+   "passage": "The deployment of Tencent's CodeBuddy assistant has successfully covered over 90% of engineers",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0307",
+   "grandeur": "Part du nouveau code généré par IA chez Tencent",
+   "valeur": 50,
+   "unite": "%",
+   "territoire": "Tencent",
+   "periode": "2025-2026",
+   "nature": "déclaré",
+   "passage": "with 50% of new code being AI-generated, leading to a 40% reduction in coding time",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0307",
+   "grandeur": "Gain d’efficacité global de la R&D",
+   "valeur": 20,
+   "unite": "%",
+   "territoire": "Tencent",
+   "periode": "2025-2026",
+   "nature": "déclaré",
+   "passage": "a 20% increase in overall R&D efficiency.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0309",
+   "grandeur": "Taux de chômage urbain enquêté",
+   "valeur": 5.1,
+   "unite": "%",
+   "territoire": "Chine urbaine",
+   "periode": "octobre 2026",
+   "nature": "mesuré",
+   "passage": "10月份，全国城镇调查失业率为5.1%，比上月下降0.1个百分点。",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0309",
+   "grandeur": "Taux de chômage urbain moyen",
+   "valeur": 5.2,
+   "unite": "%",
+   "territoire": "Chine urbaine",
+   "periode": "janvier-octobre 2026",
+   "nature": "mesuré",
+   "passage": "1—10月份，全国城镇调查失业率平均值为5.2%，与上年同期持平。",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0309",
+   "grandeur": "Durée hebdomadaire moyenne du travail des salariés des entreprises",
+   "valeur": 48.3,
+   "unite": "heures",
+   "territoire": "Chine",
+   "periode": "octobre 2026",
+   "nature": "mesuré",
+   "passage": "全国企业就业人员周平均工作时间为48.3小时。",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0309",
+   "grandeur": "Croissance de la production de robots industriels",
+   "valeur": 26.0,
+   "unite": "% sur un an",
+   "territoire": "Chine",
+   "periode": "octobre 2026",
+   "nature": "mesuré",
+   "passage": "3D打印设备、锂离子电池、工业机器人产品产量同比分别增长85.9%、30.0%、26.0%。",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0310",
+   "grandeur": "Taux de chômage urbain moyen",
+   "valeur": 5.2,
+   "unite": "%",
+   "territoire": "Chine urbaine",
+   "periode": "T1-T3 2026",
+   "nature": "mesuré",
+   "passage": "前三季度，全国城镇调查失业率平均值为5.2%，与上年同期持平",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0310",
+   "grandeur": "Taux de chômage des 30-59 ans",
+   "valeur": 4.1,
+   "unite": "%",
+   "territoire": "Chine urbaine",
+   "periode": "T1-T3 2026 (moyenne)",
+   "nature": "mesuré",
+   "passage": "前三季度，城镇30—59岁劳动力失业率平均值为4.1%",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0311",
+   "grandeur": "Utilisateurs d'IA générative",
+   "valeur": 700000000,
+   "unite": "personnes (plus de)",
+   "territoire": "Chine",
+   "periode": "fin du 1er semestre 2026",
+   "nature": "déclaré (estimation)",
+   "passage": "据测算，截至 2026 年上半年我国生成式人工智能用户规模突破 7 亿人，普及率超 50%。",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0311",
+   "grandeur": "Part des utilisateurs qui s'en servent pour des comptes rendus, procès-verbaux, présentations",
+   "valeur": 32.5,
+   "unite": "% des utilisateurs",
+   "territoire": "Chine",
+   "periode": "décembre 2025",
+   "nature": "mesuré (enquête)",
+   "passage": "占比分别为 47.8%、37.6%和 32.5%。",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0311",
+   "grandeur": "Taux d'adoption de l'IA dans les entreprises manufacturières au-dessus du seuil",
+   "valeur": 30,
+   "unite": "% (plus de)",
+   "territoire": "Chine",
+   "periode": "mi-2026",
+   "nature": "déclaré",
+   "passage": "规上制造业企业人工智能技术应用普及率已超过三成",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0311",
+   "grandeur": "Puissance de calcul intelligente",
+   "valeur": 2185,
+   "unite": "EFLOPS",
+   "territoire": "Chine",
+   "periode": "juin 2026",
+   "nature": "déclaré",
+   "passage": "我国智能算力规模达 2185EFLOPS",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0315",
+   "grandeur": "Baisse de l'emploi des 15-29 ans",
+   "valeur": "-285 000",
+   "unite": "emplois",
+   "territoire": "Corée du Sud",
+   "periode": "juin 2022 - juin 2026",
+   "nature": "mesuré",
+   "passage": "Between June 2022 and June 2026, youth employment fell by 285,000, with high-exposure industries accounting for 268,000, or 94%, of the decline.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0315",
+   "grandeur": "Part de la baisse dans les branches très exposées à l'IA",
+   "valeur": "94",
+   "unite": "%",
+   "territoire": "Corée du Sud",
+   "periode": "juin 2022 - juin 2026",
+   "nature": "mesuré",
+   "passage": "지난 4년간 청년층 일자리는 28.5만개 감소하였으며, 이 가운데 26.8만개(기여율 94%)가 AI 고노출 업종이다.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0315",
+   "grandeur": "Baisse de l'emploi des jeunes dans la programmation informatique",
+   "valeur": "-16,6",
+   "unite": "%",
+   "territoire": "Corée du Sud",
+   "periode": "juin 2022 - juin 2026",
+   "nature": "mesuré",
+   "passage": "Sharp declines occurred in information services (-31.4%), publishing (-27.4%), computer programming (-16.6%) and professional services (-11.6%).",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0315",
+   "grandeur": "Écart de chômage diplômés du supérieur / non-diplômés (jeunes)",
+   "valeur": "7,0 contre 5,4",
+   "unite": "% (taux de chômage moyen)",
+   "territoire": "Corée du Sud",
+   "periode": "depuis novembre 2022",
+   "nature": "mesuré",
+   "passage": "Since November 2022, the unemployment rate has averaged 7.0% among young people with a bachelor’s degree or higher, compared with 5.4% among those without one—a gap of 1.6 percentage points.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0315",
+   "grandeur": "Part de la population utilisant l'IA au travail",
+   "valeur": "51,8 (Corée) contre 26,5 (États-Unis)",
+   "unite": "%",
+   "territoire": "Corée du Sud, États-Unis",
+   "periode": "2025",
+   "nature": "mesuré (enquête citée)",
+   "passage": "In Korea, the share of people using AI for work purposes reached 51.8% as of 2025, already exceeding half and about twice the U.S. level of 26.5%1.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0316",
+   "grandeur": "Réduction du temps de travail liée à l'adoption de l'IA",
+   "valeur": "3,8 (env. 1,5 h/semaine)",
+   "unite": "%",
+   "territoire": "Corée du Sud",
+   "periode": "trois premières années d'adoption",
+   "nature": "mesuré (estimation économétrique)",
+   "passage": "The analysis shows that AI adoption reduces average work time by 3.8 percent, equivalent to approximately 1.5 hours per week.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0316",
+   "grandeur": "Gain de productivité potentiel",
+   "valeur": "1,0",
+   "unite": "%",
+   "territoire": "Corée du Sud",
+   "periode": "trois premières années",
+   "nature": "estimation conditionnelle",
+   "passage": "Assuming that all time savings are reallocated to productive activities, the implied potential productivity gain is estimated at approximately 1.0 percent.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0317",
+   "grandeur": "Licenciements économiques",
+   "valeur": "4 620",
+   "unite": "travailleurs",
+   "territoire": "Singapour",
+   "periode": "2e trimestre 2026",
+   "nature": "mesuré",
+   "passage": "Of the 4,620 workers retrenched in the second quarter of 2026, around three in four were retrenched due to business reorganisation or restructuring. The proportion of retrenchments due to a cyclical downturn remained low at 4.9%.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0317",
+   "grandeur": "Taux de retour à l'emploi à six mois des résidents licenciés",
+   "valeur": "60,7 puis 54,9",
+   "unite": "%",
+   "territoire": "Singapour",
+   "periode": "T1 puis T2 2026",
+   "nature": "mesuré",
+   "passage": "Re-entry outcomes have softened, with the proportion of retrenched residents returning to employment within six months declining from 60.7% in the first quarter to 54.9% in the second quarter of this year.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0317",
+   "grandeur": "Part des diplômés du supérieur parmi les résidents licenciés",
+   "valeur": "51,0 (2021) puis 66,4 (2025)",
+   "unite": "%",
+   "territoire": "Singapour",
+   "periode": "2021-2025",
+   "nature": "mesuré",
+   "passage": "In terms of educational level, degree holders remained the largest group, with their share increasing from 51.0% in 2021 to 66.4% in 2025 among retrenched residents.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0318",
+   "grandeur": "Part des licenciements dus à réorganisation ou restructuration",
+   "valeur": "74",
+   "unite": "%",
+   "territoire": "Singapour",
+   "periode": "1er trimestre 2026",
+   "nature": "mesuré",
+   "passage": "In 1Q 2026, business reorganisation or restructuring remained the predominant reason for retrenchments, accounting for 74% of all retrenchments. Reorganisation or restructuring may include reasons such as technological change or AI adoption, amongst other things.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0318",
+   "grandeur": "Incidence des licenciements chez les cadres et techniciens (PMET)",
+   "valeur": "2,6",
+   "unite": "pour 1 000 salariés résidents",
+   "territoire": "Singapour",
+   "periode": "1er trimestre 2026",
+   "nature": "mesuré",
+   "passage": "In 1Q 2026, professionals, managers, executives and technicians (PMETs) continued to have the highest retrenchment incidence at 2.6 retrenched per 1,000 resident employees",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0320",
+   "grandeur": "Croissance des effectifs des entreprises technologiques indiennes",
+   "valeur": "+1,3 (après +0,7)",
+   "unite": "% sur un trimestre",
+   "territoire": "Inde",
+   "periode": "T2 de l'exercice 2027 (juillet-septembre 2026)",
+   "nature": "déclaré par les entreprises (agrégé par NASSCOM)",
+   "passage": "The overall Indian tech headcount witnessed an increase of 1.3% q-o-q following a growth of 0.7% last quarter.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0320",
+   "grandeur": "Croissance du chiffre d'affaires",
+   "valeur": "+1,9",
+   "unite": "% sur un trimestre",
+   "territoire": "Inde",
+   "periode": "T2 exercice 2027",
+   "nature": "déclaré par les entreprises",
+   "passage": "Indian tech revenues grew 1.9% q-o-q and 4.2% in Q2FY27in reported currency terms.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0320",
+   "grandeur": "Revenus des pure players BPM",
+   "valeur": "+4,3",
+   "unite": "% sur un trimestre",
+   "territoire": "Inde",
+   "periode": "T2 exercice 2027",
+   "nature": "déclaré par les entreprises",
+   "passage": "Pure-play BPM revenues grew by +4.3% q-o-q, while net margins improved sequentially.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0321",
+   "grandeur": "Emploi direct du secteur technologique",
+   "valeur": "~6 millions, +2,3 %, +135 000 nets",
+   "unite": "emplois",
+   "territoire": "Inde",
+   "periode": "exercice 2026 (estimé)",
+   "nature": "prévision / estimation",
+   "passage": "Direct tech sector employment is projected to reach ~6 mn in FY26E, up 2.3% compared to last year, reflecting net addition of 135,000 employees.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0322",
+   "grandeur": "Professionnels de la tech à risque de perturbation par l'IA",
+   "valeur": "7,5 à 8",
+   "unite": "millions de personnes",
+   "territoire": "Inde",
+   "periode": "horizon non précisé (feuille de route 2035)",
+   "nature": "prévision",
+   "passage": "India will have substantial number of technology professionals, estimated to be between 7.5 million and 8 million individuals, mainly in entry and junior positions and at a significant risk of disruption caused by AI.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0322",
+   "grandeur": "Emplois à risque protégeables par la reconversion",
+   "valeur": "1,5",
+   "unite": "million d'emplois",
+   "territoire": "Inde",
+   "periode": "horizon non précisé",
+   "nature": "objectif politique / prévision",
+   "passage": "India will need to consider how to reskill and redeploy these workers, doing so can help protect about 1.5 million at-risk industry jobs.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0322",
+   "grandeur": "Objectif de chiffre d'affaires du secteur",
+   "valeur": "750 à 850",
+   "unite": "milliards de dollars par an",
+   "territoire": "Inde",
+   "periode": "2035",
+   "nature": "objectif politique",
+   "passage": "the sector needs to aim to achieve $750–850 billion in annual revenue by 2035 to sustain a 7–8 percent share of GDP and expanding its global market share beyond 25 percent.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0323",
+   "grandeur": "Part des entreprises japonaises utilisant l'IA générative dans au moins une fonction",
+   "valeur": "86,4",
+   "unite": "%",
+   "territoire": "Japon",
+   "periode": "janvier-février 2026",
+   "nature": "déclaré par les entreprises (enquête)",
+   "passage": "自社の何らかの業務で生成AIを利用している旨を回答した割合は、日本において86.4%であった。",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0323",
+   "grandeur": "Effet attendu « résorption du manque de personnel »",
+   "valeur": "26,8 (contre 61,6 pour l'efficacité)",
+   "unite": "% des entreprises",
+   "territoire": "Japon",
+   "periode": "2026",
+   "nature": "déclaré par les entreprises",
+   "passage": "日本では「作業時間の短縮などによる業務の効率化」と回答した割合が61.6%と最も高く、これに続く「品質管理の精度向上やパーソナライズなどによる製品・サービスの質の向上」の回答割合（32.2%）や「人員不足の解消」の回答割合（26.8%）を大きく上回った。",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0324",
+   "grandeur": "Part maximale d'emplois très vulnérables à l'automatisation dans certaines économies asiatiques",
+   "valeur": "jusqu'à 77 (Chine 77, Philippines 76, Inde 69)",
+   "unite": "% de l'emploi",
+   "territoire": "Asie en développement",
+   "periode": "estimations ADB 2018 / OIT 2021",
+   "nature": "prévision (estimation d'exposition)",
+   "passage": "With up to 77% of jobs in some Asian economies highly vulnerable to automation, developing member countries (DMCs) risk losing their traditional labor advantage.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0325",
+   "grandeur": "Part des emplois exposés à l'IA générative",
+   "valeur": "21 à 28",
+   "unite": "% des emplois",
+   "territoire": "pays de l'ASEAN avec données comparables",
+   "periode": "dernière année disponible",
+   "nature": "prévision (estimation d'exposition)",
+   "passage": "Across ASEAN countries with comparable data, 21–28 per cent of jobs are exposed to GenAI (Figure 1).",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0325",
+   "grandeur": "Part des emplois dans la catégorie d'exposition la plus élevée",
+   "valeur": "3 à 4 (moins de 2 au Viet Nam)",
+   "unite": "% des emplois",
+   "territoire": "Indonésie, Philippines, Thaïlande, Viet Nam",
+   "periode": "dernière année disponible",
+   "nature": "prévision (estimation d'exposition)",
+   "passage": "Despite public attention to potential risks, only a small share of jobs – 3 to 4 per cent in Indonesia, Philippines and Thailand and less than 2 per cent in Viet Nam – fall into the highest GenAI exposure category with the elevated risk of job displacement.",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -17864,6 +18974,474 @@
    "scenario": "SC-076",
    "lien": "documente",
    "explication": "Protection des femmes et des mineurs contre des préjudices liés à des usages de l'IA générative."
+  },
+  {
+   "document": "DOC-VEI-0304",
+   "scenario": "SC-146",
+   "lien": "renforce",
+   "explication": "Mesure chinoise indépendante des sources américaines : en 2025 déjà, plus de 40 % du code proposé par l’IA est accepté en moyenne et la diffusion des outils devient quasi totale dans un quart des entreprises."
+  },
+  {
+   "document": "DOC-VEI-0304",
+   "scenario": "SC-008",
+   "lien": "renforce",
+   "explication": "L’institution publique de référence décrit explicitement le passage à un modèle où l’IA exécute et l’humain relit."
+  },
+  {
+   "document": "DOC-VEI-0304",
+   "scenario": "SC-111",
+   "lien": "renforce",
+   "explication": "La prévision des « pan-développeurs » et la fin du modèle centralisé de fourniture logicielle vont dans le sens d’un logiciel produit et payé à l’usage plutôt qu’au poste."
+  },
+  {
+   "document": "DOC-VEI-0304",
+   "scenario": "SC-112",
+   "lien": "nuance",
+   "explication": "Le premier obstacle déclaré par les entreprises est la pénurie de talents, pas l’excédent de développeurs."
+  },
+  {
+   "document": "DOC-VEI-0305",
+   "scenario": "SC-146",
+   "lien": "renforce",
+   "explication": "La bascule du code devient une politique industrielle d’État en Chine, avec des cibles chiffrées pour 2028."
+  },
+  {
+   "document": "DOC-VEI-0305",
+   "scenario": "SC-061",
+   "lien": "renforce",
+   "explication": "Le plan vise à « s’emparer du sommet de la chaîne de valeur mondiale » du logiciel, inscrivant la programmation par IA dans la rivalité technologique."
+  },
+  {
+   "document": "DOC-VEI-0305",
+   "scenario": "SC-003",
+   "lien": "renforce",
+   "explication": "Le logiciel assisté par IA devient un levier explicite de la course technologique nationale."
+  },
+  {
+   "document": "DOC-VEI-0305",
+   "scenario": "SC-027",
+   "lien": "renforce",
+   "explication": "Le plan fixe des objectifs open source (projets, communautés à rayonnement international)."
+  },
+  {
+   "document": "DOC-VEI-0305",
+   "scenario": "SC-008",
+   "lien": "renforce",
+   "explication": "L’objectif affiché est le développement autonome « au niveau du projet et du processus complet » par des agents."
+  },
+  {
+   "document": "DOC-VEI-0305",
+   "scenario": "SC-112",
+   "lien": "nuance",
+   "explication": "L’État anticipe un risque pour l’emploi et prescrit reconversion et évaluation, ce qui signale une inquiétude sans en mesurer l’ampleur."
+  },
+  {
+   "document": "DOC-VEI-0306",
+   "scenario": "SC-007",
+   "lien": "renforce",
+   "explication": "La baisse revendiquée des besoins mémoire (HBM ÷4) et le remplacement du modèle phare par un petit modèle moins cher illustrent la chute du coût de l’intelligence pour les agents."
+  },
+  {
+   "document": "DOC-VEI-0306",
+   "scenario": "SC-027",
+   "lien": "renforce",
+   "explication": "Les modèles sont publiés en poids ouverts et ajustés pour les agents de code du marché."
+  },
+  {
+   "document": "DOC-VEI-0306",
+   "scenario": "SC-061",
+   "lien": "nuance",
+   "explication": "DeepSeek lui-même reconnaît un écart avec le meilleur modèle américain en mode réflexion : rattrapage rapide mais pas parité revendiquée."
+  },
+  {
+   "document": "DOC-VEI-0306",
+   "scenario": "SC-146",
+   "lien": "renforce",
+   "explication": "Un laboratoire chinois de premier plan code désormais en interne avec son propre agent."
+  },
+  {
+   "document": "DOC-VEI-0307",
+   "scenario": "SC-146",
+   "lien": "renforce",
+   "explication": "Un des plus grands employeurs de développeurs chinois revendique la moitié du nouveau code produite par IA."
+  },
+  {
+   "document": "DOC-VEI-0307",
+   "scenario": "SC-021",
+   "lien": "renforce",
+   "explication": "Tencent revendique plus de 1000 agents internes et CodeBuddy pour presque tous ses ingénieurs."
+  },
+  {
+   "document": "DOC-VEI-0307",
+   "scenario": "SC-001",
+   "lien": "nuance",
+   "explication": "Un gain de productivité global de 20 % malgré 50 % de code généré montre que l’écriture du code n’est pas le goulot principal."
+  },
+  {
+   "document": "DOC-VEI-0308",
+   "scenario": "SC-130",
+   "lien": "renforce",
+   "explication": "L'État fait du rythme de diffusion de l'IA un choix collectif explicite, subordonné à l'emploi."
+  },
+  {
+   "document": "DOC-VEI-0308",
+   "scenario": "SC-142",
+   "lien": "renforce",
+   "explication": "Il demande de ralentir et doser l'IA dans les secteurs à forte main-d'œuvre : le temps humain est un paramètre politique."
+  },
+  {
+   "document": "DOC-VEI-0308",
+   "scenario": "SC-137",
+   "lien": "nuance",
+   "explication": "Le texte vise les abus d'algorithmes en gestion RH (vie privée, droit au repos) sans viser explicitement la surveillance des salariés."
+  },
+  {
+   "document": "DOC-VEI-0308",
+   "scenario": "SC-118",
+   "lien": "nuance",
+   "explication": "Le texte reconnaît un effet de remplacement à « atténuer » mais ne fournit aucune mesure de destructions."
+  },
+  {
+   "document": "DOC-VEI-0308",
+   "scenario": "SC-061",
+   "lien": "renforce",
+   "explication": "Le texte s'inscrit dans la stratégie « IA+ » et la course industrielle, avec ancrage open source et fonds d'investissement publics."
+  },
+  {
+   "document": "DOC-VEI-0309",
+   "scenario": "SC-129",
+   "lien": "renforce",
+   "explication": "Le chômage agrégé est stable sur un an malgré la diffusion de l'IA et des robots."
+  },
+  {
+   "document": "DOC-VEI-0309",
+   "scenario": "SC-118",
+   "lien": "renforce",
+   "explication": "Aucune destruction d'emplois n'apparaît dans les agrégats officiels."
+  },
+  {
+   "document": "DOC-VEI-0309",
+   "scenario": "SC-101",
+   "lien": "nuance",
+   "explication": "La forte croissance de la production robotique et high-tech coexiste avec une durée du travail élevée (48,3 h), sans signe de gain de temps pour les salariés."
+  },
+  {
+   "document": "DOC-VEI-0310",
+   "scenario": "SC-112",
+   "lien": "nuance",
+   "explication": "Le chômage des jeunes reste élevé mais sa hausse estivale est moindre qu'en 2025 ; aucune disparition mesurée du premier emploi."
+  },
+  {
+   "document": "DOC-VEI-0310",
+   "scenario": "SC-118",
+   "lien": "renforce",
+   "explication": "L'emploi dans le logiciel et l'informatique, secteurs les plus exposés à l'IA, augmente nettement selon le BNS."
+  },
+  {
+   "document": "DOC-VEI-0310",
+   "scenario": "SC-134",
+   "lien": "nuance",
+   "explication": "Pas de gel d'embauche visible dans les agrégats, même si la note ne donne pas de flux d'embauche."
+  },
+  {
+   "document": "DOC-VEI-0311",
+   "scenario": "SC-142",
+   "lien": "renforce",
+   "explication": "Plus de la moitié de la population utilise l'IA générative, mais l'industrie n'en est qu'à un peu plus de 30 % d'adoption : diffusion rapide côté usagers, plus lente côté production."
+  },
+  {
+   "document": "DOC-VEI-0311",
+   "scenario": "SC-027",
+   "lien": "renforce",
+   "explication": "Les agents de bureau open source déclenchent la vague d'offres chinoises en 2026."
+  },
+  {
+   "document": "DOC-VEI-0311",
+   "scenario": "SC-066",
+   "lien": "renforce",
+   "explication": "Le rapport met en avant 2 185 EFLOPS et un premier supercluster de 100 000 cartes entièrement national."
+  },
+  {
+   "document": "DOC-VEI-0311",
+   "scenario": "SC-118",
+   "lien": "nuance",
+   "explication": "Le CNNIC évoque des licenciements liés à l'IA mais n'en documente aucun en Chine."
+  },
+  {
+   "document": "DOC-VEI-0312",
+   "scenario": "SC-130",
+   "lien": "renforce",
+   "explication": "L'emploi est posé en contrainte prioritaire de la politique technologique."
+  },
+  {
+   "document": "DOC-VEI-0312",
+   "scenario": "SC-123",
+   "lien": "nuance",
+   "explication": "Le plan affirme l'effet créateur d'emplois de l'IA comme objectif, sans chiffrage."
+  },
+  {
+   "document": "DOC-VEI-0313",
+   "scenario": "SC-112",
+   "lien": "nuance",
+   "explication": "Pas de disparition mesurée du premier emploi en Chine à ce stade, mais la question est posée comme prioritaire."
+  },
+  {
+   "document": "DOC-VEI-0313",
+   "scenario": "SC-118",
+   "lien": "renforce",
+   "explication": "Les études chinoises trouvent une croissance nette de la demande de recrutement liée à l'IA."
+  },
+  {
+   "document": "DOC-VEI-0313",
+   "scenario": "SC-134",
+   "lien": "fragilise",
+   "explication": "Les données chinoises ne montrent pas de gel d'embauche, plutôt un relèvement des exigences."
+  },
+  {
+   "document": "DOC-VEI-0314",
+   "scenario": "SC-137",
+   "lien": "nuance",
+   "explication": "La Chine encadre le management algorithmique des travailleurs de plateforme, mais pas la surveillance des salariés en général."
+  },
+  {
+   "document": "DOC-VEI-0314",
+   "scenario": "SC-067",
+   "lien": "nuance",
+   "explication": "Le contrôle algorithmique du travail est reconnu comme problème et soumis à revue humaine."
+  },
+  {
+   "document": "DOC-VEI-0314",
+   "scenario": "SC-130",
+   "lien": "renforce",
+   "explication": "La gouvernance des algorithmes de travail est traitée comme un choix réglementaire collectif."
+  },
+  {
+   "document": "DOC-VEI-0315",
+   "scenario": "SC-112",
+   "lien": "renforce",
+   "explication": "Mesure administrative d'une baisse de 285 000 emplois de jeunes concentrée à 94 % dans les branches exposées, y compris la programmation."
+  },
+  {
+   "document": "DOC-VEI-0315",
+   "scenario": "SC-134",
+   "lien": "renforce",
+   "explication": "La baisse vient à la fois de moins d'embauches et de plus de sorties, ce qui ressemble à un gel des flux d'entrée."
+  },
+  {
+   "document": "DOC-VEI-0315",
+   "scenario": "SC-146",
+   "lien": "renforce",
+   "explication": "La programmation informatique perd 16,6 % de ses jeunes salariés en quatre ans, signe asiatique de la bascule du code."
+  },
+  {
+   "document": "DOC-VEI-0315",
+   "scenario": "SC-118",
+   "lien": "nuance",
+   "explication": "L'emploi total des branches exposées ne s'effondre pas : les plus âgés y gagnent des emplois, c'est une réallocation par âge."
+  },
+  {
+   "document": "DOC-VEI-0315",
+   "scenario": "SC-129",
+   "lien": "nuance",
+   "explication": "Les auteurs refusent l'attribution causale à l'IA seule et parlent d'accélération de tendances préexistantes."
+  },
+  {
+   "document": "DOC-VEI-0316",
+   "scenario": "SC-101",
+   "lien": "nuance",
+   "explication": "Gain de temps individuel mesuré mais productivité réalisée quasi nulle à trois ans."
+  },
+  {
+   "document": "DOC-VEI-0316",
+   "scenario": "SC-129",
+   "lien": "renforce",
+   "explication": "Pas encore de rupture visible dans la production malgré une diffusion rapide."
+  },
+  {
+   "document": "DOC-VEI-0316",
+   "scenario": "SC-146",
+   "lien": "nuance",
+   "explication": "Les tâches cognitives dont la programmation s'accélèrent, sans gain de production agrégé mesuré."
+  },
+  {
+   "document": "DOC-VEI-0317",
+   "scenario": "SC-118",
+   "lien": "nuance",
+   "explication": "Le marché du travail continue de croître, mais les licenciements montent dans l'information-communication et la finance."
+  },
+  {
+   "document": "DOC-VEI-0317",
+   "scenario": "SC-129",
+   "lien": "renforce",
+   "explication": "Le ministère ne peut pas attribuer les licenciements à l'IA et dit que peu d'entreprises adoptantes réduisent leurs effectifs."
+  },
+  {
+   "document": "DOC-VEI-0317",
+   "scenario": "SC-134",
+   "lien": "renforce",
+   "explication": "Le recul du retour à l'emploi chez les moins de 30 ans et dans les TIC signale un ralentissement des embauches."
+  },
+  {
+   "document": "DOC-VEI-0317",
+   "scenario": "SC-112",
+   "lien": "nuance",
+   "explication": "Signal compatible avec la disparition du premier emploi, mais sans lien causal avec l'IA établi par le ministère."
+  },
+  {
+   "document": "DOC-VEI-0318",
+   "scenario": "SC-118",
+   "lien": "renforce",
+   "explication": "Incidence des licenciements de cadres dans la fourchette non récessive d'avant 2020."
+  },
+  {
+   "document": "DOC-VEI-0318",
+   "scenario": "SC-129",
+   "lien": "renforce",
+   "explication": "L'appareil statistique ne permet pas encore de voir une rupture attribuable à l'IA."
+  },
+  {
+   "document": "DOC-VEI-0319",
+   "scenario": "SC-146",
+   "lien": "renforce",
+   "explication": "La fédération indienne reconnaît que l'IA comprime l'effort de code routinier et la maintenance applicative."
+  },
+  {
+   "document": "DOC-VEI-0319",
+   "scenario": "SC-112",
+   "lien": "renforce",
+   "explication": "Elle écrit que l'IA comprime les postes débutants du premier exportateur mondial de services informatiques."
+  },
+  {
+   "document": "DOC-VEI-0319",
+   "scenario": "SC-021",
+   "lien": "renforce",
+   "explication": "L'orchestration d'agents devient une ligne de service à part entière."
+  },
+  {
+   "document": "DOC-VEI-0319",
+   "scenario": "SC-111",
+   "lien": "nuance",
+   "explication": "Passage de la vente d'heures d'effort à la vente de valeur, proche d'une facturation au résultat plutôt qu'au siège."
+  },
+  {
+   "document": "DOC-VEI-0319",
+   "scenario": "SC-135",
+   "lien": "nuance",
+   "explication": "Le modèle indien fondé sur le coût du travail est sous pression, mais NASSCOM soutient que la logique d'externalisation demeure."
+  },
+  {
+   "document": "DOC-VEI-0320",
+   "scenario": "SC-118",
+   "lien": "renforce",
+   "explication": "Pas de destruction nette d'emplois visible dans les grandes entreprises indiennes au troisième trimestre 2026."
+  },
+  {
+   "document": "DOC-VEI-0320",
+   "scenario": "SC-146",
+   "lien": "nuance",
+   "explication": "Au moment où plus de 40 % des pull requests sont lancées par un agent aux États-Unis, les effectifs indiens progressent encore."
+  },
+  {
+   "document": "DOC-VEI-0320",
+   "scenario": "SC-134",
+   "lien": "fragilise",
+   "explication": "Les effectifs agrégés accélèrent au lieu de geler, même si la composition par ancienneté n'est pas connue."
+  },
+  {
+   "document": "DOC-VEI-0321",
+   "scenario": "SC-118",
+   "lien": "renforce",
+   "explication": "Le secteur reste créateur net d'emplois (+135 000) sur l'exercice 2026."
+  },
+  {
+   "document": "DOC-VEI-0321",
+   "scenario": "SC-134",
+   "lien": "nuance",
+   "explication": "La croissance des effectifs (2,3 %) est inférieure à celle du chiffre d'affaires (6,1 %), ce qui ralentit les flux sans les geler."
+  },
+  {
+   "document": "DOC-VEI-0322",
+   "scenario": "SC-112",
+   "lien": "renforce",
+   "explication": "Le gouvernement indien situe le risque d'abord sur les postes débutants et juniors (7,5 à 8 millions)."
+  },
+  {
+   "document": "DOC-VEI-0322",
+   "scenario": "SC-008",
+   "lien": "renforce",
+   "explication": "Il propose des « effectifs d'agents IA » par domaine qui se substitueraient à des dépenses de main-d'œuvre."
+  },
+  {
+   "document": "DOC-VEI-0322",
+   "scenario": "SC-135",
+   "lien": "renforce",
+   "explication": "Le pays risque de perdre son avantage de coût sans dividende si la transition n'est pas faite."
+  },
+  {
+   "document": "DOC-VEI-0322",
+   "scenario": "SC-116",
+   "lien": "nuance",
+   "explication": "La feuille de route vise à transformer le choc en montée en valeur, sans garantie."
+  },
+  {
+   "document": "DOC-VEI-0323",
+   "scenario": "SC-071",
+   "lien": "nuance",
+   "explication": "Dans un pays en déclin démographique, 26,8 % des entreprises attendent de l'IA qu'elle comble le manque de personnel, loin derrière l'efficacité."
+  },
+  {
+   "document": "DOC-VEI-0323",
+   "scenario": "SC-129",
+   "lien": "renforce",
+   "explication": "Diffusion large (86,4 %) mais usages surtout bureautiques, sans rupture d'emploi documentée."
+  },
+  {
+   "document": "DOC-VEI-0323",
+   "scenario": "SC-146",
+   "lien": "nuance",
+   "explication": "Le livre blanc japonais ne fait pas du code le cœur de l'usage : comptes rendus et courriels dominent."
+  },
+  {
+   "document": "DOC-VEI-0324",
+   "scenario": "SC-135",
+   "lien": "renforce",
+   "explication": "Le modèle de croissance asiatique fondé sur le travail bon marché et l'externalisation est décrit comme menacé."
+  },
+  {
+   "document": "DOC-VEI-0324",
+   "scenario": "SC-102",
+   "lien": "renforce",
+   "explication": "Estimation d'exposition très élevée, mais fondée sur des données de 2018-2021."
+  },
+  {
+   "document": "DOC-VEI-0324",
+   "scenario": "SC-146",
+   "lien": "renforce",
+   "explication": "Le codage de base est cité parmi les tâches où l'IA provoque des déplacements en Inde et aux Philippines."
+  },
+  {
+   "document": "DOC-VEI-0324",
+   "scenario": "SC-116",
+   "lien": "fragilise",
+   "explication": "Le scénario décrit risque de rattrapage interrompu plutôt qu'accéléré pour les pays en développement."
+  },
+  {
+   "document": "DOC-VEI-0325",
+   "scenario": "SC-102",
+   "lien": "nuance",
+   "explication": "Exposition de 21 à 28 % en ASEAN, et 3 à 4 % seulement au niveau de risque le plus élevé, loin de 40 %."
+  },
+  {
+   "document": "DOC-VEI-0325",
+   "scenario": "SC-135",
+   "lien": "nuance",
+   "explication": "Les Philippines, très spécialisées en IT-BPM, sont en haut de la fourchette d'exposition."
+  },
+  {
+   "document": "DOC-VEI-0325",
+   "scenario": "SC-118",
+   "lien": "renforce",
+   "explication": "L'OIT prévoit une transformation des tâches plutôt qu'une destruction nette."
   }
  ],
  "acteurs_connaissances": [
@@ -23811,6 +25389,96 @@
    "cause": "Lightcast : aucune publication datée de la période repérée sur la page de recherche",
    "famille_de_veille": "NUIT12-2026-12-05",
    "date": "2026-12-05"
+  },
+  {
+   "url": "https://data.stats.gov.cn/easyquery.htm?zb=A0E01",
+   "cause": "403 Forbidden (pare-feu applicatif) : impossible de lire le taux de chômage des 16-24 ans hors étudiants pour septembre-octobre 2026 ; les 17,2 % pour octobre relayés par la presse (World Journal, Jiemian) ne sont pas confirmés par une source primaire lue.",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://kanzhun.gcs-web.com/news-releases/news-release-details/kanzhun-limited-announces-first-quarter-2026-financial-results",
+   "cause": "403 Forbidden : communiqué de BOSS Zhipin (Kanzhun) inaccessible ; la hausse de 10,9 % des offres actives d’ingénieurs logiciel (janv.-avr. 2026) n’est connue que par Caixin et des résumés de conférence.",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://www.liepin.com (rapport 《AI时代程序员转型趋势报告》, 24/10/2026)",
+   "cause": "Aucune publication primaire de Liepin trouvée (probablement diffusée sur WeChat) ; chiffres connus seulement par la presse : 26,4 % de programmeurs en réorientation, offres de postes de programmeur traditionnels -8 % sur un an, nouveaux postes techniques +20,4 %.",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202609301830015410_1.pdf (CAICT, 《驾驭工程：赋能智能原生软件工程研究报告（2026年）》, sept. 2026)",
+   "cause": "Rapport introuvable sur caict.ac.cn ; seule une copie miroir (Eastmoney) et des articles de presse existent (67,3 % des entreprises logicielles ayant mis l’IA en production à mai 2026) ; non cité faute de source primaire lue.",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://finance.sina.cn/2026-06-05/detail-iniaiqkv1838867.d.html",
+   "cause": "Source secondaire (presse) : propos de Tang Daosheng, Tencent, 05/06/2026, « 今年腾讯大部分代码都是由 AI生成 » ; aucune transcription officielle Tencent trouvée.",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://www.vals.ai/benchmarks/swebench",
+   "cause": "Classement tiers américain, non chinois, et marqué archivé (banc saturé) ; non retenu. Scores de modèles chinois (DeepSeek, GLM, Kimi, Qwen) sur SWE-bench Verified non vérifiés sur pages primaires des laboratoires.",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://www.stats.gov.cn/sj/zxfb/ (communiqué « 2026年10月份分年龄组失业率 »)",
+   "cause": "Communiqué mensuel du chômage par âge (16-24 ans) d'octobre 2026 non trouvé sur stats.gov.cn ; le chiffre de 17,2 % n'est connu que par la presse (jiemian, worldjournal), donc non cité.",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/zcfg/SYzhengqiuyijian/",
+   "cause": "Texte officiel du projet 《新就业形态劳动者权益保障办法（征求意见稿）》 non obtenu (page sans contenu exploitable) ; remplacé par la dépêche Xinhua, signalée comme seconde main.",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202610221830801313_1.pdf",
+   "cause": "Rapport CAICT « 2026 人工智能产业十大关键词 » (octobre 2026) : téléchargement vide.",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://www.cnnic.cn/",
+   "cause": "PDF du rapport CNNIC IA générative 2026 non trouvé sur le site officiel ; lu via une copie tierce.",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://news.10jqka.com.cn/20261010/c680551212.shtml",
+   "cause": "Déclarations du vice-ministre Li Zhong (conférence du 10 octobre 2026) disponibles seulement en reprise de presse ; transcription officielle scio.gov.cn non cherchée faute de temps.",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://eiec.kdi.re.kr/policy/domesticView.do?ac=0000207906",
+   "cause": "Centre d'information économique du KDI : réponse « 정상적인 접근이 아닙니다 » (accès automatisé refusé).",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://community.nasscom.in/report/nasscom-insights/technology-services-reinvention-ai-reshaping-it-and-bpm-services",
+   "cause": "Rapport complet NASSCOM téléchargeable seulement après inscription ; seule la page de synthèse a été lue (idem pour la revue trimestrielle de décembre 2026).",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://www.adb.org/sites/default/files/publication/1135881/ado-april-2026-special-topic.pdf",
+   "cause": "Téléchargé mais extraction du texte en deux colonnes illisible (phrases mêlées) ; non cité faute de passage fiable.",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://www.bok.or.kr/portal/bbs/B0000347/list.do?menuNo=201106",
+   "cause": "Listes et moteur de recherche du site de la Banque de Corée chargés en JavaScript ; le rapport d'octobre 2026 « Youth Employment Slump and Policy Challenges » n'a pas été retrouvé dans le temps imparti (connu seulement par la presse, donc non cité).",
+   "famille_de_veille": "ASIE-2026-12-05",
+   "date": "2026-12-05"
   }
  ],
  "contradictions": [
@@ -24093,6 +25761,104 @@
    "contre": "Même document : « approximately 26% » dans le texte du résumé, et 23 % pour l'ensemble de l'État dans le tableau par zone (projections ESD, base 2024), sans explication de l'écart.",
    "sources": "DOC-VEI-0223",
    "famille_de_veille": "NUIT2-2026-12-04"
+  },
+  {
+   "hypothese": "Le CAICT et Tencent décrivent une diffusion massive de l’IA dans l’écriture du code, et le MIIT juge nécessaire d’évaluer l’impact sur l’emploi des développeurs ; mais le Bureau national des statistiques affirme que l’emploi dans le logiciel et les services informatiques a « nettement augmenté » en 2026, et que la hausse estivale du chômage des jeunes a été plus faible qu’en 2025.",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0304 | DOC-VEI-0305 | DOC-VEI-0307",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "Les entreprises interrogées par le CAICT citent d’abord la pénurie de talents spécialisés (34,02 %), pas un excédent de développeurs : la bascule crée d’abord une demande de compétences nouvelles.",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0304",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "Écart entre part de code et productivité : Tencent revendique 50 % du nouveau code généré par IA mais seulement 20 % de gain d’efficacité global de la R&D ; le CAICT mesure un gain de 32,63 % en phase de développement pour 42,61 % d’adoption.",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0304 | DOC-VEI-0307",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "Sur la rivalité Chine-USA, DeepSeek reconnaît dans sa propre annonce un écart persistant avec Claude Opus 4.6 en mode réflexion pour le codage agentique, et optimise ses modèles pour des agents américains (Claude Code, Codex).",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0306",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "Récit occidental d'une chute des embauches de débutants due à l'IA générative : la revue de l'Université de Pékin indique que les études chinoises trouvent au contraire une croissance nette de la demande de recrutement, avec un relèvement des exigences plutôt qu'un gel.",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0313",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "Les statistiques officielles ne montrent aucune rupture : chômage urbain stable sur un an (5,2 %), emploi du logiciel et de l'informatique en nette hausse, hausse estivale du chômage des jeunes plus faible qu'en 2025. Mais en même temps l'État crée un dispositif anti-« chômage de masse » lié à l'IA et ordonne de doser le rythme de l'IA dans les secteurs à forte main-d'œuvre : il anticipe un risque que ses chiffres ne montrent pas encore.",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0308 | DOC-VEI-0309 | DOC-VEI-0310",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "Le CNNIC, pour illustrer les licenciements liés à l'IA, ne cite qu'un cas britannique (Standard Chartered) : aucune destruction d'emploi chinoise n'est documentée dans les sources officielles lues.",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0311",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "Contraste avec l'approche « laisser-faire » souvent prêtée aux États-Unis : la Chine prévoit une évaluation du risque emploi des projets d'IA, un délai tampon avant licenciement, et l'interdiction des décisions purement algorithmiques sur les travailleurs de plateforme (projet).",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0308 | DOC-VEI-0314",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "En Inde, les effectifs agrégés des grandes entreprises technologiques progressent encore (+0,7 % puis +1,3 % sur un trimestre à fin septembre 2026) alors que NASSCOM lui-même déclare que l'automatisation découple revenus et effectifs et comprime les postes débutants. Les deux sont compatibles seulement si l'embauche se déplace des débutants vers des profils expérimentés, ce que les chiffres publiés ne montrent pas.",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0319 | DOC-VEI-0320 | DOC-VEI-0321",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "La Banque de Corée mesure une baisse de 16,6 % de l'emploi des jeunes dans la programmation et 94 % des pertes d'emplois de jeunes dans les branches exposées, mais refuse d'en attribuer la cause à l'IA (sur-embauches de la pandémie, préférence pour l'expérience, télétravail).",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0315",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "La Banque de Corée trouve un gain de temps de 3,8 % mais une relation quasi nulle avec la production effective : l'efficacité individuelle ne se convertit pas (encore) en productivité.",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0316",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "Singapour voit les licenciements des secteurs information-communication et finance monter et le retour à l'emploi des moins de 30 ans reculer, mais le ministère déclare ne pas pouvoir isoler l'IA, juge les taux dans la fourchette non récessive 2015-2019 et affirme que peu d'entreprises adoptant l'IA réduisent leurs effectifs.",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0317 | DOC-VEI-0318",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "Les estimations d'exposition divergent fortement : jusqu'à 77 % des emplois « très vulnérables » selon l'ADBI (données 2018-2021) contre 3 à 4 % dans la catégorie la plus exposée selon l'OIT (2026) pour l'ASEAN.",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0324 | DOC-VEI-0325",
+   "famille_de_veille": "ASIE-2026-12-05"
+  },
+  {
+   "hypothese": "Au Japon, 86,4 % des entreprises déclarent utiliser l'IA générative mais surtout pour comptes rendus et courriels, et la crainte de perdre son emploi reste relativement faible : la bascule du code n'apparaît pas dans le livre blanc.",
+   "pour": "",
+   "contre": "",
+   "sources": "DOC-VEI-0323",
+   "famille_de_veille": "ASIE-2026-12-05"
   }
  ],
  "scenarios_emergents": [
@@ -26396,7 +28162,8 @@
    ]
   },
   "NUIT11-2026-12-05": null,
-  "NUIT12-2026-12-05": null
+  "NUIT12-2026-12-05": null,
+  "ASIE-2026-12-05": null
  },
  "documents_evenements": [
   {
