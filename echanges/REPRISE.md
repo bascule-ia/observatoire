@@ -1,5 +1,7 @@
 # Reprise du chantier
 
+> 5/12/2026, Clément : il n'y a plus d'Opus pro (ex-Fable). Les mentions de Fable ci-dessous sont historiques ; la recherche documentaire est faite par Claude dans le projet CAP, qui reste l'intégrateur.
+
 ## Dernière étape terminée — 28/11/2026, Claude Opus (intégrateur)
 
 1. README lu, empreinte de REFERENCE.json vérifiée : identique.
@@ -62,7 +64,7 @@ Autres objets : 181 chemin_pratique, 49 chemin_thematique, 4 extension, 43 prati
 
 Hors mandat sans accord explicite de Clément : la modification du scanner pour quatre faux positifs bibliographiques ; les pièces concernées restent hors de Git.
 
-## Fable
+## Fable (historique, arrêté le 5/12)
 
 Partir de `PAQUET-DEPART-FABLE.md`. Livrer dans `entrants/` avec l'empreinte de référence et les identifiants, avant/après exacts.
 
