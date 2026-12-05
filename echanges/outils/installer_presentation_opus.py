@@ -57,7 +57,7 @@ if __name__=='__main__':
         router='''<script id="bascule-legacy-route">(()=>{function route(){const a=window.BasculeAtlas;if(!a)return;const h=decodeURIComponent(location.hash.slice(1));if(h==='extension')a.setView('extension');else if(/^EVT-TR-/.test(h)){a.setView('extension');a.eventDetails(h)}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',route,{once:true});else route();window.addEventListener('hashchange',route)})();</script>'''
         write(complete,legacy.replace('</body>',router+'\n</body>'))
     html=source.replace('Bascule IA · variante Claude','Bascule IA · Explorer les possibles')
-    html=html.replace('src="donnees.js"','src="explorateur-horizontal-data.js?v=20261204a"').replace("fetch('donnees.json')","fetch('explorateur-horizontal-data.json')")
+    html=html.replace('src="donnees.js"','src="explorateur-horizontal-data.js?v=20261205b"').replace("fetch('donnees.json')","fetch('explorateur-horizontal-data.json')")
     html=html.replace('https://bascule-ia-demo.kzi33.chatgpt.site/','')
     for page in ('parcours.html','demarche.html','bibliotheque.html','qui-je-suis.html'):
         html=html.replace('href="'+page+'" target="_blank" rel="noopener"','href="'+page+'"')

@@ -1,0 +1,20 @@
+{"lot": "essai",
+ "liens": [
+  {"document": "DOC-VEI-0187", "evenement": "EVT-EMP-A2", "lien": "mesure_directe", "grandeur": "Taux de chômage des sortants depuis 1 à 4 ans (FICTIF)", "valeur": "17.2", "unite": "%", "nature": "donnée observée", "territoire": "France", "comparabilite": "meme_champ", "passage": "le taux de chômage des sortants de formation depuis un à quatre ans atteindrait 17,2 % en 2026", "fichier_local": "pieces/piece-essai.txt", "explication": "ESSAI FICTIF : mesure directe de la grandeur suivie."},
+  {"document": "DOC-VEI-0188", "evenement": "EVT-EMP-A2", "lien": "nuance", "grandeur": "", "valeur": "", "unite": "", "nature": "fait observé", "territoire": "France", "comparabilite": "autre_champ", "passage": "aucune donnée ne permet d'attribuer cette hausse à l'IA", "fichier_local": "pieces/piece-essai.txt", "explication": "ESSAI FICTIF : la part attribuable à l'IA n'est pas établie."},
+  {"document": "DOC-VEI-0189", "evenement": "EVT-EMP-A2", "lien": "contexte", "grandeur": "", "valeur": "", "unite": "", "nature": "fait observé", "territoire": "France", "comparabilite": "meme_champ", "passage": "les dispositifs d’accompagnement des débutants ont été renforcés dans trois régions", "fichier_local": "pieces/piece-essai.txt", "explication": "ESSAI FICTIF : contexte des politiques d'accompagnement."}
+ ],
+ "references_nouvelles": [
+  {"code": "REF-VEI-0303-99", "indicateur": "Jeunes accompagnés (FICTIF)", "valeur": "12500", "unite": "personnes", "date_ou_periode": "2026", "territoire": "France", "population_et_champ": "Sortants de formation (fictif)", "definition_et_denominateur": "Effectif fictif pour l'essai.", "source": "Pièce fictive de l'essai", "organisme": "Essai", "date_publication": "2026-12-05", "url": "", "fichier": "echanges/entrants/branches-2026-12-05/essai/pieces/piece-essai.txt", "repere_dans_le_fichier": "ligne 5", "nature": "donnée observée", "limite": "ESSAI FICTIF : ne pas intégrer au dépôt.", "controle_session_principale": "", "pratique": "", "dimension": "", "pratiques_concernees": "", "thematique": "emploi", "lot": "", "evenements": ["EVT-EMP-A2"]}
+ ],
+ "consequences_nouvelles": [
+  {"evenement": "EVT-EMP-A2", "sens": "positive", "consequence": "ESSAI FICTIF : renforcement de l’accompagnement des débutants dans les régions les plus touchées.", "population_concernee": "Sortants de formation", "niveau_de_la_population": "population de l’événement", "nature": "non mesuré", "documents": ["DOC-VEI-0189"]}
+ ],
+ "ampleurs": [
+  {"evenement": "EVT-EMP-A2", "grandeur": "ESSAI FICTIF : jeunes accompagnés, en milliers", "valeur": 12.5, "unite": "milliers de personnes", "nature": "donnée observée", "formule": "ref('REF-VEI-0303-99')/1000", "note": "Essai.", "documents": ["REF-VEI-0303-99"]}
+ ],
+ "estimations": [
+  {"evenement": "EVT-EMP-A2", "ancienne_centrale": 35, "centrale": 40, "fourchette": [20, 55], "motif": "ESSAI FICTIF : le taux observé se rapproche du seuil.", "signal": "taux de 17,2 % (fictif) publié", "sources": ["DOC-VEI-0187"]}
+ ],
+ "references_limites": [], "documents_maj": [], "non_relies": [{"document": "DOC-VEI-0190", "raison": "ESSAI FICTIF : aucun événement concerné."}],
+ "bilan": "Jeu d'essai fictif de l'outil d'intégration : 3 liens, 1 référence, 1 conséquence, 1 ampleur, 1 estimation sur EVT-EMP-A2. À n'utiliser que sur une copie jetable du dépôt."}

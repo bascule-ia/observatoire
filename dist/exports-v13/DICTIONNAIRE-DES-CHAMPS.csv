@@ -43,18 +43,18 @@ evenements.csv;Table de référence : une ligne par événement, un seul identif
 evenements.csv;Table de référence : une ligne par événement, un seul identifiant, une seule estimation de référence.;ferait_baisser;Faits qui feraient réviser à la baisse.;216
 evenements.csv;Table de référence : une ligne par événement, un seul identifiant, une seule estimation de référence.;signaux_de_revision;Publications ou actes à surveiller.;216
 evenements.csv;Table de référence : une ligne par événement, un seul identifiant, une seule estimation de référence.;ce_qui_reste_inconnu;Ce que les pièces ne permettent pas de dire.;216
-estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;evenement;Identifiant unique de l’événement (EVT-… dossier thématique, EVP-… pratique). Clé de toutes les tables.;220
-estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;rang;Ordre chronologique des estimations d’un même événement.;220
-estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;date;Date de la ligne.;220
-estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;version;Version de Bascule où la ligne a été écrite.;220
-estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;estimateur;Qui a écrit l’estimation. Les estimations d’estimateurs différents ne s’agrègent jamais.;220
-estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;centrale_pct;Valeur centrale, en %.;220
-estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;basse_pct;Bas de la fourchette de jugement.;220
-estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;haute_pct;Haut de la fourchette de jugement.;220
-estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;confiance;CONFIANCE dans l’estimation (faible, moyenne, élevée) : qualité des appuis, distincte de la probabilité.;220
-estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;statut_de_la_ligne;en vigueur, remplacée, ou écrite après la réalisation.;220
-estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;compte_dans_une_mesure_de_reussite;Dit si la ligne peut entrer dans une mesure de réussite des prévisions.;220
-estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;correction;Référence au journal des corrections.;220
+estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;evenement;Identifiant unique de l’événement (EVT-… dossier thématique, EVP-… pratique). Clé de toutes les tables.;256
+estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;rang;Ordre chronologique des estimations d’un même événement.;256
+estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;date;Date de la ligne.;256
+estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;version;Version de Bascule où la ligne a été écrite.;256
+estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;estimateur;Qui a écrit l’estimation. Les estimations d’estimateurs différents ne s’agrègent jamais.;256
+estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;centrale_pct;Valeur centrale, en %.;256
+estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;basse_pct;Bas de la fourchette de jugement.;256
+estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;haute_pct;Haut de la fourchette de jugement.;256
+estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;confiance;CONFIANCE dans l’estimation (faible, moyenne, élevée) : qualité des appuis, distincte de la probabilité.;256
+estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;statut_de_la_ligne;en vigueur, remplacée, ou écrite après la réalisation.;256
+estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;compte_dans_une_mesure_de_reussite;Dit si la ligne peut entrer dans une mesure de réussite des prévisions.;256
+estimations_historique.csv;Toutes les estimations écrites pour un événement, datées, y compris celles qui ont été remplacées ou écrites après réalisation.;correction;Référence au journal des corrections.;256
 estimations_par_seuil.csv;Estimations actives pour les événements à plusieurs seuils ou en partition.;id;Identifiant de la ligne dans sa table.;42
 estimations_par_seuil.csv;Estimations actives pour les événements à plusieurs seuils ou en partition.;evenement;Identifiant unique de l’événement (EVT-… dossier thématique, EVP-… pratique). Clé de toutes les tables.;42
 estimations_par_seuil.csv;Estimations actives pour les événements à plusieurs seuils ou en partition.;seuil;Seuil qui fait dire que l’événement s’est produit.;42
@@ -71,20 +71,20 @@ estimations_selon_un_choix.csv;Probabilité de l’événement si un choix donn�
 estimations_selon_un_choix.csv;Probabilité de l’événement si un choix donné est fait (la probabilité du choix n’est pas estimée).;note;Précision.;132
 estimations_selon_un_choix.csv;Probabilité de l’événement si un choix donné est fait (la probabilité du choix n’est pas estimée).;date;Date de la ligne.;132
 estimations_selon_un_choix.csv;Probabilité de l’événement si un choix donné est fait (la probabilité du choix n’est pas estimée).;lecture;Comment lire la ligne.;132
-consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;id;Identifiant de la ligne dans sa table.;370
-consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;evenement;Identifiant unique de l’événement (EVT-… dossier thématique, EVP-… pratique). Clé de toutes les tables.;370
-consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;sens;positive ou négative.;370
-consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;consequence;Conséquence décrite, si l’événement survient.;370
-consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;population_concernee;Population concernée par la conséquence.;370
-consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;niveau_de_la_population;Précise que la population est celle de l’événement, non détaillée par conséquence.;370
-consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;nature;"Nature de l’objet : donnée observée, estimation publiée, calcul Bascule, hypothèse ; ou nature de la conséquence, de la source, de la correspondance.";370
-impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;evenement;Identifiant unique de l’événement (EVT-… dossier thématique, EVP-… pratique). Clé de toutes les tables.;191
-impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;grandeur;Grandeur chiffrée.;191
-impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;valeur;Valeur.;191
-impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;unite;Unité.;191
-impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;nature;"Nature de l’objet : donnée observée, estimation publiée, calcul Bascule, hypothèse ; ou nature de la conséquence, de la source, de la correspondance.";191
-impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;formule;Formule du calcul, à partir de codes de références.;191
-impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;note;Précision.;191
+consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;id;Identifiant de la ligne dans sa table.;429
+consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;evenement;Identifiant unique de l’événement (EVT-… dossier thématique, EVP-… pratique). Clé de toutes les tables.;429
+consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;sens;positive ou négative.;429
+consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;consequence;Conséquence décrite, si l’événement survient.;429
+consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;population_concernee;Population concernée par la conséquence.;429
+consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;niveau_de_la_population;Précise que la population est celle de l’événement, non détaillée par conséquence.;429
+consequences.csv;Conséquences positives et négatives si l’événement survient, avec la population concernée.;nature;"Nature de l’objet : donnée observée, estimation publiée, calcul Bascule, hypothèse ; ou nature de la conséquence, de la source, de la correspondance.";429
+impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;evenement;Identifiant unique de l’événement (EVT-… dossier thématique, EVP-… pratique). Clé de toutes les tables.;244
+impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;grandeur;Grandeur chiffrée.;244
+impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;valeur;Valeur.;244
+impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;unite;Unité.;244
+impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;nature;"Nature de l’objet : donnée observée, estimation publiée, calcul Bascule, hypothèse ; ou nature de la conséquence, de la source, de la correspondance.";244
+impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;formule;Formule du calcul, à partir de codes de références.;244
+impacts_chiffres.csv;Grandeurs chiffrées (qui, combien) : données observées, estimations publiées ou calculs de Bascule, jamais une note de gravité.;note;Précision.;244
 evenement_acteurs.csv;Lien événement–acteur, avec le titulaire affiché et la date de vérification.;evenement;Identifiant unique de l’événement (EVT-… dossier thématique, EVP-… pratique). Clé de toutes les tables.;914
 evenement_acteurs.csv;Lien événement–acteur, avec le titulaire affiché et la date de vérification.;acteur;Code de l’acteur (ACT-…).;914
 evenement_acteurs.csv;Lien événement–acteur, avec le titulaire affiché et la date de vérification.;role;Fonction ou rôle.;914
@@ -109,15 +109,15 @@ decisions_par_chemin.csv;Décisions, arbitrages, décideurs, contraintes et pers
 decisions_par_chemin.csv;Décisions, arbitrages, décideurs, contraintes et personnes non représentées, par chemin thématique ou chemin de pratique.;qui_decide;Qui décide.;230
 decisions_par_chemin.csv;Décisions, arbitrages, décideurs, contraintes et personnes non représentées, par chemin thématique ou chemin de pratique.;contraintes;Contraintes qui bornent la décision.;230
 decisions_par_chemin.csv;Décisions, arbitrages, décideurs, contraintes et personnes non représentées, par chemin thématique ou chemin de pratique.;personnes_affectees_non_representees;Personnes touchées qui ne participent pas à la décision.;230
-evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;evenement;Identifiant unique de l’événement (EVT-… dossier thématique, EVP-… pratique). Clé de toutes les tables.;1038
-evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;type;Type de la ligne.;1038
-evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;code;Code de la source (REF-…, PUB-…, PREC-…, E… pour une preuve du socle) ou de l’objet relié.;1038
-evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;libelle;Libellé.;1038
-evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;organisme_ou_source;Organisme ou source.;1038
-evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;nature;"Nature de l’objet : donnée observée, estimation publiée, calcul Bascule, hypothèse ; ou nature de la conséquence, de la source, de la correspondance.";1038
-evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;limite;Limite de la source ou de la correspondance.;1038
-evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;url;Adresse.;1038
-evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;fichier;Pièce conservée.;1038
+evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;evenement;Identifiant unique de l’événement (EVT-… dossier thématique, EVP-… pratique). Clé de toutes les tables.;1111
+evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;type;Type de la ligne.;1111
+evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;code;Code de la source (REF-…, PUB-…, PREC-…, E… pour une preuve du socle) ou de l’objet relié.;1111
+evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;libelle;Libellé.;1111
+evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;organisme_ou_source;Organisme ou source.;1111
+evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;nature;"Nature de l’objet : donnée observée, estimation publiée, calcul Bascule, hypothèse ; ou nature de la conséquence, de la source, de la correspondance.";1111
+evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;limite;Limite de la source ou de la correspondance.;1111
+evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;url;Adresse.;1111
+evenement_sources.csv;Lien événement–source (donnée de référence, estimation publiée par un tiers, preuve du socle) avec sa limite.;fichier;Pièce conservée.;1111
 informations_manquantes.csv;Ce qui manque, par événement, pratique ou thématique, et ce qu’il faudrait pour le lever.;niveau;Niveau (national, européen, entreprise…).;490
 informations_manquantes.csv;Ce qui manque, par événement, pratique ou thématique, et ce qu’il faudrait pour le lever.;objet;Identifiant de l’objet auquel l’information manque.;490
 informations_manquantes.csv;Ce qui manque, par événement, pratique ou thématique, et ce qu’il faudrait pour le lever.;dimension;Dimension de la pratique : A adoption, B efficacité réelle, C transformation du travail ou du service, D conséquences et répartition, E choix et responsabilités.;490
@@ -292,15 +292,15 @@ documents.csv;Base documentaire de la veille : une ligne par ressource (rapport,
 documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;date_derniere_verification;date derniere verification;303
 documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;familles_de_veille;familles de veille;303
 documents.csv;Base documentaire de la veille : une ligne par ressource (rapport, article, vidéo, programme…), avec provenance, nature, accès et liens.;sha256_piece;sha256 piece;303
-donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;document;document;538
-donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;grandeur;grandeur;538
-donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;valeur;valeur;538
-donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;unite;unite;538
-donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;territoire;territoire;538
-donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;periode;periode;538
-donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;nature;nature;538
-donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;passage;passage;538
-donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;passage_verifie;passage verifie;538
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;document;document;548
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;grandeur;grandeur;548
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;valeur;valeur;548
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;unite;unite;548
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;territoire;territoire;548
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;periode;periode;548
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;nature;nature;548
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;passage;passage;548
+donnees_quantitatives.csv;Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié.;passage_verifie;passage verifie;548
 documents_scenarios.csv;Liens entre documents et scénarios prospectifs (renforce, fragilise, documente).;document;document;624
 documents_scenarios.csv;Liens entre documents et scénarios prospectifs (renforce, fragilise, documente).;scenario;scenario;624
 documents_scenarios.csv;Liens entre documents et scénarios prospectifs (renforce, fragilise, documente).;lien;lien;624
@@ -359,3 +359,11 @@ scenarios_emergents.csv;Scénarios émergents proposés par la veille du 1er dé
 scenarios_emergents.csv;Scénarios émergents proposés par la veille du 1er décembre 2026 ; le statut donne la décision de Clément du même jour (intégré, fusionné, versé, à instruire ou écarté).;scenarios_voisins;scenarios voisins;15
 scenarios_emergents.csv;Scénarios émergents proposés par la veille du 1er décembre 2026 ; le statut donne la décision de Clément du même jour (intégré, fusionné, versé, à instruire ou écarté).;famille_de_veille;famille de veille;15
 scenarios_emergents.csv;Scénarios émergents proposés par la veille du 1er décembre 2026 ; le statut donne la décision de Clément du même jour (intégré, fusionné, versé, à instruire ou écarté).;statut;statut;15
+documents_evenements.csv;Liens entre documents de la veille et événements (renforce, fragilise, nuance, mesure directe, contexte), avec passage vérifié.;document;Identifiant du document de la veille (DOC-VEI-…), clé de documents.csv.;336
+documents_evenements.csv;Liens entre documents de la veille et événements (renforce, fragilise, nuance, mesure directe, contexte), avec passage vérifié.;evenement;Identifiant de l’événement relié (EVT-… ou EVP-…), clé de evenements.csv.;336
+documents_evenements.csv;Liens entre documents de la veille et événements (renforce, fragilise, nuance, mesure directe, contexte), avec passage vérifié.;lien;renforce, fragilise, nuance, mesure_directe (le document mesure ce que l’événement observe) ou contexte.;336
+documents_evenements.csv;Liens entre documents de la veille et événements (renforce, fragilise, nuance, mesure directe, contexte), avec passage vérifié.;grandeur;Grandeur citée par le document pour cet événement, si elle existe.;336
+documents_evenements.csv;Liens entre documents de la veille et événements (renforce, fragilise, nuance, mesure directe, contexte), avec passage vérifié.;valeur;"Valeur de la grandeur, telle que publiée ; vide si le lien n’est pas chiffré.";336
+documents_evenements.csv;Liens entre documents de la veille et événements (renforce, fragilise, nuance, mesure directe, contexte), avec passage vérifié.;passage;Passage mot pour mot de la pièce, retrouvé par contrôle automatique.;336
+documents_evenements.csv;Liens entre documents de la veille et événements (renforce, fragilise, nuance, mesure directe, contexte), avec passage vérifié.;explication;Ce que le document apporte à l’événement.;336
+documents_evenements.csv;Liens entre documents de la veille et événements (renforce, fragilise, nuance, mesure directe, contexte), avec passage vérifié.;date;Date de l’ajout du lien.;336
