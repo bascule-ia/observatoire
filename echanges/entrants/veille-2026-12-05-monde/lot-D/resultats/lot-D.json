@@ -1,0 +1,679 @@
+{
+ "famille": "MONDE-D-2026-12-05",
+ "date_exploration": "2026-12-05",
+ "documents": [
+  {
+   "id": "DOC-MONDE-D1",
+   "titre": "AI의 거시경제 영향 분석 (보도참고자료, 연구보고서 2026-01)",
+   "titre_fr": "Analyse des effets macroéconomiques de l'IA",
+   "auteurs": [
+    "남창우 (Nam Chang-woo)"
+   ],
+   "institutions": [
+    "KDI 한국개발연구원"
+   ],
+   "date_publication": "2026-07-22",
+   "url": "https://www.kdi.re.kr/share/pressView?bd_no=53322",
+   "type": "rapport de recherche (communiqué de synthèse)",
+   "langue": "ko",
+   "perimetre_geographique": "Corée du Sud",
+   "methodologie": "Décomposition des professions en tâches, comparaison coût d'adoption de l'IA / économie de coût salarial (rentabilité sur 5 ans), estimation sur données financières d'entreprises de l'effet de l'adoption de l'IA sur le chiffre d'affaires par salarié, puis projection macro (PTF) sur 10 ans avec effets d'entraînement intersectoriels.",
+   "limites_methodologiques": "Synthèse du communiqué lue, pas le rapport complet ; projection conditionnée à l'hypothèse que toutes les tâches exposées soient automatisées dans 10 ans ; destruction d'emplois estimée avec une quasi-élasticité tirée de l'automatisation industrielle passée ; l'effet +20 % est une corrélation avec l'adoption, pas une expérience.",
+   "statut_acces": "acquis (communiqué de synthèse lu en entier ; rapport PDF non lu)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part des professions dont certaines tâches sont automatisables par l'IA actuelle",
+     "valeur": "72",
+     "unite": "%",
+     "territoire": "Corée",
+     "periode": "2026",
+     "nature": "mesuré (estimation par tâches)",
+     "passage": "\"일부 과업이 AI로 자동화될 가능성이 있는 직업\"은 전체의 72%인 것으로 추정",
+     "traduction_fr": "« les professions dont une partie des tâches peut être automatisée par l'IA » représentent 72 % du total",
+     "fichier_local": "pieces/kdi-ai-macro-2026-07-22.txt"
+    },
+    {
+     "grandeur": "Part de l'économie automatisable de façon rentable aujourd'hui (emplois / chiffre d'affaires)",
+     "valeur": "1,4 / 1,8",
+     "unite": "%",
+     "territoire": "Corée",
+     "periode": "2026",
+     "nature": "mesuré (estimation coût-bénéfice)",
+     "passage": "일자리 기준으로 1.4%, 매출액 기준으로 1.8% 수준인 것으로 나타남",
+     "traduction_fr": "1,4 % en emplois et 1,8 % en chiffre d'affaires",
+     "fichier_local": "pieces/kdi-ai-macro-2026-07-22.txt"
+    },
+    {
+     "grandeur": "Part touchée par l'automatisation IA dans 10 ans (emplois / chiffre d'affaires)",
+     "valeur": "8,1 / 10,5",
+     "unite": "%",
+     "territoire": "Corée",
+     "periode": "horizon ~2036",
+     "nature": "prévision",
+     "passage": "10년 후에는 일자리 기준 8.1%, 매출액 기준 10.5%의 경제 규모가 AI로 인한 자동화의 영향을 받을 것으로 추정",
+     "traduction_fr": "dans dix ans, 8,1 % (emplois) et 10,5 % (chiffre d'affaires) de l'économie seraient touchés par l'automatisation",
+     "fichier_local": "pieces/kdi-ai-macro-2026-07-22.txt"
+    },
+    {
+     "grandeur": "Effet de l'adoption de l'IA sur le chiffre d'affaires par salarié permanent",
+     "valeur": "20",
+     "unite": "%",
+     "territoire": "Corée (entreprises)",
+     "periode": "données d'entreprises récentes",
+     "nature": "mesuré (estimation économétrique)",
+     "passage": "AI 도입이 기업의 상용근로자 1인당 매출액을 약 20% 유의하게 증가시키는 것으로 추정",
+     "traduction_fr": "l'adoption de l'IA accroît significativement d'environ 20 % le chiffre d'affaires par salarié permanent",
+     "fichier_local": "pieces/kdi-ai-macro-2026-07-22.txt"
+    },
+    {
+     "grandeur": "Hausse de la PTF due à l'IA générative sur 10 ans",
+     "valeur": "1,5 à 3,5 (0,15 à 0,35 pt/an)",
+     "unite": "%",
+     "territoire": "Corée",
+     "periode": "2026-2036",
+     "nature": "prévision",
+     "passage": "한국경제 총요소생산성(TFP)을 1.5%에서 3.5%(연 0.15~0.35%p) 증가시킬 것으로 추정",
+     "traduction_fr": "hausse de la PTF de 1,5 % à 3,5 % (0,15 à 0,35 point par an)",
+     "fichier_local": "pieces/kdi-ai-macro-2026-07-22.txt"
+    },
+    {
+     "grandeur": "Emplois disparaissant par an dans 10 ans",
+     "valeur": "256 000 (2,1 % de l'emploi 2024)",
+     "unite": "emplois par an",
+     "territoire": "Corée",
+     "periode": "horizon ~2036",
+     "nature": "prévision",
+     "passage": "연간 약 25.6만개(2024년 기준 취업자의 2.1%)의 일자리가 사라질 것으로 예상",
+     "traduction_fr": "environ 256 000 emplois par an (2,1 % des actifs occupés de 2024) disparaîtraient",
+     "fichier_local": "pieces/kdi-ai-macro-2026-07-22.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "prévision",
+     "texte": "La pression à la baisse se concentre sur les métiers moyennement et très qualifiés (experts, bureau, vente), pas sur le travail peu qualifié.",
+     "passage": "주로 전문가·사무·판매 등 중·고숙련 직종에 하방 압력이 집중될 것으로 예상",
+     "traduction_fr": "la pression à la baisse devrait se concentrer sur les métiers moyennement et hautement qualifiés : experts, employés de bureau, vente",
+     "fichier_local": "pieces/kdi-ai-macro-2026-07-22.txt"
+    },
+    {
+     "nature": "mesuré",
+     "texte": "L'IA ne produit des gains nets que combinée à d'autres technologies numériques (IoT, mobile, big data).",
+     "passage": "AI가 단독으로 도입될 때보다 IoT·모바일·빅테이터 등 다른 4차 산업혁명 기술과 결합될 때 비로소 의미 있는 성과가 나타난다는 점임",
+     "traduction_fr": "c'est en se combinant à d'autres technologies (IoT, mobile, big data) plutôt qu'introduite seule que l'IA produit des résultats significatifs",
+     "fichier_local": "pieces/kdi-ai-macro-2026-07-22.txt"
+    },
+    {
+     "nature": "objectif politique",
+     "texte": "KDI recommande centres GPU publics, requalification et un dispositif tripartite pour les professions très exposées, et de combler les trous de l'assurance chômage.",
+     "passage": "AI로 인한 비정형 노동 증가에 따른 실업급여 사각지대 해소 등 사회안전망을 내실화할 필요",
+     "traduction_fr": "il faut renforcer le filet social, notamment combler les angles morts de l'assurance chômage liés à la hausse du travail atypique induite par l'IA",
+     "fichier_local": "pieces/kdi-ai-macro-2026-07-22.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-101",
+     "lien": "renforce",
+     "explication": "KDI estime +20 % de chiffre d'affaires par salarié chez les adoptants et +1,5 à 3,5 % de PTF en dix ans."
+    },
+    {
+     "id": "SC-129",
+     "lien": "renforce",
+     "explication": "Aujourd'hui seuls 1,4 % des emplois coréens sont automatisables de façon rentable."
+    },
+    {
+     "id": "SC-102",
+     "lien": "nuance",
+     "explication": "72 % des professions ont des tâches automatisables, mais 8,1 % des emplois seulement seraient touchés à dix ans et 2,1 % disparaîtraient par an."
+    }
+   ]
+  },
+  {
+   "id": "DOC-MONDE-D2",
+   "titre": "国内企業の DX 動向・AI 活用動向のポイントを公開 — 広がる AI 導入、DX は変われるか（DX動向2026 速報）",
+   "titre_fr": "Tendances de la transformation numérique et de l'usage de l'IA dans les entreprises japonaises (DX動向2026, points clés)",
+   "auteurs": [
+    "IPA 国際・産業調査部 産業調査室"
+   ],
+   "institutions": [
+    "独立行政法人情報処理推進機構 (IPA)"
+   ],
+   "date_publication": "2026-07-16",
+   "url": "https://www.ipa.go.jp/pressrelease/2026/rcu1hd0000016yh4-att/press20260716.pdf",
+   "type": "enquête statistique (communiqué de résultats)",
+   "langue": "ja",
+   "perimetre_geographique": "Japon",
+   "methodologie": "Enquête annuelle auprès de dirigeants, DSI et services DX d'entreprises japonaises ; 1 799 réponses ; terrain du 17 avril au 12 juin 2026 ; comparaisons avec les vagues 2023 et 2024.",
+   "limites_methodologiques": "Échantillon déclaratif non décrit en détail dans le communiqué (pondération inconnue) ; le taux global d'adoption (≈44 % selon la presse) n'est pas dans le communiqué lu ; effets déclarés, non mesurés.",
+   "statut_acces": "acquis (communiqué de 9 pages lu en entier ; rapport complet non lu)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Taux d'adoption de l'IA, entreprises de 101 salariés ou moins",
+     "valeur": "16,6",
+     "unite": "%",
+     "territoire": "Japon",
+     "periode": "avril-juin 2026",
+     "nature": "mesuré (enquête)",
+     "passage": "101 人以下の企業では 16.6%であり",
+     "traduction_fr": "16,6 % pour les entreprises de 101 salariés ou moins (contre près de 80 % au-delà de 1 001 salariés)",
+     "fichier_local": "pieces/ipa-dx-ai-2026-07-16.txt"
+    },
+    {
+     "grandeur": "Entreprises jugeant l'effet de l'IA « au-delà » ou « conforme » aux attentes",
+     "valeur": "31,8",
+     "unite": "%",
+     "territoire": "Japon",
+     "periode": "avril-juin 2026",
+     "nature": "mesuré (enquête, déclaratif)",
+     "passage": "「期待以上の効果があった」「期待どおりの効果であった」の合計は 31.8%でした",
+     "traduction_fr": "le total « effet supérieur aux attentes » + « conforme aux attentes » est de 31,8 %",
+     "fichier_local": "pieces/ipa-dx-ai-2026-07-16.txt"
+    },
+    {
+     "grandeur": "Effet « hausse du chiffre d'affaires ou des bénéfices » parmi les adoptants",
+     "valeur": "3,9",
+     "unite": "%",
+     "territoire": "Japon",
+     "periode": "avril-juin 2026",
+     "nature": "mesuré (enquête, déclaratif)",
+     "passage": "「売上や利益が向上した」は 3.9%",
+     "traduction_fr": "« ventes ou bénéfices en hausse » : 3,9 % (contre 91,6 % pour « travail plus efficace ou plus rapide »)",
+     "fichier_local": "pieces/ipa-dx-ai-2026-07-16.txt"
+    },
+    {
+     "grandeur": "Entreprises manquant de personnel pour la DX (un peu ou fortement)",
+     "valeur": "85,5",
+     "unite": "%",
+     "territoire": "Japon",
+     "periode": "avril-juin 2026",
+     "nature": "mesuré (enquête)",
+     "passage": "「やや不足している」「大幅に不足している」の合計は 85.5%",
+     "traduction_fr": "« plutôt insuffisant » + « fortement insuffisant » : 85,5 %",
+     "fichier_local": "pieces/ipa-dx-ai-2026-07-16.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "mesuré",
+     "texte": "L'IA se diffuse surtout dans les grandes entreprises et sert l'efficacité (résumés, rédaction), pas la création de valeur.",
+     "passage": "AI は導入が広がっているものの、その活用はやはり業務効率化・迅速化が中心となっており、企業価値創出への展開は限定的な状況にあることが明らかになりました",
+     "traduction_fr": "si l'adoption de l'IA s'étend, son usage reste centré sur l'efficacité et la rapidité, et son extension à la création de valeur reste limitée",
+     "fichier_local": "pieces/ipa-dx-ai-2026-07-16.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-142",
+     "lien": "renforce",
+     "explication": "Au Japon, 16,6 % seulement des entreprises de 101 salariés ou moins ont adopté l'IA contre près de 80 % des plus de 1 000."
+    },
+    {
+     "id": "SC-101",
+     "lien": "nuance",
+     "explication": "91,6 % des adoptants déclarent des gains d'efficacité mais 3,9 % seulement une hausse des ventes ou bénéfices."
+    }
+   ]
+  },
+  {
+   "id": "DOC-MONDE-D3",
+   "titre": "AIは生産性をどの程度高めるか",
+   "titre_fr": "De combien l'IA augmente-t-elle la productivité ?",
+   "auteurs": [
+    "森川正之 (Morikawa Masayuki)"
+   ],
+   "institutions": [
+    "経済産業研究所 (RIETI)"
+   ],
+   "date_publication": "2026-04-09",
+   "url": "https://www.rieti.go.jp/jp/papers/contribution/morikawa/34.html",
+   "type": "tribune de chercheur fondée sur une enquête (republiée par RIETI, parue dans le Nikkei le 2026-04-03)",
+   "langue": "ja",
+   "perimetre_geographique": "Japon",
+   "methodologie": "Enquête récente auprès d'actifs occupés (usage de l'IA au travail, part des tâches concernées, gain d'efficacité déclaré), puis calcul mécanique de l'effet sur la productivité agrégée.",
+   "limites_methodologiques": "Texte court sans tableau ni taille d'échantillon ; gains d'efficacité auto-déclarés ; l'auteur souligne lui-même une forte incertitude ; parution avant septembre 2026.",
+   "statut_acces": "acquis (texte intégral lu)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part des actifs utilisant l'IA au travail",
+     "valeur": "plus de 20 (plus du double d'un an plus tôt)",
+     "unite": "%",
+     "territoire": "Japon",
+     "periode": "début 2026",
+     "nature": "mesuré (enquête)",
+     "passage": "仕事にAIを利用している人は1年前の2倍以上に増え、全体の20%を超えた",
+     "traduction_fr": "les personnes utilisant l'IA au travail ont plus que doublé en un an et dépassent 20 % du total",
+     "fichier_local": "pieces/rieti-morikawa-ia-productivite-2026-04.txt"
+    },
+    {
+     "grandeur": "Gain moyen de productivité des utilisateurs (efficacité × part des tâches)",
+     "valeur": "6",
+     "unite": "%",
+     "territoire": "Japon",
+     "periode": "début 2026",
+     "nature": "mesuré (enquête, déclaratif)",
+     "passage": "生産性向上効果の平均値は6%である",
+     "traduction_fr": "l'effet moyen sur la productivité est de 6 %",
+     "fichier_local": "pieces/rieti-morikawa-ia-productivite-2026-04.txt"
+    },
+    {
+     "grandeur": "Accélération de la croissance de la productivité japonaise due à l'IA",
+     "valeur": "environ 0,2",
+     "unite": "point de % par an",
+     "territoire": "Japon",
+     "periode": "prochaines années",
+     "nature": "prévision",
+     "passage": "今後数年間の日本の生産性上昇率は、AIの利用拡大で0.2ポイント前後高まる可能性がある",
+     "traduction_fr": "la croissance de la productivité japonaise pourrait gagner environ 0,2 point dans les prochaines années",
+     "fichier_local": "pieces/rieti-morikawa-ia-productivite-2026-04.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "mesuré",
+     "texte": "La plupart des actifs réaffectent le temps gagné à d'autres tâches plutôt que de perdre leur emploi.",
+     "passage": "多くの就労者は省力化のメリットを享受し、AIで節約された時間を別の業務に振り向けている",
+     "traduction_fr": "beaucoup d'actifs profitent du gain de temps et réaffectent le temps économisé par l'IA à d'autres tâches",
+     "fichier_local": "pieces/rieti-morikawa-ia-productivite-2026-04.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-118",
+     "lien": "renforce",
+     "explication": "Plus de 20 % des actifs japonais utilisent l'IA, gain moyen de 6 % pour eux, réaffectation du temps plutôt que suppression d'emplois."
+    },
+    {
+     "id": "SC-101",
+     "lien": "renforce",
+     "explication": "Morikawa estime +0,2 point par an de croissance de productivité, à comparer à moins de 0,5 % aujourd'hui."
+    }
+   ]
+  },
+  {
+   "id": "DOC-MONDE-D4",
+   "titre": "ＡＩ、ビッグデータと金融政策 ── ECONDAT 2026 Fall Meetingにおける開会挨拶の邦訳",
+   "titre_fr": "IA, big data et politique monétaire (allocution d'ouverture d'ECONDAT 2026)",
+   "auteurs": [
+    "内田眞一 (Uchida Shinichi), 副総裁"
+   ],
+   "institutions": [
+    "日本銀行 (Banque du Japon)"
+   ],
+   "date_publication": "2026-10-05",
+   "url": "https://www.boj.or.jp/about/press/koen_2026/data/ko261005a.pdf",
+   "type": "discours officiel",
+   "langue": "ja",
+   "perimetre_geographique": "Japon (et banques centrales en général)",
+   "methodologie": "Allocution ; pas de données nouvelles, appréciation qualitative de la Banque du Japon.",
+   "limites_methodologiques": "Aucun chiffre ; position d'un vice-gouverneur, pas une étude.",
+   "statut_acces": "acquis (texte intégral lu)",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "nature": "déclaration institutionnelle",
+     "texte": "Pour la BoJ, l'IA est aujourd'hui surtout un fort choc de demande positif ; ses effets sur l'offre restent à venir.",
+     "passage": "第１に、ＡＩは大きな正の需要ショックであり、経済、物価を押し上げています。",
+     "traduction_fr": "premièrement, l'IA est un important choc de demande positif qui soutient l'activité et les prix",
+     "fichier_local": "pieces/boj-uchida-ia-2026-10-05.txt"
+    },
+    {
+     "nature": "déclaration institutionnelle",
+     "texte": "Les effets sur le taux de chômage naturel ne sont pas mesurables à ce stade, et il y a un risque d'ajustement si les revenus ne suivent pas.",
+     "passage": "ただし、収益がついてこなければ、調整のリスクがあります。また、現時点の自然利子率や自然失業率への影響を測ることは困難です。",
+     "traduction_fr": "toutefois, si les revenus ne suivent pas, il existe un risque d'ajustement ; il est par ailleurs difficile de mesurer à ce stade l'effet sur le taux d'intérêt naturel et le taux de chômage naturel",
+     "fichier_local": "pieces/boj-uchida-ia-2026-10-05.txt"
+    },
+    {
+     "nature": "déclaration institutionnelle",
+     "texte": "L'IA peut déprécier rapidement le capital humain intellectuel et accroître les inégalités.",
+     "passage": "ＡＩは、とくに知的労働に関するスキルを中心に、一部の人的資本を急速に劣化させてしまう可能性があります。",
+     "traduction_fr": "l'IA pourrait dégrader rapidement une partie du capital humain, en particulier les compétences liées au travail intellectuel",
+     "fichier_local": "pieces/boj-uchida-ia-2026-10-05.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-129",
+     "lien": "renforce",
+     "explication": "La BoJ juge impossible de mesurer à ce stade l'effet de l'IA sur le chômage naturel (aucun chiffre avancé)."
+    },
+    {
+     "id": "SC-016",
+     "lien": "nuance",
+     "explication": "La BoJ voit dans l'IA d'abord un choc de demande et des émissions obligataires massives, avec un risque d'ajustement si les revenus ne suivent pas."
+    }
+   ]
+  },
+  {
+   "id": "DOC-MONDE-D5",
+   "titre": "ＡＩによる経済・社会の変革を見据えた政策形成に向けて（参考資料）",
+   "titre_fr": "Vers une politique tenant compte de la transformation économique et sociale par l'IA (document de référence des membres experts du Conseil de politique économique et budgétaire)",
+   "auteurs": [
+    "筒井義信",
+    "永濱利廣",
+    "南場智子",
+    "若田部昌澄"
+   ],
+   "institutions": [
+    "経済財政諮問会議 (Conseil de politique économique et budgétaire, Cabinet Office)"
+   ],
+   "date_publication": "2026-10-29",
+   "url": "https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/1029shiryo_04.pdf",
+   "type": "document officiel de politique publique",
+   "langue": "ja",
+   "perimetre_geographique": "Japon (comparaisons internationales)",
+   "methodologie": "Note de recommandations et compilation de chiffres existants (estimations académiques de PTF, Livre blanc économique 2026, projection METI 2040, BCG, PISA 2025, Artificial Analysis au 27/10/2026).",
+   "limites_methodologiques": "Document de recommandation ; chiffres repris d'autres sources ; extraction PDF des graphiques désordonnée.",
+   "statut_acces": "acquis (document de 2 pages lu en entier)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Demande de travail économisée grâce à l'IA, la robotique et la qualité du travail (projection METI)",
+     "valeur": "environ 2 millions",
+     "unite": "personnes",
+     "territoire": "Japon",
+     "periode": "2040",
+     "nature": "prévision",
+     "passage": "ＡＩ・ロボット等の利活用、労働の質の向上により約200万人の労働需要効率化",
+     "traduction_fr": "efficacité de la demande de travail d'environ 2 millions de personnes grâce à l'IA, aux robots et à la qualité du travail",
+     "fichier_local": "pieces/cao-shimon-ia-2026-10-29.txt"
+    },
+    {
+     "grandeur": "Effet de l'IA sur la croissance de la PTF japonaise (Filippucci et al. 2025, cité)",
+     "valeur": "0,11 / 0,34 / 0,55",
+     "unite": "point de % par an",
+     "territoire": "Japon",
+     "periode": "2025-2034",
+     "nature": "prévision",
+     "passage": "2025～2034年に年率で日本のTFP上昇率を①遅いケースで0.11％pt②標準ケースで0.34％pt③速いケースで0.55％pt押し上げ",
+     "traduction_fr": "hausse annuelle de la croissance de la PTF de 0,11 pt (lent), 0,34 pt (central), 0,55 pt (rapide) sur 2025-2034",
+     "fichier_local": "pieces/cao-shimon-ia-2026-10-29.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "objectif politique",
+     "texte": "Les experts demandent une meilleure mise en relation des emplois et un filet de sécurité adapté à un marché du travail fluide pour les travailleurs remplacés.",
+     "passage": "ＡＩにより従来の業務が代替される労働者が、リスキリングなどを通じて別の仕事に就けるよう、雇用のマッチング機能の強化とともに、流動性の高い労働市場に適したセーフティネットを整備すべき。",
+     "traduction_fr": "pour que les travailleurs dont les tâches sont remplacées par l'IA trouvent un autre emploi via la requalification, il faut renforcer l'appariement et bâtir un filet de sécurité adapté à un marché du travail très mobile",
+     "fichier_local": "pieces/cao-shimon-ia-2026-10-29.txt"
+    },
+    {
+     "nature": "objectif politique",
+     "texte": "Le Japon doit garantir son « caractère indispensable » dans une société de l'IA dominée par les détenteurs de modèles de frontière.",
+     "passage": "ＡＩがすべての前提となる社会では、フロンティアモデルを保有する国・企業が圧倒的に競争優位となる可能性。ＡＩ社会の中で日本の不可欠性を確保することが重要。",
+     "traduction_fr": "dans une société où l'IA est le préalable de tout, les pays et entreprises détenant des modèles de frontière pourraient avoir un avantage écrasant ; il importe que le Japon reste indispensable",
+     "fichier_local": "pieces/cao-shimon-ia-2026-10-29.txt"
+    },
+    {
+     "nature": "mesuré (repris de PISA 2025)",
+     "texte": "Le Japon est dernier de l'OCDE pour la fréquence d'usage de l'IA dans le travail scolaire.",
+     "passage": "学校の勉強における「ＡＩの利用頻度」はOECDで最下位。",
+     "traduction_fr": "pour la « fréquence d'utilisation de l'IA » dans les études scolaires, le Japon est dernier de l'OCDE",
+     "fichier_local": "pieces/cao-shimon-ia-2026-10-29.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-071",
+     "lien": "renforce",
+     "explication": "Face à la pénurie de main-d'œuvre, le Conseil reprend la projection METI selon laquelle l'IA et les robots économiseraient environ 2 millions de personnes de demande de travail en 2040."
+    },
+    {
+     "id": "SC-064",
+     "lien": "renforce",
+     "explication": "Le Conseil juge que les détenteurs de modèles de frontière auront un avantage écrasant et veut assurer l'« indispensabilité » du Japon."
+    },
+    {
+     "id": "SC-130",
+     "lien": "renforce",
+     "explication": "Recommandations explicites au gouvernement : appariement, filet de sécurité, stratégie démographique intégrant l'IA physique."
+    }
+   ]
+  },
+  {
+   "id": "DOC-MONDE-D6",
+   "titre": "令和８年度 年次経済財政報告 成長型経済への本格的移行に向けた課題【説明資料】",
+   "titre_fr": "Livre blanc annuel sur l'économie et les finances publiques 2026 (document de présentation)",
+   "auteurs": [
+    "内閣府 政策統括官（経済財政分析担当）"
+   ],
+   "institutions": [
+    "内閣府 (Cabinet Office du Japon)"
+   ],
+   "date_publication": "2026-07-24",
+   "url": "https://www5.cao.go.jp/keizai3/2026/0724wp-keizai/setsumei00.pdf",
+   "type": "rapport officiel (document de présentation)",
+   "langue": "ja",
+   "perimetre_geographique": "Japon",
+   "methodologie": "Synthèse graphique du Livre blanc : statistiques d'emploi par profession (就業構造基本統計調査), enquête Cabinet Office auprès des entreprises sur la productivité (février 2026), statistiques MHLW.",
+   "limites_methodologiques": "Document de présentation provisoire (le texte intégral fait foi) ; valeurs des graphiques non récupérables proprement par extraction PDF ; parution avant septembre 2026.",
+   "statut_acces": "acquis (partiel (section 第２章第２節 du document de présentation lue ; texte intégral du Livre blanc non lu))",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "nature": "mesuré",
+     "texte": "La demande de travail de bureau, longtemps stable, commence à être remplacée par l'IA sur les tâches routinières ; finance et information-communication déclarent le plus de gains.",
+     "passage": "事務職の労働需要は長く安定していたが、定型的業務などを中心にＡＩに代替する動きがみられる（１・２図）。金融業や情報通信業などでＡＩ導入による作業効率の改善などの効果を感じたとする企業が多い（３図）。",
+     "traduction_fr": "la demande de travail de bureau, longtemps stable, montre des signes de substitution par l'IA, surtout pour les tâches routinières ; beaucoup d'entreprises de la finance et de l'information-communication déclarent des gains d'efficacité",
+     "fichier_local": "pieces/cao-keizai-hakusho-2026-setsumei.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-117",
+     "lien": "renforce",
+     "explication": "Le Livre blanc japonais 2026 observe un début de substitution du travail de bureau routinier par l'IA, sans chiffrer de pertes d'emplois."
+    },
+    {
+     "id": "SC-129",
+     "lien": "nuance",
+     "explication": "Signe qualitatif de substitution dans les emplois de bureau, alors que le Japon reste en pénurie de main-d'œuvre globale."
+    }
+   ]
+  },
+  {
+   "id": "DOC-MONDE-D7",
+   "titre": "Kimi K3.1 Pro — model card (README)",
+   "titre_fr": "Fiche officielle du modèle Kimi K3.1 Pro",
+   "auteurs": [
+    "Moonshot AI"
+   ],
+   "institutions": [
+    "Moonshot AI (月之暗面)"
+   ],
+   "date_publication": "2026-11-02",
+   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+   "type": "fiche technique d'entreprise (modèle à poids ouverts)",
+   "langue": "en",
+   "perimetre_geographique": "Chine (laboratoire) / mondial",
+   "methodologie": "Scores auto-évalués par Moonshot avec le harnais Claude Code ; scores des concurrents repris de leurs rapports ou classements officiels.",
+   "limites_methodologiques": "Déclaré par l'entreprise ; harnais et versions de bancs d'essai hétérogènes ; pas de SWE-bench Verified ; date = création du dépôt Hugging Face.",
+   "statut_acces": "acquis (fiche lue en entier)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Score DeepSWE v1.1 (Kimi K3.1 Pro / Claude Fable 5.1 / GPT-6 Astra / Claude Opus 5.5 / DeepSeek-V4.1-Flash-1017 / GLM-5.3)",
+     "valeur": "75,5 / 67,4 / 74,1 / 74,2 / 77,0 / 66,9",
+     "unite": "score",
+     "territoire": "mondial",
+     "periode": "novembre 2026",
+     "nature": "déclaré par une entreprise",
+     "passage": "DeepSWE v1.1 | 75.5 | 67.4 | 74.1 | 74.2 | 77.0 | 66.9",
+     "traduction_fr": "DeepSWE v1.1 : 75,5 / 67,4 / 74,1 / 74,2 / 77,0 / 66,9",
+     "fichier_local": "pieces/kimi-k3-1-pro-fiche-2026-11.txt"
+    },
+    {
+     "grandeur": "Score Terminal-Bench 4.0 (même ordre)",
+     "valeur": "65,7 / 57,9 / 58,2 / 66,4 / 42,3 / 41,8",
+     "unite": "score",
+     "territoire": "mondial",
+     "periode": "novembre 2026",
+     "nature": "déclaré par une entreprise",
+     "passage": "Terminal-Bench 4.0 | 65.7 | 57.9 | 58.2 | 66.4 | 42.3 | 41.8",
+     "traduction_fr": "Terminal-Bench 4.0 : 65,7 / 57,9 / 58,2 / 66,4 / 42,3 / 41,8",
+     "fichier_local": "pieces/kimi-k3-1-pro-fiche-2026-11.txt"
+    },
+    {
+     "grandeur": "Score Program Bench (même ordre)",
+     "valeur": "31,5 / 53,5 / 50,0 / 65,0 / 29,1 / 19,0",
+     "unite": "score",
+     "territoire": "mondial",
+     "periode": "novembre 2026",
+     "nature": "déclaré par une entreprise",
+     "passage": "Program Bench | 31.5 | 53.5 | 50.0 | 65.0 | 29.1 | 19.0",
+     "traduction_fr": "Program Bench : 31,5 / 53,5 / 50,0 / 65,0 / 29,1 / 19,0",
+     "fichier_local": "pieces/kimi-k3-1-pro-fiche-2026-11.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "déclaré par une entreprise",
+     "texte": "Moonshot publie en poids ouverts un modèle de classe 3T qui se dit au niveau des modèles fermés américains sur plusieurs tâches d'ingénierie logicielle.",
+     "passage": "Kimi K3.1 Pro is an open-weight, natively multimodal agentic model, and our most capable 3T-class model to date.",
+     "traduction_fr": "Kimi K3.1 Pro est un modèle agentique multimodal natif à poids ouverts, notre modèle de classe 3T le plus performant à ce jour",
+     "fichier_local": "pieces/kimi-k3-1-pro-fiche-2026-11.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-027",
+     "lien": "renforce",
+     "explication": "Un modèle chinois à poids ouverts revendique 75,5 sur DeepSWE contre 74,2 pour Claude Opus 5.5."
+    },
+    {
+     "id": "SC-061",
+     "lien": "renforce",
+     "explication": "Sur Terminal-Bench 4.0, Kimi K3.1 Pro (65,7) est déclaré au niveau de Claude Opus 5.5 (66,4), mais nettement derrière sur Program Bench (31,5 contre 65,0)."
+    },
+    {
+     "id": "SC-146",
+     "lien": "renforce",
+     "explication": "Les laboratoires chinois optimisent leurs modèles pour des sessions d'ingénierie autonomes longues (SWE Marathon 51,7)."
+    }
+   ]
+  },
+  {
+   "id": "DOC-MONDE-D8",
+   "titre": "MiniMax-M3.1-Flash — model card (README)",
+   "titre_fr": "Fiche officielle du modèle MiniMax-M3.1-Flash",
+   "auteurs": [
+    "MiniMax"
+   ],
+   "institutions": [
+    "MiniMax (稀宇科技)"
+   ],
+   "date_publication": "2026-10-17",
+   "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+   "type": "fiche technique d'entreprise (modèle à poids ouverts)",
+   "langue": "en",
+   "perimetre_geographique": "Chine (laboratoire) / mondial",
+   "methodologie": "Scores auto-évalués avec harnais précisés (mini-SWE-agent, Claude Code, Codex) ; comparaison avec DeepSeek, Kimi, GLM, GPT-5.6 Sol, Opus 5.",
+   "limites_methodologiques": "Déclaré par l'entreprise ; concurrents de génération antérieure (Opus 5, GPT-5.6 Sol) ; date = création du dépôt.",
+   "statut_acces": "acquis (fiche lue en entier)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Score DeepSWE v1.1 (MiniMax M3.1 Flash / DeepSeek V4.1 Flash-1017 / DeepSeek V4.1 Flash / Kimi K3 / GLM-5.3 / GPT-5.6 Sol / Opus 5)",
+     "valeur": "73,7 / 77,0 / 74,2 / 67,5 / 66,9 / 73,0 / 74,0",
+     "unite": "score",
+     "territoire": "mondial",
+     "periode": "octobre 2026",
+     "nature": "déclaré par une entreprise",
+     "passage": "DeepSWE v1.1 | 73.7 | 77.0 | 74.2 | 67.5 | 66.9 | 73.0 | 74.0",
+     "traduction_fr": "DeepSWE v1.1 : 73,7 / 77,0 / 74,2 / 67,5 / 66,9 / 73,0 / 74,0",
+     "fichier_local": "pieces/minimax-m3-1-flash-fiche-2026-10.txt"
+    },
+    {
+     "grandeur": "Taille du modèle (total / activés par jeton)",
+     "valeur": "428 / 23",
+     "unite": "milliards de paramètres",
+     "territoire": "—",
+     "periode": "octobre 2026",
+     "nature": "déclaré par une entreprise",
+     "passage": "Approximately 428B total; 23B activated per token",
+     "traduction_fr": "environ 428 milliards au total, 23 milliards activés par jeton",
+     "fichier_local": "pieces/minimax-m3-1-flash-fiche-2026-10.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "déclaré par une entreprise",
+     "texte": "Un modèle chinois de taille moyenne (23 Md activés) revendique un score de code agentique au niveau de GPT-5.6 Sol et Opus 5.",
+     "passage": "A generational leap in agentic tasks, coding, and cybersecurity",
+     "traduction_fr": "un saut générationnel dans les tâches agentiques, le code et la cybersécurité",
+     "fichier_local": "pieces/minimax-m3-1-flash-fiche-2026-10.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-027",
+     "lien": "renforce",
+     "explication": "MiniMax déclare 73,7 sur DeepSWE avec 23 Md de paramètres actifs, contre 74,0 pour Opus 5."
+    },
+    {
+     "id": "SC-066",
+     "lien": "nuance",
+     "explication": "Des modèles chinois plus petits atteignent des scores de code comparables, ce qui réduit l'avantage de calcul brut."
+    }
+   ]
+  }
+ ],
+ "inaccessibles": [
+  {
+   "url": "https://data.stats.gov.cn/easyquery.htm?zb=A0E01",
+   "cause": "Base de données du BNS chinois : 403 (pare-feu, « UrlACL »). Le taux de chômage des 16-24 ans hors étudiants d'octobre 2026 (17,2 % selon la presse : jiemian.com, fx678.com, 18/11/2026 ; 9/2026 ≈ 18,0 % par déduction) n'a pas pu être lu en source primaire ; il n'est publié ni dans la liste des communiqués stats.gov.cn/sj/zxfb/ ni dans l'analyse du 20/10/2026 (qui ne donne qu'une tendance)."
+  },
+  {
+   "url": "https://www.mofa.go.kr/upload/cntnts/www/인공지능 발전과 신뢰 기반 조성 등에 관한 기본법 시행령.pdf",
+   "cause": "Décret d'application de la loi-cadre coréenne sur l'IA (décret présidentiel n° 36053, 21/01/2026) : téléchargement en échec ; projet de révision (préavis 21/05-19/06/2026) vu seulement via la presse juridique."
+  },
+  {
+   "url": "https://m.sohu.com/a/1092943749_121019331",
+   "cause": "猎聘大数据研究院《AI时代程序员转型趋势报告》(octobre 2026, 26,4 % de programmeurs visant un autre métier en 1-9/2026, +6,7 pt vs 2024) : seulement relayé par la presse, rapport original (WeChat) non trouvé."
+  },
+  {
+   "url": "https://ir.baidu.com",
+   "cause": "Aucune part de code généré par IA déclarée en source primaire pour 2026 chez Baidu, Alibaba, ByteDance ou Huawei ; le communiqué T3 2026 de Baidu (16/11/2026) ne donne plus le chiffre Comate (seul chiffre trouvé : > 50 % en septembre 2025). Le « > 90 % du code de l'équipe TRAE » de ByteDance n'est connu que par un article de seconde main."
+  },
+  {
+   "url": "https://www.msit.go.kr",
+   "cause": "MSIT : pas d'enquête 2026 spécifique à l'usage de l'IA trouvée ; l'enquête Internet 2025 (publiée 31/03/2026, 44,5 % ont utilisé l'IA générative) et l'enquête services à valeur ajoutée (03/06/2026, 78 %) n'ont été vues que via la presse, faute de temps."
+  },
+  {
+   "url": "https://www.meti.go.jp",
+   "cause": "Pas de rapport METI 2026 sur la pénurie IT / 「2025年の崖」 lu dans le budget ; la projection METI « 2040年の就業構造推計（改訂版） » n'est connue que par sa reprise dans DOC-MONDE-D5. CASS et Tsinghua non trouvés en source primaire 2026 ; RIETI DP sur l'enquête de 50 000 personnes (BBL 26/03/2026) non lue."
+  }
+ ],
+ "contradictions": [
+  {
+   "texte": "Ampleur de l'effet productivité : KDI prévoit +1,5 à 3,5 % de PTF en dix ans en Corée (jusqu'à 0,35 pt/an), Morikawa (RIETI) environ +0,2 pt/an au Japon, et les experts du Conseil japonais citent 0,11 à 0,55 pt/an ; l'enquête IPA montre en même temps que 3,9 % seulement des entreprises japonaises adoptantes voient leurs ventes ou bénéfices progresser.",
+   "sources": [
+    "DOC-MONDE-D1",
+    "DOC-MONDE-D3",
+    "DOC-MONDE-D5",
+    "DOC-MONDE-D2"
+   ]
+  },
+  {
+   "texte": "Classements de code incompatibles entre laboratoires chinois : sur DeepSWE v1.1, Kimi K3 est noté 67,5 par Moonshot et par MiniMax, mais sur Terminal-Bench 4.0 MiniMax le place à 12,6 ; chaque laboratoire choisit ses concurrents et harnais (Kimi K3.1 Pro compare à Opus 5.5, MiniMax à Opus 5).",
+   "sources": [
+    "DOC-MONDE-D7",
+    "DOC-MONDE-D8"
+   ]
+  },
+  {
+   "texte": "Diffusion : plus de 20 % des actifs japonais utilisent l'IA au travail (RIETI) et les grandes entreprises l'ont adoptée à près de 80 %, mais 16,6 % seulement des entreprises de 101 salariés ou moins (IPA) ; le Japon est dernier de l'OCDE pour l'usage scolaire (PISA 2025 cité par le Conseil).",
+   "sources": [
+    "DOC-MONDE-D3",
+    "DOC-MONDE-D2",
+    "DOC-MONDE-D5"
+   ]
+  }
+ ],
+ "bilan": [
+  "Établi (Corée, KDI, prévision) : seulement 1,4 % des emplois sont automatisables de façon rentable aujourd'hui, mais environ 256 000 emplois par an (2,1 %) disparaîtraient dans dix ans, surtout chez les qualifiés, avec +20 % de chiffre d'affaires par salarié chez les adoptants.",
+  "Établi (Japon, mesuré) : l'IA se diffuse vite chez les salariés (plus de 20 %, ×2 en un an) et dans les grandes entreprises, mais reste un outil d'efficacité (3,9 % des adoptants voient leurs ventes progresser) et touche d'abord le travail de bureau routinier.",
+  "Établi (politique) : Banque du Japon et Conseil de politique économique japonais traitent désormais l'IA comme une question centrale (choc de demande, filet de sécurité, « indispensabilité » face aux modèles de frontière), sans pouvoir chiffrer l'effet sur le chômage.",
+  "Établi (déclaré par les entreprises) : après septembre 2026, les laboratoires chinois Moonshot et MiniMax publient en poids ouverts des modèles qu'ils déclarent au niveau des modèles américains sur le code agentique (DeepSWE 75,5 et 73,7 contre 74,2 pour Claude Opus 5.5), mais les bancs d'essai changent et SWE-bench Verified n'est plus publié.",
+  "Manquant : chiffre primaire du chômage des 16-24 ans chinois pour septembre-octobre 2026 (17,2 % en octobre selon la presse, base du BNS bloquée), part du code IA déclarée en 2026 par les géants chinois, rapports primaires des plateformes d'emploi chinoises, CASS/Tsinghua, décrets coréens et rapports METI 2026."
+ ]
+}
