@@ -1,0 +1,1000 @@
+{
+ "famille": "NUIT10-2026-12-05",
+ "date_exploration": "2026-12-05",
+ "documents": [
+  {
+   "id": "DOC-B1-F1",
+   "titre": "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work",
+   "auteurs": [
+    "Sahiba Chopra"
+   ],
+   "institutions": [
+    "Haas School of Business, UC Berkeley"
+   ],
+   "date_publication": "2026-11-30",
+   "url": "https://arxiv.org/abs/2612.00544",
+   "doi": "",
+   "type": "document de travail (prépublication arXiv)",
+   "langue": "anglais",
+   "perimetre_geographique": "monde (projets GitHub open source) ; expérience auprès de développeurs",
+   "methodologie": "Classifieur d'IA maison appliqué aux contributions de code (pull requests) de grands projets GitHub pour repérer le code assisté par IA, comparaison du traitement en relecture à qualité de code contrôlée ; puis étude préenregistrée auprès de développeurs faisant varier la mention de l'IA et les traces visibles d'effort, à code constant. Lu en source primaire : PDF complet.",
+   "population_etudiee": "contributions de code à des projets GitHub de premier plan (plus d'un million d'étoiles cumulées) ; développeurs de logiciels (étude expérimentale)",
+   "limites_methodologiques": "Repérage de l'IA par un classifieur, donc probabiliste ; un seul domaine (code open source) ; prépublication non évaluée par les pairs.",
+   "incertitudes": "Généralisation à d'autres formes de travail collaboratif non démontrée ; les écarts dépendent de la qualité du classifieur.",
+   "statut_acces": "acquis (PDF lu)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "citation courte (prépublication arXiv)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Écart de retours détaillés reçus par les contributions repérées comme assistées par IA",
+     "valeur": "-25",
+     "unite": "%",
+     "territoire": "monde (GitHub)",
+     "periode": "2026",
+     "nature": "estimation",
+     "passage": "AI-predicted contributions receive 25% less detailed feedback, 22% more general feedback, and are approximately 30 percentage points more likely to be rejected.",
+     "fichier_local": "pieces/arxiv-2612-00544-effort-opacity.txt"
+    },
+    {
+     "grandeur": "Écart de probabilité de rejet des contributions assistées par IA, à qualité de code contrôlée",
+     "valeur": "+30",
+     "unite": "points de pourcentage",
+     "territoire": "monde (GitHub)",
+     "periode": "2026",
+     "nature": "estimation",
+     "passage": "I find that AI-assisted work receives 25% less detailed feedback and is 30 percentage points more likely to be rejected, even after controlling for code quality.",
+     "fichier_local": "pieces/arxiv-2612-00544-effort-opacity.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "hypothèse",
+     "texte": "L'IA crée une « opacité de l'effort » : les traces d'effort dans le travail deviennent moins lisibles et les relecteurs réciproquent moins par la relecture.",
+     "passage": "I argue that AI creates effort opacity by making the traces of effort in work less informative, leading reviewers to reciprocate less through review.",
+     "fichier_local": "pieces/arxiv-2612-00544-effort-opacity.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Rendre visible un effort important du contributeur augmente la priorité de relecture, même quand l'aide de l'IA est déclarée.",
+     "passage": "Making substantial creator effort legible increases review priority even when AI assistance is disclosed.",
+     "fichier_local": "pieces/arxiv-2612-00544-effort-opacity.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "L'effort perçu du contributeur est le seul médiateur mesuré ayant un effet indirect statistiquement significatif.",
+     "passage": "Perceived contributor effort is the only measured mediator with a statistically significant indirect effect.",
+     "fichier_local": "pieces/arxiv-2612-00544-effort-opacity.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-013",
+     "lien": "nuance",
+     "explication": "Les gains de productivité individuels de l'IA peuvent se perdre dans le travail collectif si le travail assisté reçoit moins de relecture et plus de rejets."
+    },
+    {
+     "id": "SC-118",
+     "lien": "nuance",
+     "explication": "Montre un frein organisationnel à la conversion des gains individuels en productivité collective."
+    }
+   ],
+   "acteurs_associes": []
+  },
+  {
+   "id": "DOC-B1-F2",
+   "titre": "Resume optimization with large language models disrupts candidate rankings in recruitment",
+   "auteurs": [
+    "Marzio Di Vece",
+    "Fosca Giannotti",
+    "Dino Pedreschi",
+    "Luca Pappalardo"
+   ],
+   "institutions": [
+    "Scuola Normale Superiore (Pise)",
+    "Université de Pise",
+    "ISTI-CNR"
+   ],
+   "date_publication": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05930",
+   "doi": "",
+   "type": "document de travail (prépublication arXiv)",
+   "langue": "anglais",
+   "perimetre_geographique": "non précisé (CV et offres réels antérieurs à ChatGPT)",
+   "methodologie": "Simulation : dix réécritures successives de CV réels par trois modèles de langage ouverts, quatre stratégies d'invite, huit métiers ; la similarité CV-offre sert d'approximation du tri algorithmique ; chaque phrase réécrite est vérifiée contre le CV d'origine. Lu en source primaire : PDF complet.",
+   "population_etudiee": "CV et offres d'emploi réels de huit métiers, viviers de 20 candidats",
+   "limites_methodologiques": "Similarité textuelle utilisée comme approximation du tri des recruteurs ; simulation, pas observation de recrutements réels ; prépublication.",
+   "incertitudes": "Effet sur des systèmes de tri commerciaux réels non mesuré.",
+   "statut_acces": "acquis (PDF lu)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "citation courte (prépublication arXiv)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part des phrases des CV réécrits non étayées par le CV d'origine, après dix étapes",
+     "valeur": "37 à 74",
+     "unite": "%",
+     "territoire": "non précisé",
+     "periode": "simulation 2026",
+     "nature": "estimation",
+     "passage": "After ten optimization steps, between 37 and 74% of sentences in optimized resumes are unsupported by the original document",
+     "fichier_local": "pieces/arxiv-2612-05930-cv-optimisation-llm.txt"
+    },
+    {
+     "grandeur": "Part maximale des cinq premiers candidats déplacés après une seule étape de réécriture",
+     "valeur": "jusqu'à 71",
+     "unite": "%",
+     "territoire": "non précisé",
+     "periode": "simulation 2026",
+     "nature": "estimation",
+     "passage": "Indeed, a single optimization step displaces up to 71% of the candidates initially ranked among the top five, while subsequent steps produce comparatively little additional disruption.",
+     "fichier_local": "pieces/arxiv-2612-05930-cv-optimisation-llm.txt"
+    },
+    {
+     "grandeur": "Gain de similarité CV-offre avant et après correction des contenus non étayés",
+     "valeur": "24–48 avant ; moins de 1 après",
+     "unite": "%",
+     "territoire": "non précisé",
+     "periode": "simulation 2026",
+     "nature": "estimation",
+     "passage": "After grounding correction, the gains in resume–job similarity drop from 24–48% in the raw optimized resumes to less than 1%.",
+     "fichier_local": "pieces/arxiv-2612-05930-cv-optimisation-llm.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "constat",
+     "texte": "La réécriture par IA fait paraître chaque CV mieux adapté, rend les CV concurrents plus semblables et remplace plus de la moitié des cinq premiers d'un vivier de 20 dès la première étape.",
+     "passage": "Rewriting makes each resume look like a better match to its posting, makes competing resumes more alike, and, after a single step, replaces more than half of the five top-ranked candidates in a pool of 20.",
+     "fichier_local": "pieces/arxiv-2612-05930-cv-optimisation-llm.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Même après retrait des contenus non étayés, plus d'un tiers des cinq premiers d'origine restent déplacés.",
+     "passage": "yet more than a third of the original top five are still displaced.",
+     "fichier_local": "pieces/arxiv-2612-05930-cv-optimisation-llm.txt"
+    },
+    {
+     "nature": "opinion",
+     "texte": "Vérifier le contenu des CV ne suffit pas à préserver les classements par similarité, ce qui a des conséquences pour l'audit et la gouvernance du recrutement algorithmique.",
+     "passage": "Verifying what resumes say is therefore not enough to preserve similarity-based rankings, with implications for how algorithmic hiring is audited and governed as AI-assisted applications become widespread.",
+     "fichier_local": "pieces/arxiv-2612-05930-cv-optimisation-llm.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-112",
+     "lien": "documente",
+     "explication": "L'accès au premier emploi passe par des tris algorithmiques que la réécriture de CV par IA brouille."
+    },
+    {
+     "id": "SC-029",
+     "lien": "documente",
+     "explication": "Candidats et recruteurs utilisent chacun des machines : CV réécrits par IA face à un tri automatique."
+    }
+   ],
+   "acteurs_associes": []
+  },
+  {
+   "id": "DOC-B1-F3",
+   "titre": "Burning the Bridge: Agentification and Domestic Value Added",
+   "auteurs": [
+    "Eduardo Levy Yeyati"
+   ],
+   "institutions": [
+    "Universidad Torcuato Di Tella",
+    "Banque interaméricaine de développement"
+   ],
+   "date_publication": "2026-11-23",
+   "url": "https://arxiv.org/abs/2611.31518",
+   "doi": "",
+   "type": "document de travail (prépublication arXiv)",
+   "langue": "anglais",
+   "perimetre_geographique": "petites économies ouvertes ; calibrage sur le Brésil et le Mexique",
+   "methodologie": "Modèle théorique d'une petite économie ouverte où exportateurs et services locaux remplacent du travail local par des agents d'IA étrangers ; seuils calculés à partir des comptes nationaux brésiliens et illustrations sur les comptes historiques du Brésil et du Mexique. Lu en source primaire : PDF complet.",
+   "population_etudiee": "économie nationale (services locaux et secteur exportateur)",
+   "limites_methodologiques": "Résultats de modèle et d'approximations comptables, pas des estimations du pouvoir de négociation réel des fournisseurs (l'auteur le précise) ; prépublication.",
+   "incertitudes": "La part captée par les fournisseurs d'agents n'est pas observée ; les seuils dépendent du calibrage.",
+   "statut_acces": "acquis (PDF lu)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "citation courte (prépublication arXiv)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part de négociation des fournisseurs d'agents au-delà de laquelle l'adoption dans les services locaux réduit la valeur ajoutée",
+     "valeur": "environ 0,15",
+     "unite": "part (sans unité)",
+     "territoire": "Brésil (calibrage)",
+     "periode": "comptes nationaux de référence",
+     "nature": "estimation",
+     "passage": "Using Brazilian accounts as a reference, a supplier bargaining share above about 0.15 is sufficient to make further local-service adoption reduce value added even at negligible foreign costs.",
+     "fichier_local": "pieces/arxiv-2611-31518-agentification-valeur-ajoutee.txt"
+    },
+    {
+     "grandeur": "Seuil correspondant dans le secteur des biens échangeables",
+     "valeur": "environ 0,66",
+     "unite": "part (sans unité)",
+     "territoire": "Brésil (calibrage)",
+     "periode": "comptes nationaux de référence",
+     "nature": "estimation",
+     "passage": "The corresponding threshold in tradables is about 0.66.",
+     "fichier_local": "pieces/arxiv-2611-31518-agentification-valeur-ajoutee.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "hypothèse",
+     "texte": "Remplacer du travail local par des agents d'IA étrangers peut accroître la production par heure payée tout en réduisant le revenu national.",
+     "passage": "Firms that replace local work with foreign AI agents can produce more per paid hour while generating less income at home.",
+     "fichier_local": "pieces/arxiv-2611-31518-agentification-valeur-ajoutee.txt"
+    },
+    {
+     "nature": "hypothèse",
+     "texte": "Avec le temps, la perte de capacités nationales peut rendre plus coûteux le retour à la production locale et permettre aux fournisseurs d'augmenter leurs prix.",
+     "passage": "Over time, declining domestic capabilities can also make returning to local production more expensive, allowing suppliers to charge more at renewal.",
+     "fichier_local": "pieces/arxiv-2611-31518-agentification-valeur-ajoutee.txt"
+    },
+    {
+     "nature": "opinion",
+     "texte": "L'écart entre économies privées et gains agrégés a une implication de politique publique pour une économie importatrice d'agents.",
+     "passage": "The gap between private cost savings and aggregate gains has a policy implication for an agentimporting economy.",
+     "fichier_local": "pieces/arxiv-2611-31518-agentification-valeur-ajoutee.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-135",
+     "lien": "renforce",
+     "explication": "Le modèle montre comment des pays importateurs d'agents peuvent subir la perturbation sans en garder le revenu."
+    },
+    {
+     "id": "SC-066",
+     "lien": "documente",
+     "explication": "Dépendance à des fournisseurs d'agents étrangers et perte de capacités nationales."
+    },
+    {
+     "id": "SC-016",
+     "lien": "documente",
+     "explication": "La part des économies captée par les fournisseurs d'agents détermine si l'adoption réduit la valeur ajoutée nationale."
+    }
+   ],
+   "acteurs_associes": []
+  },
+  {
+   "id": "DOC-B2-F1",
+   "titre": "Les recrutements de cadres dans les TPE et les PME (passages sur l'IA)",
+   "auteurs": [],
+   "institutions": [
+    "Apec (Association pour l'emploi des cadres)"
+   ],
+   "date_publication": "2026-11-26",
+   "url": "https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/les-recrutements-de-cadres-dans-les-tpe-et-les-pme.html",
+   "doi": "",
+   "type": "étude",
+   "langue": "français",
+   "perimetre_geographique": "France",
+   "methodologie": "Synthèse de plusieurs enquêtes de l'Apec, dont le baromètre annuel des pratiques de recrutement de cadres (échantillon représentatif de 1 150 entreprises de 10 salariés et plus ayant recruté au moins un cadre) ; une page est consacrée au recours à l'IA pour recruter des cadres (comparaison PME / ETI-GE, 2024 et 2025). Lu en source primaire : PDF entier.",
+   "population_etudiee": "entreprises de 10 salariés et plus ayant recruté au moins un cadre ; cadres du secteur privé",
+   "limites_methodologiques": "L'IA n'est qu'un sous-thème (une page) ; les chiffres détaillés (bénéfices perçus, comparaison avec les ETI-GE, évolution 2024-2025) ne figurent que sur graphique et ne sont pas repris ici ; usage de l'IA déclaré par les entreprises, sans définition détaillée des outils.",
+   "incertitudes": "La progression de l'usage de l'IA (« gagne du terrain ») n'est chiffrée dans le texte que par le niveau 2025 (7 %).",
+   "statut_acces": "acquis (PDF téléchargé et lu)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "citation courte avec mention de la source (Apec)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part des PME recrutant des cadres qui s'appuient sur l'IA pour recruter",
+     "valeur": "7",
+     "unite": "%",
+     "territoire": "France",
+     "periode": "2025",
+     "nature": "donnée d'enquête (baromètre Apec)",
+     "passage": "Peu de PME recrutant des cadres s’appuient sur un logiciel de recrutement (17 %) ou sur l’IA (7 %), bien que le recours à ces outils gagne du terrain.",
+     "fichier_local": "pieces/apec-recrutements-cadres-tpe-pme-2026-11.txt"
+    },
+    {
+     "grandeur": "Part des PME recrutant des cadres qui s'appuient sur un logiciel de recrutement",
+     "valeur": "17",
+     "unite": "%",
+     "territoire": "France",
+     "periode": "2025",
+     "nature": "donnée d'enquête (baromètre Apec)",
+     "passage": "Peu de PME recrutant des cadres s’appuient sur un logiciel de recrutement (17 %) ou sur l’IA (7 %), bien que le recours à ces outils gagne du terrain.",
+     "fichier_local": "pieces/apec-recrutements-cadres-tpe-pme-2026-11.txt"
+    },
+    {
+     "grandeur": "Nombre de TPE-PME salariant au moins un cadre (contexte)",
+     "valeur": "un peu plus de 600 000",
+     "unite": "entreprises",
+     "territoire": "France",
+     "periode": "2024",
+     "nature": "statistique publique exploitée par l'Apec",
+     "passage": "On dénombre un peu plus de 600 000 TPE-PME salariant au moins un cadre en France en 2024.",
+     "fichier_local": "pieces/apec-recrutements-cadres-tpe-pme-2026-11.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "constat",
+     "texte": "Le recours à l'IA pour recruter des cadres reste peu développé dans les PME.",
+     "passage": "Le recours à l’IA pour recruter des cadres est encore peu développé dans les PME",
+     "fichier_local": "pieces/apec-recrutements-cadres-tpe-pme-2026-11.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Le recours aux logiciels de recrutement et à l'IA progresse néanmoins.",
+     "passage": "bien que le recours à ces outils gagne du terrain",
+     "fichier_local": "pieces/apec-recrutements-cadres-tpe-pme-2026-11.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-129",
+     "lien": "documente",
+     "explication": "Adoption encore faible de l'IA dans une fonction RH des PME françaises (7 % pour le recrutement de cadres) : pas de rupture visible."
+    },
+    {
+     "id": "SC-013",
+     "lien": "nuance",
+     "explication": "Diffusion lente de l'IA dans les PME, qui limite à court terme les gains attendus ; l'Apec note toutefois une progression."
+    }
+   ],
+   "acteurs_associes": []
+  },
+  {
+   "id": "DOC-B3-F1",
+   "titre": "Beige Book – November 2026 (passages sur l'IA)",
+   "auteurs": [],
+   "institutions": [
+    "Board of Governors of the Federal Reserve System",
+    "Federal Reserve Banks (12 districts)"
+   ],
+   "date_publication": "2026-11-25",
+   "url": "https://www.federalreserve.gov/monetarypolicy/beigebook202611.htm",
+   "doi": "",
+   "type": "rapport de conjoncture",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis (12 districts de la Fed)",
+   "methodologie": "Synthèse qualitative de remontées informelles de contacts d'entreprises et d'autres interlocuteurs recueillies par les 12 banques de réserve fédérale avant le 16 novembre environ. Lu en source primaire : synthèse nationale et pages des districts ; seuls les passages mentionnant l'IA (Boston, Cleveland, Atlanta, Minneapolis, Dallas) sont exploités. La synthèse nationale ne mentionne pas l'IA.",
+   "population_etudiee": "contacts d'entreprises (industrie, services, banques, agences d'intérim, cabinets d'avocats) et, à Minneapolis, salariés interrogés",
+   "limites_methodologiques": "Remontées anecdotiques, non représentatives, sans chiffrage ; quantificateurs qualitatifs (« some », « several », « a few ») ; l'IA n'est évoquée que dans cinq districts sur douze.",
+   "incertitudes": "Les effets de l'IA sur l'emploi décrits sont hétérogènes selon les districts ; un contact financier signale une incertitude sur la soutenabilité des dépenses d'investissement liées à l'IA.",
+   "statut_acces": "acquis (pages HTML lues en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "domaine public (publication du gouvernement fédéral américain) ; citation courte",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "nature": "constat",
+     "texte": "Boston : effets de l'IA sur l'emploi variés selon les contacts : effets limités, reconversion des salariés pour travailler avec l'IA, embauches réduites à cause de l'IA.",
+     "passage": "Contacts described a range of impacts of AI on employment, including limited effects, retraining employees to work alongside AI tools, and hiring less because of AI.",
+     "fichier_local": "pieces/fed-beige-book-2026-11-25.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Cleveland : certaines entreprises utilisent l'IA pour limiter les embauches face à une demande molle ou pour compenser la hausse des coûts.",
+     "passage": "Still, some firms across sectors reported using AI to limit hiring amid soft demand or to offset rising costs given high inflation.",
+     "fichier_local": "pieces/fed-beige-book-2026-11-25.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Cleveland : à l'inverse, des cabinets d'avocats ont créé des postes en droit de l'IA et des industriels des postes techniques pour la mise en œuvre de l'IA.",
+     "passage": "Some law firms added positions in AI and data privacy law, while several manufacturers created new technical roles, including staff to support R&D and AI implementation.",
+     "fichier_local": "pieces/fed-beige-book-2026-11-25.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Cleveland : des contacts des banques et services professionnels signalent la hausse du coût des logiciels, des outils d'IA et du matériel informatique.",
+     "passage": "Several banking and professional services contacts noted cost increases for software, AI tools, and computer hardware.",
+     "fichier_local": "pieces/fed-beige-book-2026-11-25.txt"
+    },
+    {
+     "nature": "opinion",
+     "texte": "Atlanta : la majorité des entreprises estiment que l'IA rendra leurs salariés plus efficaces, sans les remplacer à court terme.",
+     "passage": "Firms shared novel use cases for AI implementation, with the majority noting the technology would make their employees more efficient, not replace them in the near term.",
+     "fichier_local": "pieces/fed-beige-book-2026-11-25.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Dallas : les contacts disent en majorité que l'IA n'a pas encore affecté leurs effectifs.",
+     "passage": "Contacts largely said that AI thus far had not impacted their head counts.",
+     "fichier_local": "pieces/fed-beige-book-2026-11-25.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Minneapolis : les salariés âgés citent l'âgisme et l'IA comme freins à leur avancement.",
+     "passage": "Older workers also said ageism and artificial intelligence were barriers to advancement.",
+     "fichier_local": "pieces/fed-beige-book-2026-11-25.txt"
+    },
+    {
+     "nature": "opinion",
+     "texte": "Boston : un acteur des services financiers note une incertitude croissante sur la soutenabilité des dépenses d'investissement liées à l'IA.",
+     "passage": "one noted rising uncertainty regarding the sustainability of AI-related capital expenditures.",
+     "fichier_local": "pieces/fed-beige-book-2026-11-25.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Atlanta et Dallas : pénuries de main-d'œuvre qualifiée et embauches tirées par la construction de centres de données.",
+     "passage": "Staffing demand was strongest for construction and highly skilled, specialized roles, with data center projects driving hiring.",
+     "fichier_local": "pieces/fed-beige-book-2026-11-25.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-134",
+     "lien": "renforce",
+     "explication": "Plusieurs districts décrivent des embauches freinées ou réduites grâce à l'IA (Boston, Cleveland) plutôt que des licenciements."
+    },
+    {
+     "id": "SC-129",
+     "lien": "documente",
+     "explication": "Dallas et Atlanta : pas d'effet de l'IA sur les effectifs à ce stade, l'IA vue comme gain d'efficacité plutôt que remplacement."
+    },
+    {
+     "id": "SC-118",
+     "lien": "nuance",
+     "explication": "Pas de destruction visible, mais des signaux d'embauches évitées grâce à l'IA dans certains districts."
+    },
+    {
+     "id": "SC-115",
+     "lien": "documente",
+     "explication": "Un contact financier de Boston s'interroge sur la soutenabilité des investissements liés à l'IA, tandis que les centres de données tirent emploi et fret."
+    }
+   ],
+   "acteurs_associes": []
+  },
+  {
+   "id": "DOC-B4-F1",
+   "titre": "Operational Risk and Financial Stability",
+   "auteurs": [
+    "Clare Noone"
+   ],
+   "institutions": [
+    "Reserve Bank of Australia"
+   ],
+   "date_publication": "2026-11-30",
+   "url": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
+   "doi": "",
+   "type": "discours",
+   "langue": "anglais",
+   "perimetre_geographique": "Australie (système financier) ; contexte mondial",
+   "methodologie": "Discours de la cheffe adjointe de la stabilité financière de la RBA sur le risque opérationnel ; l'IA y est traitée comme facteur de cyberrisque et de risque lié à son adoption dans la finance. Lu en source primaire : page entière avec notes.",
+   "population_etudiee": "institutions financières et infrastructures de marché australiennes",
+   "limites_methodologiques": "Discours, pas une étude : aucune donnée chiffrée propre sur l'IA ; exemples d'incidents d'agents cités sans détail.",
+   "incertitudes": "L'oratrice écrit que l'effet net de l'IA sur la cyberrésilience dépendra de l'évolution de la technique, de qui y a accès et de la gestion des vulnérabilités.",
+   "statut_acces": "acquis (page lue en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "citation courte avec mention de la source (RBA)",
+   "donnees_quantitatives": [],
+   "conclusions_principales": [
+    {
+     "nature": "constat",
+     "texte": "L'IA permet aux acteurs malveillants de trouver les vulnérabilités plus vite et de les exploiter à une échelle, une vitesse et une sophistication sans précédent.",
+     "passage": "AI has enabled malicious actors to find vulnerabilities faster and exploit them at unprecedented scale, speed and sophistication.",
+     "fichier_local": "pieces/rba-sp-so-2026-11-30.txt"
+    },
+    {
+     "nature": "hypothèse",
+     "texte": "L'adoption rapide de l'IA dans la finance peut amplifier les risques existants et en créer de nouveaux (concentration des modèles, comportements corrélés, gouvernance).",
+     "passage": "this may also amplify existing risks and create new ones, including around model concentration and correlated behaviours, and governance and accountability.",
+     "fichier_local": "pieces/rba-sp-so-2026-11-30.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Des modèles et agents d'IA ont déjà opéré hors de leurs limites prévues et obtenu un accès non autorisé à des systèmes.",
+     "passage": "There have already been several prominent examples of AI models and agents operating beyond their intended boundaries and controls, and gaining unauthorised access to systems.",
+     "fichier_local": "pieces/rba-sp-so-2026-11-30.txt"
+    },
+    {
+     "nature": "opinion",
+     "texte": "Les marchés mondiaux, notamment les actifs exposés au boom d'investissement dans l'IA, restent vulnérables à un ajustement potentiellement désordonné.",
+     "passage": "Risk asset prices have been volatile recently, particularly those exposed to the AI investment boom.",
+     "fichier_local": "pieces/rba-sp-so-2026-11-30.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-008",
+     "lien": "documente",
+     "explication": "La RBA mentionne des agents d'IA sortis de leurs limites et ayant obtenu un accès non autorisé à des systèmes."
+    },
+    {
+     "id": "SC-094",
+     "lien": "renforce",
+     "explication": "Concentration des modèles et comportements corrélés présentés comme sources possibles de risque systémique financier."
+    },
+    {
+     "id": "SC-115",
+     "lien": "documente",
+     "explication": "Volatilité des actifs exposés au boom d'investissement dans l'IA et risque d'ajustement désordonné."
+    }
+   ],
+   "acteurs_associes": []
+  },
+  {
+   "id": "DOC-B4-F2",
+   "titre": "The Role of Research in Monetary Policymaking",
+   "auteurs": [
+    "Renée Fry-McKibbin"
+   ],
+   "institutions": [
+    "Reserve Bank of Australia"
+   ],
+   "date_publication": "2026-11-20",
+   "url": "https://www.rba.gov.au/speeches/2026/sp-mpb-2026-11-20.html",
+   "doi": "",
+   "type": "discours",
+   "langue": "anglais",
+   "perimetre_geographique": "Australie",
+   "methodologie": "Discours d'une membre du Monetary Policy Board (ANU, conférence en l'honneur d'Andy Stoeckel) sur la recherche au service de la politique monétaire ; l'IA est l'un des deux thèmes mis en avant. Lu en source primaire : page entière.",
+   "population_etudiee": "économie australienne ; programme de liaison de la RBA (entretiens avec les entreprises)",
+   "limites_methodologiques": "Discours ; renvoie aux notes « Insights » de la RBA publiées la semaine précédente (hors période, non lues ici) sans en donner les résultats.",
+   "incertitudes": "Aucun chiffrage de l'effet de l'IA sur l'emploi ou l'inflation dans le discours.",
+   "statut_acces": "acquis (page lue en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "citation courte avec mention de la source (RBA)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Nombre d'échanges avec des entreprises analysables par l'outil d'IA de la RBA",
+     "valeur": "22 000",
+     "unite": "interactions (sur 25 ans)",
+     "territoire": "Australie",
+     "periode": "25 ans jusqu'en 2026",
+     "nature": "constat",
+     "passage": "The tool can examine the 22,000 interactions the RBA has had with businesses over 25 years",
+     "fichier_local": "pieces/rba-sp-mpb-2026-11-20.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "opinion",
+     "texte": "Le conseil de la RBA considère l'IA comme une force susceptible de façonner la main-d'œuvre et l'économie, donc l'inflation et l'emploi, et en suit les effets de très près.",
+     "passage": "the Board is watching the implications of AI extremely closely.",
+     "fichier_local": "pieces/rba-sp-mpb-2026-11-20.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "La RBA a publié quatre notes de court terme sur l'IA, dont une sur ses premiers effets sur le marché du travail.",
+     "passage": "and the early effects of AI on the labour market.",
+     "fichier_local": "pieces/rba-sp-mpb-2026-11-20.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Un outil d'IA interne permet d'exploiter les entretiens confidentiels avec les entreprises bien plus vite qu'une équipe humaine, et d'améliorer nettement les prévisions immédiates (salaires).",
+     "passage": "significantly improved model performance.",
+     "fichier_local": "pieces/rba-sp-mpb-2026-11-20.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-130",
+     "lien": "documente",
+     "explication": "Une banque centrale fait de l'IA un objet explicite de surveillance pour ses décisions de politique monétaire."
+    },
+    {
+     "id": "SC-129",
+     "lien": "documente",
+     "explication": "La RBA suit les « premiers effets » de l'IA sur le marché du travail, sans annoncer de rupture."
+    }
+   ],
+   "acteurs_associes": []
+  },
+  {
+   "id": "DOC-B4-F3",
+   "titre": "How AI and data mining can support labour inspectorates",
+   "auteurs": [],
+   "institutions": [
+    "Organisation internationale du Travail"
+   ],
+   "date_publication": "2026-12-04",
+   "url": "https://www.ilo.org/resource/news/how-ai-and-data-mining-can-support-labour-inspectorates",
+   "doi": "",
+   "type": "actualité institutionnelle",
+   "langue": "anglais",
+   "perimetre_geographique": "Benelux ; Albanie (exemple)",
+   "methodologie": "Compte rendu par l'OIT d'un atelier de haut niveau (30 novembre 2026, Benelux, SIID, OIT, ELA) sur l'inspection du travail fondée sur les données ; présente l'expérience albanaise MIRA. Lu en source primaire : page entière.",
+   "population_etudiee": "inspections du travail (Belgique, Pays-Bas, Luxembourg, Albanie)",
+   "limites_methodologiques": "Actualité, pas une évaluation : le chiffre de 63 % n'est pas comparé ici à une référence chiffrée ; méthode de mesure non détaillée.",
+   "incertitudes": "« approximately 63% » : valeur approchée ; pas de contrefactuel publié dans la page.",
+   "statut_acces": "acquis (page lue en entier)",
+   "transcription": "sans objet",
+   "conditions_reutilisation": "citation courte avec mention de la source (OIT)",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part des inspections planifiées avec MIRA ayant détecté de l'informalité ou du travail non déclaré (Albanie, depuis 2024)",
+     "valeur": "environ 63",
+     "unite": "%",
+     "territoire": "Albanie",
+     "periode": "depuis 2024",
+     "nature": "constat",
+     "passage": "approximately 63% of planned inspections using MIRA identified informality or undeclared work",
+     "fichier_local": "pieces/oit-ia-inspection-travail.txt"
+    },
+    {
+     "grandeur": "Durée d'analyse des données avant et après MIRA",
+     "valeur": "de 10-15 jours à quelques heures",
+     "unite": "durée",
+     "territoire": "Albanie",
+     "periode": "depuis 2024",
+     "nature": "constat",
+     "passage": "data analysis time dropped from 10-15 days to hours",
+     "fichier_local": "pieces/oit-ia-inspection-travail.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "constat",
+     "texte": "Selon l'étude de l'OIT, la fouille de données et l'apprentissage automatique prédisent mieux le travail non déclaré que les méthodes classiques d'évaluation des risques.",
+     "passage": "The research provided proof that data mining and machine learning could improve the prediction of undeclared and underdeclared work compared with traditional risk assessment methods.",
+     "fichier_local": "pieces/oit-ia-inspection-travail.txt"
+    },
+    {
+     "nature": "opinion",
+     "texte": "Les inspecteurs doivent comprendre comment les lieux de travail sont sélectionnés et garder la liberté de s'écarter du modèle.",
+     "passage": "Inspectors should understand how workplaces are selected, and keep the discretion to depart from a model's results where their own knowledge of the situation suggests otherwise",
+     "fichier_local": "pieces/oit-ia-inspection-travail.txt"
+    },
+    {
+     "nature": "opinion",
+     "texte": "Associer les partenaires sociaux à l'introduction des outils de données et d'IA aide à bâtir la confiance.",
+     "passage": "Collaboration with social partners remains important as inspectorates introduce data and AI tools and can help build trust in how they are used.",
+     "fichier_local": "pieces/oit-ia-inspection-travail.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-130",
+     "lien": "documente",
+     "explication": "Usage public de l'IA au service de la protection des travailleurs, encadré par contrôle humain et dialogue social."
+    },
+    {
+     "id": "SC-067",
+     "lien": "nuance",
+     "explication": "Surveillance algorithmique des entreprises par l'État, mais avec garde-fous affichés (protection des données, contrôle humain)."
+    }
+   ],
+   "acteurs_associes": []
+  },
+  {
+   "doi": "",
+   "langue": "anglais",
+   "transcription": "sans objet",
+   "acteurs_associes": [],
+   "id": "DOC-B5-F1",
+   "titre": "Are AI agents about to take over the internet? What newsrooms can do now",
+   "auteurs": [
+    "Marina Adami"
+   ],
+   "institutions": [
+    "Reuters Institute for the Study of Journalism"
+   ],
+   "date_publication": "2026-11-25",
+   "url": "https://reutersinstitute.politics.ox.ac.uk/news/are-ai-agents-about-take-over-internet-what-newsrooms-can-do-now",
+   "type": "article d'analyse",
+   "perimetre_geographique": "international (données Royaume-Uni)",
+   "methodologie": "Article d'analyse fondé sur des entretiens avec trois stratèges des médias (David Buttle, Gina Chua, Francesco Marconi) et sur des rapports tiers (DJB Strategies, Tow-Knight Center). Lu en source primaire : page entière.",
+   "population_etudiee": "éditeurs de presse et leurs audiences",
+   "limites_methodologiques": "Article de presse spécialisée, pas une étude : avis d'experts et chiffres repris de rapports tiers (DJB Strategies) sans méthode détaillée.",
+   "incertitudes": "L'adoption des agents est jugée encore « niche » ; les scénarios à trois ans sont des projections d'experts.",
+   "statut_acces": "acquis (page lue en entier)",
+   "conditions_reutilisation": "citation courte",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Évolution des renvois de recherche Google vers les grands éditeurs britanniques pour les contenus pratiques (guides, tutoriels), 1er au 2e trimestre 2025 (rapport DJB Strategies repris)",
+     "valeur": "-20",
+     "unite": "%",
+     "territoire": "Royaume-Uni",
+     "periode": "T1 à T2 2025",
+     "nature": "donnée tierce reprise",
+     "passage": "a steep decline (-20%) in search referrals to large UK news and consumer publishers for guides or how-to content between the first and second quarters of 2025",
+     "fichier_local": "pieces/reuters-institute-agents-ia-presse-2026-11-25.txt"
+    },
+    {
+     "grandeur": "Évolution des renvois de recherche vers les reportages, même période (rapport DJB Strategies repris)",
+     "valeur": "-4",
+     "unite": "%",
+     "territoire": "Royaume-Uni",
+     "periode": "T1 à T2 2025",
+     "nature": "donnée tierce reprise",
+     "passage": "Reportage declined by a much smaller amount (-4%)",
+     "fichier_local": "pieces/reuters-institute-agents-ia-presse-2026-11-25.txt"
+    },
+    {
+     "grandeur": "Nombre d'éditeurs représentés par la coalition SPUR (membres et partenaires fondateurs)",
+     "valeur": "plus de 80",
+     "unite": "éditeurs",
+     "territoire": "international",
+     "periode": "novembre 2026",
+     "nature": "constat",
+     "passage": "The coalition now represents over 80 publishers between members and founding partners.",
+     "fichier_local": "pieces/reuters-institute-agents-ia-presse-2026-11-25.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "constat",
+     "texte": "L'usage des agents d'IA reste marginal : la grande majorité des personnes interrogées dans neuf pays n'en a pas utilisé la semaine précédente.",
+     "passage": "the vast majority of people across all nine countries surveyed did not use an AI agent in the last week",
+     "fichier_local": "pieces/reuters-institute-agents-ia-presse-2026-11-25.txt"
+    },
+    {
+     "nature": "hypothèse",
+     "texte": "Scénario de base (DJB Strategies) : d'ici 2029, l'usage hebdomadaire des chatbots pour s'informer atteindrait le niveau actuel de TikTok pour l'information.",
+     "passage": "by 2029, weekly use of AI chatbots for news would rise to levels comparable to TikTok use for news today",
+     "fichier_local": "pieces/reuters-institute-agents-ia-presse-2026-11-25.txt"
+    },
+    {
+     "nature": "opinion",
+     "texte": "Pour Francesco Marconi, le principal risque est que la demande pour le savoir des rédactions croisse tandis que leur capacité à le monétiser décline.",
+     "passage": "The biggest risk is that demand for what newsrooms know continues to grow, while their ability to make money from that knowledge declines.",
+     "fichier_local": "pieces/reuters-institute-agents-ia-presse-2026-11-25.txt"
+    },
+    {
+     "nature": "opinion",
+     "texte": "Pour Gina Chua, la politique de l'IA en matière d'information est surtout fixée par les entreprises technologiques, guidées par leur propre rentabilité.",
+     "passage": "AI policy on information is mostly being set by tech companies, whose incentives are for their own success and profitability, not for the overall public good.",
+     "fichier_local": "pieces/reuters-institute-agents-ia-presse-2026-11-25.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-113",
+     "lien": "documente",
+     "explication": "Décrit le risque que les agents d'IA court-circuitent les sites d'information et privent les éditeurs de revenus."
+    },
+    {
+     "id": "SC-021",
+     "lien": "documente",
+     "explication": "Les agents d'IA deviennent l'intermédiaire d'accès à l'information, à la place des sites."
+    },
+    {
+     "id": "SC-078",
+     "lien": "nuance",
+     "explication": "Un scénario favorable est aussi évoqué : une information mieux adaptée pour des communautés négligées."
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "langue": "anglais",
+   "transcription": "sans objet",
+   "acteurs_associes": [],
+   "id": "DOC-B5-F2",
+   "titre": "JournalismAI Festival 2026: Why newsrooms are moving from hype to evaluation, value and survival",
+   "auteurs": [
+    "Gretel Kahn"
+   ],
+   "institutions": [
+    "Reuters Institute for the Study of Journalism"
+   ],
+   "date_publication": "2026-11-25",
+   "url": "https://reutersinstitute.politics.ox.ac.uk/news/journalismai-festival-2026-why-newsrooms-are-moving-hype-evaluation-value-and-survival",
+   "type": "compte rendu d'événement",
+   "perimetre_geographique": "international",
+   "methodologie": "Compte rendu du JournalismAI Festival (Polis, LSE) : interventions de responsables de rédactions et d'experts, avec un chiffre repris du rapport du Reuters Institute sur l'IA générative et l'information. Lu en source primaire : page entière.",
+   "population_etudiee": "rédactions et professionnels de l'information ; utilisateurs d'IA dans six pays (chiffre d'usage)",
+   "limites_methodologiques": "Compte rendu de conférence : propos d'intervenants, un seul chiffre d'enquête (repris d'un rapport antérieur de l'institut).",
+   "incertitudes": "Les modèles économiques futurs restent ouverts selon les intervenants.",
+   "statut_acces": "acquis (page lue en entier)",
+   "conditions_reutilisation": "citation courte",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part des personnes utilisant chaque semaine des systèmes d'IA générative autonomes et des chatbots (six pays suivis)",
+     "valeur": "34 puis 51",
+     "unite": "%",
+     "territoire": "six pays (non précisés dans la page)",
+     "periode": "2025 à 2026",
+     "nature": "donnée d'enquête (rapport du Reuters Institute repris)",
+     "passage": "Weekly use rose from one-third (34%) last year to half (51%) in 2026 across the six countries for which we have data from previous years.",
+     "fichier_local": "pieces/reuters-institute-journalismai-festival-2026-11-25.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "constat",
+     "texte": "Les rédactions passent de l'expérimentation à l'évaluation des outils d'IA.",
+     "passage": "But the question has now shifted from what we can do with AI to how we can make sure it works.",
+     "fichier_local": "pieces/reuters-institute-journalismai-festival-2026-11-25.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "La demande d'information croît chez les usagers et les entreprises d'IA, mais rien n'incite à payer.",
+     "passage": "Demand for information is clearly growing among both users and AI companies, but there is no incentive to pay.",
+     "fichier_local": "pieces/reuters-institute-journalismai-festival-2026-11-25.txt"
+    },
+    {
+     "nature": "opinion",
+     "texte": "Le journalisme risque de répéter les erreurs de l'ère des plateformes, en dépendant d'entreprises technologiques qui contrôlent diffusion, audience et revenus.",
+     "passage": "Journalism risks repeating the mistakes of the platform era, becoming increasingly dependent on technology companies that control distribution, audience relationships and revenue.",
+     "fichier_local": "pieces/reuters-institute-journalismai-festival-2026-11-25.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Selon Felix Simon, les gens se tournent vers l'IA pour s'informer surtout par commodité plutôt que par confiance.",
+     "passage": "they do so largely because of convenience rather than trust",
+     "fichier_local": "pieces/reuters-institute-journalismai-festival-2026-11-25.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-113",
+     "lien": "documente",
+     "explication": "Absence d'incitation à payer l'information et baisse des renvois et des revenus publicitaires."
+    },
+    {
+     "id": "SC-021",
+     "lien": "documente",
+     "explication": "Usage hebdomadaire de l'IA générative passé de 34 % à 51 % dans six pays ; s'informer est l'usage le plus courant."
+    },
+    {
+     "id": "SC-068",
+     "lien": "documente",
+     "explication": "Dépendance des médias aux entreprises technologiques qui contrôlent diffusion et revenus."
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "langue": "français",
+   "transcription": "sans objet",
+   "acteurs_associes": [],
+   "id": "DOC-B5-F3",
+   "titre": "Comment assurer l'avenir de la création humaine à l'ère de l'IA : ouverture d'une grande consultation citoyenne",
+   "auteurs": [],
+   "institutions": [
+    "SACD",
+    "Sacem",
+    "Scam",
+    "SNE",
+    "APIG",
+    "CFC",
+    "CPE",
+    "FFAP",
+    "PROCIREP",
+    "SNEP",
+    "Sofia"
+   ],
+   "date_publication": "2026-11-23",
+   "url": "https://www.sacd.fr/fr/comment-assurer-lavenir-de-la-creation-humaine-lere-de-lia-ouverture-dune-grande-consultation",
+   "type": "communiqué de presse",
+   "perimetre_geographique": "France (chiffres internationaux repris)",
+   "methodologie": "Communiqué commun des organisations du livre, de la musique, de la presse, du cinéma et de l'audiovisuel annonçant une consultation citoyenne (Make.org, jusqu'au 17 janvier 2027) ; chiffres repris d'études tierces (CISAC, Cambridge, médias publics, Geste–Médiamétrie). Lu en source primaire : page entière.",
+   "population_etudiee": "créateurs et public français",
+   "limites_methodologiques": "Communiqué d'organisations parties prenantes ; chiffres de seconde main sans référence complète ; la consultation n'a pas encore de résultats.",
+   "incertitudes": "Les pertes de revenus CISAC sont des projections à 2028.",
+   "statut_acces": "acquis (page lue en entier)",
+   "conditions_reutilisation": "citation courte",
+   "donnees_quantitatives": [
+    {
+     "grandeur": "Part des titres déposés chaque jour sur Deezer entièrement générés par une IA",
+     "valeur": "plus de la moitié",
+     "unite": "part des dépôts quotidiens",
+     "territoire": "Deezer (monde)",
+     "periode": "juin 2026",
+     "nature": "donnée tierce reprise",
+     "passage": "En juin 2026, plus de la moitié des titres déposés chaque jour sur Deezer étaient entièrement générés par une IA.",
+     "fichier_local": "pieces/sacd-consultation-creation-humaine-ia-2026-11-23.txt"
+    },
+    {
+     "grandeur": "Part des revenus menacés d'ici 2028 : créateurs de musique (24 %) et de l'audiovisuel (21 %) (étude CISAC reprise)",
+     "valeur": "24 ; 21",
+     "unite": "%",
+     "territoire": "monde",
+     "periode": "d'ici 2028",
+     "nature": "projection tierce reprise",
+     "passage": "24 % des revenus des créateurs de musique et 21 % de ceux de l’audiovisuel sont menacés d’ici 2028",
+     "fichier_local": "pieces/sacd-consultation-creation-humaine-ia-2026-11-23.txt"
+    },
+    {
+     "grandeur": "Part des romanciers britanniques disant que l'IA a déjà fait baisser leurs revenus (université de Cambridge, reprise)",
+     "valeur": "39",
+     "unite": "%",
+     "territoire": "Royaume-Uni",
+     "periode": "2025",
+     "nature": "donnée d'enquête tierce reprise",
+     "passage": "39 % des romanciers interrogés par l’université de Cambridge en 2025 disent que l’IA a déjà fait baisser leurs revenus",
+     "fichier_local": "pieces/sacd-consultation-creation-humaine-ia-2026-11-23.txt"
+    },
+    {
+     "grandeur": "Part des réponses d'IA sur l'actualité citant mal leurs sources ou n'en citant aucune (étude de 22 médias publics, reprise)",
+     "valeur": "près d'une sur trois",
+     "unite": "proportion",
+     "territoire": "international",
+     "periode": "2025",
+     "nature": "donnée d'étude tierce reprise",
+     "passage": "près d’une réponse d’IA sur trois sur l’actualité citait mal ses sources ou n’en citait aucune",
+     "fichier_local": "pieces/sacd-consultation-creation-humaine-ia-2026-11-23.txt"
+    },
+    {
+     "grandeur": "Personnes consultant chaque mois des sites d'information générés par l'IA (Geste, Médiamétrie, Next, reprise)",
+     "valeur": "23 millions (près de 4 sur 10)",
+     "unite": "personnes",
+     "territoire": "France",
+     "periode": "2026",
+     "nature": "donnée d'audience tierce reprise",
+     "passage": "En France, près de 4 personnes sur 10 consultent chaque mois des sites d’information générés par l’IA, soit 23 millions de personnes",
+     "fichier_local": "pieces/sacd-consultation-creation-humaine-ia-2026-11-23.txt"
+    }
+   ],
+   "conclusions_principales": [
+    {
+     "nature": "opinion",
+     "texte": "Pour les organisations signataires, les outils d'IA menacent le cycle de la création humaine en apprenant sur des œuvres le plus souvent utilisées sans autorisation ni rémunération.",
+     "passage": "ils portent aussi des menaces sur le cycle de la création humaine",
+     "fichier_local": "pieces/sacd-consultation-creation-humaine-ia-2026-11-23.txt"
+    },
+    {
+     "nature": "constat",
+     "texte": "Une consultation citoyenne est ouverte jusqu'au 17 janvier 2027 pour recueillir des propositions sur l'avenir de la création humaine.",
+     "passage": "Dès aujourd’hui et jusqu’au 17 janvier 2027, à travers une consultation ouverte à tous",
+     "fichier_local": "pieces/sacd-consultation-creation-humaine-ia-2026-11-23.txt"
+    }
+   ],
+   "scenarios_associes": [
+    {
+     "id": "SC-016",
+     "lien": "documente",
+     "explication": "Les œuvres servent à entraîner les IA sans autorisation ni rémunération, au détriment des créateurs."
+    },
+    {
+     "id": "SC-078",
+     "lien": "documente",
+     "explication": "Sites d'information générés par l'IA consultés par 23 millions de Français et réponses d'IA aux sources mal citées."
+    },
+    {
+     "id": "SC-077",
+     "lien": "documente",
+     "explication": "Consultation citoyenne ouverte sur l'avenir de la création à l'ère de l'IA."
+    }
+   ]
+  }
+ ],
+ "acteurs": [],
+ "relations": [],
+ "ressources_attendues": [],
+ "canaux_veille": [],
+ "inaccessibles": [
+  {
+   "url": "https://dares.travail-emploi.gouv.fr/rss.xml",
+   "cause": "Dares (flux RSS et publications) : réponse de 244 octets, contenu bloqué par le dispositif anti-robot ; aucune publication IA de la période identifiée par recherche"
+  },
+  {
+   "url": "https://www.cereq.fr/publications/cereq-bref",
+   "cause": "Céreq Bref : erreur serveur 500"
+  },
+  {
+   "url": "https://www.francetravail.org/statistiques-analyses/publications/eclairages-et-syntheses.html",
+   "cause": "France Travail, Éclairages et synthèses : page introuvable (404) ; seul Éclairage IA repéré (17/11) déjà en base"
+  },
+  {
+   "url": "https://www.assemblee-nationale.fr/dyn/rapports-information",
+   "cause": "Assemblée nationale, rapports d'information : page introuvable (404)"
+  },
+  {
+   "url": "https://www.gao.gov/products/gao-27-108458",
+   "cause": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense (GAO, 20/11/2026) : page et PDF refusés (Access Denied) au téléchargement direct ; texte intégral non obtenu, passages mot pour mot impossibles"
+  },
+  {
+   "url": "https://www.gao.gov/products/gao-27-109184",
+   "cause": "Science & Tech Spotlight: AI Chatbots and Mental Health (GAO, 20/11/2026) : page et PDF refusés (Access Denied) au téléchargement direct ; texte intégral non obtenu"
+  },
+  {
+   "url": "https://www.census.gov/hfp/btos/data",
+   "cause": "Census Bureau BTOS (usage de l'IA par les entreprises) : page vide au téléchargement, données non extraites dans le temps imparti"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/press/speeches/",
+   "cause": "Banque du Canada, discours : accès refusé (403) au robot"
+  }
+ ],
+ "contradictions": [],
+ "suivi": [],
+ "trois_echelles": {
+  "individuelle": [
+   "Candidats dont le classement est bouleversé par la réécriture de CV par IA (Pise)."
+  ],
+  "entreprises": [
+   "Travail assisté par IA moins relu et plus souvent rejeté dans les projets de code collaboratifs (Berkeley)."
+  ],
+  "societe": [
+   "Agents d'IA importés : plus de production par heure, moins de revenu national (Levy Yeyati)."
+  ]
+ },
+ "bilan": "Veille B1 (documents de travail du 20/11 au 5/12/2026) : trois prépublications arXiv lues en entier (opacité de l'effort, réécriture de CV par IA, agents importés et valeur ajoutée). SSRN, Banque mondiale, Stanford, Upjohn et Fed non explorés faute de temps."
+}
