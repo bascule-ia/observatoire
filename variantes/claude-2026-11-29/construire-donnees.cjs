@@ -28,6 +28,8 @@ const refIdx={};D.references.forEach(r=>refIdx[r.code]={u:r.url||urlOf(r.source)
 D.published.forEach(p=>refIdx[p.code]={u:p.url||urlOf(p.source),s:[p.auteur_ou_organisme,p.source].filter(Boolean).join(' · ')});
 D.proofs.forEach(p=>refIdx[p.preuve]={u:urlOf(p.source),s:p.source});
 const fix=(m,id,v)=>(m&&m[id]!=null)?m[id]:v;
+// Ajouts des branches complètes du 5 décembre 2026 (clé ajouts_2026_12_05 lue par corrections-finales-lecture.js) : marqués aj (date).
+const AJ=id=>BC.ajouts(id);
 const ev={};const usedA=new Set();
 // Statut de preuve des libellés (relecture Fable, clôture étape 3, 29/11).
 const ST={};{const t=fs.readFileSync('../echanges/entrants/cloture-etape3-20261129/consequences-157/LIBELLES-DE-CONSEQUENCES.csv','utf8');
@@ -43,18 +45,19 @@ for(const [id,e] of Object.entries(E)){
   const est=e.estimation_actuelle||{}; const amp=e.ampleur_si_l_evenement_survient||{};
   const au=A[id];
   ev[id]={id,t:fix(C.titres,id,e.titre),d:e.definition.evenement,ech:e.definition.echeance,pop:e.definition.population,ter:e.definition.territoire,crit:e.definition.critere_de_constat,
-    etat:e.etat,rx:(C.reexamen||[]).includes(id)?C.reexamen_texte:'',p:BC.rechiffre(id)?BC.rechiffre(id).centrale:(est.centrale_pct??null),r:BC.rechiffre(id)?BC.rechiffre(id).fourchette:(est.fourchette_de_jugement_pct||null),cf:est.confiance||null,dt:BC.rechiffre(id)?C.rechiffrage_date:(est.date||null),
+    etat:e.etat,rx:(C.reexamen||[]).includes(id)?C.reexamen_texte:'',p:BC.rechiffre(id)?BC.rechiffre(id).centrale:(est.centrale_pct??null),r:BC.rechiffre(id)?BC.rechiffre(id).fourchette:(est.fourchette_de_jugement_pct||null),cf:est.confiance||null,dt:BC.rechiffre(id)?BC.rechiffre(id).date:(est.date||null),
     is:BC.seuils(id,e.estimations_par_seuil||[]).map(x=>({s:x.seuil,p:x.centrale_pct,lo:x.basse_pct,hi:x.haute_pct,cf:x.confiance,pt:x.partition==='oui'})),
     ch:(e.estimations_selon_un_choix||[]).map(c=>({c:c.choix,p:c.centrale_pct,n:c.note})),
     pour:BC.args(id,'pour',(e.raisonnement||{}).pour),contre:BC.args(id,'contre',(e.raisonnement||{}).contre),up:(e.raisonnement||{}).ferait_monter||[],dn:(e.raisonnement||{}).ferait_baisser||[],
-    pos:e.consequences.filter(c=>c.sens.startsWith('pos')).map(c=>({id:c.id,t:c.texte,w:c.population_concernee,st:ST[c.id]||''})),neg:e.consequences.filter(c=>c.sens.startsWith('n')&&!LIMITES.has(c.id)).map(c=>({id:c.id,t:c.texte,w:c.population_concernee,mx:MIXTES.has(c.id),st:ST[c.id]||''})),
+    pos:e.consequences.filter(c=>c.sens.startsWith('pos')).map(c=>({id:c.id,t:c.texte,w:c.population_concernee,st:ST[c.id]||''})).concat(AJ(id).consequences.filter(c=>c.sens==='positive').map(c=>({id:c.id,t:c.texte,w:c.population_concernee,st:c.nature||'',aj:c.date,doc:c.documents}))),neg:e.consequences.filter(c=>c.sens.startsWith('n')&&!LIMITES.has(c.id)).map(c=>({id:c.id,t:c.texte,w:c.population_concernee,mx:MIXTES.has(c.id),st:ST[c.id]||''})).concat(AJ(id).consequences.filter(c=>c.sens!=='positive').map(c=>({id:c.id,t:c.texte,w:c.population_concernee,mx:false,st:c.nature||'',aj:c.date,doc:c.documents}))),
     lim:e.consequences.filter(c=>LIMITES.has(c.id)).map(c=>({id:c.id,t:c.texte,w:c.population_concernee})),
     qui:fix(C.qui,id,amp.qui||null),quand:fix(C.quand,id,amp.quand||null),comment:fix(C.comment,id,amp.comment||null),
     hl:au&&au.grandeur_a_mettre_en_avant?{g:window.BasculeConsequences.get(id).grandeur_a_mettre_en_avant,w:au.avertissement_indispensable||'',q:au.effets_qualitatifs_a_conserver||''}:(C.mesures[id]?{g:C.mesures[id],w:'',q:''}:null),
-    gr:NUM(id).map(g=>({g:g.libelle||g.grandeur,v:g.audit_requalified?null:g.valeur,u:g.audit_requalified?'':g.unite,n:g.nature,note:g.note,env:g.environ?1:0})),
+    gr:NUM(id).map(g=>({g:g.libelle||g.grandeur,v:g.audit_requalified?null:g.valeur,u:g.audit_requalified?'':g.unite,n:g.nature,note:g.note,env:g.environ?1:0})).concat(AJ(id).ampleurs.map(g=>({g:g.grandeur,v:g.valeur,u:g.unite,n:g.nature,note:g.note,env:0,aj:g.date,doc:g.documents}))),
     attr:e.part_attribuable_a_l_ia,inc:fix(C.inconnu,id,e.ce_qui_reste_inconnu),dur:e.duree_des_effets,
     act:(e.acteurs||[]).map(a=>{const m=pickActor(a,e);m.rows.forEach(i=>usedRows.add(i));const x=D.actors[m.row]||{};return {c:a.code,r:a.role,n:TIT_RET(id,a.code,a.titulaire_affiche),l:x.levier_ou_decision_disponible||'',v:a.date_de_verification,row:m.row,mt:m.mt,dv:RET(id,a.code)?[]:[...new Set(m.dv.map(SANS_NOM))],alt:RET(id,a.code)?[]:m.alt,ret:RET(id,a.code)?1:0,vm:MENTION(id,a.code,TIT_RET(id,a.code,a.titulaire_affiche))}}),
-    src:BC.refs({id},e.sources).map(s=>{const k=refIdx[s.code]||{};const rr=LIEN_RETIRE(k.u);return {c:s.code,l:s.libelle,o:s.organisme_ou_source,n:s.nature,lim:s.limite,u:rr?null:(k.u||null),ur:rr?1:0}})};
+    src:BC.refs({id},e.sources).map(s=>{const k=refIdx[s.code]||{};const rr=LIEN_RETIRE(k.u);return {c:s.code,l:s.libelle,o:s.organisme_ou_source,n:s.nature,lim:s.limite,u:rr?null:(k.u||null),ur:rr?1:0}}).concat(AJ(id).sources.map(s=>({c:s.code,l:s.libelle,o:s.organisme_ou_source,n:s.nature,lim:s.limite,u:LIEN_RETIRE(s.url)?null:(s.url||null),ur:LIEN_RETIRE(s.url)?1:0,aj:s.date}))),
+    vei:AJ(id).liens.map(l=>({d:l.document,t:l.titre,u:l.url||null,l:l.lien,g:l.grandeur,v:l.valeur,un:l.unite,n:l.nature,te:l.territoire,cp:l.comparabilite,p:l.passage,x:l.explication,aj:l.date}))};
 }
 // chemins
 const chem={};const evChem={};

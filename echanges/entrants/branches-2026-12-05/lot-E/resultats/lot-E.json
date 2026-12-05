@@ -1,0 +1,3227 @@
+{
+ "lot": "E",
+ "date": "2026-12-05",
+ "liens": [],
+ "references_nouvelles": [
+  {
+   "code": "REF-LIE-AIDANTS-FEMMES-2022",
+   "indicateur": "Part des femmes parmi les proches aidants",
+   "valeur": "58",
+   "unite": "%",
+   "date_ou_periode": "2022",
+   "territoire": "France métropolitaine (logement ordinaire)",
+   "population_et_champ": "proches aidants de 5 ans ou plus aidant régulièrement une personne de 5 ans ou plus vivant en logement ordinaire (7,1 millions)",
+   "definition_et_denominateur": "Femmes / ensemble des proches aidants ; aide à la vie quotidienne, soutien moral ou aide financière ou matérielle ; aidants identifiés par les personnes aidées (volet Aidants de l'enquête Autonomie-Ménages 2022).",
+   "source": "Trois aidants sur dix accompagnent seuls leur proche, six sur dix sont en activité ou étudiants (Études et Résultats n° 1358)",
+   "organisme": "Drees",
+   "date_publication": "2025-12",
+   "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/ER1358%20trois%20aidants.pdf",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-04-nuit2/pieces/drees-er1358-2025-12.txt",
+   "repere_dans_le_fichier": "ligne 20 : « Les aidants sont majoritairement des femmes (58 %) et ont en moyenne 52 ans et 11 mois. » (pièce DOC-VEI-0225, sha256 de l'original d6917f90043f782e5c692ddda3f5f394808cd80fa6b3b9c63658478af915a844)",
+   "nature": "donnée observée",
+   "limite": "Champ large (tous aidés de 5 ans ou plus, soutien moral compris) : non comparable à REF-LIE-AIDANTS-FEMMES-2015 (aidants de seniors, CARE 2015). L'ER 1377 donne 57 % en 2022 (58 % en 2008) sur le champ « vie quotidienne », 16 ans ou plus (ligne 643 de drees-er1377-2026-06.txt) : ne pas mélanger.",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "liens",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun rattachement fait (décision à part). Candidat : remplacer, comme repère courant, REF-LIE-AIDANTS-FEMMES-2015 dans la preuve du socle E1135."
+  },
+  {
+   "code": "REF-LIE-AIDANTS-EMPLOI-1564-2022",
+   "indicateur": "Taux d'emploi des proches aidants de 15 à 64 ans",
+   "valeur": "65",
+   "unite": "%",
+   "date_ou_periode": "2022",
+   "territoire": "France métropolitaine (logement ordinaire)",
+   "population_et_champ": "Proches aidants de 15 à 64 ans qui déclarent apporter régulièrement au moins un type d'aide à une personne âgée de 5 ans ou plus vivant en logement ordinaire",
+   "definition_et_denominateur": "Aidants de 15-64 ans en emploi / aidants de 15-64 ans (taux d'emploi par classe d'âge) ; 67 % dans l'ensemble de la population du même âge (même source).",
+   "source": "Trois aidants sur dix accompagnent seuls leur proche, six sur dix sont en activité ou étudiants (Études et Résultats n° 1358)",
+   "organisme": "Drees",
+   "date_publication": "2025-12",
+   "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/ER1358%20trois%20aidants.pdf",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-04-nuit2/pieces/drees-er1358-2025-12.txt",
+   "repere_dans_le_fichier": "lignes 831-832 : « Lecture > Le taux d’emploi des proches aidants âgés de 15 à 64 ans est de 65 %. » ; champ ligne 833 (pièce DOC-VEI-0225, sha256 de l'original d6917f90043f782e5c692ddda3f5f394808cd80fa6b3b9c63658478af915a844)",
+   "nature": "donnée observée",
+   "limite": "Taux par âge, pas part sur tous âges : non comparable aux 37,4 % de REF-LIE-AIDANTS-EMPLOI-2015. Tous âges : 58 % actifs, en recherche d'emploi ou étudiants (même source).",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "liens",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun rattachement fait. EVT-LIE-D1 renvoie à REF-LIE-AIDANTS-EMPLOI-2015 ; le repointer est un choix de champ (session principale)."
+  },
+  {
+   "code": "REF-LIE-AIDANTS-EMPLOI-VQ-2022",
+   "indicateur": "Part des proches aidants à la vie quotidienne en emploi",
+   "valeur": "44",
+   "unite": "%",
+   "date_ou_periode": "2022",
+   "territoire": "France métropolitaine (logement ordinaire)",
+   "population_et_champ": "proches aidants de 16 ans ou plus apportant une aide régulière à la vie quotidienne d'une personne de 5 ans ou plus vivant en logement ordinaire (5,3 millions)",
+   "definition_et_denominateur": "Aidants en emploi / ensemble des aidants à la vie quotidienne (tous âges, 16 ans ou plus).",
+   "source": "Le nombre de proches aidants à la vie quotidienne baisse de 6 % entre 2008 et 2022, et l'aide apportée s'intensifie (Études et Résultats n° 1377)",
+   "organisme": "Drees",
+   "date_publication": "2026-06-24",
+   "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-06/ER1377_Proches_aidants.pdf",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-04-nuit2/pieces/drees-er1377-2026-06.txt",
+   "repere_dans_le_fichier": "lignes 925-926 : « Lecture > En 2022, 44 % des proches aidants de la vie quotidienne sont en emploi, contre 45 % en 2008. » (pièce DOC-VEI-0226, sha256 de l'original d8212d6f46e775cecfd4dd4a0b1346c9812706a95ac595fa4b58018d8e95b4a9)",
+   "nature": "donnée observée",
+   "limite": "Seul dénominateur « tous âges » proche de la ligne 2015 ; champ quand même différent (aidés de tous âges, non seulement seniors) : non comparable à REF-LIE-AIDANTS-EMPLOI-2015. 45 % en 2008 sur le champ commun aux deux enquêtes.",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "liens",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Candidat le plus proche pour EVT-LIE-D1 si la session principale décide de repointer (choix de champ, pas correction)."
+  },
+  {
+   "code": "REF-POP-POP-PROJ26-2030",
+   "indicateur": "Population projetée au 1er janvier (scénario central Insee 2026)",
+   "valeur": "69526",
+   "unite": "milliers de personnes",
+   "date_ou_periode": "2030-01-01",
+   "territoire": "France (y compris Mayotte)",
+   "population_et_champ": "France (y compris Mayotte depuis 2014), population au 1er janvier, scénario central (fécondité 1,45 enfant par femme à partir de 2028, espérance de vie en 2070 de 89,5 ans pour les femmes et 86,7 ans pour les hommes, solde migratoire + 150 000 par an)",
+   "definition_et_denominateur": "Population totale projetée, scénario central. Cellule publiée en millions d'habitants (69.526), convertie en milliers (×1000) pour l'aligner sur REF-POP-POP-2026.",
+   "source": "Projections de population à l’horizon 2070 : une population plus âgée qu’en 2026, et probablement moins nombreuse (Insee Première n° 2108)",
+   "organisme": "Insee (N. Blanpain, J. Pointet, H. Thélot)",
+   "date_publication": "2026-06",
+   "url": "https://www.insee.fr/fr/statistiques/9004289",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/insee-ip2108-tableur-cellules.txt",
+   "repere_dans_le_fichier": "feuille « Figure 1a », cellule D65 : « 69.526 » ; insee-ip2108-tableur-cellules.txt ligne 295 (sha256 du tableur original 33fd2a0496c1cd6c60c82969eb9158f1cfefc08da7b0acaa06e4a96cdc1b5b3a)",
+   "nature": "projection publiée",
+   "limite": "Projection, pas prévision (« ne sont pas des prévisions », texte ligne 766). Champ France y compris Mayotte : l'exercice n° 1881 (lignes REF-POP-…-PROJ-…) était hors Mayotte. Scénarios jeune et âgé non repris.",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "population",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun : les lignes REF-POP-…-PROJ-… actuelles ne sont reliées à aucun événement ni calcul (vérifié dans evenement_sources.csv et impacts_chiffres.csv)."
+  },
+  {
+   "code": "REF-POP-POP-PROJ26-2040",
+   "indicateur": "Population projetée au 1er janvier (scénario central Insee 2026)",
+   "valeur": "69732",
+   "unite": "milliers de personnes",
+   "date_ou_periode": "2040-01-01",
+   "territoire": "France (y compris Mayotte)",
+   "population_et_champ": "France (y compris Mayotte depuis 2014), population au 1er janvier, scénario central (fécondité 1,45 enfant par femme à partir de 2028, espérance de vie en 2070 de 89,5 ans pour les femmes et 86,7 ans pour les hommes, solde migratoire + 150 000 par an)",
+   "definition_et_denominateur": "Population totale projetée, scénario central. Cellule publiée en millions d'habitants (69.732), convertie en milliers (×1000) pour l'aligner sur REF-POP-POP-2026.",
+   "source": "Projections de population à l’horizon 2070 : une population plus âgée qu’en 2026, et probablement moins nombreuse (Insee Première n° 2108)",
+   "organisme": "Insee (N. Blanpain, J. Pointet, H. Thélot)",
+   "date_publication": "2026-06",
+   "url": "https://www.insee.fr/fr/statistiques/9004289",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/insee-ip2108-tableur-cellules.txt",
+   "repere_dans_le_fichier": "feuille « Figure 1a », cellule D75 : « 69.732 » ; insee-ip2108-tableur-cellules.txt ligne 335 (sha256 du tableur original 33fd2a0496c1cd6c60c82969eb9158f1cfefc08da7b0acaa06e4a96cdc1b5b3a)",
+   "nature": "projection publiée",
+   "limite": "Projection, pas prévision (« ne sont pas des prévisions », texte ligne 766). Champ France y compris Mayotte : l'exercice n° 1881 (lignes REF-POP-…-PROJ-…) était hors Mayotte. Scénarios jeune et âgé non repris.",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "population",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun : les lignes REF-POP-…-PROJ-… actuelles ne sont reliées à aucun événement ni calcul (vérifié dans evenement_sources.csv et impacts_chiffres.csv)."
+  },
+  {
+   "code": "REF-POP-POP-PROJ26-2050",
+   "indicateur": "Population projetée au 1er janvier (scénario central Insee 2026)",
+   "valeur": "69082",
+   "unite": "milliers de personnes",
+   "date_ou_periode": "2050-01-01",
+   "territoire": "France (y compris Mayotte)",
+   "population_et_champ": "France (y compris Mayotte depuis 2014), population au 1er janvier, scénario central (fécondité 1,45 enfant par femme à partir de 2028, espérance de vie en 2070 de 89,5 ans pour les femmes et 86,7 ans pour les hommes, solde migratoire + 150 000 par an)",
+   "definition_et_denominateur": "Population totale projetée, scénario central. Cellule publiée en millions d'habitants (69.082), convertie en milliers (×1000) pour l'aligner sur REF-POP-POP-2026.",
+   "source": "Projections de population à l’horizon 2070 : une population plus âgée qu’en 2026, et probablement moins nombreuse (Insee Première n° 2108)",
+   "organisme": "Insee (N. Blanpain, J. Pointet, H. Thélot)",
+   "date_publication": "2026-06",
+   "url": "https://www.insee.fr/fr/statistiques/9004289",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/insee-ip2108-tableur-cellules.txt",
+   "repere_dans_le_fichier": "feuille « Figure 1a », cellule D85 : « 69.082 » ; insee-ip2108-tableur-cellules.txt ligne 375 (sha256 du tableur original 33fd2a0496c1cd6c60c82969eb9158f1cfefc08da7b0acaa06e4a96cdc1b5b3a)",
+   "nature": "projection publiée",
+   "limite": "Projection, pas prévision (« ne sont pas des prévisions », texte ligne 766). Champ France y compris Mayotte : l'exercice n° 1881 (lignes REF-POP-…-PROJ-…) était hors Mayotte. Scénarios jeune et âgé non repris. La valeur 2050 (69 082 milliers) égale la population estimée au 1er janvier 2026 (REF-POP-POP-2026, et cellule D61 de la même figure) : coïncidence vérifiée, pas une erreur de relevé.",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "population",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun : les lignes REF-POP-…-PROJ-… actuelles ne sont reliées à aucun événement ni calcul (vérifié dans evenement_sources.csv et impacts_chiffres.csv)."
+  },
+  {
+   "code": "REF-POP-P65N-PROJ26-2030",
+   "indicateur": "Personnes de 65 ans ou plus, projection (scénario central Insee 2026)",
+   "valeur": "16452",
+   "unite": "milliers de personnes",
+   "date_ou_periode": "2030-01-01",
+   "territoire": "France (y compris Mayotte)",
+   "population_et_champ": "France (y compris Mayotte depuis 2014), population au 1er janvier, scénario central (fécondité 1,45 enfant par femme à partir de 2028, espérance de vie en 2070 de 89,5 ans pour les femmes et 86,7 ans pour les hommes, solde migratoire + 150 000 par an)",
+   "definition_et_denominateur": "Effectif des 65 ans ou plus, scénario central. Cellule publiée en millions d'habitants (16.452), convertie en milliers (×1000).",
+   "source": "Projections de population à l’horizon 2070 : une population plus âgée qu’en 2026, et probablement moins nombreuse (Insee Première n° 2108)",
+   "organisme": "Insee (N. Blanpain, J. Pointet, H. Thélot)",
+   "date_publication": "2026-06",
+   "url": "https://www.insee.fr/fr/statistiques/9004289",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/insee-ip2108-tableur-cellules.txt",
+   "repere_dans_le_fichier": "feuille « Figure 5 », cellule J65 : « 16.452 » ; insee-ip2108-tableur-cellules.txt ligne 3719 (sha256 du tableur original 33fd2a0496c1cd6c60c82969eb9158f1cfefc08da7b0acaa06e4a96cdc1b5b3a)",
+   "nature": "projection publiée",
+   "limite": "Projection, pas prévision (« ne sont pas des prévisions », texte ligne 766). Champ France y compris Mayotte : l'exercice n° 1881 (lignes REF-POP-…-PROJ-…) était hors Mayotte. Scénarios jeune et âgé non repris. Dont 80 ans ou plus : 5,216 millions (cellule K65 de la même figure, relue par le lot E).",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "population",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun : les lignes REF-POP-…-PROJ-… actuelles ne sont reliées à aucun événement ni calcul (vérifié dans evenement_sources.csv et impacts_chiffres.csv)."
+  },
+  {
+   "code": "REF-POP-P65N-PROJ26-2040",
+   "indicateur": "Personnes de 65 ans ou plus, projection (scénario central Insee 2026)",
+   "valeur": "18571",
+   "unite": "milliers de personnes",
+   "date_ou_periode": "2040-01-01",
+   "territoire": "France (y compris Mayotte)",
+   "population_et_champ": "France (y compris Mayotte depuis 2014), population au 1er janvier, scénario central (fécondité 1,45 enfant par femme à partir de 2028, espérance de vie en 2070 de 89,5 ans pour les femmes et 86,7 ans pour les hommes, solde migratoire + 150 000 par an)",
+   "definition_et_denominateur": "Effectif des 65 ans ou plus, scénario central. Cellule publiée en millions d'habitants (18.571), convertie en milliers (×1000).",
+   "source": "Projections de population à l’horizon 2070 : une population plus âgée qu’en 2026, et probablement moins nombreuse (Insee Première n° 2108)",
+   "organisme": "Insee (N. Blanpain, J. Pointet, H. Thélot)",
+   "date_publication": "2026-06",
+   "url": "https://www.insee.fr/fr/statistiques/9004289",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/insee-ip2108-tableur-cellules.txt",
+   "repere_dans_le_fichier": "feuille « Figure 5 », cellule J75 : « 18.571 » ; insee-ip2108-tableur-cellules.txt ligne 3829 (sha256 du tableur original 33fd2a0496c1cd6c60c82969eb9158f1cfefc08da7b0acaa06e4a96cdc1b5b3a)",
+   "nature": "projection publiée",
+   "limite": "Projection, pas prévision (« ne sont pas des prévisions », texte ligne 766). Champ France y compris Mayotte : l'exercice n° 1881 (lignes REF-POP-…-PROJ-…) était hors Mayotte. Scénarios jeune et âgé non repris. Dont 80 ans ou plus : 6,708 millions (cellule K75 de la même figure, relue par le lot E).",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "population",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun : les lignes REF-POP-…-PROJ-… actuelles ne sont reliées à aucun événement ni calcul (vérifié dans evenement_sources.csv et impacts_chiffres.csv)."
+  },
+  {
+   "code": "REF-POP-P65N-PROJ26-2050",
+   "indicateur": "Personnes de 65 ans ou plus, projection (scénario central Insee 2026)",
+   "valeur": "19370",
+   "unite": "milliers de personnes",
+   "date_ou_periode": "2050-01-01",
+   "territoire": "France (y compris Mayotte)",
+   "population_et_champ": "France (y compris Mayotte depuis 2014), population au 1er janvier, scénario central (fécondité 1,45 enfant par femme à partir de 2028, espérance de vie en 2070 de 89,5 ans pour les femmes et 86,7 ans pour les hommes, solde migratoire + 150 000 par an)",
+   "definition_et_denominateur": "Effectif des 65 ans ou plus, scénario central. Cellule publiée en millions d'habitants (19.37), convertie en milliers (×1000).",
+   "source": "Projections de population à l’horizon 2070 : une population plus âgée qu’en 2026, et probablement moins nombreuse (Insee Première n° 2108)",
+   "organisme": "Insee (N. Blanpain, J. Pointet, H. Thélot)",
+   "date_publication": "2026-06",
+   "url": "https://www.insee.fr/fr/statistiques/9004289",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/insee-ip2108-tableur-cellules.txt",
+   "repere_dans_le_fichier": "feuille « Figure 5 », cellule J85 : « 19.37 » ; insee-ip2108-tableur-cellules.txt ligne 3939 (sha256 du tableur original 33fd2a0496c1cd6c60c82969eb9158f1cfefc08da7b0acaa06e4a96cdc1b5b3a)",
+   "nature": "projection publiée",
+   "limite": "Projection, pas prévision (« ne sont pas des prévisions », texte ligne 766). Champ France y compris Mayotte : l'exercice n° 1881 (lignes REF-POP-…-PROJ-…) était hors Mayotte. Scénarios jeune et âgé non repris. Dont 80 ans ou plus : 7,648 millions (cellule K85 de la même figure, relue par le lot E).",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "population",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun : les lignes REF-POP-…-PROJ-… actuelles ne sont reliées à aucun événement ni calcul (vérifié dans evenement_sources.csv et impacts_chiffres.csv)."
+  },
+  {
+   "code": "REF-POP-RDEP-PROJ26-2030",
+   "indicateur": "Rapport de dépendance démographique projeté (65 ans ou plus pour 100 personnes de 20 à 64 ans, scénario central Insee 2026)",
+   "valeur": "42.97",
+   "unite": "pour 100",
+   "date_ou_periode": "2030-01-01",
+   "territoire": "France (y compris Mayotte)",
+   "population_et_champ": "France (y compris Mayotte depuis 2014), population au 1er janvier, scénario central (fécondité 1,45 enfant par femme à partir de 2028, espérance de vie en 2070 de 89,5 ans pour les femmes et 86,7 ans pour les hommes, solde migratoire + 150 000 par an)",
+   "definition_et_denominateur": "« Le rapport de dépendance démographique mesure le nombre de personnes de 65 ans ou plus, majoritairement retraitées, pour 100 personnes de 20 à 64 ans » (texte, ligne 723). Contrôle : J65/(H65+I65) de la figure 5 = 16,452/(20,873+17,417) = 42,97 pour 2030.",
+   "source": "Projections de population à l’horizon 2070 : une population plus âgée qu’en 2026, et probablement moins nombreuse (Insee Première n° 2108)",
+   "organisme": "Insee (N. Blanpain, J. Pointet, H. Thélot)",
+   "date_publication": "2026-06",
+   "url": "https://www.insee.fr/fr/statistiques/9004289",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/insee-ip2108-tableur-cellules.txt",
+   "repere_dans_le_fichier": "feuille « Figure 6 », cellule C64 : « 42.97 » ; insee-ip2108-tableur-cellules.txt ligne 4658 (sha256 du tableur original 33fd2a0496c1cd6c60c82969eb9158f1cfefc08da7b0acaa06e4a96cdc1b5b3a)",
+   "nature": "projection publiée",
+   "limite": "Projection, pas prévision (« ne sont pas des prévisions », texte ligne 766). Champ France y compris Mayotte : l'exercice n° 1881 (lignes REF-POP-…-PROJ-…) était hors Mayotte. Scénarios jeune et âgé non repris. Même définition que REF-POP-RDEP-EU-2030/2050 (Eurostat OLDDEP3, 43,4 et 53,1) mais autre organisme et autre exercice : ne remplace pas les lignes Eurostat. La feuille Figure 6 est décalée d'une ligne (A64 = 2030).",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "population",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun : les lignes REF-POP-…-PROJ-… actuelles ne sont reliées à aucun événement ni calcul (vérifié dans evenement_sources.csv et impacts_chiffres.csv)."
+  },
+  {
+   "code": "REF-POP-RDEP-PROJ26-2040",
+   "indicateur": "Rapport de dépendance démographique projeté (65 ans ou plus pour 100 personnes de 20 à 64 ans, scénario central Insee 2026)",
+   "valeur": "48.63",
+   "unite": "pour 100",
+   "date_ou_periode": "2040-01-01",
+   "territoire": "France (y compris Mayotte)",
+   "population_et_champ": "France (y compris Mayotte depuis 2014), population au 1er janvier, scénario central (fécondité 1,45 enfant par femme à partir de 2028, espérance de vie en 2070 de 89,5 ans pour les femmes et 86,7 ans pour les hommes, solde migratoire + 150 000 par an)",
+   "definition_et_denominateur": "« Le rapport de dépendance démographique mesure le nombre de personnes de 65 ans ou plus, majoritairement retraitées, pour 100 personnes de 20 à 64 ans » (texte, ligne 723). Contrôle : J65/(H65+I65) de la figure 5 = 16,452/(20,873+17,417) = 42,97 pour 2030.",
+   "source": "Projections de population à l’horizon 2070 : une population plus âgée qu’en 2026, et probablement moins nombreuse (Insee Première n° 2108)",
+   "organisme": "Insee (N. Blanpain, J. Pointet, H. Thélot)",
+   "date_publication": "2026-06",
+   "url": "https://www.insee.fr/fr/statistiques/9004289",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/insee-ip2108-tableur-cellules.txt",
+   "repere_dans_le_fichier": "feuille « Figure 6 », cellule C74 : « 48.63 » ; insee-ip2108-tableur-cellules.txt ligne 4738 (sha256 du tableur original 33fd2a0496c1cd6c60c82969eb9158f1cfefc08da7b0acaa06e4a96cdc1b5b3a)",
+   "nature": "projection publiée",
+   "limite": "Projection, pas prévision (« ne sont pas des prévisions », texte ligne 766). Champ France y compris Mayotte : l'exercice n° 1881 (lignes REF-POP-…-PROJ-…) était hors Mayotte. Scénarios jeune et âgé non repris. Même définition que REF-POP-RDEP-EU-2030/2050 (Eurostat OLDDEP3, 43,4 et 53,1) mais autre organisme et autre exercice : ne remplace pas les lignes Eurostat. La feuille Figure 6 est décalée d'une ligne (A74 = 2040).",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "population",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun : les lignes REF-POP-…-PROJ-… actuelles ne sont reliées à aucun événement ni calcul (vérifié dans evenement_sources.csv et impacts_chiffres.csv)."
+  },
+  {
+   "code": "REF-POP-RDEP-PROJ26-2050",
+   "indicateur": "Rapport de dépendance démographique projeté (65 ans ou plus pour 100 personnes de 20 à 64 ans, scénario central Insee 2026)",
+   "valeur": "51.89",
+   "unite": "pour 100",
+   "date_ou_periode": "2050-01-01",
+   "territoire": "France (y compris Mayotte)",
+   "population_et_champ": "France (y compris Mayotte depuis 2014), population au 1er janvier, scénario central (fécondité 1,45 enfant par femme à partir de 2028, espérance de vie en 2070 de 89,5 ans pour les femmes et 86,7 ans pour les hommes, solde migratoire + 150 000 par an)",
+   "definition_et_denominateur": "« Le rapport de dépendance démographique mesure le nombre de personnes de 65 ans ou plus, majoritairement retraitées, pour 100 personnes de 20 à 64 ans » (texte, ligne 723). Contrôle : J65/(H65+I65) de la figure 5 = 16,452/(20,873+17,417) = 42,97 pour 2030.",
+   "source": "Projections de population à l’horizon 2070 : une population plus âgée qu’en 2026, et probablement moins nombreuse (Insee Première n° 2108)",
+   "organisme": "Insee (N. Blanpain, J. Pointet, H. Thélot)",
+   "date_publication": "2026-06",
+   "url": "https://www.insee.fr/fr/statistiques/9004289",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/insee-ip2108-tableur-cellules.txt",
+   "repere_dans_le_fichier": "feuille « Figure 6 », cellule C84 : « 51.89 » ; insee-ip2108-tableur-cellules.txt ligne 4818 (sha256 du tableur original 33fd2a0496c1cd6c60c82969eb9158f1cfefc08da7b0acaa06e4a96cdc1b5b3a)",
+   "nature": "projection publiée",
+   "limite": "Projection, pas prévision (« ne sont pas des prévisions », texte ligne 766). Champ France y compris Mayotte : l'exercice n° 1881 (lignes REF-POP-…-PROJ-…) était hors Mayotte. Scénarios jeune et âgé non repris. Même définition que REF-POP-RDEP-EU-2030/2050 (Eurostat OLDDEP3, 43,4 et 53,1) mais autre organisme et autre exercice : ne remplace pas les lignes Eurostat. La feuille Figure 6 est décalée d'une ligne (A84 = 2050).",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "population",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun : les lignes REF-POP-…-PROJ-… actuelles ne sont reliées à aucun événement ni calcul (vérifié dans evenement_sources.csv et impacts_chiffres.csv)."
+  },
+  {
+   "code": "REF-POP-P65-PROJ26-2030",
+   "indicateur": "Part des 65 ans ou plus dans la population, projection (scénario central Insee 2026, calcul Bascule)",
+   "valeur": "23.7",
+   "unite": "%",
+   "date_ou_periode": "2030-01-01",
+   "territoire": "France (y compris Mayotte)",
+   "population_et_champ": "France (y compris Mayotte depuis 2014), population au 1er janvier, scénario central (fécondité 1,45 enfant par femme à partir de 2028, espérance de vie en 2070 de 89,5 ans pour les femmes et 86,7 ans pour les hommes, solde migratoire + 150 000 par an)",
+   "definition_et_denominateur": "Effectif 65 ans ou plus / population totale, Insee Première n° 2108, scénario central, calcul Bascule : ref('REF-POP-P65N-PROJ26-2030')/ref('REF-POP-POP-PROJ26-2030')*100 = 16452/69526*100 = 23.663, arrondi à une décimale. Part non publiée par l'Insee.",
+   "source": "Projections de population à l’horizon 2070 : une population plus âgée qu’en 2026, et probablement moins nombreuse (Insee Première n° 2108)",
+   "organisme": "Insee ; calcul Bascule",
+   "date_publication": "2026-06",
+   "url": "https://www.insee.fr/fr/statistiques/9004289",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/insee-ip2108-tableur-cellules.txt",
+   "repere_dans_le_fichier": "feuille « Figure 5 », cellule J65 / feuille « Figure 1a », cellule D65",
+   "nature": "calcul Bascule",
+   "limite": "Ne pas écrire « l'Insee projette 23,7 % ». Exercice 2021 (REF-POP-P65-PROJ-2030, hors Mayotte) : 23,9 % ; écart -0.2 point, en partie dû au changement de champ et d'hypothèses (fécondité 1,8 → 1,45).",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "population",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun rattachement fait."
+  },
+  {
+   "code": "REF-POP-P65-PROJ26-2040",
+   "indicateur": "Part des 65 ans ou plus dans la population, projection (scénario central Insee 2026, calcul Bascule)",
+   "valeur": "26.6",
+   "unite": "%",
+   "date_ou_periode": "2040-01-01",
+   "territoire": "France (y compris Mayotte)",
+   "population_et_champ": "France (y compris Mayotte depuis 2014), population au 1er janvier, scénario central (fécondité 1,45 enfant par femme à partir de 2028, espérance de vie en 2070 de 89,5 ans pour les femmes et 86,7 ans pour les hommes, solde migratoire + 150 000 par an)",
+   "definition_et_denominateur": "Effectif 65 ans ou plus / population totale, Insee Première n° 2108, scénario central, calcul Bascule : ref('REF-POP-P65N-PROJ26-2040')/ref('REF-POP-POP-PROJ26-2040')*100 = 18571/69732*100 = 26.632, arrondi à une décimale. Part non publiée par l'Insee.",
+   "source": "Projections de population à l’horizon 2070 : une population plus âgée qu’en 2026, et probablement moins nombreuse (Insee Première n° 2108)",
+   "organisme": "Insee ; calcul Bascule",
+   "date_publication": "2026-06",
+   "url": "https://www.insee.fr/fr/statistiques/9004289",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/insee-ip2108-tableur-cellules.txt",
+   "repere_dans_le_fichier": "feuille « Figure 5 », cellule J75 / feuille « Figure 1a », cellule D75",
+   "nature": "calcul Bascule",
+   "limite": "Ne pas écrire « l'Insee projette 26,6 % ». Exercice 2021 (REF-POP-P65-PROJ-2040, hors Mayotte) : 26,5 % ; écart +0.1 point, en partie dû au changement de champ et d'hypothèses (fécondité 1,8 → 1,45).",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "population",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun rattachement fait."
+  },
+  {
+   "code": "REF-POP-P65-PROJ26-2050",
+   "indicateur": "Part des 65 ans ou plus dans la population, projection (scénario central Insee 2026, calcul Bascule)",
+   "valeur": "28.0",
+   "unite": "%",
+   "date_ou_periode": "2050-01-01",
+   "territoire": "France (y compris Mayotte)",
+   "population_et_champ": "France (y compris Mayotte depuis 2014), population au 1er janvier, scénario central (fécondité 1,45 enfant par femme à partir de 2028, espérance de vie en 2070 de 89,5 ans pour les femmes et 86,7 ans pour les hommes, solde migratoire + 150 000 par an)",
+   "definition_et_denominateur": "Effectif 65 ans ou plus / population totale, Insee Première n° 2108, scénario central, calcul Bascule : ref('REF-POP-P65N-PROJ26-2050')/ref('REF-POP-POP-PROJ26-2050')*100 = 19370/69082*100 = 28.039, arrondi à une décimale. Part non publiée par l'Insee.",
+   "source": "Projections de population à l’horizon 2070 : une population plus âgée qu’en 2026, et probablement moins nombreuse (Insee Première n° 2108)",
+   "organisme": "Insee ; calcul Bascule",
+   "date_publication": "2026-06",
+   "url": "https://www.insee.fr/fr/statistiques/9004289",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/insee-ip2108-tableur-cellules.txt",
+   "repere_dans_le_fichier": "feuille « Figure 5 », cellule J85 / feuille « Figure 1a », cellule D85",
+   "nature": "calcul Bascule",
+   "limite": "Ne pas écrire « l'Insee projette 28,0 % ». Exercice 2021 (REF-POP-P65-PROJ-2050, hors Mayotte) : 27,3 % ; écart +0.7 point, en partie dû au changement de champ et d'hypothèses (fécondité 1,8 → 1,45).",
+   "controle_session_principale": "lu par le lot E le 5/12/2026 (valeur et passage relus dans la pièce), non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "population",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "Aucun rattachement fait."
+  },
+  {
+   "code": "REF-VEI-0004-01",
+   "indicateur": "Part du contenu des tâches de la main-d'œuvre exposée à l'automatisation par l'IA agentique (France)",
+   "valeur": "16",
+   "unite": "% du contenu en tâches (pondéré par l'emploi)",
+   "date_ou_periode": "« dans les années à venir » (publication avril 2026)",
+   "territoire": "France",
+   "population_et_champ": "ensemble des métiers (O*NET, 923 métiers), pondéré par l'emploi",
+   "definition_et_denominateur": "Exposition technique brute des tâches (méthode OEM-Coface), scénario d'IA agentique ; pas une destruction nette d'emplois.",
+   "source": "The Next Automation Frontier: A Scenario Map of AI Labour Exposure (Focus Coface)",
+   "organisme": "Coface ; Observatoire des emplois menacés et émergents (OEM)",
+   "date_publication": "2026-04",
+   "url": "https://www.coface.com/content/download/99219/file/Focus%20Coface%20-%20The%20Next%20Automation%20Frontier%20A%20Scenario%20Map%20of%20AI%20Labour%20Exposure.pdf",
+   "fichier": "bascule-ia/echanges/entrants/veille-2026-12-01/pieces/BERCY/coface-focus-frontier.txt",
+   "repere_dans_le_fichier": "résumé : « with countries such as France (16%), Germany (17%) and the United States (17%) lying closer to the middle of the distribution » (DOC-VEI-0004, sha256 de la pièce bd182f5f5bc1a28a696d3e0948d0f017e81af2d12dd7adc2c3aa7c60bcbb8cbc)",
+   "nature": "projection de modèle",
+   "limite": "Exposition technique, pas effet sur l'emploi (« deliberately gross and supply-side ») ; entreprise privée ; méthode propre à l'OEM. Les 3,8 % et 16,3 % cités par la DG Trésor (PUB-COFACE-01) ne sont pas retrouvés tels quels dans le texte extrait.",
+   "controle_session_principale": "lu par le lot E le 5/12/2026, non contrôlé par la session principale",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "emploi",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [],
+   "rattachement_propose": "EVT-EMP-A3 (à côté de PUB-COFACE-01), décision à part"
+  },
+  {
+   "code": "REF-AUT-DOUBLEMENTS-P80-8H",
+   "indicateur": "Nombre de doublements de l'horizon à 80 % nécessaires pour passer de 185,9 minutes (Claude Mythos Preview, avril 2026) à 8 heures",
+   "valeur": "1.3684",
+   "unite": "doublements",
+   "date_ou_periode": "2026-04-07 (point de départ)",
+   "territoire": "monde",
+   "population_et_champ": "modèle de pointe mesuré par METR (suite TH 1.1)",
+   "definition_et_denominateur": "log2(480 / REF-AUT-06) = ln(480/185,911829)/ln 2 = 1,36842 ; arrondi à 4 décimales. Vérification dans la grammaire du contrôleur : ref('REF-AUT-06')*2**ref('REF-AUT-DOUBLEMENTS-P80-8H') = 479,995 ≈ 480.",
+   "source": "Time Horizon 1.1 — fichier de résultats (calcul Bascule)",
+   "organisme": "METR ; calcul Bascule",
+   "date_publication": "2026",
+   "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+   "fichier": "preuves-v11/lot12-autonomie-donnees/sources/metr_benchmark_results_1_1_20261127.yaml",
+   "repere_dans_le_fichier": "calcul sur REF-AUT-06 (ligne 533, p80_horizon_length: estimate)",
+   "nature": "calcul Bascule",
+   "limite": "Le logarithme n'est pas dans la grammaire du contrôle (controler_calculs_etape2.py) : la valeur est posée ici pour que les deux lignes d'EVT-AUT-A1 deviennent recalculables. Autre voie : ajouter log à la grammaire (comme abs).",
+   "controle_session_principale": "calcul refait à la main par le lot E le 5/12/2026",
+   "pratique": "",
+   "dimension": "",
+   "pratiques_concernees": "",
+   "thematique": "autonomie",
+   "lot": "branches-2026-12-05 lot E",
+   "evenements": [
+    "EVT-AUT-A1"
+   ]
+  }
+ ],
+ "consequences_nouvelles": [],
+ "ampleurs": [
+  {
+   "evenement": "EVT-AUT-A1",
+   "grandeur": "Doublements nécessaires pour passer de 3 h 06 à 8 heures",
+   "valeur": "1.37",
+   "unite": "doublements",
+   "nature": "calcul Bascule",
+   "formule": "ref('REF-AUT-DOUBLEMENTS-P80-8H')",
+   "note": "Remplace une formule non recalculable (__import__) ; même résultat.",
+   "documents": []
+  },
+  {
+   "evenement": "EVT-AUT-A1",
+   "grandeur": "Durée correspondante au rythme mesuré",
+   "valeur": "5.8",
+   "unite": "mois",
+   "nature": "calcul Bascule",
+   "formule": "ref('REF-AUT-DOUBLEMENTS-P80-8H')*ref('REF-AUT-07')/30.4",
+   "note": "HYPOTHÈSE : le rythme de 2023-2026 se maintient et l'horizon à 80 % double au même rythme que l'horizon à 50 % ; extrapolation, pas prévision. Intervalle : 4,7 à 7,1 mois.",
+   "documents": []
+  }
+ ],
+ "estimations": [],
+ "references_limites": [
+  {
+   "code": "REF-POP-P65-PROJ-2030",
+   "ajout_limite": "Remplacée comme repère courant le 5/12/2026 par REF-POP-P65-PROJ26-2030 (Insee Première n° 2108, juin 2026, calcul Bascule sur valeurs publiées ; champ France y compris Mayotte) ; conservée à l'historique.",
+   "remplacee_par": "REF-POP-P65-PROJ26-2030"
+  },
+  {
+   "code": "REF-POP-P7584-PROJ-2030",
+   "ajout_limite": "Exercice 2021, non actualisé par l'Insee Première n° 2108 (pas de tranche 75-84 ni 85 ans ou plus publiée en 2026 ; seul « 80 ans ou plus » est publié, figure 5, colonne K).",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-POP-P85-PROJ-2030",
+   "ajout_limite": "Exercice 2021, non actualisé par l'Insee Première n° 2108 (pas de tranche 75-84 ni 85 ans ou plus publiée en 2026 ; seul « 80 ans ou plus » est publié, figure 5, colonne K).",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-POP-P65-PROJ-2040",
+   "ajout_limite": "Remplacée comme repère courant le 5/12/2026 par REF-POP-P65-PROJ26-2040 (Insee Première n° 2108, juin 2026, calcul Bascule sur valeurs publiées ; champ France y compris Mayotte) ; conservée à l'historique.",
+   "remplacee_par": "REF-POP-P65-PROJ26-2040"
+  },
+  {
+   "code": "REF-POP-P7584-PROJ-2040",
+   "ajout_limite": "Exercice 2021, non actualisé par l'Insee Première n° 2108 (pas de tranche 75-84 ni 85 ans ou plus publiée en 2026 ; seul « 80 ans ou plus » est publié, figure 5, colonne K).",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-POP-P85-PROJ-2040",
+   "ajout_limite": "Exercice 2021, non actualisé par l'Insee Première n° 2108 (pas de tranche 75-84 ni 85 ans ou plus publiée en 2026 ; seul « 80 ans ou plus » est publié, figure 5, colonne K).",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-POP-P65-PROJ-2050",
+   "ajout_limite": "Remplacée comme repère courant le 5/12/2026 par REF-POP-P65-PROJ26-2050 (Insee Première n° 2108, juin 2026, calcul Bascule sur valeurs publiées ; champ France y compris Mayotte) ; conservée à l'historique.",
+   "remplacee_par": "REF-POP-P65-PROJ26-2050"
+  },
+  {
+   "code": "REF-POP-P7584-PROJ-2050",
+   "ajout_limite": "Exercice 2021, non actualisé par l'Insee Première n° 2108 (pas de tranche 75-84 ni 85 ans ou plus publiée en 2026 ; seul « 80 ans ou plus » est publié, figure 5, colonne K).",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-POP-P85-PROJ-2050",
+   "ajout_limite": "Exercice 2021, non actualisé par l'Insee Première n° 2108 (pas de tranche 75-84 ni 85 ans ou plus publiée en 2026 ; seul « 80 ans ou plus » est publié, figure 5, colonne K).",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-POP-RDEP-2021",
+   "ajout_limite": "La valeur 2040 citée (51, exercice n° 1881) est remplacée comme repère par 48,63 (REF-POP-RDEP-PROJ26-2040, Insee Première n° 2108, scénario central). La valeur observée 2021 (37) reste inchangée.",
+   "remplacee_par": ""
+  },
+  {
+   "code": "REF-LIE-AIDANTS-FEMMES-2015",
+   "ajout_limite": "Repère courant : REF-LIE-AIDANTS-FEMMES-2022 (Drees, ER 1358, 58 %), autre champ, non comparable (aidés de tous âges, soutien moral compris). Ligne 2015 conservée : la preuve du socle E1135 y renvoie.",
+   "remplacee_par": "REF-LIE-AIDANTS-FEMMES-2022"
+  },
+  {
+   "code": "REF-LIE-AIDANTS-EMPLOI-2015",
+   "ajout_limite": "Repères courants : REF-LIE-AIDANTS-EMPLOI-VQ-2022 (44 %, aidants à la vie quotidienne de 16 ans ou plus, tous âges) et REF-LIE-AIDANTS-EMPLOI-1564-2022 (65 %, taux d'emploi des 15-64 ans) ; autres champs, non comparables. Ligne 2015 conservée : EVT-LIE-D1 y renvoie (repointage à décider à part).",
+   "remplacee_par": "REF-LIE-AIDANTS-EMPLOI-VQ-2022"
+  },
+  {
+   "code": "PUB-COFACE-01",
+   "ajout_limite": "Source primaire au corpus depuis le 1/12/2026 : Focus Coface « The Next Automation Frontier » (avril 2026, DOC-VEI-0004) ; France : 16 % du contenu des tâches exposé (IA agentique). Les valeurs 3,8 % (actuel) et 16,3 % (2 à 5 ans) restent lues dans la note Trésor n° 391 et ne sont pas retrouvées telles quelles dans le texte extrait du Focus.",
+   "remplacee_par": "",
+   "table": "sources_probabilites_publiees.csv",
+   "fichier_primaire": "bascule-ia/echanges/entrants/veille-2026-12-01/pieces/BERCY/coface-focus-frontier.txt",
+   "passage_primaire": "with countries such as France (16%), Germany (17%) and the United States (17%) lying closer to the middle of the distribution"
+  },
+  {
+   "code": "PUB-POP-09",
+   "ajout_limite": "Rapport complet relu le 5/12/2026 (lot E) : « Les Métiers en 2030 », tableau A3, ligne « T2A Aides à domicile EPQ 556 98 207 305 » (emploi 2019, créations nettes, départs en fin de carrière, postes à pourvoir, en milliers) ; champ France métropolitaine. La mention « rapport complet non récupéré » est levée ; l'exercice reste antérieur à l'IA générative.",
+   "remplacee_par": "",
+   "table": "sources_probabilites_publiees.csv",
+   "fichier_primaire": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v12__lot13-rh-et-recrutement__dares_francestrategie_metiers2030_rapport.txt",
+   "repere_primaire": "ligne 5655 ; lecture ligne 3917",
+   "sha256_piece": "d160c6fb1053f6b2c5607f6a73fa79bb656f9b674912f3ef2931b8348c62bb81",
+   "passage_primaire": "Lecture : entre 2019 et 2030, les postes à pourvoir chez les aides à domicile représenteraient 55 % de"
+  },
+  {
+   "code": "REF-LIE-AIDANTS-2021",
+   "ajout_limite": "Chiffre confirmé par la Drees dans l'ER 1358 (DOC-VEI-0225, ligne 190) : 9,3 millions de personnes se déclarent aidantes dans l'enquête VQS 2021 (Blavet, 2023), champ France, auto-déclaration ; écart avec les 7,1 millions de 2022 expliqué par le champ et la méthode. L'ER 1255 d'origine reste non lue.",
+   "remplacee_par": "",
+   "fichier_primaire": "bascule-ia/echanges/entrants/veille-2026-12-04-nuit2/pieces/drees-er1358-2025-12.txt",
+   "passage_primaire": "L’écart avec l’effectif de 9,3 millions personnes qui se déclarent aidants dans l’enquête VQS 2021 (Blavet, 2023)"
+  },
+  {
+   "code": "REF-PAS-30",
+   "ajout_limite": "Valeur relue dans le rapport de la Cour des comptes lui-même (S2025-1558, « France Travail et l'intelligence artificielle », observations définitives délibérées le 15/10/2025), lignes 344-346 : 56 % des agents interrogés par l'opérateur (enquête interne, mars 2025), dont 9 % chaque jour et 18 % plusieurs fois par semaine. « Rapport lu via la presse » est levé ; reste une enquête interne de l'opérateur.",
+   "remplacee_par": "",
+   "fichier_primaire": "bascule-ia/dist/audit-consequences/sources/pieces/ccomptes_S2025-1558_france_travail_ia.txt",
+   "sha256_piece": "38718c8e73e4cc57d42f3fb6a8d93a171406db0f24355f5cadce6ae3041715a3",
+   "passage_primaire": "En mars 2025, 56 % des agents de France Travail interrogés par l’opérateur dans le cadre d’une enquête interne indiquent utiliser l’IA, dont 9 % chaque jour et 18 % plusieurs fois par semaine."
+  },
+  {
+   "code": "REF-RES-PUISS-RECH",
+   "ajout_limite": "Autre indicateur, plus récent : près de 21 GW de puissance de raccordement réservés auprès de RTE en octobre 2026 (The Shift Project, note du 26/11/2026, DOC-VEI-0279, d'après RTE). Demande recherchée (28,6 GW) ≠ puissance réservée ≠ consommation.",
+   "remplacee_par": "",
+   "fichier_primaire": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit9/pieces/shift-centres-donnees-france-2026-11-26.txt",
+   "passage_primaire": "Près de 21 GW de puissance de raccordement étaient réservés auprès de RTE en octobre 2026."
+  },
+  {
+   "code": "REF-PFC-21",
+   "ajout_limite": "Source officielle au corpus : rapport annuel 2025 de la H2A, 18 978 commissaires aux comptes inscrits (personnes physiques et morales) au 31/12/2025 ; la répartition par type (11 864 personnes physiques probable) n'est pas lisible dans l'extraction.",
+   "remplacee_par": "",
+   "fichier_primaire": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v12__lot13-finance-et-comptabilite__h2a_rapport_annuel_2025.txt",
+   "sha256_piece": "74192381cf50065120e03762904bc9edf0f36036104bcdb4a349fef54acf087c",
+   "passage_primaire": "le nombre total de commissaires aux comptes inscrits"
+  }
+ ],
+ "documents_maj": [
+  {
+   "document": "DOC-VEI-0244",
+   "statut_acces": "acquis (texte complet, version de l'auteur « November 2026 — Version 1.0 »)",
+   "sha256_piece": "dc884252875ed5703c3997cae190e600b51a041aaadcdc5c9721e419e9de39e6",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36050-jones-tonetti-texte-complet.txt",
+   "url_texte_complet": "https://web.stanford.edu/~chadj/JonesTonetti_Automation.pdf",
+   "methodologie": "Comptabilité de la croissance par tâches sur l'économie américaine, puis modèle de croissance calibré où la production des biens et des idées est automatisée de façon endogène. Lu en source primaire : texte complet (version de l'auteur, même résumé que la page NBER).",
+   "institutions": "Stanford GSB | Anthropic (C. Jones) | NBER (C. Tonetti)",
+   "limites_methodologiques": "Projection de modèle calibré, pas une observation. Lien d'intérêts : C. Jones est affilié « Stanford GSB and Anthropic » ; les auteurs précisent que le papier n'engage pas Anthropic. Anthropic édite aussi l'outil (Claude) qui a fait cette veille : à signaler dans la fiche.",
+   "incertitudes": "Résultat sensible à la calibration : 4,8 % de croissance en 2075 dans le prolongement des tendances historiques, explosion seulement vers 2150 ; l'autre calibration (« Moore's Law Everywhere ») accélère nettement plus.",
+   "conclusions_ajoutees": [
+    {
+     "nature": "résultat de modèle",
+     "texte": "Dans le prolongement des tendances historiques, la croissance n'atteint que 4,8 % par an en 2075 ; elle n'explose que vers 2150.",
+     "passage": "growth rates reach only 4.8% by 2075",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36050-jones-tonetti-texte-complet.txt",
+     "page": 4
+    },
+    {
+     "nature": "mesure historique",
+     "texte": "La productivité des tâches du capital a crû d'environ 5 points par an plus vite que celle des tâches du travail aux États-Unis.",
+     "passage": "productivity has grown about 5 percentage points per year faster than labor task",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36050-jones-tonetti-texte-complet.txt",
+     "page": 1
+    },
+    {
+     "nature": "lien d'intérêts déclaré",
+     "texte": "Affiliation Anthropic de C. Jones ; le papier n'est pas une position institutionnelle.",
+     "passage": "has not been reviewed or endorsed by Anthropic as an institutional position.",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36050-jones-tonetti-texte-complet.txt",
+     "page": 1
+    }
+   ],
+   "donnees_quantitatives_nouvelles": [
+    {
+     "grandeur": "Taux de croissance atteint en 2075 si l'IA prolonge les tendances historiques (modèle)",
+     "valeur": "4,8",
+     "unite": "% par an",
+     "territoire": "États-Unis (calibration)",
+     "periode": "2075",
+     "nature": "résultat de modèle",
+     "passage": "growth rates reach only 4.8% by 2075",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36050-jones-tonetti-texte-complet.txt",
+     "page": 4
+    }
+   ],
+   "date_derniere_verification": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0245",
+   "statut_acces": "acquis (texte complet, arXiv 2606.13812, version du 15/11/2026)",
+   "sha256_piece": "c30ecddf0474db5c8e43ed6155bed92e1a62bbd91e28605ffddbc523f20aebce",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36057-cfo-llm-arxiv.txt",
+   "url_texte_complet": "https://arxiv.org/pdf/2606.13812",
+   "institutions": "Duke University | NBER (J. R. Graham, C. R. Harvey) | Georgia State University (M. Jha)",
+   "methodologie": "Un LLM (GPT-5.4, via la passerelle IA de Duke) joue le rôle du directeur financier d'une entreprise donnée à une date donnée, pour chacune des 6 075 réponses de sociétés cotées à l'enquête Duke–Federal Reserve CFO Survey (2002-2025) ; scores comparés aux réponses réelles. Lu en source primaire : texte complet arXiv (même résumé que la page NBER).",
+   "limites_methodologiques": "Un seul modèle et une seule série d'exécutions (avril 2026) ; robustesse avec un modèle ouvert local annoncée. Contamination indirecte par les données d'entraînement non exclue par les auteurs. Aucun conflit d'intérêts déclaré.",
+   "incertitudes": "Le score du LLM explique 27 % de la variation des réponses individuelles : le reste n'est pas reproduit.",
+   "conclusions_ajoutees": [
+    {
+     "nature": "constat empirique",
+     "texte": "Le score du LLM prédit l'optimisme déclaré du directeur financier (t = 18,0) et explique 27 % de la variation totale des réponses individuelles.",
+     "passage": "LLM score significantly predicts the CFO’s reported optimism (t = 18.0), and accounts for 27%",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36057-cfo-llm-arxiv.txt",
+     "page": 10
+    },
+    {
+     "nature": "limite déclarée",
+     "texte": "Les auteurs ne peuvent pas exclure entièrement une contamination indirecte.",
+     "passage": "rule out indirect contamination.",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36057-cfo-llm-arxiv.txt",
+     "page": 20
+    }
+   ],
+   "donnees_quantitatives_nouvelles": [
+    {
+     "grandeur": "Part de la variation totale des réponses individuelles d'optimisme expliquée par le score du LLM",
+     "valeur": "27",
+     "unite": "%",
+     "territoire": "États-Unis (sociétés cotées)",
+     "periode": "2002-2025",
+     "nature": "constat empirique",
+     "passage": "LLM score significantly predicts the CFO’s reported optimism (t = 18.0), and accounts for 27%",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36057-cfo-llm-arxiv.txt",
+     "page": 10
+    },
+    {
+     "grandeur": "Réponses de l'enquête simulées par le LLM",
+     "valeur": "6 075",
+     "unite": "réponses",
+     "territoire": "États-Unis",
+     "periode": "2002-2025",
+     "nature": "effectif de l'échantillon",
+     "passage": "We generate LLM forecasts for each of 6,075 survey responses from public companies over",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36057-cfo-llm-arxiv.txt",
+     "page": 3
+    }
+   ],
+   "date_derniere_verification": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0246",
+   "statut_acces": "acquis (texte complet, version de l'auteur du 22/11/2026)",
+   "sha256_piece": "d9fe30aa25dd8393ee74ec2941b493b5eb328e2a1e72568e0bc03319611ed149",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36084-jeeves-texte-complet.txt",
+   "url_texte_complet": "https://eml.berkeley.edu/~ygorodni/Jeeves.pdf",
+   "perimetre_geographique": "États-Unis",
+   "institutions": "UC Berkeley, CEPR, NBER (Y. Gorodnichenko) | HEC Paris, ifo Institute (P. Heil)",
+   "population_etudiee": "environ 4 000 résidents américains recrutés sur Prolific en juillet 2026 (3 870 dans l'échantillon d'analyse), recontactés environ un mois plus tard",
+   "methodologie": "Essai randomisé contrôlé pré-enregistré (AEARCTR-0019094) à quatre bras : information sur l'inflation passée, conversation de cinq minutes au plus avec un assistant IA (API OpenAI), les deux, ni l'un ni l'autre. Lu en source primaire : texte complet (même résumé que la page NBER).",
+   "limites_methodologiques": "Panel en ligne (Prolific), pas un échantillon représentatif établi ; dépenses effectives mesurées un mois après seulement ; un seul assistant (OpenAI).",
+   "incertitudes": "Effet sur les achats durables prévus : +0,21 log par point d'inflation attendue sans conversation, −0,02 avec ; persistance au-delà d'un mois non mesurée.",
+   "conclusions_ajoutees": [
+    {
+     "nature": "constat empirique",
+     "texte": "79 % des répondants interrogent l'IA sur leurs propres décisions financières.",
+     "passage": "79 percent of respondents ask about their own financial decisions",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36084-jeeves-texte-complet.txt",
+     "page": 3
+    },
+    {
+     "nature": "constat empirique",
+     "texte": "Sans conversation avec l'IA, un point d'inflation attendue en plus accroît les achats durables prévus de 0,21 log ; avec la conversation, −0,02.",
+     "passage": "the coefficient is 0.21. For respondents who had the conversation, it is −0.02.",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36084-jeeves-texte-complet.txt",
+     "page": 3
+    }
+   ],
+   "donnees_quantitatives_nouvelles": [
+    {
+     "grandeur": "Part des répondants qui interrogent l'IA sur leurs propres décisions financières",
+     "valeur": "79",
+     "unite": "%",
+     "territoire": "États-Unis (panel Prolific)",
+     "periode": "juillet 2026",
+     "nature": "donnée d'enquête",
+     "passage": "79 percent of respondents ask about their own financial decisions",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36084-jeeves-texte-complet.txt",
+     "page": 3
+    }
+   ],
+   "date_derniere_verification": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0243",
+   "statut_acces": "acquis (version antérieure : papier de conférence du 15/06/2026, texte complet)",
+   "sha256_piece": "2e2661cce653e8e5f5452be4dc435e60198e3eda793c4b772d55ce1a1bf73aad",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36045-alphafold2-version-conf-2026-06.txt",
+   "url_texte_complet": "https://conference.nber.org/conf_papers/f244488.pdf",
+   "methodologie": "Comparaison de l'activité expérimentale avant et après 2021 selon la qualité des prédictions d'AlphaFold2, complétée par un modèle de choix expérimental. Lu en source primaire : résumé NBER (530 471 protéines) et version de conférence du 15/06/2026 (530 495 protéines), à citer comme version de juin.",
+   "limites_methodologiques": "Un seul domaine (biologie structurale). Chiffres tirés d'une version antérieure à celle du NBER (échantillon différent de 24 protéines) : à relire dans la version NBER quand elle sera accessible.",
+   "incertitudes": "Pour les protéines entièrement couvertes par des prédictions utilisables : dépôts expérimentaux +41 %, dépôts de suivi +64 %, premières structures sans hausse (version de juin).",
+   "conclusions_ajoutees": [
+    {
+     "nature": "constat empirique (version de juin)",
+     "texte": "Là où les prédictions d'AlphaFold2 sont utilisables, les dépôts expérimentaux augmentent de 41 % et les dépôts de suivi de 64 %, sans hausse des premières structures.",
+     "passage": "by usable AF2 predictions, total experimental deposits rose by 41% and follow-up",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36045-alphafold2-version-conf-2026-06.txt",
+     "page": 1
+    },
+    {
+     "nature": "constat empirique (version de juin)",
+     "texte": "Les premières structures de protéines non résolues n'augmentent pas.",
+     "passage": "previously unsolved proteins did not rise",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36045-alphafold2-version-conf-2026-06.txt",
+     "page": 1
+    }
+   ],
+   "donnees_quantitatives_nouvelles": [
+    {
+     "grandeur": "Hausse des dépôts expérimentaux pour les protéines entièrement couvertes par des prédictions AF2 utilisables",
+     "valeur": "41",
+     "unite": "%",
+     "territoire": "monde (Protein Data Bank)",
+     "periode": "après 2021 (version du 15/06/2026)",
+     "nature": "constat empirique",
+     "passage": "by usable AF2 predictions, total experimental deposits rose by 41% and follow-up",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36045-alphafold2-version-conf-2026-06.txt",
+     "page": 1
+    },
+    {
+     "grandeur": "Hausse des dépôts de suivi sur des protéines déjà étudiées",
+     "valeur": "64",
+     "unite": "%",
+     "territoire": "monde (Protein Data Bank)",
+     "periode": "après 2021 (version du 15/06/2026)",
+     "nature": "constat empirique",
+     "passage": "deposits on previously studied proteins rose by 64%",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit13/pieces/nber-w36045-alphafold2-version-conf-2026-06.txt",
+     "page": 1
+    }
+   ],
+   "date_derniere_verification": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0240",
+   "statut_acces": "acquis (version antérieure : PDF Dartmouth du 29/10/2026, texte complet, résumé identique)",
+   "sha256_piece": "a800581fba52d7258a089338864436a57790cc40cb97b43c2fa19233f29ede7d",
+   "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit14/pieces/nber-w36021-sacerdote-parris-bacon.txt",
+   "url_texte_complet": "https://ai.dartmouth.edu/sites/ai/files/2026-10/AIs%20Impacts%20in%20Higher%20Education%20Sacerdote%2010.29.26.pdf",
+   "institutions": "Dartmouth College ; NBER (document de travail)",
+   "population_etudiee": "1 201 étudiants de Dartmouth, 332 futurs étudiants de Dartmouth (promotion 2030) et 1 003 étudiants américains (panel College Pulse)",
+   "methodologie": "Première vague d'une enquête en panel (Dartmouth, futurs étudiants de Dartmouth, échantillon College Pulse d'étudiants américains de quatre ans). Lu en source primaire : texte complet de la version Dartmouth du 29/10/2026, antérieure à la mise en ligne NBER du 16/11.",
+   "limites_methodologiques": "Déclaratif ; une seule vague ; une université d'élite américaine pour la plupart des chiffres. Enquête financée par Dartmouth College ; Claude et Codex/ChatGPT utilisés pour les tableaux, pas pour le texte.",
+   "incertitudes": "Le chiffre de 92 % porte sur les étudiants de Dartmouth (84 % chez les étudiants américains, même énoncé) : la fiche disait « base non précisée ».",
+   "conclusions_ajoutees": [
+    {
+     "nature": "donnée d'enquête",
+     "texte": "17 % des étudiants de Dartmouth disent rédiger des devoirs avec l'IA mais estiment que 63 % de leurs pairs le font.",
+     "passage": "Only 17 percent of Dartmouth undergraduates report that they draft essays or papers using AI, but they say that 63 percent of their peers do so.",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit14/pieces/nber-w36021-sacerdote-parris-bacon.txt",
+     "page": 4
+    },
+    {
+     "nature": "donnée d'enquête",
+     "texte": "20 % des étudiants boursiers (Pell) ont payé un outil d'IA premium, contre 30 % des non-boursiers.",
+     "passage": "Twenty percent of Pell-eligible students have paid for premium AI tools versus 30 percent for the non-Pell students.",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit14/pieces/nber-w36021-sacerdote-parris-bacon.txt",
+     "page": 6
+    }
+   ],
+   "donnees_quantitatives_nouvelles": [
+    {
+     "grandeur": "Part des étudiants de Dartmouth déclarant copier-coller des réponses de l'IA avec peu de retouches",
+     "valeur": "5,4",
+     "unite": "%",
+     "territoire": "Dartmouth (États-Unis)",
+     "periode": "2026 (première vague)",
+     "nature": "donnée d'enquête",
+     "passage": "only 5.4 percent of students admit to this but they believe that 37.6",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit14/pieces/nber-w36021-sacerdote-parris-bacon.txt",
+     "page": 4
+    },
+    {
+     "grandeur": "Part des étudiants boursiers (Pell) ayant payé un outil d'IA premium",
+     "valeur": "20",
+     "unite": "%",
+     "territoire": "Dartmouth (États-Unis)",
+     "periode": "2026 (première vague)",
+     "nature": "donnée d'enquête",
+     "passage": "Twenty percent of Pell-eligible students have paid for premium AI tools versus 30 percent for the non-Pell students.",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit14/pieces/nber-w36021-sacerdote-parris-bacon.txt",
+     "page": 6
+    },
+    {
+     "grandeur": "Part des étudiants de Dartmouth se déclarant surtout autodidactes en IA",
+     "valeur": "86",
+     "unite": "%",
+     "territoire": "Dartmouth (États-Unis)",
+     "periode": "2026 (première vague)",
+     "nature": "donnée d'enquête",
+     "passage": "86 percent of Dartmouth students report being mostly self-taught in AI skills",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit14/pieces/nber-w36021-sacerdote-parris-bacon.txt",
+     "page": 6
+    },
+    {
+     "grandeur": "Part des étudiants américains (College Pulse) d'accord pour dire que l'IA nuit à l'écriture",
+     "valeur": "84",
+     "unite": "%",
+     "territoire": "États-Unis (College Pulse)",
+     "periode": "2026 (première vague)",
+     "nature": "donnée d'enquête",
+     "passage": "Eighty-four percent of U.S. college students agree or strongly agree with",
+     "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit14/pieces/nber-w36021-sacerdote-parris-bacon.txt",
+     "page": null
+    }
+   ],
+   "correction_donnee_existante": {
+    "table": "donnees_quantitatives.csv",
+    "ligne": 328,
+    "grandeur": "Part des étudiants d'accord ou tout à fait d'accord pour dire que l'usage de l'IA nuit à l'écriture",
+    "champ": "territoire",
+    "ancienne_valeur": "États-Unis (échantillons de l'enquête)",
+    "nouvelle_valeur": "Dartmouth (États-Unis), étudiants de premier cycle",
+    "passage": "Ninety-two percent of Dartmouth undergraduates agree or strongly agree that AI",
+    "fichier_local": "bascule-ia/echanges/entrants/veille-2026-12-05-nuit14/pieces/nber-w36021-sacerdote-parris-bacon.txt",
+    "page": null
+   },
+   "date_derniere_verification": "2026-12-05"
+  },
+  {
+   "document": "DOC-VEI-0239",
+   "statut_acces": "acquis (résumé seul) [inchangé]",
+   "incertitudes_ajout": "Texte complet recherché le 5/12/2026 (filière B, nuits 13 et 14) : aucune version publique trouvée, PDF NBER en 403 (Barwick et al. ; ne pas confondre avec arXiv 2510.12049).",
+   "date_derniere_verification": "2026-12-05",
+   "source_de_la_mise_a_jour": "veille-2026-12-05-nuit13/README.md et nuit14/README.md"
+  },
+  {
+   "document": "DOC-VEI-0241",
+   "statut_acces": "acquis (résumé seul) [inchangé]",
+   "incertitudes_ajout": "Texte complet recherché le 5/12/2026 (filière B, nuits 13 et 14) : aucune version publique trouvée, PDF NBER en 403 (Van Nieuwerburgh et Su ; ne pas confondre avec le brouillon BPEA « Financing the AI Buildout » du 4/09).",
+   "date_derniere_verification": "2026-12-05",
+   "source_de_la_mise_a_jour": "veille-2026-12-05-nuit13/README.md et nuit14/README.md"
+  },
+  {
+   "document": "DOC-VEI-0242",
+   "statut_acces": "acquis (résumé seul) [inchangé]",
+   "incertitudes_ajout": "Texte complet recherché le 5/12/2026 (filière B, nuits 13 et 14) : aucune version publique trouvée, PDF NBER en 403 (Björkegren, Lagakos, VanVuren).",
+   "date_derniere_verification": "2026-12-05",
+   "source_de_la_mise_a_jour": "veille-2026-12-05-nuit13/README.md et nuit14/README.md"
+  }
+ ],
+ "non_relies": [],
+ "sources_fragiles_examen": [
+  {
+   "evenement": "EVT-EMP-T1",
+   "confiance": "moyenne",
+   "probabilite": "60",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E1024",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EMP-A3",
+   "confiance": "moyenne",
+   "probabilite": "55",
+   "priorite": 1,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-COFACE-01",
+   "nature": "scénario",
+   "verdict": "source primaire trouvée (valeur différente)",
+   "detail": "Focus Coface d'avril 2026 au corpus (DOC-VEI-0004, veille-2026-12-01/pieces/BERCY/coface-focus-frontier.txt) : France 16 % du contenu des tâches exposé (IA agentique, « in coming years »). Les valeurs 3,8 % et 16,3 % de la note Trésor n° 391 ne se retrouvent pas telles quelles dans le texte extrait du Focus (graphiques illisibles en texte) : proposition REF-VEI-0004-01 et limite sur PUB-COFACE-01."
+  },
+  {
+   "evenement": "EVT-EMP-A4",
+   "confiance": "moyenne",
+   "probabilite": "45",
+   "priorite": 2,
+   "type": "preuve du socle",
+   "code": "E16",
+   "nature": "autre contexte",
+   "verdict": "déjà source primaire",
+   "detail": "Formulaire F-1/A de Klarna lu en texte intégral (pièce E16 au corpus) : la fragilité tient à la nature (déclaration d'émetteur), pas à la provenance."
+  },
+  {
+   "evenement": "EVT-EMP-A5",
+   "confiance": "faible",
+   "probabilite": "40",
+   "priorite": 3,
+   "type": "preuve du socle",
+   "code": "E1031",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EMP-A6",
+   "confiance": "moyenne",
+   "probabilite": "75",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E1031",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EMP-A6",
+   "confiance": "moyenne",
+   "probabilite": "75",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E5205",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EMP-A6",
+   "confiance": "moyenne",
+   "probabilite": "75",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E1055",
+   "nature": "autre contexte",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EMP-A8",
+   "confiance": "moyenne",
+   "probabilite": "15",
+   "priorite": 2,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-CLARK-01",
+   "nature": "médiane d'un panel",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-EMP-A8",
+   "confiance": "moyenne",
+   "probabilite": "15",
+   "priorite": 2,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-METAC-01",
+   "nature": "médiane d'un panel",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EMP-A9",
+   "confiance": "faible",
+   "probabilite": "35",
+   "priorite": 3,
+   "type": "preuve du socle",
+   "code": "E69",
+   "nature": "autre contexte",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-RES-T2",
+   "confiance": "moyenne",
+   "probabilite": "75",
+   "priorite": 1,
+   "type": "donnée de référence",
+   "code": "REF-RES-PUISS-RECH",
+   "nature": "donnée observée",
+   "verdict": "pas de source primaire plus forte ; repère voisin",
+   "detail": "Le communiqué DGE est la source primaire de cette déclaration. Repère voisin, autre indicateur : « Près de 21 GW de puissance de raccordement étaient réservés auprès de RTE en octobre 2026 » (The Shift Project, DOC-VEI-0279, d'après RTE) : à mettre en limite, pas en remplacement."
+  },
+  {
+   "evenement": "EVT-RES-T2",
+   "confiance": "moyenne",
+   "probabilite": "75",
+   "priorite": 1,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-RES-FR-109MDS",
+   "nature": "intention déclarée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-RES-A1",
+   "confiance": "moyenne",
+   "probabilite": "75",
+   "priorite": 1,
+   "type": "donnée de référence",
+   "code": "REF-RES-SITES-63",
+   "nature": "donnée observée",
+   "verdict": "pas de source primaire plus forte",
+   "detail": "Communiqué gouvernemental = source primaire de l'annonce ; aucun recensement indépendant des 63 sites dans le corpus."
+  },
+  {
+   "evenement": "EVT-RES-A1",
+   "confiance": "moyenne",
+   "probabilite": "75",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E1904",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-RES-B2",
+   "confiance": "faible",
+   "probabilite": "50",
+   "priorite": 3,
+   "type": "preuve du socle",
+   "code": "E1979",
+   "nature": "un seul maillon",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-RES-C2",
+   "confiance": "faible",
+   "probabilite": "60",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-RES-PUISS-RECH",
+   "nature": "donnée observée",
+   "verdict": "pas de source primaire plus forte ; repère voisin",
+   "detail": "Le communiqué DGE est la source primaire de cette déclaration. Repère voisin, autre indicateur : « Près de 21 GW de puissance de raccordement étaient réservés auprès de RTE en octobre 2026 » (The Shift Project, DOC-VEI-0279, d'après RTE) : à mettre en limite, pas en remplacement."
+  },
+  {
+   "evenement": "EVT-RES-C2",
+   "confiance": "faible",
+   "probabilite": "60",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-RES-SITES-63",
+   "nature": "donnée observée",
+   "verdict": "pas de source primaire plus forte",
+   "detail": "Communiqué gouvernemental = source primaire de l'annonce ; aucun recensement indépendant des 63 sites dans le corpus."
+  },
+  {
+   "evenement": "EVT-RES-C2",
+   "confiance": "faible",
+   "probabilite": "60",
+   "priorite": 3,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-RES-FR-109MDS",
+   "nature": "intention déclarée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-VAL-C1",
+   "confiance": "moyenne",
+   "probabilite": "10",
+   "priorite": 2,
+   "type": "donnée de référence",
+   "code": "REF-VAL-TSN-2024",
+   "nature": "estimation publiée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-VAL-C3",
+   "confiance": "faible",
+   "probabilite": "10",
+   "priorite": 3,
+   "type": "preuve du socle",
+   "code": "E507",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-VAL-C3",
+   "confiance": "faible",
+   "probabilite": "10",
+   "priorite": 3,
+   "type": "preuve du socle",
+   "code": "E1137",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-VAL-C3",
+   "confiance": "faible",
+   "probabilite": "10",
+   "priorite": 3,
+   "type": "preuve du socle",
+   "code": "E1138",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-ORG-A1",
+   "confiance": "moyenne",
+   "probabilite": "50",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E1024",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-ORG-A1",
+   "confiance": "moyenne",
+   "probabilite": "50",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E1028",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-ORG-B3",
+   "confiance": "faible",
+   "probabilite": "30",
+   "priorite": 3,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-ORG-GARTNER-AGENTS-ABANDON-2027",
+   "nature": "prévision ponctuelle",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-ORG-C1",
+   "confiance": "moyenne",
+   "probabilite": "85",
+   "priorite": 1,
+   "type": "donnée de référence",
+   "code": "REF-ORG-PANNE-CROWDSTRIKE-APPAREILS-2024",
+   "nature": "estimation publiée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-ORG-C1",
+   "confiance": "moyenne",
+   "probabilite": "85",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E9503",
+   "nature": "autre contexte",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-ORG-C3",
+   "confiance": "moyenne",
+   "probabilite": "80",
+   "priorite": 1,
+   "type": "donnée de référence",
+   "code": "REF-V-ORG-NIS2",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-A1",
+   "confiance": "moyenne",
+   "probabilite": "55",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E1381",
+   "nature": "autre contexte",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-B1",
+   "confiance": "moyenne",
+   "probabilite": "55",
+   "priorite": 1,
+   "type": "donnée de référence",
+   "code": "REF-POU-TRAFIC-TOP20-ACPM-2026-10",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-B1",
+   "confiance": "moyenne",
+   "probabilite": "55",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E1379",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-B1",
+   "confiance": "moyenne",
+   "probabilite": "55",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E1380",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-B1",
+   "confiance": "moyenne",
+   "probabilite": "55",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E1387",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-B2",
+   "confiance": "moyenne",
+   "probabilite": "40",
+   "priorite": 2,
+   "type": "preuve du socle",
+   "code": "E1381",
+   "nature": "autre contexte",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-B2",
+   "confiance": "moyenne",
+   "probabilite": "40",
+   "priorite": 2,
+   "type": "preuve du socle",
+   "code": "E1382",
+   "nature": "autre contexte",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-B4",
+   "confiance": "moyenne",
+   "probabilite": "30",
+   "priorite": 2,
+   "type": "donnée de référence",
+   "code": "REF-POU-CARTES-PRESSE-2024",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-B4",
+   "confiance": "moyenne",
+   "probabilite": "30",
+   "priorite": 2,
+   "type": "preuve du socle",
+   "code": "E1391",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-C1",
+   "confiance": "faible",
+   "probabilite": "45",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-V-POU-DV-LOI",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-C1",
+   "confiance": "faible",
+   "probabilite": "45",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-POU-DV-META-OFFRE",
+   "nature": "estimation publiée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-C1",
+   "confiance": "faible",
+   "probabilite": "45",
+   "priorite": 3,
+   "type": "preuve du socle",
+   "code": "E1387",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-C1",
+   "confiance": "faible",
+   "probabilite": "45",
+   "priorite": 3,
+   "type": "preuve du socle",
+   "code": "E1391",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-D1",
+   "confiance": "faible",
+   "probabilite": "35",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-POU-PHIL-ITBPM-REV-2025",
+   "nature": "estimation publiée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-D1",
+   "confiance": "faible",
+   "probabilite": "35",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-POU-TUNISIE-CA-FRANCE",
+   "nature": "estimation publiée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POU-D1",
+   "confiance": "faible",
+   "probabilite": "35",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-POU-MAROC-OFFSHORING-EMPL-2024",
+   "nature": "estimation publiée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-AUT-B2",
+   "confiance": "faible",
+   "probabilite": "30",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-V-AUT-INESIA",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EDU-A1",
+   "confiance": "moyenne",
+   "probabilite": "20",
+   "priorite": 2,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-EDU-PIXIA-4E-2DE",
+   "nature": "intention déclarée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EDU-A2",
+   "confiance": "moyenne",
+   "probabilite": "35",
+   "priorite": 2,
+   "type": "donnée de référence",
+   "code": "REF-EDU-MIA-COUT-2022",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EDU-A2",
+   "confiance": "moyenne",
+   "probabilite": "35",
+   "priorite": 2,
+   "type": "preuve du socle",
+   "code": "E548",
+   "nature": "autre contexte",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EDU-A2",
+   "confiance": "moyenne",
+   "probabilite": "35",
+   "priorite": 2,
+   "type": "preuve du socle",
+   "code": "E1669",
+   "nature": "autre contexte",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EDU-A3",
+   "confiance": "moyenne",
+   "probabilite": "45",
+   "priorite": 2,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-EDU-PIXIA-4E-2DE",
+   "nature": "intention déclarée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EDU-A3",
+   "confiance": "moyenne",
+   "probabilite": "45",
+   "priorite": 2,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-EDU-SECONDE-IA-2027",
+   "nature": "déclaration d'un dirigeant",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EDU-C1",
+   "confiance": "moyenne",
+   "probabilite": "15",
+   "priorite": 2,
+   "type": "preuve du socle",
+   "code": "E1665",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-EDU-C2",
+   "confiance": "faible",
+   "probabilite": "30",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-V-EDU-ASSIST-20M",
+   "nature": "donnée observée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-IND-A2",
+   "confiance": "moyenne",
+   "probabilite": "50",
+   "priorite": 1,
+   "type": "preuve du socle",
+   "code": "E119",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-IND-A3",
+   "confiance": "moyenne",
+   "probabilite": "40",
+   "priorite": 2,
+   "type": "preuve du socle",
+   "code": "E2041",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-IND-B2",
+   "confiance": "faible",
+   "probabilite": "40",
+   "priorite": 3,
+   "type": "preuve du socle",
+   "code": "E102",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-IND-B4",
+   "confiance": "faible",
+   "probabilite": "20",
+   "priorite": 3,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-IND-RENAULT-CALVIN-350",
+   "nature": "intention déclarée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-IND-B4",
+   "confiance": "faible",
+   "probabilite": "20",
+   "priorite": 3,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-IND-TESLA-OPTIMUS-1M",
+   "nature": "déclaration d'un dirigeant",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-IND-C1",
+   "confiance": "faible",
+   "probabilite": "20",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-IND-VA-WAYMO-COURSES-2026",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-IND-C1",
+   "confiance": "faible",
+   "probabilite": "20",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-IND-VA-FR-ROBOTS-LIVRAISON",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-IND-C1",
+   "confiance": "faible",
+   "probabilite": "20",
+   "priorite": 3,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-IND-IDFM-NAVETTE-2028",
+   "nature": "intention déclarée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-IND-C2",
+   "confiance": "faible",
+   "probabilite": "15",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-IND-HUMANOIDES-UNITREE-PART-INDUS",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-IND-C2",
+   "confiance": "faible",
+   "probabilite": "15",
+   "priorite": 3,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-IND-GS-HUMANOIDES-2035-V2026",
+   "nature": "projection de modèle",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POP-A2",
+   "confiance": "faible",
+   "probabilite": "30",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-POP-TELEASS-ABONNES",
+   "nature": "estimation publiée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POP-B1",
+   "confiance": "moyenne",
+   "probabilite": "60",
+   "priorite": 1,
+   "type": "donnée de référence",
+   "code": "REF-POP-CNUM-BUDGET-2026",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POP-B1",
+   "confiance": "moyenne",
+   "probabilite": "60",
+   "priorite": 1,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-POP-16",
+   "nature": "prévision ponctuelle",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-POP-C2",
+   "confiance": "moyenne",
+   "probabilite": "60",
+   "priorite": 1,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-POP-09",
+   "nature": "projection de modèle",
+   "verdict": "source primaire trouvée (même valeur)",
+   "detail": "Rapport complet « Les Métiers en 2030 » au corpus (cloture-etape3-20261129/references-82/pieces/…dares_francestrategie_metiers2030_rapport.txt, déjà utilisé pour REF-PFC-12) : tableau A3, ligne 5655 « T2A Aides à domicile EPQ 556 98 207 305 » ; champ France métropolitaine (ligne 3916). Le « rapport complet non récupéré » de la limite n'est plus vrai."
+  },
+  {
+   "evenement": "EVT-POP-C2",
+   "confiance": "moyenne",
+   "probabilite": "60",
+   "priorite": 1,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-POP-18",
+   "nature": "déclaration d’un dirigeant",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-SCI-A2",
+   "confiance": "moyenne",
+   "probabilite": "45",
+   "priorite": 2,
+   "type": "donnée de référence",
+   "code": "REF-SCI-ALICE",
+   "nature": "projection publiée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-SCI-A2",
+   "confiance": "moyenne",
+   "probabilite": "45",
+   "priorite": 2,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-SCI-ALICE-2027",
+   "nature": "intention déclarée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-SCI-A2",
+   "confiance": "moyenne",
+   "probabilite": "45",
+   "priorite": 2,
+   "type": "preuve du socle",
+   "code": "E2008",
+   "nature": "un seul maillon",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-SCI-A4",
+   "confiance": "faible",
+   "probabilite": "10",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-SCI-IMO-2025",
+   "nature": "donnée observée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-SCI-B2",
+   "confiance": "moyenne",
+   "probabilite": "60",
+   "priorite": 1,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-SCI-ALICE-2027",
+   "nature": "intention déclarée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-SCI-C1",
+   "confiance": "faible",
+   "probabilite": "55",
+   "priorite": 3,
+   "type": "preuve du socle",
+   "code": "E135",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-SCI-C2",
+   "confiance": "faible",
+   "probabilite": "40",
+   "priorite": 3,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-SCI-IASR-TOOLS",
+   "nature": "probabilité d'expert",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-FIN-B2",
+   "confiance": "faible",
+   "probabilite": "25",
+   "priorite": 3,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-FIN-ALTMAN",
+   "nature": "déclaration d'un dirigeant",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-SAN-A1",
+   "confiance": "moyenne",
+   "probabilite": "40",
+   "priorite": 2,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-SAN-STRAT-DEPIST",
+   "nature": "intention déclarée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-SAN-C1",
+   "confiance": "faible",
+   "probabilite": "20",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-SAN-MES-ACTIV",
+   "nature": "donnée observée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVT-SAN-C1",
+   "confiance": "faible",
+   "probabilite": "20",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-SAN-CNIL-AUT-2024",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-SAN-D1",
+   "confiance": "moyenne",
+   "probabilite": "60",
+   "priorite": 1,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-SAN-DEF-2027",
+   "nature": "prévision ponctuelle",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-SAN-D1",
+   "confiance": "moyenne",
+   "probabilite": "60",
+   "priorite": 1,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-SAN-ONDAM-2027",
+   "nature": "intention déclarée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-STA-A3",
+   "confiance": "faible",
+   "probabilite": "40",
+   "priorite": 3,
+   "type": "preuve du socle",
+   "code": "E348",
+   "nature": "un seul maillon",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-LIE-A1",
+   "confiance": "faible",
+   "probabilite": "25",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-LIE-PSYCHIATRES-2026",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-LIE-B1",
+   "confiance": "faible",
+   "probabilite": "30",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-LIE-IFOP-JEUNES-2025",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-LIE-D1",
+   "confiance": "moyenne",
+   "probabilite": "10",
+   "priorite": 2,
+   "type": "donnée de référence",
+   "code": "REF-LIE-AJPA-2024",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-LIE-D1",
+   "confiance": "moyenne",
+   "probabilite": "10",
+   "priorite": 2,
+   "type": "donnée de référence",
+   "code": "REF-LIE-AIDANTS-2021",
+   "nature": "donnée observée",
+   "verdict": "confirmation par une publication primaire de la Drees",
+   "detail": "ER 1358 (DOC-VEI-0225), lignes 190-191 : « L’écart avec l’effectif de 9,3 millions personnes qui se déclarent aidants dans l’enquête VQS 2021 (Blavet, 2023) » : le chiffre et sa source (VQS 2021, auto-déclaration, France entière) sont confirmés par la Drees elle-même ; l'ER 1255 d'origine reste non lue."
+  },
+  {
+   "evenement": "EVT-LIE-D1",
+   "confiance": "moyenne",
+   "probabilite": "10",
+   "priorite": 2,
+   "type": "donnée de référence",
+   "code": "REF-LIE-AIDANTS-EMPLOI-2015",
+   "nature": "donnée observée",
+   "verdict": "repère plus récent trouvé (autre champ)",
+   "detail": "Voir tâche 1 : REF-LIE-AIDANTS-EMPLOI-VQ-2022 (44 %, ER 1377) et REF-LIE-AIDANTS-EMPLOI-1564-2022 (65 %, ER 1358), non comparables. Le repointage d'EVT-LIE-D1 reste une décision à part."
+  },
+  {
+   "evenement": "EVT-LIE-D1",
+   "confiance": "moyenne",
+   "probabilite": "10",
+   "priorite": 2,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-LIE-REPIT-OBJ",
+   "nature": "intention déclarée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVT-LIE-D2",
+   "confiance": "moyenne",
+   "probabilite": "45",
+   "priorite": 2,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-LIE-REPIT-OBJ",
+   "nature": "intention déclarée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PD1-A1",
+   "confiance": "faible",
+   "probabilite": "45",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PD-07",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PD3-C1",
+   "confiance": "faible",
+   "probabilite": "40",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PD-28",
+   "nature": "donnée observée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVP-PD3-C1",
+   "confiance": "faible",
+   "probabilite": "40",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PD-23",
+   "nature": "donnée observée",
+   "verdict": "déjà source primaire ; donnée plus récente au corpus",
+   "detail": "Challenger, Gray & Christmas est la source primaire ; le rapport de novembre 2026 est au corpus (DOC-VEI-0210, veille-2026-12-04-soir/pieces/challenger-2026-11.txt) : mise à jour possible du cumul « IA » 2026, à traiter par le lot D (signal), pas comme remplacement de la valeur 2025."
+  },
+  {
+   "evenement": "EVP-PD3-B1",
+   "confiance": "faible",
+   "probabilite": "30",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PD-28",
+   "nature": "donnée observée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVP-PFC4-E1",
+   "confiance": "faible",
+   "probabilite": "60",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PFC-29",
+   "nature": "donnée observée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVP-PFC4-E1",
+   "confiance": "faible",
+   "probabilite": "60",
+   "priorite": 3,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-PFC-06",
+   "nature": "scénario",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PFC2-E1",
+   "confiance": "faible",
+   "probabilite": "45",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PFC-21",
+   "nature": "donnée observée",
+   "verdict": "confirmation partielle (autre source officielle, autre date)",
+   "detail": "Rapport annuel 2025 de la H2A au corpus (…h2a_rapport_annuel_2025.txt) : « le nombre total de commissaires aux comptes inscrits en France s’établit à 18 978 » au 31/12/2025 (lignes 2293-2295) ; ligne TOTAL du tableau par CRCC « 11 864 7 114 18 978 » (ligne 2894), en-têtes de colonnes illisibles dans l'extraction : 11 864 personnes physiques probable, non confirmé. Pas de remplacement proposé sans en-tête lisible."
+  },
+  {
+   "evenement": "EVP-PRR3-A1",
+   "confiance": "faible",
+   "probabilite": "40",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PRR-027",
+   "nature": "estimation publiée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PRR3-A1",
+   "confiance": "faible",
+   "probabilite": "40",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PRR-030",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PRR4-D1",
+   "confiance": "moyenne",
+   "probabilite": "55",
+   "priorite": 1,
+   "type": "donnée de référence",
+   "code": "REF-PRR-035",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PCV4-D1",
+   "confiance": "faible",
+   "probabilite": "30",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PCV-34",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PCV4-D1",
+   "confiance": "faible",
+   "probabilite": "30",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PCV-35",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PCV4-D1",
+   "confiance": "faible",
+   "probabilite": "30",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PCV-36",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PCV4-D1",
+   "confiance": "faible",
+   "probabilite": "30",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PCV-37",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PMC3-C1",
+   "confiance": "moyenne",
+   "probabilite": "40",
+   "priorite": 2,
+   "type": "donnée de référence",
+   "code": "REF-PMC-037",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PMC2-E1",
+   "confiance": "faible",
+   "probabilite": "35",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PMC-033",
+   "nature": "donnée observée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVP-PMC1-C1",
+   "confiance": "faible",
+   "probabilite": "35",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PMC-010",
+   "nature": "donnée observée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVP-PMC4-C1",
+   "confiance": "faible",
+   "probabilite": "40",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PMC-022",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PA2-A1",
+   "confiance": "faible",
+   "probabilite": "35",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PA-25",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PA2-A1",
+   "confiance": "faible",
+   "probabilite": "35",
+   "priorite": 3,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-PA-02",
+   "nature": "intention déclarée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PA2-A1",
+   "confiance": "faible",
+   "probabilite": "35",
+   "priorite": 3,
+   "type": "probabilité ou estimation publiée par un tiers",
+   "code": "PUB-PA-03",
+   "nature": "intention déclarée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PA2-D1",
+   "confiance": "moyenne",
+   "probabilite": "20",
+   "priorite": 2,
+   "type": "donnée de référence",
+   "code": "REF-PA-19",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PA1-A1",
+   "confiance": "faible",
+   "probabilite": "50",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PA-36",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PA3-B1",
+   "confiance": "moyenne",
+   "probabilite": "55",
+   "priorite": 1,
+   "type": "donnée de référence",
+   "code": "REF-PA-32",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PPO3-E1",
+   "confiance": "faible",
+   "probabilite": "35",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PPO-DIR-PRODUITS-TRANSPO",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PPO4-E1",
+   "confiance": "faible",
+   "probabilite": "20",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PPO-OPCO2I-ETUDE-IA-BUDGET",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PSC1-A1",
+   "confiance": "faible",
+   "probabilite": "50",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PSC-30",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PSC2-C1",
+   "confiance": "faible",
+   "probabilite": "35",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PSC-24",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PI2-C1",
+   "confiance": "faible",
+   "probabilite": "50",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PI-19",
+   "nature": "estimation publiée",
+   "verdict": "fragilité de nature, pas de provenance",
+   "detail": "La source citée est déjà l'émetteur (annonce, intention, rapport parlementaire, déclaration) : une source primaire ne lèverait pas la limite ; seule une mesure de réalisation le ferait."
+  },
+  {
+   "evenement": "EVP-PI2-D1",
+   "confiance": "faible",
+   "probabilite": "40",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PI-29",
+   "nature": "projection publiée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PI1-E1",
+   "confiance": "faible",
+   "probabilite": "25",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PI-47",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PAS1-E1",
+   "confiance": "faible",
+   "probabilite": "50",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PAS-01",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PAS1-A1",
+   "confiance": "faible",
+   "probabilite": "45",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PAS-08",
+   "nature": "donnée observée",
+   "verdict": "aucune source primaire trouvée dans le corpus",
+   "detail": "Recherche par mots-clés dans documents.csv (303 documents) et 880 pièces texte de bascule-ia (echanges/entrants, dist/audit-consequences, dist/observation-accords) : seule la pièce secondaire déjà citée, ou rien."
+  },
+  {
+   "evenement": "EVP-PAS2-D1",
+   "confiance": "faible",
+   "probabilite": "30",
+   "priorite": 3,
+   "type": "donnée de référence",
+   "code": "REF-PAS-30",
+   "nature": "donnée observée",
+   "verdict": "source primaire trouvée (même valeur)",
+   "detail": "Rapport de la Cour des comptes S2025-1558 « France Travail et l'intelligence artificielle » (observations définitives délibérées le 15/10/2025) au corpus : dist/audit-consequences/sources/pieces/ccomptes_S2025-1558_france_travail_ia.txt, lignes 344-346 et 3285-3287 : 56 % dont 9 % chaque jour et 18 % plusieurs fois par semaine (enquête interne de l'opérateur, mars 2025). Le rapport n'est plus « lu via la presse »."
+  }
+ ],
+ "formules_aut_a1": {
+  "verification_a_la_main": {
+   "doublements": "log2(480/185,911829) = log2(2,58188) = 1,36842 → affiché 1,37 : exact",
+   "duree": "1,36842 × 128,744 / 30,4 = 5,795 mois → affiché 5,8 : exact (avec 30,4375 jours par mois : 5,788)",
+   "intervalle": "Avec l'intervalle publié du temps de doublement (104,428 à 158,012 jours) : 4,7 à 7,1 mois ; avec la série depuis 2019 (187,778 jours) : 8,5 mois.",
+   "remarques": [
+    "Le temps de doublement utilisé (REF-AUT-07) est celui de l'horizon à 50 %, appliqué à l'horizon à 80 % : hypothèse implicite que les deux horizons doublent au même rythme, à écrire dans la note.",
+    "Point de départ 7/04/2026 + 176 jours ≈ fin septembre 2026 : l'extrapolation donnait le seuil franchi vers octobre 2026 ; METR a arrêté la mise à jour de la page le 8/09/2026, donc le seuil ne peut plus être constaté sur cette série (signal pour le lot D, pas un verdict)."
+   ]
+  },
+  "formules_proposees": [
+   {
+    "grandeur": "Doublements nécessaires pour passer de 3 h 06 à 8 heures",
+    "ancienne": "__import__('math').log(480/ref('REF-AUT-06'), 2)",
+    "nouvelle": "ref('REF-AUT-DOUBLEMENTS-P80-8H')",
+    "resultat": 1.3684
+   },
+   {
+    "grandeur": "Durée correspondante au rythme mesuré",
+    "ancienne": "__import__('math').log(480/ref('REF-AUT-06'), 2)*ref('REF-AUT-07')/30.4",
+    "nouvelle": "ref('REF-AUT-DOUBLEMENTS-P80-8H')*ref('REF-AUT-07')/30.4",
+    "resultat": 5.795174
+   }
+  ],
+  "alternative": "Ajouter à calculate() de controler_calculs_etape2.py une fonction log(x, b) à arguments calculés (comme abs) ; formule alors log(480/ref('REF-AUT-06'), 2), sans nouvelle référence. Choix de l'outil (lot F), pas du lot E.",
+  "controle": "Les deux nouvelles formules passent dans calculate() du contrôleur (essai du 5/12 : 1,3684 et 5,7952)."
+ },
+ "relecture_ampleurs": [
+  {
+   "evenement": "EVT-VAL-T1",
+   "grandeur": "Hausse des prix des services informatiques, 2021-2025",
+   "valeur_affichee": "7.9",
+   "formule": "(ref('REF-VAL-PRIX-J62-2025')/100-1)*100",
+   "arithmetique": "concordant (7.9)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-VAL-PRIX-J62-2025",
+     "valeur_registre": "107.9",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/eurostat-sts_sepp_a-J62-FR-2026-12-05.csv",
+     "passage": "A,PRC_PRR,J62,NSA,I21,FR,2025,107.9",
+     "statut": "valeur retrouvée",
+     "note": "Indicateur PRC_PRR (prix de production, tous clients) ; la variante entreprises à entreprises (PRC_PRR_B2B) donne 107,6 : préciser l'indicateur dans la définition."
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-VAL-T1",
+   "grandeur": "Hausse des prix à la consommation, 2021-2025",
+   "valeur_affichee": "15.56",
+   "formule": "(ref('REF-VAL-PRIX-IPCH-2025')/ref('REF-VAL-PRIX-IPCH-2021')-1)*100",
+   "arithmetique": "concordant (15.56)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-VAL-PRIX-IPCH-2025",
+     "valeur_registre": "124.43",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/eurostat-prc_hicp_aind-FR-2026-12-05.csv",
+     "passage": "A,INX_A_AVG,CP00,FR,2025,124.43",
+     "statut": "valeur retrouvée",
+     "note": ""
+    },
+    {
+     "code": "REF-VAL-PRIX-IPCH-2021",
+     "valeur_registre": "107.68",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/eurostat-prc_hicp_aind-FR-2026-12-05.csv",
+     "passage": "A,INX_A_AVG,CP00,FR,2021,107.68",
+     "statut": "valeur retrouvée",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-VAL-T1",
+   "grandeur": "Baisse en termes réels sur la période",
+   "valeur_affichee": "6.62",
+   "formule": "(1-(ref('REF-VAL-PRIX-J62-2025')/100)/(ref('REF-VAL-PRIX-IPCH-2025')/ref('REF-VAL-PRIX-IPCH-2021')))*100",
+   "arithmetique": "concordant (6.625)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-VAL-PRIX-J62-2025",
+     "valeur_registre": "107.9",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/eurostat-sts_sepp_a-J62-FR-2026-12-05.csv",
+     "passage": "A,PRC_PRR,J62,NSA,I21,FR,2025,107.9",
+     "statut": "valeur retrouvée",
+     "note": "Indicateur PRC_PRR (prix de production, tous clients) ; la variante entreprises à entreprises (PRC_PRR_B2B) donne 107,6 : préciser l'indicateur dans la définition."
+    },
+    {
+     "code": "REF-VAL-PRIX-IPCH-2025",
+     "valeur_registre": "124.43",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/eurostat-prc_hicp_aind-FR-2026-12-05.csv",
+     "passage": "A,INX_A_AVG,CP00,FR,2025,124.43",
+     "statut": "valeur retrouvée",
+     "note": ""
+    },
+    {
+     "code": "REF-VAL-PRIX-IPCH-2021",
+     "valeur_registre": "107.68",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/eurostat-prc_hicp_aind-FR-2026-12-05.csv",
+     "passage": "A,INX_A_AVG,CP00,FR,2021,107.68",
+     "statut": "valeur retrouvée",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-ORG-A2",
+   "grandeur": "Écart en 2025",
+   "valeur_affichee": "42.97",
+   "formule": "ref('REF-ORG-IA-TAILLE-FR-GE250-2025')-ref('REF-ORG-IA-TAILLE-FR-10-49-2025')",
+   "arithmetique": "concordant (42.97)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-ORG-IA-TAILLE-FR-GE250-2025",
+     "valeur_registre": "58.01",
+     "fichier_relu": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v11__lot12-organisations-donnees__eurostat_isoc_eb_ai_taille.csv",
+     "passage": "A;GE250;C10-S951_X_K;E_AI_TANY;PC_ENT;FR;2025;58.01;",
+     "statut": "valeur retrouvée",
+     "note": ""
+    },
+    {
+     "code": "REF-ORG-IA-TAILLE-FR-10-49-2025",
+     "valeur_registre": "15.04",
+     "fichier_relu": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v11__lot12-organisations-donnees__eurostat_isoc_eb_ai_taille.csv",
+     "passage": "A;10-49;C10-S951_X_K;E_AI_TANY;PC_ENT;FR;2025;15.04;",
+     "statut": "valeur retrouvée",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-ORG-A2",
+   "grandeur": "Écart en 2021",
+   "valeur_affichee": "25.92",
+   "formule": "ref('REF-ORG-IA-TAILLE-FR-GE250-2021')-ref('REF-ORG-IA-TAILLE-FR-10-49-2021')",
+   "arithmetique": "concordant (25.92)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-ORG-IA-TAILLE-FR-GE250-2021",
+     "valeur_registre": "30.95",
+     "fichier_relu": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v11__lot12-organisations-donnees__eurostat_isoc_eb_ai_taille.csv",
+     "passage": "A;GE250;C10-S951_X_K;E_AI_TANY;PC_ENT;FR;2021;30.95;",
+     "statut": "valeur retrouvée",
+     "note": ""
+    },
+    {
+     "code": "REF-ORG-IA-TAILLE-FR-10-49-2021",
+     "valeur_registre": "5.03",
+     "fichier_relu": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v11__lot12-organisations-donnees__eurostat_isoc_eb_ai_taille.csv",
+     "passage": "A;10-49;C10-S951_X_K;E_AI_TANY;PC_ENT;FR;2021;5.03;",
+     "statut": "valeur retrouvée",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-ORG-B3",
+   "grandeur": "Ventes en ligne concernées si 15 % du trafic se convertissait comme le reste",
+   "valeur_affichee": "29.46",
+   "formule": "ref('REF-ORG-ECOM-CA-2025')*0.15",
+   "arithmetique": "concordant (29.46)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-ORG-ECOM-CA-2025",
+     "valeur_registre": "196.4",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/kpmg-ecommerce-ia-agentique-2026-09.txt",
+     "passage": "En 2025, son chiffre d’affaires a progressé de 7 % pour atteindre 196,4 milliards d’euros.",
+     "statut": "valeur retrouvée",
+     "note": "Chiffre Fevad repris par le communiqué KPMG. Le 15 % est une hypothèse de Bascule, pas une donnée."
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-IND-A3",
+   "grandeur": "Accidents évités par an si l’indice passe de 25 à 23",
+   "valeur_affichee": "6000.0",
+   "formule": "ref('REF-IND-AT-NB-INDUS-2024')*1000*(25-23)/25",
+   "arithmetique": "concordant (6000)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-IND-AT-NB-INDUS-2024",
+     "valeur_registre": "75",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/repss-atmp-2026-plfss.txt",
+     "passage": "Industrie                                                                     97        94        92        90        93        92        77        84        76        76       75",
+     "statut": "valeur retrouvée",
+     "note": "Tableau 2, en milliers, régime général. L'indice de fréquence 25 de l'industrie est aussi dans la pièce (« respectivement passée de 66 à 41 et de 35 à 25 sur la période ») ; la cible 23 est une hypothèse."
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-VAL-A4",
+   "grandeur": "Dividendes rapportés au résultat net du CAC 40",
+   "valeur_affichee": "72.0",
+   "formule": "ref('REF-VAL-CAC40-DIV-EX2025')/ref('REF-VAL-CAC40-RN-2025')*100",
+   "arithmetique": "concordant (72)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-VAL-CAC40-DIV-EX2025",
+     "valeur_registre": "72",
+     "fichier_relu": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v11__lot12-valeur-donnees__ey_profil_financier_cac40_2026.txt",
+     "passage": "les dividendes versés au titre de l'exercice 2025 s'élèvent à 72 milliards d'euros",
+     "statut": "valeur retrouvée",
+     "note": ""
+    },
+    {
+     "code": "REF-VAL-CAC40-RN-2025",
+     "valeur_registre": "100",
+     "fichier_relu": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v11__lot12-valeur-donnees__ey_profil_financier_cac40_2026.txt",
+     "passage": "Le résultat net cumulé des entreprises du CAC 40 s’élève à 100 milliards d’euros en 2025",
+     "statut": "valeur retrouvée",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-ORG-B2",
+   "grandeur": "Baisse depuis 2017",
+   "valeur_affichee": "14.0",
+   "formule": "29-ref('REF-ORG-CLOUD-PDM-UE-EUROPEENS-2024')",
+   "arithmetique": "concordant (14)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-ORG-CLOUD-PDM-UE-EUROPEENS-2024",
+     "valeur_registre": "15",
+     "fichier_relu": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v11__lot12-organisations-donnees__srg_european_cloud_15pc_2025.txt",
+     "passage": "European cloud providers’ market share dropped from 29% in 2017 to 15% in 2022, though it has stayed relatively constant at around 15% since then.",
+     "statut": "valeur retrouvée",
+     "note": "La constante 29 (2017) est dans le même passage ; 15 % est dit « around » depuis 2022."
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-POU-D1",
+   "grandeur": "Emplois tunisiens menacés par la règle française sur le démarchage, selon l’organisation patronale",
+   "valeur_affichee": "4000.0",
+   "formule": "4000",
+   "arithmetique": "concordant (4000)",
+   "relecture": "non relu",
+   "composants": [
+    {
+     "code": "(constante 4000)",
+     "valeur_registre": "4000",
+     "fichier_relu": "preuves-v11/lot12-pouvoir-donnees/sources/lapresse_tn_centres_appels_2026.txt",
+     "passage": "",
+     "statut": "non relu : pièce absente du dépôt",
+     "note": "Seule la reprise de presse est citée ; pièce non retrouvée dans le dépôt de travail."
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-POU-D1",
+   "grandeur": "Écart entre la projection de 2022 et le scénario défavorable de 2026",
+   "valeur_affichee": "650",
+   "formule": "2500-1850",
+   "arithmetique": "concordant (650)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "(constantes 2500 et 1850)",
+     "valeur_registre": "2500 ; 1850",
+     "fichier_relu": "bascule-ia/echanges/entrants/V13-REVUE-EVENEMENTS-ET-FICHES-2026-11-28/pieces/preuves-v11__lot12-pouvoir-donnees__gma_ibpap_2028_revision_2026.txt",
+     "passage": "In terms of headcount, IBPAP expects to hit 2.14 million by 2028 under the best-case scenario and 1.85 million in the downside scenario, both lower than the 2.5 million projection it made in 2022.",
+     "statut": "valeur retrouvée",
+     "note": "Les constantes de la formule sont retrouvées ; pourraient devenir des références (PUB-POU-IBPAP-02 existe déjà)."
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-IND-A2",
+   "grandeur": "Robots installés en 2025 pour 1 000 emplois manufacturiers",
+   "valeur_affichee": "1.61",
+   "formule": "ref('REF-IND-ROBINST-FR-2025')/ref('REF-IND-EMP-C-FR-2025')",
+   "arithmetique": "concordant (1.608)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-IND-ROBINST-FR-2025",
+     "valeur_registre": "4500",
+     "fichier_relu": "bascule-ia/echanges/entrants/V13-REVUE-EVENEMENTS-ET-FICHES-2026-11-28/pieces/preuves-v11__lot12-industrie-donnees__ifr_pr_eu27_2026.txt",
+     "passage": "France installed 4,500 industrial",
+     "statut": "valeur retrouvée",
+     "note": ""
+    },
+    {
+     "code": "REF-IND-EMP-C-FR-2025",
+     "valeur_registre": "2799.1",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/eurostat-nama_10_a64_e-C-FR-2026-12-05.csv",
+     "passage": "A,THS_PER,C,EMP_DC,FR,2025,2799.10,p",
+     "statut": "valeur retrouvée",
+     "note": "Valeur provisoire (drapeau p), mise à jour Eurostat du 02/12/2026 ; 2024 : 2 800,4 (p). Emploi intérieur total (salariés et non-salariés)."
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-IND-A2",
+   "grandeur": "Robots en service à atteindre pour rejoindre la densité moyenne de l’Union",
+   "valeur_affichee": "12000.0",
+   "formule": "(240-ref('REF-IND-ROBDENS-FR-2025'))*ref('REF-IND-EMP-C-FR-2025')/10",
+   "arithmetique": "concordant (1.204e+04)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-IND-ROBDENS-FR-2025",
+     "valeur_registre": "197",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/ifr-teaser-robot-density-2025-transcription.txt",
+     "passage": "France 197",
+     "statut": "valeur retrouvée",
+     "note": "Lu sur l'image IFR (jointe) ; la constante 240 (« Average EU: 240 ») est sur la même image. Dénominateur IFR = salariés de l'industrie manufacturière ; la formule multiplie par l'emploi Eurostat total (salariés et non-salariés) : léger écart de champ, résultat 12 036 arrondi à 12 000."
+    },
+    {
+     "code": "REF-IND-EMP-C-FR-2025",
+     "valeur_registre": "2799.1",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/eurostat-nama_10_a64_e-C-FR-2026-12-05.csv",
+     "passage": "A,THS_PER,C,EMP_DC,FR,2025,2799.10,p",
+     "statut": "valeur retrouvée",
+     "note": "Valeur provisoire (drapeau p), mise à jour Eurostat du 02/12/2026 ; 2024 : 2 800,4 (p). Emploi intérieur total (salariés et non-salariés)."
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-STA-A3",
+   "grandeur": "Dépense de licences rapportée au budget numérique de l’État",
+   "valeur_affichee": "1.11",
+   "formule": "ref('REF-STA-CC-BUR-LIC-2025')/(ref('REF-STA-CC-NUM-2025')*1000)*100",
+   "arithmetique": "concordant (1.109)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-STA-CC-BUR-LIC-2025",
+     "valeur_registre": "61",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/ccomptes-outils-bureautiques-etat-vp305075.txt",
+     "passage": "En 2025, 61 M€ étaient consacrés aux licences logicielles bureautique et collaborative",
+     "statut": "valeur retrouvée",
+     "note": ""
+    },
+    {
+     "code": "REF-STA-CC-NUM-2025",
+     "valeur_registre": "5.5",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/ccomptes-outils-bureautiques-etat-vp305075.txt",
+     "passage": "l’État évalué à 5,5 Md€.",
+     "statut": "valeur retrouvée",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-VAL-A3",
+   "grandeur": "Importations de services informatiques en 2024",
+   "valeur_affichee": "25.23",
+   "formule": "ref('REF-VAL-BDP-SI2-DEB-2024')/1000",
+   "arithmetique": "concordant (25.23)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-VAL-BDP-SI2-DEB-2024",
+     "valeur_registre": "25229",
+     "fichier_relu": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v11__lot12-valeur-donnees__eurostat_bop_its6_det_FR_2026-11.txt",
+     "passage": "A|MIO_EUR|SI2|DEB|WRL_REST|FR|2024|25229.0",
+     "statut": "valeur retrouvée",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-VAL-A3",
+   "grandeur": "Pour comparaison : impôt sur les sociétés perçu en 2025",
+   "valeur_affichee": "96.51",
+   "formule": "ref('REF-VAL-FISC-IS-2025')/1000",
+   "arithmetique": "concordant (96.51)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-VAL-FISC-IS-2025",
+     "valeur_registre": "96513",
+     "fichier_relu": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v11__lot12-valeur-donnees__eurostat_gov_10a_taxag_FR.txt",
+     "passage": "A|MIO_EUR|S13_S212|D51B_C2|FR|2025|96513.0",
+     "statut": "valeur retrouvée",
+     "note": "Code D51B_C2 (impôts sur le revenu des sociétés, au sens SEC) ; secteur S13_S212 (administrations publiques et institutions de l'UE) : un peu plus large que « l'impôt sur les sociétés » budgétaire."
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-ORG-C1",
+   "grandeur": "Coût estimé de la panne de juillet 2024 pour 500 grandes entreprises américaines",
+   "valeur_affichee": "5.4",
+   "formule": "ref('REF-ORG-PANNE-CROWDSTRIKE-COUT-2024')",
+   "arithmetique": "concordant (5.4)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-ORG-PANNE-CROWDSTRIKE-COUT-2024",
+     "valeur_registre": "5.4",
+     "fichier_relu": "bascule-ia/echanges/entrants/branches-2026-12-05/lot-E/pieces/parametrix-crowdstrike-fortune500.txt",
+     "passage": "estimates the total direct financial loss facing the US Fortune 500 companies (excluding Microsoft) from the CrowdStrike outage on 19 July is $5.4 billion",
+     "statut": "valeur retrouvée",
+     "note": "Préciser dans la grandeur : pertes financières directes, Fortune 500 hors Microsoft ; estimation d'un assureur paramétrique."
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-POU-A2",
+   "grandeur": "Points perdus entre 2021 et 2026",
+   "valeur_affichee": "3.47",
+   "formule": "ref('REF-POU-RECH-GOOGLE-2021')-ref('REF-POU-RECH-GOOGLE-2026')",
+   "arithmetique": "concordant (3.47)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-POU-RECH-GOOGLE-2021",
+     "valeur_registre": "91.64",
+     "fichier_relu": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v12__lot13-marketing-et-communication__statcounter_search_fr_2021-2026.csv",
+     "passage": "2021,91.64,4.11",
+     "statut": "valeur retrouvée",
+     "note": ""
+    },
+    {
+     "code": "REF-POU-RECH-GOOGLE-2026",
+     "valeur_registre": "88.17",
+     "fichier_relu": "bascule-ia/echanges/entrants/cloture-etape3-20261129/references-82/pieces/preuves-v12__lot13-marketing-et-communication__statcounter_search_fr_2021-2026.csv",
+     "passage": "2026,88.17,5.53",
+     "statut": "valeur retrouvée",
+     "note": "L'année 2026 de StatCounter est partielle (jusqu'au mois d'extraction) : à dire dans la note."
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-POU-B1",
+   "grandeur": "Baisse des visites totales si le trafic du premier moteur recule d’un tiers",
+   "valeur_affichee": "6.6",
+   "formule": "ref('REF-POU-TRAFIC-PRESSE-GOOGLE-PART')*0.33",
+   "arithmetique": "concordant (6.6)",
+   "relecture": "valeurs relues",
+   "composants": [
+    {
+     "code": "REF-POU-TRAFIC-PRESSE-GOOGLE-PART",
+     "valeur_registre": "20",
+     "fichier_relu": "bascule-ia/echanges/entrants/V13-REVUE-EVENEMENTS-ET-FICHES-2026-11-28/pieces/preuves-v12__lot13-commercial-et-vente__adlc_avis_26a05.txt",
+     "passage": "environ 20 % pour les redirections depuis Google Search ou Actualités106)",
+     "statut": "valeur retrouvée",
+     "note": "L'Autorité cite elle-même l'APIG (Baromètre de la diffusion 2024, note 106) : source de seconde main pour ce chiffre. Le recul d'un tiers est une hypothèse."
+    }
+   ]
+  },
+  {
+   "evenement": "EVT-POU-B1",
+   "grandeur": "Aides directes à la presse rapportées au chiffre d’affaires",
+   "valeur_affichee": "3.02",
+   "formule": "ref('REF-POU-PRESSE-AIDES-PLF2026')/1000/ref('REF-POU-PRESSE-CA-2023')*100",
+   "arithmetique": "concordant (3.02)",
+   "relecture": "non relu",
+   "composants": [
+    {
+     "code": "REF-POU-PRESSE-AIDES-PLF2026",
+     "valeur_registre": "178.2",
+     "fichier_relu": "preuves-v11/lot12-pouvoir-donnees/sources/senat_plf2026_presse.txt",
+     "passage": "",
+     "statut": "non relu : pièce absente du dépôt",
+     "note": "URL du registre générique (https://www.senat.fr/) : adresse exacte de l'avis à retrouver."
+    },
+    {
+     "code": "REF-POU-PRESSE-CA-2023",
+     "valeur_registre": "5.9",
+     "fichier_relu": "preuves-v11/lot12-pouvoir-donnees/sources/senat_plf2026_presse.txt",
+     "passage": "",
+     "statut": "non relu : pièce absente du dépôt",
+     "note": "idem"
+    }
+   ]
+  }
+ ],
+ "contradictions_rattachees": [
+  {
+   "ligne": 1,
+   "hypothese": "Les effets de l'IA sur l'emploi ne sont pas encore observables en France",
+   "famille_de_veille": "BERCY",
+   "sources": "DOC-VEI-0002 | DOC-VEI-0005 | DOC-VEI-0007",
+   "evenements": [
+    "EVT-EMP-A8",
+    "EVT-EMP-A1"
+   ],
+   "comparabilite": "meme_champ",
+   "explication": "Hypothèse sur l'emploi en France : éclaire l'issue 2030 (A8) et le premier signal attendu, les débutants (A1).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 2,
+   "hypothese": "Le choc touche d'abord les jeunes / débutants",
+   "famille_de_veille": "BERCY",
+   "sources": "DOC-VEI-0002 | DOC-VEI-0005",
+   "evenements": [
+    "EVT-EMP-A1",
+    "EVT-EMP-A2"
+   ],
+   "comparabilite": "meme_champ",
+   "explication": "Débutants dans les métiers exposés (A1) ; chômage des sortants de formation (A2).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 3,
+   "hypothese": "La France est en retard d'adoption de l'IA",
+   "famille_de_veille": "BERCY",
+   "sources": "DOC-VEI-0003 | DOC-VEI-0006 | DOC-VEI-0008 | DOC-VEI-0011",
+   "evenements": [
+    "EVT-EMP-T1",
+    "EVT-ORG-A1",
+    "EVT-ORG-A2"
+   ],
+   "comparabilite": "meme_champ",
+   "explication": "Retard d'adoption : diffusion générale (T1), petites entreprises (ORG-A1), écart selon la taille (ORG-A2).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 4,
+   "hypothese": "L'IA produira des gains macroéconomiques importants",
+   "famille_de_veille": "BERCY",
+   "sources": "DOC-VEI-0003 | DOC-VEI-0006",
+   "evenements": [
+    "EVT-EMP-T2"
+   ],
+   "comparabilite": "meme_champ",
+   "explication": "Gains macroéconomiques : visibilité de la productivité dans les comptes.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 5,
+   "hypothese": "L'IA fait déjà disparaître le premier emploi des jeunes diplômés (SC-112)",
+   "famille_de_veille": "CESIFO",
+   "sources": "https://www.ifo.de/DocDL/cesifo1_wp12994.pdf | https://www.ifo.de/DocDL/cesifo1_wp13160.pdf | https://www.ifo.de/DocDL/cesifo1_wp12752.pdf | https://ideas.repec.org/p/ces/ceswps/_13045.html",
+   "evenements": [
+    "EVT-EMP-A1",
+    "EVT-EMP-A2"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Premier emploi des jeunes diplômés (SC-112) ; sources surtout étrangères (CESifo).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 6,
+   "hypothese": "Les gains de productivité de l'IA sont déjà visibles et importants",
+   "famille_de_veille": "CESIFO",
+   "sources": "https://www.ifo.de/DocDL/econpol-forum-2-2026-Impact-of-AI.pdf",
+   "evenements": [
+    "EVT-EMP-T2"
+   ],
+   "comparabilite": "autre_champ",
+   "explication": "Gains de productivité visibles ; sources européennes, pas la comptabilité nationale française.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 7,
+   "hypothese": "Croissance sans emploi",
+   "famille_de_veille": "CESIFO",
+   "sources": "https://www.ifo.de/DocDL/econpol-forum-2-2026-Impact-of-AI.pdf",
+   "evenements": [
+    "EVT-EMP-A8",
+    "EVT-EMP-B5"
+   ],
+   "comparabilite": "autre_champ",
+   "explication": "Croissance sans emploi : issue de l'emploi total (A8) et partage de la valeur ajoutée (B5).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 8,
+   "hypothese": "Il faut taxer l'IA pour compenser les perdants",
+   "famille_de_veille": "CESIFO",
+   "sources": "https://www.ifo.de/DocDL/cesifo1_wp13134.pdf",
+   "evenements": [
+    "EVT-VAL-C1",
+    "EVT-VAL-C4"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Taxer l'IA : contribution sur l'IA ou les robots (C1), financement de la protection sociale (C4).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 9,
+   "hypothese": "L'IA générative est déjà intégrée en profondeur aux processus et décisions des entreprises (SC-021).",
+   "famille_de_veille": "DAUPHINE",
+   "sources": "https://dauphine.psl.eu/dauphine/media-et-communication/article/regards-croises-sur-lia-le-travail-et-le-dialogue-social | https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2026PO420120N065.html | https://www.obvia.ca/sites/obvia.ca/files/ressources/202605-obv-pub-dansloeildelobvia_mai2026.pdf | https://dauphine.psl.eu/eclairages/article/lemploi-a-lepreuve-de-lia-generative-et-de-la-transition-ecologique",
+   "evenements": [
+    "EVT-EMP-T1",
+    "EVT-ORG-A1"
+   ],
+   "comparabilite": "meme_champ",
+   "explication": "Intégration de l'IA générative aux processus (SC-021).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 10,
+   "hypothese": "L'IA générative augmente la productivité des travailleurs qui l'utilisent (SC-101, SC-118).",
+   "famille_de_veille": "DAUPHINE",
+   "sources": "https://www.obvia.ca/sites/obvia.ca/files/ressources/202605-obv-pub-dansloeildelobvia_mai2026.pdf | https://dauphine.psl.eu/eclairages/article/teletravail-quapporte-lia-pour-lanalyse-des-accords-dentreprise | https://hal.science/hal-04722240v1/file/AO-2018-3_travail_IA_2024.pdf",
+   "evenements": [
+    "EVT-EMP-T2"
+   ],
+   "comparabilite": "autre_champ",
+   "explication": "Gain individuel mesuré par des études de terrain ; T2 porte sur les comptes : ne pas transposer du micro au macro.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 11,
+   "hypothese": "Une part importante des emplois est menacée par l'IA générative (SC-102, SC-121).",
+   "famille_de_veille": "DAUPHINE",
+   "sources": "https://dauphine.psl.eu/eclairages/article/lemploi-a-lepreuve-de-lia-generative-et-de-la-transition-ecologique | https://www.unedic.org/storage/uploads/2025/01/22/Emploi-et-IA-generative-Panorama-des-travaux-economiques-existants_uid_6790fd17c830d.pdf | https://www.obvia.ca/sites/obvia.ca/files/ressources/202605-obv-pub-dansloeildelobvia_mai2026.pdf",
+   "evenements": [
+    "EVT-EMP-A8",
+    "EVT-EMP-A3"
+   ],
+   "comparabilite": "autre_champ",
+   "explication": "Exposition des emplois (SC-102, SC-121) ≠ destruction : issue 2030 (A8), employés administratifs (A3).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 12,
+   "hypothese": "Les plus menacés par l'IAG sont les métiers qualifiés de bureau.",
+   "famille_de_veille": "DAUPHINE",
+   "sources": "https://www.obvia.ca/sites/obvia.ca/files/ressources/202605-obv-pub-dansloeildelobvia_mai2026.pdf | https://dauphine.psl.eu/eclairages/article/lemploi-a-lepreuve-de-lia-generative-et-de-la-transition-ecologique",
+   "evenements": [
+    "EVT-EMP-A3",
+    "EVT-EMP-A5"
+   ],
+   "comparabilite": "autre_champ",
+   "explication": "Métiers qualifiés de bureau : employés administratifs (A3), services informatiques (A5).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 13,
+   "hypothese": "L'IA détruit déjà massivement des emplois",
+   "famille_de_veille": "FRANCE",
+   "sources": "DOC-VEI-0064 | DOC-VEI-0067 | DOC-VEI-0070 | DOC-VEI-0071 | DOC-VEI-0075",
+   "evenements": [
+    "EVT-EMP-A8",
+    "EVT-EMP-A6"
+   ],
+   "comparabilite": "meme_champ",
+   "explication": "Destruction massive : emploi total (A8) et plans de départs invoquant l'IA (A6).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 14,
+   "hypothese": "Le recul de l'emploi des jeunes dans les métiers exposés est causé par l'IA",
+   "famille_de_veille": "FRANCE",
+   "sources": "DOC-VEI-0064 | DOC-VEI-0065 | DOC-VEI-0068 | DOC-VEI-0071",
+   "evenements": [
+    "EVT-EMP-A1"
+   ],
+   "comparabilite": "meme_champ",
+   "explication": "Causalité IA du recul de l'emploi des jeunes dans les métiers exposés.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 15,
+   "hypothese": "Croissance explosive / transformation macroéconomique en cours",
+   "famille_de_veille": "FRANCE",
+   "sources": "DOC-VEI-0067",
+   "evenements": [
+    "EVT-EMP-T2",
+    "EVT-AUT-A3"
+   ],
+   "comparabilite": "autre_champ",
+   "explication": "Croissance explosive : productivité visible (T2) ; jugement des experts sur la vitesse du progrès (AUT-A3).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 16,
+   "hypothese": "La France est en retard d'adoption de l'IA",
+   "famille_de_veille": "FRANCE",
+   "sources": "DOC-VEI-0073 | DOC-VEI-0074",
+   "evenements": [
+    "EVT-EMP-T1",
+    "EVT-ORG-A2"
+   ],
+   "comparabilite": "meme_champ",
+   "explication": "Retard d'adoption (doublon thématique de la ligne 2, autre famille de veille).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 17,
+   "hypothese": "L'IA ne remplace pas les salariés, elle les augmente (discours des dirigeants à Adopt AI).",
+   "famille_de_veille": "HEC",
+   "sources": "r1_adoptai_report_2025 | LIFT_PolicyPaper_2026-02 | ai-tracker",
+   "evenements": [
+    "EVT-EMP-C1",
+    "EVT-EMP-A6"
+   ],
+   "comparabilite": "meme_champ",
+   "explication": "Discours « augmenter, pas remplacer » : embauches des adoptants (C1) contre plans de départs (A6).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 18,
+   "hypothese": "Les effets d'emploi de l'IA sont faibles ou indétectables.",
+   "famille_de_veille": "HEC",
+   "sources": "LIFT_PolicyPaper_2026-02",
+   "evenements": [
+    "EVT-EMP-A8",
+    "EVT-EMP-A1"
+   ],
+   "comparabilite": "meme_champ",
+   "explication": "Effets d'emploi faibles ou indétectables.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 19,
+   "hypothese": "L'adoption de l'IA produit déjà des gains de productivité.",
+   "famille_de_veille": "HEC",
+   "sources": "LIFT_PolicyPaper_2026-01 | ai-tracker | r1_adoptai_report_2025",
+   "evenements": [
+    "EVT-EMP-T2"
+   ],
+   "comparabilite": "meme_champ",
+   "explication": "Gains de productivité déjà produits par l'adoption.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 20,
+   "hypothese": "Garder l'humain au centre de la décision est toujours préférable.",
+   "famille_de_veille": "HEC",
+   "sources": "r1_adoptai_report_2025 | s1_sibony_final_say",
+   "evenements": [],
+   "comparabilite": "",
+   "explication": "Principe de décision (dernier mot humain), pas un événement mesurable : aucun événement ne porte sur ce point. Contexte possible pour EVT-EMP-B3 (accords) ou EVT-SAN-A3, à décider.",
+   "statut": "non rattachée"
+  },
+  {
+   "ligne": 21,
+   "hypothese": "L'IA détruit déjà des emplois à grande échelle (fin du travail, croissance sans emploi).",
+   "famille_de_veille": "INTL",
+   "sources": "DOC-VEI-0095 | DOC-VEI-0097 | DOC-VEI-0099 | DOC-VEI-0100 | DOC-VEI-0104 | DOC-VEI-0107 | DOC-VEI-0108 | DOC-VEI-0110",
+   "evenements": [
+    "EVT-EMP-A8",
+    "EVT-EMP-B5"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Fin du travail, croissance sans emploi (sources internationales).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 22,
+   "hypothese": "Disparition du premier emploi (jeunes).",
+   "famille_de_veille": "INTL",
+   "sources": "DOC-VEI-0107 | DOC-VEI-0100 | DOC-VEI-0104",
+   "evenements": [
+    "EVT-EMP-A1"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Disparition du premier emploi (sources internationales).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 23,
+   "hypothese": "40 % des emplois exposés (FMI) contre un quart (OIT).",
+   "famille_de_veille": "INTL",
+   "sources": "DOC-VEI-0104 | DOC-VEI-0096 | DOC-VEI-0101 | DOC-VEI-0102",
+   "evenements": [
+    "EVT-EMP-A8",
+    "EVT-EMP-A3"
+   ],
+   "comparabilite": "autre_champ",
+   "explication": "Mesures d'exposition (FMI 40 %, OIT un quart) : contexte, pas un effet.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 24,
+   "hypothese": "L'IA détruit déjà des emplois de façon mesurable",
+   "famille_de_veille": "OCDE",
+   "sources": "DOC-VEI-0116 | DOC-VEI-0125 | DOC-VEI-0133 | DOC-VEI-0134 | DOC-VEI-0136 | DOC-VEI-0129",
+   "evenements": [
+    "EVT-EMP-A8",
+    "EVT-EMP-A1"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Destruction mesurable (sources OCDE).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 25,
+   "hypothese": "L'IA provoquera une accélération forte de la productivité",
+   "famille_de_veille": "OCDE",
+   "sources": "DOC-VEI-0119 | DOC-VEI-0120 | DOC-VEI-0121 | DOC-VEI-0132",
+   "evenements": [
+    "EVT-EMP-T2"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Accélération de la productivité (OCDE, G7).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 26,
+   "hypothese": "L'IA creuse les inégalités salariales",
+   "famille_de_veille": "OCDE",
+   "sources": "DOC-VEI-0116 | DOC-VEI-0136 | DOC-VEI-0135 | DOC-VEI-0121",
+   "evenements": [
+    "EVT-VAL-A1"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Inégalités salariales.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 27,
+   "hypothese": "Les fonctions d'encadrement seront automatisées (SC-023)",
+   "famille_de_veille": "OCDE",
+   "sources": "DOC-VEI-0139 | DOC-VEI-0116 | DOC-VEI-0128",
+   "evenements": [],
+   "comparabilite": "",
+   "explication": "Automatisation de l'encadrement (SC-023) : aucun événement ne porte sur les fonctions d'encadrement ; à signaler comme manque de branche (FN DIRECTION/RH).",
+   "statut": "non rattachée"
+  },
+  {
+   "ligne": 28,
+   "hypothese": "Des centaines de millions de « travailleurs de la donnée » sous-payés entraînent l'IA (150-430 millions, question écrite Basquin).",
+   "famille_de_veille": "SENAT",
+   "sources": "DOC-VEI-0151 | DOC-VEI-0152 | DOC-VEI-0153",
+   "evenements": [
+    "EVT-POU-D1"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Travailleurs de la donnée sous-traités : contexte du déplacement de l'emploi de services vers les pays d'externalisation ; aucun événement direct sur le travail du clic.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 29,
+   "hypothese": "Le développement de l'IA en France est écologiquement coûteux en eau.",
+   "famille_de_veille": "SENAT",
+   "sources": "DOC-VEI-0155",
+   "evenements": [
+    "EVT-RES-A3"
+   ],
+   "comparabilite": "meme_champ",
+   "explication": "Coût en eau du développement de l'IA en France : prélèvements d'eau des centres de données.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 30,
+   "hypothese": "Les donneurs d'ordre ne protègent pas les travailleurs de la donnée sous-traités.",
+   "famille_de_veille": "SENAT",
+   "sources": "DOC-VEI-0157 | DOC-VEI-0152",
+   "evenements": [
+    "EVT-POU-D1"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Protection des travailleurs sous-traités par les donneurs d'ordre : contexte seulement (même remarque que la ligne 27).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 31,
+   "hypothese": "Le besoin de travail humain d'annotation est durable.",
+   "famille_de_veille": "SENAT",
+   "sources": "DOC-VEI-0152 | DOC-VEI-0156",
+   "evenements": [
+    "EVT-POU-D1"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Durabilité du travail d'annotation : contexte seulement (même remarque que la ligne 27).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 32,
+   "hypothese": "L'IA accélère les bank runs / aggrave le comportement moutonnier",
+   "famille_de_veille": "SUERF",
+   "sources": "DOC-VEI-0163 | DOC-VEI-0166 | DOC-VEI-0167 | DOC-VEI-0168 | DOC-VEI-0170",
+   "evenements": [
+    "EVT-FIN-C1",
+    "EVT-FIN-B1"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Comportement moutonnier, ruées bancaires : incident de marché attribué à l'IA (C1), krach (B1).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 33,
+   "hypothese": "L'IA fragilise les banques (« Good AI, bad for banks »)",
+   "famille_de_veille": "SUERF",
+   "sources": "DOC-VEI-0163 | DOC-VEI-0165 | DOC-VEI-0175",
+   "evenements": [
+    "EVT-FIN-B4",
+    "EVT-FIN-C1"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Fragilisation des banques par l'IA : exigences des superviseurs (B4), incident de marché (C1).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 34,
+   "hypothese": "L'IA détruit des emplois ou produit déjà de forts gains de productivité agrégés",
+   "famille_de_veille": "SUERF",
+   "sources": "DOC-VEI-0179 | DOC-VEI-0172 | DOC-VEI-0184",
+   "evenements": [
+    "EVT-EMP-A8",
+    "EVT-EMP-T2"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Destruction d'emplois ou gains agrégés (conférence SUERF).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 35,
+   "hypothese": "Le boom IA est une bulle systémique",
+   "famille_de_veille": "SUERF",
+   "sources": "DOC-VEI-0173 | DOC-VEI-0174 | DOC-VEI-0177 | DOC-VEI-0178",
+   "evenements": [
+    "EVT-FIN-B1",
+    "EVT-FIN-B3",
+    "EVT-FIN-B2"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Bulle systémique : krach (B1), défaut d'une dette de centres de données (B3), retrait d'investissement d'un grand groupe (B2).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 36,
+   "hypothese": "Les débutants sont les premiers touchés par l'IA sur le marché du travail.",
+   "famille_de_veille": "WEBINAIRES",
+   "sources": "DOC-VEI-0187 | DOC-VEI-0190",
+   "evenements": [
+    "EVT-EMP-A1"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Débutants premiers touchés.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 37,
+   "hypothese": "Les gains de l'IA amélioreront les finances publiques de la zone euro.",
+   "famille_de_veille": "SUERF-JOUR1",
+   "sources": "DOC-VEI-0196 | DOC-VEI-0198 | DOC-VEI-0200",
+   "evenements": [
+    "EVT-STA-C2",
+    "EVT-VAL-C4"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Finances publiques : marge budgétaire (STA-C2), financement de la protection sociale moins dépendant du travail (VAL-C4) ; simulations de la zone euro.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 38,
+   "hypothese": "L'IA réduit déjà les effectifs des entreprises.",
+   "famille_de_veille": "SUERF-JOUR2",
+   "sources": "DOC-VEI-0204",
+   "evenements": [
+    "EVT-EMP-A6",
+    "EVT-EMP-C1"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Réduction des effectifs des entreprises.",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 39,
+   "hypothese": "L'IA provoque déjà des licenciements aux États-Unis.",
+   "famille_de_veille": "SOIR-2026-12-04",
+   "sources": "DOC-VEI-0210 | DOC-VEI-0211 | DOC-VEI-0208",
+   "evenements": [
+    "EVT-EMP-A6",
+    "EVT-EMP-A8"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Licenciements attribués à l'IA aux États-Unis (Challenger) : précédent pour les plans de départs en France (A6).",
+   "statut": "rattachée"
+  },
+  {
+   "ligne": 40,
+   "hypothese": "Un quart de l'emploi de l'État de Washington est dans des professions exposées à l'IA.",
+   "famille_de_veille": "NUIT2-2026-12-04",
+   "sources": "DOC-VEI-0223",
+   "evenements": [
+    "EVT-EMP-A3",
+    "EVT-EMP-A8"
+   ],
+   "comparabilite": "autre_pays",
+   "explication": "Exposition d'un quart de l'emploi d'un État américain : contexte d'exposition.",
+   "statut": "rattachée"
+  }
+ ],
+ "pieces_deposees": "lot-E/pieces/SOURCES-ET-SHA256.txt (8 originaux lus le 5/12/2026 avec URL et sha256 de l'original, + transcription de l'image IFR)",
+ "bilan": "Lot E, 5/12/2026, aucune écriture hors lot-E/. (1) Aidants et projections : 15 références nouvelles au format des 22 champs (3 aidants Drees ER 1358/1377, 9 projections Insee IP 2108 relues cellule par cellule, 3 parts 65+ en « calcul Bascule » 23,7 / 26,6 / 28,0 %) et 12 limites (anciennes lignes 1881 et CARE 2015 gardées, marquées remplacées comme repère courant). Rattachements non faits : EVT-LIE-D1 pointe toujours REF-LIE-AIDANTS-EMPLOI-2015, les lignes REF-POP-…-PROJ ne sont reliées à aucun événement ni calcul. (2) DOC-VEI-0239 à 0250 : 5 fiches enrichies (w36050, w36057, w36084 en texte complet ; w36045 et w36021 en version antérieure), 10 données nouvelles, passages retrouvés après norm() et sha256 des originaux ; 3 papiers toujours sans texte (0239, 0241, 0242) ; 0247-0250 non concernés. Correction : le 92 % de DOC-VEI-0240 porte sur Dartmouth, pas les États-Unis (84 %). Lien d'intérêts Anthropic de C. Jones (DOC-VEI-0244) à afficher. (3) 123 sources fragiles examinées (recherche par mots-clés, pas lecture exhaustive) : source primaire trouvée pour PUB-COFACE-01 (valeur différente, REF-VEI-0004-01 proposée), PUB-POP-09 et REF-PAS-30 (même valeur), confirmation Drees pour REF-LIE-AIDANTS-2021, confirmation partielle H2A pour REF-PFC-21 ; 89 sans primaire au corpus, 22 de fragilité de nature. (4) EVT-AUT-A1 : 1,37 et 5,8 exacts à la main ; formules calculables proposées via REF-AUT-DOUBLEMENTS-P80-8H (ou log dans la grammaire) ; hypothèse cachée (doublement p50 appliqué au p80) signalée. (5) 20 lignes d'ampleur non auditées des événements repères FN : 18 relues dans la pièce (dont 8 originaux lus ce jour et déposées dans lot-E/pieces avec URL, date et sha256), 2 non relues (pièces absentes : La Presse de Tunisie, Sénat PLF 2026 presse) ; aucune valeur fausse, 8 précisions de champ ou de note (indicateur J62, valeur provisoire, dénominateur IFR, champ de l’impôt, libellé CrowdStrike, année 2026 partielle StatCounter, chiffre de seconde main de l’Autorité, chiffre Fevad repris par KPMG). (6) 40 contradictions : 38 rattachées (65 liens), 2 sans événement (dernier mot humain ; encadrement), ce qui signale un manque de branche."
+}

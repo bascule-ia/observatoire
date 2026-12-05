@@ -63,7 +63,7 @@
    "compte_dans_une_mesure_de_reussite",
    "correction"
   ],
-  "lignes": 220
+  "lignes": 256
  },
  "estimations_par_seuil.csv": {
   "champs": [
@@ -101,7 +101,7 @@
    "niveau_de_la_population",
    "nature"
   ],
-  "lignes": 370
+  "lignes": 429
  },
  "impacts_chiffres.csv": {
   "champs": [
@@ -113,7 +113,7 @@
    "formule",
    "note"
   ],
-  "lignes": 191
+  "lignes": 244
  },
  "evenement_acteurs.csv": {
   "champs": [
@@ -166,7 +166,7 @@
    "url",
    "fichier"
   ],
-  "lignes": 1038
+  "lignes": 1111
  },
  "informations_manquantes.csv": {
   "champs": [
@@ -450,7 +450,7 @@
    "passage",
    "passage_verifie"
   ],
-  "lignes": 538,
+  "lignes": 548,
   "description": "Données quantitatives extraites des documents, avec nature (statistique, expérimentation, projection) et passage vérifié."
  },
  "documents_scenarios.csv": {
@@ -558,5 +558,19 @@
   ],
   "lignes": 15,
   "description": "Scénarios émergents proposés par la veille, non intégrés au référentiel tant qu’ils ne sont pas instruits."
+ },
+ "documents_evenements.csv": {
+  "champs": [
+   "document",
+   "evenement",
+   "lien",
+   "grandeur",
+   "valeur",
+   "passage",
+   "explication",
+   "date"
+  ],
+  "lignes": 336,
+  "description": "Liens entre documents de la veille et événements (renforce, fragilise, nuance, mesure directe, contexte), avec passage vérifié."
  }
 }
