@@ -92,3 +92,7 @@ Deux hypothèses de `contradictions.csv` n’ont aucun événement : « garder l
 5. Appliquer ou non les 8 précisions de note du lot E (indicateur J62, valeur provisoire, dénominateur IFR, champ de l’impôt, libellé CrowdStrike, année partielle StatCounter, chiffres de seconde main).
 6. EVT-AUT-C3 et EVT-AUT-A1 : que faire si METR ne publie plus la série du critère.
 7. Propager la correction Dartmouth dans la phrase SC-128 de `documents_scenarios.csv` et `scenarios-top100.json` (puis `evaluate.py`).
+
+## 2e vague (5/12, 8 h – 9 h) : branches les plus faibles
+
+Lots G (stabilité, industrie, organisations, achats, logistique, production) et H (revenus, finance, pouvoir, contrôle, finance-comptabilité, juridique, informatique, commercial), sources primaires lues ce jour (CNIL, ANS-CaRE, Observatoire des délais de paiement, OIT, Conseil d'État, IFR, Observatoire de la sécurité des moyens de paiement, CNB-Viavoice, Insee Première 2079, Sénat). Intégrés par le même script (0 erreur) : 22 références, 13 liens, 15 conséquences sourcées, 15 ampleurs. Retirées par l'intégrateur : 19 ampleurs du lot H qui décrivaient le champ de l'événement et non l'effet de l'IA (gardées dans le lot, clé `ampleurs_retirees_par_integrateur`, à relire). Restent sans source : voir les bilans des lots G et H (positives de la baisse d'emploi dans les centres d'appels et l'infogérance, négatives des achats, loi résilience non promulguée).
