@@ -6,7 +6,7 @@ d'OpenAI (24/11/2026), l'article de Scientific American (1/12/2026, réactions d
 (25/11/2026, conséquence booléenne et vérification Lean). Chaque passage est contrôlé mot pour mot dans le texte lu ; seule
 l'empreinte SHA-256 du texte extrait est gardée dans CONTROLE.json. Idempotent. Aucune probabilité, aucun rang ni verdict modifié.
 Usage, depuis la racine du dépôt :
-  python3 -I echanges/entrants/veille-2026-12-06-preuve-openai/integrer_preuve_openai.py --oai <paper.txt> --sciam <sciam.html> --weis <README.md> [--ecrire]
+  python3 -I echanges/entrants/veille-2026-12-06-preuve-openai/integrer_preuve_openai.py --oai <paper.txt> --sciam <sciam.html> --weis <README.md> [--debut 394] [--ecrire]
 """
 import argparse, csv, hashlib, html, io, json, os, re
 
@@ -72,13 +72,14 @@ def main():
     ap = argparse.ArgumentParser()
     for k in ('oai', 'sciam', 'weis'):
         ap.add_argument('--' + k, required=True)
+    ap.add_argument('--debut', type=int, default=0, help='premier numéro DOC-VEI à utiliser (évite une collision avec une PR ouverte)')
     ap.add_argument('--ecrire', action='store_true'); a = ap.parse_args()
     racine = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../..')) + '/'
     EXP = racine + 'dist/exports-v13/'
     T = {t: lire(EXP + t + '.csv') for t in ('documents', 'donnees_quantitatives', 'documents_scenarios')}
     sc_ids = {s['id'] for s in json.load(open(racine + 'referentiel/scenarios-top100.json', encoding='utf-8'))['entries']}
     urls = {r['url'] for r in T['documents'][2]}
-    n = max(int(r['document'].split('-')[-1]) for r in T['documents'][2])
+    n = max([int(r['document'].split('-')[-1]) for r in T['documents'][2]] + [a.debut - 1])
     ajout = {t: [] for t in T}; controle = []
     for d in DOCS:
         t = texte(getattr(a, d['cle']))
