@@ -1,5 +1,5 @@
 """6/12/2026 : Amazon Ergo, premier modèle à poids ouverts d'Amazon (1 100 milliards de paramètres, publié le 1er décembre 2026).
-Lu en source primaire : fiche Hugging Face (README) et licence. Ajoute le document DOC-VEI-0386, cinq grandeurs contrôlées mot pour mot
+Lu en source primaire : fiche Hugging Face (README) et licence. Ajoute le document DOC-VEI-0389, cinq grandeurs contrôlées mot pour mot
 dans ces deux pièces, trois liens à des scénarios (SC-027, SC-061, SC-146) et les signaux correspondants (pages FR et EN).
 Le relevé des dérivés « non censurés » est une observation de la liste publique Hugging Face le 6/12 (noms de dépôts), pas une mesure d'effet.
 Aucune probabilité, aucun rang ni verdict modifié. Idempotent.
@@ -7,12 +7,12 @@ Usage, depuis la racine du dépôt : python3 -I echanges/entrants/veille-2026-12
 """
 import argparse, csv, hashlib, html, io, json, os
 
-DOC = 'DOC-VEI-0386'
+DOC = 'DOC-VEI-0389'
 D = '2026-12-06'
 FAM = 'ERGO-2026-12-06'
 PAR = "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR"
 URL = 'https://huggingface.co/Amazon-FMR/Ergo'
-SOURCE = "Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License (Amazon Frontier Model Research, 2026-12-01 ; DOC-VEI-0386)"
+SOURCE = "Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License (Amazon Frontier Model Research, 2026-12-01 ; DOC-VEI-0389)"
 
 FICHE = {
     'document': DOC,
@@ -107,6 +107,7 @@ def main():
     k = json.load(open(K, encoding='utf-8'))
     if any(d['document'] == DOC for d in k['documents']):
         print('déjà intégré'); return
+    assert all(d['document'] < DOC for d in k['documents'] if d['document'].startswith('DOC-VEI-')), 'identifiant déjà pris : choisir le suivant'
     # exports CSV
     E = R + 'dist/exports-v13/'
     c, l = lire_csv(E + 'documents.csv'); l.append({x: FICHE.get(x, '') for x in c}); ecrire_csv(E + 'documents.csv', c, l)
@@ -114,10 +115,25 @@ def main():
     c, l = lire_csv(E + 'donnees_quantitatives.csv'); l += [{x: q.get(x, '') for x in c} for q in qs]; ecrire_csv(E + 'donnees_quantitatives.csv', c, l)
     ls = [dict(document=DOC, **x) for x in LIENS]
     c, l = lire_csv(E + 'documents_scenarios.csv'); l += [{x: r.get(x, '') for x in c} for r in ls]; ecrire_csv(E + 'documents_scenarios.csv', c, l)
+    # nombres de lignes (même méthode que integrer_calcul_spacex.py)
+    fichiers = json.load(open(E + '_fichiers.json', encoding='utf-8'))
+    dico = list(csv.reader(open(E + 'DICTIONNAIRE-DES-CHAMPS.csv', encoding='utf-8', newline=''), delimiter=';'))
+    for t in ('documents', 'donnees_quantitatives', 'documents_scenarios'):
+        n = len(lire_csv(E + t + '.csv')[1])
+        if isinstance(fichiers.get(t + '.csv'), dict) and 'lignes' in fichiers[t + '.csv']:
+            fichiers[t + '.csv']['lignes'] = n
+        for l in dico[1:]:
+            if l and l[0] == t + '.csv' and len(l) > 4:
+                l[4] = str(n)
+    json.dump(fichiers, open(E + '_fichiers.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    with open(E + 'DICTIONNAIRE-DES-CHAMPS.csv', 'w', encoding='utf-8', newline='') as f:
+        csv.writer(f, delimiter=';', lineterminator='\r\n').writerows(dico)
     # base de connaissances
     k['documents'].append(FICHE); k['donnees_quantitatives'] += qs; k['documents_scenarios'] += ls
+    if FAM not in k['meta'].get('familles', [FAM]):
+        k['meta']['familles'].append(FAM)
     k['meta'].setdefault('complements', []).append({'date': D, 'famille': FAM, 'objet':
-        "Amazon Ergo (DOC-VEI-0386), premier modèle à poids ouverts d'Amazon, 1 100 milliards de paramètres, lu en source primaire (fiche et licence).",
+        "Amazon Ergo (DOC-VEI-0389), premier modèle à poids ouverts d'Amazon, 1 100 milliards de paramètres, lu en source primaire (fiche et licence).",
         'controle_des_passages': {'passage retrouvé': len(QUANTI) + len(CONTROLES_SUPPL)}})
     json.dump(k, open(K, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     # scénarios : signaux et source secondaire, sans toucher rang, probabilité ni suivi
@@ -128,7 +144,7 @@ def main():
         e = S[sid]
         e['signals'] += sig
         e['secondary_sources'].append({'url': URL, 'author': 'Amazon Frontier Model Research', 'title': FICHE['titre'], 'date': '2026-12-01',
-                                       'reading': 'primaire', 'consulted': D, 'note': 'Vérification du 6 décembre 2026, lu en source primaire (DOC-VEI-0386) : %s le scénario. Fiche : exports-v13/documents.csv.' % next(x['lien'] for x in LIENS if x['scenario'] == sid)})
+                                       'reading': 'primaire', 'consulted': D, 'note': 'Vérification du 6 décembre 2026, lu en source primaire (DOC-VEI-0389) : %s le scénario. Fiche : exports-v13/documents.csv.' % next(x['lien'] for x in LIENS if x['scenario'] == sid)})
         e['changes'].append({'date': D, 'by': PAR, 'what': 'signals, secondary_sources (Amazon Ergo)'})
     data['changelog'].append({'date': D, 'version': data.get('schema_version'), 'by': PAR,
                               'summary': 'SC-027, SC-061 et SC-146 : Amazon Ergo (poids ouverts, 1 100 milliards de paramètres, 1er décembre 2026) relié. Aucune probabilité changée.'})
