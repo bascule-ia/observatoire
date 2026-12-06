@@ -32,7 +32,8 @@
    "SUERF",
    "SUERF-JOUR1",
    "SUERF-JOUR2",
-   "WEBINAIRES"
+   "WEBINAIRES",
+   "CALCUL-2026-12-06"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -264,6 +265,14 @@
     "objet": "Challenger novembre 2026 (DOC-VEI-0210) mis en perspective : octobre 2026, pic de mai 2026, part sur onze mois, comparaison avec 2025.",
     "controle_des_passages": {
      "passage retrouvé": 4
+    }
+   },
+   {
+    "date": "2026-12-06",
+    "famille": "CALCUL-2026-12-06",
+    "objet": "Location de calcul : contrats SpaceX-Anthropic (1,25 Md$/mois) et SpaceX-Google (920 M$/mois) lus dans les dépôts SEC ; demande de GB300 de Musk et prix de location (SemiAnalysis) via IBTimes UK.",
+    "controle_des_passages": {
+     "passage retrouvé": 10
     }
    }
   ]
@@ -10278,6 +10287,84 @@
    "date_derniere_verification": "2026-12-05",
    "familles_de_veille": "AFRIQUE-2026-12-05",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0386",
+   "titre": "Space Exploration Technologies Corp. — Form S-1/A (Amendment No. 2), section sur les contrats de calcul (Cloud Services Agreements avec Anthropic)",
+   "auteurs": "SpaceX",
+   "institutions": "Space Exploration Technologies Corp. (SEC, dossier 333-296070)",
+   "date_publication": "2026-06-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm",
+   "doi": "",
+   "type": "prospectus d'introduction en Bourse (dépôt SEC)",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis (centres de données Colossus et Colossus II, Memphis)",
+   "methodologie": "Déclaration contractuelle de l'émetteur dans son prospectus.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré par l'émetteur] SpaceX loue à Anthropic environ 325 000 GPU Nvidia de Colossus et Colossus II pour 1,25 milliard de dollars par mois jusqu'en mai 2029, résiliable par chacune des parties avec 90 jours de préavis après trois mois, pour « monétiser » une capacité de calcul qu'il peut réaffecter à ses propres modèles. [calcul de l'observatoire, non audité] Soit environ 3 850 $ par GPU et par mois (≈ 5,3 $ de l'heure), matériel annexe compris.",
+   "limites_methodologiques": "Source intéressée : document d'émetteur rédigé pour une introduction en Bourse. Anthropic est aussi l'éditeur du modèle qui mène cette veille. Le prix par GPU est un calcul de l'observatoire : le contrat couvre aussi processeurs, stockage et réseau.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-ENT-X | ACT-FIN-LABOS | ACT-LAB-ANTHROPIC",
+   "scenarios_associes": "SC-016 | SC-068 | SC-115",
+   "statut_acces": "acquis (texte intégral du dépôt SEC lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-06",
+   "familles_de_veille": "CALCUL-2026-12-06",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0387",
+   "titre": "Space Exploration Technologies Corp. — Free Writing Prospectus du 5 juin 2026 (Cloud Service Agreement avec Google)",
+   "auteurs": "SpaceX",
+   "institutions": "Space Exploration Technologies Corp. (SEC, dossier 333-296070)",
+   "date_publication": "2026-06-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm",
+   "doi": "",
+   "type": "prospectus complémentaire (dépôt SEC)",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Déclaration contractuelle de l'émetteur.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré par l'émetteur] SpaceX loue à Google environ 110 000 GPU Nvidia pour 920 millions de dollars par mois d'octobre 2026 à juin 2029 ; Google peut résilier ou payer au prorata si les GPU ne sont pas livrés au 30 septembre 2026. [calcul de l'observatoire, non audité] Soit environ 8 360 $ par GPU et par mois, matériel annexe compris : plus du double du contrat Anthropic, sans que le type de GPU soit précisé.",
+   "limites_methodologiques": "Source intéressée : document d'émetteur rédigé pour une introduction en Bourse. Anthropic est aussi l'éditeur du modèle qui mène cette veille. Type de GPU et centre de données non précisés : les deux prix unitaires ne sont pas directement comparables.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-ENT-GOOGLE | ACT-ENT-X",
+   "scenarios_associes": "SC-066 | SC-068",
+   "statut_acces": "acquis (texte intégral du dépôt SEC lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-06",
+   "familles_de_veille": "CALCUL-2026-12-06",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0388",
+   "titre": "'Actually Online Right Now': Elon Musk Rejects Future Hardware Promises in NVIDIA GB300 Rental Plea",
+   "auteurs": "Nica Marie Virtudazo",
+   "institutions": "International Business Times UK",
+   "date_publication": "2026-12-06",
+   "url": "https://www.ibtimes.co.uk/elon-musk-rent-online-nvidia-gb300-grok-inference-1836914",
+   "doi": "",
+   "type": "article de presse (relais de publications sur X)",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis / mondial",
+   "methodologie": "Article citant mot pour mot des publications de SemiAnalysis (4/12/2026) et d'Elon Musk (5/12/2026) sur X ; publications non lues directement.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] SpaceX cherche à louer des GPU GB300 déjà en service pour faire tourner Grok, afin de réserver la part non louée de Colossus 2 à l'entraînement. [déclaré] Selon SemiAnalysis, les prix des contrats de location B300 et GB300 ont baissé de 10 % sur un mois en novembre 2026 ; selon Musk, ils montent pour les grands blocs bien reliés et baissent pour les blocs de moins de 5 000 GPU.",
+   "limites_methodologiques": "Publications sur X relayées par la presse ; aucun prix, volume ni durée donnés par Musk ; le chiffre de SemiAnalysis n'est pas accompagné de sa méthode.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-ENT-X | ACT-FOURN-CALCUL",
+   "scenarios_associes": "SC-068 | SC-115",
+   "statut_acces": "acquis (article lu ; publications X citées par l'article)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-06",
+   "familles_de_veille": "CALCUL-2026-12-06",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -19058,6 +19145,72 @@
    "nature": "déclaré (source tierce)",
    "passage": "data annotators lags. Only 10% of such\nhave formal protection in contract,",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0386",
+   "grandeur": "GPU Nvidia loués à Anthropic par SpaceX (Colossus et Colossus II)",
+   "valeur": "325 000 (environ)",
+   "unite": "GPU",
+   "territoire": "États-Unis",
+   "periode": "depuis mai 2026",
+   "nature": "déclaré (contrat, émetteur)",
+   "passage": "Compute capacity provided includes approximately 325,000 NVIDIA GPUs",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0386",
+   "grandeur": "Loyer mensuel du calcul loué par Anthropic à SpaceX",
+   "valeur": "1,25",
+   "unite": "milliard de dollars par mois",
+   "territoire": "États-Unis",
+   "periode": "mai 2026 - mai 2029",
+   "nature": "déclaré (contrat, émetteur)",
+   "passage": "the customer has agreed to pay us $1.25 billion per month through May 2029",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0386",
+   "grandeur": "Préavis de résiliation du contrat de calcul Anthropic-SpaceX",
+   "valeur": "90",
+   "unite": "jours (après les trois premiers mois)",
+   "territoire": "États-Unis",
+   "periode": "2026-2029",
+   "nature": "déclaré (contrat, émetteur)",
+   "passage": "the agreements may be terminated by either party upon 90 days' notice",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0387",
+   "grandeur": "GPU Nvidia loués à Google par SpaceX",
+   "valeur": "110 000 (environ)",
+   "unite": "GPU",
+   "territoire": "États-Unis",
+   "periode": "octobre 2026 - juin 2029",
+   "nature": "déclaré (contrat, émetteur)",
+   "passage": "The compute capacity provided includes approximately 110,000 NVIDIA GPUs",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0387",
+   "grandeur": "Loyer mensuel du calcul loué par Google à SpaceX",
+   "valeur": "920",
+   "unite": "millions de dollars par mois",
+   "territoire": "États-Unis",
+   "periode": "octobre 2026 - juin 2029",
+   "nature": "déclaré (contrat, émetteur)",
+   "passage": "the customer has agreed to pay us $920 million per month from October 2026 through June 2029",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0388",
+   "grandeur": "Évolution des prix des contrats de location de GPU B300 et GB300",
+   "valeur": "-10",
+   "unite": "% sur un mois",
+   "territoire": "mondial",
+   "periode": "novembre 2026",
+   "nature": "déclaré (source tierce : SemiAnalysis via IBTimes UK)",
+   "passage": "GPU rental contract prices for B300s and GB300s eased 10% MoM in November",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -24178,6 +24331,48 @@
    "scenario": "SC-136",
    "lien": "renforce",
    "explication": "Seuls 10 % des annotateurs auraient une protection contractuelle et la majorité est classée indépendante."
+  },
+  {
+   "document": "DOC-VEI-0386",
+   "scenario": "SC-068",
+   "lien": "renforce",
+   "explication": "Deux laboratoires concurrents (Anthropic, Google) dépendent du calcul d'un troisième acteur, qui peut le réaffecter à ses propres modèles."
+  },
+  {
+   "document": "DOC-VEI-0386",
+   "scenario": "SC-016",
+   "lien": "documente",
+   "explication": "Le calcul devient un actif loué à prix fort : 15 milliards de dollars par an pour un seul client."
+  },
+  {
+   "document": "DOC-VEI-0386",
+   "scenario": "SC-115",
+   "lien": "nuance",
+   "explication": "Engagement affiché sur trois ans mais résiliable à 90 jours : le revenu annoncé est moins verrouillé qu'il n'y paraît."
+  },
+  {
+   "document": "DOC-VEI-0387",
+   "scenario": "SC-068",
+   "lien": "renforce",
+   "explication": "Google, lui-même grand fournisseur de calcul, loue aussi chez SpaceX : le calcul disponible tout de suite est un goulet entre quelques mains."
+  },
+  {
+   "document": "DOC-VEI-0387",
+   "scenario": "SC-066",
+   "lien": "documente",
+   "explication": "Le calcul se loue entre rivaux américains ; aucun acteur européen n'apparaît dans ces contrats."
+  },
+  {
+   "document": "DOC-VEI-0388",
+   "scenario": "SC-068",
+   "lien": "nuance",
+   "explication": "Le loueur de calcul cherche lui-même à louer : la rareté porte sur le calcul déjà en service, pas sur le matériel promis."
+  },
+  {
+   "document": "DOC-VEI-0388",
+   "scenario": "SC-115",
+   "lien": "nuance",
+   "explication": "Premier recul mensuel des prix de location relevé par SemiAnalysis, mais pas pour les grands blocs selon Musk : signal ambigu."
   }
  ],
  "acteurs_connaissances": [
