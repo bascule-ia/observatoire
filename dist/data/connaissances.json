@@ -33,7 +33,8 @@
    "SUERF-JOUR1",
    "SUERF-JOUR2",
    "WEBINAIRES",
-   "CALCUL-2026-12-06"
+   "CALCUL-2026-12-06",
+   "ERGO-2026-12-06"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -273,6 +274,14 @@
     "objet": "Location de calcul : contrats SpaceX-Anthropic (1,25 Md$/mois) et SpaceX-Google (920 M$/mois) lus dans les dépôts SEC ; demande de GB300 de Musk et prix de location (SemiAnalysis) via IBTimes UK.",
     "controle_des_passages": {
      "passage retrouvé": 10
+    }
+   },
+   {
+    "date": "2026-12-06",
+    "famille": "ERGO-2026-12-06",
+    "objet": "Amazon Ergo (DOC-VEI-0389), premier modèle à poids ouverts d'Amazon, 1 100 milliards de paramètres, lu en source primaire (fiche et licence).",
+    "controle_des_passages": {
+     "passage retrouvé": 9
     }
    }
   ]
@@ -10365,6 +10374,32 @@
    "date_derniere_verification": "2026-12-06",
    "familles_de_veille": "CALCUL-2026-12-06",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0389",
+   "titre": "Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License",
+   "auteurs": "Amazon Frontier Model Research (FMR)",
+   "institutions": "Amazon (États-Unis)",
+   "date_publication": "2026-12-01",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "doi": "",
+   "type": "fiche technique d'entreprise (modèle à poids ouverts)",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (laboratoire) / mondial",
+   "methodologie": "Scores auto-évalués par Amazon (« our runs »), certains repris de classements publics indépendants (marqués †) ; trois bancs internes (FMR-Bench) ; comparaison avec des modèles à poids ouverts seulement (Kimi K3.1 Pro, GLM 5.3, Mistral Large 4, Nemotron 3 Ultra…), aucun modèle fermé.",
+   "population_etudiee": "Modèles d'IA à poids ouverts",
+   "conclusions_principales": "[déclaré par une entreprise] Amazon publie le 1er décembre 2026 son premier modèle à poids ouverts : 1 100 milliards de paramètres (55 milliards actifs par jeton), spécialisé code et agents, gratuit, utilisable commercialement, modifiable et redistribuable ; Jeff Bezos l'a présenté lui-même. | [déclaré] Dans le tableau d'Amazon lui-même, le chinois Kimi K3.1 Pro reste devant sur 8 des 9 bancs publics ; Ergo n'est premier que sur FrontierSWE v2 et sur les trois bancs internes d'Amazon. Amazon reconnaît qu'il reste derrière les meilleurs modèles fermés au premier essai. | [constat] La licence n'est pas une licence libre classique : au-delà de 20 millions de dollars de chiffre d'affaires, revendre l'accès au modèle (modèle en service) exige un contrat avec Amazon ; contourner les garde-fous est interdit. | [constaté sur Hugging Face le 6/12] Cinq jours après la sortie, au moins 17 dépôts publics portent un nom de version « non censurée » ou « abliterated » d'Ergo, malgré l'interdiction de la licence ; effet réel non mesuré.",
+   "limites_methodologiques": "Déclaré par l'entreprise ; bancs choisis par Amazon, harnais non publiés dans la fiche ; pas de comparaison avec Claude ni GPT. Mesure indépendante d'Artificial Analysis rapportée par la presse (heise, 02/12/2026, lecture secondaire) : 277 jetons par seconde contre plus de 400 annoncés, 2e sur 35 modèles ouverts de taille comparable. Le relevé des dépôts « non censurés » repose sur leurs noms, pas sur un test de leur contenu.",
+   "incertitudes": "Le rapport de sécurité (« Ergo Frontier Model Safety Report ») est annoncé mais pas encore publié au 6/12/2026.",
+   "sources_contradictoires": "Une partie de la presse parle de modèle « open source » ; Amazon et la licence disent « poids ouverts », sans données ni procédé d'entraînement complets.",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-027 | SC-061 | SC-146",
+   "statut_acces": "acquis (fiche et licence lues en entier)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-06",
+   "familles_de_veille": "ERGO-2026-12-06",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -19211,6 +19246,61 @@
    "nature": "déclaré (source tierce : SemiAnalysis via IBTimes UK)",
    "passage": "GPU rental contract prices for B300s and GB300s eased 10% MoM in November",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0389",
+   "territoire": "mondial (poids publiés)",
+   "nature": "déclaré par une entreprise",
+   "passage_verifie": "oui",
+   "grandeur": "Taille d'Amazon Ergo (paramètres totaux, puis actifs par jeton)",
+   "valeur": "1 100 milliards ; 55 milliards",
+   "unite": "paramètres",
+   "periode": "1er décembre 2026",
+   "passage": "Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters"
+  },
+  {
+   "document": "DOC-VEI-0389",
+   "territoire": "mondial (poids publiés)",
+   "nature": "déclaré par une entreprise",
+   "passage_verifie": "oui",
+   "grandeur": "Score d'Amazon Ergo sur DeepSWE (code agentique)",
+   "valeur": "74,2",
+   "unite": "% (pass@1)",
+   "periode": "décembre 2026",
+   "passage": "74.2% on DeepSWE"
+  },
+  {
+   "document": "DOC-VEI-0389",
+   "territoire": "mondial (poids publiés)",
+   "nature": "déclaré par une entreprise",
+   "passage_verifie": "oui",
+   "grandeur": "Prix d'Amazon Ergo sur Amazon Bedrock",
+   "valeur": "1 ; 3",
+   "unite": "dollars par million de jetons (entrée ; sortie)",
+   "periode": "décembre 2026",
+   "passage": "at $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens"
+  },
+  {
+   "document": "DOC-VEI-0389",
+   "territoire": "mondial (poids publiés)",
+   "nature": "déclaré par une entreprise",
+   "passage_verifie": "oui",
+   "grandeur": "Taille de téléchargement des poids d'Amazon Ergo (MXFP4, puis BF16)",
+   "valeur": "626 ; 2 220",
+   "unite": "Go",
+   "periode": "décembre 2026",
+   "passage": "| 626 GB |"
+  },
+  {
+   "document": "DOC-VEI-0389",
+   "territoire": "mondial (poids publiés)",
+   "nature": "déclaré par une entreprise",
+   "passage_verifie": "oui",
+   "grandeur": "Seuil de chiffre d'affaires au-delà duquel revendre l'accès à Ergo exige un contrat avec Amazon",
+   "valeur": "20",
+   "unite": "millions de dollars sur 12 mois",
+   "periode": "licence du 1er décembre 2026",
+   "passage": "aggregate gross revenue of Licensee and its affiliates exceeds US$20,000,000"
   }
  ],
  "documents_scenarios": [
@@ -24373,6 +24463,24 @@
    "scenario": "SC-115",
    "lien": "nuance",
    "explication": "Premier recul mensuel des prix de location relevé par SemiAnalysis, mais pas pour les grands blocs selon Musk : signal ambigu."
+  },
+  {
+   "document": "DOC-VEI-0389",
+   "scenario": "SC-027",
+   "lien": "renforce",
+   "explication": "Amazon publie en poids ouverts, gratuitement et pour un usage commercial, un modèle de code de 1 100 milliards de paramètres qui déclare 74,2 sur DeepSWE ; licence propre, contrat exigé au-delà de 20 M$ de chiffre d'affaires pour revendre l'accès."
+  },
+  {
+   "document": "DOC-VEI-0389",
+   "scenario": "SC-061",
+   "lien": "nuance",
+   "explication": "Premier grand modèle ouvert américain présenté comme réponse aux modèles chinois, mais le tableau d'Amazon lui-même place Kimi K3.1 Pro devant sur 8 des 9 bancs publics."
+  },
+  {
+   "document": "DOC-VEI-0389",
+   "scenario": "SC-146",
+   "lien": "renforce",
+   "explication": "Un agent de code ouvert proche du niveau des meilleurs modèles est proposé à 1 $ / 3 $ par million de jetons et plus de 400 jetons par seconde (annoncé ; 277 mesurés par Artificial Analysis selon heise)."
   }
  ],
  "acteurs_connaissances": [
