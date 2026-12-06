@@ -33552,24 +33552,13 @@
     "critere_de_constat": "Annonce de l’éditeur, presse professionnelle.",
     "conditions": null
    },
-   "etat": "futur",
-   "date_realisation": null,
-   "constat": null,
-   "prevision_active": true,
-   "statut_decrit": "testée ailleurs depuis février 2026",
+   "etat": "constaté avant l’estimation",
+   "date_realisation": "2026-08-31",
+   "constat": "Annonce d'OpenAI du 18 août 2026 : publicité dans ChatGPT ouverte la semaine suivante dans 31 pays européens dont la France, d'abord par ses équipes et des agences ; mise à jour du 31 août 2026 : libre-service (Ads Manager) ouvert dans ces 31 pays (DOC-VEI-0392).",
+   "prevision_active": false,
+   "statut_decrit": "constaté : publicité dans ChatGPT ouverte aux annonceurs en France fin août 2026 (libre-service le 31 août)",
    "estimateur": "Claude (modèle d’IA, estimateur unique des 216 événements de référence)",
-   "estimation_actuelle": {
-    "centrale_pct": 60,
-    "fourchette_de_jugement_pct": [
-     40,
-     75
-    ],
-    "confiance": "moyenne",
-    "date": "2026-11-27",
-    "type": "globale",
-    "condition": null,
-    "nature": "jugement de Bascule ; ni fait, ni probabilité publiée, ni intervalle statistique ; non calibré"
-   },
+   "estimation_actuelle": null,
    "historique_des_estimations": [
     {
      "rang": 1,
@@ -33580,9 +33569,9 @@
      "basse_pct": 40,
      "haute_pct": 75,
      "confiance": "moyenne",
-     "statut_de_la_ligne": "en vigueur : estimation de référence",
-     "compte_dans_une_mesure_de_reussite": "à l’échéance",
-     "correction": ""
+     "statut_de_la_ligne": "écrite après la réalisation de l’événement : historique seulement",
+     "compte_dans_une_mesure_de_reussite": "non : exclue de toute mesure de réussite",
+     "correction": "COR-V13-02"
     }
    ],
    "estimations_par_seuil": [],
@@ -33596,7 +33585,7 @@
     ],
     "contre": [
      "Règles européennes sur le ciblage et la transparence.",
-     "France non citée dans les annonces."
+     "Écrit avant le constat : « France non citée dans les annonces » était inexact, OpenAI l'ayant nommée le 18 août 2026 (correction COR-V13-02)."
     ],
     "ferait_monter": [
      "Lancement dans un autre pays de l’Union."
