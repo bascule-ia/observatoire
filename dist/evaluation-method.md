@@ -1,12 +1,12 @@
 # Évaluation et sélection des futurs possibles — 25 novembre 2026
 
-Évaluation éditoriale individuelle des 150 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
+Évaluation éditoriale individuelle des 151 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
 
 D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.
 
 **Décider ne signifie pas prévoir :** le statut D propose un usage limité du dossier pour éclairer une décision, pas l’adoption du futur comme certain. Les contre-arguments et signaux ci-dessous sont des propositions d’analyse, pas des observations nouvellement mesurées. Le bilan historique et les probabilités de réalisation restent inconnus lorsqu’ils ne sont pas établis.
 
-Répartition : 25 à prendre en compte pour décider, 92 à surveiller, 33 à documenter avant utilisation.
+Répartition : 25 à prendre en compte pour décider, 93 à surveiller, 33 à documenter avant utilisation.
 
 ## Sélection par sujet
 
@@ -1858,6 +1858,18 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - [Forecasting Research Institute, Forecasting the Economic Effects of AI (mai 2026)](https://forecastingresearch.org/pdf/economic-effects-of-ai.pdf) · source du dossier · Rapport lu le 07/12/2026 (résultats principaux, part du travail, patrimoine, politiques).
 - [BLS, Nonfarm Business Sector: Labor Share for All Workers (FRED PRS85006173)](https://fred.stlouisfed.org/series/PRS85006173) · recoupement de contexte · Série lue le 07/12/2026.
 - [Falk et Tsoukalas, The AI Layoff Trap (arXiv 2603.20617, 21/03/2026)](https://arxiv.org/abs/2603.20617) · recoupement de contexte · Résumé lu le 07/12/2026.
+
+### SC-151 — L'IA casse une partie de la cryptographie en usage
+
+**À surveiller** · Mécanisme de risque.
+
+- **Plausibilité et conditions :** Des modèles d'IA trouvent des faiblesses mathématiques dans une partie de la cryptographie à clé publique en usage ; si elles deviennent exploitables, secrets passés, certificats et matériel non modifiable sont exposés.
+- **Objection ou limite :** Déclaratif : ni l'algorithme, ni la méthode, ni le coût d'attaque ne sont publiés ; l'État américain juge la menace ni immédiate ni généralisée ; les standards post-quantiques ne sont pas touchés.
+- **Conséquences et décision :** Inventorier ses dépendances cryptographiques et accélérer la migration post-quantique, sans annoncer la fin du chiffrement.
+- **Signal proposé :** Nom de l'algorithme touché, attaque démontrée publiquement, ou part des connexions et certificats passés au post-quantique.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [Anthropic et OpenAI, déclaration commune (05/12/2026) ; ONCD, NSA et CISA, déclaration commune et communiqué NSA (02/12/2026) ; Chrome (03/12/2026) ; Mozilla (03/12/2026)](https://www.anthropic.com/news/joint-statement-cryptography) · source du dossier · Textes lus en entier le 07/12/2026 (cisa.gov, nsa.gov et blog.mozilla.org dans le navigateur).
 
 ## Limites de lecture
 
