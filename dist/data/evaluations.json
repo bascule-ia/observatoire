@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "75f3fd8dfc144c8093a65045968a0c6d4b1d4d2b27f3f6987484397c57228248",
+  "canonical_sha256": "71074b7fdc154a094c340d8c84d57e586d37ab3ae507ed8ebab6f065c9ab41d5",
   "hash_normalization": "CRLF to LF",
-  "scope": "Évaluation éditoriale individuelle des 146 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
+  "scope": "Évaluation éditoriale individuelle des 150 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
   "probability_rule": "Les quatre chiffres hérités sont conservés dans la base originale mais aucun n’est utilisé pour la sélection ; leurs limites propres sont explicitées.",
   "counts": {
-    "S": 88,
+    "S": 92,
     "A": 33,
     "D": 25
   },
@@ -19,6 +19,10 @@
         "SC-012",
         "SC-013",
         "SC-019",
+        "SC-147",
+        "SC-148",
+        "SC-149",
+        "SC-150",
         "SC-101",
         "SC-103",
         "SC-120",
@@ -378,6 +382,24 @@
         "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
         "scope": "Pages lues le 05/12/2026",
         "finding": "Plus de 40 % des pull requests commencées par un agent en septembre 2026 contre 17 % en mars ; modèles au niveau d'humains qualifiés sur le code bien défini ; horizon doublant en ~3,6 mois ; Opus 5.5 progressif, pas un saut ; jugement en retrait."
+      },
+      "fri-effets-economiques": {
+        "title": "Forecasting Research Institute, Forecasting the Economic Effects of AI (mai 2026)",
+        "url": "https://forecastingresearch.org/pdf/economic-effects-of-ai.pdf",
+        "scope": "Rapport lu le 07/12/2026 (résultats principaux, part du travail, patrimoine, politiques)",
+        "finding": "Économistes : patrimoine des 10 % les plus riches 73,2 % en 2030 et 75 % en 2050 (80 % si progrès rapide) ; part du travail 54,3 % en 2030, 50 % en 2050 (45 % si rapide) ; scénario rapide jugé à 14 % ; revenu universel soutenu à 37,4 %, mise en œuvre jugée à 0,4 %."
+      },
+      "bls-part-du-travail": {
+        "title": "BLS, Nonfarm Business Sector: Labor Share for All Workers (FRED PRS85006173)",
+        "url": "https://fred.stlouisfed.org/series/PRS85006173",
+        "scope": "Série lue le 07/12/2026",
+        "finding": "Indice 93,729 (2017 = 100) au 3e trimestre 2026, plus bas depuis 1947."
+      },
+      "layoff-trap": {
+        "title": "Falk et Tsoukalas, The AI Layoff Trap (arXiv 2603.20617, 21/03/2026)",
+        "url": "https://arxiv.org/abs/2603.20617",
+        "scope": "Résumé lu le 07/12/2026",
+        "finding": "Dans le modèle, la course à l'automatisation érode la demande au-delà de l'optimum collectif ; seule une taxe pigouvienne sur l'automatisation corrige ; prépublication, aucune mesure."
       }
     },
     "access_limits": [
@@ -4970,6 +4992,154 @@
       "family_ids": [],
       "review_date": "2026-12-05",
       "reviewer": "Claude (Anthropic) — hypothèse de Clément du 05/12/2026, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-147",
+      "title": "Le statu quo concentré",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "hypothese_observatoire",
+      "nature_label": "Hypothèse de l’observatoire",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Des ajustements modestes (taxe sur l'IA, dividende numérique, aides ciblées) freinent la concentration des gains de l'IA sans la renverser : inégalités en hausse lente, revenu médian encore en progression.",
+      "objection_or_limit": "Proche des prévisions médianes des économistes, mais instable si l'IA progresse vite (80 % du patrimoine aux 10 % les plus riches en 2050 dans ce cas) ; part du travail au plus bas sans qu'on sache la part de l'IA.",
+      "proposed_signal": "Part du travail, part du patrimoine des 10 % les plus riches, revenu médian réel, adoption de taxes ou dividendes liés à l'IA.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Référence intermédiaire du spectre SC-147 à SC-150 ; ne pas la lire comme un équilibre durable.",
+      "evidence_links": [
+        {
+          "id": "fri-effets-economiques",
+          "role": "direct"
+        },
+        {
+          "id": "bls-part-du-travail",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [
+        "croissance"
+      ],
+      "review_date": "2026-12-07",
+      "reviewer": "Claude (Anthropic) — hypothèses de Clément versées sur son accord du 07/12/2026, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-148",
+      "title": "La polarisation lente et ses quatre soupapes",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "hypothese_observatoire",
+      "nature_label": "Hypothèse de l’observatoire",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Sans krach, le milieu s'érode ; dette, prix des actifs, redistribution tardive et nouveaux besoins retardent le choc de demande et rendent la dérive peu visible.",
+      "objection_or_limit": "Consommation en K selon Moody's (45,8 % par les 10 % aux plus hauts revenus) mais pas selon l'enquête officielle (22,9 %) ; dette des ménages stable ; l'érosion du milieu n'est pas mesurée en tant que telle.",
+      "proposed_signal": "Revenus et emploi du col blanc médian, part de la consommation par décile mesurée directement, dette des ménages, écart prix des actifs et salaires.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Surveiller les soupapes plutôt que d'attendre un choc ; chemin vers SC-149 ou SC-150.",
+      "evidence_links": [
+        {
+          "id": "bls-part-du-travail",
+          "role": "direct"
+        },
+        {
+          "id": "fri-effets-economiques",
+          "role": "context"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [
+        "croissance"
+      ],
+      "review_date": "2026-12-07",
+      "reviewer": "Claude (Anthropic) — hypothèses de Clément versées sur son accord du 07/12/2026, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-149",
+      "title": "La masse redevient le moteur",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "hypothese_observatoire",
+      "nature_label": "Hypothèse de l’observatoire",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Une redistribution forte (taxation des capteurs de valeur, transferts, emplois, parts de capital) rend à la masse un pouvoir d'achat et un statut : la logique de Ford se reconstitue.",
+      "objection_or_limit": "Choix politique, pas mécanisme ; revenu universel soutenu par 37,4 % des économistes, mise en œuvre jugée à 0,4 % ; aucune taxe sur l'automatisation adoptée trouvée ; le correctif pigouvien vient d'un modèle non mesuré.",
+      "proposed_signal": "Adoption de taxes liées à l'automatisation, fonds publics de dividende, part du travail qui remonte.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Montrer les leviers publics et leur coût ; ne pas présenter l'issue comme acquise.",
+      "evidence_links": [
+        {
+          "id": "fri-effets-economiques",
+          "role": "direct"
+        },
+        {
+          "id": "layoff-trap",
+          "role": "context"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [
+        "croissance"
+      ],
+      "review_date": "2026-12-07",
+      "reviewer": "Claude (Anthropic) — hypothèses de Clément versées sur son accord du 07/12/2026, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-150",
+      "title": "Deux étages : le monde d'en haut et le monde d'en bas",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "hypothese_observatoire",
+      "nature_label": "Hypothèse de l’observatoire",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Si l'infrastructure productive se concentre et que la masse n'est plus nécessaire ni pour produire ni pour acheter, l'économie peut se scinder en deux étages qui ne communiquent plus (Zalem et la Décharge, Elysium).",
+      "objection_or_limit": "Scénario rapide jugé le moins probable (14 % pour les économistes) ; même alors, revenu médian en hausse dans leurs prévisions ; objection de Clément : des rentiers qui se vendent entre eux ne font pas une économie de croissance.",
+      "proposed_signal": "Part du travail sous 45 %, patrimoine des 10 % les plus riches vers 80 %, part de la population sous transferts de subsistance, découplage de la consommation du haut et du bas.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Issue extrême du spectre : documenter les seuils qui la rendraient visible, sans l'annoncer.",
+      "evidence_links": [
+        {
+          "id": "fri-effets-economiques",
+          "role": "direct"
+        },
+        {
+          "id": "bls-part-du-travail",
+          "role": "context"
+        },
+        {
+          "id": "layoff-trap",
+          "role": "context"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [
+        "croissance"
+      ],
+      "review_date": "2026-12-07",
+      "reviewer": "Claude (Anthropic) — hypothèses de Clément versées sur son accord du 07/12/2026, analyse éditoriale révisable"
     }
   ]
 }
