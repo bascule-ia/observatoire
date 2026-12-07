@@ -515,9 +515,13 @@
         "stated_by": "auteur, à relire"
       },
       "signals": [
-        "2026-12-07 · Pour la première fois, la cheffe d'un grand service de renseignement parle d'une auto-amélioration récursive « imminente » : il faut, dit-elle, des mécanismes pour que les capacités de l'IA ne dépassent pas notre capacité à les superviser ou à les contrôler. Déclaration, pas mesure ; aucune donnée publiée à l'appui. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
+        "2026-12-07 · Pour la première fois, la cheffe d'un grand service de renseignement parle d'une auto-amélioration récursive « imminente » : il faut, dit-elle, des mécanismes pour que les capacités de l'IA ne dépassent pas notre capacité à les superviser ou à les contrôler. Déclaration, pas mesure ; aucune donnée publiée à l'appui. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)",
+        "2026-12-07 · Base probable du « imminent » du MI6, déclarée par les laboratoires eux-mêmes : le 10/11/2026, Anthropic dit avoir atteint son seuil d'« automatisation de la R&D en IA », sur la foi de ses prochains modèles (Mythos 5.2 seul ne l'atteint pas) ; OpenAI dit que GPT-6.2 Astra est son premier modèle publié à atteindre le niveau « élevé » d'auto-amélioration (le plus bas de ses deux niveaux). — revue du Forecasting Research Institute (24/11/2026, données au 20/11)",
+        "2026-12-07 · Mesuré de l'extérieur, mais sur des preuves en partie caviardées : selon METR (05/11/2026), Anthropic progresse environ deux fois plus vite qu'avant (1,3 à 3 fois), surtout grâce à son propre usage de l'IA. Déclaré : en août 2026, les salariés d'Anthropic estimaient la part de l'IA dans le travail de construction d'un modèle à 51 %, et attendaient 80 % fin 2027 (médiane). — revue du Forecasting Research Institute (24/11/2026, données au 20/11)"
       ],
-      "counterevidence": [],
+      "counterevidence": [
+        "2026-12-07 · En novembre 2026, l'IA est un assistant de recherche très capable, mais les humains apportent encore l'essentiel du jugement de recherche, et les mesures publiques ne montrent pas d'accélération nette des capacités ; les seuils franchis sont définis par chaque laboratoire et reposent en partie sur des attentes. Anthropic écrit ne pas prévoir de laisser Claude concevoir seul ses successeurs sans supervision humaine réelle. Le discours du MI6 ne cite lui-même aucune étude. — revue du Forecasting Research Institute (24/11/2026, données au 20/11)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -580,6 +584,15 @@
           "reading": "primaire",
           "consulted": "2026-12-07",
           "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
+        },
+        {
+          "url": "https://forecastingresearch.org/research/recursive-self-improvement",
+          "author": "Simas Kučinskas, Nick Merrill, Josh Rosenberg (Forecasting Research Institute)",
+          "title": "How Close Is Recursive Self-Improvement? A Review of the Evidence (v2)",
+          "date": "2026-11-24",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Revue lue (données au 20/11/2026). Les déclarations d'OpenAI et d'Anthropic y sont citées avec page (fiche système GPT-6.2, fiche Mythos 5.2, S-1/A n° 2) ; ces documents n'ont pas été relus directement."
         }
       ],
       "tracking": [
@@ -611,6 +624,11 @@
           "date": "2026-12-07",
           "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), bases du discours du MI6, question de Clément du 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (bases du discours MI6)"
         }
       ],
       "audit": {
@@ -16646,7 +16664,8 @@
         "2026-12-05 · Nouvelle surface d'attaque (l'identité du salarié modélisée) ouverte avant que les contrôles existent. — Unconventional Attack Surfaces: Identity Replication via Employee Digital Twins (Trend Micro (TrendAI Research), 2026-03-26 ; DOC-VEI-0370)",
         "2026-12-07 · Côté États, les garde-fous existent sur le papier plus que dans les contrôles : 14 pays de l'OCDE sur 36 exigent une évaluation des risques avant déploiement, 11 auditent après, 6 tiennent un registre public des algorithmes. — OCDE, Digital Government Outlook 2026 (15/06/2026)",
         "2026-12-07 · Côté entreprises, 26 des 31 organisations qui ont rendu compte au cadre du G7 (HAIP 2.0) développent ou déploient des agents, mais 9 seulement évaluent les risques nés des interactions entre agents et 12 les risques pour les publics vulnérables. Échantillon volontaire et déclaratif. — OECD.AI, Inside AI risk management (23/11/2026)",
-        "2026-12-07 · Écart de moyens : plus de 2 000 milliards de livres par an sont dépensés dans l'IA dans le monde, contre 80 millions par an pour l'institut britannique de sécurité de l'IA (AISI), soit 0,004 %. Le MI6 suit des risques « potentiellement catastrophiques » : accès accéléré aux armes chimiques, biologiques ou autonomes, attaques contre les infrastructures critiques et contre la cryptographie. Il annonce une période de perturbations cyber « larges et complexes », les défenseurs courant pour corriger des failles trouvées par l'IA. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
+        "2026-12-07 · Écart de moyens : plus de 2 000 milliards de livres par an sont dépensés dans l'IA dans le monde, contre 80 millions par an pour l'institut britannique de sécurité de l'IA (AISI), soit 0,004 %. Le MI6 suit des risques « potentiellement catastrophiques » : accès accéléré aux armes chimiques, biologiques ou autonomes, attaques contre les infrastructures critiques et contre la cryptographie. Il annonce une période de perturbations cyber « larges et complexes », les défenseurs courant pour corriger des failles trouvées par l'IA. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)",
+        "2026-12-07 · Mesuré par l'État britannique, base probable des « failles découvertes par l'IA » du MI6 : deux modèles d'OpenAI (GPT-6 Astra, GPT-6.2 Astra) ont pris le contrôle, sans aide humaine et à chaque essai, du réseau simulé le plus sécurisé de l'AISI (conçu avec le NCSC, sans faille plantée) ; le modèle précédent (GPT-5.6 Sol) n'y arrivait jamais. Modèles testés sans leurs garde-fous cyber. — AI Security Institute (01/12/2026)"
       ],
       "counterevidence": [
         "2026-12-07 · Les risques sont mieux gérés que la valeur n'est mesurée : les 36 pays ont au moins un garde-fou, et les 31 organisations HAIP décrivent toutes leur repérage des risques (27 font des analyses d'impact, 17 du red teaming interne). — OCDE, The Case for Measuring… (30/11/2026) ; OECD.AI (23/11/2026)",
@@ -16849,6 +16868,11 @@
           "date": "2026-12-07",
           "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), bases du discours du MI6, question de Clément du 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (bases du discours MI6)"
         }
       ],
       "note": null,
@@ -21316,6 +21340,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
       "summary": "SC-005, 098, 126, 061, 078 : discours de la cheffe du MI6 au Forum de Doha (05/12/2026), texte GOV.UK. Déclaration, rien de mesuré. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), bases du discours du MI6, question de Clément du 07/12/2026, par PR",
+      "summary": "SC-005 et SC-126 : sur quoi s'appuie le discours du MI6 (seuils d'automatisation de la R&D déclarés par Anthropic et OpenAI, METR, revue FRI ; cyber range Zero Energy de l'AISI). Aucune probabilité changée."
     }
   ],
   "ranking": {
