@@ -301,6 +301,14 @@
     "controle_des_passages": {
      "passage retrouvé": 8
     }
+   },
+   {
+    "date": "2026-12-06",
+    "famille": "SCIENCE-2026-12-06",
+    "objet": "Preuve d'OpenAI que l'exposant de la multiplication de matrices vaut 9/4 (prépublication du 24/11/2026), réactions de chercheurs (Scientific American) et borne inférieure de circuits booléens qui en découle (note de Daniel Weis) ; non relu par des pairs.",
+    "controle_des_passages": {
+     "passage retrouvé": 9
+    }
    }
   ]
  },
@@ -10548,6 +10556,84 @@
    "date_derniere_verification": "2026-12-06",
    "familles_de_veille": "SCIENCE-2026-12-06",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0400",
+   "titre": "The matrix multiplication exponent is nine fourths (OpenAI Math Release, édition du 24 novembre 2026)",
+   "auteurs": "OpenAI (aucun auteur humain nommé)",
+   "institutions": "OpenAI",
+   "date_publication": "2026-11-24",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+   "doi": "",
+   "type": "prépublication mathématique (non relue par des pairs)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (résultat théorique)",
+   "methodologie": "Démonstration mathématique ; partie de la preuve formalisée dans l'assistant de preuve Lean (circuits sans division).",
+   "population_etudiee": "",
+   "conclusions_principales": "[affirmé par l'auteur, non relu par des pairs] L'exposant de la multiplication de matrices carrées vaut exactement 9/4 (2,25) sur tout corps : la borne haute était déjà acquise (OpenAI, octobre 2026, puis reprise indépendante par d'autres équipes), la prépublication démontre la borne basse. Elle passe par un résultat intermédiaire : tester si les éléments de listes sont tous distincts a un coût minimal. La conjecture ω = 2, ouverte depuis 1969, serait donc fausse. Le document ne dit pas quelle part du travail a été faite par un modèle d'IA ; la presse parle d'un modèle non publié.",
+   "limites_methodologiques": "Prépublication de l'émetteur, non relue. La formalisation Lean couvre les circuits sans division, pas tout l'énoncé. Aucun effet pratique : les algorithmes concernés ne battent les méthodes usuelles que pour des matrices de taille astronomique.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-OPENAI | ACT-SCI-CHERCHEURS",
+   "scenarios_associes": "SC-004",
+   "statut_acces": "acquis (texte intégral de la prépublication lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-06",
+   "familles_de_veille": "SCIENCE-2026-12-06",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0401",
+   "titre": "OpenAI's new math breakthrough might yield better AI—someday",
+   "auteurs": "Scientific American (rédaction)",
+   "institutions": "Scientific American",
+   "date_publication": "2026-12-01",
+   "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+   "doi": "",
+   "type": "article de presse scientifique",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial",
+   "methodologie": "Article citant des chercheurs (Cornell, Princeton, MIT, Harvard).",
+   "population_etudiee": "",
+   "conclusions_principales": "[rapporté] Les chercheurs interrogés sont surpris et prudents : la preuve « n'est pas encore entièrement comprise ni vérifiée par les mathématiciens ». Ryan Williams (MIT) juge le résultat intermédiaire sur les éléments distincts « une avancée majeure ». Nick Trefethen (Harvard) dit avoir perdu un pari de longue date « si la preuve est valide ». Aucun effet pratique attendu à court terme : les constantes sont « galactiques ».",
+   "limites_methodologiques": "Article de presse ; aucune vérification indépendante complète décrite.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-OPENAI | ACT-SCI-CHERCHEURS",
+   "scenarios_associes": "SC-004",
+   "statut_acces": "acquis (article lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-06",
+   "familles_de_veille": "SCIENCE-2026-12-06",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0402",
+   "titre": "The list-distinctness theorem behind ω = 9/4 implies superlinear Boolean circuit lower bounds",
+   "auteurs": "Daniel Weis",
+   "institutions": "non documenté",
+   "date_publication": "2026-11-25",
+   "url": "https://github.com/danielweis/list-distinctness-circuits",
+   "doi": "",
+   "type": "note de recherche (dépôt GitHub, non relue par des pairs)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (résultat théorique)",
+   "methodologie": "Déduction mathématique à partir du théorème 2.2 d'OpenAI ; vérification dans Lean avec des définitions de bibliothèques indépendantes d'OpenAI.",
+   "population_etudiee": "",
+   "conclusions_principales": "[affirmé par l'auteur, non relu par des pairs] Le résultat intermédiaire d'OpenAI implique que tout circuit booléen testant si N bits forment des éléments distincts demande un peu plus de N portes (N fois une puissance de log N). Ce serait la première borne inférieure plus que linéaire pour une fonction de NP sur les circuits booléens généraux, question bloquée depuis les années 1970 (relevée aussi par Or Zamir et Ryan Williams, selon New Scientist). L'auteur dit avoir rejoué la preuve Lean d'OpenAI et formalisé sa propre déduction. Ce n'est pas une preuve de P ≠ NP, qui demanderait une borne bien plus forte (plus que polynomiale).",
+   "limites_methodologiques": "Note d'un auteur seul, sans affiliation indiquée, non relue ; la constante de la borne n'est pas explicite ; elle hérite de la solidité du théorème 2.2 d'OpenAI.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-SCI-CHERCHEURS",
+   "scenarios_associes": "SC-004",
+   "statut_acces": "acquis (page du dépôt lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-06",
+   "familles_de_veille": "SCIENCE-2026-12-06",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -19526,6 +19612,17 @@
    "nature": "rapporté par la presse (sources anonymes)",
    "passage": "nearly 20% below its fourth-quarter revenue outlook",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0400",
+   "grandeur": "Exposant de la multiplication de matrices carrées (ω) selon la prépublication d'OpenAI",
+   "valeur": "9/4 (2,25)",
+   "unite": "exposant",
+   "territoire": "mondial",
+   "periode": "2026-11-24",
+   "nature": "affirmé par l'auteur (démonstration non relue par des pairs)",
+   "passage": "We prove that the exponent of square matrix multiplication is 9/4 over every field.",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -24736,6 +24833,24 @@
    "scenario": "SC-004",
    "lien": "nuance",
    "explication": "Deux résultats majeurs en quelques jours, mais la communauté n'a « pas encore commencé » à les vérifier : la production par IA va plus vite que la relecture."
+  },
+  {
+   "document": "DOC-VEI-0400",
+   "scenario": "SC-004",
+   "lien": "renforce",
+   "explication": "Un modèle d'IA produit une démonstration qui tranche une question ouverte depuis 1969 en informatique théorique."
+  },
+  {
+   "document": "DOC-VEI-0401",
+   "scenario": "SC-004",
+   "lien": "nuance",
+   "explication": "Résultat majeur mais sans usage pratique et pas encore compris ni vérifié par les mathématiciens : l'IA produit plus vite que la communauté ne relit."
+  },
+  {
+   "document": "DOC-VEI-0402",
+   "scenario": "SC-004",
+   "lien": "documente",
+   "explication": "Un résultat produit par IA est repris, prolongé et vérifié par ordinateur par un tiers en un jour."
   }
  ],
  "acteurs_connaissances": [
