@@ -1,12 +1,12 @@
 # Évaluation et sélection des futurs possibles — 25 novembre 2026
 
-Évaluation éditoriale individuelle des 146 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
+Évaluation éditoriale individuelle des 150 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.
 
 D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.
 
 **Décider ne signifie pas prévoir :** le statut D propose un usage limité du dossier pour éclairer une décision, pas l’adoption du futur comme certain. Les contre-arguments et signaux ci-dessous sont des propositions d’analyse, pas des observations nouvellement mesurées. Le bilan historique et les probabilités de réalisation restent inconnus lorsqu’ils ne sont pas établis.
 
-Répartition : 25 à prendre en compte pour décider, 88 à surveiller, 33 à documenter avant utilisation.
+Répartition : 25 à prendre en compte pour décider, 92 à surveiller, 33 à documenter avant utilisation.
 
 ## Sélection par sujet
 
@@ -14,7 +14,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 
 - **Organisation de la société et transitions** : [vivre avec moins d’emplois](../SOCIETE-MOINS-EMPLOIS.md) et [autres impacts et trajectoires](../IMPACTS-ET-TRAJECTOIRES.md). Analyses conditionnelles de l’observatoire : choix, moyens, responsabilités et signaux ; elles ne modifient pas les évaluations individuelles.
 
-- **Gains modestes, croissance forte ou contraintes de demande** : SC-012, SC-013, SC-019, SC-101, SC-103, SC-120, SC-131. Alternatives et modèles de périmètres différents. Comparer hypothèses, unités, dates et géographies ; ne pas moyenner leurs chiffres.
+- **Gains modestes, croissance forte ou contraintes de demande** : SC-012, SC-013, SC-019, SC-147, SC-148, SC-149, SC-150, SC-101, SC-103, SC-120, SC-131. Alternatives et modèles de périmètres différents. Comparer hypothèses, unités, dates et géographies ; ne pas moyenner leurs chiffres.
 - **Exposition, déplacement et solde net d’emplois** : SC-102, SC-105, SC-112, SC-117, SC-118, SC-121, SC-122, SC-123, SC-129, SC-132, SC-134. Mesure technique, anticipation et observation ne sont pas interchangeables. Préserver les alternatives positives et négatives.
 - **Coordination automatisée et réseaux d’agents** : SC-023, SC-024. Même famille de sources ; deux entrées ne constituent pas deux confirmations indépendantes.
 - **Population mondiale et fécondité** : SC-071, SC-073, SC-074. Distinguer hypothèses, territoires et versions ; ne pas confondre population, population active et croissance économique.
@@ -1805,6 +1805,59 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
 - [GitHub, Octoverse 2026 (28/10/2026) ; METR (22/09, 05/11, 20/11 et 30/11/2026)](https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/) · source du dossier · Pages lues le 05/12/2026.
+
+### SC-147 — Le statu quo concentré
+
+**À surveiller** · Hypothèse de l’observatoire.
+
+- **Plausibilité et conditions :** Des ajustements modestes (taxe sur l'IA, dividende numérique, aides ciblées) freinent la concentration des gains de l'IA sans la renverser : inégalités en hausse lente, revenu médian encore en progression.
+- **Objection ou limite :** Proche des prévisions médianes des économistes, mais instable si l'IA progresse vite (80 % du patrimoine aux 10 % les plus riches en 2050 dans ce cas) ; part du travail au plus bas sans qu'on sache la part de l'IA.
+- **Conséquences et décision :** Référence intermédiaire du spectre SC-147 à SC-150 ; ne pas la lire comme un équilibre durable.
+- **Signal proposé :** Part du travail, part du patrimoine des 10 % les plus riches, revenu médian réel, adoption de taxes ou dividendes liés à l'IA.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [Forecasting Research Institute, Forecasting the Economic Effects of AI (mai 2026)](https://forecastingresearch.org/pdf/economic-effects-of-ai.pdf) · source du dossier · Rapport lu le 07/12/2026 (résultats principaux, part du travail, patrimoine, politiques).
+- [BLS, Nonfarm Business Sector: Labor Share for All Workers (FRED PRS85006173)](https://fred.stlouisfed.org/series/PRS85006173) · source du dossier · Série lue le 07/12/2026.
+
+### SC-148 — La polarisation lente et ses quatre soupapes
+
+**À surveiller** · Hypothèse de l’observatoire.
+
+- **Plausibilité et conditions :** Sans krach, le milieu s'érode ; dette, prix des actifs, redistribution tardive et nouveaux besoins retardent le choc de demande et rendent la dérive peu visible.
+- **Objection ou limite :** Consommation en K selon Moody's (45,8 % par les 10 % aux plus hauts revenus) mais pas selon l'enquête officielle (22,9 %) ; dette des ménages stable ; l'érosion du milieu n'est pas mesurée en tant que telle.
+- **Conséquences et décision :** Surveiller les soupapes plutôt que d'attendre un choc ; chemin vers SC-149 ou SC-150.
+- **Signal proposé :** Revenus et emploi du col blanc médian, part de la consommation par décile mesurée directement, dette des ménages, écart prix des actifs et salaires.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [BLS, Nonfarm Business Sector: Labor Share for All Workers (FRED PRS85006173)](https://fred.stlouisfed.org/series/PRS85006173) · source du dossier · Série lue le 07/12/2026.
+- [Forecasting Research Institute, Forecasting the Economic Effects of AI (mai 2026)](https://forecastingresearch.org/pdf/economic-effects-of-ai.pdf) · recoupement de contexte · Rapport lu le 07/12/2026 (résultats principaux, part du travail, patrimoine, politiques).
+
+### SC-149 — La masse redevient le moteur
+
+**À surveiller** · Hypothèse de l’observatoire.
+
+- **Plausibilité et conditions :** Une redistribution forte (taxation des capteurs de valeur, transferts, emplois, parts de capital) rend à la masse un pouvoir d'achat et un statut : la logique de Ford se reconstitue.
+- **Objection ou limite :** Choix politique, pas mécanisme ; revenu universel soutenu par 37,4 % des économistes, mise en œuvre jugée à 0,4 % ; aucune taxe sur l'automatisation adoptée trouvée ; le correctif pigouvien vient d'un modèle non mesuré.
+- **Conséquences et décision :** Montrer les leviers publics et leur coût ; ne pas présenter l'issue comme acquise.
+- **Signal proposé :** Adoption de taxes liées à l'automatisation, fonds publics de dividende, part du travail qui remonte.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [Forecasting Research Institute, Forecasting the Economic Effects of AI (mai 2026)](https://forecastingresearch.org/pdf/economic-effects-of-ai.pdf) · source du dossier · Rapport lu le 07/12/2026 (résultats principaux, part du travail, patrimoine, politiques).
+- [Falk et Tsoukalas, The AI Layoff Trap (arXiv 2603.20617, 21/03/2026)](https://arxiv.org/abs/2603.20617) · recoupement de contexte · Résumé lu le 07/12/2026.
+
+### SC-150 — Deux étages : le monde d'en haut et le monde d'en bas
+
+**À surveiller** · Hypothèse de l’observatoire.
+
+- **Plausibilité et conditions :** Si l'infrastructure productive se concentre et que la masse n'est plus nécessaire ni pour produire ni pour acheter, l'économie peut se scinder en deux étages qui ne communiquent plus (Zalem et la Décharge, Elysium).
+- **Objection ou limite :** Scénario rapide jugé le moins probable (14 % pour les économistes) ; même alors, revenu médian en hausse dans leurs prévisions ; objection de Clément : des rentiers qui se vendent entre eux ne font pas une économie de croissance.
+- **Conséquences et décision :** Issue extrême du spectre : documenter les seuils qui la rendraient visible, sans l'annoncer.
+- **Signal proposé :** Part du travail sous 45 %, patrimoine des 10 % les plus riches vers 80 %, part de la population sous transferts de subsistance, découplage de la consommation du haut et du bas.
+- **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
+- **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
+- [Forecasting Research Institute, Forecasting the Economic Effects of AI (mai 2026)](https://forecastingresearch.org/pdf/economic-effects-of-ai.pdf) · source du dossier · Rapport lu le 07/12/2026 (résultats principaux, part du travail, patrimoine, politiques).
+- [BLS, Nonfarm Business Sector: Labor Share for All Workers (FRED PRS85006173)](https://fred.stlouisfed.org/series/PRS85006173) · recoupement de contexte · Série lue le 07/12/2026.
+- [Falk et Tsoukalas, The AI Layoff Trap (arXiv 2603.20617, 21/03/2026)](https://arxiv.org/abs/2603.20617) · recoupement de contexte · Résumé lu le 07/12/2026.
 
 ## Limites de lecture
 

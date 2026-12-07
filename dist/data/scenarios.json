@@ -379,7 +379,7 @@
       "title": "Siècle de progrès en dix ans",
       "reference_lead": "Amodei",
       "status": "audited_first_pass",
-      "rank": 100,
+      "rank": 101,
       "probability": null,
       "primary_sources": [
         {
@@ -1208,7 +1208,7 @@
       "title": "Compréhension physique",
       "reference_lead": "Hassabis",
       "status": "audited_first_pass",
-      "rank": 86,
+      "rank": 87,
       "probability": null,
       "primary_sources": [
         {
@@ -2244,7 +2244,7 @@
       "title": "Post-travail",
       "reference_lead": "Aaron Bastani",
       "status": "audited_first_pass",
-      "rank": 132,
+      "rank": 136,
       "probability": null,
       "primary_sources": [
         {
@@ -2756,7 +2756,7 @@
       "title": "Revenu universel",
       "reference_lead": "Altman",
       "status": "audited_first_pass",
-      "rank": 101,
+      "rank": 102,
       "probability": null,
       "primary_sources": [
         {
@@ -2779,7 +2779,8 @@
       },
       "signals": [],
       "counterevidence": [
-        "2026-12-05 · Nuance : Avec 7 % de couverture chômage, un filet de type revenu universel paraît très éloigné dans la région. — Artificial Intelligence and Employment Futures for the Arab Region (OIT, bureau régional pour les États arabes | CESAO (ESCWA), 2026-05-18 ; DOC-VEI-0360)"
+        "2026-12-05 · Nuance : Avec 7 % de couverture chômage, un filet de type revenu universel paraît très éloigné dans la région. — Artificial Intelligence and Employment Futures for the Arab Region (OIT, bureau régional pour les États arabes | CESAO (ESCWA), 2026-05-18 ; DOC-VEI-0360)",
+        "2026-12-07 · Selon un modèle théorique (non mesuré), des transferts aux ménages ne suffisent pas forcément à arrêter la course à l'automatisation qui érode la demande ; seule une taxe sur l'automatisation corrige l'incitation à sa source. Le revenu universel traiterait les suites, pas la cause. — Falk et Tsoukalas, « The AI Layoff Trap » (arXiv, 21/03/2026, prépublication)"
       ],
       "impacts": {
         "individual": null,
@@ -2825,6 +2826,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0360) : nuance le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://arxiv.org/abs/2603.20617",
+          "author": "Brett Hemenway Falk (University of Pennsylvania) | Gerry Tsoukalas (Boston University)",
+          "title": "The AI Layoff Trap (arXiv 2603.20617)",
+          "date": "2026-03-21",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé lu sur arXiv. Modèle de théorie des jeux, prépublication non relue par des pairs : mécanisme démontré dans le modèle, aucune mesure."
         }
       ],
       "tracking": [
@@ -2851,6 +2861,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), article transmis par Clément le 07/12/2026 (reel Instagram), par PR",
+          "what": "signals, counterevidence, secondary_sources (The AI Layoff Trap, arXiv)"
         }
       ],
       "audit": {
@@ -2874,7 +2889,7 @@
       "title": "Abondance",
       "reference_lead": "Diamandis",
       "status": "audited_first_pass",
-      "rank": 83,
+      "rank": 84,
       "probability": null,
       "primary_sources": [
         {
@@ -2974,9 +2989,12 @@
         "as_stated": "suppressions d'emplois qui réduisent la demande des ménages et freinent l'IA elle-même",
         "stated_by": "auteur, à relire"
       },
-      "signals": [],
+      "signals": [
+        "2026-12-07 · Mécanisme modélisé, non mesuré : chaque entreprise garde toute l'économie de l'automatisation mais ne subit qu'une part de la baisse de demande qu'elle crée, le reste tombant sur ses concurrents. Des entreprises rationnelles, même conscientes du risque, automatisent donc au-delà de l'optimum collectif (dilemme du prisonnier), au détriment des salariés et des actionnaires. Plus de concurrence et une IA plus productive aggravent l'excès. Seule une taxe sur l'automatisation (pigouvienne) rétablit l'optimum ; ajustement des salaires, libre entrée, transferts et actionnariat salarié n'y suffisent pas forcément. — Falk et Tsoukalas, « The AI Layoff Trap » (arXiv, 21/03/2026, prépublication)"
+      ],
       "counterevidence": [
-        "2026-12-05 · Nuance : Gorodnichenko et Heil (NBER, nov. 2026) : l'assistant IA recommande en général aux ménages de réduire leurs dépenses, et ce conseil change le passage des anticipations aux dépenses. — What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending (Yuriy Gorodnichenko | Philipp Heil, 2026-11-30 ; DOC-VEI-0246)"
+        "2026-12-05 · Nuance : Gorodnichenko et Heil (NBER, nov. 2026) : l'assistant IA recommande en général aux ménages de réduire leurs dépenses, et ce conseil change le passage des anticipations aux dépenses. — What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending (Yuriy Gorodnichenko | Philipp Heil, 2026-11-30 ; DOC-VEI-0246)",
+        "2026-12-07 · Objection au même mécanisme : l'économie réalisée n'est pas perdue ; elle paie un fournisseur d'IA et peut financer embauches, investissement, baisses de prix ou dividendes, et le salarié remplacé peut retrouver un emploi. Aucune mesure ne montre encore que la demande perdue dépasse le gain, ni sur quelle durée. Les auteurs disent que l'effet peut survivre en équilibre général, mais dans leur modèle seulement. — Falk et Tsoukalas, « The AI Layoff Trap » (arXiv, 21/03/2026, prépublication)"
       ],
       "impacts": {
         "individual": null,
@@ -3031,6 +3049,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0261) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://arxiv.org/abs/2603.20617",
+          "author": "Brett Hemenway Falk (University of Pennsylvania) | Gerry Tsoukalas (Boston University)",
+          "title": "The AI Layoff Trap (arXiv 2603.20617)",
+          "date": "2026-03-21",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé lu sur arXiv. Modèle de théorie des jeux, prépublication non relue par des pairs : mécanisme démontré dans le modèle, aucune mesure."
         }
       ],
       "tracking": [
@@ -3065,6 +3092,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "reference_lead, primary_sources, horizon, tracking, attribution_check, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), article transmis par Clément le 07/12/2026 (reel Instagram), par PR",
+          "what": "signals, counterevidence, secondary_sources (The AI Layoff Trap, arXiv)"
         }
       ],
       "reference_lead_original": "Windfall Trust",
@@ -3360,7 +3392,7 @@
       "title": "Agents et applications",
       "reference_lead": "Nadella",
       "status": "audited_first_pass",
-      "rank": 84,
+      "rank": 85,
       "probability": null,
       "primary_sources": [
         {
@@ -3630,7 +3662,7 @@
       "title": "Entreprise individuelle milliardaire",
       "reference_lead": "Altman",
       "status": "audited_first_pass",
-      "rank": 126,
+      "rank": 130,
       "probability": null,
       "primary_sources": [
         {
@@ -3719,7 +3751,7 @@
       "title": "Automatisation encadrement",
       "reference_lead": "Malone",
       "status": "audited_first_pass",
-      "rank": 91,
+      "rank": 92,
       "probability": null,
       "primary_sources": [
         {
@@ -3946,7 +3978,7 @@
       "title": "Réseaux agents",
       "reference_lead": "Malone",
       "status": "audited_first_pass",
-      "rank": 92,
+      "rank": 93,
       "probability": null,
       "primary_sources": [
         {
@@ -4045,7 +4077,7 @@
       "title": "Décentralisation",
       "reference_lead": "Tapscott",
       "status": "audited_first_pass",
-      "rank": 140,
+      "rank": 144,
       "probability": null,
       "primary_sources": [
         {
@@ -4409,7 +4441,7 @@
       "title": "Coût marginal nul",
       "reference_lead": "Rifkin",
       "status": "audited_first_pass",
-      "rank": 109,
+      "rank": 110,
       "probability": null,
       "primary_sources": [
         {
@@ -4488,7 +4520,7 @@
       "title": "Négociation machines",
       "reference_lead": "Wooldridge",
       "status": "audited_first_pass",
-      "rank": 93,
+      "rank": 94,
       "probability": null,
       "primary_sources": [
         {
@@ -4589,7 +4621,7 @@
       "title": "Contrôle données",
       "reference_lead": "Berners-Lee",
       "status": "audited_first_pass",
-      "rank": 113,
+      "rank": 114,
       "probability": null,
       "primary_sources": [
         {
@@ -4789,7 +4821,7 @@
       "title": "Réparation vieillissement",
       "reference_lead": "de Grey",
       "status": "audited_first_pass",
-      "rank": 114,
+      "rank": 115,
       "probability": {
         "value": 0.5,
         "event": "échappement de la longévité",
@@ -4876,7 +4908,7 @@
       "title": "Reprogrammation",
       "reference_lead": "Sinclair",
       "status": "audited_first_pass",
-      "rank": 142,
+      "rank": 146,
       "probability": null,
       "primary_sources": [
         {
@@ -5277,7 +5309,7 @@
       "title": "Interfaces cérébrales",
       "reference_lead": "Neuralink",
       "status": "audited_first_pass",
-      "rank": 139,
+      "rank": 143,
       "probability": null,
       "primary_sources": [
         {
@@ -5356,7 +5388,7 @@
       "title": "Modification génétique",
       "reference_lead": "Church",
       "status": "audited_first_pass",
-      "rank": 81,
+      "rank": 82,
       "probability": null,
       "primary_sources": [
         {
@@ -5429,7 +5461,7 @@
       "title": "Numérisation esprit",
       "reference_lead": "Sandberg/Bostrom",
       "status": "audited_first_pass",
-      "rank": 124,
+      "rank": 128,
       "probability": null,
       "primary_sources": [
         {
@@ -5508,7 +5540,7 @@
       "title": "Humanoïdes",
       "reference_lead": "Musk",
       "status": "audited_first_pass",
-      "rank": 131,
+      "rank": 135,
       "probability": null,
       "primary_sources": [
         {
@@ -5587,7 +5619,7 @@
       "title": "IA physique",
       "reference_lead": "Huang",
       "status": "audited_first_pass",
-      "rank": 123,
+      "rank": 127,
       "probability": null,
       "primary_sources": [
         {
@@ -5666,7 +5698,7 @@
       "title": "Usines autonomes",
       "reference_lead": "Kagermann, Wahlster et Helbig (acatech)",
       "status": "audited_first_pass",
-      "rank": 94,
+      "rank": 95,
       "probability": null,
       "primary_sources": [
         {
@@ -5764,7 +5796,7 @@
       "title": "Relocalisation",
       "reference_lead": "BCG",
       "status": "audited_first_pass",
-      "rank": 141,
+      "rank": 145,
       "probability": null,
       "primary_sources": [
         {
@@ -5862,7 +5894,7 @@
       "title": "Fabrication additive",
       "reference_lead": "Gershenfeld",
       "status": "audited_first_pass",
-      "rank": 125,
+      "rank": 129,
       "probability": null,
       "primary_sources": [
         {
@@ -5935,7 +5967,7 @@
       "title": "Logistique autonome",
       "reference_lead": "Yossi Sheffi (MIT CTL)",
       "status": "audited_first_pass",
-      "rank": 95,
+      "rank": 96,
       "probability": null,
       "primary_sources": [
         {
@@ -6009,7 +6041,7 @@
       "title": "Transport autonome",
       "reference_lead": "Seba",
       "status": "audited_first_pass",
-      "rank": 102,
+      "rank": 103,
       "probability": null,
       "primary_sources": [
         {
@@ -6088,7 +6120,7 @@
       "title": "Construction robotisée",
       "reference_lead": "McKinsey Global Institute",
       "status": "audited_first_pass",
-      "rank": 133,
+      "rank": 137,
       "probability": null,
       "primary_sources": [
         {
@@ -6553,7 +6585,7 @@
       "title": "Fusion",
       "reference_lead": "CFS",
       "status": "audited_first_pass",
-      "rank": 105,
+      "rank": 106,
       "probability": null,
       "primary_sources": [
         {
@@ -6796,7 +6828,7 @@
       "title": "Mines spatiales",
       "reference_lead": "Diamandis",
       "status": "audited_first_pass",
-      "rank": 145,
+      "rank": 149,
       "probability": null,
       "primary_sources": [
         {
@@ -7329,15 +7361,6 @@
           "note": "Passe mondiale du 5 décembre 2026, lu en source primaire (DOC-VEI-0332) : renforce le scénario. Fiche : exports-v13/documents.csv."
         },
         {
-          "url": "https://huggingface.co/Amazon-FMR/Ergo",
-          "author": "Amazon Frontier Model Research",
-          "title": "Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License",
-          "date": "2026-12-01",
-          "reading": "primaire",
-          "consulted": "2026-12-06",
-          "note": "Vérification du 6 décembre 2026, lu en source primaire (DOC-VEI-0389) : nuance le scénario. Fiche : exports-v13/documents.csv."
-        },
-        {
           "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
           "author": "Blaise Metreweli, cheffe du SIS (MI6)",
           "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 (Forum de Doha)",
@@ -7345,6 +7368,15 @@
           "reading": "primaire",
           "consulted": "2026-12-07",
           "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
+        },
+        {
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "author": "Amazon Frontier Model Research",
+          "title": "Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License",
+          "date": "2026-12-01",
+          "reading": "primaire",
+          "consulted": "2026-12-06",
+          "note": "Vérification du 6 décembre 2026, lu en source primaire (DOC-VEI-0389) : nuance le scénario. Fiche : exports-v13/documents.csv."
         }
       ],
       "tracking": [
@@ -7373,14 +7405,14 @@
           "what": "primary_sources, tracking, audit, status"
         },
         {
-          "date": "2026-12-06",
-          "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
-          "what": "signals, secondary_sources (Amazon Ergo)"
-        },
-        {
           "date": "2026-12-07",
           "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
+        },
+        {
+          "date": "2026-12-06",
+          "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
+          "what": "signals, secondary_sources (Amazon Ergo)"
         }
       ],
       "audit": {
@@ -7404,7 +7436,7 @@
       "title": "Déclin américain",
       "reference_lead": "Dalio",
       "status": "audited_first_pass",
-      "rank": 115,
+      "rank": 116,
       "probability": null,
       "primary_sources": [
         {
@@ -7586,7 +7618,7 @@
       "title": "Multipolarité",
       "reference_lead": "Khanna",
       "status": "audited_first_pass",
-      "rank": 127,
+      "rank": 131,
       "probability": null,
       "primary_sources": [
         {
@@ -8863,7 +8895,7 @@
       "title": "Fécondité",
       "reference_lead": "Bricker/Ibbitson",
       "status": "audited_first_pass",
-      "rank": 90,
+      "rank": 91,
       "probability": null,
       "primary_sources": [
         {
@@ -8942,7 +8974,7 @@
       "title": "Relations médiatisées",
       "reference_lead": "Turkle",
       "status": "audited_first_pass",
-      "rank": 82,
+      "rank": 83,
       "probability": null,
       "primary_sources": [
         {
@@ -9070,7 +9102,7 @@
       "title": "Santé mentale",
       "reference_lead": "Haidt",
       "status": "audited_first_pass",
-      "rank": 96,
+      "rank": 97,
       "probability": null,
       "primary_sources": [
         {
@@ -9207,7 +9239,7 @@
       "title": "Assemblées citoyennes",
       "reference_lead": "Van Reybrouck",
       "status": "audited_first_pass",
-      "rank": 97,
+      "rank": 98,
       "probability": null,
       "primary_sources": [
         {
@@ -9299,7 +9331,7 @@
       "title": "Crise vérité",
       "reference_lead": "Harari",
       "status": "audited_first_pass",
-      "rank": 110,
+      "rank": 111,
       "probability": null,
       "primary_sources": [
         {
@@ -9456,7 +9488,7 @@
       "title": "Communautés réseau",
       "reference_lead": "Srinivasan",
       "status": "audited_first_pass",
-      "rank": 144,
+      "rank": 148,
       "probability": null,
       "primary_sources": [
         {
@@ -9529,7 +9561,7 @@
       "title": "Éducation personnalisée",
       "reference_lead": "Khan",
       "status": "audited_first_pass",
-      "rank": 85,
+      "rank": 86,
       "probability": null,
       "primary_sources": [
         {
@@ -9757,7 +9789,7 @@
       "title": "Biologie programmable",
       "reference_lead": "Endy",
       "status": "audited_first_pass",
-      "rank": 98,
+      "rank": 99,
       "probability": null,
       "primary_sources": [
         {
@@ -9830,7 +9862,7 @@
       "title": "Matériaux",
       "reference_lead": "GNoME",
       "status": "audited_first_pass",
-      "rank": 128,
+      "rank": 132,
       "probability": null,
       "primary_sources": [
         {
@@ -9903,7 +9935,7 @@
       "title": "Fermentation",
       "reference_lead": "RethinkX",
       "status": "audited_first_pass",
-      "rank": 103,
+      "rank": 104,
       "probability": null,
       "primary_sources": [
         {
@@ -9982,7 +10014,7 @@
       "title": "Alimentation",
       "reference_lead": "Monbiot",
       "status": "audited_first_pass",
-      "rank": 134,
+      "rank": 138,
       "probability": null,
       "primary_sources": [
         {
@@ -10365,7 +10397,7 @@
       "title": "Révolution chimique",
       "reference_lead": "Amodei",
       "status": "audited_first_pass",
-      "rank": 116,
+      "rank": 117,
       "probability": null,
       "primary_sources": [
         {
@@ -11212,7 +11244,7 @@
       "title": "Civilisation spatiale",
       "reference_lead": "O’Neill",
       "status": "audited_first_pass",
-      "rank": 143,
+      "rank": 147,
       "probability": null,
       "primary_sources": [
         {
@@ -11291,7 +11323,7 @@
       "title": "Catastrophe existentielle",
       "reference_lead": "Ord",
       "status": "audited_first_pass",
-      "rank": 106,
+      "rank": 107,
       "probability": {
         "value": 0.17,
         "event": "catastrophe existentielle",
@@ -11577,7 +11609,7 @@
       "title": "Abondance écologique",
       "reference_lead": "Diamandis ; Raworth (deux thèses distinctes)",
       "status": "audited_first_pass",
-      "rank": 117,
+      "rank": 118,
       "probability": null,
       "primary_sources": [
         {
@@ -12568,7 +12600,7 @@
       "title": "Décider avec le référentiel d'hier",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 118,
+      "rank": 119,
       "probability": null,
       "primary_sources": [
         {
@@ -12714,7 +12746,7 @@
       "title": "Banques mises en concurrence par des agents",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 135,
+      "rank": 139,
       "probability": null,
       "primary_sources": [
         {
@@ -12895,7 +12927,7 @@
       "title": "Monopoles devenus contestables",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 136,
+      "rank": 140,
       "probability": null,
       "primary_sources": [
         {
@@ -12997,7 +13029,7 @@
       "title": "Convergence des agents d'achat",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 129,
+      "rank": 133,
       "probability": null,
       "primary_sources": [
         {
@@ -13085,7 +13117,7 @@
       "title": "Logiciel du siège payé à l'usage",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 130,
+      "rank": 134,
       "probability": null,
       "primary_sources": [
         {
@@ -13346,7 +13378,7 @@
       "title": "Disparition du premier emploi",
       "reference_lead": "Dario Amodei, mise en garde (Axios)",
       "status": "audited_first_pass",
-      "rank": 104,
+      "rank": 105,
       "probability": null,
       "primary_sources": [
         {
@@ -16003,7 +16035,7 @@
       "title": "6 à 7 % des salariés américains déplacés en dix ans",
       "reference_lead": "Goldman Sachs (2025, 2026)",
       "status": "audited_first_pass",
-      "rank": 111,
+      "rank": 112,
       "probability": null,
       "primary_sources": [
         {
@@ -16122,7 +16154,7 @@
       "title": "57 % des heures de travail automatisables avec la technique actuelle",
       "reference_lead": "McKinsey Global Institute (novembre 2025)",
       "status": "audited_first_pass",
-      "rank": 87,
+      "rank": 88,
       "probability": null,
       "primary_sources": [
         {
@@ -18220,7 +18252,7 @@
       "title": "Trois chemins jusqu'en 2030 : changement modeste, substantiel ou extrême",
       "reference_lead": "Anthropic Institute, Korinek, Jones et al. (2026)",
       "status": "audited_first_pass",
-      "rank": 88,
+      "rank": 89,
       "probability": null,
       "primary_sources": [
         {
@@ -18378,7 +18410,7 @@
       "title": "La Fed modélise trois chemins : essor partagé, emplois remplacés, déception",
       "reference_lead": "Réserve fédérale, Kevin Warsh (16 novembre 2026)",
       "status": "audited_first_pass",
-      "rank": 107,
+      "rank": 108,
       "probability": null,
       "primary_sources": [
         {
@@ -18446,7 +18478,7 @@
       "title": "Gel des flux d'embauche plutôt que licenciements",
       "reference_lead": "HEC Paris (LIFT) avec la Banque de France (2026)",
       "status": "audited_first_pass",
-      "rank": 99,
+      "rank": 100,
       "probability": null,
       "primary_sources": [
         {
@@ -19046,7 +19078,7 @@
       "title": "La responsabilité remonte la chaîne de valeur de l'IA (travail des données)",
       "reference_lead": "Intérêt à agir et DiPLab (2026)",
       "status": "audited_first_pass",
-      "rank": 137,
+      "rank": 141,
       "probability": null,
       "primary_sources": [
         {
@@ -19163,7 +19195,7 @@
       "title": "L'interdit officiel, l'usage officieux",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 138,
+      "rank": 142,
       "probability": null,
       "primary_sources": [
         {
@@ -19370,7 +19402,7 @@
       "title": "La défiance envers l'IA monte si elle n'est pas prise en charge",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 119,
+      "rank": 120,
       "probability": null,
       "primary_sources": [
         {
@@ -19666,7 +19698,7 @@
       "title": "L'IA conçoit le matériel, pas seulement le texte et le code",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 89,
+      "rank": 90,
       "probability": null,
       "primary_sources": [
         {
@@ -19835,7 +19867,7 @@
       "title": "La course au titre : beaucoup investissent, peu amortissent",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 120,
+      "rank": 121,
       "probability": null,
       "primary_sources": [
         {
@@ -19994,7 +20026,7 @@
       "title": "L'ADN métier devient explicite",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 121,
+      "rank": 122,
       "probability": null,
       "primary_sources": [
         {
@@ -20147,7 +20179,7 @@
       "title": "Temps technique, temps humain : un écart qui se creuse",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 122,
+      "rank": 123,
       "probability": null,
       "primary_sources": [
         {
@@ -20401,7 +20433,7 @@
       "title": "IA modérée : choc de confiance bancaire",
       "reference_lead": "Stefan Kerbl · Oesterreichische Nationalbank (2025)",
       "status": "audited_first_pass",
-      "rank": 108,
+      "rank": 109,
       "probability": null,
       "primary_sources": [
         {
@@ -20700,7 +20732,7 @@
       "title": "La bascule du code de 2026",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 112,
+      "rank": 113,
       "probability": null,
       "primary_sources": [
         {
@@ -20740,8 +20772,8 @@
         "2026-12-05 · Australie, mesuré : les programmeurs et les analystes TIC sont parmi les métiers qui pèsent le plus dans la baisse des offres d'emploi depuis novembre 2022, avec des signes provisoires d'emploi plus faible chez les jeunes des métiers exposés ; des éditeurs de logiciels font produire du code par lots par des agents (entretiens). — Banque de réserve d'Australie (09/11/2026 ; DOC-VEI-0348, DOC-VEI-0349)",
         "2026-12-05 · Pakistan, mesuré : les exportations de services informatiques doublent (1,67 à 3,24 milliards de dollars, 2021 à 2025) mais la valeur médiane d'une mission freelance baisse de 41 % (106 à 63 dollars) ; les dirigeants attendent la fin de la facturation au temps passé d'ici un à trois ans. — Pakistan Business Council et CDPR (mai 2026 ; DOC-VEI-0351)",
         "2026-12-05 · Chine, déclaré : le modèle ouvert Kimi K3.1 Pro annonce 75,5 sur DeepSWE contre 74,2 pour Opus 5.5, mais 31,5 contre 65,0 sur Program Bench ; bancs choisis par le laboratoire. — Moonshot AI (02/11/2026 ; DOC-VEI-0332)",
-        "2026-12-06 · Déclaré : Amazon Ergo, agent de code ouvert, annonce 74,2 sur DeepSWE (le score que la fiche de Kimi attribue à Claude Opus 5.5, harnais différents) pour 1 $ / 3 $ par million de jetons ; Amazon reconnaît qu'il reste derrière les meilleurs modèles fermés au premier essai. — Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License (Amazon Frontier Model Research, 2026-12-01 ; DOC-VEI-0389)",
-        "2026-12-07 · Écrire un logiciel entier devient mesurable : sur 186 logiciels complets à bâtir à partir d'une simple spécification (11 langages), le meilleur des 13 modèles testés en réussit 67,7 %. — E2E-SWE, arXiv 2609.38335 (29/09/2026)"
+        "2026-12-07 · Écrire un logiciel entier devient mesurable : sur 186 logiciels complets à bâtir à partir d'une simple spécification (11 langages), le meilleur des 13 modèles testés en réussit 67,7 %. — E2E-SWE, arXiv 2609.38335 (29/09/2026)",
+        "2026-12-06 · Déclaré : Amazon Ergo, agent de code ouvert, annonce 74,2 sur DeepSWE (le score que la fiche de Kimi attribue à Claude Opus 5.5, harnais différents) pour 1 $ / 3 $ par million de jetons ; Amazon reconnaît qu'il reste derrière les meilleurs modèles fermés au premier essai. — Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License (Amazon Frontier Model Research, 2026-12-01 ; DOC-VEI-0389)"
       ],
       "counterevidence": [
         "2026-12-05 · Pas le saut d'un seul modèle : METR juge Opus 5.5 « une amélioration progressive » par rapport à Fable 5.1, « plutôt qu'un saut discontinu » ; la bascule mesurée s'étale sur 2026 (17 % en mars, plus de 40 % en septembre). — METR (22/09/2026) ; GitHub (2026)",
@@ -20974,15 +21006,6 @@
           "note": "Passe mondiale du 5 décembre 2026, lu en source primaire (DOC-VEI-0351) : renforce le scénario. Fiche : exports-v13/documents.csv."
         },
         {
-          "url": "https://huggingface.co/Amazon-FMR/Ergo",
-          "author": "Amazon Frontier Model Research",
-          "title": "Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License",
-          "date": "2026-12-01",
-          "reading": "primaire",
-          "consulted": "2026-12-06",
-          "note": "Vérification du 6 décembre 2026, lu en source primaire (DOC-VEI-0389) : renforce le scénario. Fiche : exports-v13/documents.csv."
-        },
-        {
           "url": "https://arxiv.org/abs/2609.38335",
           "author": "Ding, Bi, Zhu, Yang et al.",
           "title": "E2E-SWE: Benchmarking LLMs on Building Working Codebases from Scratch",
@@ -20990,6 +21013,15 @@
           "reading": "primaire",
           "consulted": "2026-12-07",
           "note": "Résumé lu : 186 tâches, 11 langages, 13 modèles, réussite de 11,7 % à 67,7 %."
+        },
+        {
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "author": "Amazon Frontier Model Research",
+          "title": "Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License",
+          "date": "2026-12-01",
+          "reading": "primaire",
+          "consulted": "2026-12-06",
+          "note": "Vérification du 6 décembre 2026, lu en source primaire (DOC-VEI-0389) : renforce le scénario. Fiche : exports-v13/documents.csv."
         }
       ],
       "tracking": [
@@ -21026,14 +21058,14 @@
           "what": "signals, counterevidence (passe mondiale : Israël, Australie, Canada, Pakistan, Malaisie, Amérique latine, Chine)"
         },
         {
-          "date": "2026-12-06",
-          "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
-          "what": "signals, secondary_sources (Amazon Ergo)"
-        },
-        {
           "date": "2026-12-07",
           "by": "Claude (Anthropic), recherche « construire ou acheter » demandée par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (construire ou acheter)"
+        },
+        {
+          "date": "2026-12-06",
+          "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
+          "what": "signals, secondary_sources (Amazon Ergo)"
         }
       ],
       "note": "En 2026, l'écriture de logiciels change d'échelle : on confie le premier jet à des agents et on relit. Les mesures de productivité faites avant (essais de 2025, enquêtes de fin 2025 et de juin 2026) décrivent un monde dépassé et doivent être datées. Selon METR, la bascule est continue sur 2026 plutôt que due à un seul modèle.",
@@ -21050,6 +21082,414 @@
         "ranking_value": 55.0,
         "polarity": "mix",
         "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur. Usage et capacités mesurés par deux sources indépendantes l'une de l'autre ; effets sur la productivité et l'emploi non mesurés."
+      }
+    },
+    {
+      "id": "SC-147",
+      "theme": "Économie",
+      "title": "Le statu quo concentré",
+      "reference_lead": "Clément Richin, hypothèse de l'observatoire",
+      "status": "audited_first_pass",
+      "rank": 81,
+      "probability": null,
+      "primary_sources": [
+        {
+          "url": null,
+          "cap_document": "docs/contexte-cap/references/2026-12-07-monde-d-en-haut-monde-d-en-bas.md",
+          "author": "Clément Richin",
+          "title": "Thèse de l'observatoire",
+          "date": "2026-12-07",
+          "reading": "primaire",
+          "consulted": "2026-12-07"
+        }
+      ],
+      "historical_audit": null,
+      "horizon": null,
+      "signals": [
+        "2026-12-07 · Les économistes interrogés prévoient une concentration croissante : part du patrimoine des 10 % les plus riches aux États-Unis à 73,2 % en 2030 et 75 % en 2050 (71,2 % en 2023), et part du travail de 55,5 % (2025) à 54,3 % en 2030 et 50 % en 2050. Revenu médian des ménages en hausse dans les mêmes prévisions. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
+        "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,7 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)",
+        "2026-12-07 · Préférence pour les mesures ciblées : 71,8 % des économistes soutiennent la reconversion des salariés face à l'IA, 37,4 % un revenu universel, 13,7 % une garantie d'emploi ; probabilité de mise en œuvre d'un revenu universel jugée à 0,4 % par les économistes (5 % par le public). — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
+      ],
+      "counterevidence": [
+        "2026-12-07 · Le statu quo n'est pas stable si l'IA progresse vite : dans le scénario rapide, les mêmes économistes voient la part du patrimoine des 10 % les plus riches à 80 % en 2050, plus haut niveau depuis la fin des années 1930, et la part du travail à 45 %. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
+      ],
+      "impacts": {
+        "individual": null,
+        "public": null,
+        "private": null
+      },
+      "title_fr": "Le statu quo concentré",
+      "title_en": "Concentrated status quo",
+      "author_type": "observatory_hypothesis",
+      "secondary_sources": [
+        {
+          "url": "https://forecastingresearch.org/pdf/economic-effects-of-ai.pdf",
+          "author": "Ezra Karger, Otto Kuusela et al. (Forecasting Research Institute, Fed de Chicago, Yale, Stanford, Penn)",
+          "title": "Forecasting the Economic Effects of AI (v1.1 ; NBER w35046)",
+          "date": "2026-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Rapport lu le 07/12/2026 : 69 économistes, 52 experts de l'IA, 38 superprévisionnistes et un échantillon du public ; prévisions pour les États-Unis, 2030 et 2050, sans condition et selon trois scénarios de progrès de l'IA."
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/PRS85006173",
+          "author": "U.S. Bureau of Labor Statistics (via FRED)",
+          "title": "Nonfarm Business Sector: Labor Share for All Workers (indice 2017 = 100)",
+          "date": "2026-07-01",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Série lue le 07/12/2026 : 93,729 au 3e trimestre 2026, plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
+        }
+      ],
+      "tracking": [
+        {
+          "date": "2026-12-07",
+          "verdict": "non_mesurable",
+          "observation": "Tendance conforme à ce jour (part du travail américaine au plus bas, aucune taxe sur l'automatisation adoptée trouvée) ; l'issue elle-même porte sur 2030-2050 et n'est pas mesurable aujourd'hui.",
+          "cap_indicator": null,
+          "source": null
+        }
+      ],
+      "links": {
+        "cap_indicators": [],
+        "functions": [
+          "f-direction"
+        ],
+        "blind_spots": []
+      },
+      "attribution_check": null,
+      "added": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR"
+      },
+      "changes": [],
+      "note": "Issue intermédiaire : des ajustements modestes (taxe sur l'IA, dividende numérique, aides ciblées) freinent la concentration des gains de l'IA sans la renverser ; les inégalités montent doucement, le revenu médian progresse encore, sans rupture. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
+      "audit": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR",
+        "level": "premier_passage",
+        "criteria": {
+          "source": 2,
+          "ampleur": 3,
+          "proximite": 1.0,
+          "concordance": 1.5
+        },
+        "ranking_value": 64.2,
+        "polarity": "mix",
+        "note": "Hypothèse de l'observatoire, classée sans faveur. Seule issue du spectre proche des prévisions médianes publiées (sans condition)."
+      }
+    },
+    {
+      "id": "SC-148",
+      "theme": "Économie",
+      "title": "La polarisation lente et ses quatre soupapes",
+      "reference_lead": "Clément Richin, hypothèse de l'observatoire",
+      "status": "audited_first_pass",
+      "rank": 124,
+      "probability": null,
+      "primary_sources": [
+        {
+          "url": null,
+          "cap_document": "docs/contexte-cap/references/2026-12-07-monde-d-en-haut-monde-d-en-bas.md",
+          "author": "Clément Richin",
+          "title": "Thèse de l'observatoire",
+          "date": "2026-12-07",
+          "reading": "primaire",
+          "consulted": "2026-12-07"
+        }
+      ],
+      "historical_audit": null,
+      "horizon": null,
+      "signals": [
+        "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,7 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)",
+        "2026-12-07 · Soupape « prix des actifs » et consommation en K : Moody's estime que les 10 % aux plus hauts revenus font 45,8 % de la consommation américaine (43 % en 2020) ; estimation par modèle, contestée. — Moody's Analytics, cité par la Fed de Minneapolis (2026)",
+        "2026-12-07 · Soupape « dette » : dette mondiale record au-delà de 365 000 Md$ au 1er semestre 2026, portée par les États et les entreprises (dont l'IA). — IIF, Global Debt Monitor (2026, via presse)"
+      ],
+      "counterevidence": [
+        "2026-12-07 · L'enquête officielle américaine ne voit pas de consommation en K : les 10 % aux plus hauts revenus pèsent 22,9 % des dépenses en 2024, contre 23,5 % en 2014. — BLS, Consumer Expenditure Survey (via presse)",
+        "2026-12-07 · Soupape « dette » pas activée côté ménages : leur dette reste stable vers 72 % du PIB mondial fin 2025. — IIF (via presse)"
+      ],
+      "impacts": {
+        "individual": null,
+        "public": null,
+        "private": null
+      },
+      "title_fr": "La polarisation lente et ses quatre soupapes",
+      "title_en": "Slow polarisation and its four safety valves",
+      "author_type": "observatory_hypothesis",
+      "secondary_sources": [
+        {
+          "url": "https://fred.stlouisfed.org/series/PRS85006173",
+          "author": "U.S. Bureau of Labor Statistics (via FRED)",
+          "title": "Nonfarm Business Sector: Labor Share for All Workers (indice 2017 = 100)",
+          "date": "2026-07-01",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Série lue le 07/12/2026 : 93,729 au 3e trimestre 2026, plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
+        },
+        {
+          "url": "https://www.minneapolisfed.org/article/2026/have-us-consumers-gone-k-shaped-a-review-of-the-data",
+          "author": "Fed de Minneapolis ; estimations Moody's Analytics et BLS (Consumer Expenditure Survey) citées par la presse",
+          "title": "Have US consumers gone K-shaped? A review of the data",
+          "date": "2026",
+          "reading": "a_relire",
+          "consulted": "2026-12-07",
+          "note": "Lu par recherche le 07/12/2026, page non relue : Moody's estime à 45,8 % la part des 10 % aux plus hauts revenus dans la consommation américaine (49,2 % avant révision de méthode) ; l'enquête BLS donne 22,9 % en 2024. Estimation contestée."
+        },
+        {
+          "url": "https://www.iif.com/Publications/ID/6672",
+          "author": "Institute of International Finance",
+          "title": "Global Debt Monitor (2026)",
+          "date": "2026-09",
+          "reading": "a_relire",
+          "consulted": "2026-12-07",
+          "note": "Lu par recherche le 07/12/2026, rapport non relu : dette mondiale au-delà de 365 000 Md$ au 1er semestre 2026, hausse portée par les États et les entreprises (IA, défense) ; dette des ménages stable vers 72 % du PIB fin 2025."
+        }
+      ],
+      "tracking": [
+        {
+          "date": "2026-12-07",
+          "verdict": "non_mesurable",
+          "observation": "Signaux contrastés : part du travail au plus bas aux États-Unis, mais pas de choc de demande ; consommation en K selon Moody's, pas selon l'enquête officielle. L'érosion du milieu n'est pas mesurée en tant que telle.",
+          "cap_indicator": null,
+          "source": null
+        }
+      ],
+      "links": {
+        "cap_indicators": [],
+        "functions": [
+          "f-direction"
+        ],
+        "blind_spots": []
+      },
+      "attribution_check": null,
+      "added": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR"
+      },
+      "changes": [],
+      "note": "Ni krach ni prospérité partagée : le milieu (le col blanc médian, l'expertise codifiable) s'érode sans événement assez spectaculaire pour déclencher une réaction. Quatre soupapes retardent le choc de demande : la dette, la hausse du prix des actifs, une redistribution forcée mais tardive, l'apparition de nouveaux besoins. Chemin qui mène vers l'issue A (SC-149) ou B (SC-150). Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
+      "audit": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR",
+        "level": "premier_passage",
+        "criteria": {
+          "source": 1,
+          "ampleur": 3,
+          "proximite": 1.0,
+          "concordance": 1.5
+        },
+        "ranking_value": 52.5,
+        "polarity": "neg",
+        "note": "Hypothèse de l'observatoire, classée sans faveur. Chemin plausible mais mesures de consommation divergentes selon la source."
+      }
+    },
+    {
+      "id": "SC-149",
+      "theme": "Société",
+      "title": "La masse redevient le moteur",
+      "reference_lead": "Clément Richin, hypothèse de l'observatoire",
+      "status": "audited_first_pass",
+      "rank": 125,
+      "probability": null,
+      "primary_sources": [
+        {
+          "url": null,
+          "cap_document": "docs/contexte-cap/references/2026-12-07-monde-d-en-haut-monde-d-en-bas.md",
+          "author": "Clément Richin",
+          "title": "Thèse de l'observatoire",
+          "date": "2026-12-07",
+          "reading": "primaire",
+          "consulted": "2026-12-07"
+        }
+      ],
+      "historical_audit": null,
+      "horizon": null,
+      "signals": [
+        "2026-12-07 · Correctif proposé par la théorie : selon un modèle (prépublication, non mesuré), seule une taxe sur l'automatisation arrête la course qui érode la demande ; transferts et actionnariat salarié n'y suffisent pas forcément. — Falk et Tsoukalas, « The AI Layoff Trap » (arXiv, 21/03/2026)",
+        "2026-12-07 · Une entreprise d'IA propose un fonds public de richesse versant des dividendes aux citoyens et des taxes liées au travail automatisé ; idées de discussion, pas décisions. — OpenAI, « Industrial Policy for the Intelligence Age » (06/04/2026, via presse)",
+        "2026-12-07 · Le public américain soutient le revenu universel (47,9 % pour, 30,3 % contre), à l'inverse des économistes. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
+      ],
+      "counterevidence": [
+        "2026-12-07 · Peu probable à court terme selon les experts : probabilité de mise en œuvre d'un revenu universel jugée à 0,4 % par les économistes, 5 % par le public ; aucune taxe dédiée à l'automatisation adoptée par un pays trouvée en décembre 2026. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
+      ],
+      "impacts": {
+        "individual": null,
+        "public": null,
+        "private": null
+      },
+      "title_fr": "La masse redevient le moteur",
+      "title_en": "The many become the engine again",
+      "author_type": "observatory_hypothesis",
+      "secondary_sources": [
+        {
+          "url": "https://arxiv.org/abs/2603.20617",
+          "author": "Brett Hemenway Falk (University of Pennsylvania) | Gerry Tsoukalas (Boston University)",
+          "title": "The AI Layoff Trap (arXiv 2603.20617)",
+          "date": "2026-03-21",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé lu sur arXiv. Modèle de théorie des jeux, prépublication : mécanisme démontré dans le modèle, aucune mesure."
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-04-06/openai-advocates-electric-grid-safety-net-spending-for-new-ai-era",
+          "author": "OpenAI (rapporté par Bloomberg et la presse)",
+          "title": "Industrial Policy for the Intelligence Age: Ideas to Keep People First",
+          "date": "2026-04-06",
+          "reading": "a_relire",
+          "consulted": "2026-12-07",
+          "note": "Lu par recherche le 07/12/2026, document original non relu : fonds public de richesse versant des dividendes aux citoyens, taxes liées au travail automatisé, filet social automatique en cas de hausse du chômage. Idées, pas décisions."
+        },
+        {
+          "url": "https://forecastingresearch.org/pdf/economic-effects-of-ai.pdf",
+          "author": "Ezra Karger, Otto Kuusela et al. (Forecasting Research Institute, Fed de Chicago, Yale, Stanford, Penn)",
+          "title": "Forecasting the Economic Effects of AI (v1.1 ; NBER w35046)",
+          "date": "2026-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Rapport lu le 07/12/2026 : 69 économistes, 52 experts de l'IA, 38 superprévisionnistes et un échantillon du public ; prévisions pour les États-Unis, 2030 et 2050, sans condition et selon trois scénarios de progrès de l'IA."
+        }
+      ],
+      "tracking": [
+        {
+          "date": "2026-12-07",
+          "verdict": "non_mesurable",
+          "observation": "Non réalisée : aucune taxe sur l'automatisation ni fonds de dividende national adopté trouvé ; propositions en débat (OpenAI, théorie).",
+          "cap_indicator": null,
+          "source": null
+        }
+      ],
+      "links": {
+        "cap_indicators": [],
+        "functions": [
+          "f-direction"
+        ],
+        "blind_spots": []
+      },
+      "attribution_check": null,
+      "added": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR"
+      },
+      "changes": [],
+      "note": "Issue A : redistribution qui rend à la masse un vrai pouvoir d'achat et un statut (taxation des capteurs de valeur, transferts, emplois, parts de capital). La logique de Ford se reconstitue : payer assez pour que l'on achète. Possible, mais par choix politique, pas mécaniquement. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
+      "audit": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR",
+        "level": "premier_passage",
+        "criteria": {
+          "source": 1,
+          "ampleur": 3,
+          "proximite": 1.0,
+          "concordance": 1.5
+        },
+        "ranking_value": 52.5,
+        "polarity": "pos",
+        "note": "Hypothèse de l'observatoire, classée sans faveur. Dépend de choix politiques ; aucune trajectoire mesurée ne la montre engagée."
+      }
+    },
+    {
+      "id": "SC-150",
+      "theme": "Société",
+      "title": "Deux étages : le monde d'en haut et le monde d'en bas",
+      "reference_lead": "Clément Richin, hypothèse de l'observatoire",
+      "status": "audited_first_pass",
+      "rank": 126,
+      "probability": null,
+      "primary_sources": [
+        {
+          "url": null,
+          "cap_document": "docs/contexte-cap/references/2026-12-07-monde-d-en-haut-monde-d-en-bas.md",
+          "author": "Clément Richin",
+          "title": "Thèse de l'observatoire",
+          "date": "2026-12-07",
+          "reading": "primaire",
+          "consulted": "2026-12-07"
+        }
+      ],
+      "historical_audit": null,
+      "horizon": null,
+      "signals": [
+        "2026-12-07 · Si l'IA progresse vite, les économistes prévoient 80 % du patrimoine américain aux 10 % les plus riches en 2050, plus haut niveau depuis la fin des années 1930, et une part du travail à 45 % ; les experts de l'IA la voient à 40 %. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
+        "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,7 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)"
+      ],
+      "counterevidence": [
+        "2026-12-07 · Scénario rapide jugé le moins probable : 14 % pour les économistes, 12,6 % pour les superprévisionnistes, 18,1 % pour le public (capacités atteintes d'ici 2030). Même dans ce cas, le revenu médian des ménages continue de monter dans leurs prévisions et les niveaux d'inégalité ont des précédents historiques. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
+        "2026-12-07 · Objection de Clément (24/06/2026) : sans consommation de masse, pas de croissance ; l'accumulation durable exige une demande finale large (logique de Ford). Selon un modèle, la course à l'automatisation nuit aussi aux propriétaires. — Falk et Tsoukalas (arXiv, 2026)"
+      ],
+      "impacts": {
+        "individual": null,
+        "public": null,
+        "private": null
+      },
+      "title_fr": "Deux étages : le monde d'en haut et le monde d'en bas",
+      "title_en": "Two floors: the world above and the world below",
+      "author_type": "observatory_hypothesis",
+      "secondary_sources": [
+        {
+          "url": "https://forecastingresearch.org/pdf/economic-effects-of-ai.pdf",
+          "author": "Ezra Karger, Otto Kuusela et al. (Forecasting Research Institute, Fed de Chicago, Yale, Stanford, Penn)",
+          "title": "Forecasting the Economic Effects of AI (v1.1 ; NBER w35046)",
+          "date": "2026-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Rapport lu le 07/12/2026 : 69 économistes, 52 experts de l'IA, 38 superprévisionnistes et un échantillon du public ; prévisions pour les États-Unis, 2030 et 2050, sans condition et selon trois scénarios de progrès de l'IA."
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/PRS85006173",
+          "author": "U.S. Bureau of Labor Statistics (via FRED)",
+          "title": "Nonfarm Business Sector: Labor Share for All Workers (indice 2017 = 100)",
+          "date": "2026-07-01",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Série lue le 07/12/2026 : 93,729 au 3e trimestre 2026, plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
+        },
+        {
+          "url": "https://arxiv.org/abs/2603.20617",
+          "author": "Brett Hemenway Falk (University of Pennsylvania) | Gerry Tsoukalas (Boston University)",
+          "title": "The AI Layoff Trap (arXiv 2603.20617)",
+          "date": "2026-03-21",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé lu sur arXiv. Modèle de théorie des jeux, prépublication : mécanisme démontré dans le modèle, aucune mesure."
+        }
+      ],
+      "tracking": [
+        {
+          "date": "2026-12-07",
+          "verdict": "non_mesurable",
+          "observation": "Non réalisée et non mesurable aujourd'hui : la part du travail baisse, mais ni découplage entre deux économies ni plancher de subsistance généralisé ne sont observés.",
+          "cap_indicator": null,
+          "source": null
+        }
+      ],
+      "links": {
+        "cap_indicators": [],
+        "functions": [
+          "f-direction"
+        ],
+        "blind_spots": []
+      },
+      "attribution_check": null,
+      "added": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR"
+      },
+      "changes": [],
+      "note": "Issue B : l'élite possède l'infrastructure productive (calcul, énergie, foncier, données) et vit de rentes ; une mince couche d'intendants fait tourner les systèmes ; la masse, plus nécessaire ni pour produire ni pour acheter, est maintenue à un plancher. Deux économies qui ne communiquent plus : le bas n'alimente plus le haut, le haut n'a plus besoin du bas. Images : Zalem au-dessus de la Décharge (Gunnm, Yukito Kishiro, 1990) ; la station Elysium au-dessus de la Terre (Elysium, Neill Blomkamp, 2013). Le « néo-féodalisme numérique » est cette issue. Objection de Clément : des rentiers qui se vendent entre eux ne font pas une économie de croissance ; B serait stagnante ou transitoire. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
+      "audit": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR",
+        "level": "premier_passage",
+        "criteria": {
+          "source": 1,
+          "ampleur": 3,
+          "proximite": 1.0,
+          "concordance": 1.5
+        },
+        "ranking_value": 52.5,
+        "polarity": "neg",
+        "note": "Hypothèse de l'observatoire, classée sans faveur. Issue extrême du spectre ; seules les prévisions conditionnelles au scénario rapide s'en approchent."
       }
     }
   ],
@@ -21312,18 +21752,6 @@
       "summary": "SC-135 et SC-124 : chiffres africains et absence de mesure publique de l'IA en Afrique reliés (passe Afrique). Aucune probabilité changée."
     },
     {
-      "date": "2026-12-06",
-      "version": "0.5",
-      "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
-      "summary": "SC-027, SC-061 et SC-146 : Amazon Ergo (poids ouverts, 1 100 milliards de paramètres, 1er décembre 2026) relié. Aucune probabilité changée."
-    },
-    {
-      "date": "2026-12-06",
-      "version": "0.5",
-      "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
-      "summary": "SC-093 et SC-115 : chiffre publicitaire de ChatGPT annualisé sur une journée et revenu d'OpenAI stable à 50 milliards de dollars annualisés reliés. Aucune probabilité changée."
-    },
-    {
       "date": "2026-12-07",
       "version": "0.5",
       "by": "Claude (Anthropic), recherche « construire ou acheter » demandée par Clément le 07/12/2026, par PR",
@@ -21344,8 +21772,32 @@
     {
       "date": "2026-12-07",
       "version": "0.5",
+      "by": "Claude (Anthropic), article transmis par Clément le 07/12/2026 (reel Instagram), par PR",
+      "summary": "SC-019, SC-017 : « The AI Layoff Trap » (Falk et Tsoukalas, arXiv, 21/03/2026). Modèle théorique, prépublication, rien de mesuré ; objection de la réinjection notée. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
       "by": "Claude (Anthropic), bases du discours du MI6, question de Clément du 07/12/2026, par PR",
       "summary": "SC-005 et SC-126 : sur quoi s'appuie le discours du MI6 (seuils d'automatisation de la R&D déclarés par Anthropic et OpenAI, METR, revue FRI ; cyber range Zero Energy de l'AISI). Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR",
+      "summary": "Ajout de SC-147 à SC-150, spectre « monde d'en haut, monde d'en bas » (statu quo concentré, polarisation lente, issue A, issue B), hypothèses signées de Clément tirées de ses échanges d'avril et juin 2026. Sources : Forecasting Research Institute (mai 2026), BLS, arXiv 2603.20617 ; Moody's, OpenAI, IIF à relire. Aucune probabilité attribuée ni changée."
+    },
+    {
+      "date": "2026-12-06",
+      "version": "0.5",
+      "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
+      "summary": "SC-027, SC-061 et SC-146 : Amazon Ergo (poids ouverts, 1 100 milliards de paramètres, 1er décembre 2026) relié. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-06",
+      "version": "0.5",
+      "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
+      "summary": "SC-093 et SC-115 : chiffre publicitaire de ChatGPT annualisé sur une journée et revenu d'OpenAI stable à 50 milliards de dollars annualisés reliés. Aucune probabilité changée."
     }
   ],
   "ranking": {
