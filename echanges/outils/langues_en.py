@@ -201,7 +201,8 @@ def main():
         if en in pages:
             fr_vers_en[fr] = en
 
-    # 1. Pages à créer : traduites en entier, sinon pas publiées.
+    # 1. Pages à créer : traduites en entier (mode strict), sinon pas publiées.
+    T.STRICT = True
     manquants, creees = {}, {}
     for fr in francaises:
         if fr in fr_vers_en or fr in EXCLUES:
@@ -214,8 +215,11 @@ def main():
             for k, v in manque.items():
                 manquants.setdefault(k, set()).update(v)
             continue
+        # Le logo garde le nom propre « Bascule IA ».
+        traduit = re.sub(r'(class="bascule-logo"[^>]*>\s*Bascule\s*<b>)AI(</b>)', r'\1IA\2', traduit)
         creees[en] = traduit
         fr_vers_en[fr] = en
+    T.STRICT = False
     pages |= set(creees)
     en_vers_fr = {v: k for k, v in fr_vers_en.items()}
 

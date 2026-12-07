@@ -42,7 +42,16 @@ def charger():
     return m.get('fr_en', {}), m.get('remplacer_en', {}), motifs
 
 
+# Mode strict (pages anglaises créées depuis le français, langues_en.py) : tout texte qui contient
+# des mots est réputé à traduire, sauf codes, adresses et nombres ; un nom propre identique en
+# anglais est inscrit tel quel dans la mémoire.
+STRICT = False
+NEUTRE = re.compile(r"(?:https?://\S+|[\w.+-]+@[\w.-]+|[A-Z0-9][A-Z0-9_./§:-]*|[^A-Za-zÀ-ÿ]+|[^A-Za-zÀ-ÿ]*\b[A-Z]{2,}[0-9-][A-Z0-9_-]*\b[^A-Za-zÀ-ÿ]*)")
+
+
 def est_francais(n):
+    if STRICT:
+        return not NEUTRE.fullmatch(n)
     n = re.sub(r'Clément R(?:ichin|ICHIN)|\bet al\.|Banque de France|Direction générale du Trésor|Trésor-Éco|Journal du Net', '', n)
     return bool(FRANCAIS.search(n) and re.search('[A-Za-zÀ-ÿ]{3}', n))
 
