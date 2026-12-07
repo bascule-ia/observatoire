@@ -514,7 +514,9 @@
         "as_stated": "pas de date chez Bostrom ; experts interrogés : 10 % d'IA de niveau humain en 2022, 50 % en 2040, 90 % en 2075, puis superintelligence dans les 30 ans",
         "stated_by": "auteur, à relire"
       },
-      "signals": [],
+      "signals": [
+        "2026-12-07 · Pour la première fois, la cheffe d'un grand service de renseignement parle d'une auto-amélioration récursive « imminente » : il faut, dit-elle, des mécanismes pour que les capacités de l'IA ne dépassent pas notre capacité à les superviser ou à les contrôler. Déclaration, pas mesure ; aucune donnée publiée à l'appui. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
+      ],
       "counterevidence": [],
       "impacts": {
         "individual": null,
@@ -569,6 +571,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0275) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "author": "Blaise Metreweli, cheffe du SIS (MI6)",
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 (Forum de Doha)",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
         }
       ],
       "tracking": [
@@ -595,6 +606,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, probability, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
         }
       ],
       "audit": {
@@ -890,7 +906,8 @@
         "2026-12-05 · Bascule de l'usage en six mois : plus de 40 % des pull requests sur GitHub commencent par un premier jet d'agent en septembre 2026, contre 17 % en mars (110 millions en septembre, environ six fois mars) ; acceptées aussi souvent que les autres (90 % fusionnées en deux semaines contre 86 %). Demandes, pas lignes de code ; agents détectés seulement. — GitHub, Octoverse 2026 (28/10/2026)",
         "2026-12-05 · L’institution publique de référence décrit explicitement le passage à un modèle où l’IA exécute et l’humain relit. — AI4SE 行业现状调查报告（2026 年） (中国信息通信研究院人工智能研究所 (auteurs individuels non nommés), 2026-03 (daté « 2026年3月 » ; PDF mis en ligne dans le dossier 202604, fichier du 2026-04-02) ; DOC-VEI-0304)",
         "2026-12-05 · L’objectif affiché est le développement autonome « au niveau du projet et du processus complet » par des agents. — 工业和信息化部关于印发《“人工智能+软件”专项行动实施方案》的通知（工信部信发〔2026〕209号） (工业和信息化部 (MIIT), 2026-09-02 (date de rédaction officielle) ; mis en ligne sur gov.cn le 2026-09-11 ; DOC-VEI-0305)",
-        "2026-12-05 · Il propose des « effectifs d'agents IA » par domaine qui se substitueraient à des dépenses de main-d'œuvre. — India's Technology Services – Reimagination Ahead (NITI Frontier Tech Hub, avec un conseil d'experts (Persistent, Genpact, Tech Mahindra, KPIT, NASSCOM, McKinsey, Goldman Sachs), 2026-02 ; DOC-VEI-0322)"
+        "2026-12-05 · Il propose des « effectifs d'agents IA » par domaine qui se substitueraient à des dépenses de main-d'œuvre. — India's Technology Services – Reimagination Ahead (NITI Frontier Tech Hub, avec un conseil d'experts (Persistent, Genpact, Tech Mahindra, KPIT, NASSCOM, McKinsey, Goldman Sachs), 2026-02 ; DOC-VEI-0322)",
+        "2026-12-07 · 26 des 31 organisations qui ont rendu compte au cadre de transparence du G7 (HAIP 2.0, juin-septembre 2026) développent ou déploient des agents. Échantillon volontaire, pas représentatif. — OECD.AI, Inside AI risk management (23/11/2026)"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Brookings (3/12/2026) : les compagnons conversationnels à IA pour jeunes enfants posent un risque de dépendance affective et de remplacement des interactions humaines ; 12 États américains ont adopté des garde-fous pour les mineurs, mais sans évaluation des effets sur le développement. — Not all AI is created equal: What policy for young children should ask (Sweta Shah | Kathy Hirsh-Pasek, 2026-12-03 ; DOC-VEI-0257)",
@@ -1105,6 +1122,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0362) : fragilise le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://oecd.ai/en/wonk/inside-ai-ri%73k-management-early-insights-from-the-haip-2-0-reporting-framework",
+          "author": "Sara Rendtorff-Smith, Lucia Russo, Eunseo Dana Choi (OECD.AI)",
+          "title": "Inside AI risk management: early insights from the HAIP 2.0 reporting framework",
+          "date": "2026-11-23",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Billet lu : 31 rapports volontaires (juin-sept. 2026), 9 pays ; échantillon volontaire, déclaratif."
         }
       ],
       "tracking": [
@@ -1136,6 +1162,11 @@
           "date": "2026-12-05",
           "by": "Claude (Anthropic), mise à jour après la remarque de Clément du 05/12/2026 (études antérieures datées), par PR",
           "what": "signals, secondary_sources"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
         }
       ],
       "audit": {
@@ -7204,7 +7235,8 @@
         "2026-12-06 · États-Unis face à la Chine, déclaré : Amazon Ergo est présenté comme le meilleur modèle ouvert américain pour le code, mais dans le tableau d'Amazon lui-même Kimi K3.1 Pro (Moonshot) reste devant sur 8 des 9 bancs publics (DeepSWE 77,9 contre 74,2). — Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License (Amazon Frontier Model Research, 2026-12-01 ; DOC-VEI-0389)"
       ],
       "counterevidence": [
-        "2026-12-05 · Nuance : DeepSeek lui-même reconnaît un écart avec le meilleur modèle américain en mode réflexion : rattrapage rapide mais pas parité revendiquée. — DeepSeek-V4 预览版发布 ; DeepSeek V4.1 Flash：更强、更快、更普惠 (DeepSeek, 2026-04-24 (V4 préversion) ; 2026-09-10 (V4.1 Flash) ; DOC-VEI-0306)"
+        "2026-12-05 · Nuance : DeepSeek lui-même reconnaît un écart avec le meilleur modèle américain en mode réflexion : rattrapage rapide mais pas parité revendiquée. — DeepSeek-V4 预览版发布 ; DeepSeek V4.1 Flash：更强、更快、更普惠 (DeepSeek, 2026-04-24 (V4 préversion) ; 2026-09-10 (V4.1 Flash) ; DOC-VEI-0306)",
+        "2026-12-07 · Malgré la rivalité, le MI6 appelle à parler avec la Chine sur l'IA : lignes de crise, signalement des incidents, tests et évaluation, et principe partagé que les humains gardent le contrôle ; il reconnaît que les laboratoires chinois sont en pointe sur les modèles ouverts. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
       ],
       "impacts": {
         "individual": null,
@@ -7286,6 +7318,15 @@
           "reading": "primaire",
           "consulted": "2026-12-06",
           "note": "Vérification du 6 décembre 2026, lu en source primaire (DOC-VEI-0389) : nuance le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "author": "Blaise Metreweli, cheffe du SIS (MI6)",
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 (Forum de Doha)",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
         }
       ],
       "tracking": [
@@ -7317,6 +7358,11 @@
           "date": "2026-12-06",
           "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
           "what": "signals, secondary_sources (Amazon Ergo)"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
         }
       ],
       "audit": {
@@ -7765,12 +7811,15 @@
         "2026-12-05 · 58 % des entreprises définissent la souveraineté par l'application du droit local aux données quel que soit le fournisseur, tout en voulant garder l'accès aux technologies mondiales. — Unlocking the UAE's AI Potential 2026 (Strand Partners (pour Amazon Web Services), 2026-09-29 ; DOC-VEI-0344)",
         "2026-12-05 · Le Vietnam fait de l'infrastructure nationale d'IA (données, calcul) une infrastructure stratégique, par une loi votée à 98,8 %. — Quốc hội thông qua Luật Trí tuệ nhân tạo (Báo Đại biểu Nhân dân, 2025-12-10 ; DOC-VEI-0354)",
         "2026-12-05 · La stratégie fait de la rétention des données sur le territoire et d'un centre de données national un pilier. — Egypt National Artificial Intelligence Strategy – Second Edition (2025-2030) (Conseil national de l'IA (NCAI), 2025 ; DOC-VEI-0375)",
-        "2026-12-05 · 65 % des entreprises d'IA africaines déclarent le cloud et le calcul, surtout hébergés à l'étranger, comme premier coût. — AI Made in Africa: Voices from AI businesses across Africa (Abraham Kuuku Sam | Yonas Gebremichael Difer | Saba Tiku Beyene | Hangyul Lee-Song | Keertana Anandraj | Brian Muriiki | Audrey Chebet | Faith Omoniyi, 2026-10 ; DOC-VEI-0382)"
+        "2026-12-05 · 65 % des entreprises d'IA africaines déclarent le cloud et le calcul, surtout hébergés à l'étranger, comme premier coût. — AI Made in Africa: Voices from AI businesses across Africa (Abraham Kuuku Sam | Yonas Gebremichael Difer | Saba Tiku Beyene | Hangyul Lee-Song | Keertana Anandraj | Brian Muriiki | Audrey Chebet | Faith Omoniyi, 2026-10 ; DOC-VEI-0382)",
+        "2026-12-07 · Israël ouvre le calcul national aux entreprises : bons de réduction de 30 % sur le supercalculateur national, exploité par Nebius, avec 688 puces B200 par mois jusqu'en avril 2029 et 512 B300 jusqu'à fin 2027 pour l'ensemble des candidats. — Israel Innovation Authority, appel ouvert le 08/10/2026",
+        "2026-12-07 · Grèce : l'usine d'IA Pharos (supercalculateur DAEDALUS, programme EuroHPC) ouvre calcul, données et modèles aux chercheurs, au secteur public, aux startups et aux PME (santé, culture et langue, durabilité). — EuroHPC JU, fiche Pharos ; plan IA grec"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Le Shift conteste que l'accueil de capacités de calcul sur le territoire renforce à lui seul la souveraineté : 9 % de la puissance réservée est portée par des acteurs français spécialisés. — Déploiement actuel et à venir des centres de données en France entre 2024 et 2050 — Enjeux énergétiques, climatiques et sociétaux (note d'analyse) (Pauline Denis, 2026-11-26 ; DOC-VEI-0279)",
         "2026-12-05 · Nuance : Des modèles chinois plus petits atteignent des scores de code comparables, ce qui réduit l'avantage de calcul brut. — MiniMax-M3.1-Flash — model card (README) (MiniMax, 2026-10-17 ; DOC-VEI-0333)",
-        "2026-12-05 · Nuance : Le recul de 8,3 % des postes de développeurs suggère une dépendance croissante à des outils conçus ailleurs. — Two Futures for Jobs in an AI era — 2026 Global AI Jobs Barometer: South Africa Analysis (PwC, 2026-06-09 ; DOC-VEI-0356)"
+        "2026-12-05 · Nuance : Le recul de 8,3 % des postes de développeurs suggère une dépendance croissante à des outils conçus ailleurs. — Two Futures for Jobs in an AI era — 2026 Global AI Jobs Barometer: South Africa Analysis (PwC, 2026-06-09 ; DOC-VEI-0356)",
+        "2026-12-07 · Souveraineté partielle : le supercalculateur national israélien est exploité par une entreprise privée, et l'effet de ces accès subventionnés sur l'innovation n'est pas mesuré. — Israel Innovation Authority (08/10/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -8005,6 +8054,24 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe Afrique du 5 décembre 2026, lu en source primaire (DOC-VEI-0382) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://innovationisrael.org.il/en/calls_for_proposal/usage-vourchers-nebius/",
+          "author": "Israel Innovation Authority",
+          "title": "Usage Vouchers for Nebius R&D Labs",
+          "date": "2026-10-08",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Appel lu le 07/12/2026 dans le navigateur (le site refuse curl) ; dépôt jusqu'au 10/12/2026."
+        },
+        {
+          "url": "https://www.eurohpc-ju.europa.eu/ai-factories/greece_en",
+          "author": "EuroHPC JU",
+          "title": "AI Factories : Greece (Pharos)",
+          "date": "",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Fiche lue : hub ouvert aux chercheurs, au secteur public, aux startups et PME ; calcul sur le supercalculateur DAEDALUS ; projet phare du plan IA grec."
         }
       ],
       "tracking": [
@@ -8031,6 +8098,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
         }
       ],
       "audit": {
@@ -9226,7 +9298,8 @@
       "horizon": null,
       "signals": [
         "2026-12-05 · Si l'œil humain ne distingue plus les images générées des photos, la preuve par l'image s'affaiblit : matière directe pour une crise de la vérité. — People spot AI-generated images from recent models 54% of the time, close to chance (Luke Emberson | Amreeta Das, 2026-12-03 ; DOC-VEI-0247)",
-        "2026-12-05 · L'IA générative devient un moyen d'accès à l'information et d'aide au vote, ce qui pose des défis au débat public. — Protéger sans empêcher : nos vulnérabilités à l'ère de l'IA générative (rapport de la Commission « IA générative et vulnérabilités ») (Amine Benyamina | Raphaël Gaillard | Serena Villata, 2026-11-16 ; DOC-VEI-0296)"
+        "2026-12-05 · L'IA générative devient un moyen d'accès à l'information et d'aide au vote, ce qui pose des défis au débat public. — Protéger sans empêcher : nos vulnérabilités à l'ère de l'IA générative (rapport de la Commission « IA générative et vulnérabilités ») (Amine Benyamina | Raphaël Gaillard | Serena Villata, 2026-11-16 ; DOC-VEI-0296)",
+        "2026-12-07 · Le MI6 prévoit une guerre cognitive accrue : la Russie augmente fortement son budget de désinformation et l'IA permet une manipulation personnalisée à grande échelle ; exemple cité, une fausse histoire sur le Premier ministre britannique et le président Macron la semaine du discours. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Un scénario favorable est aussi évoqué : une information mieux adaptée pour des communautés négligées. — Are AI agents about to take over the internet? What newsrooms can do now (Marina Adami, 2026-11-25 ; DOC-VEI-0290)"
@@ -9302,6 +9375,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0303) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "author": "Blaise Metreweli, cheffe du SIS (MI6)",
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 (Forum de Doha)",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
         }
       ],
       "tracking": [
@@ -9328,6 +9410,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
         }
       ],
       "audit": {
@@ -11289,9 +11376,12 @@
       "historical_audit": null,
       "horizon": null,
       "signals": [
-        "2026-12-05 · L'affaiblissement de la surveillabilité des agents réduit une des principales protections contre des comportements non autorisés. — How AI systems are becoming harder to monitor (AI Security Institute (Royaume-Uni), 2026-12-02 ; DOC-VEI-0280)"
+        "2026-12-05 · L'affaiblissement de la surveillabilité des agents réduit une des principales protections contre des comportements non autorisés. — How AI systems are becoming harder to monitor (AI Security Institute (Royaume-Uni), 2026-12-02 ; DOC-VEI-0280)",
+        "2026-12-07 · Le MI6 demande trois choses aux laboratoires, de la Silicon Valley à Shanghai : des tests indépendants avant la sortie, pas après, y compris pour les modèles ouverts (« un modèle publié ne se rappelle pas ») ; la priorité aux défenseurs quand un modèle a une capacité offensive sérieuse ; un humain responsable au point de décision, l'autonomie accordée par paliers. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
       ],
-      "counterevidence": [],
+      "counterevidence": [
+        "2026-12-07 · Les dirigeants des laboratoires de pointe se sont engagés à garder une supervision humaine, engagement que le MI6 salue en demandant qu'il devienne concret ; le Royaume-Uni veut en faire un chantier de sa présidence du G20 en 2027. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -11327,6 +11417,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0280) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "author": "Blaise Metreweli, cheffe du SIS (MI6)",
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 (Forum de Doha)",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
         }
       ],
       "tracking": [
@@ -11353,6 +11452,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
         }
       ],
       "audit": {
@@ -12462,9 +12566,13 @@
       "historical_audit": null,
       "horizon": null,
       "signals": [
-        "2026-12-01 · Les politiques du travail restent celles d'avant l'IA. — Recent policy developments on AI in the labour market (OECD AI Papers, No. 63) (OECD (auteur collectif), 2026-07-24 ; DOC-VEI-0130)"
+        "2026-12-01 · Les politiques du travail restent celles d'avant l'IA. — Recent policy developments on AI in the labour market (OECD AI Papers, No. 63) (OECD (auteur collectif), 2026-07-24 ; DOC-VEI-0130)",
+        "2026-12-07 · Les États décident avant de mesurer : seuls 10 des 36 pays de l'OCDE couverts (28 %) déclarent une mesure, même partielle, de l'impact de leurs cas d'usage IA, alors que 50 % disent adopter l'IA sur la foi de gains d'efficacité attendus. 4 pays sur 36 mesurent l'effet à l'échelle d'un secteur, 6 sur 36 pour l'ensemble de l'État ou pour la société. Aucun État n'a mesuré de façon systématique la contribution globale de l'IA. — OCDE, Digital Government Outlook 2026 (15/06/2026) ; The Case for Measuring the Impact of AI in Government (30/11/2026)",
+        "2026-12-07 · Ce qu'on suit, ce sont les engagements, pas les effets : le Royaume-Uni déclare avoir tenu ses engagements sur 38 des 50 actions de son plan IA, avec un tableau de bord par action ; il ne dit pas ce que ces actions ont changé. — DSIT, AI Opportunities Action Plan: One Year On (29/01/2026)"
       ],
-      "counterevidence": [],
+      "counterevidence": [
+        "2026-12-07 · Des États commencent à mesurer : l'Australie et le Royaume-Uni ont évalué leurs essais de Copilot à l'échelle de l'administration, et le Royaume-Uni a publié un guide d'évaluation d'impact de l'IA (2024, mis à jour en juillet 2025). L'OCDE recommande de faire de la mesure une condition d'approbation et de financement. — OCDE, Digital Government Outlook 2026 ; The Case for Measuring… (30/11/2026)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -12500,6 +12608,33 @@
           "reading": "a_relire",
           "consulted": "2026-12-01",
           "note": "Veille du 1er décembre 2026 (DOC-VEI-0130) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/digital-government-outlook_4585678e/0496b2bc-en.pdf",
+          "author": "OCDE",
+          "title": "Digital Government Outlook 2026: From Foundations to Transformational Impact (chapitre 4)",
+          "date": "2026-06-15",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "PDF lu : 10/36 (28 %) mesurent un impact ; 4/36 à l'échelle d'un secteur, 6/36 pour l'ensemble de l'État ou la société ; 50 % décident d'adopter sur la foi de gains attendus ; 14/36 évaluent les risques avant déploiement, 11/36 auditent après, 6/36 ont un registre public des algorithmes."
+        },
+        {
+          "url": "https://doi.org/10.1787/6d9fd0b9-en",
+          "author": "OCDE, Direction de la gouvernance publique (Jamie Berryhill parmi les auteurs selon le panel ; liste non relue)",
+          "title": "The Case for Measuring the Impact of Artificial Intelligence in Government",
+          "date": "2026-11-30",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé, synthèse et avant-propos lus le 07/12/2026 dans le navigateur (oecd.org refuse curl) : 10 des 36 pays de l'OCDE couverts par le Digital Government Index 2025 (28 %) déclarent une mesure d'impact de leurs cas d'usage IA ; enquête Confiance 2026 : environ 4 personnes sur 10 ont une opinion positive de l'usage de l'IA par l'État."
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-one-year-on",
+          "author": "Department for Science, Innovation and Technology (Royaume-Uni)",
+          "title": "AI Opportunities Action Plan: One Year On",
+          "date": "2026-01-29",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Page lue : engagements tenus sur 38 des 50 actions (déclaré) ; tableau de bord de suivi par action."
         }
       ],
       "tracking": [
@@ -12532,6 +12667,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
         }
       ],
       "note": "Les durées d'amortissement, de retour sur investissement et de validité des compétences reposent sur une stabilité que l'IA remet en cause ; décisions prises avec des repères devenus faux.",
@@ -14603,7 +14743,8 @@
         "2026-12-05 · 29,6 % de la population occupée brésilienne est exposée à l'IA générative, soit plus d'un travailleur sur quatre. — Inteligência artificial generativa e mercado de trabalho no Brasil: evidências iniciais sobre ocupação e renda (Daniel Duque, 2026-04-27 ; DOC-VEI-0338)",
         "2026-12-05 · Le rapport conclut à une complémentarité plutôt qu’à un remplacement (2,6 % des emplois automatisables contre 15,2 % augmentables). — Africa Economic Update, October 2026: Building AI Readiness — Executive Summary (Banque mondiale, Bureau de l’économiste en chef Afrique, 2026-10-06 ; DOC-VEI-0355)",
         "2026-12-05 · Les métiers exposés se transforment (nouvelles compétences) sans baisse spécifique des offres. — Two Futures for Jobs in an AI era — 2026 Global AI Jobs Barometer: South Africa Analysis (PwC, 2026-06-09 ; DOC-VEI-0356)",
-        "2026-12-05 · Seuls 3 % citent la réduction des effectifs comme raison d’investir dans l’IA : la transformation l’emporte sur le remplacement déclaré. — Africa talent trends 2026 (ACCA, 2026-05-14 ; DOC-VEI-0357)"
+        "2026-12-05 · Seuls 3 % citent la réduction des effectifs comme raison d’investir dans l’IA : la transformation l’emporte sur le remplacement déclaré. — Africa talent trends 2026 (ACCA, 2026-05-14 ; DOC-VEI-0357)",
+        "2026-12-07 · Daté (données 2024) : 7 membres de LinkedIn sur 1 000 ont un profil d'ingénierie IA, +130 % depuis 2016 ; les compétences d'usage de l'IA (ChatGPT, Copilot) ont crû de 600 % en un an ; la part d'hommes ayant ces compétences d'ingénierie dépasse de 74 % celle des femmes. Profils déclarés, pas l'ensemble du marché du travail ni une preuve d'effet sur l'emploi. — Rosie Hood, LinkedIn, sur OECD.AI (22/05/2025)"
       ],
       "counterevidence": [
         "2026-12-04 · Pour ces indépendants, l'effet observé est une perte de missions et de revenus, pas une transformation. — The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market (Xiang Hui | Oren Reshef | Luofeng Zhou, 2023 (CESifo WP 10601) ; Organization Science, 2024 ; DOC-VEI-0193)",
@@ -15047,6 +15188,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0357) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://oecd.ai/en/wonk/ai-workforce-what-linkedin-data-reveals-about-ai-talent-trends-in-oecd-ai-live-data",
+          "author": "Rosie Hood (LinkedIn Economic Graph Research Institute)",
+          "title": "The AI Workforce: What LinkedIn data reveals about 'AI Talent' trends in OECD.AI's live data",
+          "date": "2025-05-22",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Billet lu ; données 2024 (daté, antérieur à septembre 2026) ; profils déclarés, pas l'ensemble du marché du travail."
         }
       ],
       "tracking": [
@@ -15075,6 +15225,11 @@
           "date": "2026-12-04",
           "by": "Claude (Anthropic), veille pays nordiques et Pays-Bas du 04/12/2026 (règle de Clément), par PR",
           "what": "signals, counterevidence, secondary_sources"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
         }
       ],
       "note": null,
@@ -16488,9 +16643,15 @@
         "2026-12-05 · Les capacités d'échapper à la surveillance progressent plus vite que les techniques de surveillance, selon l'institut. — How AI systems are becoming harder to monitor (AI Security Institute (Royaume-Uni), 2026-12-02 ; DOC-VEI-0280)",
         "2026-12-05 · Les capacités cyber progressent plus vite que les prévisions de l'institut, revues à la hausse toute l'année, et que la construction des tests. — GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date (AI Security Institute (Royaume-Uni) | National Cyber Security Centre (consulté pour la conception), 2026-12-01 ; DOC-VEI-0281)",
         "2026-12-05 · La pratique existe avant tout cadre : propriété du savoir distillé, rémunération et usage après départ ne sont pas réglés. — AI clones spark debate on workplace ethics (China Daily, 2026-06-17 ; DOC-VEI-0369)",
-        "2026-12-05 · Nouvelle surface d'attaque (l'identité du salarié modélisée) ouverte avant que les contrôles existent. — Unconventional Attack Surfaces: Identity Replication via Employee Digital Twins (Trend Micro (TrendAI Research), 2026-03-26 ; DOC-VEI-0370)"
+        "2026-12-05 · Nouvelle surface d'attaque (l'identité du salarié modélisée) ouverte avant que les contrôles existent. — Unconventional Attack Surfaces: Identity Replication via Employee Digital Twins (Trend Micro (TrendAI Research), 2026-03-26 ; DOC-VEI-0370)",
+        "2026-12-07 · Côté États, les garde-fous existent sur le papier plus que dans les contrôles : 14 pays de l'OCDE sur 36 exigent une évaluation des risques avant déploiement, 11 auditent après, 6 tiennent un registre public des algorithmes. — OCDE, Digital Government Outlook 2026 (15/06/2026)",
+        "2026-12-07 · Côté entreprises, 26 des 31 organisations qui ont rendu compte au cadre du G7 (HAIP 2.0) développent ou déploient des agents, mais 9 seulement évaluent les risques nés des interactions entre agents et 12 les risques pour les publics vulnérables. Échantillon volontaire et déclaratif. — OECD.AI, Inside AI risk management (23/11/2026)",
+        "2026-12-07 · Écart de moyens : plus de 2 000 milliards de livres par an sont dépensés dans l'IA dans le monde, contre 80 millions par an pour l'institut britannique de sécurité de l'IA (AISI), soit 0,004 %. Le MI6 suit des risques « potentiellement catastrophiques » : accès accéléré aux armes chimiques, biologiques ou autonomes, attaques contre les infrastructures critiques et contre la cryptographie. Il annonce une période de perturbations cyber « larges et complexes », les défenseurs courant pour corriger des failles trouvées par l'IA. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
       ],
-      "counterevidence": [],
+      "counterevidence": [
+        "2026-12-07 · Les risques sont mieux gérés que la valeur n'est mesurée : les 36 pays ont au moins un garde-fou, et les 31 organisations HAIP décrivent toutes leur repérage des risques (27 font des analyses d'impact, 17 du red teaming interne). — OCDE, The Case for Measuring… (30/11/2026) ; OECD.AI (23/11/2026)",
+        "2026-12-07 · Le même service utilise l'IA pour repérer et contrer les menaces plus vite et plus loin : l'IA sert aussi la défense (« diffusion positive et prolifération dangereuse » à la fois). — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -16607,6 +16768,42 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0370) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/digital-government-outlook_4585678e/0496b2bc-en.pdf",
+          "author": "OCDE",
+          "title": "Digital Government Outlook 2026: From Foundations to Transformational Impact (chapitre 4)",
+          "date": "2026-06-15",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "PDF lu : 10/36 (28 %) mesurent un impact ; 4/36 à l'échelle d'un secteur, 6/36 pour l'ensemble de l'État ou la société ; 50 % décident d'adopter sur la foi de gains attendus ; 14/36 évaluent les risques avant déploiement, 11/36 auditent après, 6/36 ont un registre public des algorithmes."
+        },
+        {
+          "url": "https://oecd.ai/en/wonk/inside-ai-ri%73k-management-early-insights-from-the-haip-2-0-reporting-framework",
+          "author": "Sara Rendtorff-Smith, Lucia Russo, Eunseo Dana Choi (OECD.AI)",
+          "title": "Inside AI risk management: early insights from the HAIP 2.0 reporting framework",
+          "date": "2026-11-23",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Billet lu : 31 rapports volontaires (juin-sept. 2026), 9 pays ; échantillon volontaire, déclaratif."
+        },
+        {
+          "url": "https://doi.org/10.1787/6d9fd0b9-en",
+          "author": "OCDE, Direction de la gouvernance publique (Jamie Berryhill parmi les auteurs selon le panel ; liste non relue)",
+          "title": "The Case for Measuring the Impact of Artificial Intelligence in Government",
+          "date": "2026-11-30",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé, synthèse et avant-propos lus le 07/12/2026 dans le navigateur (oecd.org refuse curl) : 10 des 36 pays de l'OCDE couverts par le Digital Government Index 2025 (28 %) déclarent une mesure d'impact de leurs cas d'usage IA ; enquête Confiance 2026 : environ 4 personnes sur 10 ont une opinion positive de l'usage de l'IA par l'État."
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "author": "Blaise Metreweli, cheffe du SIS (MI6)",
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 (Forum de Doha)",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
         }
       ],
       "tracking": [
@@ -16642,6 +16839,16 @@
           "date": "2026-12-04",
           "by": "Claude (Anthropic), veille pays nordiques et Pays-Bas du 04/12/2026 (règle de Clément), par PR",
           "what": "signals, counterevidence, secondary_sources, tracking (suivi précédent gardé)"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
         }
       ],
       "note": null,
@@ -19165,7 +19372,8 @@
         "2026-12-05 · Le double virtuel du candidat face au recruteur virtuel installe une défiance réciproque dans l'entretien. — AI avatars enter the job interview (Semafor, 2026-08-07 ; DOC-VEI-0364)",
         "2026-12-05 · La méfiance envers les candidatures produites par IA fait écarter de vrais candidats et ramène l'entretien humain. — Nine in Ten Employers Believe They’ve Turned Away Real Candidates as AI Floods Job Applications (Greenhouse, 2026 ; DOC-VEI-0366)",
         "2026-12-05 · La confiance des candidats dans l'évaluation par l'IA est faible (26 %) et la fraude par substitution est déjà déclarée (6 %). — Gartner Survey Shows Just 26% of Job Applicants Trust AI Will Fairly Evaluate Them (Gartner, 2025-07-31 ; DOC-VEI-0368)",
-        "2026-12-05 · 65 % des entreprises citent le manque de confiance et de culture IA des clients comme premier frein. — AI Made in Africa: Voices from AI businesses across Africa (Abraham Kuuku Sam | Yonas Gebremichael Difer | Saba Tiku Beyene | Hangyul Lee-Song | Keertana Anandraj | Brian Muriiki | Audrey Chebet | Faith Omoniyi, 2026-10 ; DOC-VEI-0382)"
+        "2026-12-05 · 65 % des entreprises citent le manque de confiance et de culture IA des clients comme premier frein. — AI Made in Africa: Voices from AI businesses across Africa (Abraham Kuuku Sam | Yonas Gebremichael Difer | Saba Tiku Beyene | Hangyul Lee-Song | Keertana Anandraj | Brian Muriiki | Audrey Chebet | Faith Omoniyi, 2026-10 ; DOC-VEI-0382)",
+        "2026-12-07 · Dans les pays de l'OCDE, environ 4 personnes sur 10 seulement ont une opinion positive de l'usage de l'IA par l'État ; la confiance est plus forte sur l'efficacité que sur l'égalité de traitement, la transparence et la protection des données personnelles. Seuls 8 pays sur 36 (22 %) ont un mécanisme de retour ou de plainte des citoyens sur l'IA publique. — OCDE, The Case for Measuring… (30/11/2026), enquête Confiance 2026 ; Digital Government Outlook 2026"
       ],
       "counterevidence": [
         "2026-11-29 · L'adoption progresse vite : usage de l'IA générative de 20 % à 48 % des Français en deux ans (CRÉDOC) ; part des entreprises utilisant l'IA multipliée par trois depuis 2023 (Insee Première n° 2120).",
@@ -19364,6 +19572,24 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe Afrique du 5 décembre 2026, lu en source primaire (DOC-VEI-0382) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://doi.org/10.1787/6d9fd0b9-en",
+          "author": "OCDE, Direction de la gouvernance publique (Jamie Berryhill parmi les auteurs selon le panel ; liste non relue)",
+          "title": "The Case for Measuring the Impact of Artificial Intelligence in Government",
+          "date": "2026-11-30",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé, synthèse et avant-propos lus le 07/12/2026 dans le navigateur (oecd.org refuse curl) : 10 des 36 pays de l'OCDE couverts par le Digital Government Index 2025 (28 %) déclarent une mesure d'impact de leurs cas d'usage IA ; enquête Confiance 2026 : environ 4 personnes sur 10 ont une opinion positive de l'usage de l'IA par l'État."
+        },
+        {
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/digital-government-outlook_4585678e/0496b2bc-en.pdf",
+          "author": "OCDE",
+          "title": "Digital Government Outlook 2026: From Foundations to Transformational Impact (chapitre 4)",
+          "date": "2026-06-15",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "PDF lu : 10/36 (28 %) mesurent un impact ; 4/36 à l'échelle d'un secteur, 6/36 pour l'ensemble de l'État ou la société ; 50 % décident d'adopter sur la foi de gains attendus ; 14/36 évaluent les risques avant déploiement, 11/36 auditent après, 6/36 ont un registre public des algorithmes."
         }
       ],
       "tracking": [
@@ -19387,7 +19613,13 @@
         "date": "2026-12-04",
         "by": "Claude (Anthropic), visions de Clément du 29/11/2026 intégrées sur son accord du 04/12/2026, par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
+        }
+      ],
       "note": "Dans tous les scénarios, une phase de rejet de l'IA et des robots se met en place ; elle existe déjà un peu et s'exacerbe si elle n'est pas prise en charge. Après la mise en concurrence des populations par la mondialisation, c'est la population mondiale face à l'IA. Dimension transversale, pas un chemin de plus. Effet supposé, à confronter : sans réponse, l'opposition se renforce.",
       "audit": {
         "date": "2026-12-04",
@@ -19598,7 +19830,8 @@
         "2026-12-04 · Financement de l'IA par la dette en forte hausse : 279 Md$ de financements par dette liés aux centres de données en 2026 (au jour de la publication), contre 108 Md$ en 2025 ; les dépenses d'investissement des grands fournisseurs de cloud dépassent leurs flux de trésorerie. — LSEG ; FactSet (2026)",
         "2026-12-04 · Engagements hors bilan (baux, garanties) estimés de quelques centaines de milliards à plusieurs milliers de milliards de dollars selon le périmètre ; chiffres d'analystes non comparables. — UBS (2026)",
         "2026-12-04 · Une part de la dépense est un consommable : serveurs amortis sur 5 à 6 ans, Amazon passé de 6 à 5 ans pour une partie de ses serveurs au 1er janvier 2025 ; des critiques jugent le matériel d'IA sans valeur au bout de 3 ans. — Fortune, 15/04/2026",
-        "2026-12-04 · Précédent du football : clubs européens au-delà de 30 Md€ de revenus en 2025 mais en perte agrégée ; défaillances de clubs ayant misé sur un titre (Leeds 2007, Rangers 2012, Parme 2015, Bordeaux 2024). — UEFA, European Club Finance and Investment Landscape 2025"
+        "2026-12-04 · Précédent du football : clubs européens au-delà de 30 Md€ de revenus en 2025 mais en perte agrégée ; défaillances de clubs ayant misé sur un titre (Leeds 2007, Rangers 2012, Parme 2015, Bordeaux 2024). — UEFA, European Club Finance and Investment Landscape 2025",
+        "2026-12-07 · Dans le secteur public aussi, beaucoup de projets d'IA restent au stade pilote, notamment parce qu'on ne sait pas en démontrer le retour sur investissement ; seuls 25 % des pays évaluent régulièrement leurs investissements numériques sur toute leur durée de vie, contre 89 % qui chiffrent le bénéfice attendu avant. Amortissement réel : non mesuré. — OCDE, The Case for Measuring… (30/11/2026)"
       ],
       "counterevidence": [
         "2026-12-04 · Les clubs disparaissent rarement : 85 des 88 clubs de la Football League anglaise de 1923 existent encore ; ils sont restructurés ou rachetés, actionnaires et créanciers perdent. Les acteurs de l'IA en difficulté sont eux aussi souvent absorbés plutôt que liquidés. — S. Szymanski",
@@ -19675,6 +19908,15 @@
           "reading": "a_relire",
           "consulted": "2026-12-04",
           "note": "Durée de vie économique du matériel (précision de Clément) ; thèse de critiques, contestée."
+        },
+        {
+          "url": "https://doi.org/10.1787/6d9fd0b9-en",
+          "author": "OCDE, Direction de la gouvernance publique (Jamie Berryhill parmi les auteurs selon le panel ; liste non relue)",
+          "title": "The Case for Measuring the Impact of Artificial Intelligence in Government",
+          "date": "2026-11-30",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé, synthèse et avant-propos lus le 07/12/2026 dans le navigateur (oecd.org refuse curl) : 10 des 36 pays de l'OCDE couverts par le Digital Government Index 2025 (28 %) déclarent une mesure d'impact de leurs cas d'usage IA ; enquête Confiance 2026 : environ 4 personnes sur 10 ont une opinion positive de l'usage de l'IA par l'État."
         }
       ],
       "tracking": [
@@ -19699,7 +19941,13 @@
         "date": "2026-12-04",
         "by": "Claude (Anthropic), hypothèse de Clément du 04/12/2026, par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
+        }
+      ],
       "note": "Comme les clubs de football qui s'endettent pour un titre qu'un seul gagnera, les acteurs de l'IA investissent pour être premiers alors que peu amortiront leurs dépenses ; ceux qui financent la course par la dette sans devenir premiers se fragilisent. Précision de Clément : une part de l'investissement est un consommable (puces amorties en quelques années), qui doit être rentabilisé avant la génération suivante.",
       "audit": {
         "date": "2026-12-04",
@@ -21056,6 +21304,18 @@
       "version": "0.5",
       "by": "Claude (Anthropic), recherche « construire ou acheter » demandée par Clément le 07/12/2026, par PR",
       "summary": "SC-111 et SC-146 : construire ou acheter, palier par palier (McKinsey confirmé, Gartner, E2E-SWE, METR coût de cycle de vie, Kingdee et Yonyou, startups coréennes). Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+      "summary": "SC-107, 138, 126, 140, 008, 066, 117 : panel OECD.AI Index (OCDE : 10/36 pays mesurent l'impact de l'IA publique ; HAIP 2.0 ; calcul subventionné en Israël et en Grèce ; plan IA britannique ; LinkedIn, daté). Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
+      "summary": "SC-005, 098, 126, 061, 078 : discours de la cheffe du MI6 au Forum de Doha (05/12/2026), texte GOV.UK. Déclaration, rien de mesuré. Aucune probabilité changée."
     }
   ],
   "ranking": {
