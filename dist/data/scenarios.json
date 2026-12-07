@@ -399,9 +399,12 @@
         "as_stated": "biologie « compressée » : un siècle de progrès en 5 à 10 ans après l'arrivée d'une IA puissante",
         "stated_by": "auteur"
       },
-      "signals": [],
+      "signals": [
+        "2026-12-07 · Déclaré, non vérifié : en deux semaines, OpenAI annonce qu'un modèle interne a résolu plusieurs problèmes ouverts de mathématiques et d'informatique théorique : programmation linéaire en temps fortement polynomial (9e problème de Smale), VP différent de VNP, exposant de la multiplication de matrices, et des « sphères exotiques » qui réfuteraient la conjecture de Poincaré lisse en dimension 4. Si ces résultats tiennent, des outils d'optimisation utilisés partout (logistique, énergie, planification) en profiteraient. — OpenAI, dépôt openai/math (23/11, 24/11 et 04/12/2026)"
+      ],
       "counterevidence": [
-        "2026-12-05 · Nuance : L'IA en science peut orienter la recherche vers l'approfondissement plutôt que l'extension de la frontière, ce qui tempère l'idée d'une accélération uniforme du progrès. — How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2 (Myra Mohnen | Joshua S. Gans, 2026-11-23 ; DOC-VEI-0243)"
+        "2026-12-05 · Nuance : L'IA en science peut orienter la recherche vers l'approfondissement plutôt que l'extension de la frontière, ce qui tempère l'idée d'une accélération uniforme du progrès. — How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2 (Myra Mohnen | Joshua S. Gans, 2026-11-23 ; DOC-VEI-0243)",
+        "2026-12-07 · Aucune relecture par des spécialistes publiée au 05/12/2026 ; la preuve Lean des sphères exotiques ne couvre que l'existence, avec un argument différent des articles, et n'avait pas été compilée dans la demande de fusion. Un résultat annoncé par un laboratoire n'est pas une découverte établie : à suivre jusqu'à la relecture. — i10x (05/12/2026) ; OpenAI, openai/math"
       ],
       "impacts": {
         "individual": null,
@@ -429,6 +432,24 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0253) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "author": "OpenAI",
+          "title": "openai/math : historique des résultats publiés (23/11, 24/11 et 04/12/2026)",
+          "date": "2026-12-04",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Historique lu. Résultats annoncés par OpenAI, ni relus par des pairs ni vérifiés par des spécialistes à cette date ; Lean ne couvre qu'une partie."
+        },
+        {
+          "url": "https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean",
+          "author": "i10x",
+          "title": "Smooth 4D Poincaré Conjecture: OpenAI's Claim and Lean Proof",
+          "date": "2026-12-05",
+          "reading": "secondaire",
+          "consulted": "2026-12-07",
+          "note": "État de la vérification au 05/12/2026, 4 h 45 : aucune relecture de spécialiste publiée ; Lean et Comparator non lancés dans la demande de fusion."
         }
       ],
       "tracking": [
@@ -462,6 +483,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
         }
       ],
       "audit": {
@@ -5081,9 +5107,12 @@
         "as_stated": "l'IA rend du temps au soin et personnalise la médecine",
         "stated_by": "auteur, à relire"
       },
-      "signals": [],
+      "signals": [
+        "2026-12-07 · Mesuré (essai randomisé, Suède, 59 810 femmes) : un score d'IA lu sur des mammographies négatives repère 7,6 % de femmes à haut risque ; chez celles tirées au sort pour une IRM complémentaire, les cancers découverts trop tard tombent de 26,1 à 4,8 pour 1 000 en 27 mois. — ScreenTrustMRI, The Lancet (30/11/2026)"
+      ],
       "counterevidence": [
-        "2026-12-05 · Nuance : L'adoption rapide par les médecins ne garantit pas une médecine mieux ajustée à tous : biais, données peu représentatives et fracture d'accès au haut débit. — Can AI build more shared power and trust in health for Black communities? (Josie Stewart | Nicol Turner Lee | Chris Pernell | Tiffany Walker | Breauna Spencer | Jasmine Uddin, 2026-12-02 ; DOC-VEI-0248)"
+        "2026-12-05 · Nuance : L'adoption rapide par les médecins ne garantit pas une médecine mieux ajustée à tous : biais, données peu représentatives et fracture d'accès au haut débit. — Can AI build more shared power and trust in health for Black communities? (Josie Stewart | Nicol Turner Lee | Chris Pernell | Tiffany Walker | Breauna Spencer | Jasmine Uddin, 2026-12-02 ; DOC-VEI-0248)",
+        "2026-12-07 · Limites : un seul centre, 32 % des femmes invitées ont accepté, aucun effet encore mesuré sur la mortalité ni sur les coûts ; l'outil n'a pas d'autorisation clinique et deux investigateurs détiennent des parts de la société qui le développe. — ScreenTrustMRI, The Lancet (30/11/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -5102,6 +5131,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 3 de minuit), lu en source primaire (DOC-VEI-0248) : nuance le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01728-9/fulltext",
+          "author": "Karolinska Institutet et hôpital universitaire Karolinska (équipe ScreenTrustMRI)",
+          "title": "ScreenTrustMRI : sélection par IA des femmes à qui proposer une IRM complémentaire après une mammographie négative (essai randomisé, NCT04832594)",
+          "date": "2026-11-30",
+          "reading": "secondaire",
+          "consulted": "2026-12-07",
+          "note": "The Lancet refuse la lecture automatique depuis le cloud : chiffres lus dans le compte rendu de CASRAI (02/12/2026) qui cite l'article et ses limites. Résultats intermédiaires déjà parus dans Nature Medicine (08/07/2024). À relire en source primaire."
         }
       ],
       "tracking": [
@@ -5128,6 +5166,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
         }
       ],
       "audit": {
@@ -11674,8 +11717,12 @@
       ],
       "historical_audit": null,
       "horizon": null,
-      "signals": [],
-      "counterevidence": [],
+      "signals": [
+        "2026-12-07 · Mesuré (système en service) : un modèle d'IA qui lit les images satellites publiques a envoyé 2 776 alertes de fuites de méthane dans 25 pays ; six gros émetteurs persistants ont été colmatés et vérifiés, dont un site algérien qui rejetait environ 27 000 t de méthane par an depuis au moins dix ans. — Mateo-Garcia et al., MARS-S2L, Environmental Science & Technology (25/11/2026)"
+      ],
+      "counterevidence": [
+        "2026-12-07 · Limites : 78 % des panaches repérés sur des sites jamais vus, 8 % de fausses alertes ; six colmatages vérifiés pour 2 776 alertes, car détecter ne réduit rien si l'exploitant ou l'État n'agit pas. Effet sur le climat à l'échelle mondiale : non mesuré. — MARS-S2L (25/11/2026)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -11684,7 +11731,17 @@
       "title_fr": "Abondance écologique",
       "title_en": null,
       "author_type": "external_lead",
-      "secondary_sources": [],
+      "secondary_sources": [
+        {
+          "url": "https://arxiv.org/abs/2511.21777",
+          "author": "Gonzalo Mateo-Garcia, Itziar Irakulis-Loitxate, Manfredi Caltagirone et al.",
+          "title": "Artificial intelligence for methane detection: from continuous monitoring to verified mitigation (MARS-S2L)",
+          "date": "2026-11-25",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé arXiv (v3, 24/04/2026) lu ; parution dans Environmental Science & Technology le 25/11/2026 (pubs.acs.org refuse la lecture automatique)."
+        }
+      ],
       "tracking": [
         {
           "date": "2026-11-24",
@@ -11715,6 +11772,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "reference_lead, primary_sources, tracking, attribution_check, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
         }
       ],
       "reference_lead_original": "Diamandis/Raworth",
@@ -14661,7 +14723,10 @@
         "as_stated": "l'IA pourrait faire en une décennie ce qui prendrait un siècle, si l'électricité, la connexion, les compétences et les institutions suivent ; 4,5 % des emplois menacés d'automatisation dans les pays à revenu faible ou moyen, 14,2 % dans les pays riches",
         "stated_by": "auteur, via résumé ou presse"
       },
-      "signals": [],
+      "signals": [
+        "2026-12-07 · Amérique latine, modélisé : avec une adoption large, l'IA ajouterait jusqu'à 5,1 % au PIB régional en dix ans (scénario le plus favorable), avec +2,3 % de productivité et +4,2 % de salaires en moyenne. — BID, rapport phare From Digitalization to AI (16/11/2026)",
+        "2026-12-07 · Inde, déployé : pour la mousson 2026, des prévisions locales de début de mousson issues d'un modèle hybride IA-physique ont été envoyées par SMS à environ 52,8 millions d'agriculteurs dans 15 États et un territoire. — Ministère indien des Sciences de la Terre, réponse au Lok Sabha (12/08/2026)"
+      ],
       "counterevidence": [
         "2026-12-01 · Suggère que, dans certains pays pauvres, la perturbation peut précéder le dividende, ce qui nuance la promesse d'un rattrapage rapide. — Disruption without dividend? How the digital divide and task differences split GenAI's global impact (ILO Working Paper 166) (Paweł Gmyrek | Mariana Viollaz | Hernán Winkler, 2026-03-17 ; DOC-VEI-0096)",
         "2026-12-01 · Notion de « disruption without dividend » pour les pays en développement. — AI and developing economies: Promoting decent work in a time of rapid technological change (ILO Policy Brief) (Anthea Bicakcioglu | Kee Beom Kim | Sher Verick, 2026-11-04 ; DOC-VEI-0097)",
@@ -14670,7 +14735,9 @@
         "2026-12-05 · Le modèle va contre un rattrapage automatique des pays pauvres par l'IA, faute de compétences complémentaires et de compétitivité. — Will AI Growth Reach the Developing World? (Daniel Björkegren | David Lagakos | Mitchell VanVuren, 2026-11-16 ; DOC-VEI-0242)",
         "2026-12-05 · Nuance : La feuille de route vise à transformer le choc en montée en valeur, sans garantie. — India's Technology Services – Reimagination Ahead (NITI Frontier Tech Hub, avec un conseil d'experts (Persistent, Genpact, Tech Mahindra, KPIT, NASSCOM, McKinsey, Goldman Sachs), 2026-02 ; DOC-VEI-0322)",
         "2026-12-05 · Le scénario décrit risque de rattrapage interrompu plutôt qu'accéléré pour les pays en développement. — Managing the AI Transition: Upskilling and Reskilling Asia's Workforce in the Age of Automation (ADBI Policy Brief No. 2026-15) (Subhasis Bera | Ishita Bera | Dil B. Rahut, 2026-10-05 (en ligne ; numérotée « No. 2026-15 (September) ») ; DOC-VEI-0324)",
-        "2026-12-05 · Avec 0,2 à 4 % de PIB cumulé sur dix ans au niveau de préparation actuel, un « siècle de développement en une décennie » n’apparaît pas dans les estimations de la Banque mondiale. — Africa Economic Update, October 2026: Building AI Readiness — Executive Summary (Banque mondiale, Bureau de l’économiste en chef Afrique, 2026-10-06 ; DOC-VEI-0355)"
+        "2026-12-05 · Avec 0,2 à 4 % de PIB cumulé sur dix ans au niveau de préparation actuel, un « siècle de développement en une décennie » n’apparaît pas dans les estimations de la Banque mondiale. — Africa Economic Update, October 2026: Building AI Readiness — Executive Summary (Banque mondiale, Bureau de l’économiste en chef Afrique, 2026-10-06 ; DOC-VEI-0355)",
+        "2026-12-07 · Près de 80 % des entreprises latino-américaines utilisent l'IA, mais 23 % seulement en voient l'effet dans leurs comptes et 6 % un changement profond ; le gain suppose que les travailleurs passent vers des tâches en croissance. — BID (16/11/2026), lu dans la presse",
+        "2026-12-07 · Non mesuré : le ministère indien écrit qu'aucune évaluation chiffrée n'a encore été faite de la contribution de ces prévisions par IA à la réduction des pertes de vies, de biens et de revenus. — Ministère indien des Sciences de la Terre (12/08/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -14761,6 +14828,24 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0355) : fragilise le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.iadb.org/en/knowledge-resources/research-idb?id=2010&lang=en",
+          "author": "Banque interaméricaine de développement (BID)",
+          "title": "From Digitalization to Artificial Intelligence: Turning Promises into Productivity (rapport phare 2026)",
+          "date": "2026-11-16",
+          "reading": "secondaire",
+          "consulted": "2026-12-07",
+          "note": "iadb.org refuse la lecture automatique : chiffres lus dans la presse du 16/11/2026 (Bloomberg Línea, Noticias SIN). À relire en source primaire."
+        },
+        {
+          "url": "https://www.moes.gov.in/static/uploads/2026/08/5627acbd36e6772fb8f77a3e92964f51.pdf",
+          "author": "Ministère indien des Sciences de la Terre (Jitendra Singh, réponse écrite au Lok Sabha)",
+          "title": "Parliament Question: AI-Based Early Warning System",
+          "date": "2026-08-12",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "PDF lu. Antérieur à la fenêtre du 07/11 mais absent de la base ; ajouté pour la mousson 2026."
         }
       ],
       "tracking": [
@@ -14782,7 +14867,13 @@
         "date": "2026-11-24",
         "by": "Claude (Anthropic), balayage du 24/11/2026 par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
+        }
+      ],
       "note": null,
       "audit": {
         "date": "2026-11-24",
@@ -15400,7 +15491,8 @@
         "2026-12-05 · Plus de 20 % des actifs japonais utilisent l'IA, gain moyen de 6 % pour eux, réaffectation du temps plutôt que suppression d'emplois. — AIは生産性をどの程度高めるか (森川正之 (Morikawa Masayuki), 2026-04-09 ; DOC-VEI-0328)",
         "2026-12-05 · 67,5 % des entreprises utilisatrices ne perçoivent pas d'effet sur l'emploi tandis que 39,1 % voient de petits gains de ventes par salarié. — Opinión empresarial sobre la adopción de inteligencia artificial en México y su impacto en el empleo y la productividad (Reporte sobre las Economías Regionales Abril–Junio 2026, Recuadro 4) (Banco de México, 2026-09-10 ; DOC-VEI-0336)",
         "2026-12-05 · Pas d'effet sur les effectifs selon la liaison de la RBA, et pas encore de hausse mesurable de la productivité agrégée, mais une courbe en J attendue. — What Happens to the Economy as ‘Intelligence’ Gets Cheaper? (Sarah Hunter, 2026-11-09 ; DOC-VEI-0349)",
-        "2026-12-05 · Aucune différence de dynamique d’embauche selon l’exposition à l’IA n’est visible en Afrique du Sud entre 2021 et 2025. — Two Futures for Jobs in an AI era — 2026 Global AI Jobs Barometer: South Africa Analysis (PwC, 2026-06-09 ; DOC-VEI-0356)"
+        "2026-12-05 · Aucune différence de dynamique d’embauche selon l’exposition à l’IA n’est visible en Afrique du Sud entre 2021 et 2025. — Two Futures for Jobs in an AI era — 2026 Global AI Jobs Barometer: South Africa Analysis (PwC, 2026-06-09 ; DOC-VEI-0356)",
+        "2026-12-07 · Corée, mesuré par enquête (16 342 actifs, août-sept. 2026) : 66,5 % utilisent l'IA générative au travail (51,8 % un an plus tôt, 43 % aux États-Unis) ; le temps de travail économisé passe de 3,8 % à 9,2 %, soit 3,7 heures sur une semaine de 40 heures. — Banque de Corée, AI Diffusion and Productivity Effects (17/11/2026)"
       ],
       "counterevidence": [
         "2026-12-01 · Signal d'ajustement de la demande de travail en France malgré l'absence d'effet agrégé. — AI-LERT: Tracking the Jobs that Never Were (Focus Coface) (Axelle Arquié | Aurélien Duthoit | Alexandre Maffre, 2026-11 ; DOC-VEI-0005)",
@@ -15412,7 +15504,8 @@
         "2026-12-05 · Nuance : Le CNNIC évoque des licenciements liés à l'IA mais n'en documente aucun en Chine. — 生成式人工智能应用发展报告（2026） (王常青 | 郝丽阳 | 郭悦 | 王辰禹 | 陈静 | 谭淑芬 | 颜永宁 | 侯娜 | 孟蕊 | 高爽, 2026-09-29 ; DOC-VEI-0311)",
         "2026-12-05 · Nuance : L'emploi total des branches exposées ne s'effondre pas : les plus âgés y gagnent des emplois, c'est une réallocation par âge. — Who Moved the Career Ladder? AI and Youth Employment in Korea (BOK Issue Note No. 2026-19) / 청년고용 위축, AI 탓인가? 변화하는 경력 사다리와 대응 과제 (Samil Oh (오삼일) | Youngsik Oh (오영식), 2026-08-18 ; DOC-VEI-0315)",
         "2026-12-05 · Nuance : Le marché du travail continue de croître, mais les licenciements montent dans l'information-communication et la finance. — Oral Answer to PQ on Retrenchment (Acting Minister for Manpower (Singapour), 2026-10-06 ; DOC-VEI-0317)",
-        "2026-12-05 · Nuance : Pondéré par l'emploi, l'effet tombe à +3 % et n'est plus significatif, ce qui confirme l'absence d'effet agrégé. — Automation anxiety: New AI technologies and employment outcomes in Malaysia (Calvin Cheng, 2026-06-10 ; DOC-VEI-0352)"
+        "2026-12-05 · Nuance : Pondéré par l'emploi, l'effet tombe à +3 % et n'est plus significatif, ce qui confirme l'absence d'effet agrégé. — Automation anxiety: New AI technologies and employment outcomes in Malaysia (Calvin Cheng, 2026-06-10 ; DOC-VEI-0352)",
+        "2026-12-07 · Temps gagné n'est pas production gagnée : corrélation de 0,08 entre heures économisées et volume de travail, de 0,09 avec la qualité ; selon l'équipe de la Banque de Corée, la productivité globale des facteurs ne monte pas de façon visible. Le gain de production de 2,6 % est hypothétique. — Banque de Corée (17/11/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -15818,6 +15911,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0356) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://en.sedaily.com/economy/2026/11/17/two-in-three-korean-workers-now-use-ai-saving-37-hours-a",
+          "author": "Banque de Corée, équipe de recherche sur l'emploi (via Seoul Economic Daily et Aju Press)",
+          "title": "AI Diffusion and Productivity Effects: Wider, More Efficient, but Still Shallow",
+          "date": "2026-11-17",
+          "reading": "secondaire",
+          "consulted": "2026-12-07",
+          "note": "Rapport original non lu (en coréen) ; chiffres recoupés dans deux articles du 17/11/2026 (Seoul Economic Daily, traduit par IA, et Aju Press)."
         }
       ],
       "tracking": [
@@ -15855,7 +15957,13 @@
         "date": "2026-11-24",
         "by": "Claude (Anthropic), balayage du 24/11/2026 par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
+        }
+      ],
       "note": null,
       "audit": {
         "date": "2026-11-24",
@@ -22033,6 +22141,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), scénario dédié décidé par Clément le 07/12/2026, par PR",
       "summary": "Ajout de SC-151 « L'IA casse une partie de la cryptographie en usage », décidé par Clément : déclaration Anthropic-OpenAI, NSA, ONCD-CISA, Chrome, Mozilla. Sans probabilité (non mesurable)."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
+      "summary": "SC-035, 100, 004, 118, 116 : résultats positifs publiés depuis le 07/11/2026 (ScreenTrustMRI, méthane MARS-S2L, mathématiques annoncées par OpenAI, Banque de Corée, BID, mousson indienne), chacun avec sa limite. Aucune probabilité changée."
     }
   ],
   "ranking": {
