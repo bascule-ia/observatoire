@@ -3,7 +3,9 @@
 Dernière étape de la reconstruction, après harmoniser_rubriques.py. Rejouable :
 - retire « noindex » de toutes les pages et pose une adresse canonique sur bascule-ia.org ;
 - ajoute description, titre et image d'aperçu (Open Graph) sur l'accueil, les parcours et « Qui je suis » ;
-- réécrit robots.txt (tout autorisé) et sitemap.xml (toutes les pages HTML).
+- réécrit robots.txt (tout autorisé) et sitemap.xml (toutes les pages HTML) ;
+- écrit les liens internes sans « .html » (7 décembre 2026) : Cloudflare redirige /page.html vers /page,
+  et Google classait ces adresses en « Page avec redirection ».
 """
 from pathlib import Path
 from html import escape
@@ -31,6 +33,18 @@ def adresse(rel):
     return SITE + '/' + rel[:-len('.html')]
 
 
+LIEN = re.compile(r'''(href=)(["'])(?!(?:[a-z][a-z0-9+.-]*:(?!//bascule-ia\.org/))|//)([^"'#?]*?)((?:index)?\.html)([?#][^"']*)?\2''', re.I)
+
+
+def sans_extension(m):
+    chemin, fin, suite = m.group(3), m.group(4), m.group(5) or ''
+    if fin.lower() == 'index.html':
+        if chemin and not chemin.endswith('/'):
+            return m.group(1) + m.group(2) + chemin + 'index' + suite + m.group(2)  # « monindex.html »
+        chemin = chemin or './'
+    return m.group(1) + m.group(2) + chemin + suite + m.group(2)
+
+
 def ouvrir(path):
     rel = path.relative_to(DIST).as_posix()
     html = path.read_text(encoding='utf-8')
@@ -53,6 +67,7 @@ def ouvrir(path):
     bloc = '<!-- BASCULE APERCU START -->' + tete + '<!-- BASCULE APERCU END -->'
     # Certaines pages n'ont pas de </head> explicite : le bloc suit alors le titre.
     html = html.replace('</head>', bloc + '</head>', 1) if '</head>' in html else html.replace('</title>', '</title>' + bloc, 1)
+    html = LIEN.sub(sans_extension, html)
     path.write_bytes(html.encode('utf-8'))
     return adresse(rel)
 
