@@ -23,6 +23,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import accueil_en  # noqa: E402
 import traduire_en as T  # noqa: E402
 
 SITE = 'https://bascule-ia.org'
@@ -149,7 +150,7 @@ def selecteur(texte, langue, lien_fr, lien_en):
                 f'<div class="bascule-langue" role="group" aria-label="{etiquette}">{corps}</div><!-- BASCULE LANGUE END -->')
         return texte[:m.end()] + bloc + texte[m.end():]
     # Menu de l'accueil : bloc après le menu ; sur téléphone, sur la ligne du logo.
-    m = re.search(r'<nav\b[^>]*Navigation principale[^>]*>.*?</nav>', texte, re.S)
+    m = re.search(r'<nav\b[^>]*(?:Navigation principale|Main navigation)[^>]*>.*?</nav>', texte, re.S)
     if m:
         bloc = ('<!-- BASCULE LANGUE START --><style>.bascule-langue{display:flex;gap:.35em;align-items:center;font-size:16px;white-space:nowrap}'
                 '.bascule-langue a{text-decoration:none}.bascule-langue a:hover{text-decoration:underline}'
@@ -193,6 +194,9 @@ def main():
     for p in sorted(dist.rglob('*.html')):
         if p.read_text(encoding='utf-8').startswith(PAGE_CREEE):
             p.unlink()
+    # Accueil anglais et ses données, reconstruits depuis l'accueil français (accueil_en.py).
+    manque_accueil = {}
+    accueil_ok = accueil_en.construire(dist, fr_en, rempl, motifs, manque_accueil, entete_anglaise)
     pages = {p.relative_to(dist).as_posix() for p in dist.rglob('*.html')}
     francaises = sorted(r for r in pages if not est_anglaise(r))
     fr_vers_en = {}
@@ -254,6 +258,10 @@ def main():
                         for r in sorted(creees) if f'<loc>{html.escape(adresse(r))}</loc>' not in s)
         plan.write_text(s.replace('</urlset>', ajout + '</urlset>'), encoding='utf-8')
 
+    for k, v in manque_accueil.items():
+        manquants.setdefault(k, set()).update(v)
+    print('Accueil anglais : ' + ('reconstruit.' if accueil_ok else
+          f'non reconstruit, {len(manque_accueil)} textes manquants (version précédente gardée).'))
     car = sum(len(k) for k in manquants)
     reste = len([f for f in francaises if f not in fr_vers_en])
     print(f'Langues : {len(creees)} pages anglaises créées ; {reste} pages françaises encore sans version anglaise ; '
