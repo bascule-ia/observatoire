@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "71074b7fdc154a094c340d8c84d57e586d37ab3ae507ed8ebab6f065c9ab41d5",
+  "canonical_sha256": "0f18ce9525d0e7143b5a4aa4db02da478f1954ee1352919a85b1a0c575a43047",
   "hash_normalization": "CRLF to LF",
-  "scope": "Évaluation éditoriale individuelle des 150 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
+  "scope": "Évaluation éditoriale individuelle des 151 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
   "probability_rule": "Les quatre chiffres hérités sont conservés dans la base originale mais aucun n’est utilisé pour la sélection ; leurs limites propres sont explicitées.",
   "counts": {
-    "S": 92,
+    "S": 93,
     "A": 33,
     "D": 25
   },
@@ -370,6 +370,12 @@
         "url": "https://ideas.repec.org/p/crm/wpaper/26078.html",
         "scope": "Résumé, pages et PDF lus le 04/12/2026 ; article danois complet et bilan du pacte danois à relire",
         "finding": "Danemark : salaires et heures inchangés à plus de 2 % près deux ans après ChatGPT, tâches réorganisées ; pays nordiques : 59 % utilisent l'IA, 23 % ont des règles, 8 % se sentent formés ; lacunes de connaissance supérieures aux acquis."
+      },
+      "crypto-ia-2026": {
+        "title": "Anthropic et OpenAI, déclaration commune (05/12/2026) ; ONCD, NSA et CISA, déclaration commune et communiqué NSA (02/12/2026) ; Chrome (03/12/2026) ; Mozilla (03/12/2026)",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "scope": "Textes lus en entier le 07/12/2026 (cisa.gov, nsa.gov et blog.mozilla.org dans le navigateur)",
+        "finding": "Faiblesses mathématiques trouvées par des modèles non publiés dans une partie de la cryptographie en usage, algorithme non nommé ; menace ni immédiate ni généralisée selon l'État américain ; passage immédiat au post-quantique demandé ; fin de confiance de Chrome dans les autorités P-256 au 15/03/2027."
       },
       "oenb-kerbl": {
         "title": "Stefan Kerbl, « Good AI – bad for banks? », Oesterreichische Nationalbank, Financial Stability Report 50 (2025)",
@@ -5140,6 +5146,36 @@
       ],
       "review_date": "2026-12-07",
       "reviewer": "Claude (Anthropic) — hypothèses de Clément versées sur son accord du 07/12/2026, analyse éditoriale révisable"
+    },
+    {
+      "id": "SC-151",
+      "title": "L'IA casse une partie de la cryptographie en usage",
+      "selection": "S",
+      "selection_label": "À surveiller",
+      "nature": "risque",
+      "nature_label": "Mécanisme de risque",
+      "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
+      "mechanism_and_conditions": "Des modèles d'IA trouvent des faiblesses mathématiques dans une partie de la cryptographie à clé publique en usage ; si elles deviennent exploitables, secrets passés, certificats et matériel non modifiable sont exposés.",
+      "objection_or_limit": "Déclaratif : ni l'algorithme, ni la méthode, ni le coût d'attaque ne sont publiés ; l'État américain juge la menace ni immédiate ni généralisée ; les standards post-quantiques ne sont pas touchés.",
+      "proposed_signal": "Nom de l'algorithme touché, attaque démontrée publiquement, ou part des connexions et certificats passés au post-quantique.",
+      "signal_status": "proposition_de_suivi_non_observation",
+      "consequences_and_decision": "Inventorier ses dépendances cryptographiques et accélérer la migration post-quantique, sans annoncer la fin du chiffrement.",
+      "evidence_links": [
+        {
+          "id": "crypto-ia-2026",
+          "role": "direct"
+        }
+      ],
+      "evidence_scope": "Passages de la source du dossier relus, dans les limites indiquées",
+      "probability_status": "not_quantified",
+      "probability_review": "Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.",
+      "risk_severity": null,
+      "risk_note": "Les conséquences sont décrites qualitativement. Aucune gravité universelle ni probabilité de dommage n’est calculée.",
+      "historical_calibration": null,
+      "resolution_status": "Signal proposé ; seuils et protocole de résolution à définir pour la décision concernée",
+      "family_ids": [],
+      "review_date": "2026-12-07",
+      "reviewer": "Claude (Anthropic) — scénario dédié décidé par Clément le 07/12/2026, analyse éditoriale révisable"
     }
   ]
 }
