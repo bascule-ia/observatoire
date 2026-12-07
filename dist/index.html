@@ -156,9 +156,9 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
 <body data-bascule-autonome>
 <script>/* Anciens liens vers l’arbre complet (#EVT-…, #consequences…) : ils restent valables. */(function(){var h=location.hash;if(h&&h.length>1&&!/^#(q|rail)$/.test(h))location.replace("arbre.html"+h)})();</script>
 <header><div class="wrap">
- <a class="logo" href="index.html">Bascule<span>IA</span></a>
- <a class="by" href="qui-je-suis.html">par Clément RICHIN</a>
- <nav aria-label="Navigation principale"><ul><li><a href="index.html" aria-current="page">Explorer</a></li><li><a href="demarche.html">La démarche</a></li><li><a href="bibliotheque.html">Bibliothèque</a></li><li><a href="qui-je-suis.html">Qui je suis</a></li></ul></nav>
+ <a class="logo" href="./">Bascule<span>IA</span></a>
+ <a class="by" href="qui-je-suis">par Clément RICHIN</a>
+ <nav aria-label="Navigation principale"><ul><li><a href="./" aria-current="page">Explorer</a></li><li><a href="demarche">La démarche</a></li><li><a href="bibliotheque">Bibliothèque</a></li><li><a href="qui-je-suis">Qui je suis</a></li></ul></nav>
 </div></header>
 <main class="wrap">
  <section class="intro"><h1>Avant de décider, voyez ce que l’IA peut changer.</h1> </section>
@@ -178,7 +178,7 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
  <p class="chg" id="retour" aria-live="polite"></p>
  <section id="zone"><p class="small">Chargement des données…</p></section>
 </main>
-<footer class="wrap pied"><p>Textes et données : <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="license">CC BY 4.0</a> · Code : MIT · par <a href="qui-je-suis.html">Clément RICHIN</a> · <a href="demarche.html#licence">Licence et réutilisation</a></p></footer>
+<footer class="wrap pied"><p>Textes et données : <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="license">CC BY 4.0</a> · Code : MIT · par <a href="qui-je-suis">Clément RICHIN</a> · <a href="demarche#licence">Licence et réutilisation</a></p></footer>
 </body>
 <script>
 (function(){
@@ -265,7 +265,7 @@ function resultat(){const e=D.ev[S.ev],q=probEv(e);const dec=S.mode==='act'?D.de
     <div class="bloc" style="--i:3"><h3>Qui peut agir</h3><p class="small">Les ${g('acteurs','acteur')} nommés pour leur capacité d’agir.</p>${qd}${lst((e.act||[]).slice(0,4),a=>a.n==='non applicable'?`<li>${esc(a.r)}</li>`:`<li><b>${esc(/^titulaire/i.test(a.n)?'Titulaire non confirmé':a.n)}</b><span class="st2">${esc(a.r)}</span></li>`)}</div>
    </div>
    ${e.lim&&e.lim.length?`<p class="note">Ce que les chiffres ne disent pas : ${esc(e.lim.map(x=>x.t).join(' '))}</p>`:''}
-   <div class="suite"><button class="btn plein" data-back="ev">Voir un autre événement</button><button class="btn" data-back="ch">Changer de ${S.mode==='act'?'décision':'chemin'}</button><a class="btn" href="arbre.html#${esc(S.ev)}">Fiche complète et sources</a></div></div>`;
+   <div class="suite"><button class="btn plein" data-back="ev">Voir un autre événement</button><button class="btn" data-back="ch">Changer de ${S.mode==='act'?'décision':'chemin'}</button><a class="btn" href="arbre#${esc(S.ev)}">Fiche complète et sources</a></div></div>`;
 }
 function vue(anim){const c=courante();entrees();rail();
   const nb=etapes().filter(([k])=>k!=='res'&&k!=='mode'&&S[k]!=null).length;

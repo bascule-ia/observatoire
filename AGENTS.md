@@ -88,7 +88,7 @@ Contrôles :
 ```sh
 node check-v13.cjs          # cohérence des 216 événements et des fiches
 node check-horizontal.cjs   # arbre de l'accueil : événements, issues, chemins
-python3 -m http.server 8765 --directory dist &   # puis, avec Playwright installé :
+python3 -m http.server 8765 --directory dist &   # ouvrir les pages en « .html » (les liens internes sont écrits sans extension, comme les sert Cloudflare) ; puis, avec Playwright installé :
 BASCULE_URL=http://127.0.0.1:8765/exploration-detaillee.html node echanges/outils/controler_parcours.cjs   # 946 contrôles dans un vrai navigateur
 ```
 
