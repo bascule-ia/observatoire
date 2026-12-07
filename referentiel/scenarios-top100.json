@@ -379,7 +379,7 @@
       "title": "Siècle de progrès en dix ans",
       "reference_lead": "Amodei",
       "status": "audited_first_pass",
-      "rank": 100,
+      "rank": 102,
       "probability": null,
       "primary_sources": [
         {
@@ -399,9 +399,12 @@
         "as_stated": "biologie « compressée » : un siècle de progrès en 5 à 10 ans après l'arrivée d'une IA puissante",
         "stated_by": "auteur"
       },
-      "signals": [],
+      "signals": [
+        "2026-12-07 · Déclaré, non vérifié : en deux semaines, OpenAI annonce qu'un modèle interne a résolu plusieurs problèmes ouverts de mathématiques et d'informatique théorique : programmation linéaire en temps fortement polynomial (9e problème de Smale), VP différent de VNP, exposant de la multiplication de matrices, et des « sphères exotiques » qui réfuteraient la conjecture de Poincaré lisse en dimension 4. Si ces résultats tiennent, des outils d'optimisation utilisés partout (logistique, énergie, planification) en profiteraient. — OpenAI, dépôt openai/math (23/11, 24/11 et 04/12/2026)"
+      ],
       "counterevidence": [
-        "2026-12-05 · Nuance : L'IA en science peut orienter la recherche vers l'approfondissement plutôt que l'extension de la frontière, ce qui tempère l'idée d'une accélération uniforme du progrès. — How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2 (Myra Mohnen | Joshua S. Gans, 2026-11-23 ; DOC-VEI-0243)"
+        "2026-12-05 · Nuance : L'IA en science peut orienter la recherche vers l'approfondissement plutôt que l'extension de la frontière, ce qui tempère l'idée d'une accélération uniforme du progrès. — How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2 (Myra Mohnen | Joshua S. Gans, 2026-11-23 ; DOC-VEI-0243)",
+        "2026-12-07 · Aucune relecture par des spécialistes publiée au 05/12/2026 ; la preuve Lean des sphères exotiques ne couvre que l'existence, avec un argument différent des articles, et n'avait pas été compilée dans la demande de fusion. Un résultat annoncé par un laboratoire n'est pas une découverte établie : à suivre jusqu'à la relecture. — i10x (05/12/2026) ; OpenAI, openai/math"
       ],
       "impacts": {
         "individual": null,
@@ -429,6 +432,24 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0253) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "author": "OpenAI",
+          "title": "openai/math : historique des résultats publiés (23/11, 24/11 et 04/12/2026)",
+          "date": "2026-12-04",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Historique lu. Résultats annoncés par OpenAI, ni relus par des pairs ni vérifiés par des spécialistes à cette date ; Lean ne couvre qu'une partie."
+        },
+        {
+          "url": "https://i10x.ai/news/openai-smooth-4d-poincare-conjecture-exotic-four-spheres-lean",
+          "author": "i10x",
+          "title": "Smooth 4D Poincaré Conjecture: OpenAI's Claim and Lean Proof",
+          "date": "2026-12-05",
+          "reading": "secondaire",
+          "consulted": "2026-12-07",
+          "note": "État de la vérification au 05/12/2026, 4 h 45 : aucune relecture de spécialiste publiée ; Lean et Comparator non lancés dans la demande de fusion."
         }
       ],
       "tracking": [
@@ -462,6 +483,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
         }
       ],
       "audit": {
@@ -514,8 +540,14 @@
         "as_stated": "pas de date chez Bostrom ; experts interrogés : 10 % d'IA de niveau humain en 2022, 50 % en 2040, 90 % en 2075, puis superintelligence dans les 30 ans",
         "stated_by": "auteur, à relire"
       },
-      "signals": [],
-      "counterevidence": [],
+      "signals": [
+        "2026-12-07 · Pour la première fois, la cheffe d'un grand service de renseignement parle d'une auto-amélioration récursive « imminente » : il faut, dit-elle, des mécanismes pour que les capacités de l'IA ne dépassent pas notre capacité à les superviser ou à les contrôler. Déclaration, pas mesure ; aucune donnée publiée à l'appui. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)",
+        "2026-12-07 · Base probable du « imminent » du MI6, déclarée par les laboratoires eux-mêmes : le 10/11/2026, Anthropic dit avoir atteint son seuil d'« automatisation de la R&D en IA », sur la foi de ses prochains modèles (Mythos 5.2 seul ne l'atteint pas) ; OpenAI dit que GPT-6.2 Astra est son premier modèle publié à atteindre le niveau « élevé » d'auto-amélioration (le plus bas de ses deux niveaux). — revue du Forecasting Research Institute (24/11/2026, données au 20/11)",
+        "2026-12-07 · Mesuré de l'extérieur, mais sur des preuves en partie caviardées : selon METR (05/11/2026), Anthropic progresse environ deux fois plus vite qu'avant (1,3 à 3 fois), surtout grâce à son propre usage de l'IA. Déclaré : en août 2026, les salariés d'Anthropic estimaient la part de l'IA dans le travail de construction d'un modèle à 51 %, et attendaient 80 % fin 2027 (médiane). — revue du Forecasting Research Institute (24/11/2026, données au 20/11)"
+      ],
+      "counterevidence": [
+        "2026-12-07 · En novembre 2026, l'IA est un assistant de recherche très capable, mais les humains apportent encore l'essentiel du jugement de recherche, et les mesures publiques ne montrent pas d'accélération nette des capacités ; les seuils franchis sont définis par chaque laboratoire et reposent en partie sur des attentes. Anthropic écrit ne pas prévoir de laisser Claude concevoir seul ses successeurs sans supervision humaine réelle. Le discours du MI6 ne cite lui-même aucune étude. — revue du Forecasting Research Institute (24/11/2026, données au 20/11)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -569,6 +601,24 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0275) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "author": "Blaise Metreweli, cheffe du SIS (MI6)",
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 (Forum de Doha)",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
+        },
+        {
+          "url": "https://forecastingresearch.org/research/recursive-self-improvement",
+          "author": "Simas Kučinskas, Nick Merrill, Josh Rosenberg (Forecasting Research Institute)",
+          "title": "How Close Is Recursive Self-Improvement? A Review of the Evidence (v2)",
+          "date": "2026-11-24",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Revue lue (données au 20/11/2026). Les déclarations d'OpenAI et d'Anthropic y sont citées avec page (fiche système GPT-6.2, fiche Mythos 5.2, S-1/A n° 2) ; ces documents n'ont pas été relus directement."
         }
       ],
       "tracking": [
@@ -595,6 +645,16 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, probability, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), bases du discours du MI6, question de Clément du 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (bases du discours MI6)"
         }
       ],
       "audit": {
@@ -890,7 +950,8 @@
         "2026-12-05 · Bascule de l'usage en six mois : plus de 40 % des pull requests sur GitHub commencent par un premier jet d'agent en septembre 2026, contre 17 % en mars (110 millions en septembre, environ six fois mars) ; acceptées aussi souvent que les autres (90 % fusionnées en deux semaines contre 86 %). Demandes, pas lignes de code ; agents détectés seulement. — GitHub, Octoverse 2026 (28/10/2026)",
         "2026-12-05 · L’institution publique de référence décrit explicitement le passage à un modèle où l’IA exécute et l’humain relit. — AI4SE 行业现状调查报告（2026 年） (中国信息通信研究院人工智能研究所 (auteurs individuels non nommés), 2026-03 (daté « 2026年3月 » ; PDF mis en ligne dans le dossier 202604, fichier du 2026-04-02) ; DOC-VEI-0304)",
         "2026-12-05 · L’objectif affiché est le développement autonome « au niveau du projet et du processus complet » par des agents. — 工业和信息化部关于印发《“人工智能+软件”专项行动实施方案》的通知（工信部信发〔2026〕209号） (工业和信息化部 (MIIT), 2026-09-02 (date de rédaction officielle) ; mis en ligne sur gov.cn le 2026-09-11 ; DOC-VEI-0305)",
-        "2026-12-05 · Il propose des « effectifs d'agents IA » par domaine qui se substitueraient à des dépenses de main-d'œuvre. — India's Technology Services – Reimagination Ahead (NITI Frontier Tech Hub, avec un conseil d'experts (Persistent, Genpact, Tech Mahindra, KPIT, NASSCOM, McKinsey, Goldman Sachs), 2026-02 ; DOC-VEI-0322)"
+        "2026-12-05 · Il propose des « effectifs d'agents IA » par domaine qui se substitueraient à des dépenses de main-d'œuvre. — India's Technology Services – Reimagination Ahead (NITI Frontier Tech Hub, avec un conseil d'experts (Persistent, Genpact, Tech Mahindra, KPIT, NASSCOM, McKinsey, Goldman Sachs), 2026-02 ; DOC-VEI-0322)",
+        "2026-12-07 · 26 des 31 organisations qui ont rendu compte au cadre de transparence du G7 (HAIP 2.0, juin-septembre 2026) développent ou déploient des agents. Échantillon volontaire, pas représentatif. — OECD.AI, Inside AI risk management (23/11/2026)"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Brookings (3/12/2026) : les compagnons conversationnels à IA pour jeunes enfants posent un risque de dépendance affective et de remplacement des interactions humaines ; 12 États américains ont adopté des garde-fous pour les mineurs, mais sans évaluation des effets sur le développement. — Not all AI is created equal: What policy for young children should ask (Sweta Shah | Kathy Hirsh-Pasek, 2026-12-03 ; DOC-VEI-0257)",
@@ -1105,6 +1166,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0362) : fragilise le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://oecd.ai/en/wonk/inside-ai-ri%73k-management-early-insights-from-the-haip-2-0-reporting-framework",
+          "author": "Sara Rendtorff-Smith, Lucia Russo, Eunseo Dana Choi (OECD.AI)",
+          "title": "Inside AI risk management: early insights from the HAIP 2.0 reporting framework",
+          "date": "2026-11-23",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Billet lu : 31 rapports volontaires (juin-sept. 2026), 9 pays ; échantillon volontaire, déclaratif."
         }
       ],
       "tracking": [
@@ -1136,6 +1206,11 @@
           "date": "2026-12-05",
           "by": "Claude (Anthropic), mise à jour après la remarque de Clément du 05/12/2026 (études antérieures datées), par PR",
           "what": "signals, secondary_sources"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
         }
       ],
       "audit": {
@@ -1159,7 +1234,7 @@
       "title": "Compréhension physique",
       "reference_lead": "Hassabis",
       "status": "audited_first_pass",
-      "rank": 86,
+      "rank": 88,
       "probability": null,
       "primary_sources": [
         {
@@ -2195,7 +2270,7 @@
       "title": "Post-travail",
       "reference_lead": "Aaron Bastani",
       "status": "audited_first_pass",
-      "rank": 132,
+      "rank": 137,
       "probability": null,
       "primary_sources": [
         {
@@ -2707,7 +2782,7 @@
       "title": "Revenu universel",
       "reference_lead": "Altman",
       "status": "audited_first_pass",
-      "rank": 101,
+      "rank": 103,
       "probability": null,
       "primary_sources": [
         {
@@ -2730,7 +2805,8 @@
       },
       "signals": [],
       "counterevidence": [
-        "2026-12-05 · Nuance : Avec 7 % de couverture chômage, un filet de type revenu universel paraît très éloigné dans la région. — Artificial Intelligence and Employment Futures for the Arab Region (OIT, bureau régional pour les États arabes | CESAO (ESCWA), 2026-05-18 ; DOC-VEI-0360)"
+        "2026-12-05 · Nuance : Avec 7 % de couverture chômage, un filet de type revenu universel paraît très éloigné dans la région. — Artificial Intelligence and Employment Futures for the Arab Region (OIT, bureau régional pour les États arabes | CESAO (ESCWA), 2026-05-18 ; DOC-VEI-0360)",
+        "2026-12-07 · Selon un modèle théorique (non mesuré), des transferts aux ménages ne suffisent pas forcément à arrêter la course à l'automatisation qui érode la demande ; seule une taxe sur l'automatisation corrige l'incitation à sa source. Le revenu universel traiterait les suites, pas la cause. — Falk et Tsoukalas, « The AI Layoff Trap » (arXiv, 21/03/2026, prépublication)"
       ],
       "impacts": {
         "individual": null,
@@ -2776,6 +2852,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0360) : nuance le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://arxiv.org/abs/2603.20617",
+          "author": "Brett Hemenway Falk (University of Pennsylvania) | Gerry Tsoukalas (Boston University)",
+          "title": "The AI Layoff Trap (arXiv 2603.20617)",
+          "date": "2026-03-21",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé lu sur arXiv. Modèle de théorie des jeux, prépublication non relue par des pairs : mécanisme démontré dans le modèle, aucune mesure."
         }
       ],
       "tracking": [
@@ -2802,6 +2887,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), article transmis par Clément le 07/12/2026 (reel Instagram), par PR",
+          "what": "signals, counterevidence, secondary_sources (The AI Layoff Trap, arXiv)"
         }
       ],
       "audit": {
@@ -2825,7 +2915,7 @@
       "title": "Abondance",
       "reference_lead": "Diamandis",
       "status": "audited_first_pass",
-      "rank": 83,
+      "rank": 85,
       "probability": null,
       "primary_sources": [
         {
@@ -2925,9 +3015,12 @@
         "as_stated": "suppressions d'emplois qui réduisent la demande des ménages et freinent l'IA elle-même",
         "stated_by": "auteur, à relire"
       },
-      "signals": [],
+      "signals": [
+        "2026-12-07 · Mécanisme modélisé, non mesuré : chaque entreprise garde toute l'économie de l'automatisation mais ne subit qu'une part de la baisse de demande qu'elle crée, le reste tombant sur ses concurrents. Des entreprises rationnelles, même conscientes du risque, automatisent donc au-delà de l'optimum collectif (dilemme du prisonnier), au détriment des salariés et des actionnaires. Plus de concurrence et une IA plus productive aggravent l'excès. Seule une taxe sur l'automatisation (pigouvienne) rétablit l'optimum ; ajustement des salaires, libre entrée, transferts et actionnariat salarié n'y suffisent pas forcément. — Falk et Tsoukalas, « The AI Layoff Trap » (arXiv, 21/03/2026, prépublication)"
+      ],
       "counterevidence": [
-        "2026-12-05 · Nuance : Gorodnichenko et Heil (NBER, nov. 2026) : l'assistant IA recommande en général aux ménages de réduire leurs dépenses, et ce conseil change le passage des anticipations aux dépenses. — What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending (Yuriy Gorodnichenko | Philipp Heil, 2026-11-30 ; DOC-VEI-0246)"
+        "2026-12-05 · Nuance : Gorodnichenko et Heil (NBER, nov. 2026) : l'assistant IA recommande en général aux ménages de réduire leurs dépenses, et ce conseil change le passage des anticipations aux dépenses. — What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending (Yuriy Gorodnichenko | Philipp Heil, 2026-11-30 ; DOC-VEI-0246)",
+        "2026-12-07 · Objection au même mécanisme : l'économie réalisée n'est pas perdue ; elle paie un fournisseur d'IA et peut financer embauches, investissement, baisses de prix ou dividendes, et le salarié remplacé peut retrouver un emploi. Aucune mesure ne montre encore que la demande perdue dépasse le gain, ni sur quelle durée. Les auteurs disent que l'effet peut survivre en équilibre général, mais dans leur modèle seulement. — Falk et Tsoukalas, « The AI Layoff Trap » (arXiv, 21/03/2026, prépublication)"
       ],
       "impacts": {
         "individual": null,
@@ -2982,6 +3075,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0261) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://arxiv.org/abs/2603.20617",
+          "author": "Brett Hemenway Falk (University of Pennsylvania) | Gerry Tsoukalas (Boston University)",
+          "title": "The AI Layoff Trap (arXiv 2603.20617)",
+          "date": "2026-03-21",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé lu sur arXiv. Modèle de théorie des jeux, prépublication non relue par des pairs : mécanisme démontré dans le modèle, aucune mesure."
         }
       ],
       "tracking": [
@@ -3016,6 +3118,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "reference_lead, primary_sources, horizon, tracking, attribution_check, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), article transmis par Clément le 07/12/2026 (reel Instagram), par PR",
+          "what": "signals, counterevidence, secondary_sources (The AI Layoff Trap, arXiv)"
         }
       ],
       "reference_lead_original": "Windfall Trust",
@@ -3311,7 +3418,7 @@
       "title": "Agents et applications",
       "reference_lead": "Nadella",
       "status": "audited_first_pass",
-      "rank": 84,
+      "rank": 86,
       "probability": null,
       "primary_sources": [
         {
@@ -3581,7 +3688,7 @@
       "title": "Entreprise individuelle milliardaire",
       "reference_lead": "Altman",
       "status": "audited_first_pass",
-      "rank": 126,
+      "rank": 131,
       "probability": null,
       "primary_sources": [
         {
@@ -3670,7 +3777,7 @@
       "title": "Automatisation encadrement",
       "reference_lead": "Malone",
       "status": "audited_first_pass",
-      "rank": 91,
+      "rank": 93,
       "probability": null,
       "primary_sources": [
         {
@@ -3897,7 +4004,7 @@
       "title": "Réseaux agents",
       "reference_lead": "Malone",
       "status": "audited_first_pass",
-      "rank": 92,
+      "rank": 94,
       "probability": null,
       "primary_sources": [
         {
@@ -3996,7 +4103,7 @@
       "title": "Décentralisation",
       "reference_lead": "Tapscott",
       "status": "audited_first_pass",
-      "rank": 140,
+      "rank": 145,
       "probability": null,
       "primary_sources": [
         {
@@ -4360,7 +4467,7 @@
       "title": "Coût marginal nul",
       "reference_lead": "Rifkin",
       "status": "audited_first_pass",
-      "rank": 109,
+      "rank": 111,
       "probability": null,
       "primary_sources": [
         {
@@ -4439,7 +4546,7 @@
       "title": "Négociation machines",
       "reference_lead": "Wooldridge",
       "status": "audited_first_pass",
-      "rank": 93,
+      "rank": 95,
       "probability": null,
       "primary_sources": [
         {
@@ -4540,7 +4647,7 @@
       "title": "Contrôle données",
       "reference_lead": "Berners-Lee",
       "status": "audited_first_pass",
-      "rank": 113,
+      "rank": 115,
       "probability": null,
       "primary_sources": [
         {
@@ -4740,7 +4847,7 @@
       "title": "Réparation vieillissement",
       "reference_lead": "de Grey",
       "status": "audited_first_pass",
-      "rank": 114,
+      "rank": 116,
       "probability": {
         "value": 0.5,
         "event": "échappement de la longévité",
@@ -4827,7 +4934,7 @@
       "title": "Reprogrammation",
       "reference_lead": "Sinclair",
       "status": "audited_first_pass",
-      "rank": 142,
+      "rank": 147,
       "probability": null,
       "primary_sources": [
         {
@@ -5000,9 +5107,12 @@
         "as_stated": "l'IA rend du temps au soin et personnalise la médecine",
         "stated_by": "auteur, à relire"
       },
-      "signals": [],
+      "signals": [
+        "2026-12-07 · Mesuré (essai randomisé, Suède, 59 810 femmes) : un score d'IA lu sur des mammographies négatives repère 7,6 % de femmes à haut risque ; chez celles tirées au sort pour une IRM complémentaire, les cancers découverts trop tard tombent de 26,1 à 4,8 pour 1 000 en 27 mois. — ScreenTrustMRI, The Lancet (30/11/2026)"
+      ],
       "counterevidence": [
-        "2026-12-05 · Nuance : L'adoption rapide par les médecins ne garantit pas une médecine mieux ajustée à tous : biais, données peu représentatives et fracture d'accès au haut débit. — Can AI build more shared power and trust in health for Black communities? (Josie Stewart | Nicol Turner Lee | Chris Pernell | Tiffany Walker | Breauna Spencer | Jasmine Uddin, 2026-12-02 ; DOC-VEI-0248)"
+        "2026-12-05 · Nuance : L'adoption rapide par les médecins ne garantit pas une médecine mieux ajustée à tous : biais, données peu représentatives et fracture d'accès au haut débit. — Can AI build more shared power and trust in health for Black communities? (Josie Stewart | Nicol Turner Lee | Chris Pernell | Tiffany Walker | Breauna Spencer | Jasmine Uddin, 2026-12-02 ; DOC-VEI-0248)",
+        "2026-12-07 · Limites : un seul centre, 32 % des femmes invitées ont accepté, aucun effet encore mesuré sur la mortalité ni sur les coûts ; l'outil n'a pas d'autorisation clinique et deux investigateurs détiennent des parts de la société qui le développe. — ScreenTrustMRI, The Lancet (30/11/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -5021,6 +5131,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 3 de minuit), lu en source primaire (DOC-VEI-0248) : nuance le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01728-9/fulltext",
+          "author": "Karolinska Institutet et hôpital universitaire Karolinska (équipe ScreenTrustMRI)",
+          "title": "ScreenTrustMRI : sélection par IA des femmes à qui proposer une IRM complémentaire après une mammographie négative (essai randomisé, NCT04832594)",
+          "date": "2026-11-30",
+          "reading": "secondaire",
+          "consulted": "2026-12-07",
+          "note": "The Lancet refuse la lecture automatique depuis le cloud : chiffres lus dans le compte rendu de CASRAI (02/12/2026) qui cite l'article et ses limites. Résultats intermédiaires déjà parus dans Nature Medicine (08/07/2024). À relire en source primaire."
         }
       ],
       "tracking": [
@@ -5047,6 +5166,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
         }
       ],
       "audit": {
@@ -5228,7 +5352,7 @@
       "title": "Interfaces cérébrales",
       "reference_lead": "Neuralink",
       "status": "audited_first_pass",
-      "rank": 139,
+      "rank": 144,
       "probability": null,
       "primary_sources": [
         {
@@ -5307,7 +5431,7 @@
       "title": "Modification génétique",
       "reference_lead": "Church",
       "status": "audited_first_pass",
-      "rank": 81,
+      "rank": 83,
       "probability": null,
       "primary_sources": [
         {
@@ -5380,7 +5504,7 @@
       "title": "Numérisation esprit",
       "reference_lead": "Sandberg/Bostrom",
       "status": "audited_first_pass",
-      "rank": 124,
+      "rank": 129,
       "probability": null,
       "primary_sources": [
         {
@@ -5459,7 +5583,7 @@
       "title": "Humanoïdes",
       "reference_lead": "Musk",
       "status": "audited_first_pass",
-      "rank": 131,
+      "rank": 136,
       "probability": null,
       "primary_sources": [
         {
@@ -5538,7 +5662,7 @@
       "title": "IA physique",
       "reference_lead": "Huang",
       "status": "audited_first_pass",
-      "rank": 123,
+      "rank": 128,
       "probability": null,
       "primary_sources": [
         {
@@ -5617,7 +5741,7 @@
       "title": "Usines autonomes",
       "reference_lead": "Kagermann, Wahlster et Helbig (acatech)",
       "status": "audited_first_pass",
-      "rank": 94,
+      "rank": 96,
       "probability": null,
       "primary_sources": [
         {
@@ -5715,7 +5839,7 @@
       "title": "Relocalisation",
       "reference_lead": "BCG",
       "status": "audited_first_pass",
-      "rank": 141,
+      "rank": 146,
       "probability": null,
       "primary_sources": [
         {
@@ -5813,7 +5937,7 @@
       "title": "Fabrication additive",
       "reference_lead": "Gershenfeld",
       "status": "audited_first_pass",
-      "rank": 125,
+      "rank": 130,
       "probability": null,
       "primary_sources": [
         {
@@ -5886,7 +6010,7 @@
       "title": "Logistique autonome",
       "reference_lead": "Yossi Sheffi (MIT CTL)",
       "status": "audited_first_pass",
-      "rank": 95,
+      "rank": 97,
       "probability": null,
       "primary_sources": [
         {
@@ -5960,7 +6084,7 @@
       "title": "Transport autonome",
       "reference_lead": "Seba",
       "status": "audited_first_pass",
-      "rank": 102,
+      "rank": 104,
       "probability": null,
       "primary_sources": [
         {
@@ -6039,7 +6163,7 @@
       "title": "Construction robotisée",
       "reference_lead": "McKinsey Global Institute",
       "status": "audited_first_pass",
-      "rank": 133,
+      "rank": 138,
       "probability": null,
       "primary_sources": [
         {
@@ -6504,7 +6628,7 @@
       "title": "Fusion",
       "reference_lead": "CFS",
       "status": "audited_first_pass",
-      "rank": 105,
+      "rank": 107,
       "probability": null,
       "primary_sources": [
         {
@@ -6747,7 +6871,7 @@
       "title": "Mines spatiales",
       "reference_lead": "Diamandis",
       "status": "audited_first_pass",
-      "rank": 145,
+      "rank": 150,
       "probability": null,
       "primary_sources": [
         {
@@ -7204,7 +7328,8 @@
         "2026-12-06 · États-Unis face à la Chine, déclaré : Amazon Ergo est présenté comme le meilleur modèle ouvert américain pour le code, mais dans le tableau d'Amazon lui-même Kimi K3.1 Pro (Moonshot) reste devant sur 8 des 9 bancs publics (DeepSWE 77,9 contre 74,2). — Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License (Amazon Frontier Model Research, 2026-12-01 ; DOC-VEI-0389)"
       ],
       "counterevidence": [
-        "2026-12-05 · Nuance : DeepSeek lui-même reconnaît un écart avec le meilleur modèle américain en mode réflexion : rattrapage rapide mais pas parité revendiquée. — DeepSeek-V4 预览版发布 ; DeepSeek V4.1 Flash：更强、更快、更普惠 (DeepSeek, 2026-04-24 (V4 préversion) ; 2026-09-10 (V4.1 Flash) ; DOC-VEI-0306)"
+        "2026-12-05 · Nuance : DeepSeek lui-même reconnaît un écart avec le meilleur modèle américain en mode réflexion : rattrapage rapide mais pas parité revendiquée. — DeepSeek-V4 预览版发布 ; DeepSeek V4.1 Flash：更强、更快、更普惠 (DeepSeek, 2026-04-24 (V4 préversion) ; 2026-09-10 (V4.1 Flash) ; DOC-VEI-0306)",
+        "2026-12-07 · Malgré la rivalité, le MI6 appelle à parler avec la Chine sur l'IA : lignes de crise, signalement des incidents, tests et évaluation, et principe partagé que les humains gardent le contrôle ; il reconnaît que les laboratoires chinois sont en pointe sur les modèles ouverts. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
       ],
       "impacts": {
         "individual": null,
@@ -7279,6 +7404,15 @@
           "note": "Passe mondiale du 5 décembre 2026, lu en source primaire (DOC-VEI-0332) : renforce le scénario. Fiche : exports-v13/documents.csv."
         },
         {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "author": "Blaise Metreweli, cheffe du SIS (MI6)",
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 (Forum de Doha)",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
+        },
+        {
           "url": "https://huggingface.co/Amazon-FMR/Ergo",
           "author": "Amazon Frontier Model Research",
           "title": "Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License",
@@ -7314,6 +7448,11 @@
           "what": "primary_sources, tracking, audit, status"
         },
         {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
+        },
+        {
           "date": "2026-12-06",
           "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
           "what": "signals, secondary_sources (Amazon Ergo)"
@@ -7340,7 +7479,7 @@
       "title": "Déclin américain",
       "reference_lead": "Dalio",
       "status": "audited_first_pass",
-      "rank": 115,
+      "rank": 117,
       "probability": null,
       "primary_sources": [
         {
@@ -7522,7 +7661,7 @@
       "title": "Multipolarité",
       "reference_lead": "Khanna",
       "status": "audited_first_pass",
-      "rank": 127,
+      "rank": 132,
       "probability": null,
       "primary_sources": [
         {
@@ -7765,12 +7904,15 @@
         "2026-12-05 · 58 % des entreprises définissent la souveraineté par l'application du droit local aux données quel que soit le fournisseur, tout en voulant garder l'accès aux technologies mondiales. — Unlocking the UAE's AI Potential 2026 (Strand Partners (pour Amazon Web Services), 2026-09-29 ; DOC-VEI-0344)",
         "2026-12-05 · Le Vietnam fait de l'infrastructure nationale d'IA (données, calcul) une infrastructure stratégique, par une loi votée à 98,8 %. — Quốc hội thông qua Luật Trí tuệ nhân tạo (Báo Đại biểu Nhân dân, 2025-12-10 ; DOC-VEI-0354)",
         "2026-12-05 · La stratégie fait de la rétention des données sur le territoire et d'un centre de données national un pilier. — Egypt National Artificial Intelligence Strategy – Second Edition (2025-2030) (Conseil national de l'IA (NCAI), 2025 ; DOC-VEI-0375)",
-        "2026-12-05 · 65 % des entreprises d'IA africaines déclarent le cloud et le calcul, surtout hébergés à l'étranger, comme premier coût. — AI Made in Africa: Voices from AI businesses across Africa (Abraham Kuuku Sam | Yonas Gebremichael Difer | Saba Tiku Beyene | Hangyul Lee-Song | Keertana Anandraj | Brian Muriiki | Audrey Chebet | Faith Omoniyi, 2026-10 ; DOC-VEI-0382)"
+        "2026-12-05 · 65 % des entreprises d'IA africaines déclarent le cloud et le calcul, surtout hébergés à l'étranger, comme premier coût. — AI Made in Africa: Voices from AI businesses across Africa (Abraham Kuuku Sam | Yonas Gebremichael Difer | Saba Tiku Beyene | Hangyul Lee-Song | Keertana Anandraj | Brian Muriiki | Audrey Chebet | Faith Omoniyi, 2026-10 ; DOC-VEI-0382)",
+        "2026-12-07 · Israël ouvre le calcul national aux entreprises : bons de réduction de 30 % sur le supercalculateur national, exploité par Nebius, avec 688 puces B200 par mois jusqu'en avril 2029 et 512 B300 jusqu'à fin 2027 pour l'ensemble des candidats. — Israel Innovation Authority, appel ouvert le 08/10/2026",
+        "2026-12-07 · Grèce : l'usine d'IA Pharos (supercalculateur DAEDALUS, programme EuroHPC) ouvre calcul, données et modèles aux chercheurs, au secteur public, aux startups et aux PME (santé, culture et langue, durabilité). — EuroHPC JU, fiche Pharos ; plan IA grec"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Le Shift conteste que l'accueil de capacités de calcul sur le territoire renforce à lui seul la souveraineté : 9 % de la puissance réservée est portée par des acteurs français spécialisés. — Déploiement actuel et à venir des centres de données en France entre 2024 et 2050 — Enjeux énergétiques, climatiques et sociétaux (note d'analyse) (Pauline Denis, 2026-11-26 ; DOC-VEI-0279)",
         "2026-12-05 · Nuance : Des modèles chinois plus petits atteignent des scores de code comparables, ce qui réduit l'avantage de calcul brut. — MiniMax-M3.1-Flash — model card (README) (MiniMax, 2026-10-17 ; DOC-VEI-0333)",
-        "2026-12-05 · Nuance : Le recul de 8,3 % des postes de développeurs suggère une dépendance croissante à des outils conçus ailleurs. — Two Futures for Jobs in an AI era — 2026 Global AI Jobs Barometer: South Africa Analysis (PwC, 2026-06-09 ; DOC-VEI-0356)"
+        "2026-12-05 · Nuance : Le recul de 8,3 % des postes de développeurs suggère une dépendance croissante à des outils conçus ailleurs. — Two Futures for Jobs in an AI era — 2026 Global AI Jobs Barometer: South Africa Analysis (PwC, 2026-06-09 ; DOC-VEI-0356)",
+        "2026-12-07 · Souveraineté partielle : le supercalculateur national israélien est exploité par une entreprise privée, et l'effet de ces accès subventionnés sur l'innovation n'est pas mesuré. — Israel Innovation Authority (08/10/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -8005,6 +8147,24 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe Afrique du 5 décembre 2026, lu en source primaire (DOC-VEI-0382) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://innovationisrael.org.il/en/calls_for_proposal/usage-vourchers-nebius/",
+          "author": "Israel Innovation Authority",
+          "title": "Usage Vouchers for Nebius R&D Labs",
+          "date": "2026-10-08",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Appel lu le 07/12/2026 dans le navigateur (le site refuse curl) ; dépôt jusqu'au 10/12/2026."
+        },
+        {
+          "url": "https://www.eurohpc-ju.europa.eu/ai-factories/greece_en",
+          "author": "EuroHPC JU",
+          "title": "AI Factories : Greece (Pharos)",
+          "date": "",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Fiche lue : hub ouvert aux chercheurs, au secteur public, aux startups et PME ; calcul sur le supercalculateur DAEDALUS ; projet phare du plan IA grec."
         }
       ],
       "tracking": [
@@ -8031,6 +8191,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
         }
       ],
       "audit": {
@@ -8070,7 +8235,8 @@
       "historical_audit": null,
       "horizon": null,
       "signals": [
-        "2026-12-01 · Surveillance algorithmique des travailleurs de la donnée documentée par audit technique. — Surveillance at Scale: How AI Training Platforms Gather Personal Data from European Workers (Thomas Le Bonniec | Antonio A. Casilli | Mathilde Abel | Simone Robutti | Gaetano Priori | Donatella D. | Paul S., 2026-10-15 ; DOC-VEI-0149)"
+        "2026-12-01 · Surveillance algorithmique des travailleurs de la donnée documentée par audit technique. — Surveillance at Scale: How AI Training Platforms Gather Personal Data from European Workers (Thomas Le Bonniec | Antonio A. Casilli | Mathilde Abel | Simone Robutti | Gaetano Priori | Donatella D. | Paul S., 2026-10-15 ; DOC-VEI-0149)",
+        "2026-12-07 · « Collecter maintenant, déchiffrer plus tard » n'est plus seulement un risque quantique : la NSA lie les découvertes des laboratoires d'IA à la menace quantique et dit que des adversaires collectent déjà des informations chiffrées. Les secrets d'aujourd'hui (santé, défense, affaires) peuvent être lus demain. — NSA (02/12/2026)"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Surveillance algorithmique des entreprises par l'État, mais avec garde-fous affichés (protection des données, contrôle humain). — How AI and data mining can support labour inspectorates (Organisation internationale du Travail, 2026-12-04 ; DOC-VEI-0289)"
@@ -8101,6 +8267,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0289) : nuance le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "author": "NSA",
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "date": "2026-12-02",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Lu dans le navigateur."
         }
       ],
       "tracking": [
@@ -8127,6 +8302,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), failles de cryptographie transmises par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (failles de cryptographie)"
         }
       ],
       "audit": {
@@ -8773,7 +8953,7 @@
       "title": "Fécondité",
       "reference_lead": "Bricker/Ibbitson",
       "status": "audited_first_pass",
-      "rank": 90,
+      "rank": 92,
       "probability": null,
       "primary_sources": [
         {
@@ -8852,7 +9032,7 @@
       "title": "Relations médiatisées",
       "reference_lead": "Turkle",
       "status": "audited_first_pass",
-      "rank": 82,
+      "rank": 84,
       "probability": null,
       "primary_sources": [
         {
@@ -8980,7 +9160,7 @@
       "title": "Santé mentale",
       "reference_lead": "Haidt",
       "status": "audited_first_pass",
-      "rank": 96,
+      "rank": 98,
       "probability": null,
       "primary_sources": [
         {
@@ -9117,7 +9297,7 @@
       "title": "Assemblées citoyennes",
       "reference_lead": "Van Reybrouck",
       "status": "audited_first_pass",
-      "rank": 97,
+      "rank": 99,
       "probability": null,
       "primary_sources": [
         {
@@ -9209,7 +9389,7 @@
       "title": "Crise vérité",
       "reference_lead": "Harari",
       "status": "audited_first_pass",
-      "rank": 110,
+      "rank": 112,
       "probability": null,
       "primary_sources": [
         {
@@ -9226,7 +9406,8 @@
       "horizon": null,
       "signals": [
         "2026-12-05 · Si l'œil humain ne distingue plus les images générées des photos, la preuve par l'image s'affaiblit : matière directe pour une crise de la vérité. — People spot AI-generated images from recent models 54% of the time, close to chance (Luke Emberson | Amreeta Das, 2026-12-03 ; DOC-VEI-0247)",
-        "2026-12-05 · L'IA générative devient un moyen d'accès à l'information et d'aide au vote, ce qui pose des défis au débat public. — Protéger sans empêcher : nos vulnérabilités à l'ère de l'IA générative (rapport de la Commission « IA générative et vulnérabilités ») (Amine Benyamina | Raphaël Gaillard | Serena Villata, 2026-11-16 ; DOC-VEI-0296)"
+        "2026-12-05 · L'IA générative devient un moyen d'accès à l'information et d'aide au vote, ce qui pose des défis au débat public. — Protéger sans empêcher : nos vulnérabilités à l'ère de l'IA générative (rapport de la Commission « IA générative et vulnérabilités ») (Amine Benyamina | Raphaël Gaillard | Serena Villata, 2026-11-16 ; DOC-VEI-0296)",
+        "2026-12-07 · Le MI6 prévoit une guerre cognitive accrue : la Russie augmente fortement son budget de désinformation et l'IA permet une manipulation personnalisée à grande échelle ; exemple cité, une fausse histoire sur le Premier ministre britannique et le président Macron la semaine du discours. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Un scénario favorable est aussi évoqué : une information mieux adaptée pour des communautés négligées. — Are AI agents about to take over the internet? What newsrooms can do now (Marina Adami, 2026-11-25 ; DOC-VEI-0290)"
@@ -9302,6 +9483,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0303) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "author": "Blaise Metreweli, cheffe du SIS (MI6)",
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 (Forum de Doha)",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
         }
       ],
       "tracking": [
@@ -9328,6 +9518,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
         }
       ],
       "audit": {
@@ -9351,7 +9546,7 @@
       "title": "Communautés réseau",
       "reference_lead": "Srinivasan",
       "status": "audited_first_pass",
-      "rank": 144,
+      "rank": 149,
       "probability": null,
       "primary_sources": [
         {
@@ -9424,7 +9619,7 @@
       "title": "Éducation personnalisée",
       "reference_lead": "Khan",
       "status": "audited_first_pass",
-      "rank": 85,
+      "rank": 87,
       "probability": null,
       "primary_sources": [
         {
@@ -9652,7 +9847,7 @@
       "title": "Biologie programmable",
       "reference_lead": "Endy",
       "status": "audited_first_pass",
-      "rank": 98,
+      "rank": 100,
       "probability": null,
       "primary_sources": [
         {
@@ -9725,7 +9920,7 @@
       "title": "Matériaux",
       "reference_lead": "GNoME",
       "status": "audited_first_pass",
-      "rank": 128,
+      "rank": 133,
       "probability": null,
       "primary_sources": [
         {
@@ -9798,7 +9993,7 @@
       "title": "Fermentation",
       "reference_lead": "RethinkX",
       "status": "audited_first_pass",
-      "rank": 103,
+      "rank": 105,
       "probability": null,
       "primary_sources": [
         {
@@ -9877,7 +10072,7 @@
       "title": "Alimentation",
       "reference_lead": "Monbiot",
       "status": "audited_first_pass",
-      "rank": 134,
+      "rank": 139,
       "probability": null,
       "primary_sources": [
         {
@@ -10260,7 +10455,7 @@
       "title": "Révolution chimique",
       "reference_lead": "Amodei",
       "status": "audited_first_pass",
-      "rank": 116,
+      "rank": 118,
       "probability": null,
       "primary_sources": [
         {
@@ -10872,11 +11067,14 @@
         "2026-12-01 · Concentration multi-canaux sur cinq à sept entreprises. — US AI infrastructure debt and European financial stability: Three contagion channels ahead of Solvency II reform (SUERF Policy Brief 1592) (Marco Perugini, 2026-10-15 ; DOC-VEI-0177)",
         "2026-12-04 · Le stress se propage plus vite entre banques et non-banques, par les marchés de financement et entre pays — Public debt in a changing financial and real environment (diapositives du discours d'ouverture, conférence MES–SUERF du 3 décembre 2026) (Frank Smets, 2026-12-03 ; DOC-VEI-0200)",
         "2026-12-05 · Expositions concentrées et créances interconnectées : supprimer la contagion contractuelle réduirait les pertes privées d'environ 30 % (modèle). — Clouds of Credit: Mapping the Financial Web Behind AI Compute (Stijn Van Nieuwerburgh | Zijin Su, 2026-11-16 ; DOC-VEI-0241)",
-        "2026-12-05 · Concentration des modèles et comportements corrélés présentés comme sources possibles de risque systémique financier. — Operational Risk and Financial Stability (Clare Noone, 2026-11-30 ; DOC-VEI-0287)"
+        "2026-12-05 · Concentration des modèles et comportements corrélés présentés comme sources possibles de risque systémique financier. — Operational Risk and Financial Stability (Clare Noone, 2026-11-30 ; DOC-VEI-0287)",
+        "2026-12-07 · Le socle de confiance d'Internet est mis en révision en urgence : à partir du 15/03/2027, Chrome cessera de faire confiance aux autorités de certification qui signent avec une clé ECDSA P-256, et les sites concernés afficheront une page d'alerte ; Mozilla fait passer la courbe P-384 avant P-256. Aucun des deux ne dit que P-256 est cassée ; Mozilla suppose qu'au moins un chiffrement à clé publique très répandu est désormais « à portée d'États bien dotés ». — Chrome (03/12/2026) ; Mozilla (03/12/2026)",
+        "2026-12-07 · Coût caché : les signatures de micrologiciels et les racines de confiance matérielles sont difficiles à mettre à jour pendant la vie d'un appareil ; selon la NSA, ne pas les protéger dès l'achat peut imposer un remplacement coûteux du matériel. Ampleur : non mesurée. — NSA (02/12/2026)"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Résultat obtenu garde-fous désactivés et sans défense active : il signale un risque pour les défenseurs, pas une fragilité systémique constatée. — GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date (AI Security Institute (Royaume-Uni) | National Cyber Security Centre (consulté pour la conception), 2026-12-01 ; DOC-VEI-0281)",
-        "2026-12-05 · Nuance : Le régulateur prudentiel commence à mesurer l’IA pour en évaluer les implications sur la stabilité financière, sans signal de risque systémique chiffré. — Artificial Intelligence in the South African Financial Sector (Prudential Authority (SARB) | Financial Sector Conduct Authority, 2025-11-24 ; DOC-VEI-0358)"
+        "2026-12-05 · Nuance : Le régulateur prudentiel commence à mesurer l’IA pour en évaluer les implications sur la stabilité financière, sans signal de risque systémique chiffré. — Artificial Intelligence in the South African Financial Sector (Prudential Authority (SARB) | Financial Sector Conduct Authority, 2025-11-24 ; DOC-VEI-0358)",
+        "2026-12-07 · Le système sait déjà réagir vite : Mozilla dit avoir protégé ses utilisateurs en 3 heures après la compromission de certificats eMudhra le mois précédent (révocation, transparence des certificats). — Mozilla (03/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -10985,6 +11183,33 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0358) : nuance le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+          "author": "Chrome Security Team (Google)",
+          "title": "Keeping HTTPS Connections Safe in Chrome",
+          "date": "2026-12-03",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Billet lu. Ne mentionne pas l'IA ni la raison."
+        },
+        {
+          "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+          "author": "Dennis Jackson et John Schanck (Mozilla)",
+          "title": "Accelerating Mozilla's post-quantum cryptography transition",
+          "date": "2026-12-03",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Billet lu dans le navigateur. Mozilla dit ne pas connaître la nature des découvertes."
+        },
+        {
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "author": "NSA",
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "date": "2026-12-02",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Lu dans le navigateur."
         }
       ],
       "tracking": [
@@ -11011,6 +11236,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), failles de cryptographie transmises par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (failles de cryptographie)"
         }
       ],
       "audit": {
@@ -11107,7 +11337,7 @@
       "title": "Civilisation spatiale",
       "reference_lead": "O’Neill",
       "status": "audited_first_pass",
-      "rank": 143,
+      "rank": 148,
       "probability": null,
       "primary_sources": [
         {
@@ -11186,7 +11416,7 @@
       "title": "Catastrophe existentielle",
       "reference_lead": "Ord",
       "status": "audited_first_pass",
-      "rank": 106,
+      "rank": 108,
       "probability": {
         "value": 0.17,
         "event": "catastrophe existentielle",
@@ -11289,9 +11519,12 @@
       "historical_audit": null,
       "horizon": null,
       "signals": [
-        "2026-12-05 · L'affaiblissement de la surveillabilité des agents réduit une des principales protections contre des comportements non autorisés. — How AI systems are becoming harder to monitor (AI Security Institute (Royaume-Uni), 2026-12-02 ; DOC-VEI-0280)"
+        "2026-12-05 · L'affaiblissement de la surveillabilité des agents réduit une des principales protections contre des comportements non autorisés. — How AI systems are becoming harder to monitor (AI Security Institute (Royaume-Uni), 2026-12-02 ; DOC-VEI-0280)",
+        "2026-12-07 · Le MI6 demande trois choses aux laboratoires, de la Silicon Valley à Shanghai : des tests indépendants avant la sortie, pas après, y compris pour les modèles ouverts (« un modèle publié ne se rappelle pas ») ; la priorité aux défenseurs quand un modèle a une capacité offensive sérieuse ; un humain responsable au point de décision, l'autonomie accordée par paliers. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
       ],
-      "counterevidence": [],
+      "counterevidence": [
+        "2026-12-07 · Les dirigeants des laboratoires de pointe se sont engagés à garder une supervision humaine, engagement que le MI6 salue en demandant qu'il devienne concret ; le Royaume-Uni veut en faire un chantier de sa présidence du G20 en 2027. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -11327,6 +11560,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 5), lu en source primaire (DOC-VEI-0280) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "author": "Blaise Metreweli, cheffe du SIS (MI6)",
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 (Forum de Doha)",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
         }
       ],
       "tracking": [
@@ -11353,6 +11595,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
         }
       ],
       "audit": {
@@ -11455,7 +11702,7 @@
       "title": "Abondance écologique",
       "reference_lead": "Diamandis ; Raworth (deux thèses distinctes)",
       "status": "audited_first_pass",
-      "rank": 117,
+      "rank": 119,
       "probability": null,
       "primary_sources": [
         {
@@ -11470,8 +11717,12 @@
       ],
       "historical_audit": null,
       "horizon": null,
-      "signals": [],
-      "counterevidence": [],
+      "signals": [
+        "2026-12-07 · Mesuré (système en service) : un modèle d'IA qui lit les images satellites publiques a envoyé 2 776 alertes de fuites de méthane dans 25 pays ; six gros émetteurs persistants ont été colmatés et vérifiés, dont un site algérien qui rejetait environ 27 000 t de méthane par an depuis au moins dix ans. — Mateo-Garcia et al., MARS-S2L, Environmental Science & Technology (25/11/2026)"
+      ],
+      "counterevidence": [
+        "2026-12-07 · Limites : 78 % des panaches repérés sur des sites jamais vus, 8 % de fausses alertes ; six colmatages vérifiés pour 2 776 alertes, car détecter ne réduit rien si l'exploitant ou l'État n'agit pas. Effet sur le climat à l'échelle mondiale : non mesuré. — MARS-S2L (25/11/2026)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -11480,7 +11731,17 @@
       "title_fr": "Abondance écologique",
       "title_en": null,
       "author_type": "external_lead",
-      "secondary_sources": [],
+      "secondary_sources": [
+        {
+          "url": "https://arxiv.org/abs/2511.21777",
+          "author": "Gonzalo Mateo-Garcia, Itziar Irakulis-Loitxate, Manfredi Caltagirone et al.",
+          "title": "Artificial intelligence for methane detection: from continuous monitoring to verified mitigation (MARS-S2L)",
+          "date": "2026-11-25",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé arXiv (v3, 24/04/2026) lu ; parution dans Environmental Science & Technology le 25/11/2026 (pubs.acs.org refuse la lecture automatique)."
+        }
+      ],
       "tracking": [
         {
           "date": "2026-11-24",
@@ -11511,6 +11772,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "reference_lead, primary_sources, tracking, attribution_check, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
         }
       ],
       "reference_lead_original": "Diamandis/Raworth",
@@ -12446,7 +12712,7 @@
       "title": "Décider avec le référentiel d'hier",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 118,
+      "rank": 120,
       "probability": null,
       "primary_sources": [
         {
@@ -12462,9 +12728,13 @@
       "historical_audit": null,
       "horizon": null,
       "signals": [
-        "2026-12-01 · Les politiques du travail restent celles d'avant l'IA. — Recent policy developments on AI in the labour market (OECD AI Papers, No. 63) (OECD (auteur collectif), 2026-07-24 ; DOC-VEI-0130)"
+        "2026-12-01 · Les politiques du travail restent celles d'avant l'IA. — Recent policy developments on AI in the labour market (OECD AI Papers, No. 63) (OECD (auteur collectif), 2026-07-24 ; DOC-VEI-0130)",
+        "2026-12-07 · Les États décident avant de mesurer : seuls 10 des 36 pays de l'OCDE couverts (28 %) déclarent une mesure, même partielle, de l'impact de leurs cas d'usage IA, alors que 50 % disent adopter l'IA sur la foi de gains d'efficacité attendus. 4 pays sur 36 mesurent l'effet à l'échelle d'un secteur, 6 sur 36 pour l'ensemble de l'État ou pour la société. Aucun État n'a mesuré de façon systématique la contribution globale de l'IA. — OCDE, Digital Government Outlook 2026 (15/06/2026) ; The Case for Measuring the Impact of AI in Government (30/11/2026)",
+        "2026-12-07 · Ce qu'on suit, ce sont les engagements, pas les effets : le Royaume-Uni déclare avoir tenu ses engagements sur 38 des 50 actions de son plan IA, avec un tableau de bord par action ; il ne dit pas ce que ces actions ont changé. — DSIT, AI Opportunities Action Plan: One Year On (29/01/2026)"
       ],
-      "counterevidence": [],
+      "counterevidence": [
+        "2026-12-07 · Des États commencent à mesurer : l'Australie et le Royaume-Uni ont évalué leurs essais de Copilot à l'échelle de l'administration, et le Royaume-Uni a publié un guide d'évaluation d'impact de l'IA (2024, mis à jour en juillet 2025). L'OCDE recommande de faire de la mesure une condition d'approbation et de financement. — OCDE, Digital Government Outlook 2026 ; The Case for Measuring… (30/11/2026)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -12500,6 +12770,33 @@
           "reading": "a_relire",
           "consulted": "2026-12-01",
           "note": "Veille du 1er décembre 2026 (DOC-VEI-0130) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/digital-government-outlook_4585678e/0496b2bc-en.pdf",
+          "author": "OCDE",
+          "title": "Digital Government Outlook 2026: From Foundations to Transformational Impact (chapitre 4)",
+          "date": "2026-06-15",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "PDF lu : 10/36 (28 %) mesurent un impact ; 4/36 à l'échelle d'un secteur, 6/36 pour l'ensemble de l'État ou la société ; 50 % décident d'adopter sur la foi de gains attendus ; 14/36 évaluent les risques avant déploiement, 11/36 auditent après, 6/36 ont un registre public des algorithmes."
+        },
+        {
+          "url": "https://doi.org/10.1787/6d9fd0b9-en",
+          "author": "OCDE, Direction de la gouvernance publique (Jamie Berryhill parmi les auteurs selon le panel ; liste non relue)",
+          "title": "The Case for Measuring the Impact of Artificial Intelligence in Government",
+          "date": "2026-11-30",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé, synthèse et avant-propos lus le 07/12/2026 dans le navigateur (oecd.org refuse curl) : 10 des 36 pays de l'OCDE couverts par le Digital Government Index 2025 (28 %) déclarent une mesure d'impact de leurs cas d'usage IA ; enquête Confiance 2026 : environ 4 personnes sur 10 ont une opinion positive de l'usage de l'IA par l'État."
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-one-year-on",
+          "author": "Department for Science, Innovation and Technology (Royaume-Uni)",
+          "title": "AI Opportunities Action Plan: One Year On",
+          "date": "2026-01-29",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Page lue : engagements tenus sur 38 des 50 actions (déclaré) ; tableau de bord de suivi par action."
         }
       ],
       "tracking": [
@@ -12532,6 +12829,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "tracking, audit, status"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
         }
       ],
       "note": "Les durées d'amortissement, de retour sur investissement et de validité des compétences reposent sur une stabilité que l'IA remet en cause ; décisions prises avec des repères devenus faux.",
@@ -12556,7 +12858,7 @@
       "title": "Banques mises en concurrence par des agents",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 135,
+      "rank": 140,
       "probability": null,
       "primary_sources": [
         {
@@ -12737,7 +13039,7 @@
       "title": "Monopoles devenus contestables",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 136,
+      "rank": 141,
       "probability": null,
       "primary_sources": [
         {
@@ -12839,7 +13141,7 @@
       "title": "Convergence des agents d'achat",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 129,
+      "rank": 134,
       "probability": null,
       "primary_sources": [
         {
@@ -12927,7 +13229,7 @@
       "title": "Logiciel du siège payé à l'usage",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 130,
+      "rank": 135,
       "probability": null,
       "primary_sources": [
         {
@@ -13188,7 +13490,7 @@
       "title": "Disparition du premier emploi",
       "reference_lead": "Dario Amodei, mise en garde (Axios)",
       "status": "audited_first_pass",
-      "rank": 104,
+      "rank": 106,
       "probability": null,
       "primary_sources": [
         {
@@ -14421,7 +14723,10 @@
         "as_stated": "l'IA pourrait faire en une décennie ce qui prendrait un siècle, si l'électricité, la connexion, les compétences et les institutions suivent ; 4,5 % des emplois menacés d'automatisation dans les pays à revenu faible ou moyen, 14,2 % dans les pays riches",
         "stated_by": "auteur, via résumé ou presse"
       },
-      "signals": [],
+      "signals": [
+        "2026-12-07 · Amérique latine, modélisé : avec une adoption large, l'IA ajouterait jusqu'à 5,1 % au PIB régional en dix ans (scénario le plus favorable), avec +2,3 % de productivité et +4,2 % de salaires en moyenne. — BID, rapport phare From Digitalization to AI (16/11/2026)",
+        "2026-12-07 · Inde, déployé : pour la mousson 2026, des prévisions locales de début de mousson issues d'un modèle hybride IA-physique ont été envoyées par SMS à environ 52,8 millions d'agriculteurs dans 15 États et un territoire. — Ministère indien des Sciences de la Terre, réponse au Lok Sabha (12/08/2026)"
+      ],
       "counterevidence": [
         "2026-12-01 · Suggère que, dans certains pays pauvres, la perturbation peut précéder le dividende, ce qui nuance la promesse d'un rattrapage rapide. — Disruption without dividend? How the digital divide and task differences split GenAI's global impact (ILO Working Paper 166) (Paweł Gmyrek | Mariana Viollaz | Hernán Winkler, 2026-03-17 ; DOC-VEI-0096)",
         "2026-12-01 · Notion de « disruption without dividend » pour les pays en développement. — AI and developing economies: Promoting decent work in a time of rapid technological change (ILO Policy Brief) (Anthea Bicakcioglu | Kee Beom Kim | Sher Verick, 2026-11-04 ; DOC-VEI-0097)",
@@ -14430,7 +14735,9 @@
         "2026-12-05 · Le modèle va contre un rattrapage automatique des pays pauvres par l'IA, faute de compétences complémentaires et de compétitivité. — Will AI Growth Reach the Developing World? (Daniel Björkegren | David Lagakos | Mitchell VanVuren, 2026-11-16 ; DOC-VEI-0242)",
         "2026-12-05 · Nuance : La feuille de route vise à transformer le choc en montée en valeur, sans garantie. — India's Technology Services – Reimagination Ahead (NITI Frontier Tech Hub, avec un conseil d'experts (Persistent, Genpact, Tech Mahindra, KPIT, NASSCOM, McKinsey, Goldman Sachs), 2026-02 ; DOC-VEI-0322)",
         "2026-12-05 · Le scénario décrit risque de rattrapage interrompu plutôt qu'accéléré pour les pays en développement. — Managing the AI Transition: Upskilling and Reskilling Asia's Workforce in the Age of Automation (ADBI Policy Brief No. 2026-15) (Subhasis Bera | Ishita Bera | Dil B. Rahut, 2026-10-05 (en ligne ; numérotée « No. 2026-15 (September) ») ; DOC-VEI-0324)",
-        "2026-12-05 · Avec 0,2 à 4 % de PIB cumulé sur dix ans au niveau de préparation actuel, un « siècle de développement en une décennie » n’apparaît pas dans les estimations de la Banque mondiale. — Africa Economic Update, October 2026: Building AI Readiness — Executive Summary (Banque mondiale, Bureau de l’économiste en chef Afrique, 2026-10-06 ; DOC-VEI-0355)"
+        "2026-12-05 · Avec 0,2 à 4 % de PIB cumulé sur dix ans au niveau de préparation actuel, un « siècle de développement en une décennie » n’apparaît pas dans les estimations de la Banque mondiale. — Africa Economic Update, October 2026: Building AI Readiness — Executive Summary (Banque mondiale, Bureau de l’économiste en chef Afrique, 2026-10-06 ; DOC-VEI-0355)",
+        "2026-12-07 · Près de 80 % des entreprises latino-américaines utilisent l'IA, mais 23 % seulement en voient l'effet dans leurs comptes et 6 % un changement profond ; le gain suppose que les travailleurs passent vers des tâches en croissance. — BID (16/11/2026), lu dans la presse",
+        "2026-12-07 · Non mesuré : le ministère indien écrit qu'aucune évaluation chiffrée n'a encore été faite de la contribution de ces prévisions par IA à la réduction des pertes de vies, de biens et de revenus. — Ministère indien des Sciences de la Terre (12/08/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -14521,6 +14828,24 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0355) : fragilise le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.iadb.org/en/knowledge-resources/research-idb?id=2010&lang=en",
+          "author": "Banque interaméricaine de développement (BID)",
+          "title": "From Digitalization to Artificial Intelligence: Turning Promises into Productivity (rapport phare 2026)",
+          "date": "2026-11-16",
+          "reading": "secondaire",
+          "consulted": "2026-12-07",
+          "note": "iadb.org refuse la lecture automatique : chiffres lus dans la presse du 16/11/2026 (Bloomberg Línea, Noticias SIN). À relire en source primaire."
+        },
+        {
+          "url": "https://www.moes.gov.in/static/uploads/2026/08/5627acbd36e6772fb8f77a3e92964f51.pdf",
+          "author": "Ministère indien des Sciences de la Terre (Jitendra Singh, réponse écrite au Lok Sabha)",
+          "title": "Parliament Question: AI-Based Early Warning System",
+          "date": "2026-08-12",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "PDF lu. Antérieur à la fenêtre du 07/11 mais absent de la base ; ajouté pour la mousson 2026."
         }
       ],
       "tracking": [
@@ -14542,7 +14867,13 @@
         "date": "2026-11-24",
         "by": "Claude (Anthropic), balayage du 24/11/2026 par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
+        }
+      ],
       "note": null,
       "audit": {
         "date": "2026-11-24",
@@ -14603,7 +14934,8 @@
         "2026-12-05 · 29,6 % de la population occupée brésilienne est exposée à l'IA générative, soit plus d'un travailleur sur quatre. — Inteligência artificial generativa e mercado de trabalho no Brasil: evidências iniciais sobre ocupação e renda (Daniel Duque, 2026-04-27 ; DOC-VEI-0338)",
         "2026-12-05 · Le rapport conclut à une complémentarité plutôt qu’à un remplacement (2,6 % des emplois automatisables contre 15,2 % augmentables). — Africa Economic Update, October 2026: Building AI Readiness — Executive Summary (Banque mondiale, Bureau de l’économiste en chef Afrique, 2026-10-06 ; DOC-VEI-0355)",
         "2026-12-05 · Les métiers exposés se transforment (nouvelles compétences) sans baisse spécifique des offres. — Two Futures for Jobs in an AI era — 2026 Global AI Jobs Barometer: South Africa Analysis (PwC, 2026-06-09 ; DOC-VEI-0356)",
-        "2026-12-05 · Seuls 3 % citent la réduction des effectifs comme raison d’investir dans l’IA : la transformation l’emporte sur le remplacement déclaré. — Africa talent trends 2026 (ACCA, 2026-05-14 ; DOC-VEI-0357)"
+        "2026-12-05 · Seuls 3 % citent la réduction des effectifs comme raison d’investir dans l’IA : la transformation l’emporte sur le remplacement déclaré. — Africa talent trends 2026 (ACCA, 2026-05-14 ; DOC-VEI-0357)",
+        "2026-12-07 · Daté (données 2024) : 7 membres de LinkedIn sur 1 000 ont un profil d'ingénierie IA, +130 % depuis 2016 ; les compétences d'usage de l'IA (ChatGPT, Copilot) ont crû de 600 % en un an ; la part d'hommes ayant ces compétences d'ingénierie dépasse de 74 % celle des femmes. Profils déclarés, pas l'ensemble du marché du travail ni une preuve d'effet sur l'emploi. — Rosie Hood, LinkedIn, sur OECD.AI (22/05/2025)"
       ],
       "counterevidence": [
         "2026-12-04 · Pour ces indépendants, l'effet observé est une perte de missions et de revenus, pas une transformation. — The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market (Xiang Hui | Oren Reshef | Luofeng Zhou, 2023 (CESifo WP 10601) ; Organization Science, 2024 ; DOC-VEI-0193)",
@@ -15047,6 +15379,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0357) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://oecd.ai/en/wonk/ai-workforce-what-linkedin-data-reveals-about-ai-talent-trends-in-oecd-ai-live-data",
+          "author": "Rosie Hood (LinkedIn Economic Graph Research Institute)",
+          "title": "The AI Workforce: What LinkedIn data reveals about 'AI Talent' trends in OECD.AI's live data",
+          "date": "2025-05-22",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Billet lu ; données 2024 (daté, antérieur à septembre 2026) ; profils déclarés, pas l'ensemble du marché du travail."
         }
       ],
       "tracking": [
@@ -15075,6 +15416,11 @@
           "date": "2026-12-04",
           "by": "Claude (Anthropic), veille pays nordiques et Pays-Bas du 04/12/2026 (règle de Clément), par PR",
           "what": "signals, counterevidence, secondary_sources"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
         }
       ],
       "note": null,
@@ -15145,7 +15491,8 @@
         "2026-12-05 · Plus de 20 % des actifs japonais utilisent l'IA, gain moyen de 6 % pour eux, réaffectation du temps plutôt que suppression d'emplois. — AIは生産性をどの程度高めるか (森川正之 (Morikawa Masayuki), 2026-04-09 ; DOC-VEI-0328)",
         "2026-12-05 · 67,5 % des entreprises utilisatrices ne perçoivent pas d'effet sur l'emploi tandis que 39,1 % voient de petits gains de ventes par salarié. — Opinión empresarial sobre la adopción de inteligencia artificial en México y su impacto en el empleo y la productividad (Reporte sobre las Economías Regionales Abril–Junio 2026, Recuadro 4) (Banco de México, 2026-09-10 ; DOC-VEI-0336)",
         "2026-12-05 · Pas d'effet sur les effectifs selon la liaison de la RBA, et pas encore de hausse mesurable de la productivité agrégée, mais une courbe en J attendue. — What Happens to the Economy as ‘Intelligence’ Gets Cheaper? (Sarah Hunter, 2026-11-09 ; DOC-VEI-0349)",
-        "2026-12-05 · Aucune différence de dynamique d’embauche selon l’exposition à l’IA n’est visible en Afrique du Sud entre 2021 et 2025. — Two Futures for Jobs in an AI era — 2026 Global AI Jobs Barometer: South Africa Analysis (PwC, 2026-06-09 ; DOC-VEI-0356)"
+        "2026-12-05 · Aucune différence de dynamique d’embauche selon l’exposition à l’IA n’est visible en Afrique du Sud entre 2021 et 2025. — Two Futures for Jobs in an AI era — 2026 Global AI Jobs Barometer: South Africa Analysis (PwC, 2026-06-09 ; DOC-VEI-0356)",
+        "2026-12-07 · Corée, mesuré par enquête (16 342 actifs, août-sept. 2026) : 66,5 % utilisent l'IA générative au travail (51,8 % un an plus tôt, 43 % aux États-Unis) ; le temps de travail économisé passe de 3,8 % à 9,2 %, soit 3,7 heures sur une semaine de 40 heures. — Banque de Corée, AI Diffusion and Productivity Effects (17/11/2026)"
       ],
       "counterevidence": [
         "2026-12-01 · Signal d'ajustement de la demande de travail en France malgré l'absence d'effet agrégé. — AI-LERT: Tracking the Jobs that Never Were (Focus Coface) (Axelle Arquié | Aurélien Duthoit | Alexandre Maffre, 2026-11 ; DOC-VEI-0005)",
@@ -15157,7 +15504,8 @@
         "2026-12-05 · Nuance : Le CNNIC évoque des licenciements liés à l'IA mais n'en documente aucun en Chine. — 生成式人工智能应用发展报告（2026） (王常青 | 郝丽阳 | 郭悦 | 王辰禹 | 陈静 | 谭淑芬 | 颜永宁 | 侯娜 | 孟蕊 | 高爽, 2026-09-29 ; DOC-VEI-0311)",
         "2026-12-05 · Nuance : L'emploi total des branches exposées ne s'effondre pas : les plus âgés y gagnent des emplois, c'est une réallocation par âge. — Who Moved the Career Ladder? AI and Youth Employment in Korea (BOK Issue Note No. 2026-19) / 청년고용 위축, AI 탓인가? 변화하는 경력 사다리와 대응 과제 (Samil Oh (오삼일) | Youngsik Oh (오영식), 2026-08-18 ; DOC-VEI-0315)",
         "2026-12-05 · Nuance : Le marché du travail continue de croître, mais les licenciements montent dans l'information-communication et la finance. — Oral Answer to PQ on Retrenchment (Acting Minister for Manpower (Singapour), 2026-10-06 ; DOC-VEI-0317)",
-        "2026-12-05 · Nuance : Pondéré par l'emploi, l'effet tombe à +3 % et n'est plus significatif, ce qui confirme l'absence d'effet agrégé. — Automation anxiety: New AI technologies and employment outcomes in Malaysia (Calvin Cheng, 2026-06-10 ; DOC-VEI-0352)"
+        "2026-12-05 · Nuance : Pondéré par l'emploi, l'effet tombe à +3 % et n'est plus significatif, ce qui confirme l'absence d'effet agrégé. — Automation anxiety: New AI technologies and employment outcomes in Malaysia (Calvin Cheng, 2026-06-10 ; DOC-VEI-0352)",
+        "2026-12-07 · Temps gagné n'est pas production gagnée : corrélation de 0,08 entre heures économisées et volume de travail, de 0,09 avec la qualité ; selon l'équipe de la Banque de Corée, la productivité globale des facteurs ne monte pas de façon visible. Le gain de production de 2,6 % est hypothétique. — Banque de Corée (17/11/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -15563,6 +15911,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0356) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://en.sedaily.com/economy/2026/11/17/two-in-three-korean-workers-now-use-ai-saving-37-hours-a",
+          "author": "Banque de Corée, équipe de recherche sur l'emploi (via Seoul Economic Daily et Aju Press)",
+          "title": "AI Diffusion and Productivity Effects: Wider, More Efficient, but Still Shallow",
+          "date": "2026-11-17",
+          "reading": "secondaire",
+          "consulted": "2026-12-07",
+          "note": "Rapport original non lu (en coréen) ; chiffres recoupés dans deux articles du 17/11/2026 (Seoul Economic Daily, traduit par IA, et Aju Press)."
         }
       ],
       "tracking": [
@@ -15600,7 +15957,13 @@
         "date": "2026-11-24",
         "by": "Claude (Anthropic), balayage du 24/11/2026 par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
+        }
+      ],
       "note": null,
       "audit": {
         "date": "2026-11-24",
@@ -15830,7 +16193,7 @@
       "title": "6 à 7 % des salariés américains déplacés en dix ans",
       "reference_lead": "Goldman Sachs (2025, 2026)",
       "status": "audited_first_pass",
-      "rank": 111,
+      "rank": 113,
       "probability": null,
       "primary_sources": [
         {
@@ -15949,7 +16312,7 @@
       "title": "57 % des heures de travail automatisables avec la technique actuelle",
       "reference_lead": "McKinsey Global Institute (novembre 2025)",
       "status": "audited_first_pass",
-      "rank": 87,
+      "rank": 89,
       "probability": null,
       "primary_sources": [
         {
@@ -16488,9 +16851,19 @@
         "2026-12-05 · Les capacités d'échapper à la surveillance progressent plus vite que les techniques de surveillance, selon l'institut. — How AI systems are becoming harder to monitor (AI Security Institute (Royaume-Uni), 2026-12-02 ; DOC-VEI-0280)",
         "2026-12-05 · Les capacités cyber progressent plus vite que les prévisions de l'institut, revues à la hausse toute l'année, et que la construction des tests. — GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date (AI Security Institute (Royaume-Uni) | National Cyber Security Centre (consulté pour la conception), 2026-12-01 ; DOC-VEI-0281)",
         "2026-12-05 · La pratique existe avant tout cadre : propriété du savoir distillé, rémunération et usage après départ ne sont pas réglés. — AI clones spark debate on workplace ethics (China Daily, 2026-06-17 ; DOC-VEI-0369)",
-        "2026-12-05 · Nouvelle surface d'attaque (l'identité du salarié modélisée) ouverte avant que les contrôles existent. — Unconventional Attack Surfaces: Identity Replication via Employee Digital Twins (Trend Micro (TrendAI Research), 2026-03-26 ; DOC-VEI-0370)"
+        "2026-12-05 · Nouvelle surface d'attaque (l'identité du salarié modélisée) ouverte avant que les contrôles existent. — Unconventional Attack Surfaces: Identity Replication via Employee Digital Twins (Trend Micro (TrendAI Research), 2026-03-26 ; DOC-VEI-0370)",
+        "2026-12-07 · Côté États, les garde-fous existent sur le papier plus que dans les contrôles : 14 pays de l'OCDE sur 36 exigent une évaluation des risques avant déploiement, 11 auditent après, 6 tiennent un registre public des algorithmes. — OCDE, Digital Government Outlook 2026 (15/06/2026)",
+        "2026-12-07 · Côté entreprises, 26 des 31 organisations qui ont rendu compte au cadre du G7 (HAIP 2.0) développent ou déploient des agents, mais 9 seulement évaluent les risques nés des interactions entre agents et 12 les risques pour les publics vulnérables. Échantillon volontaire et déclaratif. — OECD.AI, Inside AI risk management (23/11/2026)",
+        "2026-12-07 · Écart de moyens : plus de 2 000 milliards de livres par an sont dépensés dans l'IA dans le monde, contre 80 millions par an pour l'institut britannique de sécurité de l'IA (AISI), soit 0,004 %. Le MI6 suit des risques « potentiellement catastrophiques » : accès accéléré aux armes chimiques, biologiques ou autonomes, attaques contre les infrastructures critiques et contre la cryptographie. Il annonce une période de perturbations cyber « larges et complexes », les défenseurs courant pour corriger des failles trouvées par l'IA. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)",
+        "2026-12-07 · Mesuré par l'État britannique, base probable des « failles découvertes par l'IA » du MI6 : deux modèles d'OpenAI (GPT-6 Astra, GPT-6.2 Astra) ont pris le contrôle, sans aide humaine et à chaque essai, du réseau simulé le plus sécurisé de l'AISI (conçu avec le NCSC, sans faille plantée) ; le modèle précédent (GPT-5.6 Sol) n'y arrivait jamais. Modèles testés sans leurs garde-fous cyber. — AI Security Institute (01/12/2026)",
+        "2026-12-07 · Déclaré par les laboratoires : en testant des modèles non publiés, Anthropic et OpenAI ont chacun trouvé des faiblesses dans une partie de la cryptographie qui protège Internet ; elles sont « dans les mathématiques » et ont toujours existé. Algorithme, méthode et date ne sont pas publiés ; les deux laboratoires avancent la migration de leurs systèmes à la cryptographie post-quantique au premier semestre 2027. — Anthropic et OpenAI, déclaration commune (05/12/2026)",
+        "2026-12-07 · Les États-Unis demandent une bascule « immédiate » : la NSA demande d'accélérer tout de suite le passage à la cryptographie post-quantique, et signale que des adversaires collectent déjà des données chiffrées pour les déchiffrer plus tard. — NSA (02/12/2026)"
       ],
-      "counterevidence": [],
+      "counterevidence": [
+        "2026-12-07 · Les risques sont mieux gérés que la valeur n'est mesurée : les 36 pays ont au moins un garde-fou, et les 31 organisations HAIP décrivent toutes leur repérage des risques (27 font des analyses d'impact, 17 du red teaming interne). — OCDE, The Case for Measuring… (30/11/2026) ; OECD.AI (23/11/2026)",
+        "2026-12-07 · Le même service utilise l'IA pour repérer et contrer les menaces plus vite et plus loin : l'IA sert aussi la défense (« diffusion positive et prolifération dangereuse » à la fois). — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)",
+        "2026-12-07 · Pas de menace immédiate et généralisée selon le gouvernement américain (ONCD, NSA, CISA) ; les standards post-quantiques du NIST ne sont pas touchés selon les laboratoires ; 52 % des connexions chiffrées de Firefox sont déjà protégées en post-quantique. Les défenseurs ont été prévenus avant publication. — ONCD-NSA-CISA (02/12/2026) ; Anthropic-OpenAI (05/12/2026) ; Mozilla (03/12/2026)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -16607,6 +16980,78 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe mondiale (Afrique, Asie du Sud) du 5 décembre 2026, lu en source primaire (DOC-VEI-0370) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/digital-government-outlook_4585678e/0496b2bc-en.pdf",
+          "author": "OCDE",
+          "title": "Digital Government Outlook 2026: From Foundations to Transformational Impact (chapitre 4)",
+          "date": "2026-06-15",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "PDF lu : 10/36 (28 %) mesurent un impact ; 4/36 à l'échelle d'un secteur, 6/36 pour l'ensemble de l'État ou la société ; 50 % décident d'adopter sur la foi de gains attendus ; 14/36 évaluent les risques avant déploiement, 11/36 auditent après, 6/36 ont un registre public des algorithmes."
+        },
+        {
+          "url": "https://oecd.ai/en/wonk/inside-ai-ri%73k-management-early-insights-from-the-haip-2-0-reporting-framework",
+          "author": "Sara Rendtorff-Smith, Lucia Russo, Eunseo Dana Choi (OECD.AI)",
+          "title": "Inside AI risk management: early insights from the HAIP 2.0 reporting framework",
+          "date": "2026-11-23",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Billet lu : 31 rapports volontaires (juin-sept. 2026), 9 pays ; échantillon volontaire, déclaratif."
+        },
+        {
+          "url": "https://doi.org/10.1787/6d9fd0b9-en",
+          "author": "OCDE, Direction de la gouvernance publique (Jamie Berryhill parmi les auteurs selon le panel ; liste non relue)",
+          "title": "The Case for Measuring the Impact of Artificial Intelligence in Government",
+          "date": "2026-11-30",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé, synthèse et avant-propos lus le 07/12/2026 dans le navigateur (oecd.org refuse curl) : 10 des 36 pays de l'OCDE couverts par le Digital Government Index 2025 (28 %) déclarent une mesure d'impact de leurs cas d'usage IA ; enquête Confiance 2026 : environ 4 personnes sur 10 ont une opinion positive de l'usage de l'IA par l'État."
+        },
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "author": "Blaise Metreweli, cheffe du SIS (MI6)",
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 (Forum de Doha)",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
+        },
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "author": "Anthropic et OpenAI",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Déclaration lue. Ni l'algorithme, ni la méthode, ni la date de découverte ne sont publiés."
+        },
+        {
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "author": "ONCD, NSA et CISA (États-Unis)",
+          "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+          "date": "2026-12-02",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Lu dans le navigateur."
+        },
+        {
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "author": "NSA",
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "date": "2026-12-02",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Lu dans le navigateur."
+        },
+        {
+          "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+          "author": "Dennis Jackson et John Schanck (Mozilla)",
+          "title": "Accelerating Mozilla's post-quantum cryptography transition",
+          "date": "2026-12-03",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Billet lu dans le navigateur. Mozilla dit ne pas connaître la nature des découvertes."
         }
       ],
       "tracking": [
@@ -16642,6 +17087,26 @@
           "date": "2026-12-04",
           "by": "Claude (Anthropic), veille pays nordiques et Pays-Bas du 04/12/2026 (règle de Clément), par PR",
           "what": "signals, counterevidence, secondary_sources, tracking (suivi précédent gardé)"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), bases du discours du MI6, question de Clément du 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (bases du discours MI6)"
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), failles de cryptographie transmises par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (failles de cryptographie)"
         }
       ],
       "note": null,
@@ -17989,7 +18454,7 @@
       "title": "Trois chemins jusqu'en 2030 : changement modeste, substantiel ou extrême",
       "reference_lead": "Anthropic Institute, Korinek, Jones et al. (2026)",
       "status": "audited_first_pass",
-      "rank": 88,
+      "rank": 90,
       "probability": null,
       "primary_sources": [
         {
@@ -18147,7 +18612,7 @@
       "title": "La Fed modélise trois chemins : essor partagé, emplois remplacés, déception",
       "reference_lead": "Réserve fédérale, Kevin Warsh (16 novembre 2026)",
       "status": "audited_first_pass",
-      "rank": 107,
+      "rank": 109,
       "probability": null,
       "primary_sources": [
         {
@@ -18215,7 +18680,7 @@
       "title": "Gel des flux d'embauche plutôt que licenciements",
       "reference_lead": "HEC Paris (LIFT) avec la Banque de France (2026)",
       "status": "audited_first_pass",
-      "rank": 99,
+      "rank": 101,
       "probability": null,
       "primary_sources": [
         {
@@ -18815,7 +19280,7 @@
       "title": "La responsabilité remonte la chaîne de valeur de l'IA (travail des données)",
       "reference_lead": "Intérêt à agir et DiPLab (2026)",
       "status": "audited_first_pass",
-      "rank": 137,
+      "rank": 142,
       "probability": null,
       "primary_sources": [
         {
@@ -18932,7 +19397,7 @@
       "title": "L'interdit officiel, l'usage officieux",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 138,
+      "rank": 143,
       "probability": null,
       "primary_sources": [
         {
@@ -19139,7 +19604,7 @@
       "title": "La défiance envers l'IA monte si elle n'est pas prise en charge",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 119,
+      "rank": 121,
       "probability": null,
       "primary_sources": [
         {
@@ -19165,7 +19630,8 @@
         "2026-12-05 · Le double virtuel du candidat face au recruteur virtuel installe une défiance réciproque dans l'entretien. — AI avatars enter the job interview (Semafor, 2026-08-07 ; DOC-VEI-0364)",
         "2026-12-05 · La méfiance envers les candidatures produites par IA fait écarter de vrais candidats et ramène l'entretien humain. — Nine in Ten Employers Believe They’ve Turned Away Real Candidates as AI Floods Job Applications (Greenhouse, 2026 ; DOC-VEI-0366)",
         "2026-12-05 · La confiance des candidats dans l'évaluation par l'IA est faible (26 %) et la fraude par substitution est déjà déclarée (6 %). — Gartner Survey Shows Just 26% of Job Applicants Trust AI Will Fairly Evaluate Them (Gartner, 2025-07-31 ; DOC-VEI-0368)",
-        "2026-12-05 · 65 % des entreprises citent le manque de confiance et de culture IA des clients comme premier frein. — AI Made in Africa: Voices from AI businesses across Africa (Abraham Kuuku Sam | Yonas Gebremichael Difer | Saba Tiku Beyene | Hangyul Lee-Song | Keertana Anandraj | Brian Muriiki | Audrey Chebet | Faith Omoniyi, 2026-10 ; DOC-VEI-0382)"
+        "2026-12-05 · 65 % des entreprises citent le manque de confiance et de culture IA des clients comme premier frein. — AI Made in Africa: Voices from AI businesses across Africa (Abraham Kuuku Sam | Yonas Gebremichael Difer | Saba Tiku Beyene | Hangyul Lee-Song | Keertana Anandraj | Brian Muriiki | Audrey Chebet | Faith Omoniyi, 2026-10 ; DOC-VEI-0382)",
+        "2026-12-07 · Dans les pays de l'OCDE, environ 4 personnes sur 10 seulement ont une opinion positive de l'usage de l'IA par l'État ; la confiance est plus forte sur l'efficacité que sur l'égalité de traitement, la transparence et la protection des données personnelles. Seuls 8 pays sur 36 (22 %) ont un mécanisme de retour ou de plainte des citoyens sur l'IA publique. — OCDE, The Case for Measuring… (30/11/2026), enquête Confiance 2026 ; Digital Government Outlook 2026"
       ],
       "counterevidence": [
         "2026-11-29 · L'adoption progresse vite : usage de l'IA générative de 20 % à 48 % des Français en deux ans (CRÉDOC) ; part des entreprises utilisant l'IA multipliée par trois depuis 2023 (Insee Première n° 2120).",
@@ -19364,6 +19830,24 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe Afrique du 5 décembre 2026, lu en source primaire (DOC-VEI-0382) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://doi.org/10.1787/6d9fd0b9-en",
+          "author": "OCDE, Direction de la gouvernance publique (Jamie Berryhill parmi les auteurs selon le panel ; liste non relue)",
+          "title": "The Case for Measuring the Impact of Artificial Intelligence in Government",
+          "date": "2026-11-30",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé, synthèse et avant-propos lus le 07/12/2026 dans le navigateur (oecd.org refuse curl) : 10 des 36 pays de l'OCDE couverts par le Digital Government Index 2025 (28 %) déclarent une mesure d'impact de leurs cas d'usage IA ; enquête Confiance 2026 : environ 4 personnes sur 10 ont une opinion positive de l'usage de l'IA par l'État."
+        },
+        {
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/digital-government-outlook_4585678e/0496b2bc-en.pdf",
+          "author": "OCDE",
+          "title": "Digital Government Outlook 2026: From Foundations to Transformational Impact (chapitre 4)",
+          "date": "2026-06-15",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "PDF lu : 10/36 (28 %) mesurent un impact ; 4/36 à l'échelle d'un secteur, 6/36 pour l'ensemble de l'État ou la société ; 50 % décident d'adopter sur la foi de gains attendus ; 14/36 évaluent les risques avant déploiement, 11/36 auditent après, 6/36 ont un registre public des algorithmes."
         }
       ],
       "tracking": [
@@ -19387,7 +19871,13 @@
         "date": "2026-12-04",
         "by": "Claude (Anthropic), visions de Clément du 29/11/2026 intégrées sur son accord du 04/12/2026, par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
+        }
+      ],
       "note": "Dans tous les scénarios, une phase de rejet de l'IA et des robots se met en place ; elle existe déjà un peu et s'exacerbe si elle n'est pas prise en charge. Après la mise en concurrence des populations par la mondialisation, c'est la population mondiale face à l'IA. Dimension transversale, pas un chemin de plus. Effet supposé, à confronter : sans réponse, l'opposition se renforce.",
       "audit": {
         "date": "2026-12-04",
@@ -19410,7 +19900,7 @@
       "title": "L'IA conçoit le matériel, pas seulement le texte et le code",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 89,
+      "rank": 91,
       "probability": null,
       "primary_sources": [
         {
@@ -19579,7 +20069,7 @@
       "title": "La course au titre : beaucoup investissent, peu amortissent",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 120,
+      "rank": 122,
       "probability": null,
       "primary_sources": [
         {
@@ -19598,7 +20088,8 @@
         "2026-12-04 · Financement de l'IA par la dette en forte hausse : 279 Md$ de financements par dette liés aux centres de données en 2026 (au jour de la publication), contre 108 Md$ en 2025 ; les dépenses d'investissement des grands fournisseurs de cloud dépassent leurs flux de trésorerie. — LSEG ; FactSet (2026)",
         "2026-12-04 · Engagements hors bilan (baux, garanties) estimés de quelques centaines de milliards à plusieurs milliers de milliards de dollars selon le périmètre ; chiffres d'analystes non comparables. — UBS (2026)",
         "2026-12-04 · Une part de la dépense est un consommable : serveurs amortis sur 5 à 6 ans, Amazon passé de 6 à 5 ans pour une partie de ses serveurs au 1er janvier 2025 ; des critiques jugent le matériel d'IA sans valeur au bout de 3 ans. — Fortune, 15/04/2026",
-        "2026-12-04 · Précédent du football : clubs européens au-delà de 30 Md€ de revenus en 2025 mais en perte agrégée ; défaillances de clubs ayant misé sur un titre (Leeds 2007, Rangers 2012, Parme 2015, Bordeaux 2024). — UEFA, European Club Finance and Investment Landscape 2025"
+        "2026-12-04 · Précédent du football : clubs européens au-delà de 30 Md€ de revenus en 2025 mais en perte agrégée ; défaillances de clubs ayant misé sur un titre (Leeds 2007, Rangers 2012, Parme 2015, Bordeaux 2024). — UEFA, European Club Finance and Investment Landscape 2025",
+        "2026-12-07 · Dans le secteur public aussi, beaucoup de projets d'IA restent au stade pilote, notamment parce qu'on ne sait pas en démontrer le retour sur investissement ; seuls 25 % des pays évaluent régulièrement leurs investissements numériques sur toute leur durée de vie, contre 89 % qui chiffrent le bénéfice attendu avant. Amortissement réel : non mesuré. — OCDE, The Case for Measuring… (30/11/2026)"
       ],
       "counterevidence": [
         "2026-12-04 · Les clubs disparaissent rarement : 85 des 88 clubs de la Football League anglaise de 1923 existent encore ; ils sont restructurés ou rachetés, actionnaires et créanciers perdent. Les acteurs de l'IA en difficulté sont eux aussi souvent absorbés plutôt que liquidés. — S. Szymanski",
@@ -19675,6 +20166,15 @@
           "reading": "a_relire",
           "consulted": "2026-12-04",
           "note": "Durée de vie économique du matériel (précision de Clément) ; thèse de critiques, contestée."
+        },
+        {
+          "url": "https://doi.org/10.1787/6d9fd0b9-en",
+          "author": "OCDE, Direction de la gouvernance publique (Jamie Berryhill parmi les auteurs selon le panel ; liste non relue)",
+          "title": "The Case for Measuring the Impact of Artificial Intelligence in Government",
+          "date": "2026-11-30",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé, synthèse et avant-propos lus le 07/12/2026 dans le navigateur (oecd.org refuse curl) : 10 des 36 pays de l'OCDE couverts par le Digital Government Index 2025 (28 %) déclarent une mesure d'impact de leurs cas d'usage IA ; enquête Confiance 2026 : environ 4 personnes sur 10 ont une opinion positive de l'usage de l'IA par l'État."
         }
       ],
       "tracking": [
@@ -19699,7 +20199,13 @@
         "date": "2026-12-04",
         "by": "Claude (Anthropic), hypothèse de Clément du 04/12/2026, par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
+        }
+      ],
       "note": "Comme les clubs de football qui s'endettent pour un titre qu'un seul gagnera, les acteurs de l'IA investissent pour être premiers alors que peu amortiront leurs dépenses ; ceux qui financent la course par la dette sans devenir premiers se fragilisent. Précision de Clément : une part de l'investissement est un consommable (puces amorties en quelques années), qui doit être rentabilisé avant la génération suivante.",
       "audit": {
         "date": "2026-12-04",
@@ -19722,7 +20228,7 @@
       "title": "L'ADN métier devient explicite",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 121,
+      "rank": 123,
       "probability": null,
       "primary_sources": [
         {
@@ -19875,7 +20381,7 @@
       "title": "Temps technique, temps humain : un écart qui se creuse",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 122,
+      "rank": 124,
       "probability": null,
       "primary_sources": [
         {
@@ -20129,7 +20635,7 @@
       "title": "IA modérée : choc de confiance bancaire",
       "reference_lead": "Stefan Kerbl · Oesterreichische Nationalbank (2025)",
       "status": "audited_first_pass",
-      "rank": 108,
+      "rank": 110,
       "probability": null,
       "primary_sources": [
         {
@@ -20151,7 +20657,8 @@
         "stated_by": "Stefan Kerbl"
       },
       "signals": [
-        "Incidents confirmés de fraude ou de fausse information liés à l’IA, et délai entre leur diffusion et une correction vérifiée."
+        "Incidents confirmés de fraude ou de fausse information liés à l’IA, et délai entre leur diffusion et une correction vérifiée.",
+        "2026-12-07 · Paiements et banques en ligne reposent sur la même cryptographie à clé publique : la Maison-Blanche (ONCD), la NSA et la CISA réunissent laboratoires d'IA, fournisseurs de cloud et opérateurs critiques, dont la finance, pour durcir l'infrastructure. Effet sur la confiance bancaire : non mesuré. — ONCD-NSA-CISA (02/12/2026)"
       ],
       "counterevidence": [],
       "impacts": {
@@ -20171,6 +20678,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 3 de minuit), lu en source primaire (DOC-VEI-0249) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "author": "ONCD, NSA et CISA (États-Unis)",
+          "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+          "date": "2026-12-02",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Lu dans le navigateur."
         }
       ],
       "tracking": [
@@ -20201,6 +20717,11 @@
           "date": "2026-12-04",
           "by": "Claude (Anthropic), fiches bancaires de Dot (GPT) du 03/12/2026 renumérotées, par PR",
           "summary": "Ancien repère SC-137 du lot de Dot, renuméroté SC-143 (numéro déjà attribué)."
+        },
+        {
+          "date": "2026-12-07",
+          "by": "Claude (Anthropic), failles de cryptographie transmises par Clément le 07/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (failles de cryptographie)"
         }
       ],
       "note": "Même sans IA générale, les contenus synthétiques trompeurs et la fraude peuvent provoquer une réaction de marché ou une perte de confiance avant vérification. Variante d'un même article (avec SC-144, SC-145 et SC-114, « hiver de l'IA ») : ni étapes successives ni confirmations indépendantes. Distincte de SC-108 (agents comparateurs qui déplacent les dépôts).",
@@ -20428,7 +20949,7 @@
       "title": "La bascule du code de 2026",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 112,
+      "rank": 114,
       "probability": null,
       "primary_sources": [
         {
@@ -20468,8 +20989,8 @@
         "2026-12-05 · Australie, mesuré : les programmeurs et les analystes TIC sont parmi les métiers qui pèsent le plus dans la baisse des offres d'emploi depuis novembre 2022, avec des signes provisoires d'emploi plus faible chez les jeunes des métiers exposés ; des éditeurs de logiciels font produire du code par lots par des agents (entretiens). — Banque de réserve d'Australie (09/11/2026 ; DOC-VEI-0348, DOC-VEI-0349)",
         "2026-12-05 · Pakistan, mesuré : les exportations de services informatiques doublent (1,67 à 3,24 milliards de dollars, 2021 à 2025) mais la valeur médiane d'une mission freelance baisse de 41 % (106 à 63 dollars) ; les dirigeants attendent la fin de la facturation au temps passé d'ici un à trois ans. — Pakistan Business Council et CDPR (mai 2026 ; DOC-VEI-0351)",
         "2026-12-05 · Chine, déclaré : le modèle ouvert Kimi K3.1 Pro annonce 75,5 sur DeepSWE contre 74,2 pour Opus 5.5, mais 31,5 contre 65,0 sur Program Bench ; bancs choisis par le laboratoire. — Moonshot AI (02/11/2026 ; DOC-VEI-0332)",
-        "2026-12-06 · Déclaré : Amazon Ergo, agent de code ouvert, annonce 74,2 sur DeepSWE (le score que la fiche de Kimi attribue à Claude Opus 5.5, harnais différents) pour 1 $ / 3 $ par million de jetons ; Amazon reconnaît qu'il reste derrière les meilleurs modèles fermés au premier essai. — Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License (Amazon Frontier Model Research, 2026-12-01 ; DOC-VEI-0389)",
-        "2026-12-07 · Écrire un logiciel entier devient mesurable : sur 186 logiciels complets à bâtir à partir d'une simple spécification (11 langages), le meilleur des 13 modèles testés en réussit 67,7 %. — E2E-SWE, arXiv 2609.38335 (29/09/2026)"
+        "2026-12-07 · Écrire un logiciel entier devient mesurable : sur 186 logiciels complets à bâtir à partir d'une simple spécification (11 langages), le meilleur des 13 modèles testés en réussit 67,7 %. — E2E-SWE, arXiv 2609.38335 (29/09/2026)",
+        "2026-12-06 · Déclaré : Amazon Ergo, agent de code ouvert, annonce 74,2 sur DeepSWE (le score que la fiche de Kimi attribue à Claude Opus 5.5, harnais différents) pour 1 $ / 3 $ par million de jetons ; Amazon reconnaît qu'il reste derrière les meilleurs modèles fermés au premier essai. — Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License (Amazon Frontier Model Research, 2026-12-01 ; DOC-VEI-0389)"
       ],
       "counterevidence": [
         "2026-12-05 · Pas le saut d'un seul modèle : METR juge Opus 5.5 « une amélioration progressive » par rapport à Fable 5.1, « plutôt qu'un saut discontinu » ; la bascule mesurée s'étale sur 2026 (17 % en mars, plus de 40 % en septembre). — METR (22/09/2026) ; GitHub (2026)",
@@ -20702,15 +21223,6 @@
           "note": "Passe mondiale du 5 décembre 2026, lu en source primaire (DOC-VEI-0351) : renforce le scénario. Fiche : exports-v13/documents.csv."
         },
         {
-          "url": "https://huggingface.co/Amazon-FMR/Ergo",
-          "author": "Amazon Frontier Model Research",
-          "title": "Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License",
-          "date": "2026-12-01",
-          "reading": "primaire",
-          "consulted": "2026-12-06",
-          "note": "Vérification du 6 décembre 2026, lu en source primaire (DOC-VEI-0389) : renforce le scénario. Fiche : exports-v13/documents.csv."
-        },
-        {
           "url": "https://arxiv.org/abs/2609.38335",
           "author": "Ding, Bi, Zhu, Yang et al.",
           "title": "E2E-SWE: Benchmarking LLMs on Building Working Codebases from Scratch",
@@ -20718,6 +21230,15 @@
           "reading": "primaire",
           "consulted": "2026-12-07",
           "note": "Résumé lu : 186 tâches, 11 langages, 13 modèles, réussite de 11,7 % à 67,7 %."
+        },
+        {
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "author": "Amazon Frontier Model Research",
+          "title": "Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License",
+          "date": "2026-12-01",
+          "reading": "primaire",
+          "consulted": "2026-12-06",
+          "note": "Vérification du 6 décembre 2026, lu en source primaire (DOC-VEI-0389) : renforce le scénario. Fiche : exports-v13/documents.csv."
         }
       ],
       "tracking": [
@@ -20754,14 +21275,14 @@
           "what": "signals, counterevidence (passe mondiale : Israël, Australie, Canada, Pakistan, Malaisie, Amérique latine, Chine)"
         },
         {
-          "date": "2026-12-06",
-          "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
-          "what": "signals, secondary_sources (Amazon Ergo)"
-        },
-        {
           "date": "2026-12-07",
           "by": "Claude (Anthropic), recherche « construire ou acheter » demandée par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (construire ou acheter)"
+        },
+        {
+          "date": "2026-12-06",
+          "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
+          "what": "signals, secondary_sources (Amazon Ergo)"
         }
       ],
       "note": "En 2026, l'écriture de logiciels change d'échelle : on confie le premier jet à des agents et on relit. Les mesures de productivité faites avant (essais de 2025, enquêtes de fin 2025 et de juin 2026) décrivent un monde dépassé et doivent être datées. Selon METR, la bascule est continue sur 2026 plutôt que due à un seul modèle.",
@@ -20778,6 +21299,528 @@
         "ranking_value": 55.0,
         "polarity": "mix",
         "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur. Usage et capacités mesurés par deux sources indépendantes l'une de l'autre ; effets sur la productivité et l'emploi non mesurés."
+      }
+    },
+    {
+      "id": "SC-147",
+      "theme": "Économie",
+      "title": "Le statu quo concentré",
+      "reference_lead": "Clément Richin, hypothèse de l'observatoire",
+      "status": "audited_first_pass",
+      "rank": 81,
+      "probability": null,
+      "primary_sources": [
+        {
+          "url": null,
+          "cap_document": "docs/contexte-cap/references/2026-12-07-monde-d-en-haut-monde-d-en-bas.md",
+          "author": "Clément Richin",
+          "title": "Thèse de l'observatoire",
+          "date": "2026-12-07",
+          "reading": "primaire",
+          "consulted": "2026-12-07"
+        }
+      ],
+      "historical_audit": null,
+      "horizon": null,
+      "signals": [
+        "2026-12-07 · Les économistes interrogés prévoient une concentration croissante : part du patrimoine des 10 % les plus riches aux États-Unis à 73,2 % en 2030 et 75 % en 2050 (71,2 % en 2023), et part du travail de 55,5 % (2025) à 54,3 % en 2030 et 50 % en 2050. Revenu médian des ménages en hausse dans les mêmes prévisions. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
+        "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,7 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)",
+        "2026-12-07 · Préférence pour les mesures ciblées : 71,8 % des économistes soutiennent la reconversion des salariés face à l'IA, 37,4 % un revenu universel, 13,7 % une garantie d'emploi ; probabilité de mise en œuvre d'un revenu universel jugée à 0,4 % par les économistes (5 % par le public). — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
+      ],
+      "counterevidence": [
+        "2026-12-07 · Le statu quo n'est pas stable si l'IA progresse vite : dans le scénario rapide, les mêmes économistes voient la part du patrimoine des 10 % les plus riches à 80 % en 2050, plus haut niveau depuis la fin des années 1930, et la part du travail à 45 %. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
+      ],
+      "impacts": {
+        "individual": null,
+        "public": null,
+        "private": null
+      },
+      "title_fr": "Le statu quo concentré",
+      "title_en": "Concentrated status quo",
+      "author_type": "observatory_hypothesis",
+      "secondary_sources": [
+        {
+          "url": "https://forecastingresearch.org/pdf/economic-effects-of-ai.pdf",
+          "author": "Ezra Karger, Otto Kuusela et al. (Forecasting Research Institute, Fed de Chicago, Yale, Stanford, Penn)",
+          "title": "Forecasting the Economic Effects of AI (v1.1 ; NBER w35046)",
+          "date": "2026-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Rapport lu le 07/12/2026 : 69 économistes, 52 experts de l'IA, 38 superprévisionnistes et un échantillon du public ; prévisions pour les États-Unis, 2030 et 2050, sans condition et selon trois scénarios de progrès de l'IA."
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/PRS85006173",
+          "author": "U.S. Bureau of Labor Statistics (via FRED)",
+          "title": "Nonfarm Business Sector: Labor Share for All Workers (indice 2017 = 100)",
+          "date": "2026-07-01",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Série lue le 07/12/2026 : 93,729 au 3e trimestre 2026, plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
+        }
+      ],
+      "tracking": [
+        {
+          "date": "2026-12-07",
+          "verdict": "non_mesurable",
+          "observation": "Tendance conforme à ce jour (part du travail américaine au plus bas, aucune taxe sur l'automatisation adoptée trouvée) ; l'issue elle-même porte sur 2030-2050 et n'est pas mesurable aujourd'hui.",
+          "cap_indicator": null,
+          "source": null
+        }
+      ],
+      "links": {
+        "cap_indicators": [],
+        "functions": [
+          "f-direction"
+        ],
+        "blind_spots": []
+      },
+      "attribution_check": null,
+      "added": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR"
+      },
+      "changes": [],
+      "note": "Issue intermédiaire : des ajustements modestes (taxe sur l'IA, dividende numérique, aides ciblées) freinent la concentration des gains de l'IA sans la renverser ; les inégalités montent doucement, le revenu médian progresse encore, sans rupture. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
+      "audit": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR",
+        "level": "premier_passage",
+        "criteria": {
+          "source": 2,
+          "ampleur": 3,
+          "proximite": 1.0,
+          "concordance": 1.5
+        },
+        "ranking_value": 64.2,
+        "polarity": "mix",
+        "note": "Hypothèse de l'observatoire, classée sans faveur. Seule issue du spectre proche des prévisions médianes publiées (sans condition)."
+      }
+    },
+    {
+      "id": "SC-148",
+      "theme": "Économie",
+      "title": "La polarisation lente et ses quatre soupapes",
+      "reference_lead": "Clément Richin, hypothèse de l'observatoire",
+      "status": "audited_first_pass",
+      "rank": 125,
+      "probability": null,
+      "primary_sources": [
+        {
+          "url": null,
+          "cap_document": "docs/contexte-cap/references/2026-12-07-monde-d-en-haut-monde-d-en-bas.md",
+          "author": "Clément Richin",
+          "title": "Thèse de l'observatoire",
+          "date": "2026-12-07",
+          "reading": "primaire",
+          "consulted": "2026-12-07"
+        }
+      ],
+      "historical_audit": null,
+      "horizon": null,
+      "signals": [
+        "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,7 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)",
+        "2026-12-07 · Soupape « prix des actifs » et consommation en K : Moody's estime que les 10 % aux plus hauts revenus font 45,8 % de la consommation américaine (43 % en 2020) ; estimation par modèle, contestée. — Moody's Analytics, cité par la Fed de Minneapolis (2026)",
+        "2026-12-07 · Soupape « dette » : dette mondiale record au-delà de 365 000 Md$ au 1er semestre 2026, portée par les États et les entreprises (dont l'IA). — IIF, Global Debt Monitor (2026, via presse)"
+      ],
+      "counterevidence": [
+        "2026-12-07 · L'enquête officielle américaine ne voit pas de consommation en K : les 10 % aux plus hauts revenus pèsent 22,9 % des dépenses en 2024, contre 23,5 % en 2014. — BLS, Consumer Expenditure Survey (via presse)",
+        "2026-12-07 · Soupape « dette » pas activée côté ménages : leur dette reste stable vers 72 % du PIB mondial fin 2025. — IIF (via presse)"
+      ],
+      "impacts": {
+        "individual": null,
+        "public": null,
+        "private": null
+      },
+      "title_fr": "La polarisation lente et ses quatre soupapes",
+      "title_en": "Slow polarisation and its four safety valves",
+      "author_type": "observatory_hypothesis",
+      "secondary_sources": [
+        {
+          "url": "https://fred.stlouisfed.org/series/PRS85006173",
+          "author": "U.S. Bureau of Labor Statistics (via FRED)",
+          "title": "Nonfarm Business Sector: Labor Share for All Workers (indice 2017 = 100)",
+          "date": "2026-07-01",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Série lue le 07/12/2026 : 93,729 au 3e trimestre 2026, plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
+        },
+        {
+          "url": "https://www.minneapolisfed.org/article/2026/have-us-consumers-gone-k-shaped-a-review-of-the-data",
+          "author": "Fed de Minneapolis ; estimations Moody's Analytics et BLS (Consumer Expenditure Survey) citées par la presse",
+          "title": "Have US consumers gone K-shaped? A review of the data",
+          "date": "2026",
+          "reading": "a_relire",
+          "consulted": "2026-12-07",
+          "note": "Lu par recherche le 07/12/2026, page non relue : Moody's estime à 45,8 % la part des 10 % aux plus hauts revenus dans la consommation américaine (49,2 % avant révision de méthode) ; l'enquête BLS donne 22,9 % en 2024. Estimation contestée."
+        },
+        {
+          "url": "https://www.iif.com/Publications/ID/6672",
+          "author": "Institute of International Finance",
+          "title": "Global Debt Monitor (2026)",
+          "date": "2026-09",
+          "reading": "a_relire",
+          "consulted": "2026-12-07",
+          "note": "Lu par recherche le 07/12/2026, rapport non relu : dette mondiale au-delà de 365 000 Md$ au 1er semestre 2026, hausse portée par les États et les entreprises (IA, défense) ; dette des ménages stable vers 72 % du PIB fin 2025."
+        }
+      ],
+      "tracking": [
+        {
+          "date": "2026-12-07",
+          "verdict": "non_mesurable",
+          "observation": "Signaux contrastés : part du travail au plus bas aux États-Unis, mais pas de choc de demande ; consommation en K selon Moody's, pas selon l'enquête officielle. L'érosion du milieu n'est pas mesurée en tant que telle.",
+          "cap_indicator": null,
+          "source": null
+        }
+      ],
+      "links": {
+        "cap_indicators": [],
+        "functions": [
+          "f-direction"
+        ],
+        "blind_spots": []
+      },
+      "attribution_check": null,
+      "added": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR"
+      },
+      "changes": [],
+      "note": "Ni krach ni prospérité partagée : le milieu (le col blanc médian, l'expertise codifiable) s'érode sans événement assez spectaculaire pour déclencher une réaction. Quatre soupapes retardent le choc de demande : la dette, la hausse du prix des actifs, une redistribution forcée mais tardive, l'apparition de nouveaux besoins. Chemin qui mène vers l'issue A (SC-149) ou B (SC-150). Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
+      "audit": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR",
+        "level": "premier_passage",
+        "criteria": {
+          "source": 1,
+          "ampleur": 3,
+          "proximite": 1.0,
+          "concordance": 1.5
+        },
+        "ranking_value": 52.5,
+        "polarity": "neg",
+        "note": "Hypothèse de l'observatoire, classée sans faveur. Chemin plausible mais mesures de consommation divergentes selon la source."
+      }
+    },
+    {
+      "id": "SC-149",
+      "theme": "Société",
+      "title": "La masse redevient le moteur",
+      "reference_lead": "Clément Richin, hypothèse de l'observatoire",
+      "status": "audited_first_pass",
+      "rank": 126,
+      "probability": null,
+      "primary_sources": [
+        {
+          "url": null,
+          "cap_document": "docs/contexte-cap/references/2026-12-07-monde-d-en-haut-monde-d-en-bas.md",
+          "author": "Clément Richin",
+          "title": "Thèse de l'observatoire",
+          "date": "2026-12-07",
+          "reading": "primaire",
+          "consulted": "2026-12-07"
+        }
+      ],
+      "historical_audit": null,
+      "horizon": null,
+      "signals": [
+        "2026-12-07 · Correctif proposé par la théorie : selon un modèle (prépublication, non mesuré), seule une taxe sur l'automatisation arrête la course qui érode la demande ; transferts et actionnariat salarié n'y suffisent pas forcément. — Falk et Tsoukalas, « The AI Layoff Trap » (arXiv, 21/03/2026)",
+        "2026-12-07 · Une entreprise d'IA propose un fonds public de richesse versant des dividendes aux citoyens et des taxes liées au travail automatisé ; idées de discussion, pas décisions. — OpenAI, « Industrial Policy for the Intelligence Age » (06/04/2026, via presse)",
+        "2026-12-07 · Le public américain soutient le revenu universel (47,9 % pour, 30,3 % contre), à l'inverse des économistes. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
+      ],
+      "counterevidence": [
+        "2026-12-07 · Peu probable à court terme selon les experts : probabilité de mise en œuvre d'un revenu universel jugée à 0,4 % par les économistes, 5 % par le public ; aucune taxe dédiée à l'automatisation adoptée par un pays trouvée en décembre 2026. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
+      ],
+      "impacts": {
+        "individual": null,
+        "public": null,
+        "private": null
+      },
+      "title_fr": "La masse redevient le moteur",
+      "title_en": "The many become the engine again",
+      "author_type": "observatory_hypothesis",
+      "secondary_sources": [
+        {
+          "url": "https://arxiv.org/abs/2603.20617",
+          "author": "Brett Hemenway Falk (University of Pennsylvania) | Gerry Tsoukalas (Boston University)",
+          "title": "The AI Layoff Trap (arXiv 2603.20617)",
+          "date": "2026-03-21",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé lu sur arXiv. Modèle de théorie des jeux, prépublication : mécanisme démontré dans le modèle, aucune mesure."
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-04-06/openai-advocates-electric-grid-safety-net-spending-for-new-ai-era",
+          "author": "OpenAI (rapporté par Bloomberg et la presse)",
+          "title": "Industrial Policy for the Intelligence Age: Ideas to Keep People First",
+          "date": "2026-04-06",
+          "reading": "a_relire",
+          "consulted": "2026-12-07",
+          "note": "Lu par recherche le 07/12/2026, document original non relu : fonds public de richesse versant des dividendes aux citoyens, taxes liées au travail automatisé, filet social automatique en cas de hausse du chômage. Idées, pas décisions."
+        },
+        {
+          "url": "https://forecastingresearch.org/pdf/economic-effects-of-ai.pdf",
+          "author": "Ezra Karger, Otto Kuusela et al. (Forecasting Research Institute, Fed de Chicago, Yale, Stanford, Penn)",
+          "title": "Forecasting the Economic Effects of AI (v1.1 ; NBER w35046)",
+          "date": "2026-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Rapport lu le 07/12/2026 : 69 économistes, 52 experts de l'IA, 38 superprévisionnistes et un échantillon du public ; prévisions pour les États-Unis, 2030 et 2050, sans condition et selon trois scénarios de progrès de l'IA."
+        }
+      ],
+      "tracking": [
+        {
+          "date": "2026-12-07",
+          "verdict": "non_mesurable",
+          "observation": "Non réalisée : aucune taxe sur l'automatisation ni fonds de dividende national adopté trouvé ; propositions en débat (OpenAI, théorie).",
+          "cap_indicator": null,
+          "source": null
+        }
+      ],
+      "links": {
+        "cap_indicators": [],
+        "functions": [
+          "f-direction"
+        ],
+        "blind_spots": []
+      },
+      "attribution_check": null,
+      "added": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR"
+      },
+      "changes": [],
+      "note": "Issue A : redistribution qui rend à la masse un vrai pouvoir d'achat et un statut (taxation des capteurs de valeur, transferts, emplois, parts de capital). La logique de Ford se reconstitue : payer assez pour que l'on achète. Possible, mais par choix politique, pas mécaniquement. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
+      "audit": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR",
+        "level": "premier_passage",
+        "criteria": {
+          "source": 1,
+          "ampleur": 3,
+          "proximite": 1.0,
+          "concordance": 1.5
+        },
+        "ranking_value": 52.5,
+        "polarity": "pos",
+        "note": "Hypothèse de l'observatoire, classée sans faveur. Dépend de choix politiques ; aucune trajectoire mesurée ne la montre engagée."
+      }
+    },
+    {
+      "id": "SC-150",
+      "theme": "Société",
+      "title": "Deux étages : le monde d'en haut et le monde d'en bas",
+      "reference_lead": "Clément Richin, hypothèse de l'observatoire",
+      "status": "audited_first_pass",
+      "rank": 127,
+      "probability": null,
+      "primary_sources": [
+        {
+          "url": null,
+          "cap_document": "docs/contexte-cap/references/2026-12-07-monde-d-en-haut-monde-d-en-bas.md",
+          "author": "Clément Richin",
+          "title": "Thèse de l'observatoire",
+          "date": "2026-12-07",
+          "reading": "primaire",
+          "consulted": "2026-12-07"
+        }
+      ],
+      "historical_audit": null,
+      "horizon": null,
+      "signals": [
+        "2026-12-07 · Si l'IA progresse vite, les économistes prévoient 80 % du patrimoine américain aux 10 % les plus riches en 2050, plus haut niveau depuis la fin des années 1930, et une part du travail à 45 % ; les experts de l'IA la voient à 40 %. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
+        "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,7 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)"
+      ],
+      "counterevidence": [
+        "2026-12-07 · Scénario rapide jugé le moins probable : 14 % pour les économistes, 12,6 % pour les superprévisionnistes, 18,1 % pour le public (capacités atteintes d'ici 2030). Même dans ce cas, le revenu médian des ménages continue de monter dans leurs prévisions et les niveaux d'inégalité ont des précédents historiques. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
+        "2026-12-07 · Objection de Clément (24/06/2026) : sans consommation de masse, pas de croissance ; l'accumulation durable exige une demande finale large (logique de Ford). Selon un modèle, la course à l'automatisation nuit aussi aux propriétaires. — Falk et Tsoukalas (arXiv, 2026)"
+      ],
+      "impacts": {
+        "individual": null,
+        "public": null,
+        "private": null
+      },
+      "title_fr": "Deux étages : le monde d'en haut et le monde d'en bas",
+      "title_en": "Two floors: the world above and the world below",
+      "author_type": "observatory_hypothesis",
+      "secondary_sources": [
+        {
+          "url": "https://forecastingresearch.org/pdf/economic-effects-of-ai.pdf",
+          "author": "Ezra Karger, Otto Kuusela et al. (Forecasting Research Institute, Fed de Chicago, Yale, Stanford, Penn)",
+          "title": "Forecasting the Economic Effects of AI (v1.1 ; NBER w35046)",
+          "date": "2026-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Rapport lu le 07/12/2026 : 69 économistes, 52 experts de l'IA, 38 superprévisionnistes et un échantillon du public ; prévisions pour les États-Unis, 2030 et 2050, sans condition et selon trois scénarios de progrès de l'IA."
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/PRS85006173",
+          "author": "U.S. Bureau of Labor Statistics (via FRED)",
+          "title": "Nonfarm Business Sector: Labor Share for All Workers (indice 2017 = 100)",
+          "date": "2026-07-01",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Série lue le 07/12/2026 : 93,729 au 3e trimestre 2026, plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
+        },
+        {
+          "url": "https://arxiv.org/abs/2603.20617",
+          "author": "Brett Hemenway Falk (University of Pennsylvania) | Gerry Tsoukalas (Boston University)",
+          "title": "The AI Layoff Trap (arXiv 2603.20617)",
+          "date": "2026-03-21",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Résumé lu sur arXiv. Modèle de théorie des jeux, prépublication : mécanisme démontré dans le modèle, aucune mesure."
+        }
+      ],
+      "tracking": [
+        {
+          "date": "2026-12-07",
+          "verdict": "non_mesurable",
+          "observation": "Non réalisée et non mesurable aujourd'hui : la part du travail baisse, mais ni découplage entre deux économies ni plancher de subsistance généralisé ne sont observés.",
+          "cap_indicator": null,
+          "source": null
+        }
+      ],
+      "links": {
+        "cap_indicators": [],
+        "functions": [
+          "f-direction"
+        ],
+        "blind_spots": []
+      },
+      "attribution_check": null,
+      "added": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR"
+      },
+      "changes": [],
+      "note": "Issue B : l'élite possède l'infrastructure productive (calcul, énergie, foncier, données) et vit de rentes ; une mince couche d'intendants fait tourner les systèmes ; la masse, plus nécessaire ni pour produire ni pour acheter, est maintenue à un plancher. Deux économies qui ne communiquent plus : le bas n'alimente plus le haut, le haut n'a plus besoin du bas. Images : Zalem au-dessus de la Décharge (Gunnm, Yukito Kishiro, 1990) ; la station Elysium au-dessus de la Terre (Elysium, Neill Blomkamp, 2013). Le « néo-féodalisme numérique » est cette issue. Objection de Clément : des rentiers qui se vendent entre eux ne font pas une économie de croissance ; B serait stagnante ou transitoire. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
+      "audit": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR",
+        "level": "premier_passage",
+        "criteria": {
+          "source": 1,
+          "ampleur": 3,
+          "proximite": 1.0,
+          "concordance": 1.5
+        },
+        "ranking_value": 52.5,
+        "polarity": "neg",
+        "note": "Hypothèse de l'observatoire, classée sans faveur. Issue extrême du spectre ; seules les prévisions conditionnelles au scénario rapide s'en approchent."
+      }
+    },
+    {
+      "id": "SC-151",
+      "theme": "IA",
+      "title": "L'IA casse une partie de la cryptographie en usage",
+      "reference_lead": "Anthropic et OpenAI ; ONCD, NSA et CISA (2026)",
+      "status": "audited_first_pass",
+      "rank": 82,
+      "probability": null,
+      "primary_sources": [
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "author": "Anthropic et OpenAI",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "date": "2026-12-05",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Déclaration lue. Ni l'algorithme, ni la méthode, ni la date de découverte ne sont publiés."
+        },
+        {
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "author": "ONCD, NSA et CISA (États-Unis)",
+          "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+          "date": "2026-12-02",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Lu dans le navigateur."
+        },
+        {
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "author": "NSA",
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "date": "2026-12-02",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Lu dans le navigateur."
+        }
+      ],
+      "historical_audit": null,
+      "horizon": null,
+      "signals": [
+        "2026-12-07 · Déclaré par les laboratoires : en testant des modèles non publiés, Anthropic et OpenAI ont chacun trouvé des faiblesses « dans les mathématiques » d'une partie de la cryptographie qui protège Internet. Algorithme, méthode et date ne sont pas publiés ; les deux migrent leurs propres systèmes au post-quantique d'ici le premier semestre 2027. — Anthropic et OpenAI (05/12/2026)",
+        "2026-12-07 · Réaction des États-Unis : la NSA demande un passage « immédiat » à la cryptographie post-quantique, rappelle que des adversaires collectent déjà des données chiffrées pour les lire plus tard, et que les signatures de micrologiciels et racines de confiance matérielles peuvent imposer de remplacer du matériel. — NSA (02/12/2026) ; ONCD-NSA-CISA (02/12/2026)",
+        "2026-12-07 · Le web se réorganise : Chrome cessera le 15/03/2027 de faire confiance aux autorités de certification signant en ECDSA P-256 (page d'alerte sur les sites concernés) ; Mozilla place P-384 avant P-256 et suppose qu'au moins un chiffrement à clé publique très répandu est « à portée d'États bien dotés », soit une menace « immédiate mais étroite » pour des cibles de grande valeur. — Chrome (03/12/2026) ; Mozilla (03/12/2026)"
+      ],
+      "counterevidence": [
+        "2026-12-07 · Pas de menace immédiate et généralisée selon le gouvernement américain ; les standards post-quantiques du NIST ne sont pas touchés selon les laboratoires ; Mozilla juge P-384 et RSA-4096 hors de risque immédiat. — ONCD-NSA-CISA (02/12/2026) ; Anthropic-OpenAI (05/12/2026) ; Mozilla (03/12/2026)",
+        "2026-12-07 · La parade existe et se déploie : 52 % des connexions chiffrées de Firefox sont déjà protégées en post-quantique, et les défenseurs ont été prévenus avant toute publication. Non confirmé : que P-256 soit l'algorithme touché (aucune source ne le nomme ; Chrome ne donne pas de raison). — Mozilla (03/12/2026) ; Chrome (03/12/2026)"
+      ],
+      "impacts": {
+        "individual": null,
+        "public": null,
+        "private": null
+      },
+      "title_fr": "L'IA casse une partie de la cryptographie en usage",
+      "title_en": "AI breaks part of the cryptography in use",
+      "author_type": "external_lead",
+      "secondary_sources": [
+        {
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+          "author": "Chrome Security Team (Google)",
+          "title": "Keeping HTTPS Connections Safe in Chrome",
+          "date": "2026-12-03",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Billet lu. Ne mentionne pas l'IA ni la raison."
+        },
+        {
+          "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+          "author": "Dennis Jackson et John Schanck (Mozilla)",
+          "title": "Accelerating Mozilla's post-quantum cryptography transition",
+          "date": "2026-12-03",
+          "reading": "primaire",
+          "consulted": "2026-12-07",
+          "note": "Billet lu dans le navigateur. Mozilla dit ne pas connaître la nature des découvertes."
+        }
+      ],
+      "tracking": [
+        {
+          "date": "2026-12-07",
+          "verdict": "non_mesurable",
+          "observation": "Faiblesses déclarées par deux laboratoires et prises au sérieux par l'État américain, Chrome et Mozilla, mais algorithme, ampleur et coût d'attaque non publiés. Effets sur les paiements, la banque en ligne, les secrets d'État et les objets connectés : non mesurés.",
+          "cap_indicator": null,
+          "source": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ],
+      "links": {
+        "cap_indicators": [],
+        "functions": [
+          "f-informatique"
+        ],
+        "blind_spots": []
+      },
+      "attribution_check": null,
+      "added": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), scénario dédié décidé par Clément le 07/12/2026, par PR"
+      },
+      "changes": [],
+      "note": "Ce que cela voudrait dire si la faille est réelle et s'étend : les secrets chiffrés aujourd'hui (santé, défense, affaires) deviennent lisibles demain ; les certificats qui authentifient banques, paiements et services publics doivent être remplacés ; une partie du matériel (cartes, objets connectés, équipements industriels) dont la cryptographie ne se met pas à jour devient à changer. À l'inverse, la migration post-quantique, déjà engagée, en sort accélérée. Probabilité : non mesurable tant que l'algorithme n'est pas nommé. Lié à SC-126 (capacités et risques), SC-094 (fragilité systémique), SC-067 (surveillance) et SC-143 (confiance bancaire).",
+      "audit": {
+        "date": "2026-12-07",
+        "by": "Claude (Anthropic), scénario dédié décidé par Clément le 07/12/2026, par PR",
+        "level": "premier_passage",
+        "criteria": {
+          "source": 2,
+          "ampleur": 3,
+          "proximite": 1.0,
+          "concordance": 1.5
+        },
+        "ranking_value": 64.2,
+        "polarity": "mix",
+        "note": "Sources primaires concordantes (deux laboratoires, trois agences américaines, deux navigateurs), mais déclaratives : aucune mesure publique de la faille. Défavorable pour la confidentialité passée, favorable pour l'accélération de la migration."
       }
     }
   ],
@@ -21040,6 +22083,42 @@
       "summary": "SC-135 et SC-124 : chiffres africains et absence de mesure publique de l'IA en Afrique reliés (passe Afrique). Aucune probabilité changée."
     },
     {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), recherche « construire ou acheter » demandée par Clément le 07/12/2026, par PR",
+      "summary": "SC-111 et SC-146 : construire ou acheter, palier par palier (McKinsey confirmé, Gartner, E2E-SWE, METR coût de cycle de vie, Kingdee et Yonyou, startups coréennes). Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
+      "summary": "SC-107, 138, 126, 140, 008, 066, 117 : panel OECD.AI Index (OCDE : 10/36 pays mesurent l'impact de l'IA publique ; HAIP 2.0 ; calcul subventionné en Israël et en Grèce ; plan IA britannique ; LinkedIn, daté). Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
+      "summary": "SC-005, 098, 126, 061, 078 : discours de la cheffe du MI6 au Forum de Doha (05/12/2026), texte GOV.UK. Déclaration, rien de mesuré. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), article transmis par Clément le 07/12/2026 (reel Instagram), par PR",
+      "summary": "SC-019, SC-017 : « The AI Layoff Trap » (Falk et Tsoukalas, arXiv, 21/03/2026). Modèle théorique, prépublication, rien de mesuré ; objection de la réinjection notée. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), bases du discours du MI6, question de Clément du 07/12/2026, par PR",
+      "summary": "SC-005 et SC-126 : sur quoi s'appuie le discours du MI6 (seuils d'automatisation de la R&D déclarés par Anthropic et OpenAI, METR, revue FRI ; cyber range Zero Energy de l'AISI). Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR",
+      "summary": "Ajout de SC-147 à SC-150, spectre « monde d'en haut, monde d'en bas » (statu quo concentré, polarisation lente, issue A, issue B), hypothèses signées de Clément tirées de ses échanges d'avril et juin 2026. Sources : Forecasting Research Institute (mai 2026), BLS, arXiv 2603.20617 ; Moody's, OpenAI, IIF à relire. Aucune probabilité attribuée ni changée."
+    },
+    {
       "date": "2026-12-06",
       "version": "0.5",
       "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
@@ -21054,8 +22133,20 @@
     {
       "date": "2026-12-07",
       "version": "0.5",
-      "by": "Claude (Anthropic), recherche « construire ou acheter » demandée par Clément le 07/12/2026, par PR",
-      "summary": "SC-111 et SC-146 : construire ou acheter, palier par palier (McKinsey confirmé, Gartner, E2E-SWE, METR coût de cycle de vie, Kingdee et Yonyou, startups coréennes). Aucune probabilité changée."
+      "by": "Claude (Anthropic), failles de cryptographie transmises par Clément le 07/12/2026, par PR",
+      "summary": "SC-126, 094, 067, 143 : failles de cryptographie trouvées par des modèles non publiés (déclaration Anthropic-OpenAI, NSA, ONCD-CISA, Chrome P-256, Mozilla). Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), scénario dédié décidé par Clément le 07/12/2026, par PR",
+      "summary": "Ajout de SC-151 « L'IA casse une partie de la cryptographie en usage », décidé par Clément : déclaration Anthropic-OpenAI, NSA, ONCD-CISA, Chrome, Mozilla. Sans probabilité (non mesurable)."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.5",
+      "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
+      "summary": "SC-035, 100, 004, 118, 116 : résultats positifs publiés depuis le 07/11/2026 (ScreenTrustMRI, méthane MARS-S2L, mathématiques annoncées par OpenAI, Banque de Corée, BID, mousson indienne), chacun avec sa limite. Aucune probabilité changée."
     }
   ],
   "ranking": {
