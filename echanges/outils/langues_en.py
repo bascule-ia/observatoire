@@ -24,6 +24,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import accueil_en  # noqa: E402
+import ouvrir_referencement as R  # noqa: E402
 import traduire_en as T  # noqa: E402
 
 SITE = 'https://bascule-ia.org'
@@ -251,6 +252,8 @@ def main():
             rel_en = fr_vers_en.get(rel)
             texte = selecteur(texte, 'fr', chemin_public(rel), chemin_public(rel_en) if rel_en else '/en')
             texte = hreflang(texte, rel, rel_en) if rel_en else BLOC_TETE.sub('', texte)
+        # Liens internes sans « .html » (Cloudflare redirige /page.html vers /page ; règle du 7/12).
+        texte = R.LIEN.sub(R.sans_extension, texte)
         if texte != avant or rel in creees:
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text(texte, encoding='utf-8')
