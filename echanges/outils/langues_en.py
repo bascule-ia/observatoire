@@ -38,6 +38,8 @@ PAIRES = {
 }
 # Pages dont le contenu est produit par des données en JavaScript non traduites : pas de copie anglaise.
 EXCLUES = {'arbre.html', 'exploration-detaillee.html', 'analyses/recit.html'}
+# Pages anglaises gardées telles quelles : l'accueil (accueil_en.py) et les analyses rédigées à part.
+GARDEES = {'index.html', 'analyses/A-fonctions.html', 'analyses/analyse-complete-fr.html'}
 ATTR_LIEN = re.compile(r'''(\s(?:href|src)=)(["'])(.*?)\2''', re.S | re.I)
 
 
@@ -205,11 +207,13 @@ def main():
         if en in pages:
             fr_vers_en[fr] = en
 
-    # 1. Pages à créer : traduites en entier (mode strict), sinon pas publiées.
+    # 1. Pages anglaises recréées depuis la page française actuelle (même présentation),
+    #    traduites en entier (mode strict). Si un texte manque : une page anglaise déjà en
+    #    place est gardée telle quelle, une page nouvelle n'est pas publiée.
     T.STRICT = True
     manquants, creees = {}, {}
     for fr in francaises:
-        if fr in fr_vers_en or fr in EXCLUES:
+        if fr in EXCLUES or fr in GARDEES:
             continue
         en = PAIRES.get(fr, 'en/' + fr)
         texte = entete_anglaise(lire(fr), fr, en)
@@ -221,6 +225,8 @@ def main():
             continue
         # Le logo garde le nom propre « Bascule IA ».
         traduit = re.sub(r'(class="bascule-logo"[^>]*>\s*Bascule\s*<b>)AI(</b>)', r'\1IA\2', traduit)
+        # Texte du lien externe de la page « Qui je suis » (les textes de liens externes ne sont pas traduits).
+        traduit = traduit.replace('>Me contacter sur LinkedIn<', '>Contact me on LinkedIn<')
         creees[en] = traduit
         fr_vers_en[fr] = en
     T.STRICT = False
