@@ -400,11 +400,15 @@
         "stated_by": "auteur"
       },
       "signals": [
-        "2026-12-07 · Déclaré, non vérifié : en deux semaines, OpenAI annonce qu'un modèle interne a résolu plusieurs problèmes ouverts de mathématiques et d'informatique théorique : programmation linéaire en temps fortement polynomial (9e problème de Smale), VP différent de VNP, exposant de la multiplication de matrices, et des « sphères exotiques » qui réfuteraient la conjecture de Poincaré lisse en dimension 4. Si ces résultats tiennent, des outils d'optimisation utilisés partout (logistique, énergie, planification) en profiteraient. — OpenAI, dépôt openai/math (23/11, 24/11 et 04/12/2026)"
+        "2026-12-07 · Déclaré, non vérifié : en deux semaines, OpenAI annonce qu'un modèle interne a résolu plusieurs problèmes ouverts de mathématiques et d'informatique théorique : programmation linéaire en temps fortement polynomial (9e problème de Smale), VP différent de VNP, exposant de la multiplication de matrices, et des « sphères exotiques » qui réfuteraient la conjecture de Poincaré lisse en dimension 4. Si ces résultats tiennent, des outils d'optimisation utilisés partout (logistique, énergie, planification) en profiteraient. — OpenAI, dépôt openai/math (23/11, 24/11 et 04/12/2026)",
+        "2026-12-08 · Vérifié par machine, pas encore compris par les humains : le 20/11/2026, Levent Alpöge (mathématicien chez Anthropic) publie une preuve de l'hypothèse de Riemann, l'un des sept problèmes du millénaire, obtenue en guidant une version interne de Claude du 6/10 au 16/11 et entièrement écrite en Lean. Le 21/11, le Lean FRO et la Mathlib Initiative certifient l'énoncé et la preuve ; plusieurs vérificateurs indépendants l'acceptent. — Lean FRO et Mathlib Initiative (21/11/2026) ; Scientific American (20-21/11/2026)",
+        "2026-12-08 · Déclaré, non vérifié : le 07/12/2026, Alpöge annonce avec un collègue anonyme, « en utilisant énormément Claude », des preuves de la conjecture abc (ouverte depuis 1985), de Roth et Mordell effectifs, de la conjecture de Vojta et d'autres résultats de théorie des nombres. Seuls les énoncés sont publics : 41 fichiers Lean dont chaque preuve est remplacée par « sorry ». — L. Alpöge, X (07/12/2026) et archive statements_only (lue le 08/12/2026)"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : L'IA en science peut orienter la recherche vers l'approfondissement plutôt que l'extension de la frontière, ce qui tempère l'idée d'une accélération uniforme du progrès. — How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2 (Myra Mohnen | Joshua S. Gans, 2026-11-23 ; DOC-VEI-0243)",
-        "2026-12-07 · Aucune relecture par des spécialistes publiée au 05/12/2026 ; la preuve Lean des sphères exotiques ne couvre que l'existence, avec un argument différent des articles, et n'avait pas été compilée dans la demande de fusion. Un résultat annoncé par un laboratoire n'est pas une découverte établie : à suivre jusqu'à la relecture. — i10x (05/12/2026) ; OpenAI, openai/math"
+        "2026-12-07 · Aucune relecture par des spécialistes publiée au 05/12/2026 ; la preuve Lean des sphères exotiques ne couvre que l'existence, avec un argument différent des articles, et n'avait pas été compilée dans la demande de fusion. Un résultat annoncé par un laboratoire n'est pas une découverte établie : à suivre jusqu'à la relecture. — i10x (05/12/2026) ; OpenAI, openai/math",
+        "2026-12-08 · Vérifié n'est pas compris : aucun exposé lisible par un humain n'est paru en revue au 07/12/2026 ; la preuve d'origine fait environ 17 millions de lignes Lean. A. Granville et M. Radziwiłł critiquent l'absence de compréhension, P. Sarnak s'inquiète de voir des entreprises d'IA s'approprier des théorèmes, et le Clay Institute attendra au moins deux ans avant d'examiner le prix. Le gain pour la société n'est pas mesuré. — Wikipédia, « Alpöge's proof of the Riemann hypothesis » (lu le 08/12/2026)",
+        "2026-12-08 · Annonce, pas preuve : pour abc, preuves et définition centrale non publiées, collègue anonyme, part de Claude non chiffrée, aucun mathématicien indépendant n'a confirmé au 08/12/2026. La précédente preuve annoncée d'abc (Mochizuki, 2012) reste contestée (Scholze et Stix, 2018). Conflit d'intérêts : Alpöge travaille chez Anthropic, qui fabrique Claude, l'agent qui rédige cette fiche. — i10x (08/12/2026) ; archive statements_only"
       ],
       "impacts": {
         "individual": null,
@@ -450,6 +454,60 @@
           "reading": "secondaire",
           "consulted": "2026-12-07",
           "note": "État de la vérification au 05/12/2026, 4 h 45 : aucune relecture de spécialiste publiée ; Lean et Comparator non lancés dans la demande de fusion."
+        },
+        {
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+          "author": "Lean FRO et Mathlib Initiative",
+          "title": "Déclaration commune sur la preuve de l'hypothèse de Riemann par Levent Alpöge",
+          "date": "2026-11-21",
+          "reading": "primaire",
+          "consulted": "2026-12-08",
+          "note": "Lu. Certifie l'énoncé (comparé à RiemannHypothesis de Mathlib) et la preuve (noyau Lean et vérificateurs indépendants). N'explique pas les mathématiques."
+        },
+        {
+          "url": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/",
+          "author": "Scientific American",
+          "title": "The AI Riemann hypothesis proof is true, independent mathematicians confirm",
+          "date": "2026-11-20",
+          "reading": "secondaire",
+          "consulted": "2026-12-08",
+          "note": "Lu (mis à jour le 21/11). Cite A. Sutherland (MIT) : « la probabilité que quelque chose cloche est à peu près nulle »."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alp%C3%B6ge's_proof_of_the_Riemann_hypothesis",
+          "author": "Wikipédia (anglais)",
+          "title": "Alpöge's proof of the Riemann hypothesis",
+          "date": "2026-12-07",
+          "reading": "secondaire",
+          "consulted": "2026-12-08",
+          "note": "Lu le 08/12 : rôle de Claude (version interne, guidée), tailles des versions Lean, critiques (Granville, Radziwiłł, Sarnak), position du Clay Institute (04/12)."
+        },
+        {
+          "url": "https://x.com/__alpoge__/status/2130080183470411888",
+          "author": "Levent Alpöge (Anthropic)",
+          "title": "Annonce : abc, Roth et Mordell effectifs, Vojta, Zilber-Pink, etc., « heavily heavily using Claude »",
+          "date": "2026-12-07",
+          "reading": "primaire",
+          "consulted": "2026-12-08",
+          "note": "Texte du message lu (07/12/2026, 23 h 21 UTC)."
+        },
+        {
+          "url": "https://alpo.ge/statements_only.tar.gz",
+          "author": "Levent Alpöge",
+          "title": "statements_only : énoncés Lean des résultats annoncés",
+          "date": "2026-12-07",
+          "reading": "primaire",
+          "consulted": "2026-12-08",
+          "note": "Archive téléchargée et lue le 08/12 : 41 fichiers .lean, 7 424 lignes ; chaque théorème se termine par « := sorry » (preuve absente)."
+        },
+        {
+          "url": "https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out",
+          "author": "i10x",
+          "title": "Anthropic Mathematician Claims abc Conjecture Proof With Claude: What Is Out So Far",
+          "date": "2026-12-08",
+          "reading": "secondaire",
+          "consulted": "2026-12-08",
+          "note": "État au 08/12 : aucun article ni preuve publiés ; rappel de Scholze et Stix (2018) sur Mochizuki."
         }
       ],
       "tracking": [
@@ -488,6 +546,11 @@
           "date": "2026-12-07",
           "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
+        },
+        {
+          "date": "2026-12-08",
+          "by": "Claude (Anthropic), vérification demandée par Clément le 08/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (preuves mathématiques obtenues avec Claude)"
         }
       ],
       "audit": {
@@ -22178,6 +22241,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), note « adoption et confiance » transmise par Clément le 07/12/2026, par PR",
       "summary": "SC-138 : Pew juin 2026 (52 %, 55 % chez les 18-29 ans ; la lecture « plateau » est remplacée) et Arcep Baromètre 2026 (64 % des utilisateurs vérifient). Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-08",
+      "version": "0.5",
+      "by": "Claude (Anthropic), vérification demandée par Clément le 08/12/2026, par PR",
+      "summary": "SC-004 : hypothèse de Riemann prouvée avec Claude et vérifiée en Lean (20-21/11/2026), annonce de la conjecture abc et de Vojta (07/12/2026, énoncés seuls, preuves non publiées), chacune avec sa limite et le conflit d'intérêts. Aucune probabilité changée."
     }
   ],
   "ranking": {
