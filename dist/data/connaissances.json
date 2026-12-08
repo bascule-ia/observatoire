@@ -37,7 +37,8 @@
    "ERGO-2026-12-06",
    "PUB-CHATGPT-2026-12-06",
    "SCIENCE-2026-12-06",
-   "DROIT-2026-12-08"
+   "DROIT-2026-12-08",
+   "ECONOMIE-IA-2026-12-08"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -317,6 +318,14 @@
     "objet": "Audit du droit fédéral américain formalisé dans Lean par Lexifina (5/12/2026) : 2 365 erreurs logiques confirmées, 67 422 défauts au total ; exemple du 21 CFR 520.441 contrôlé dans le texte officiel ; publication d'entreprise non relue.",
     "controle_des_passages": {
      "passage retrouvé": 8
+    }
+   },
+   {
+    "date": "2026-12-08",
+    "famille": "ECONOMIE-IA-2026-12-08",
+    "objet": "Deci-life des modèles d'IA de pointe (Habibi Code, 5/12/2026) : capacité égalée à un dixième du coût en 5 à 7 mois en médiane, 1 à 3 mois pour le code en 2026 ; mesure sur tests standard, non relue.",
+    "controle_des_passages": {
+     "passage retrouvé": 7
     }
    }
   ]
@@ -10695,6 +10704,32 @@
    "date_derniere_verification": "2026-12-08",
    "familles_de_veille": "DROIT-2026-12-08",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0405",
+   "titre": "Pioneers and settlers (deci-life des modèles d'IA de pointe)",
+   "auteurs": "Nicolas (Habibi Code)",
+   "institutions": "Habibi Code (site indépendant)",
+   "date_publication": "2026-12-05",
+   "url": "https://www.habibicode.org/articles/pioneers-settlers",
+   "doi": "",
+   "type": "analyse de données publiée en ligne (non relue par des pairs)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (marché des modèles)",
+   "methodologie": "34 modèles de pointe. Pour chacun, nombre de mois avant qu'un modèle plus récent atteigne le même score pour un dixième du coût par question (« deci-life »). Trois tests : questions de science (GPQA Diamond), tâches de code (SWE-bench Verified), mathématiques de recherche. Données Epoch AI jusqu'en juin 2026, puis Vals AI jusqu'au 1/9/2026 (coûts Vals divisés par 1,8 pour les rendre comparables). Prix publics ; part de marché lue sur OpenRouter.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré par l'auteur] Un modèle de pointe est égalé pour un dixième du coût en 5 à 7 mois (médiane, modèles déjà égalés) ; 25 des 34 modèles l'ont été. Sur le code, les modèles de pointe sortis jusqu'à fin 2025 ont mis 4 à 17 mois à être égalés à un dixième du coût, ceux de 2026 un à trois mois. Sur les questions de science, pas de tendance : sept modèles de pointe pas encore égalés. Point de comparaison : Epoch AI mesure une baisse d'environ 13 fois par an du prix d'une capacité fixe, a16z environ 10 fois par an. Sur OpenRouter (30 jours au 4/12/2026), OpenAI, Anthropic et Google portent 17 % des jetons et 67 % de la dépense.",
+   "limites_methodologiques": "Un score de test n'est pas une tâche réelle : le même score ne garantit pas la même qualité en production. Coût par question du test, pas coût total d'un projet (intégration, contrôle, erreurs). Deux sources raccordées par un coefficient (1,8). Une partie de l'effet tient à la mesure : un dixième d'un prix élevé est plus facile à atteindre, ce que l'auteur reconnaît. Site indépendant, sans relecture externe. Les facteurs par modèle Anthropic (×20 à ×190) se lisent seulement sur un graphique et ne sont pas repris ici ; le modèle de pointe le plus récent (Opus 5) n'était pas encore égalé.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC | ACT-LAB-OPENAI | ACT-LAB-GDM",
+   "scenarios_associes": "SC-111 | SC-146",
+   "statut_acces": "acquis (texte intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-08",
+   "familles_de_veille": "ECONOMIE-IA-2026-12-08",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -19706,6 +19741,28 @@
    "nature": "affirmé par l'auteur",
    "passage": "The model covers 302,443 sections and 2.6 million subdivisions.",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0405",
+   "grandeur": "Délai médian pour qu'un modèle de pointe soit égalé à un dixième de son coût (deci-life)",
+   "valeur": "5 à 7",
+   "unite": "mois",
+   "territoire": "mondial",
+   "periode": "2023 à septembre 2026",
+   "nature": "mesuré par l'auteur (analyse non relue)",
+   "passage": "Matching it at a tenth of the cost takes 5 to 7 months for the models that have been matched.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0405",
+   "grandeur": "Délai pour égaler à un dixième du coût les modèles de pointe en code sortis en 2026",
+   "valeur": "1 à 3",
+   "unite": "mois",
+   "territoire": "mondial",
+   "periode": "2026",
+   "nature": "mesuré par l'auteur (analyse non relue)",
+   "passage": "Those released in 2026 took between one and three.",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -24946,6 +25003,18 @@
    "scenario": "SC-130",
    "lien": "documente",
    "explication": "Exemple vérifié d'une contradiction réelle, mais bénigne, trouvée par l'audit automatique du droit."
+  },
+  {
+   "document": "DOC-VEI-0405",
+   "scenario": "SC-146",
+   "lien": "renforce",
+   "explication": "Le coût d'une capacité de code donnée est divisé par dix en un à trois mois pour les modèles de 2026 : acheter aujourd'hui la capacité de pointe, c'est payer une avance qui fond vite."
+  },
+  {
+   "document": "DOC-VEI-0405",
+   "scenario": "SC-111",
+   "lien": "documente",
+   "explication": "La capacité baisse vite de prix, mais la dépense se concentre sur les trois grands laboratoires (67 % de la dépense pour 17 % des jetons) : le paiement à l'usage peut coûter plus cher que prévu si l'on reste sur le modèle de pointe."
   }
  ],
  "acteurs_connaissances": [
