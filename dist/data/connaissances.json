@@ -36,7 +36,8 @@
    "CALCUL-2026-12-06",
    "ERGO-2026-12-06",
    "PUB-CHATGPT-2026-12-06",
-   "SCIENCE-2026-12-06"
+   "SCIENCE-2026-12-06",
+   "DROIT-2026-12-08"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -308,6 +309,14 @@
     "objet": "Preuve d'OpenAI que l'exposant de la multiplication de matrices vaut 9/4 (prépublication du 24/11/2026), réactions de chercheurs (Scientific American) et borne inférieure de circuits booléens qui en découle (note de Daniel Weis) ; non relu par des pairs.",
     "controle_des_passages": {
      "passage retrouvé": 9
+    }
+   },
+   {
+    "date": "2026-12-08",
+    "famille": "DROIT-2026-12-08",
+    "objet": "Audit du droit fédéral américain formalisé dans Lean par Lexifina (5/12/2026) : 2 365 erreurs logiques confirmées, 67 422 défauts au total ; exemple du 21 CFR 520.441 contrôlé dans le texte officiel ; publication d'entreprise non relue.",
+    "controle_des_passages": {
+     "passage retrouvé": 8
     }
    }
   ]
@@ -10634,6 +10643,58 @@
    "date_derniere_verification": "2026-12-06",
    "familles_de_veille": "SCIENCE-2026-12-06",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0403",
+   "titre": "Formally detecting logical errors in US law",
+   "auteurs": "Alan Yahya",
+   "institutions": "Lexifina (éditeur de logiciels juridiques)",
+   "date_publication": "2026-12-05",
+   "url": "https://lexifina.com/blog/logical-errors-in-us-law",
+   "doi": "",
+   "type": "article de blog d'entreprise (non relu par des pairs)",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis (droit fédéral)",
+   "methodologie": "Constitution, US Code et Code of Federal Regulations convertis depuis les XML officiels en valeurs de l'assistant de preuve Lean : 302 443 sections, 2,6 millions de subdivisions, renvois vérifiés par le noyau Lean. Quatre méthodes combinées : preuves Lean, scripts de détection, notes officielles (tables de sections déplacées, lois déclarées inconstitutionnelles) et lecture confirmée par une seconde lecture. Méthode appliquée aussi à un projet de loi (H.R. 930) corrigé puis revérifié. La part de l'IA dans la lecture n'est pas décrite.",
+   "population_etudiee": "",
+   "conclusions_principales": "[affirmé par l'auteur] 4 626 erreurs logiques signalées dans le droit fédéral, dont 2 365 tiennent après une seconde lecture face au texte officiel (contradictions de chiffres, de règles ou de définitions, renvois faux, dates dépassées). Au total, 67 422 défauts de toutes natures : 26 186 prouvés dans Lean, 7 750 par scripts et notes officielles, 33 486 par lecture confirmée. 5 934 défauts sont apparus quand une loi postérieure a déplacé ou supprimé la disposition citée. Exemple : un antibiotique pour porcs avec deux délais avant abattage, 5 jours et 24 heures.",
+   "limites_methodologiques": "Publication d'une entreprise qui vend des outils juridiques, sans relecture externe. La source dit elle-même qu'un contrôle mécanique n'est pas une preuve, qu'un motif détecté n'est pas forcément une erreur, et que l'amendement responsable n'est identifié avec certitude que pour environ une erreur sur cinq. Beaucoup de défauts sont des fautes de forme (renvois, numérotation) sans effet sur les obligations. Contrôle de l'observatoire : l'exemple 21 CFR 520.441(d)(4)(iii)(C) est exact dans l'édition 2025 du CFR (deux délais pour le produit n° 069254) ; en pratique, respecter le délai le plus long (5 jours) satisfait les deux phrases. Pas d'audit complet équivalent trouvé en France au 8/12/2026 ; le plus proche est Catala (Inria), langage qui formalise des parties du droit français et a révélé des écarts dans le logiciel des allocations familiales.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "acquis (texte intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-08",
+   "familles_de_veille": "DROIT-2026-12-08",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0404",
+   "titre": "21 CFR 520.441 Chlortetracycline powder (édition annuelle 2025 du Code of Federal Regulations)",
+   "auteurs": "Food and Drug Administration",
+   "institutions": "Government Publishing Office (govinfo)",
+   "date_publication": "2025-04-01",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol6/xml/CFR-2025-title21-vol6-sec520-441.xml",
+   "doi": "",
+   "type": "texte réglementaire officiel",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Texte officiel lu par l'observatoire pour contrôler l'exemple cité par Lexifina.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait] Au paragraphe (d)(4)(iii)(C), le produit n° 069254 figure dans deux phrases : « ne pas abattre dans les 5 jours » et « ne pas abattre dans les 24 heures » suivant le traitement.",
+   "limites_methodologiques": "Édition annuelle 2025 ; l'édition courante (eCFR) n'a pas pu être lue depuis l'observatoire (accès bloqué aux robots). Incohérence de rédaction, sans risque sanitaire si le délai le plus long est appliqué.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "acquis (texte officiel lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-08",
+   "familles_de_veille": "DROIT-2026-12-08",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -19623,6 +19684,28 @@
    "nature": "affirmé par l'auteur (démonstration non relue par des pairs)",
    "passage": "We prove that the exponent of square matrix multiplication is 9/4 over every field.",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0403",
+   "grandeur": "Erreurs logiques confirmées par une seconde lecture dans le droit fédéral américain",
+   "valeur": "2 365",
+   "unite": "erreurs",
+   "territoire": "États-Unis",
+   "periode": "2026-12-05",
+   "nature": "affirmé par l'auteur (non relu par des pairs)",
+   "passage": "4,626 logic errors flagged in US federal law, 2,365 of which hold on a second reading against the official text",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0403",
+   "grandeur": "Sections du droit fédéral américain formalisées dans Lean",
+   "valeur": "302 443",
+   "unite": "sections",
+   "territoire": "États-Unis",
+   "periode": "2026-12-05",
+   "nature": "affirmé par l'auteur",
+   "passage": "The model covers 302,443 sections and 2.6 million subdivisions.",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -24851,6 +24934,18 @@
    "scenario": "SC-004",
    "lien": "documente",
    "explication": "Un résultat produit par IA est repris, prolongé et vérifié par ordinateur par un tiers en un jour."
+  },
+  {
+   "document": "DOC-VEI-0403",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Des outils de vérification formelle, appuyés par l'IA, peuvent auditer un corpus juridique entier : une capacité nouvelle pour les États et les parlements, encore non relue de façon indépendante."
+  },
+  {
+   "document": "DOC-VEI-0404",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Exemple vérifié d'une contradiction réelle, mais bénigne, trouvée par l'audit automatique du droit."
   }
  ],
  "acteurs_connaissances": [
