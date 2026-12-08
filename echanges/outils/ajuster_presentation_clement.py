@@ -13,7 +13,7 @@ html = p.read_text(encoding='utf-8')
 INTRO = '<section class="author-intro"><div><p class="eyebrow">Qui je suis</p><h1>Clément RICHIN</h1></div><img src="clement-richin.jpg" alt="Clément RICHIN" width="480" height="480" style="width:min(240px,45vw);height:auto;border-radius:50%;justify-self:center"></section>'
 TEXTE = '''<div class="author-reading">
 <section>
-<p>Ces derniers mois, j’ai vu beaucoup d’entreprises, qu’elles achètent du logiciel ou qu’elles en vendent, investir dans l’IA en calculant leur retour sur investissement avec les repères d’hier : le prix d’une licence, le coût d’une journée de travail, la durée d’un projet. Ce sont précisément ces repères que l’IA est en train de faire bouger.</p>
+<p>Ces derniers mois, j’ai vu beaucoup d’entreprises bâtir leur stratégie des cinq prochaines années avec les outils et les repères des trente dernières : le prix d’une licence, le coût d’une journée de travail, la durée d’un projet. Ce sont précisément ces repères que l’IA est en train de rendre obsolètes.</p>
 <p>Pendant plus de vingt ans, j’ai travaillé là où le travail se fait : dans des usines, sur des chantiers, derrière des écrans de gestion. Quelques centaines de projets m’ont appris une chose simple : un changement tient quand ceux qui le vivent comprennent ce qui bouge et gardent prise dessus.</p>
 <p>Avec l’IA, tout bouge en même temps, et personne n’a encore la carte. Beaucoup subissent, certains rejettent en bloc. Je ne crois ni à l’un ni à l’autre.</p>
 <p>J’ai ouvert Bascule IA pour poser sur la table ce que l’on sait, ce que l’on ignore et les choix qui restent ouverts, pour que chacun garde de l’autonomie, des liens et une place.</p>
