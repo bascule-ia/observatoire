@@ -75,4 +75,5 @@ h2,body[data-bascule-page] h2{font-family:var(--f-display)!important;font-weight
 .entree{border-color:var(--ink)!important;border-radius:0!important}
 .entree .t{font-weight:800}
 @media(max-width:700px){.bascule-nav ul,nav ul{font-size:11px!important;letter-spacing:.06em!important}.bascule-nav li a,nav ul a{white-space:nowrap}}
+@media(max-width:700px){html body .bascule-nav ul,html body nav ul{letter-spacing:.02em!important;gap:0 12px!important;flex-wrap:wrap!important;overflow:visible!important}html body .bascule-nav ul li,html body nav ul li{margin:0!important}}
 /* BASCULE IDENTITE END */
