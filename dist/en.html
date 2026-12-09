@@ -152,7 +152,7 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
  .chance .pc{font-size:44px}
 }
 </style>
-<!-- BASCULE HREFLANG START --><link rel="alternate" hreflang="fr" href="https://bascule-ia.org/"><link rel="alternate" hreflang="en" href="https://bascule-ia.org/en"><link rel="alternate" hreflang="x-default" href="https://bascule-ia.org/"><!-- BASCULE HREFLANG END --><!-- BASCULE APERCU START --><link rel="canonical" href="https://bascule-ia.org/en"><!-- BASCULE APERCU END --></head>
+<!-- BASCULE APERCU START --><link rel="canonical" href="/en"><meta name="description" content="A free and open tool, with sources: for each activity and each issue, the possible pathways, their probabilities, their benefits and risks, and the actors who can steer them. By Clément RICHIN."><meta property="og:type" content="website"><meta property="og:site_name" content="Bascule IA"><meta property="og:locale" content="en_GB"><meta property="og:title" content="Bascule IA · Before deciding, see what AI can change"><meta property="og:description" content="A free and open tool, with sources: for each activity and each issue, the possible pathways, their probabilities, their benefits and risks, and the actors who can steer them. By Clément RICHIN."><meta property="og:url" content="https://bascule-ia.org/en"><meta property="og:image" content="https://bascule-ia.org/apercu-bascule-ia-2026-12-09.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Bascule IA, by Clément RICHIN: Before deciding, see what AI can change."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://bascule-ia.org/apercu-bascule-ia-2026-12-09.png"><!-- BASCULE APERCU END --><!-- BASCULE HREFLANG START --><link rel="alternate" hreflang="fr" href="https://bascule-ia.org/"><link rel="alternate" hreflang="en" href="https://bascule-ia.org/en"><link rel="alternate" hreflang="x-default" href="https://bascule-ia.org/"><!-- BASCULE HREFLANG END --></head>
 <body data-bascule-autonome>
 <script>/* Anciens liens vers l’arbre complet (#EVT-…, #consequences…) : ils restent valables. */(function(){var h=location.hash;if(h&&h.length>1&&!/^#(q|rail)$/.test(h))location.replace(/^#EV[TP]-/i.test(h)?"/en/evenements/"+h.slice(1).toLowerCase():"/en/bibliotheque"+h)})();</script>
 <header><div class="wrap">
@@ -161,7 +161,123 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
  <nav aria-label="Main navigation"><ul><li><a href="/en" aria-current="page">Explore</a></li><li><a href="/en/demarche">The approach</a></li><li><a href="/en/bibliotheque">Library</a></li><li><a href="/en/about">About me</a></li></ul></nav><!-- BASCULE LANGUE START --><style>.bascule-langue{display:flex;gap:.35em;align-items:center;font-size:16px;white-space:nowrap}.bascule-langue a{text-decoration:none}.bascule-langue a:hover{text-decoration:underline}@media(max-width:860px){header nav{order:2}.bascule-langue{order:1}}</style><div class="bascule-langue" role="group" aria-label="Language"><a href="/" lang="fr" hreflang="fr">FR</a><span aria-hidden="true">/</span><b lang="en" aria-current="true">EN</b></div><!-- BASCULE LANGUE END -->
 </div></header>
 <main class="wrap">
- <section class="intro"><h1>Before deciding, see what AI can change.</h1> </section>
+ <section class="intro"><h1>Before deciding, see what AI can change.</h1> </section><!-- BASCULE TOP3 START -->
+<style>
+.t3{margin:8px 0 40px}
+.t3-temps{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 18px}
+.t3-temps span{color:var(--muted);font-size:13px;margin-right:2px}
+.t3-temps button{font:inherit;font-size:13px;padding:3px 9px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;border-radius:999px}
+.t3-temps button[aria-pressed=true]{background:var(--ink);color:var(--paper)}@media(max-width:480px){.t3-temps span{display:none}}
+.t3-liste{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(max-width:900px){.t3-liste{grid-template-columns:1fr;gap:34px}}
+.t3-s{border-top:4px solid var(--ink);padding-top:14px}
+.t3-s .num{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.t3-s h2{font-size:22px;line-height:1.2;margin:6px 0 12px}
+.t3-s .fig{margin:6px 0 10px}
+.t3-s .gros{font-size:44px;font-weight:700;line-height:1;color:var(--mark)}
+.t3-s .gros small{font-size:18px;color:var(--ink);font-weight:700}
+.t3-s p{margin:0 0 10px;line-height:1.5}
+.t3-s .court{font-size:17px}
+.t3-s h3{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 6px}
+.t3-s ul{margin:0 0 8px;padding-left:18px;line-height:1.5}
+.t3-s .pro{color:var(--muted);font-size:14px}
+.t3-s a{color:var(--mark)}
+.t3 [data-n="2"],.t3 [data-n="3"]{display:none}
+.t3[data-temps="2"] [data-n="2"],.t3[data-temps="3"] [data-n="2"],.t3[data-temps="3"] [data-n="3"]{display:block}
+.pts{display:flex;flex-wrap:wrap;gap:4px;max-width:220px}
+.pts i{width:16px;height:16px;border-radius:50%;border:2px solid var(--mark)}
+.pts i.on{background:var(--mark)}
+.barre{height:16px;background:var(--mark);margin:4px 0 2px}
+.barre.fine{background:var(--ink)}
+.lib{font-size:14px;color:var(--muted);margin-bottom:8px}
+</style>
+<section class="t3" data-temps="1" aria-label="Three topics to start with">
+ <div class="t3-temps" role="group" aria-label="Reading time"><span>You have:</span>
+  <button type="button" data-t="1" aria-pressed="true">30 seconds</button>
+  <button type="button" data-t="2" aria-pressed="false">3 minutes</button>
+  <button type="button" data-t="3" aria-pressed="false">I have all the time</button>
+ </div>
+ <div class="t3-liste">
+
+ <article class="t3-s">
+  <div class="num">1 · JOBS</div>
+  <h2>Fewer beginners are hired in occupations exposed to AI</h2>
+  <div class="fig"><div class="gros">20.8 <small>point gap</small></div>
+   <div class="lib">permanent-contract hiring of 21-29-year-olds since late 2022: occupations highly exposed to AI compared with the least exposed (France)</div></div>
+  <p class="court">This is measured. But companies that use AI heavily do not employ fewer people overall.</p>
+  <div data-n="2">
+   <h3>What is measured</h3>
+   <ul><li>Two French measurements point the same way, and the United States sees −19% for 22-25-year-olds in exposed occupations.</li>
+   <li>On the other side: companies that use AI heavily do not cut their total headcount; in Denmark, the drop in entry-level jobs does not come from companies adopting AI.</li></ul>
+   <h3>What may happen</h3>
+   <p>That this hiring stays at least 20% below its 2022 level in the 2029 measurement: <b>about 6 to 7 chances in 10</b> (65 %).</p>
+   <p class="pro">Estimate by Claude, an AI model, not calibrated.</p>
+  </div>
+  <div data-n="3">
+   <h3>What remains to be proven</h3>
+   <p>The authors themselves draw no conclusion on the cause: part of the decline is a return to normal after heavy hiring in 2021-2022, and the end of apprenticeship subsidies and higher interest rates hit the same sectors.</p>
+   <p><a href="/en/evenements/evt-emp-a1">The event in detail, its sources and signals</a> · <a href="/en/evenements/evt-emp-c1">Do companies adopting AI hire more?</a></p>
+  </div>
+ </article>
+
+ <article class="t3-s">
+  <div class="num">2 · DEMOCRACY</div>
+  <h2>2027 French presidential election: AI interference, but a distorted vote remains unlikely</h2>
+  <div class="fig">
+   <div class="lib">Out of 20 chances…</div>
+   <div class="pts" aria-label="17 out of 20">
+    <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+   <div class="lib">17: an AI-driven interference operation is officially identified</div>
+   <div class="pts" aria-label="1 out of 20"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   <div class="lib">1: an authority rules the result was distorted</div>
+  </div>
+  <p class="court">The threat is real; its effect on the vote is not measured.</p>
+  <div data-n="2">
+   <h3>What is measured</h3>
+   <ul><li>Operations have been identified at every recent election; AI-fed sites imitating the local press already exist.</li>
+   <li>On the other side: AI-made content accounts for about 1% of reported misleading content, and measured persuasion effects are “modest at best”.</li></ul>
+   <h3>What may happen</h3>
+   <p>Operation publicly identified by end of 2027: <b>85%</b>. Result judged significantly affected: <b>5%</b>.</p>
+   <p class="pro">Estimates by Claude, an AI model, not calibrated.</p>
+  </div>
+  <div data-n="3">
+   <h3>What remains to be proven</h3>
+   <p>Seeing content is not believing it, and believing it is not changing one’s vote. Only one European election has been annulled on these grounds (Romania, 2024). The most likely risk is distrust, even with no effect on the vote.</p>
+   <p><a href="/en/evenements/evt-pou-b3">The event in detail, its sources and signals</a></p>
+  </div>
+ </article>
+
+ <article class="t3-s">
+  <div class="num">3 · ENERGY</div>
+  <h2>Data centres reserve far more electricity than they use</h2>
+  <div class="fig">
+   <div class="barre" style="width:100%"></div><div class="lib">14 GW of grid connections allocated to data centres</div>
+   <div class="barre fine" style="width:5.5%"></div><div class="lib">0.77 GW actually connected</div>
+  </div>
+  <p class="court">Announced demand is huge; actual consumption is rising slowly. And France still exports a lot of electricity.</p>
+  <div data-n="2">
+   <h3>What is measured</h3>
+   <ul><li>Data centre consumption: +5% a year on average over 2022-2024; sites opened between 2021 and 2023 grew 66% in one year.</li>
+   <li>On the other side: France exported 92.3 TWh in 2025; even at the high threshold, data centres would add less than 10 TWh.</li></ul>
+   <h3>What may happen</h3>
+   <p>Consumption of at least 6 TWh in 2030: <b>70%</b> ; 8 TWh: <b>35%</b> ; 12 TWh: <b>10%</b>.</p>
+   <p class="pro">Estimates by Claude, an AI model, not calibrated.</p>
+  </div>
+  <div data-n="3">
+   <h3>What remains to be proven</h3>
+   <p>Past projections overestimated: worldwide, consumption rose only 6% between 2010 and 2018 while computing grew more than sixfold. Any constraint will first be local (grids, water, contested projects).</p>
+   <p><a href="/en/evenements/evt-res-t1">The event in detail, its sources and signals</a> · <a href="/en/evenements/evt-res-b4">Does France remain a net exporter?</a></p>
+  </div>
+ </article>
+ </div>
+</section>
+<script>
+(function(){var s=document.querySelector('.t3');if(!s)return;var b=s.querySelectorAll('.t3-temps button');
+function choisir(t){s.dataset.temps=t;b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.t===t)});try{localStorage.setItem('bascule-temps',t)}catch(e){}}
+b.forEach(function(x){x.addEventListener('click',function(){choisir(x.dataset.t)})});
+try{var m=localStorage.getItem('bascule-temps');if(m)choisir(m)}catch(e){}})();
+</script>
+<!-- BASCULE TOP3 END -->
  <details class="pas" id="premier-pas">
   <summary>New to the subject? Start here</summary>
   <div class="pas-corps">

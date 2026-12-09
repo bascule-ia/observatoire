@@ -152,7 +152,7 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
  .chance .pc{font-size:44px}
 }
 </style>
-<!-- BASCULE HREFLANG START --><link rel="alternate" hreflang="fr" href="https://bascule-ia.org/"><link rel="alternate" hreflang="en" href="https://bascule-ia.org/en"><link rel="alternate" hreflang="x-default" href="https://bascule-ia.org/"><!-- BASCULE HREFLANG END --><!-- BASCULE APERCU START --><link rel="canonical" href="https://bascule-ia.org/"><meta name="description" content="Un outil gratuit et ouvert, sources à l’appui : pour chaque activité et chaque enjeu, les chemins possibles, leurs probabilités, leurs bénéfices et leurs risques, et les acteurs qui peuvent les orienter. Par Clément RICHIN."><meta property="og:type" content="website"><meta property="og:site_name" content="Bascule IA"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Bascule IA · Avant de décider, voyez ce que l’IA peut changer"><meta property="og:description" content="Un outil gratuit et ouvert, sources à l’appui : pour chaque activité et chaque enjeu, les chemins possibles, leurs probabilités, leurs bénéfices et leurs risques, et les acteurs qui peuvent les orienter. Par Clément RICHIN."><meta property="og:url" content="https://bascule-ia.org/"><meta property="og:image" content="https://bascule-ia.org/apercu-bascule-ia-2026-12-09.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Bascule IA, par Clément RICHIN : Avant de décider, voyez ce que l’IA peut changer."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://bascule-ia.org/apercu-bascule-ia-2026-12-09.png"><!-- BASCULE APERCU END --></head>
+<!-- BASCULE APERCU START --><link rel="canonical" href="https://bascule-ia.org/"><meta name="description" content="Un outil gratuit et ouvert, sources à l’appui : pour chaque activité et chaque enjeu, les chemins possibles, leurs probabilités, leurs bénéfices et leurs risques, et les acteurs qui peuvent les orienter. Par Clément RICHIN."><meta property="og:type" content="website"><meta property="og:site_name" content="Bascule IA"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Bascule IA · Avant de décider, voyez ce que l’IA peut changer"><meta property="og:description" content="Un outil gratuit et ouvert, sources à l’appui : pour chaque activité et chaque enjeu, les chemins possibles, leurs probabilités, leurs bénéfices et leurs risques, et les acteurs qui peuvent les orienter. Par Clément RICHIN."><meta property="og:url" content="https://bascule-ia.org/"><meta property="og:image" content="https://bascule-ia.org/apercu-bascule-ia-2026-12-09.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Bascule IA, par Clément RICHIN : Avant de décider, voyez ce que l’IA peut changer."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://bascule-ia.org/apercu-bascule-ia-2026-12-09.png"><!-- BASCULE APERCU END --><!-- BASCULE HREFLANG START --><link rel="alternate" hreflang="fr" href="https://bascule-ia.org/"><link rel="alternate" hreflang="en" href="https://bascule-ia.org/en"><link rel="alternate" hreflang="x-default" href="https://bascule-ia.org/"><!-- BASCULE HREFLANG END --></head>
 <body data-bascule-autonome>
 <script>/* Anciens liens vers l’arbre complet (#EVT-…, #consequences…) : ils restent valables. */(function(){var h=location.hash;if(h&&h.length>1&&!/^#(q|rail)$/.test(h))location.replace("arbre.html"+h)})();</script>
 <header><div class="wrap">
@@ -161,7 +161,123 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
  <nav aria-label="Navigation principale"><ul><li><a href="./" aria-current="page">Explorer</a></li><li><a href="demarche">La démarche</a></li><li><a href="bibliotheque">Bibliothèque</a></li><li><a href="qui-je-suis">Qui je suis</a></li></ul></nav><!-- BASCULE LANGUE START --><style>.bascule-langue{display:flex;gap:.35em;align-items:center;font-size:16px;white-space:nowrap}.bascule-langue a{text-decoration:none}.bascule-langue a:hover{text-decoration:underline}@media(max-width:860px){header nav{order:2}.bascule-langue{order:1}}</style><div class="bascule-langue" role="group" aria-label="Langue"><b lang="fr" aria-current="true">FR</b><span aria-hidden="true">/</span><a href="/en" lang="en" hreflang="en">EN</a></div><!-- BASCULE LANGUE END -->
 </div></header>
 <main class="wrap">
- <section class="intro"><h1>Avant de décider, voyez ce que l’IA peut changer.</h1> </section>
+ <section class="intro"><h1>Avant de décider, voyez ce que l’IA peut changer.</h1> </section><!-- BASCULE TOP3 START -->
+<style>
+.t3{margin:8px 0 40px}
+.t3-temps{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 18px}
+.t3-temps span{color:var(--muted);font-size:13px;margin-right:2px}
+.t3-temps button{font:inherit;font-size:13px;padding:3px 9px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;border-radius:999px}
+.t3-temps button[aria-pressed=true]{background:var(--ink);color:var(--paper)}@media(max-width:480px){.t3-temps span{display:none}}
+.t3-liste{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(max-width:900px){.t3-liste{grid-template-columns:1fr;gap:34px}}
+.t3-s{border-top:4px solid var(--ink);padding-top:14px}
+.t3-s .num{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.t3-s h2{font-size:22px;line-height:1.2;margin:6px 0 12px}
+.t3-s .fig{margin:6px 0 10px}
+.t3-s .gros{font-size:44px;font-weight:700;line-height:1;color:var(--mark)}
+.t3-s .gros small{font-size:18px;color:var(--ink);font-weight:700}
+.t3-s p{margin:0 0 10px;line-height:1.5}
+.t3-s .court{font-size:17px}
+.t3-s h3{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 6px}
+.t3-s ul{margin:0 0 8px;padding-left:18px;line-height:1.5}
+.t3-s .pro{color:var(--muted);font-size:14px}
+.t3-s a{color:var(--mark)}
+.t3 [data-n="2"],.t3 [data-n="3"]{display:none}
+.t3[data-temps="2"] [data-n="2"],.t3[data-temps="3"] [data-n="2"],.t3[data-temps="3"] [data-n="3"]{display:block}
+.pts{display:flex;flex-wrap:wrap;gap:4px;max-width:220px}
+.pts i{width:16px;height:16px;border-radius:50%;border:2px solid var(--mark)}
+.pts i.on{background:var(--mark)}
+.barre{height:16px;background:var(--mark);margin:4px 0 2px}
+.barre.fine{background:var(--ink)}
+.lib{font-size:14px;color:var(--muted);margin-bottom:8px}
+</style>
+<section class="t3" data-temps="1" aria-label="Trois sujets pour commencer">
+ <div class="t3-temps" role="group" aria-label="Temps de lecture"><span>Vous avez :</span>
+  <button type="button" data-t="1" aria-pressed="true">30 secondes</button>
+  <button type="button" data-t="2" aria-pressed="false">3 minutes</button>
+  <button type="button" data-t="3" aria-pressed="false">J’ai tout mon temps</button>
+ </div>
+ <div class="t3-liste">
+
+ <article class="t3-s">
+  <div class="num">1 · EMPLOI</div>
+  <h2>Les débutants sont moins embauchés dans les métiers exposés à l’IA</h2>
+  <div class="fig"><div class="gros">20,8 <small>points d’écart</small></div>
+   <div class="lib">embauches en CDI des 21-29 ans depuis fin 2022 : métiers très exposés à l’IA comparés aux moins exposés (France)</div></div>
+  <p class="court">C’est mesuré. Mais les entreprises qui utilisent beaucoup l’IA n’emploient pas moins de monde au total.</p>
+  <div data-n="2">
+   <h3>Ce qu’on mesure</h3>
+   <ul><li>Deux mesures françaises vont dans le même sens, et les États-Unis voient −19 % pour les 22-25 ans des métiers exposés.</li>
+   <li>En face : les entreprises qui utilisent beaucoup l’IA ne réduisent pas leur emploi total ; au Danemark, la baisse des débutants ne vient pas des entreprises qui adoptent l’IA.</li></ul>
+   <h3>Ce qui peut arriver</h3>
+   <p>Que ces embauches restent au moins 20 % sous leur niveau de 2022 à la mesure de 2029 : <b>environ 6 à 7 chances sur 10</b> (65 %).</p>
+   <p class="pro">Estimation de Claude, modèle d’IA, non calibrée.</p>
+  </div>
+  <div data-n="3">
+   <h3>Ce qui reste à prouver</h3>
+   <p>Les auteurs eux-mêmes ne concluent pas sur la cause : une partie du recul est un retour à la normale après les fortes embauches de 2021-2022, la fin des aides à l’apprentissage et la hausse des taux touchent les mêmes secteurs.</p>
+   <p><a href="/evenements/evt-emp-a1">L’événement en détail, ses sources et ses signaux</a> · <a href="/evenements/evt-emp-c1">Les entreprises qui adoptent l’IA embauchent-elles plus ?</a></p>
+  </div>
+ </article>
+
+ <article class="t3-s">
+  <div class="num">2 · DÉMOCRATIE</div>
+  <h2>Présidentielle 2027 : des ingérences par IA, mais un vote faussé reste improbable</h2>
+  <div class="fig">
+   <div class="lib">Sur 20 chances…</div>
+   <div class="pts" aria-label="17 sur 20">
+    <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+   <div class="lib">17 : une opération d’ingérence par IA est constatée par l’État</div>
+   <div class="pts" aria-label="1 sur 20"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   <div class="lib">1 : une autorité juge le résultat faussé</div>
+  </div>
+  <p class="court">La menace est réelle, son effet sur le vote n’est pas mesuré.</p>
+  <div data-n="2">
+   <h3>Ce qu’on mesure</h3>
+   <ul><li>Des opérations ont été constatées à chaque scrutin récent ; des sites imitant la presse locale, alimentés par IA, existent déjà.</li>
+   <li>En face : les contenus faits par IA pèsent environ 1 % des contenus trompeurs signalés, et les effets de persuasion mesurés sont « au mieux modestes ».</li></ul>
+   <h3>Ce qui peut arriver</h3>
+   <p>Opération constatée publiquement d’ici fin 2027 : <b>85 %</b>. Résultat jugé significativement affecté : <b>5 %</b>.</p>
+   <p class="pro">Estimations de Claude, modèle d’IA, non calibrées.</p>
+  </div>
+  <div data-n="3">
+   <h3>Ce qui reste à prouver</h3>
+   <p>Être exposé à un contenu n’est pas y croire, et y croire n’est pas changer de vote. Une seule élection européenne a été annulée pour ce motif (Roumanie, 2024). Le risque le plus probable est la défiance, même sans effet sur le vote.</p>
+   <p><a href="/evenements/evt-pou-b3">L’événement en détail, ses sources et ses signaux</a></p>
+  </div>
+ </article>
+
+ <article class="t3-s">
+  <div class="num">3 · ÉNERGIE</div>
+  <h2>Les centres de données réservent beaucoup plus d’électricité qu’ils n’en utilisent</h2>
+  <div class="fig">
+   <div class="barre" style="width:100%"></div><div class="lib">14 GW de raccordements attribués aux centres de données</div>
+   <div class="barre fine" style="width:5.5%"></div><div class="lib">0,77 GW réellement raccordés</div>
+  </div>
+  <p class="court">La demande annoncée est énorme ; la consommation, elle, monte lentement. Et la France exporte toujours beaucoup d’électricité.</p>
+  <div data-n="2">
+   <h3>Ce qu’on mesure</h3>
+   <ul><li>Consommation des centres de données : +5 % par an en moyenne sur 2022-2024 ; les sites ouverts entre 2021 et 2023 ont augmenté de 66 % en un an.</li>
+   <li>En face : la France a exporté 92,3 TWh en 2025 ; même au seuil haut, les centres de données ajouteraient moins de 10 TWh.</li></ul>
+   <h3>Ce qui peut arriver</h3>
+   <p>Consommation d’au moins 6 TWh en 2030 : <b>70 %</b> ; 8 TWh : <b>35 %</b> ; 12 TWh : <b>10 %</b>.</p>
+   <p class="pro">Estimations de Claude, modèle d’IA, non calibrées.</p>
+  </div>
+  <div data-n="3">
+   <h3>Ce qui reste à prouver</h3>
+   <p>Les projections passées ont surestimé : dans le monde, la consommation n’a pris que 6 % entre 2010 et 2018 quand le calcul était multiplié par plus de six. La contrainte, si elle vient, sera d’abord locale (réseaux, eau, projets contestés).</p>
+   <p><a href="/evenements/evt-res-t1">L’événement en détail, ses sources et ses signaux</a> · <a href="/evenements/evt-res-b4">La France reste-t-elle exportatrice ?</a></p>
+  </div>
+ </article>
+ </div>
+</section>
+<script>
+(function(){var s=document.querySelector('.t3');if(!s)return;var b=s.querySelectorAll('.t3-temps button');
+function choisir(t){s.dataset.temps=t;b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.t===t)});try{localStorage.setItem('bascule-temps',t)}catch(e){}}
+b.forEach(function(x){x.addEventListener('click',function(){choisir(x.dataset.t)})});
+try{var m=localStorage.getItem('bascule-temps');if(m)choisir(m)}catch(e){}})();
+</script>
+<!-- BASCULE TOP3 END -->
  <details class="pas" id="premier-pas">
   <summary>Nouveau sur le sujet&nbsp;? Commencez ici</summary>
   <div class="pas-corps">
