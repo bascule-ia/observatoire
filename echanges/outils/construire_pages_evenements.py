@@ -186,8 +186,8 @@ def page(ev, ctx, nav, pied):
             f'<meta name="description" content="{e(desc)}"><title>{e(titre)}</title>'
             '<meta property="og:type" content="article"><meta property="og:site_name" content="Bascule IA"><meta property="og:locale" content="fr_FR">'
             f'<meta property="og:title" content="{e(titre)}"><meta property="og:description" content="{e(desc)}">'
-            f'<meta property="og:url" content="{adresse}"><meta property="og:image" content="{SITE}/apercu-bascule-ia.png">'
-            '<meta name="twitter:card" content="summary_large_image">'
+            f'<meta property="og:url" content="{adresse}"><meta property="og:image" content="{SITE}/apercu-bascule-ia-2026-12-09.png">'
+            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/apercu-bascule-ia-2026-12-09.png">'
             '<link rel="stylesheet" href="/style.css"><link data-bascule-charte rel="stylesheet" href="../bascule-charte.css">'
             '</head><body data-bascule-page="document">')
     return tete + nav + '<main class="standalone">' + ''.join(h) + '</main>' + pied + '</body></html>\n'
