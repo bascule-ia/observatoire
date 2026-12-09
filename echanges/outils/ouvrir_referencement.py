@@ -13,7 +13,8 @@ import re
 
 DIST = Path(__file__).resolve().parents[2] / 'dist'
 SITE = 'https://bascule-ia.org'
-IMAGE = SITE + '/apercu-bascule-ia.png'
+# Nom daté : changer de nom force les messageries à reprendre l'image (refaite le 9/12 après la refonte du 1/12).
+IMAGE = SITE + '/apercu-bascule-ia-2026-12-09.png'
 # Cloudflare Pages sert /page.html à l'adresse /page : c'est cette adresse qui est canonique.
 APERCUS = {
     'index.html': ('Bascule IA · Avant de décider, voyez ce que l’IA peut changer',
@@ -63,7 +64,7 @@ def ouvrir(path):
                  '<meta property="og:url" content="' + adresse(rel) + '"><meta property="og:image" content="' + IMAGE + '">'
                  '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
                  '<meta property="og:image:alt" content="Bascule IA, par Clément RICHIN : Avant de décider, voyez ce que l’IA peut changer.">'
-                 '<meta name="twitter:card" content="summary_large_image">')
+                 '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="' + IMAGE + '">')
     bloc = '<!-- BASCULE APERCU START -->' + tete + '<!-- BASCULE APERCU END -->'
     # Certaines pages n'ont pas de </head> explicite : le bloc suit alors le titre.
     html = html.replace('</head>', bloc + '</head>', 1) if '</head>' in html else html.replace('</title>', '</title>' + bloc, 1)
