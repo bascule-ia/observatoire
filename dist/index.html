@@ -161,7 +161,23 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
  <nav aria-label="Navigation principale"><ul><li><a href="./" aria-current="page">Explorer</a></li><li><a href="demarche">La démarche</a></li><li><a href="bibliotheque">Bibliothèque</a></li><li><a href="qui-je-suis">Qui je suis</a></li></ul></nav><!-- BASCULE LANGUE START --><style>.bascule-langue{display:flex;gap:.35em;align-items:center;font-size:16px;white-space:nowrap}.bascule-langue a{text-decoration:none}.bascule-langue a:hover{text-decoration:underline}@media(max-width:860px){header nav{order:2}.bascule-langue{order:1}}</style><div class="bascule-langue" role="group" aria-label="Langue"><b lang="fr" aria-current="true">FR</b><span aria-hidden="true">/</span><a href="/en" lang="en" hreflang="en">EN</a></div><!-- BASCULE LANGUE END -->
 </div></header>
 <main class="wrap">
- <section class="intro"><h1>Avant de décider, voyez ce que l’IA peut changer.</h1> </section><!-- BASCULE TOP3 START -->
+ <section class="intro"><h1>Avant de décider, voyez ce que l’IA peut changer.</h1> </section>
+ <details class="pas" id="premier-pas">
+  <summary>Nouveau sur le sujet&nbsp;? Commencez ici</summary>
+  <div class="pas-corps">
+   <p><b>L’IA</b>, ou intelligence artificielle, ce sont des programmes qui font des choses que seuls les humains faisaient&nbsp;: écrire un texte, répondre à une question, reconnaître un visage sur une photo.</p>
+   <p>Quand des entreprises, des écoles ou des services publics se mettent à les utiliser, cela peut changer le travail des gens, ce qu’ils gagnent, leur santé, ou qui décide de quoi.</p>
+   <p>Ce site rassemble ce que l’on sait, sources à l’appui&nbsp;: ce qui pourrait arriver, avec quelle chance, pour qui, et qui peut agir.</p>
+   <div class="exemple"><p><b>Un exemple.</b> Un programme écrit et trie le courrier d’un bureau à la place des secrétaires. On gagne du temps. Mais qui relit avant l’envoi&nbsp;? Et que deviennent les personnes qui faisaient ce travail&nbsp;?</p>
+   <button class="btn" type="button" id="voir-exemple">Voir cet exemple</button></div>
+   <p class="small">Les mots soulignés en pointillé s’expliquent quand on les touche.</p>
+  </div>
+ </details>
+ <div class="entrees" id="entrees" role="group" aria-label="Choisir une entrée"></div>
+ <div class="rail" id="rail"></div>
+ <p class="chg" id="retour" aria-live="polite"></p>
+ <section id="zone"><p class="small">Chargement des données…</p></section>
+<!-- BASCULE TOP3 START -->
 <style>
 .t3{margin:8px 0 40px}
 .t3-temps{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 18px}
@@ -190,7 +206,7 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
 .barre{height:16px;background:var(--mark);margin:4px 0 2px}
 .barre.fine{background:var(--ink)}
 .lib{font-size:14px;color:var(--muted);margin-bottom:8px}
-</style>
+.t3:not(.actif) .t3-temps{display:none}.t3-s h2{font-size:17px;margin:4px 0 0}.t3-ouvrir{all:unset;cursor:pointer;display:block;width:100%}.t3-ouvrir:focus-visible{outline:2px solid var(--mark);outline-offset:3px}.t3-ouvrir::after{content:' +';color:var(--mark);font-weight:700}.t3-s.ouvert .t3-ouvrir::after{content:' −'}.t3-s{border-top-width:2px;padding-top:10px}.t3-s:not(.ouvert)>*:not(.num):not(h2){display:none!important}.t3-s.ouvert h2{font-size:21px;margin-bottom:10px}.t3-s .t3-temps{margin:10px 0 12px}.t3-temps span{display:none}.t3-liste{gap:18px}</style>
 <section class="t3" data-temps="1" aria-label="Trois sujets pour commencer">
  <div class="t3-temps" role="group" aria-label="Temps de lecture"><span>Vous avez :</span>
   <button type="button" data-t="1" aria-pressed="true">30 secondes</button>
@@ -201,7 +217,7 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
 
  <article class="t3-s">
   <div class="num">1 · EMPLOI</div>
-  <h2>Les débutants sont moins embauchés dans les métiers exposés à l’IA</h2>
+  <h2><button type="button" class="t3-ouvrir" aria-expanded="false">Les débutants sont moins embauchés dans les métiers exposés à l’IA</button></h2>
   <div class="fig"><div class="gros">20,8 <small>points d’écart</small></div>
    <div class="lib">embauches en CDI des 21-29 ans depuis fin 2022 : métiers très exposés à l’IA comparés aux moins exposés (France)</div></div>
   <p class="court">C’est mesuré. Mais les entreprises qui utilisent beaucoup l’IA n’emploient pas moins de monde au total.</p>
@@ -222,7 +238,7 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
 
  <article class="t3-s">
   <div class="num">2 · DÉMOCRATIE</div>
-  <h2>Présidentielle 2027 : des ingérences par IA, mais un vote faussé reste improbable</h2>
+  <h2><button type="button" class="t3-ouvrir" aria-expanded="false">Présidentielle 2027 : des ingérences par IA, mais un vote faussé reste improbable</button></h2>
   <div class="fig">
    <div class="lib">Sur 20 chances…</div>
    <div class="pts" aria-label="17 sur 20">
@@ -249,7 +265,7 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
 
  <article class="t3-s">
   <div class="num">3 · ÉNERGIE</div>
-  <h2>Les centres de données réservent beaucoup plus d’électricité qu’ils n’en utilisent</h2>
+  <h2><button type="button" class="t3-ouvrir" aria-expanded="false">Les centres de données réservent beaucoup plus d’électricité qu’ils n’en utilisent</button></h2>
   <div class="fig">
    <div class="barre" style="width:100%"></div><div class="lib">14 GW de raccordements attribués aux centres de données</div>
    <div class="barre fine" style="width:5.5%"></div><div class="lib">0,77 GW réellement raccordés</div>
@@ -272,27 +288,16 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
  </div>
 </section>
 <script>
-(function(){var s=document.querySelector('.t3');if(!s)return;var b=s.querySelectorAll('.t3-temps button');
-function choisir(t){s.dataset.temps=t;b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.t===t)});try{localStorage.setItem('bascule-temps',t)}catch(e){}}
+(function(){var s=document.querySelector('.t3');if(!s)return;var bar=s.querySelector('.t3-temps'),b=bar.querySelectorAll('button');
+function choisir(t){s.dataset.temps=t;b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.t===t)})}
 b.forEach(function(x){x.addEventListener('click',function(){choisir(x.dataset.t)})});
-try{var m=localStorage.getItem('bascule-temps');if(m)choisir(m)}catch(e){}})();
+s.querySelectorAll('.t3-s').forEach(function(a){var o=a.querySelector('.t3-ouvrir');o.addEventListener('click',function(){
+ var deja=a.classList.contains('ouvert');s.querySelectorAll('.t3-s').forEach(function(z){z.classList.remove('ouvert');z.querySelector('.t3-ouvrir').setAttribute('aria-expanded','false')});
+ if(deja){s.classList.remove('actif');s.insertBefore(bar,s.firstChild);return}
+ a.classList.add('ouvert');o.setAttribute('aria-expanded','true');a.querySelector('h2').after(bar);s.classList.add('actif');choisir('1');});});
+})();
 </script>
 <!-- BASCULE TOP3 END -->
- <details class="pas" id="premier-pas">
-  <summary>Nouveau sur le sujet&nbsp;? Commencez ici</summary>
-  <div class="pas-corps">
-   <p><b>L’IA</b>, ou intelligence artificielle, ce sont des programmes qui font des choses que seuls les humains faisaient&nbsp;: écrire un texte, répondre à une question, reconnaître un visage sur une photo.</p>
-   <p>Quand des entreprises, des écoles ou des services publics se mettent à les utiliser, cela peut changer le travail des gens, ce qu’ils gagnent, leur santé, ou qui décide de quoi.</p>
-   <p>Ce site rassemble ce que l’on sait, sources à l’appui&nbsp;: ce qui pourrait arriver, avec quelle chance, pour qui, et qui peut agir.</p>
-   <div class="exemple"><p><b>Un exemple.</b> Un programme écrit et trie le courrier d’un bureau à la place des secrétaires. On gagne du temps. Mais qui relit avant l’envoi&nbsp;? Et que deviennent les personnes qui faisaient ce travail&nbsp;?</p>
-   <button class="btn" type="button" id="voir-exemple">Voir cet exemple</button></div>
-   <p class="small">Les mots soulignés en pointillé s’expliquent quand on les touche.</p>
-  </div>
- </details>
- <div class="entrees" id="entrees" role="group" aria-label="Choisir une entrée"></div>
- <div class="rail" id="rail"></div>
- <p class="chg" id="retour" aria-live="polite"></p>
- <section id="zone"><p class="small">Chargement des données…</p></section>
 </main>
 <footer class="wrap pied"><p>Textes et données : <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="license">CC BY 4.0</a> · Code : MIT · par <a href="qui-je-suis">Clément RICHIN</a> · <a href="demarche#licence">Licence et réutilisation</a></p></footer>
 </body>
