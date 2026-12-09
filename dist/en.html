@@ -161,7 +161,23 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
  <nav aria-label="Main navigation"><ul><li><a href="/en" aria-current="page">Explore</a></li><li><a href="/en/demarche">The approach</a></li><li><a href="/en/bibliotheque">Library</a></li><li><a href="/en/about">About me</a></li></ul></nav><!-- BASCULE LANGUE START --><style>.bascule-langue{display:flex;gap:.35em;align-items:center;font-size:16px;white-space:nowrap}.bascule-langue a{text-decoration:none}.bascule-langue a:hover{text-decoration:underline}@media(max-width:860px){header nav{order:2}.bascule-langue{order:1}}</style><div class="bascule-langue" role="group" aria-label="Language"><a href="/" lang="fr" hreflang="fr">FR</a><span aria-hidden="true">/</span><b lang="en" aria-current="true">EN</b></div><!-- BASCULE LANGUE END -->
 </div></header>
 <main class="wrap">
- <section class="intro"><h1>Before deciding, see what AI can change.</h1> </section><!-- BASCULE TOP3 START -->
+ <section class="intro"><h1>Before deciding, see what AI can change.</h1> </section>
+ <details class="pas" id="premier-pas">
+  <summary>New to the subject? Start here</summary>
+  <div class="pas-corps">
+   <p><b>AI</b>, or artificial intelligence, means programs that do things only humans used to do: write a text, answer a question, recognise a face in a photo.</p>
+   <p>When companies, schools or public services start using them, it can change people’s work, what they earn, their health, or who decides what.</p>
+   <p>This site brings together what we know, with sources: what could happen, how likely it is, for whom, and who can act.</p>
+   <div class="exemple"><p><b>An example.</b> A program writes and sorts an office’s mail instead of the secretaries. Time is saved. But who checks before sending? And what becomes of the people who used to do this work?</p>
+   <button class="btn" type="button" id="voir-exemple">See this example</button></div>
+   <p class="small">Words underlined with dots explain themselves when you tap them.</p>
+  </div>
+ </details>
+ <div class="entrees" id="entrees" role="group" aria-label="Choose a way in"></div>
+ <div class="rail" id="rail"></div>
+ <p class="chg" id="retour" aria-live="polite"></p>
+ <section id="zone"><p class="small">Loading data…</p></section>
+<!-- BASCULE TOP3 START -->
 <style>
 .t3{margin:8px 0 40px}
 .t3-temps{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 18px}
@@ -190,7 +206,7 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
 .barre{height:16px;background:var(--mark);margin:4px 0 2px}
 .barre.fine{background:var(--ink)}
 .lib{font-size:14px;color:var(--muted);margin-bottom:8px}
-</style>
+.t3:not(.actif) .t3-temps{display:none}.t3-s h2{font-size:17px;margin:4px 0 0}.t3-ouvrir{all:unset;cursor:pointer;display:block;width:100%}.t3-ouvrir:focus-visible{outline:2px solid var(--mark);outline-offset:3px}.t3-ouvrir::after{content:' +';color:var(--mark);font-weight:700}.t3-s.ouvert .t3-ouvrir::after{content:' −'}.t3-s{border-top-width:2px;padding-top:10px}.t3-s:not(.ouvert)>*:not(.num):not(h2){display:none!important}.t3-s.ouvert h2{font-size:21px;margin-bottom:10px}.t3-s .t3-temps{margin:10px 0 12px}.t3-temps span{display:none}.t3-liste{gap:18px}</style>
 <section class="t3" data-temps="1" aria-label="Three topics to start with">
  <div class="t3-temps" role="group" aria-label="Reading time"><span>You have:</span>
   <button type="button" data-t="1" aria-pressed="true">30 seconds</button>
@@ -201,7 +217,7 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
 
  <article class="t3-s">
   <div class="num">1 · JOBS</div>
-  <h2>Fewer beginners are hired in occupations exposed to AI</h2>
+  <h2><button type="button" class="t3-ouvrir" aria-expanded="false">Fewer beginners are hired in occupations exposed to AI</button></h2>
   <div class="fig"><div class="gros">20.8 <small>point gap</small></div>
    <div class="lib">permanent-contract hiring of 21-29-year-olds since late 2022: occupations highly exposed to AI compared with the least exposed (France)</div></div>
   <p class="court">This is measured. But companies that use AI heavily do not employ fewer people overall.</p>
@@ -222,7 +238,7 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
 
  <article class="t3-s">
   <div class="num">2 · DEMOCRACY</div>
-  <h2>2027 French presidential election: AI interference, but a distorted vote remains unlikely</h2>
+  <h2><button type="button" class="t3-ouvrir" aria-expanded="false">2027 French presidential election: AI interference, but a distorted vote remains unlikely</button></h2>
   <div class="fig">
    <div class="lib">Out of 20 chances…</div>
    <div class="pts" aria-label="17 out of 20">
@@ -249,7 +265,7 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
 
  <article class="t3-s">
   <div class="num">3 · ENERGY</div>
-  <h2>Data centres reserve far more electricity than they use</h2>
+  <h2><button type="button" class="t3-ouvrir" aria-expanded="false">Data centres reserve far more electricity than they use</button></h2>
   <div class="fig">
    <div class="barre" style="width:100%"></div><div class="lib">14 GW of grid connections allocated to data centres</div>
    <div class="barre fine" style="width:5.5%"></div><div class="lib">0.77 GW actually connected</div>
@@ -272,27 +288,16 @@ nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
  </div>
 </section>
 <script>
-(function(){var s=document.querySelector('.t3');if(!s)return;var b=s.querySelectorAll('.t3-temps button');
-function choisir(t){s.dataset.temps=t;b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.t===t)});try{localStorage.setItem('bascule-temps',t)}catch(e){}}
+(function(){var s=document.querySelector('.t3');if(!s)return;var bar=s.querySelector('.t3-temps'),b=bar.querySelectorAll('button');
+function choisir(t){s.dataset.temps=t;b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.t===t)})}
 b.forEach(function(x){x.addEventListener('click',function(){choisir(x.dataset.t)})});
-try{var m=localStorage.getItem('bascule-temps');if(m)choisir(m)}catch(e){}})();
+s.querySelectorAll('.t3-s').forEach(function(a){var o=a.querySelector('.t3-ouvrir');o.addEventListener('click',function(){
+ var deja=a.classList.contains('ouvert');s.querySelectorAll('.t3-s').forEach(function(z){z.classList.remove('ouvert');z.querySelector('.t3-ouvrir').setAttribute('aria-expanded','false')});
+ if(deja){s.classList.remove('actif');s.insertBefore(bar,s.firstChild);return}
+ a.classList.add('ouvert');o.setAttribute('aria-expanded','true');a.querySelector('h2').after(bar);s.classList.add('actif');choisir('1');});});
+})();
 </script>
 <!-- BASCULE TOP3 END -->
- <details class="pas" id="premier-pas">
-  <summary>New to the subject? Start here</summary>
-  <div class="pas-corps">
-   <p><b>AI</b>, or artificial intelligence, means programs that do things only humans used to do: write a text, answer a question, recognise a face in a photo.</p>
-   <p>When companies, schools or public services start using them, it can change people’s work, what they earn, their health, or who decides what.</p>
-   <p>This site brings together what we know, with sources: what could happen, how likely it is, for whom, and who can act.</p>
-   <div class="exemple"><p><b>An example.</b> A program writes and sorts an office’s mail instead of the secretaries. Time is saved. But who checks before sending? And what becomes of the people who used to do this work?</p>
-   <button class="btn" type="button" id="voir-exemple">See this example</button></div>
-   <p class="small">Words underlined with dots explain themselves when you tap them.</p>
-  </div>
- </details>
- <div class="entrees" id="entrees" role="group" aria-label="Choose a way in"></div>
- <div class="rail" id="rail"></div>
- <p class="chg" id="retour" aria-live="polite"></p>
- <section id="zone"><p class="small">Loading data…</p></section>
 </main>
 <footer class="wrap pied"><p>Texts and data: <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="license">CC BY 4.0</a> · Code: MIT · by <a href="/en/about">Clément RICHIN</a> · <a href="/en/demarche#licence">Licence and reuse</a></p></footer>
 </body>
