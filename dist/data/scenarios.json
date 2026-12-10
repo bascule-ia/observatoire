@@ -8375,10 +8375,15 @@
       "horizon": null,
       "signals": [
         "2026-12-01 · Surveillance algorithmique des travailleurs de la donnée documentée par audit technique. — Surveillance at Scale: How AI Training Platforms Gather Personal Data from European Workers (Thomas Le Bonniec | Antonio A. Casilli | Mathilde Abel | Simone Robutti | Gaetano Priori | Donatella D. | Paul S., 2026-10-15 ; DOC-VEI-0149)",
-        "2026-12-07 · « Collecter maintenant, déchiffrer plus tard » n'est plus seulement un risque quantique : la NSA lie les découvertes des laboratoires d'IA à la menace quantique et dit que des adversaires collectent déjà des informations chiffrées. Les secrets d'aujourd'hui (santé, défense, affaires) peuvent être lus demain. — NSA (02/12/2026)"
+        "2026-12-07 · « Collecter maintenant, déchiffrer plus tard » n'est plus seulement un risque quantique : la NSA lie les découvertes des laboratoires d'IA à la menace quantique et dit que des adversaires collectent déjà des informations chiffrées. Les secrets d'aujourd'hui (santé, défense, affaires) peuvent être lus demain. — NSA (02/12/2026)",
+        "2026-12-10 · Notation des allocataires : chaque mois, l'algorithme de la Cnaf analyse les données de plus de 32 millions de personnes et calcule plus de 13 millions de scores de suspicion qui choisissent qui sera contrôlé ; un faible revenu, le chômage, le RSA ou l'AAH font monter le score. 25 organisations (15 en octobre 2024, 10 de plus en janvier 2026, dont le Mouvement des mères isolées) en demandent l'interdiction devant le Conseil d'État. — La Quadrature du Net, requérante (16/10/2024 et 20/01/2026)",
+        "2026-12-10 · D'après les requérants, le Défenseur des droits a confirmé une discrimination grave dans un avis transmis au Conseil d'État en octobre 2025, et une étude interne de la Cnaf de 2025 reconnaît des effets discriminatoires. Aucune décision du Conseil d'État n'est trouvée au 10/12/2026. — La Quadrature du Net (20/01/2026)",
+        "2026-12-10 · Affirmation relayée, non mesurée par l'observatoire : les parents isolés subiraient 36 % des contrôles à domicile des CAF pour 16 % des foyers (enquête du Monde citée au Sénat, 2024). Le rapport de l'Assemblée du 19/11/2025 cite, d'après l'association Les Mères Déters, plus d'un tiers des contrôles pour 12 % des foyers allocataires (mères isolées). — Sénat, rapport n° 485 (2024) ; Assemblée nationale, rapport n° 2121 (2025)"
       ],
       "counterevidence": [
-        "2026-12-05 · Nuance : Surveillance algorithmique des entreprises par l'État, mais avec garde-fous affichés (protection des données, contrôle humain). — How AI and data mining can support labour inspectorates (Organisation internationale du Travail, 2026-12-04 ; DOC-VEI-0289)"
+        "2026-12-05 · Nuance : Surveillance algorithmique des entreprises par l'État, mais avec garde-fous affichés (protection des données, contrôle humain). — How AI and data mining can support labour inspectorates (Organisation internationale du Travail, 2026-12-04 ; DOC-VEI-0289)",
+        "2026-12-10 · Transparence partielle : la Cnaf a publié le code source de son algorithme en vigueur le 15/01/2026, après l'avoir longtemps refusé ; le score désigne des dossiers à contrôler, des agents font ensuite le contrôle. — La Quadrature du Net (20/01/2026)",
+        "2026-12-10 · Limite : les chiffres sur l'algorithme viennent de La Quadrature du Net, partie au procès, et la surreprésentation des parents isolés d'une enquête de presse et d'une association ; aucun n'est publié par la Cnaf ni jugé à ce jour. — Limite relevée par l'observatoire"
       ],
       "impacts": {
         "individual": null,
@@ -8415,6 +8420,42 @@
           "reading": "primaire",
           "consulted": "2026-12-07",
           "note": "Lu dans le navigateur."
+        },
+        {
+          "url": "https://www.laquadrature.net/en/2024/10/16/french-family-welfare-scoring-algorithm-challenged-in-court-by-15-organisations/",
+          "author": "La Quadrature du Net",
+          "title": "French family welfare scoring algorithm challenged in court by 15 organisations",
+          "date": "2024-10-16",
+          "reading": "primaire",
+          "consulted": "2026-12-10",
+          "note": "Lu. Communiqué de la requérante."
+        },
+        {
+          "url": "https://www.laquadrature.net/en/2026/01/20/cnafs-discriminatory-scoring-algorithm-10-new-organisations-join-the-case-before-the-conseil-detat-in-france/",
+          "author": "La Quadrature du Net",
+          "title": "CNAF's discriminatory scoring algorithm: 10 new organisations join the case",
+          "date": "2026-01-20",
+          "reading": "primaire",
+          "consulted": "2026-12-10",
+          "note": "Lu. Communiqué de la requérante."
+        },
+        {
+          "url": "https://www.senat.fr/rap/r23-485-2/r23-485-21.pdf",
+          "author": "Sénat",
+          "title": "Rapport d'information n° 485 sur les familles monoparentales, tome II",
+          "date": "2024-03-28",
+          "reading": "primaire",
+          "consulted": "2026-12-10",
+          "note": "Lu. Chiffre du Monde repris dans une question d'audition."
+        },
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion-soc/l17b2121_rapport-fond.pdf",
+          "author": "Assemblée nationale",
+          "title": "Rapport n° 2121 (familles monoparentales)",
+          "date": "2025-11-19",
+          "reading": "primaire",
+          "consulted": "2026-12-10",
+          "note": "Lu. Affirmation de l'association Les Mères Déters."
         }
       ],
       "tracking": [
@@ -8446,6 +8487,11 @@
           "date": "2026-12-07",
           "by": "Claude (Anthropic), failles de cryptographie transmises par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (failles de cryptographie)"
+        },
+        {
+          "date": "2026-12-10",
+          "by": "Claude (Anthropic), vérification demandée par Clément le 10/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (notation algorithmique des allocataires par la Cnaf, recours devant le Conseil d'État)"
         }
       ],
       "audit": {
@@ -22329,6 +22375,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), vérification demandée par Clément le 10/12/2026, par PR",
       "summary": "SC-027, SC-007, SC-061, SC-066 : part des jetons et de la dépense des modèles à poids ouverts sur OpenRouter (pic 79 % des jetons, environ un quart de la dépense), prix effectif, poids des laboratoires chinois, limite de périmètre. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-10",
+      "version": "0.5",
+      "by": "Claude (Anthropic), vérification demandée par Clément le 10/12/2026, par PR",
+      "summary": "SC-067 : notation des allocataires par la Cnaf (32 millions de personnes, 13 millions de scores par mois), 25 organisations devant le Conseil d'État, surreprésentation des parents isolés dans les contrôles (affirmation relayée), limite de source. Aucune probabilité changée."
     }
   ],
   "ranking": {
