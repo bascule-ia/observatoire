@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS audience (jour TEXT NOT NULL, langue TEXT NOT NULL, page TEXT NOT NULL, evenement TEXT NOT NULL, dimension TEXT NOT NULL, nombre INTEGER NOT NULL, secondes INTEGER NOT NULL, PRIMARY KEY(jour,langue,page,evenement,dimension)) WITHOUT ROWID;
+CREATE TRIGGER IF NOT EXISTS audience_retention AFTER INSERT ON audience BEGIN DELETE FROM audience WHERE jour < date('now','-89 days'); END;
