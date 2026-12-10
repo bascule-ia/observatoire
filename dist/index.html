@@ -428,13 +428,13 @@ document.addEventListener('click',e=>{const mt=e.target.closest('.mot');if(mt){e
 document.addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea')||e.metaKey||e.ctrlKey||e.altKey)return;const n=+e.key;if(n>=1&&n<=9){const o=document.querySelectorAll('.opt')[n-1];if(o){e.preventDefault();choisir(o)}}});
 // Métiers (essai) : libellés ESCO (Commission européenne) et mesure d’exposition de l’OIT (2025).
 let MT=null,MTp=null;
-const sansAcc=x=>x.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const sansAcc=x=>x.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[’‘ʼ]/g,"'").toLowerCase();
 function chargerM(){if(!MTp)MTp=fetch('data/metiers.json').then(r=>r.json()).then(d=>{d.m.forEach(x=>x.k=sansAcc(x[0]));MT=d;return d});return MTp}
 const NIV=['Non exposé','Exposition minimale','Exposé, niveau 1 sur 4','Exposé, niveau 2 sur 4','Exposé, niveau 3 sur 4','Exposé, niveau 4 sur 4 (le plus fort)'];
 function chercherM(v){const z=document.getElementById('res-m');if(!z)return;const q=sansAcc(v.trim());document.getElementById('fiche-m').innerHTML='';
   if(q.length<2){z.innerHTML='';return}
   chargerM().then(d=>{const mots=q.split(/\s+/);const r=d.m.filter(x=>mots.every(w=>x.k.includes(w))).sort((a,b)=>(a[3]==='g')-(b[3]==='g')||(a.k.startsWith(q)?0:1)-(b.k.startsWith(q)?0:1)||a[0].length-b[0].length).slice(0,8);
-    z.innerHTML=r.length?r.map(x=>`<li><button type="button" data-m="${esc(x[0])}" data-c="${x[1]}" data-a="${x[2]??''}" data-ak="${x[3]||''}">${esc(x[0])}<span class="g">${x[3]==='g'?'Groupe de métiers':esc(d.g[x[1]].fr)}</span></button></li>`).join(''):'<li class="small">Aucun métier trouvé. Essayez un autre mot.</li>'})}
+    z.innerHTML=r.length?r.map(x=>`<li><button type="button" data-m="${esc(x[0])}" data-c="${x[1]}" data-a="${x[2]??''}" data-ak="${x[3]||''}">${esc(x[0])}<span class="g">${x[3]==='g'?'Groupe de métiers':x[4]?(x[5]==='e'?'Autre nom de : ':'Rapproché de : ')+esc(x[4]):esc(d.g[x[1]].fr)}</span></button></li>`).join(''):'<li class="small">Aucun métier trouvé. Essayez un autre mot.</li>'})}
 const virg=n=>String(n).replace('.',',');
 function usageM(a,ak){const t='<h4 style="margin:18px 0 4px">Ce que l’on observe déjà : l’usage réel de Claude</h4>';
   if(ak==='g'||a===''||a==null)return '';const v=+a;

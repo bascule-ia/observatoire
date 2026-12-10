@@ -108,7 +108,8 @@ SCRIPT = [
     ("fetch('data/metiers.json')", "fetch('/data/metiers-en.json')"),
     ("const NIV=['Non exposé','Exposition minimale','Exposé, niveau 1 sur 4','Exposé, niveau 2 sur 4','Exposé, niveau 3 sur 4','Exposé, niveau 4 sur 4 (le plus fort)'];",
      "const NIV=['Not exposed','Minimal exposure','Exposed, level 1 of 4','Exposed, level 2 of 4','Exposed, level 3 of 4','Exposed, level 4 of 4 (highest)'];"),
-    ("x[3]==='g'?'Groupe de métiers':esc(d.g[x[1]].fr)", "x[3]==='g'?'Occupation group':esc(d.g[x[1]].fr)"),
+    ("x[3]==='g'?'Groupe de métiers':x[4]?(x[5]==='e'?'Autre nom de : ':'Rapproché de : ')+esc(x[4]):esc(d.g[x[1]].fr)",
+     "x[3]==='g'?'Occupation group':x[4]?(x[5]==='e'?'Other name for: ':'Matched to: ')+esc(x[4]):esc(d.g[x[1]].fr)"),
     ("'<li class=\"small\">Aucun métier trouvé. Essayez un autre mot.</li>'", "'<li class=\"small\">No job found. Try another word.</li>'"),
     ("const virg=n=>String(n).replace('.',',');", "const virg=n=>String(n);"),
     ("'<h4 style=\"margin:18px 0 4px\">Ce que l’on observe déjà : l’usage réel de Claude</h4>'",
@@ -223,9 +224,16 @@ def metiers(dist, fr_en, rempl, motifs, manque):
         if not en:
             manque.setdefault(v['fr'], set()).add('data/metiers-en.json (ESCO)')
         g[c] = dict(v, fr=en or v['fr'])  # clé « fr » gardée : le script de l'accueil la lit
+    autres = dist / 'data' / 'metiers-autres-noms.json'
+    autres = {n['fr']: n['en'] for n in json.loads(autres.read_text(encoding='utf-8'))['noms']} if autres.exists() else {}
     m = []
-    for x in d['m']:  # [nom, code] ou [nom, code, usage, genre]
+    for x in d['m']:  # [nom, code] ou [nom, code, usage, genre] ou [nom, code, usage, genre, métier visé, source]
         nom, code = x[0], x[1]
+        if len(x) > 4:  # autre nom (metiers-autres-noms.json) : nom anglais de la table, métier visé en anglais
+            vers = g[code]['fr'] if x[4] == d['g'][code]['fr'] else ((esco.get(code) or {}).get('metiers') or {}).get(x[4])
+            if autres.get(nom) and vers:
+                m.append([autres[nom]] + x[1:4] + [vers, x[5]])
+            continue
         if x[3:4] == ['g']:
             m.append([g[code]['fr']] + x[1:])
             continue
