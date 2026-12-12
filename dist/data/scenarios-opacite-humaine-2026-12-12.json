@@ -1,0 +1,1444 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-12",
+  "status": "registre complémentaire de scénarios actifs exploratoires",
+  "rules": {
+    "no_cap": true,
+    "archive": "Les identifiants archivés ne constituent plus des scénarios actifs, ne sont ni classés ni comptés ; les preuves et échéances originales sont conservées. Ne pas archiver un scénario distinct, une contradiction ou une prévision réfutable non couverte.",
+    "probabilities": "Aucune probabilité ni classement nouveaux. Échéances et seuils sont des conventions de suivi.",
+    "merge": "Pour obtenir la vue active, prendre le registre historique, exclure les IDs archives, ajouter entries. Les anciennes fiches demeurent des références historiques. Aucun ID réutilisé."
+  },
+  "method": {
+    "coverage": [
+      "vérité factuelle",
+      "observation",
+      "physiologie",
+      "crédibilité institutionnelle",
+      "validation",
+      "vie mentale"
+    ],
+    "limits": "Passe ciblée non exhaustive ; pas de calibration prospective, de mesure de déploiement mondial, ni de validation de la capture Reddit ou de l'identité/version du modèle. La règle d'archivage est appliquée : aucun remplacement, car mécanismes distincts des scénarios existants.",
+    "hypothesis": "La perte d'opacité humaine est un thème fédérateur, pas un événement supplémentaire. La validité d'une mesure, la légitimité de l'inférence et l'autorisation de décider sont distinctes.",
+    "counterevidence": [
+      "REF-OPA-003",
+      "REF-OPA-004",
+      "REF-OPA-005",
+      "REF-OPA-006"
+    ],
+    "next_signals": [
+      "Marchés publics et contrats attribués, distincts des demandes budgétaires",
+      "Audits prospectifs avec vérité terrain et erreurs par groupe",
+      "Décisions des autorités de protection des données et recours",
+      "Études de déploiement hors États-Unis et UE"
+    ]
+  },
+  "sources": [
+    {
+      "id": "REF-OPA-001",
+      "code": "DIU",
+      "titre": "DoD / DIU, annonce Polygraph+",
+      "date": "2023-03-28",
+      "url": "https://www.diu.mil/latest/department-of-defense-defense-innovation-unit-announce-polygraph-effort-to",
+      "acteur": "DoD, DIU, DCSA",
+      "nature": "Annonce institutionnelle",
+      "constat": "Deux entreprises sélectionnées pour des prototypes parmi plus de 25 propositions ; capteurs à distance.",
+      "limite": "Sélection et objectifs, pas validation de la détection du mensonge.",
+      "consultation": "2026-12-12",
+      "lecture": "page officielle, résumé ou extrait public ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-OPA-002",
+      "code": "MITTR",
+      "titre": "Amit Katwala, The Pentagon wants $30 million to build an AI-powered lie detector",
+      "date": "2026-09-25",
+      "url": "https://www.technologyreview.com/2026/09/25/1145144/pentagon-ai-lie-detector/",
+      "acteur": "MIT Technology Review",
+      "nature": "Enquête journalistique",
+      "constat": "Demande budgétaire de 30,3 M USD sur cinq ans, non approuvée par le Congrès à la date de l'article.",
+      "limite": "Budget demandé, non dépense réalisée ; source secondaire.",
+      "consultation": "2026-12-12",
+      "lecture": "page officielle, résumé ou extrait public ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-OPA-003",
+      "code": "DN",
+      "titre": "Defense News, Has the Pentagon given up on AI polygraph analysis of loyalty?",
+      "date": "2026-10-05",
+      "url": "https://www.defensenews.com/pentagon/2026/10/05/has-the-pentagon-given-up-on-ai-polygraph-analysis-of-trustworthiness/",
+      "acteur": "Defense News, DCSA citée",
+      "nature": "Enquête et déclaration rapportée",
+      "constat": "La DCSA exclut de la phase active les LLM, le codage facial, les micro-expressions et l'analyse vocale ; surveillance des avancées scientifiques.",
+      "limite": "Ne signifie pas abandon définitif des pistes ni exclusion de toute IA.",
+      "consultation": "2026-12-12",
+      "lecture": "page officielle, résumé ou extrait public ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-OPA-004",
+      "code": "NAS",
+      "titre": "National Research Council, The Polygraph and Lie Detection",
+      "date": "2003",
+      "url": "https://www.nationalacademies.org/read/10420/chapter/2",
+      "acteur": "National Academies",
+      "nature": "Rapport scientifique",
+      "constat": "Les réactions physiologiques mesurées ne sont pas spécifiques à la tromperie ; limites particulièrement importantes en dépistage.",
+      "limite": "Évaluation historique des polygraphes ; pas un benchmark des IA contemporaines.",
+      "consultation": "2026-12-12",
+      "lecture": "page officielle, résumé ou extrait public ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-OPA-005",
+      "code": "BD",
+      "titre": "Bond et DePaulo, Accuracy of deception judgments",
+      "date": "2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16859438/",
+      "acteur": "Charles F. Bond Jr., Bella M. DePaulo",
+      "nature": "Méta-analyse",
+      "constat": "206 documents, 24 483 juges ; 54 % de réponses justes, 47 % des mensonges et 61 % des vérités correctement classés.",
+      "limite": "Jugements humains sans aides particulières ; pas performance d'une IA.",
+      "consultation": "2026-12-12",
+      "lecture": "page officielle, résumé ou extrait public ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-OPA-006",
+      "code": "BAR",
+      "titre": "Barrett et al., Emotional Expressions Reconsidered",
+      "date": "2019-07",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856/",
+      "acteur": "Lisa Feldman Barrett et coauteurs",
+      "nature": "Revue scientifique",
+      "constat": "Les mouvements faciaux ne correspondent pas de façon univoque aux états émotionnels ; contexte déterminant.",
+      "limite": "Ne porte pas directement sur la détection de mensonge.",
+      "consultation": "2026-12-12",
+      "lecture": "page officielle, résumé ou extrait public ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-OPA-007",
+      "code": "RPPG",
+      "titre": "Debnath et Kim, A comprehensive review of heart rate measurement using remote photoplethysmography and deep learning",
+      "date": "2025-06-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40542336/",
+      "acteur": "Uday Debnath, Sungho Kim",
+      "nature": "Revue scientifique",
+      "constat": "Mesure optique du rythme cardiaque par caméra ; difficultés de mouvement et d'éclairage.",
+      "limite": "Mesure du pouls, pas mesure de l'intention ou de la sincérité.",
+      "consultation": "2026-12-12",
+      "lecture": "page officielle, résumé ou extrait public ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-OPA-008",
+      "code": "ML",
+      "titre": "Exploring facial cues: automated deception detection using artificial intelligence",
+      "date": "2024",
+      "url": "https://link.springer.com/article/10.1007/s00521-024-09811-x",
+      "acteur": "Neural Computing and Applications",
+      "nature": "Étude et revue",
+      "constat": "Travaux de classification de la tromperie à partir de signaux sans contact ; résultats dépendants des protocoles.",
+      "limite": "Pas de validation universelle ni de transportabilité démontrée.",
+      "consultation": "2026-12-12",
+      "lecture": "page officielle, résumé ou extrait public ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-OPA-009",
+      "code": "FEVER",
+      "titre": "Thorne et al., FEVER: Fact Extraction and VERification",
+      "date": "2018",
+      "url": "https://fever.ai/dataset/fever.html",
+      "acteur": "FEVER",
+      "nature": "Jeu de données de recherche",
+      "constat": "185 445 affirmations dérivées de Wikipédia et annotées avec preuves.",
+      "limite": "Corpus construit ; vérification d'assertions, pas connaissance de l'intention.",
+      "consultation": "2026-12-12",
+      "lecture": "page officielle, résumé ou extrait public ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-OPA-010",
+      "code": "EU",
+      "titre": "Règlement UE 2024/1689, version consolidée au 27 juillet 2026",
+      "date": "2026-07-27",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "acteur": "Union européenne",
+      "nature": "Droit",
+      "constat": "Art. 5 : restrictions sur inférence émotionnelle au travail et en éducation, exceptions médicales/sécurité ; annexe III points 6(b), 7(a) : polygraphes IA ou assimilés à haut risque dans certains usages autorisés.",
+      "limite": "Qualification dépend de la finalité et des autres règles applicables ; haut risque ne signifie pas autorisation.",
+      "consultation": "2026-12-12",
+      "lecture": "page officielle, résumé ou extrait public ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-OPA-011",
+      "code": "UNESCO",
+      "titre": "Recommendation on the Ethics of Neurotechnology",
+      "date": "2025-11-11",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-neurotechnology",
+      "acteur": "UNESCO",
+      "nature": "Recommandation internationale",
+      "constat": "Inclut les données non neuronales permettant des inférences d'états mentaux ; préconise protection de la vie mentale, consentement et audits.",
+      "limite": "Recommandation, non preuve de marché ni obligation directement applicable partout.",
+      "consultation": "2026-12-12",
+      "lecture": "page officielle, résumé ou extrait public ; pas de relecture intégrale systématique"
+    }
+  ],
+  "entries": [
+    {
+      "id": "SC-175",
+      "theme": "Société",
+      "title": "Vérification des faits assistée par IA, sans jugement de sincérité",
+      "title_fr": "Vérification des faits assistée par IA, sans jugement de sincérité",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2026–2030",
+      "sources": [
+        "REF-OPA-009",
+        "REF-OPA-005"
+      ],
+      "reference_lead": "FEVER ; Charles F. Bond Jr., Bella M. DePaulo",
+      "related": [
+        "SC-078",
+        "SC-138"
+      ],
+      "replaces": [],
+      "mechanism": "Comparer les affirmations à des preuves indépendantes en conservant les contradictions et l'incertitude. Une affirmation fausse peut être une erreur sincère.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Accélération de l'instruction et traçabilité des preuves.",
+          "id": "SC-175-P1"
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Accusations erronées, sources obsolètes, confusion entre vérité et intention.",
+          "id": "SC-175-N1"
+        }
+      ],
+      "event_proposed": "D'ici fin 2030, au moins trois organisations publient une évaluation indépendante d'un système de vérification documentaire en production, incluant erreurs et abstentions.",
+      "actors_and_decisions": "Médias, chercheurs, rédactions : séparer les preuves des jugements sur les personnes.",
+      "limitations": [
+        "Corpus construit ; vérification d'assertions, pas connaissance de l'intention.",
+        "Jugements humains sans aides particulières ; pas performance d'une IA."
+      ],
+      "impacts": {
+        "individual": "Droit de corriger les faits et de contester une conclusion.",
+        "public": "Exigence de preuves et contradictoire.",
+        "private": "Contrôle de qualité documentaire et audit des erreurs."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      },
+      "actor_ids": [
+        "ACT-OPA-FEVER",
+        "ACT-OPA-BD"
+      ],
+      "measurement_ids": [
+        "Q-OPA-001",
+        "Q-OPA-002",
+        "Q-OPA-003",
+        "Q-OPA-004",
+        "Q-OPA-005",
+        "Q-OPA-008"
+      ],
+      "event_id": "EVT-PROP-SC-175"
+    },
+    {
+      "id": "SC-176",
+      "theme": "Société",
+      "title": "Assistants conversationnels : observations sans verdict psychologique",
+      "title_fr": "Assistants conversationnels : observations sans verdict psychologique",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2030",
+      "sources": [
+        "REF-OPA-006",
+        "REF-OPA-005",
+        "REF-OPA-008",
+        "REF-OPA-010"
+      ],
+      "reference_lead": "Lisa Feldman Barrett et coauteurs ; Charles F. Bond Jr., Bella M. DePaulo ; Neural Computing and Applications ; Union européenne",
+      "related": [
+        "SC-075",
+        "SC-138",
+        "SC-160"
+      ],
+      "replaces": [],
+      "mechanism": "Des assistants relèvent des faits observables dans des échanges consentis : répétitions, points non résolus, ambiguïtés ; aucune de ces observations ne prouve la tromperie.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Meilleure compréhension et clarification des échanges.",
+          "id": "SC-176-P1"
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Surinterprétation, effet d'autorité, discriminations et perte de confiance.",
+          "id": "SC-176-N1"
+        }
+      ],
+      "event_proposed": "D'ici fin 2030, au moins trois outils publics offrent une fonction de clarification conversationnelle avec limites explicites et évaluation des erreurs.",
+      "actors_and_decisions": "Fournisseurs et utilisateurs : interdire les verdicts de sincérité non fondés, contrôler le consentement.",
+      "limitations": [
+        "Ne porte pas directement sur la détection de mensonge.",
+        "Jugements humains sans aides particulières ; pas performance d'une IA.",
+        "Pas de validation universelle ni de transportabilité démontrée.",
+        "Qualification dépend de la finalité et des autres règles applicables ; haut risque ne signifie pas autorisation."
+      ],
+      "impacts": {
+        "individual": "Possibilité de refuser l'analyse et de rectifier la transcription.",
+        "public": "Règles de preuve et accessibilité.",
+        "private": "Pas de notation comportementale des salariés ou candidats."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      },
+      "actor_ids": [
+        "ACT-OPA-BAR",
+        "ACT-OPA-BD",
+        "ACT-OPA-EU"
+      ],
+      "measurement_ids": [
+        "Q-OPA-001",
+        "Q-OPA-002",
+        "Q-OPA-003",
+        "Q-OPA-004",
+        "Q-OPA-005"
+      ],
+      "event_id": "EVT-PROP-SC-176"
+    },
+    {
+      "id": "SC-177",
+      "theme": "Société",
+      "title": "Opacité physiologique en recul : mesure à distance et inférences contestées",
+      "title_fr": "Opacité physiologique en recul : mesure à distance et inférences contestées",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2033",
+      "sources": [
+        "REF-OPA-001",
+        "REF-OPA-007",
+        "REF-OPA-006",
+        "REF-OPA-011",
+        "REF-OPA-010"
+      ],
+      "reference_lead": "DoD, DIU, DCSA ; Uday Debnath, Sungho Kim ; Lisa Feldman Barrett et coauteurs ; UNESCO ; Union européenne",
+      "related": [
+        "SC-157",
+        "SC-159",
+        "SC-160",
+        "SC-162",
+        "SC-067"
+      ],
+      "replaces": [],
+      "mechanism": "La convergence des capteurs et modèles rend certains signaux corporels accessibles à distance. Le passage de mesure à état mental reste une hypothèse distincte et risquée.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Suivi volontaire et contextualisé, dans un cadre validé.",
+          "id": "SC-177-P1"
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Collecte non consentie et interprétations abusives dans des contextes ordinaires.",
+          "id": "SC-177-N1"
+        }
+      ],
+      "event_proposed": "D'ici fin 2033, publication de trois audits indépendants de systèmes non-contact en conditions réelles, avec erreurs et écarts par population.",
+      "actors_and_decisions": "Fabricants, autorités de données, chercheurs : minimisation, consentement, audit et limitation des finalités.",
+      "limitations": [
+        "Sélection et objectifs, pas validation de la détection du mensonge.",
+        "Mesure du pouls, pas mesure de l'intention ou de la sincérité.",
+        "Ne porte pas directement sur la détection de mensonge.",
+        "Recommandation, non preuve de marché ni obligation directement applicable partout.",
+        "Qualification dépend de la finalité et des autres règles applicables ; haut risque ne signifie pas autorisation."
+      ],
+      "impacts": {
+        "individual": "Contrôle des accès aux données et possibilité de refus.",
+        "public": "Vérifier la légalité et le bénéfice réel.",
+        "private": "Ne pas réutiliser de données de santé pour évaluer la crédibilité."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      },
+      "actor_ids": [
+        "ACT-OPA-DIU",
+        "ACT-OPA-PRESAGE",
+        "ACT-OPA-ALTEC",
+        "ACT-OPA-RPPG",
+        "ACT-OPA-UNESCO",
+        "ACT-OPA-EU"
+      ],
+      "measurement_ids": [
+        "Q-OPA-006"
+      ],
+      "event_id": "EVT-PROP-SC-177"
+    },
+    {
+      "id": "SC-178",
+      "theme": "Société",
+      "title": "Institutionnalisation de scores de crédibilité malgré une validité incertaine",
+      "title_fr": "Institutionnalisation de scores de crédibilité malgré une validité incertaine",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2030",
+      "sources": [
+        "REF-OPA-001",
+        "REF-OPA-002",
+        "REF-OPA-003",
+        "REF-OPA-004",
+        "REF-OPA-005",
+        "REF-OPA-010"
+      ],
+      "reference_lead": "DoD, DIU, DCSA ; MIT Technology Review ; Defense News, DCSA citée ; National Academies ; Charles F. Bond Jr., Bella M. DePaulo ; Union européenne",
+      "related": [
+        "SC-067",
+        "SC-130",
+        "SC-136",
+        "SC-138"
+      ],
+      "replaces": [],
+      "mechanism": "Un score peut acquérir un pouvoir décisionnel par achat et intégration dans les procédures, même sans démonstration de validité externe suffisante.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Standardisation documentaire et pistes de clarification si aucune décision défavorable ne repose sur le score.",
+          "id": "SC-178-P1"
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Faux soupçons, refus de droits, erreurs judiciaires, discrimination, déplacement de responsabilité.",
+          "id": "SC-178-N1"
+        }
+      ],
+      "event_proposed": "D'ici fin 2030, au moins une institution publie un déploiement opérationnel de notation automatisée de crédibilité ayant un effet décisionnel ; distinguer prototypes, achats et usage réel.",
+      "actors_and_decisions": "Autorités, acheteurs, magistrats, fournisseurs : validation indépendante, voies de recours et interdiction des décisions fondées uniquement sur un score non validé.",
+      "limitations": [
+        "Sélection et objectifs, pas validation de la détection du mensonge.",
+        "Budget demandé, non dépense réalisée ; source secondaire.",
+        "Ne signifie pas abandon définitif des pistes ni exclusion de toute IA.",
+        "Évaluation historique des polygraphes ; pas un benchmark des IA contemporaines.",
+        "Jugements humains sans aides particulières ; pas performance d'une IA.",
+        "Qualification dépend de la finalité et des autres règles applicables ; haut risque ne signifie pas autorisation."
+      ],
+      "impacts": {
+        "individual": "Droit au contradictoire et à la réparation.",
+        "public": "Contrôle démocratique, preuve, audits de discrimination.",
+        "private": "Responsabilité de l'acheteur et du concepteur ; ne pas assimiler score et fait."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      },
+      "actor_ids": [
+        "ACT-OPA-DIU",
+        "ACT-OPA-DCSA",
+        "ACT-OPA-NAS",
+        "ACT-OPA-BD",
+        "ACT-OPA-EU"
+      ],
+      "measurement_ids": [
+        "Q-OPA-001",
+        "Q-OPA-002",
+        "Q-OPA-003",
+        "Q-OPA-004",
+        "Q-OPA-005",
+        "Q-OPA-006",
+        "Q-OPA-007"
+      ],
+      "event_id": "EVT-PROP-SC-178"
+    },
+    {
+      "id": "SC-179",
+      "theme": "IA",
+      "title": "Validation indépendante d'une détection de tromperie circonscrite",
+      "title_fr": "Validation indépendante d'une détection de tromperie circonscrite",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2035",
+      "sources": [
+        "REF-OPA-004",
+        "REF-OPA-005",
+        "REF-OPA-008",
+        "REF-OPA-003",
+        "REF-OPA-006"
+      ],
+      "reference_lead": "National Academies ; Charles F. Bond Jr., Bella M. DePaulo ; Neural Computing and Applications ; Defense News, DCSA citée ; Lisa Feldman Barrett et coauteurs",
+      "related": [
+        "SC-078",
+        "SC-126",
+        "SC-138"
+      ],
+      "replaces": [],
+      "mechanism": "Hypothèse concurrente : des systèmes pourraient améliorer certains protocoles précisément définis ; une généralisation à la vie ordinaire n'en découle pas.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Clarification de la fiabilité et des limites de protocoles spécifiques.",
+          "id": "SC-179-P1"
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Généralisation abusive de résultats de laboratoire ; faux positifs coûteux.",
+          "id": "SC-179-N1"
+        }
+      ],
+      "event_proposed": "D'ici fin 2035, deux équipes indépendantes reproduisent prospectivement un gain sur un comparateur humain et documentaire dans des populations externes, avec vérité terrain, sensibilité, spécificité, calibration et abstention publiées.",
+      "actors_and_decisions": "Scientifiques, comités d'éthique, organismes de normalisation : préenregistrement, comparaison et réplication hors échantillon.",
+      "limitations": [
+        "Évaluation historique des polygraphes ; pas un benchmark des IA contemporaines.",
+        "Jugements humains sans aides particulières ; pas performance d'une IA.",
+        "Pas de validation universelle ni de transportabilité démontrée.",
+        "Ne signifie pas abandon définitif des pistes ni exclusion de toute IA.",
+        "Ne porte pas directement sur la détection de mensonge."
+      ],
+      "impacts": {
+        "individual": "Aucune promesse de lecture universelle de l'intention.",
+        "public": "Ne pas élargir l'usage au-delà des conditions validées.",
+        "private": "Financer des évaluations contradictoires, y compris les résultats négatifs."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      },
+      "actor_ids": [
+        "ACT-OPA-NAS",
+        "ACT-OPA-BD",
+        "ACT-OPA-BAR"
+      ],
+      "measurement_ids": [
+        "Q-OPA-001",
+        "Q-OPA-002",
+        "Q-OPA-003",
+        "Q-OPA-004",
+        "Q-OPA-005"
+      ],
+      "event_id": "EVT-PROP-SC-179"
+    },
+    {
+      "id": "SC-180",
+      "theme": "Société",
+      "title": "Protection de la vie mentale et contestabilité des inférences",
+      "title_fr": "Protection de la vie mentale et contestabilité des inférences",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2035",
+      "sources": [
+        "REF-OPA-011",
+        "REF-OPA-010",
+        "REF-OPA-004",
+        "REF-OPA-006"
+      ],
+      "reference_lead": "UNESCO ; Union européenne ; National Academies ; Lisa Feldman Barrett et coauteurs",
+      "related": [
+        "SC-030",
+        "SC-037",
+        "SC-038",
+        "SC-067",
+        "SC-130",
+        "SC-157",
+        "SC-162",
+        "SC-164"
+      ],
+      "replaces": [],
+      "mechanism": "Réponse à la convergence des capteurs et inférences : normes, limitations de finalité, recours et produits de confidentialité mesurables. La vie mentale n'est pas assimilable à une donnée directement observée.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Protection de l'autonomie et confiance dans les dispositifs légitimes.",
+          "id": "SC-180-P1"
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Protection réservée à ceux qui peuvent payer ; conformité de façade et fragmentation juridique.",
+          "id": "SC-180-N1"
+        }
+      ],
+      "event_proposed": "D'ici fin 2035, au moins deux juridictions adoptent des dispositions explicites ou décisions exécutoires sur l'inférence d'états mentaux à partir de données neuronales ou non neuronales ; suivre séparément les produits de protection évalués.",
+      "actors_and_decisions": "Législateurs, autorités de contrôle, société civile et fabricants : recours effectif, accès équitable, audit et minimisation.",
+      "limitations": [
+        "Recommandation, non preuve de marché ni obligation directement applicable partout.",
+        "Qualification dépend de la finalité et des autres règles applicables ; haut risque ne signifie pas autorisation.",
+        "Évaluation historique des polygraphes ; pas un benchmark des IA contemporaines.",
+        "Ne porte pas directement sur la détection de mensonge."
+      ],
+      "impacts": {
+        "individual": "Droit de contester une inférence et choix réel de consentement.",
+        "public": "Protection des droits fondamentaux, normes et contrôles.",
+        "private": "Confidentialité dès la conception ; vérification de la conformité et des effets."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      },
+      "actor_ids": [
+        "ACT-OPA-UNESCO",
+        "ACT-OPA-EU",
+        "ACT-OPA-NAS",
+        "ACT-OPA-BAR"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-180"
+    }
+  ],
+  "archives": [],
+  "relations": [
+    {
+      "from": "REF-OPA-009",
+      "to": "SC-175",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-005",
+      "to": "SC-175",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-175",
+      "to": "SC-078",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-175",
+      "to": "SC-138",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "ACT-OPA-FEVER",
+      "to": "SC-175",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-BD",
+      "to": "SC-175",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "Q-OPA-001",
+      "to": "SC-175",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-002",
+      "to": "SC-175",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-003",
+      "to": "SC-175",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-004",
+      "to": "SC-175",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-005",
+      "to": "SC-175",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-008",
+      "to": "SC-175",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "SC-175",
+      "to": "EVT-PROP-SC-175",
+      "type": "propose_événement"
+    },
+    {
+      "from": "SC-175",
+      "to": "SC-175-P1",
+      "type": "conséquence_hypothétique"
+    },
+    {
+      "from": "SC-175",
+      "to": "SC-175-N1",
+      "type": "conséquence_hypothétique"
+    },
+    {
+      "from": "REF-OPA-006",
+      "to": "SC-176",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-005",
+      "to": "SC-176",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-008",
+      "to": "SC-176",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-010",
+      "to": "SC-176",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-176",
+      "to": "SC-075",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-176",
+      "to": "SC-138",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-176",
+      "to": "SC-160",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "ACT-OPA-BAR",
+      "to": "SC-176",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-BD",
+      "to": "SC-176",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-EU",
+      "to": "SC-176",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "Q-OPA-001",
+      "to": "SC-176",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-002",
+      "to": "SC-176",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-003",
+      "to": "SC-176",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-004",
+      "to": "SC-176",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-005",
+      "to": "SC-176",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "SC-176",
+      "to": "EVT-PROP-SC-176",
+      "type": "propose_événement"
+    },
+    {
+      "from": "SC-176",
+      "to": "SC-176-P1",
+      "type": "conséquence_hypothétique"
+    },
+    {
+      "from": "SC-176",
+      "to": "SC-176-N1",
+      "type": "conséquence_hypothétique"
+    },
+    {
+      "from": "REF-OPA-001",
+      "to": "SC-177",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-007",
+      "to": "SC-177",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-006",
+      "to": "SC-177",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-011",
+      "to": "SC-177",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-010",
+      "to": "SC-177",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-177",
+      "to": "SC-157",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-177",
+      "to": "SC-159",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-177",
+      "to": "SC-160",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-177",
+      "to": "SC-162",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-177",
+      "to": "SC-067",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "ACT-OPA-DIU",
+      "to": "SC-177",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-PRESAGE",
+      "to": "SC-177",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-ALTEC",
+      "to": "SC-177",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-RPPG",
+      "to": "SC-177",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-UNESCO",
+      "to": "SC-177",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-EU",
+      "to": "SC-177",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "Q-OPA-006",
+      "to": "SC-177",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "SC-177",
+      "to": "EVT-PROP-SC-177",
+      "type": "propose_événement"
+    },
+    {
+      "from": "SC-177",
+      "to": "SC-177-P1",
+      "type": "conséquence_hypothétique"
+    },
+    {
+      "from": "SC-177",
+      "to": "SC-177-N1",
+      "type": "conséquence_hypothétique"
+    },
+    {
+      "from": "REF-OPA-001",
+      "to": "SC-178",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-002",
+      "to": "SC-178",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-003",
+      "to": "SC-178",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-004",
+      "to": "SC-178",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-005",
+      "to": "SC-178",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-010",
+      "to": "SC-178",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-178",
+      "to": "SC-067",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-178",
+      "to": "SC-130",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-178",
+      "to": "SC-136",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-178",
+      "to": "SC-138",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "ACT-OPA-DIU",
+      "to": "SC-178",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-DCSA",
+      "to": "SC-178",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-NAS",
+      "to": "SC-178",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-BD",
+      "to": "SC-178",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-EU",
+      "to": "SC-178",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "Q-OPA-001",
+      "to": "SC-178",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-002",
+      "to": "SC-178",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-003",
+      "to": "SC-178",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-004",
+      "to": "SC-178",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-005",
+      "to": "SC-178",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-006",
+      "to": "SC-178",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-007",
+      "to": "SC-178",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "SC-178",
+      "to": "EVT-PROP-SC-178",
+      "type": "propose_événement"
+    },
+    {
+      "from": "SC-178",
+      "to": "SC-178-P1",
+      "type": "conséquence_hypothétique"
+    },
+    {
+      "from": "SC-178",
+      "to": "SC-178-N1",
+      "type": "conséquence_hypothétique"
+    },
+    {
+      "from": "REF-OPA-004",
+      "to": "SC-179",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-005",
+      "to": "SC-179",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-008",
+      "to": "SC-179",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-003",
+      "to": "SC-179",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-006",
+      "to": "SC-179",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-179",
+      "to": "SC-078",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-179",
+      "to": "SC-126",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-179",
+      "to": "SC-138",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "ACT-OPA-NAS",
+      "to": "SC-179",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-BD",
+      "to": "SC-179",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-BAR",
+      "to": "SC-179",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "Q-OPA-001",
+      "to": "SC-179",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-002",
+      "to": "SC-179",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-003",
+      "to": "SC-179",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-004",
+      "to": "SC-179",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "Q-OPA-005",
+      "to": "SC-179",
+      "type": "mesure_de_contexte_non_prédictive"
+    },
+    {
+      "from": "SC-179",
+      "to": "EVT-PROP-SC-179",
+      "type": "propose_événement"
+    },
+    {
+      "from": "SC-179",
+      "to": "SC-179-P1",
+      "type": "conséquence_hypothétique"
+    },
+    {
+      "from": "SC-179",
+      "to": "SC-179-N1",
+      "type": "conséquence_hypothétique"
+    },
+    {
+      "from": "REF-OPA-011",
+      "to": "SC-180",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-010",
+      "to": "SC-180",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-004",
+      "to": "SC-180",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-OPA-006",
+      "to": "SC-180",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-180",
+      "to": "SC-030",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-180",
+      "to": "SC-037",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-180",
+      "to": "SC-038",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-180",
+      "to": "SC-067",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-180",
+      "to": "SC-130",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-180",
+      "to": "SC-157",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-180",
+      "to": "SC-162",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "SC-180",
+      "to": "SC-164",
+      "type": "rapprochement_non_causal"
+    },
+    {
+      "from": "ACT-OPA-UNESCO",
+      "to": "SC-180",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-EU",
+      "to": "SC-180",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-NAS",
+      "to": "SC-180",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "ACT-OPA-BAR",
+      "to": "SC-180",
+      "type": "acteur_documenté_ou_compétence"
+    },
+    {
+      "from": "SC-180",
+      "to": "EVT-PROP-SC-180",
+      "type": "propose_événement"
+    },
+    {
+      "from": "SC-180",
+      "to": "SC-180-P1",
+      "type": "conséquence_hypothétique"
+    },
+    {
+      "from": "SC-180",
+      "to": "SC-180-N1",
+      "type": "conséquence_hypothétique"
+    }
+  ],
+  "actors": [
+    {
+      "id": "ACT-OPA-DIU",
+      "name": "Defense Innovation Unit",
+      "territory": "USA",
+      "affiliation": "DoD",
+      "expertise": "Sélection et prototypage",
+      "sources": [
+        "REF-OPA-001"
+      ],
+      "limit": "Rôle documenté ; aucune intention future ni responsabilité personnelle attribuée."
+    },
+    {
+      "id": "ACT-OPA-DCSA",
+      "name": "Defense Counterintelligence and Security Agency / NCCA",
+      "territory": "USA",
+      "affiliation": "DoD",
+      "expertise": "Recherche et évaluation de crédibilité",
+      "sources": [
+        "REF-OPA-001",
+        "REF-OPA-003"
+      ],
+      "limit": "Rôle documenté ; aucune intention future ni responsabilité personnelle attribuée."
+    },
+    {
+      "id": "ACT-OPA-PRESAGE",
+      "name": "Presage Technologies",
+      "territory": "USA",
+      "affiliation": "Entreprise",
+      "expertise": "Capteurs physiologiques à distance",
+      "sources": [
+        "REF-OPA-001",
+        "REF-OPA-002"
+      ],
+      "limit": "Rôle documenté ; aucune intention future ni responsabilité personnelle attribuée."
+    },
+    {
+      "id": "ACT-OPA-ALTEC",
+      "name": "Altec Research",
+      "territory": "USA",
+      "affiliation": "Entreprise",
+      "expertise": "Capteurs de biosignaux",
+      "sources": [
+        "REF-OPA-001",
+        "REF-OPA-002"
+      ],
+      "limit": "Rôle documenté ; aucune intention future ni responsabilité personnelle attribuée."
+    },
+    {
+      "id": "ACT-OPA-NAS",
+      "name": "National Academies / National Research Council",
+      "territory": "USA",
+      "affiliation": "Institution scientifique",
+      "expertise": "Évaluation indépendante",
+      "sources": [
+        "REF-OPA-004"
+      ],
+      "limit": "Rôle documenté ; aucune intention future ni responsabilité personnelle attribuée."
+    },
+    {
+      "id": "ACT-OPA-BD",
+      "name": "Charles F. Bond Jr. et Bella M. DePaulo",
+      "territory": "USA",
+      "affiliation": "Recherche",
+      "expertise": "Jugements de tromperie",
+      "sources": [
+        "REF-OPA-005"
+      ],
+      "limit": "Rôle documenté ; aucune intention future ni responsabilité personnelle attribuée."
+    },
+    {
+      "id": "ACT-OPA-BAR",
+      "name": "Lisa Feldman Barrett et coauteurs",
+      "territory": "International",
+      "affiliation": "Recherche",
+      "expertise": "Inférences émotionnelles",
+      "sources": [
+        "REF-OPA-006"
+      ],
+      "limit": "Rôle documenté ; aucune intention future ni responsabilité personnelle attribuée."
+    },
+    {
+      "id": "ACT-OPA-RPPG",
+      "name": "Uday Debnath et Sungho Kim",
+      "territory": "International",
+      "affiliation": "Recherche",
+      "expertise": "Mesure cardiaque optique",
+      "sources": [
+        "REF-OPA-007"
+      ],
+      "limit": "Rôle documenté ; aucune intention future ni responsabilité personnelle attribuée."
+    },
+    {
+      "id": "ACT-OPA-FEVER",
+      "name": "Équipe FEVER / James Thorne et coauteurs",
+      "territory": "International",
+      "affiliation": "Recherche",
+      "expertise": "Vérification d'affirmations",
+      "sources": [
+        "REF-OPA-009"
+      ],
+      "limit": "Rôle documenté ; aucune intention future ni responsabilité personnelle attribuée."
+    },
+    {
+      "id": "ACT-OPA-EU",
+      "name": "Union européenne",
+      "territory": "UE",
+      "affiliation": "Législateur",
+      "expertise": "AI Act",
+      "sources": [
+        "REF-OPA-010"
+      ],
+      "limit": "Rôle documenté ; aucune intention future ni responsabilité personnelle attribuée."
+    },
+    {
+      "id": "ACT-OPA-UNESCO",
+      "name": "UNESCO",
+      "territory": "International",
+      "affiliation": "Organisation internationale",
+      "expertise": "Éthique et vie mentale",
+      "sources": [
+        "REF-OPA-011"
+      ],
+      "limit": "Rôle documenté ; aucune intention future ni responsabilité personnelle attribuée."
+    }
+  ],
+  "measurements": [
+    {
+      "id": "Q-OPA-001",
+      "source": "REF-OPA-005",
+      "metric": "Documents synthétisés",
+      "value": 206,
+      "unit": "documents",
+      "nature": "comptage ou mesure rapportée",
+      "limit": "Méta-analyse de jugements humains"
+    },
+    {
+      "id": "Q-OPA-002",
+      "source": "REF-OPA-005",
+      "metric": "Juges",
+      "value": 24483,
+      "unit": "personnes",
+      "nature": "comptage ou mesure rapportée",
+      "limit": "Ne désigne pas le nombre de menteurs"
+    },
+    {
+      "id": "Q-OPA-003",
+      "source": "REF-OPA-005",
+      "metric": "Exactitude moyenne",
+      "value": 54,
+      "unit": "%",
+      "nature": "comptage ou mesure rapportée",
+      "limit": "Jugements humains, non IA"
+    },
+    {
+      "id": "Q-OPA-004",
+      "source": "REF-OPA-005",
+      "metric": "Mensonges correctement classés",
+      "value": 47,
+      "unit": "%",
+      "nature": "comptage ou mesure rapportée",
+      "limit": "Jugements humains, non IA"
+    },
+    {
+      "id": "Q-OPA-005",
+      "source": "REF-OPA-005",
+      "metric": "Vérités correctement classées",
+      "value": 61,
+      "unit": "%",
+      "nature": "comptage ou mesure rapportée",
+      "limit": "Jugements humains, non IA"
+    },
+    {
+      "id": "Q-OPA-006",
+      "source": "REF-OPA-001",
+      "metric": "Entreprises sélectionnées",
+      "value": 2,
+      "unit": "entreprises",
+      "nature": "comptage ou mesure rapportée",
+      "limit": "Prototypes, pas validation"
+    },
+    {
+      "id": "Q-OPA-007",
+      "source": "REF-OPA-002",
+      "metric": "Budget demandé sur cinq ans",
+      "value": 30.3,
+      "unit": "millions USD",
+      "nature": "montant demandé rapporté",
+      "limit": "Demande non approuvée à la date de l'article"
+    },
+    {
+      "id": "Q-OPA-008",
+      "source": "REF-OPA-009",
+      "metric": "Affirmations dans le corpus",
+      "value": 185445,
+      "unit": "affirmations",
+      "nature": "comptage ou mesure rapportée",
+      "limit": "Corpus dérivé de Wikipédia, non vérité terrain sur l'intention"
+    }
+  ],
+  "events": [
+    {
+      "id": "EVT-PROP-SC-175",
+      "scenario": "SC-175",
+      "title": "Vérification des faits assistée par IA, sans jugement de sincérité",
+      "definition": "D'ici fin 2030, au moins trois organisations publient une évaluation indépendante d'un système de vérification documentaire en production, incluant erreurs et abstentions.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-176",
+      "scenario": "SC-176",
+      "title": "Assistants conversationnels : observations sans verdict psychologique",
+      "definition": "D'ici fin 2030, au moins trois outils publics offrent une fonction de clarification conversationnelle avec limites explicites et évaluation des erreurs.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-177",
+      "scenario": "SC-177",
+      "title": "Opacité physiologique en recul : mesure à distance et inférences contestées",
+      "definition": "D'ici fin 2033, publication de trois audits indépendants de systèmes non-contact en conditions réelles, avec erreurs et écarts par population.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-178",
+      "scenario": "SC-178",
+      "title": "Institutionnalisation de scores de crédibilité malgré une validité incertaine",
+      "definition": "D'ici fin 2030, au moins une institution publie un déploiement opérationnel de notation automatisée de crédibilité ayant un effet décisionnel ; distinguer prototypes, achats et usage réel.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-179",
+      "scenario": "SC-179",
+      "title": "Validation indépendante d'une détection de tromperie circonscrite",
+      "definition": "D'ici fin 2035, deux équipes indépendantes reproduisent prospectivement un gain sur un comparateur humain et documentaire dans des populations externes, avec vérité terrain, sensibilité, spécificité, calibration et abstention publiées.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-180",
+      "scenario": "SC-180",
+      "title": "Protection de la vie mentale et contestabilité des inférences",
+      "definition": "D'ici fin 2035, au moins deux juridictions adoptent des dispositions explicites ou décisions exécutoires sur l'inférence d'états mentaux à partir de données neuronales ou non neuronales ; suivre séparément les produits de protection évalués.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    }
+  ]
+}
