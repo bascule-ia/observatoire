@@ -1,0 +1,2490 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-12",
+  "status": "registre complémentaire de scénarios actifs exploratoires ; archive explicite",
+  "rules": {
+    "no_cap": true,
+    "archive": "Les identifiants archivés ne constituent plus des scénarios actifs, ne sont ni classés ni comptés ; les preuves et échéances originales sont conservées. Ne pas archiver un scénario distinct, une contradiction ou une prévision réfutable non couverte.",
+    "probabilities": "Aucune probabilité ni classement nouveaux. Échéances et seuils sont des conventions de suivi.",
+    "merge": "Pour obtenir la vue active, prendre le registre historique, exclure les IDs archives, ajouter entries. Les anciennes fiches demeurent des références historiques. Aucun ID réutilisé."
+  },
+  "method": {
+    "sources": [
+      "REF-FRONT-033",
+      "REF-FRONT-034",
+      "REF-FRONT-032"
+    ],
+    "coverage": [
+      "perception",
+      "communication",
+      "action",
+      "fabrication",
+      "biologie",
+      "calcul",
+      "énergie",
+      "environnement",
+      "confiance"
+    ],
+    "limits": "Passe ciblée, non exhaustive ; résumés/extraits et pages officielles. Recherche primaire spécifique encore nécessaire pour thérapies vivantes, refroidissement piloté et quelques convergences ; pas de coûts ni impacts emploi consolidés.",
+    "next_signals": [
+      "Nanozymes",
+      "Fixation écologique de l'azote",
+      "Énergie osmotique",
+      "Photonique et calcul quantique",
+      "Marquage et provenance des contenus",
+      "Biohybrid robotics",
+      "Brevets, essais, financements et normes hors UE/USA"
+    ]
+  },
+  "sources": [
+    {
+      "id": "REF-FRONT-001",
+      "code": "POM",
+      "titre": "Lee et al., A principal odor map",
+      "date": "2023-08-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37651511/",
+      "acteur": "Science ; Google Research, Monell, Osmo",
+      "nature": "Expérience",
+      "constat": "Prédiction des descripteurs sur 400 odorants hors entraînement selon le résumé ; pas de capteur d'air.",
+      "limite": "77 molécules écartées du jeu final selon le texte intégral ; carte structure-odeur ≠ reconnaissance d'un mélange.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-002",
+      "code": "BOSCH",
+      "titre": "BME688",
+      "date": null,
+      "url": "https://www.bosch-sensortec.com/en/products/environmental-sensors/gas-sensors/bme688",
+      "acteur": "Bosch Sensortec",
+      "nature": "Documentation industrielle",
+      "constat": "Capteur gaz associé à température, humidité et pression ; classification de signatures.",
+      "limite": "Déclaration fabricant, pas validation clinique.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-003",
+      "code": "ROBOT",
+      "titre": "Advanced electronic noses for future robotic olfaction",
+      "date": "2026",
+      "url": "https://www.nature.com/articles/s44182-025-00071-y",
+      "acteur": "npj Robotics",
+      "nature": "Revue",
+      "constat": "Intégration de capteurs chimiques et localisation des sources.",
+      "limite": "Dérive, interférences, turbulence, énergie et sélectivité.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-004",
+      "code": "NOSE26",
+      "titre": "A smart nose for robots through in-sensor computing",
+      "date": "2026-11-03",
+      "url": "https://www.nature.com/articles/s44460-026-00147-8",
+      "acteur": "Nature, publication scientifique",
+      "nature": "Commentaire scientifique",
+      "constat": "Traitement dans le capteur et perception chimique sub-seconde décrits.",
+      "limite": "Ne démontre pas une généralisation à tous les mélanges.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-005",
+      "code": "DOG",
+      "titre": "Wilson et al., Dogs can discriminate human baseline and psychological stress odours",
+      "date": "2022-09-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36170254/",
+      "acteur": "Queen’s University Belfast, Newcastle University",
+      "nature": "Expérience contrôlée",
+      "constat": "93,75 % sur 720 essais, quatre chiens, 36 participants.",
+      "limite": "Échantillons contrôlés et tâche de discrimination binaire ; pas de mesure électronique ni lecture d'intention.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-006",
+      "code": "PHERO",
+      "titre": "Wyatt, The search for human pheromones",
+      "date": "2015-04-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25740891/",
+      "acteur": "Oxford",
+      "nature": "Revue critique",
+      "constat": "Manque de preuve robuste pour les molécules présentées comme phéromones humaines.",
+      "limite": "N'exclut pas les autres formes de communication chimique.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-007",
+      "code": "STRESS",
+      "titre": "Tu et al., Stressomic",
+      "date": "2025-08-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40768584/",
+      "acteur": "Caltech, Sungkyunkwan University",
+      "nature": "Expérience",
+      "constat": "Mesure de cortisol, adrénaline, noradrénaline dans la sueur.",
+      "limite": "Collecte au contact ; pas de mesure ambiante ni diagnostic psychiatrique.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-008",
+      "code": "E2",
+      "titre": "Ye et al., wearable aptamer nanobiosensor",
+      "date": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37770648/",
+      "acteur": "Caltech",
+      "nature": "Expérience",
+      "constat": "Dosage d'œstradiol dans la sueur ; limite analytique de 0,14 pM.",
+      "limite": "Limite analytique, pas précision clinique ; validation longitudinale nécessaire.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-009",
+      "code": "CANCER",
+      "titre": "Scheepers et al., Diagnostic Performance of Electronic Noses",
+      "date": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35767259/",
+      "acteur": "JAMA Network Open",
+      "nature": "Méta-analyse",
+      "constat": "52 études, 3 677 patients atteints de cancer, sensibilité 90 %, spécificité 87 %.",
+      "limite": "Études de faisabilité, hétérogénéité, biais ; pas de preuve de bénéfice en dépistage général.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-010",
+      "code": "CANCER26",
+      "titre": "eNose technologies in the detection of cancer",
+      "date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41604309/",
+      "acteur": "Revue scientifique",
+      "nature": "Méta-analyse",
+      "constat": "37 études ; 1 365 cas, 2 249 témoins.",
+      "limite": "Périmètre différent de la revue 2022 ; ne pas en déduire une évolution de performance.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-011",
+      "code": "BIOID",
+      "titre": "Tanaka et al., Odor-based individual authentication",
+      "date": "2025-10-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41031450/",
+      "acteur": "University of Tokyo, Kyushu University, MI-6",
+      "nature": "Revue",
+      "constat": "Biométrie olfactive sur odeur de peau et haleine.",
+      "limite": "Stabilité et validation externe, pas identification fiable en foule.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-012",
+      "code": "BIOID26",
+      "titre": "Wang et al., Long-Term Odor Biometric Recognition",
+      "date": "2026",
+      "url": "https://doi.org/10.1155/js/9206710",
+      "acteur": "Journal of Sensors",
+      "nature": "Expérience",
+      "constat": "Étude temporelle sur différentes sources d'odeurs corporelles.",
+      "limite": "Protocole limité ; ne prouve pas une identification ambiante à grande échelle.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-013",
+      "code": "EDNA",
+      "titre": "Whitmore et al., Inadvertent human genomic bycatch",
+      "date": "2023",
+      "url": "https://www.nature.com/articles/s41559-023-02056-2",
+      "acteur": "Nature Ecology & Evolution, University of Florida et partenaires",
+      "nature": "Expérience",
+      "constat": "ADN humain identifiable récupéré dans des échantillons d'air, eau et sable.",
+      "limite": "Échantillons et contexte spécifiques ; pas de traçage universel individuel.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-014",
+      "code": "WIFI",
+      "titre": "IEEE 802.11bf-2025",
+      "date": "2025-09-26",
+      "url": "https://ieee802.org/11/overview.html",
+      "acteur": "IEEE",
+      "nature": "Norme publiée",
+      "constat": "Standard WLAN sensing publié.",
+      "limite": "Norme ≠ généralisation ni précision dans tous les bâtiments.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-015",
+      "code": "VOICE",
+      "titre": "AI-driven speech biomarkers for disease diagnosis and monitoring",
+      "date": "2026-01-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41062257/",
+      "acteur": "Revue biomédicale",
+      "nature": "Revue systématique",
+      "constat": "Études des signaux vocaux pour le diagnostic et le suivi.",
+      "limite": "Hétérogénéité, validation clinique et externe nécessaires.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-016",
+      "code": "US",
+      "titre": "Zhou et al., Clinical validation of a wearable ultrasound sensor of blood pressure",
+      "date": "2024-11-20",
+      "url": "https://www.nature.com/articles/s41551-024-01279-3",
+      "acteur": "UC San Diego, Nature Biomedical Engineering",
+      "nature": "Étude clinique",
+      "constat": "Validation d'un dispositif portable de mesure de la pression artérielle.",
+      "limite": "Ne valide pas tout diagnostic ni une imagerie continue universelle.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-017",
+      "code": "MULTI",
+      "titre": "An epidermal patch for simultaneous haemodynamic and metabolic biomarkers",
+      "date": "2021",
+      "url": "https://www.nature.com/articles/s41551-021-00685-1",
+      "acteur": "UC San Diego",
+      "nature": "Expérience",
+      "constat": "Patch combinant transducteurs ultrasonores et capteurs électrochimiques.",
+      "limite": "Prototype, pas une validation clinique générale.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-018",
+      "code": "SKIN",
+      "titre": "Improved electronic skin gives robots the human touch",
+      "date": "2025-06-12",
+      "url": "https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch",
+      "acteur": "UCL, University of Cambridge",
+      "nature": "Communication universitaire",
+      "constat": "Peau robotique multimodale ; signaux tactiles et thermiques.",
+      "limite": "Prototype ; la peau humaine et la manipulation générale ne sont pas reproduites.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-019",
+      "code": "SSI",
+      "titre": "Sensing technologies for silent speech interfaces",
+      "date": "2025",
+      "url": "https://www.nature.com/articles/s44460-025-00010-2",
+      "acteur": "Nature, revue",
+      "nature": "Revue",
+      "constat": "Modalités de parole silencieuse : EMG, mouvements, interfaces neuronales.",
+      "limite": "Ne constitue pas un décodage libre des pensées.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-020",
+      "code": "BRAIN",
+      "titre": "Brain organoid reservoir computing for artificial intelligence",
+      "date": "2023",
+      "url": "https://www.nature.com/articles/s41928-023-01069-w",
+      "acteur": "Indiana University, Nature Electronics",
+      "nature": "Expérience",
+      "constat": "Organoïde cérébral et électrodes utilisés pour des tâches expérimentales de calcul.",
+      "limite": "Énergie système, durée, reproductibilité et éthique ; pas d'équivalence GPU.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-021",
+      "code": "CRISPR",
+      "titre": "Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease",
+      "date": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40373211/",
+      "acteur": "CHOP, University of Pennsylvania",
+      "nature": "Cas clinique",
+      "constat": "Traitement d'un nourrisson par édition génétique personnalisée.",
+      "limite": "Cas individuel, suivi limité, coût et industrialisation inconnus.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-022",
+      "code": "LAB",
+      "titre": "An autonomous laboratory for accelerated synthesis of inorganic materials",
+      "date": "2023",
+      "url": "https://www.nature.com/articles/s41586-023-06734-w",
+      "acteur": "Berkeley Lab et partenaires",
+      "nature": "Expérience",
+      "constat": "A-Lab intègre robotique, bases de données, apprentissage et synthèse.",
+      "limite": "Résultats en domaine borné ; synthèse et utilité commerciale distinctes.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-023",
+      "code": "LAB2",
+      "titre": "Autonomous mobile robots for exploratory synthetic chemistry",
+      "date": "2024",
+      "url": "https://www.nature.com/articles/s41586-024-08173-7",
+      "acteur": "University of Liverpool",
+      "nature": "Expérience",
+      "constat": "Robots mobiles et décision algorithmique en boucle synthèse-analyse.",
+      "limite": "Heuristiques expertes, portée bornée ; pas autonomie scientifique générale.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-024",
+      "code": "ANALOG",
+      "titre": "A 64-core mixed-signal in-memory compute chip",
+      "date": "2023",
+      "url": "https://www.nature.com/articles/s41928-023-01010-1",
+      "acteur": "IBM Research",
+      "nature": "Expérience",
+      "constat": "Puce 64 cœurs à mémoire à changement de phase pour inférence.",
+      "limite": "Comparaison à tâche et qualité égales ; conversion et mémoire périphérique.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-025",
+      "code": "BAT",
+      "titre": "Unveiling the Multifunctional Carbon Fiber Structural Battery",
+      "date": "2024",
+      "url": "https://research.chalmers.se/en/publication/542818",
+      "acteur": "Chalmers University of Technology",
+      "nature": "Expérience",
+      "constat": "Composite assurant stockage et fonction structurelle.",
+      "limite": "Durée, sécurité crash, réparation, recyclage et coût industriel.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-026",
+      "code": "COOL",
+      "titre": "Passive radiative cooling below ambient air temperature under direct sunlight",
+      "date": "2014",
+      "url": "https://www.nature.com/articles/nature13883",
+      "acteur": "Stanford University",
+      "nature": "Expérience",
+      "constat": "Refroidissement radiatif passif sous soleil démontré.",
+      "limite": "Dépend du climat, du ciel, de l'installation ; gains annuels locaux à mesurer.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-027",
+      "code": "V2G",
+      "titre": "Vehicle-to-grid technology",
+      "date": "2026",
+      "url": "https://www.iea.org/reports/vehicle-to-grid-technology",
+      "acteur": "Agence internationale de l'énergie",
+      "nature": "Rapport",
+      "constat": "Charge pilotée et injection réseau ; interopérabilité en développement.",
+      "limite": "Contrats, vieillissement, disponibilité, réseau et tarifs.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-028",
+      "code": "FERM",
+      "titre": "From precision fermentation to cell-based fat: food safety assurance",
+      "date": "2026",
+      "url": "https://www.fao.org/food-safety/news/detail/from-precision-fermentation-to-cell-based-fat--laying-the-groundwork-for-food-safety-assurance/en",
+      "acteur": "FAO",
+      "nature": "Rapport institutionnel",
+      "constat": "Évaluation des questions de sécurité alimentaire de nouvelles productions.",
+      "limite": "Ne démontre pas parité de coût ni effondrement de l'élevage.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-029",
+      "code": "MARS",
+      "titre": "Methane Alert and Response System",
+      "date": "2023–2026",
+      "url": "https://www.unep.org/en/what-we-do/energy/methane/methane-alert-and-response-system-mars",
+      "acteur": "PNUE / IMEO",
+      "nature": "Système opérationnel",
+      "constat": "Détection satellitaire de grandes émissions de méthane et notification assistée par IA.",
+      "limite": "Couverture, seuil, attribution et réponse effective limitent les effets.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-030",
+      "code": "WEATHER",
+      "titre": "Price et al., Probabilistic weather forecasting with machine learning",
+      "date": "2024-12-04",
+      "url": "https://www.nature.com/articles/s41586-024-08252-9",
+      "acteur": "Google DeepMind, Nature",
+      "nature": "Expérience comparative",
+      "constat": "GenCast : prévision 15 jours, 8 min par trajectoire sur TPUv5, meilleur score que ENS sur 97,2 % de 1 320 cibles de l'évaluation.",
+      "limite": "Périmètre et période du benchmark ; pas garantie sur chaque alerte locale.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-031",
+      "code": "WORLD",
+      "titre": "Genie 4 model card",
+      "date": "2026",
+      "url": "https://deepmind.google/models/model-cards/genie-4/",
+      "acteur": "Google DeepMind",
+      "nature": "Déclaration fabricant",
+      "constat": "Simulation interactive générative ; limites reconnues en cohérence et interactions physiques.",
+      "limite": "Simulation visuelle ≠ simulateur certifié ; validation transfert réel.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-032",
+      "code": "WEF",
+      "titre": "Top 10 Emerging Technologies of 2025",
+      "date": "2025-06-24",
+      "url": "https://www.frontiersin.org/news/2025/06/24/shaping-the-future-world-economic-forum-and-frontiers-reveal-top-10-emerging",
+      "acteur": "WEF et Frontiers",
+      "nature": "Prospective",
+      "constat": "Capteurs biochimiques et collaboratifs, thérapies vivantes, batteries structurelles, nanozymes, fixation azote, osmose.",
+      "limite": "Signal de recherche, pas preuve de déploiement.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-033",
+      "code": "OECD",
+      "titre": "Building capacity in technology horizon scanning",
+      "date": "2026-04",
+      "url": "https://www.oecd.org/en/publications/building-capacity-in-technology-horizon-scanning_b4f0d383-en.html",
+      "acteur": "OCDE",
+      "nature": "Méthodologie",
+      "constat": "Analyse de 129 exercices prospectifs de 2020 à 2025.",
+      "limite": "Méthodes de couverture, pas prévisions de réalisation.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-034",
+      "code": "EIC",
+      "titre": "EIC Tech Report 2026",
+      "date": "2026-03-30",
+      "url": "https://eic.ec.europa.eu/news/eic-tech-report-2026-identifies-25-emerging-deep-tech-signals-support-europes-strategic-autonomy-and-2026-03-30_en",
+      "acteur": "European Innovation Council",
+      "nature": "Veille institutionnelle",
+      "constat": "25 signaux de maturité faible à intermédiaire issus de projets et candidatures.",
+      "limite": "Biais du portefeuille et du financement européen.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    },
+    {
+      "id": "REF-FRONT-035",
+      "code": "AIACT",
+      "titre": "Règlement UE 2024/1689",
+      "date": "2024",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689",
+      "acteur": "Union européenne",
+      "nature": "Droit",
+      "constat": "Restrictions sur l'inférence d'émotions au travail et en éducation, sauf motifs médicaux ou de sécurité.",
+      "limite": "Qualification selon définition, système, finalité et contexte.",
+      "consultation": "2026-12-12",
+      "lecture": "résumé, extraits publics ou page officielle ; pas de relecture intégrale systématique"
+    }
+  ],
+  "entries": [
+    {
+      "id": "SC-152",
+      "theme": "Industrie",
+      "title": "IA physique : perception multimodale et action autonome",
+      "title_fr": "IA physique : perception multimodale et action autonome",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2032",
+      "sources": [
+        "REF-FRONT-018",
+        "REF-FRONT-003",
+        "REF-FRONT-004",
+        "REF-FRONT-031",
+        "REF-FRONT-032"
+      ],
+      "reference_lead": "UCL, University of Cambridge ; npj Robotics ; Nature, publication scientifique ; Google DeepMind ; WEF et Frontiers",
+      "related": [
+        "SC-041",
+        "SC-050",
+        "SC-047",
+        "SC-009"
+      ],
+      "replaces": [
+        "SC-042"
+      ],
+      "mechanism": "Vision, toucher, chimie et simulation alimentent la décision et l'action des robots et véhicules.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Intervention sur tâches plus variées, sécurité et autonomie."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Erreurs physiques, dépendance, déplacement de tâches."
+        }
+      ],
+      "event_proposed": "D'ici fin 2032, publication d'essais indépendants sur trois sites ou flottes, en conditions nouvelles, avec intervention humaine, erreurs et coût/heure mesurés.",
+      "actors_and_decisions": "Exploitants, constructeurs et organismes de certification ; garder limites opérationnelles et arrêt de sécurité.",
+      "limitations": [
+        "Prototype ; la peau humaine et la manipulation générale ne sont pas reproduites.",
+        "Dérive, interférences, turbulence, énergie et sélectivité.",
+        "Ne démontre pas une généralisation à tous les mélanges.",
+        "Simulation visuelle ≠ simulateur certifié ; validation transfert réel.",
+        "Signal de recherche, pas preuve de déploiement."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-153",
+      "theme": "Sciences",
+      "title": "Laboratoires autonomes : boucle hypothèse–expérience–validation",
+      "title_fr": "Laboratoires autonomes : boucle hypothèse–expérience–validation",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2032",
+      "sources": [
+        "REF-FRONT-022",
+        "REF-FRONT-023"
+      ],
+      "reference_lead": "Berkeley Lab et partenaires ; University of Liverpool",
+      "related": [
+        "SC-036",
+        "SC-082",
+        "SC-083",
+        "SC-090"
+      ],
+      "replaces": [
+        "SC-081"
+      ],
+      "mechanism": "La boucle mesure, décide, expérimente et vérifie dans un domaine borné.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Cycles de recherche plus courts, accès à l'expérimentation."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Résultats non reproductibles, dépendance instrumentale, biosécurité."
+        }
+      ],
+      "event_proposed": "D'ici fin 2032, trois laboratoires indépendants publient coût et délai par résultat reproduit, face à une référence humaine.",
+      "actors_and_decisions": "Chercheurs, institutions, laboratoires ; validation indépendante, contrôle des accès et sécurité.",
+      "limitations": [
+        "Résultats en domaine borné ; synthèse et utilité commerciale distinctes.",
+        "Heuristiques expertes, portée bornée ; pas autonomie scientifique générale."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-154",
+      "theme": "Industrie",
+      "title": "Nez électroniques pour la sécurité et le contrôle qualité",
+      "title_fr": "Nez électroniques pour la sécurité et le contrôle qualité",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2031",
+      "sources": [
+        "REF-FRONT-002",
+        "REF-FRONT-001",
+        "REF-FRONT-003",
+        "REF-FRONT-004"
+      ],
+      "reference_lead": "Bosch Sensortec ; Science ; Google Research, Monell, Osmo ; npj Robotics ; Nature, publication scientifique",
+      "related": [
+        "SC-043",
+        "SC-049",
+        "SC-050",
+        "SC-090"
+      ],
+      "replaces": [],
+      "mechanism": "Les capteurs chimiques classifient des signatures ; robots et contrôles industriels peuvent exploiter ces données.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Fuites détectées, qualité et gaspillage réduits."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Faux rejets, dérive, panne silencieuse ; pas de remplacement d'une alarme certifiée."
+        }
+      ],
+      "event_proposed": "D'ici fin 2031, trois déploiements publient erreurs, coût, latence et maintenance face à méthode de référence.",
+      "actors_and_decisions": "Métrologues, fabricants, exploitants ; tests multi-sites, alarme de secours, formation.",
+      "limitations": [
+        "Déclaration fabricant, pas validation clinique.",
+        "77 molécules écartées du jeu final selon le texte intégral ; carte structure-odeur ≠ reconnaissance d'un mélange.",
+        "Dérive, interférences, turbulence, énergie et sélectivité.",
+        "Ne démontre pas une généralisation à tous les mélanges."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-155",
+      "theme": "Santé",
+      "title": "Triage médical par l'haleine",
+      "title_fr": "Triage médical par l'haleine",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2033",
+      "sources": [
+        "REF-FRONT-009",
+        "REF-FRONT-010",
+        "REF-FRONT-001"
+      ],
+      "reference_lead": "JAMA Network Open ; Revue scientifique ; Science ; Google Research, Monell, Osmo",
+      "related": [
+        "SC-035",
+        "SC-036"
+      ],
+      "replaces": [],
+      "mechanism": "L'analyse de composés volatils peut orienter un examen ; pas de diagnostic autonome.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Examens moins invasifs et accès plus précoce."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Surdiagnostic, faux négatifs, anxiété et inégalités."
+        }
+      ],
+      "event_proposed": "D'ici fin 2033, indication autorisée et essai prospectif multicentrique montrant un bénéfice clinique du triage.",
+      "actors_and_decisions": "Cliniciens, patients, autorités sanitaires ; examen de confirmation et contrôle de la valeur prédictive.",
+      "limitations": [
+        "Études de faisabilité, hétérogénéité, biais ; pas de preuve de bénéfice en dépistage général.",
+        "Périmètre différent de la revue 2022 ; ne pas en déduire une évolution de performance.",
+        "77 molécules écartées du jeu final selon le texte intégral ; carte structure-odeur ≠ reconnaissance d'un mélange."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-156",
+      "theme": "Santé",
+      "title": "Suivi hormonal volontaire et biocapteurs autonomes",
+      "title_fr": "Suivi hormonal volontaire et biocapteurs autonomes",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2033",
+      "sources": [
+        "REF-FRONT-007",
+        "REF-FRONT-008",
+        "REF-FRONT-017",
+        "REF-FRONT-032"
+      ],
+      "reference_lead": "Caltech, Sungkyunkwan University ; Caltech ; UC San Diego ; WEF et Frontiers",
+      "related": [
+        "SC-035",
+        "SC-074",
+        "SC-076"
+      ],
+      "replaces": [],
+      "mechanism": "Sueur collectée au contact ; mesures électrochimiques de plusieurs hormones et contexte physiologique.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Suivi ciblé de santé, fertilité et stress."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Données reproductives sensibles, fausse interprétation."
+        }
+      ],
+      "event_proposed": "D'ici fin 2033, indication autorisée pour un dispositif multihormonal, validation longitudinale indépendante contre référence appropriée.",
+      "actors_and_decisions": "Patients, soignants, fabricants ; consentement, stockage local si possible, validation par indication.",
+      "limitations": [
+        "Collecte au contact ; pas de mesure ambiante ni diagnostic psychiatrique.",
+        "Limite analytique, pas précision clinique ; validation longitudinale nécessaire.",
+        "Prototype, pas une validation clinique générale.",
+        "Signal de recherche, pas preuve de déploiement."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-157",
+      "theme": "Société",
+      "title": "Biométrie olfactive et opacité biologique",
+      "title_fr": "Biométrie olfactive et opacité biologique",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2028–2035",
+      "sources": [
+        "REF-FRONT-011",
+        "REF-FRONT-012",
+        "REF-FRONT-005",
+        "REF-FRONT-006",
+        "REF-FRONT-035"
+      ],
+      "reference_lead": "University of Tokyo, Kyushu University, MI-6 ; Journal of Sensors ; Queen’s University Belfast, Newcastle University ; Oxford ; Union européenne",
+      "related": [
+        "SC-030",
+        "SC-067",
+        "SC-130"
+      ],
+      "replaces": [],
+      "mechanism": "Les signatures corporelles peuvent être mesurables ; stress et identité ne se déduisent pas automatiquement.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Authentification volontaire et recherche physiologique."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Identification sans consentement, erreurs de profilage, discrimination."
+        }
+      ],
+      "event_proposed": "D'ici fin 2035, publication d'une étude indépendante multisite de biométrie olfactive hors période et d'un texte ou décision portant sur la collecte chimique personnelle.",
+      "actors_and_decisions": "Chercheurs, autorités de protection des données ; alternatives, recours, séparation environnement/personne.",
+      "limitations": [
+        "Stabilité et validation externe, pas identification fiable en foule.",
+        "Protocole limité ; ne prouve pas une identification ambiante à grande échelle.",
+        "Échantillons contrôlés et tâche de discrimination binaire ; pas de mesure électronique ni lecture d'intention.",
+        "N'exclut pas les autres formes de communication chimique.",
+        "Qualification selon définition, système, finalité et contexte."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-158",
+      "theme": "Société",
+      "title": "Transparence génétique de l'environnement",
+      "title_fr": "Transparence génétique de l'environnement",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2035",
+      "sources": [
+        "REF-FRONT-013",
+        "REF-FRONT-035"
+      ],
+      "reference_lead": "Nature Ecology & Evolution, University of Florida et partenaires ; Union européenne",
+      "related": [
+        "SC-030",
+        "SC-039",
+        "SC-067"
+      ],
+      "replaces": [],
+      "mechanism": "L'ADN environnemental collecté pour la biodiversité peut aussi contenir de l'information humaine ; analyse informatique et IA pourraient faciliter certaines interprétations.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Biodiversité, santé publique et recherche."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Captation génétique non consentie et réidentification ; conclusions erronées."
+        }
+      ],
+      "event_proposed": "D'ici fin 2035, publication d'une décision réglementaire ou protocole de référence traitant explicitement de l'ADN humain collecté dans l'environnement.",
+      "actors_and_decisions": "Laboratoires, autorités, citoyens ; minimisation, exclusion des lectures humaines quand non nécessaires, éthique.",
+      "limitations": [
+        "Échantillons et contexte spécifiques ; pas de traçage universel individuel.",
+        "Qualification selon définition, système, finalité et contexte."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-159",
+      "theme": "Industrie",
+      "title": "Bâtiments et réseaux radio capables de percevoir leur occupation",
+      "title_fr": "Bâtiments et réseaux radio capables de percevoir leur occupation",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2032",
+      "sources": [
+        "REF-FRONT-014",
+        "REF-FRONT-032"
+      ],
+      "reference_lead": "IEEE ; WEF et Frontiers",
+      "related": [
+        "SC-067",
+        "SC-048",
+        "SC-030"
+      ],
+      "replaces": [],
+      "mechanism": "Les réseaux radio peuvent exploiter les changements du signal et fusionner des mesures de présence ou de mouvement.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Détection de chutes, bâtiments efficaces, sécurité."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Surveillance sans caméra, faux signaux et intrusion."
+        }
+      ],
+      "event_proposed": "D'ici fin 2032, trois déploiements Wi-Fi sensing évalués indépendamment, précision et erreurs publiées en occupation réelle.",
+      "actors_and_decisions": "IEEE, intégrateurs, occupants, autorités ; information, désactivation, données minimales.",
+      "limitations": [
+        "Norme ≠ généralisation ni précision dans tous les bâtiments.",
+        "Signal de recherche, pas preuve de déploiement."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-160",
+      "theme": "Santé",
+      "title": "La voix devient un biomarqueur médical",
+      "title_fr": "La voix devient un biomarqueur médical",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2033",
+      "sources": [
+        "REF-FRONT-015",
+        "REF-FRONT-035"
+      ],
+      "reference_lead": "Revue biomédicale ; Union européenne",
+      "related": [
+        "SC-035",
+        "SC-076",
+        "SC-067"
+      ],
+      "replaces": [],
+      "mechanism": "Des caractéristiques acoustiques peuvent être associées à des pathologies dans des protocoles définis.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Triage et suivi à distance."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Biais de langue, âge et équipement ; inférences abusives."
+        }
+      ],
+      "event_proposed": "D'ici fin 2033, validation externe multicentrique et indication clinique autorisée pour un biomarqueur vocal.",
+      "actors_and_decisions": "Soignants, chercheurs, fournisseurs ; évaluation par population, confirmation et consentement.",
+      "limitations": [
+        "Hétérogénéité, validation clinique et externe nécessaires.",
+        "Qualification selon définition, système, finalité et contexte."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-161",
+      "theme": "Santé",
+      "title": "Échographie et physiologie portables",
+      "title_fr": "Échographie et physiologie portables",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2033",
+      "sources": [
+        "REF-FRONT-016",
+        "REF-FRONT-017"
+      ],
+      "reference_lead": "UC San Diego, Nature Biomedical Engineering ; UC San Diego",
+      "related": [
+        "SC-035",
+        "SC-031"
+      ],
+      "replaces": [],
+      "mechanism": "Les capteurs portables observent des signaux hémodynamiques profonds avec traitement algorithmique.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Suivi et accès hors hôpital."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Alarmes excessives, erreurs et surcharge des soins."
+        }
+      ],
+      "event_proposed": "D'ici fin 2033, étude indépendante prospective démontrant bénéfice clinique d'un dispositif portable continu.",
+      "actors_and_decisions": "Patients, soignants, fabricants ; protocole clinique, mesure des alertes utiles et coût.",
+      "limitations": [
+        "Ne valide pas tout diagnostic ni une imagerie continue universelle.",
+        "Prototype, pas une validation clinique générale."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-162",
+      "theme": "Santé",
+      "title": "Assistant physiologique multimodal",
+      "title_fr": "Assistant physiologique multimodal",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2028–2035",
+      "sources": [
+        "REF-FRONT-007",
+        "REF-FRONT-008",
+        "REF-FRONT-016",
+        "REF-FRONT-017",
+        "REF-FRONT-015",
+        "REF-FRONT-035"
+      ],
+      "reference_lead": "Caltech, Sungkyunkwan University ; Caltech ; UC San Diego, Nature Biomedical Engineering ; UC San Diego ; Revue biomédicale ; Union européenne",
+      "related": [
+        "SC-008",
+        "SC-026",
+        "SC-035",
+        "SC-076",
+        "SC-067"
+      ],
+      "replaces": [],
+      "mechanism": "Fusion de signaux physiologiques volontairement collectés avec un assistant.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Alerte contextualisée et suivi individuel."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Surveillance, inférences erronées, fuite de données, pression commerciale ou RH."
+        }
+      ],
+      "event_proposed": "D'ici fin 2035, service volontaire avec validation publique par usage, désactivation et contrôle des accès.",
+      "actors_and_decisions": "Fournisseurs, usagers, autorités ; pas d'inférence d'intention, confirmation clinique, séparation des finalités.",
+      "limitations": [
+        "Collecte au contact ; pas de mesure ambiante ni diagnostic psychiatrique.",
+        "Limite analytique, pas précision clinique ; validation longitudinale nécessaire.",
+        "Ne valide pas tout diagnostic ni une imagerie continue universelle.",
+        "Prototype, pas une validation clinique générale.",
+        "Hétérogénéité, validation clinique et externe nécessaires.",
+        "Qualification selon définition, système, finalité et contexte."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-163",
+      "theme": "Industrie",
+      "title": "Capteurs collaboratifs et intelligence distribuée",
+      "title_fr": "Capteurs collaboratifs et intelligence distribuée",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2033",
+      "sources": [
+        "REF-FRONT-032",
+        "REF-FRONT-014",
+        "REF-FRONT-024"
+      ],
+      "reference_lead": "WEF et Frontiers ; IEEE ; IBM Research",
+      "related": [
+        "SC-024",
+        "SC-026",
+        "SC-030",
+        "SC-043"
+      ],
+      "replaces": [],
+      "mechanism": "Des appareils partagent des observations utiles plutôt que de fonctionner isolément.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Maintenance, anticipation des incidents, coordination."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Propagation d'erreurs, dépendance réseau, captation de données."
+        }
+      ],
+      "event_proposed": "D'ici fin 2033, trois systèmes multi-fabricants publient gains, disponibilité et erreurs face à des capteurs isolés.",
+      "actors_and_decisions": "Intégrateurs, fabricants, autorités ; standards, sécurité, contrôle local, mode dégradé.",
+      "limitations": [
+        "Signal de recherche, pas preuve de déploiement.",
+        "Norme ≠ généralisation ni précision dans tous les bâtiments.",
+        "Comparaison à tâche et qualité égales ; conversion et mémoire périphérique."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-164",
+      "theme": "Santé",
+      "title": "Communication sans parole audible",
+      "title_fr": "Communication sans parole audible",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2035",
+      "sources": [
+        "REF-FRONT-019"
+      ],
+      "reference_lead": "Nature, revue",
+      "related": [
+        "SC-037",
+        "SC-038",
+        "SC-075"
+      ],
+      "replaces": [],
+      "mechanism": "Les interfaces exploitent mouvements articulatoires, EMG ou signaux neuronaux sous protocole.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Accessibilité, communication assistée."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Confusion entre tentative de parole et pensée, confidentialité."
+        }
+      ],
+      "event_proposed": "D'ici fin 2035, un dispositif validé auprès d'utilisateurs cibles publie débit, taux d'erreur et fatigue en usage réel.",
+      "actors_and_decisions": "Patients, chercheurs, concepteurs ; consentement, contrôle utilisateur, pas de prétention à lire les pensées.",
+      "limitations": [
+        "Ne constitue pas un décodage libre des pensées."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-165",
+      "theme": "IA",
+      "title": "Calcul biologique sur organoïdes",
+      "title_fr": "Calcul biologique sur organoïdes",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2028–2040",
+      "sources": [
+        "REF-FRONT-020"
+      ],
+      "reference_lead": "Indiana University, Nature Electronics",
+      "related": [
+        "SC-037",
+        "SC-099",
+        "SC-060"
+      ],
+      "replaces": [],
+      "mechanism": "Des réseaux neuronaux cultivés peuvent participer à des tâches expérimentales de calcul.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Architecture de calcul et recherche neuroscientifique."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Statut éthique, variabilité, durée de vie, coût de maintenance."
+        }
+      ],
+      "event_proposed": "D'ici fin 2040, réplication indépendante avec coût énergétique système, stabilité et comparaison à tâche égale.",
+      "actors_and_decisions": "Laboratoires, comités d'éthique, régulateurs ; gouvernance et comparaison complète.",
+      "limitations": [
+        "Énergie système, durée, reproductibilité et éthique ; pas d'équivalence GPU."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-166",
+      "theme": "Santé",
+      "title": "Thérapie génétique fabriquée pour un patient",
+      "title_fr": "Thérapie génétique fabriquée pour un patient",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2035",
+      "sources": [
+        "REF-FRONT-021"
+      ],
+      "reference_lead": "CHOP, University of Pennsylvania",
+      "related": [
+        "SC-035",
+        "SC-039",
+        "SC-036"
+      ],
+      "replaces": [],
+      "mechanism": "Diagnostic moléculaire et conception ciblée permettent une production thérapeutique à l'unité ; IA peut assister la conception, sans être établie comme cause du cas publié.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Traitement de maladies rares ; nouvelle économie de production."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Inégalités, coût, effets hors cible, suivi de long terme."
+        }
+      ],
+      "event_proposed": "D'ici fin 2035, publication d'un programme multi-patients montrant délai, coût, sécurité et résultats du modèle individualisé.",
+      "actors_and_decisions": "Patients, hôpitaux, autorités ; registre de suivi et accès équitable.",
+      "limitations": [
+        "Cas individuel, suivi limité, coût et industrialisation inconnus."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-167",
+      "theme": "Santé",
+      "title": "Thérapies vivantes programmées",
+      "title_fr": "Thérapies vivantes programmées",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2028–2038",
+      "sources": [
+        "REF-FRONT-032",
+        "REF-FRONT-021"
+      ],
+      "reference_lead": "WEF et Frontiers ; CHOP, University of Pennsylvania",
+      "related": [
+        "SC-034",
+        "SC-039",
+        "SC-082"
+      ],
+      "replaces": [],
+      "mechanism": "Des cellules ou microbes modifiés pourraient produire des agents thérapeutiques dans l'organisme ; IA comme outil de conception et suivi.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Traitements ciblés et durables."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Variabilité biologique, sécurité, réversibilité et contrôle."
+        }
+      ],
+      "event_proposed": "D'ici fin 2038, autorisation et essai clinique comparatif pour une thérapie vivante programmable clairement définie.",
+      "actors_and_decisions": "Chercheurs, autorités, patients ; biosécurité et contrôle clinique. Signal prospectif WEF, preuve primaire spécifique à compléter.",
+      "limitations": [
+        "Signal de recherche, pas preuve de déploiement.",
+        "Cas individuel, suivi limité, coût et industrialisation inconnus."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-168",
+      "theme": "IA",
+      "title": "Calcul analogique et en mémoire",
+      "title_fr": "Calcul analogique et en mémoire",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2035",
+      "sources": [
+        "REF-FRONT-024"
+      ],
+      "reference_lead": "IBM Research",
+      "related": [
+        "SC-026",
+        "SC-055",
+        "SC-060",
+        "SC-066"
+      ],
+      "replaces": [],
+      "mechanism": "Réduire transferts mémoire-calcul en exécutant certaines opérations près des données.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "IA locale, efficacité énergétique et réduction de latence."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Précision, vieillissement, dépendance de fabrication."
+        }
+      ],
+      "event_proposed": "D'ici fin 2035, deux systèmes commerciaux comparés indépendamment à qualité égale, joules/tâche et coût complet mesurés.",
+      "actors_and_decisions": "Fabricants, intégrateurs ; benchmark de bout en bout.",
+      "limitations": [
+        "Comparaison à tâche et qualité égales ; conversion et mémoire périphérique."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-169",
+      "theme": "Industrie",
+      "title": "Matériaux structurels qui stockent l'énergie",
+      "title_fr": "Matériaux structurels qui stockent l'énergie",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2028–2038",
+      "sources": [
+        "REF-FRONT-025",
+        "REF-FRONT-032"
+      ],
+      "reference_lead": "Chalmers University of Technology ; WEF et Frontiers",
+      "related": [
+        "SC-045",
+        "SC-047",
+        "SC-060",
+        "SC-083"
+      ],
+      "replaces": [],
+      "mechanism": "Les composites multifonctionnels combinent structure et stockage ; IA peut assister l'optimisation.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Masse et consommation potentiellement réduites."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Crash, réparation, recyclage et coût ; risque de dépendance."
+        }
+      ],
+      "event_proposed": "D'ici fin 2038, certification d'une application structurelle et comparaison cycle de vie au système séparé.",
+      "actors_and_decisions": "Constructeurs, laboratoires, organismes de certification ; évaluation sécurité et cycle de vie.",
+      "limitations": [
+        "Durée, sécurité crash, réparation, recyclage et coût industriel.",
+        "Signal de recherche, pas preuve de déploiement."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-170",
+      "theme": "Ressources",
+      "title": "Refroidissement passif et bâtiments thermiquement intelligents",
+      "title_fr": "Refroidissement passif et bâtiments thermiquement intelligents",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2035",
+      "sources": [
+        "REF-FRONT-026"
+      ],
+      "reference_lead": "Stanford University",
+      "related": [
+        "SC-048",
+        "SC-055",
+        "SC-087"
+      ],
+      "replaces": [],
+      "mechanism": "Matériaux radiatifs et contrôle des usages peuvent réduire certaines charges thermiques ; l'IA optimise, ne crée pas le mécanisme physique.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Économies électriques, confort et résilience."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Résultats dépendants du climat ; coûts de rénovation."
+        }
+      ],
+      "event_proposed": "D'ici fin 2035, études multi-climats sur économies nettes annuelles et coût sur durée de vie.",
+      "actors_and_decisions": "Bâtiment, collectivités, énergéticiens ; mesures en conditions réelles.",
+      "limitations": [
+        "Dépend du climat, du ciel, de l'installation ; gains annuels locaux à mesurer."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-171",
+      "theme": "Ressources",
+      "title": "Véhicules et bâtiments comme ressources électriques pilotables",
+      "title_fr": "Véhicules et bâtiments comme ressources électriques pilotables",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2033",
+      "sources": [
+        "REF-FRONT-027"
+      ],
+      "reference_lead": "Agence internationale de l'énergie",
+      "related": [
+        "SC-047",
+        "SC-051",
+        "SC-055"
+      ],
+      "replaces": [],
+      "mechanism": "Charge intelligente et V2G coordonnés selon disponibilité, tarifs et besoins réseau.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Flexibilité et valorisation de batteries déjà présentes."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Vieillissement, conflits entre transport et réseau, cybersécurité."
+        }
+      ],
+      "event_proposed": "D'ici fin 2033, déploiements multi-marques publiant flexibilité réellement livrée, coûts et dégradation.",
+      "actors_and_decisions": "Gestionnaires réseau, usagers, constructeurs ; consentement, interopérabilité et contrats.",
+      "limitations": [
+        "Contrats, vieillissement, disponibilité, réseau et tarifs."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-172",
+      "theme": "Sciences",
+      "title": "Fermentation de précision : substitution industrielle conditionnelle",
+      "title_fr": "Fermentation de précision : substitution industrielle conditionnelle",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2035",
+      "sources": [
+        "REF-FRONT-028"
+      ],
+      "reference_lead": "FAO",
+      "related": [
+        "SC-084",
+        "SC-085",
+        "SC-082"
+      ],
+      "replaces": [],
+      "mechanism": "Micro-organismes produisant des ingrédients ; modèles pour optimiser les procédés.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Diversification alimentaire et production locale potentielle."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Coûts, énergie, réglementation, concentration et déplacement agricole."
+        }
+      ],
+      "event_proposed": "D'ici fin 2035, deux filières publient coûts complets et impacts environnementaux comparés à un produit équivalent.",
+      "actors_and_decisions": "Agriculteurs, industriels, FAO, autorités ; comparaisons cycle de vie et sécurité alimentaire. SC-084 reste actif : prédiction laitière distincte.",
+      "limitations": [
+        "Ne démontre pas parité de coût ni effondrement de l'élevage."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-173",
+      "theme": "Sciences",
+      "title": "Pollutions rendues observables et vérifiables",
+      "title_fr": "Pollutions rendues observables et vérifiables",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2032",
+      "sources": [
+        "REF-FRONT-029"
+      ],
+      "reference_lead": "PNUE / IMEO",
+      "related": [
+        "SC-086",
+        "SC-087",
+        "SC-088",
+        "SC-130"
+      ],
+      "replaces": [],
+      "mechanism": "Satellites, capteurs et modèles détectent certaines émissions ; le système MARS notifie déjà des acteurs.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Vérification indépendante et réduction d'émissions si réponse."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Angles morts, fausse attribution et réponse absente."
+        }
+      ],
+      "event_proposed": "D'ici fin 2032, publication de taux de notifications suivies d'une mitigation vérifiée et couverture mesurée.",
+      "actors_and_decisions": "PNUE, États, exploitants ; mesure indépendante, correction des attributions, suivi des actions.",
+      "limitations": [
+        "Couverture, seuil, attribution et réponse effective limitent les effets."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    },
+    {
+      "id": "SC-174",
+      "theme": "Sciences",
+      "title": "Prévisions physiques accélérées et décisions anticipées",
+      "title_fr": "Prévisions physiques accélérées et décisions anticipées",
+      "status": "actif_exploratoire",
+      "rank": null,
+      "probability": null,
+      "confidence": null,
+      "horizon_exploratoire": "2027–2033",
+      "sources": [
+        "REF-FRONT-030",
+        "REF-FRONT-031"
+      ],
+      "reference_lead": "Google DeepMind, Nature ; Google DeepMind",
+      "related": [
+        "SC-009",
+        "SC-086",
+        "SC-049",
+        "SC-047"
+      ],
+      "replaces": [],
+      "mechanism": "Modèles statistiques de météo et simulations interactives aident la décision ; ne sont pas des preuves physiques interchangeables.",
+      "consequences": [
+        {
+          "sens": "positive",
+          "hypothese": "Planification énergie, météo, robotique et agriculture."
+        },
+        {
+          "sens": "negative",
+          "hypothese": "Mauvaise calibration, dépendance et échecs hors distribution."
+        }
+      ],
+      "event_proposed": "D'ici fin 2033, essais opérationnels indépendants publiant calibration, coût, temps et gain décisionnel face au système de référence.",
+      "actors_and_decisions": "Services météo, chercheurs, exploitants ; maintien de références physiques, contrôles et abstention.",
+      "limitations": [
+        "Périmètre et période du benchmark ; pas garantie sur chaque alerte locale.",
+        "Simulation visuelle ≠ simulateur certifié ; validation transfert réel."
+      ],
+      "impacts": {
+        "individual": "Effets conditionnels et droits selon l'usage ; voir conséquences.",
+        "public": "Validation, normes, accès équitable et protection des droits selon l'usage.",
+        "private": "Coût complet, fiabilité, intégration et responsabilité selon l'usage."
+      },
+      "added": {
+        "date": "2026-12-12",
+        "by": "GPT-6.2, demande de Clément"
+      }
+    }
+  ],
+  "archives": [
+    {
+      "id": "SC-042",
+      "replaced_by": "SC-152",
+      "date": "2026-12-12",
+      "reason": "Même mécanisme central ; le nouveau dossier reprend la thèse initiale et les critères de sécurité/validation, en ajoutant des observations et des seuils. L'ancienne échéance reste une assertion historique, non transférée comme probabilité.",
+      "old": {
+        "id": "SC-042",
+        "theme": "Industrie",
+        "title": "IA physique",
+        "reference_lead": "Huang",
+        "status": "audited_first_pass",
+        "rank": 128,
+        "probability": null,
+        "primary_sources": [
+          {
+            "url": null,
+            "author": "Jensen Huang (Nvidia)",
+            "title": "Le « moment ChatGPT » de la robotique (CES 2025)",
+            "date": "2025-01",
+            "reading": "a_relire",
+            "consulted": "2026-11-24",
+            "note": "Référence connue de Claude ou retrouvée par recherche le 24/11/2026 ; source primaire à relire."
+          }
+        ],
+        "historical_audit": null,
+        "horizon": {
+          "earliest": 2026,
+          "median": 2028,
+          "latest": 2030,
+          "as_stated": "l'IA physique arrive pour les robots et véhicules",
+          "stated_by": "auteur, à relire"
+        },
+        "signals": [],
+        "counterevidence": [],
+        "impacts": {
+          "individual": null,
+          "public": null,
+          "private": null
+        },
+        "title_fr": "IA physique",
+        "title_en": null,
+        "author_type": "external_lead",
+        "secondary_sources": [],
+        "tracking": [
+          {
+            "date": "2026-11-24",
+            "verdict": "compatible",
+            "observation": "Hausse des investissements dans la robotique, déploiements encore limités.",
+            "cap_indicator": null,
+            "source": null
+          }
+        ],
+        "links": {
+          "cap_indicators": [],
+          "functions": [],
+          "blind_spots": []
+        },
+        "attribution_check": null,
+        "added": {
+          "date": "2026-11-24",
+          "by": "GPT (OpenAI), base initiale"
+        },
+        "changes": [
+          {
+            "date": "2026-11-24",
+            "by": "Claude (Anthropic), audit v0.3 par PR",
+            "what": "primary_sources, horizon, tracking, audit, status"
+          }
+        ],
+        "audit": {
+          "date": "2026-11-24",
+          "by": "Claude (Anthropic), audit v0.3 par PR",
+          "level": "premier_passage",
+          "criteria": {
+            "source": 0,
+            "ampleur": 2,
+            "proximite": 3,
+            "concordance": 2
+          },
+          "ranking_value": 51.7,
+          "polarity": "mix",
+          "note": "Intérêt direct (Nvidia vend les puces)."
+        }
+      }
+    },
+    {
+      "id": "SC-081",
+      "replaced_by": "SC-153",
+      "date": "2026-12-12",
+      "reason": "Même mécanisme central ; le nouveau dossier reprend la thèse initiale et les critères de sécurité/validation, en ajoutant des observations et des seuils. L'ancienne échéance reste une assertion historique, non transférée comme probabilité.",
+      "old": {
+        "id": "SC-081",
+        "theme": "Sciences",
+        "title": "Laboratoires autonomes",
+        "reference_lead": "Aspuru-Guzik",
+        "status": "audited_first_pass",
+        "rank": 51,
+        "probability": null,
+        "primary_sources": [
+          {
+            "url": null,
+            "author": "Alán Aspuru-Guzik et al.",
+            "title": "Self-Driving Laboratories for Chemistry and Materials Science (Chemical Reviews)",
+            "date": "2024-08",
+            "reading": "a_relire",
+            "consulted": "2026-11-24",
+            "note": "Référence connue de Claude ou retrouvée par recherche le 24/11/2026 ; source primaire à relire."
+          }
+        ],
+        "historical_audit": null,
+        "horizon": {
+          "earliest": 2025,
+          "median": 2030,
+          "latest": 2035,
+          "as_stated": "laboratoires autonomes qui accélèrent la découverte",
+          "stated_by": "auteur, à relire"
+        },
+        "signals": [],
+        "counterevidence": [
+          "2026-12-05 · Nuance : Mohnen et Gans (NBER, nov. 2026) : avec AlphaFold2, les laboratoires approfondissent le connu (plus d'expériences de suivi) plutôt que d'explorer de nouvelles structures. — How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2 (Myra Mohnen | Joshua S. Gans, 2026-11-23 ; DOC-VEI-0243)"
+        ],
+        "impacts": {
+          "individual": null,
+          "public": null,
+          "private": null
+        },
+        "title_fr": "Laboratoires autonomes",
+        "title_en": null,
+        "author_type": "external_lead",
+        "secondary_sources": [
+          {
+            "url": "https://ideas.repec.org/p/ces/ceswps/_13138.html",
+            "author": "Juan P. Aparicio et al. (liste complète non lue)",
+            "title": "Generative AI Boosts Productivity Across the Expertise Ladder (CESifo WP 13138)",
+            "date": "non trouvé (2026)",
+            "reading": "a_relire",
+            "consulted": "2026-12-01",
+            "note": "Veille du 1er décembre 2026 (DOC-VEI-0034) : documente le scénario. Fiche : exports-v13/documents.csv."
+          },
+          {
+            "url": "https://www.nber.org/papers/w36045",
+            "author": "Myra Mohnen | Joshua S. Gans",
+            "title": "How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2",
+            "date": "2026-11-23",
+            "reading": "primaire",
+            "consulted": "2026-12-05",
+            "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 3 de minuit), lu en source primaire (DOC-VEI-0243) : nuance le scénario. Fiche : exports-v13/documents.csv."
+          }
+        ],
+        "tracking": [
+          {
+            "date": "2026-11-24",
+            "verdict": "compatible",
+            "observation": "Plusieurs laboratoires autonomes en service.",
+            "cap_indicator": null,
+            "source": null
+          }
+        ],
+        "links": {
+          "cap_indicators": [],
+          "functions": [],
+          "blind_spots": []
+        },
+        "attribution_check": null,
+        "added": {
+          "date": "2026-11-24",
+          "by": "GPT (OpenAI), base initiale"
+        },
+        "changes": [
+          {
+            "date": "2026-11-24",
+            "by": "Claude (Anthropic), audit v0.3 par PR",
+            "what": "primary_sources, horizon, tracking, audit, status"
+          }
+        ],
+        "audit": {
+          "date": "2026-11-24",
+          "by": "Claude (Anthropic), audit v0.3 par PR",
+          "level": "premier_passage",
+          "criteria": {
+            "source": 2,
+            "ampleur": 2,
+            "proximite": 3,
+            "concordance": 2
+          },
+          "ranking_value": 75,
+          "polarity": "pos",
+          "note": "Revue scientifique publique."
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "REF-FRONT-018",
+      "to": "SC-152",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-003",
+      "to": "SC-152",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-004",
+      "to": "SC-152",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-031",
+      "to": "SC-152",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-032",
+      "to": "SC-152",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-152",
+      "to": "SC-041",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-152",
+      "to": "SC-050",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-152",
+      "to": "SC-047",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-152",
+      "to": "SC-009",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-042",
+      "to": "SC-152",
+      "type": "remplacé_par"
+    },
+    {
+      "from": "REF-FRONT-022",
+      "to": "SC-153",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-023",
+      "to": "SC-153",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-153",
+      "to": "SC-036",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-153",
+      "to": "SC-082",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-153",
+      "to": "SC-083",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-153",
+      "to": "SC-090",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-081",
+      "to": "SC-153",
+      "type": "remplacé_par"
+    },
+    {
+      "from": "REF-FRONT-002",
+      "to": "SC-154",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-001",
+      "to": "SC-154",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-003",
+      "to": "SC-154",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-004",
+      "to": "SC-154",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-154",
+      "to": "SC-043",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-154",
+      "to": "SC-049",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-154",
+      "to": "SC-050",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-154",
+      "to": "SC-090",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-009",
+      "to": "SC-155",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-010",
+      "to": "SC-155",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-001",
+      "to": "SC-155",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-155",
+      "to": "SC-035",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-155",
+      "to": "SC-036",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-007",
+      "to": "SC-156",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-008",
+      "to": "SC-156",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-017",
+      "to": "SC-156",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-032",
+      "to": "SC-156",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-156",
+      "to": "SC-035",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-156",
+      "to": "SC-074",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-156",
+      "to": "SC-076",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-011",
+      "to": "SC-157",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-012",
+      "to": "SC-157",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-005",
+      "to": "SC-157",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-006",
+      "to": "SC-157",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-035",
+      "to": "SC-157",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-157",
+      "to": "SC-030",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-157",
+      "to": "SC-067",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-157",
+      "to": "SC-130",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-013",
+      "to": "SC-158",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-035",
+      "to": "SC-158",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-158",
+      "to": "SC-030",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-158",
+      "to": "SC-039",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-158",
+      "to": "SC-067",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-014",
+      "to": "SC-159",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-032",
+      "to": "SC-159",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-159",
+      "to": "SC-067",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-159",
+      "to": "SC-048",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-159",
+      "to": "SC-030",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-015",
+      "to": "SC-160",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-035",
+      "to": "SC-160",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-160",
+      "to": "SC-035",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-160",
+      "to": "SC-076",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-160",
+      "to": "SC-067",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-016",
+      "to": "SC-161",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-017",
+      "to": "SC-161",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-161",
+      "to": "SC-035",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-161",
+      "to": "SC-031",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-007",
+      "to": "SC-162",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-008",
+      "to": "SC-162",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-016",
+      "to": "SC-162",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-017",
+      "to": "SC-162",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-015",
+      "to": "SC-162",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-035",
+      "to": "SC-162",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-162",
+      "to": "SC-008",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-162",
+      "to": "SC-026",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-162",
+      "to": "SC-035",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-162",
+      "to": "SC-076",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-162",
+      "to": "SC-067",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-032",
+      "to": "SC-163",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-014",
+      "to": "SC-163",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-024",
+      "to": "SC-163",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-163",
+      "to": "SC-024",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-163",
+      "to": "SC-026",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-163",
+      "to": "SC-030",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-163",
+      "to": "SC-043",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-019",
+      "to": "SC-164",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-164",
+      "to": "SC-037",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-164",
+      "to": "SC-038",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-164",
+      "to": "SC-075",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-020",
+      "to": "SC-165",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-165",
+      "to": "SC-037",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-165",
+      "to": "SC-099",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-165",
+      "to": "SC-060",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-021",
+      "to": "SC-166",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-166",
+      "to": "SC-035",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-166",
+      "to": "SC-039",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-166",
+      "to": "SC-036",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-032",
+      "to": "SC-167",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-021",
+      "to": "SC-167",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-167",
+      "to": "SC-034",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-167",
+      "to": "SC-039",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-167",
+      "to": "SC-082",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-024",
+      "to": "SC-168",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-168",
+      "to": "SC-026",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-168",
+      "to": "SC-055",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-168",
+      "to": "SC-060",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-168",
+      "to": "SC-066",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-025",
+      "to": "SC-169",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-032",
+      "to": "SC-169",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-169",
+      "to": "SC-045",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-169",
+      "to": "SC-047",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-169",
+      "to": "SC-060",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-169",
+      "to": "SC-083",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-026",
+      "to": "SC-170",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-170",
+      "to": "SC-048",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-170",
+      "to": "SC-055",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-170",
+      "to": "SC-087",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-027",
+      "to": "SC-171",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-171",
+      "to": "SC-047",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-171",
+      "to": "SC-051",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-171",
+      "to": "SC-055",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-028",
+      "to": "SC-172",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-172",
+      "to": "SC-084",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-172",
+      "to": "SC-085",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-172",
+      "to": "SC-082",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-029",
+      "to": "SC-173",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-173",
+      "to": "SC-086",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-173",
+      "to": "SC-087",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-173",
+      "to": "SC-088",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-173",
+      "to": "SC-130",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "REF-FRONT-030",
+      "to": "SC-174",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "REF-FRONT-031",
+      "to": "SC-174",
+      "type": "documente_mécanisme_ou_limite"
+    },
+    {
+      "from": "SC-174",
+      "to": "SC-009",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-174",
+      "to": "SC-086",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-174",
+      "to": "SC-049",
+      "type": "contexte_non_causal"
+    },
+    {
+      "from": "SC-174",
+      "to": "SC-047",
+      "type": "contexte_non_causal"
+    }
+  ]
+}
