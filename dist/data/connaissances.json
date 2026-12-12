@@ -40,7 +40,8 @@
    "DROIT-2026-12-08",
    "ECONOMIE-IA-2026-12-08",
    "ECONOMIE-IA-2026-12-10",
-   "DROITS-ALGORITHMES-2026-12-10"
+   "DROITS-ALGORITHMES-2026-12-10",
+   "CAPACITES-IA-2026-12-12"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -344,6 +345,14 @@
     "objet": "Notation algorithmique des allocataires par la Cnaf, contestée devant le Conseil d'État (sources de la requérante, du Sénat et de l'Assemblée) ; surreprésentation des parents isolés marquée comme affirmation relayée.",
     "controle_des_passages": {
      "passage retrouvé": 12
+    }
+   },
+   {
+    "date": "2026-12-12",
+    "famille": "CAPACITES-IA-2026-12-12",
+    "objet": "Goût de recherche expérimental des modèles mesuré contre des experts humains (TasteVal, P-Zero Research, octobre et 24/11/2026) : Opus 5.5 à 2,3 fois la meilleure tentative d'expert, doublement en 3 mois depuis décembre 2025 ; 8 tâches faciles à vérifier.",
+    "controle_des_passages": {
+     "passage retrouvé": 7
     }
    }
   ]
@@ -10904,6 +10913,32 @@
    "date_derniere_verification": "2026-12-10",
    "familles_de_veille": "DROITS-ALGORITHMES-2026-12-10",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0412",
+   "titre": "TasteVal: Measuring the Experimental Research Taste of AI Systems Against Human Experts",
+   "auteurs": "Oliver Jaffe | Dane Sherburn",
+   "institutions": "P-Zero Research",
+   "date_publication": "2026-10-05",
+   "url": "https://pzeroresearch.com/work/tasteval/",
+   "doi": "",
+   "type": "prépublication et page de résultats d'un organisme d'évaluation (non relue par des pairs)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (modèles de pointe)",
+   "methodologie": "Banc d'essai de 8 tâches inédites de R&D en IA (curation de données de préentraînement, préentraînement et ajustement, modélisation des préférences, robustesse aux requêtes adverses). Le modèle évalué conçoit les expériences et interprète les résultats ; un agent de code fixe les exécute sur un GPU H100 (40 heures de GPU ou 120 heures au plus). Le « goût » est mesuré en efficacité de calcul : un modèle qui atteint le score des experts avec deux fois moins de calcul expérimental a un multiplicateur de 2. 20 modèles sortis de 2023 à 2026 ; référence = meilleure tentative de 24 experts récemment passés par OpenAI, Google DeepMind, NVIDIA, Microsoft Research.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Opus 5.5 dépasse la référence experte : multiplicateur de calcul de 2,3 (intervalle de confiance à 95 % : 1,15 à 4,37), pour environ 1/30 du coût moyen d'une tentative d'expert. [mesuré] Le multiplicateur des modèles de pointe double environ tous les 3,0 mois depuis décembre 2025 (1,7 à 5,0), contre tous les 14 mois de 2023 à décembre 2025. [mesuré] Mesurée en performance finale normalisée, la progression ne montre pas de rupture de tendance (doublement en 14,6 mois). [extrapolation des auteurs, pas une prévision] Dans le modèle de l'AI Futures Project, la probabilité d'une singularité par le seul goût de recherche passerait de 51 % à 88 %.",
+   "limites_methodologiques": "8 tâches d'apprentissage automatique, rapides et peu coûteuses à vérifier, donc les plus faciles à optimiser pour les laboratoires ; référence humaine = meilleure tentative de 24 experts (au moins deux par tâche), sans chercheurs de tout premier rang ; ne mesure pas le choix des problèmes à étudier ; tâches non publiées (impossible à rejouer de l'extérieur) ; article non relu par des pairs ; sollicitation des modèles limitée, ce qui peut au contraire sous-estimer leur niveau.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC | ACT-LAB-OPENAI | ACT-LAB-GDM",
+   "scenarios_associes": "SC-001 | SC-005",
+   "statut_acces": "acquis (page et résumé lus ; article complet non relu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-12",
+   "familles_de_veille": "CAPACITES-IA-2026-12-12",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -20047,6 +20082,39 @@
    "nature": "affirmation associative relayée",
    "passage": "isolées représenteraient plus d'un tiers des contrôles effectués par les caisses d'allocations familiales, alors qu'elles ne représentent que 12 % des foyers allocataires.",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0412",
+   "grandeur": "Multiplicateur de calcul expérimental du meilleur modèle (Opus 5.5) par rapport à la meilleure tentative d'expert humain",
+   "valeur": "2,3 (IC 95 % : 1,15 à 4,37)",
+   "unite": "fois",
+   "territoire": "mondial (8 tâches de R&D en IA)",
+   "periode": "octobre 2026",
+   "nature": "mesuré (banc d'essai)",
+   "passage": "Opus 5.5, significantly exceeds our human baseline with a compute multiplier of 2.30x (95% CI 1.15-4.37x)",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0412",
+   "grandeur": "Temps de doublement du goût de recherche expérimental des modèles de pointe",
+   "valeur": "3,0 depuis décembre 2025 (IC 95 % : 1,7 à 5,0) ; 14 de 2023 à décembre 2025",
+   "unite": "mois",
+   "territoire": "mondial (8 tâches de R&D en IA)",
+   "periode": "2023-2026",
+   "nature": "mesuré (banc d'essai)",
+   "passage": "doubled approximately every 3.0 months since December 2025 (95% CI 1.7-5.0), up from every 14 months between 2023 and December 2025",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0412",
+   "grandeur": "Temps de doublement de la performance finale normalisée des modèles de pointe (sans rupture de tendance)",
+   "valeur": "14,6",
+   "unite": "mois",
+   "territoire": "mondial (8 tâches de R&D en IA)",
+   "periode": "2023-2026",
+   "nature": "mesuré (banc d'essai)",
+   "passage": "Measured by final normalized performance, frontier models show no trend break, doubling every 14.6 months.",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -25353,6 +25421,18 @@
    "scenario": "SC-067",
    "lien": "documente",
    "explication": "Surreprésentation des mères isolées dans les contrôles des CAF, affirmation associative relayée à l'Assemblée."
+  },
+  {
+   "document": "DOC-VEI-0412",
+   "scenario": "SC-001",
+   "lien": "renforce",
+   "explication": "Le goût de recherche expérimental, jugé jusqu'ici en retrait des experts, est mesuré au-dessus d'eux sur 8 tâches, avec une accélération depuis décembre 2025."
+  },
+  {
+   "document": "DOC-VEI-0412",
+   "scenario": "SC-005",
+   "lien": "renforce",
+   "explication": "Le goût de recherche, goulot attendu une fois le code automatisé, double tous les 3 mois depuis décembre 2025 sur ce banc d'essai."
   }
  ],
  "acteurs_connaissances": [
