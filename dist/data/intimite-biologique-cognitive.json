@@ -1,0 +1,343 @@
+{
+  "id": "DOS-BIOCOG-2026-12-12",
+  "title": "L’intimité biologique et cognitive face à l’IA",
+  "date": "2026-12-12",
+  "status": "dossier prospectif complémentaire, à consolider dans V13 ; non classé",
+  "author": "Bascule IA — Clément RICHIN",
+  "analysis_by": "ChatGPT GPT-6.2 (OpenAI)",
+  "scope": "Sources publiques primaires, résumés et démonstrations consultés ; manuscrit Meta non audité intégralement, pas de validation indépendante du nouveau décodeur.",
+  "sources": [
+    {
+      "id": "N1",
+      "title": "Careil et al. (Meta FAIR et partenaires), Brain Perception Decoder, 2026",
+      "url": "https://github.com/facebookresearch/brain-perception-decoder",
+      "scope": "Manuscrit et résumé du dépôt, code annoncé après acceptation. Reconstructions approximatives de 30 s d’IRMf pendant le visionnage de films ; ne démontre ni lecture libre de pensée ni usage à distance.",
+      "consulted": "2026-12-12"
+    },
+    {
+      "id": "N2",
+      "title": "Meta FAIR, démonstration Brain Perception Decoder, 2026",
+      "url": "https://aidemos.atmeta.com/brain-perception-decoder",
+      "scope": "Quatre participants ; exemples de vidéo, sons et langage. Démonstration du producteur, exemples non représentatifs à eux seuls.",
+      "consulted": "2026-12-12"
+    },
+    {
+      "id": "N3",
+      "title": "Meta FAIR, Universal Brain Model, 2026",
+      "url": "https://aidemos.atmeta.com/universal-brain/",
+      "scope": "113 000 heures, 526 études, plus de 35 000 personnes ; cinq modalités. Le classement d’image à 15,9 % en premier sur 100 candidats (hasard 1 %) n’est pas une reconstruction exacte. Corpus de préentraînement, pas une cohorte de validation du décodeur.",
+      "consulted": "2026-12-12"
+    },
+    {
+      "id": "N4",
+      "title": "Tang, LeBel, Jain et Huth, Nature Neuroscience, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37127759/",
+      "scope": "Article évalué par les pairs : langage perçu et imaginé, IRMf. Coopération nécessaire à l’entraînement et à l’application dans ce protocole.",
+      "consulted": "2026-12-12"
+    },
+    {
+      "id": "N5",
+      "title": "Card et al., NEJM, 14 août 2024",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2314132",
+      "scope": "Une personne atteinte de SLA, implant intracortical ; 97,5 % de précision rapportée après entraînement, environ 32 mots/minute, plus de 248 h de conversation. Cas unique, pas une performance populationnelle.",
+      "consulted": "2026-12-12"
+    },
+    {
+      "id": "N6",
+      "title": "Torrente-Rodríguez et al., Matter, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32266329/",
+      "scope": "Étude pilote : mesure du cortisol dans la sueur et corrélation avec le sérum. Le cortisol n’identifie pas un état mental spécifique.",
+      "consulted": "2026-12-12"
+    },
+    {
+      "id": "N7",
+      "title": "Effects of psychological stress on the emission of volatile organic compounds from the skin, 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38538690/",
+      "scope": "Étude de 35 femmes, composés volatils cutanés ; origines possibles multiples (cosmétiques, corps/microbiote, environnement, alimentation). Pas de détecteur universel de stress.",
+      "consulted": "2026-12-12"
+    },
+    {
+      "id": "N8",
+      "title": "IEEE Access, Volatile Organic Compounds for Stress Detection, 2026",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11712258",
+      "scope": "Revue de portée et étude exploratoire : 12 études retenues, hétérogénéité, méthodes surtout de laboratoire. Résumé consulté.",
+      "consulted": "2026-12-12"
+    },
+    {
+      "id": "N9",
+      "title": "UNESCO, Recommandation sur l’éthique des neurotechnologies, 11 novembre 2025",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-neurotechnology",
+      "scope": "Paragraphes 17–18, 118–131 : données neuronales et indirectes, vie privée mentale, protection des élèves et travailleurs. Recommandation internationale, pas une interdiction directement applicable partout.",
+      "consulted": "2026-12-12"
+    },
+    {
+      "id": "N10",
+      "title": "Union européenne, règlement IA, article 5(1)(f)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689",
+      "scope": "Interdiction de l’inférence des émotions dans les lieux de travail et établissements d’enseignement, exception médicale ou de sécurité. Le considérant 18 distingue fatigue et émotions.",
+      "consulted": "2026-12-12"
+    },
+    {
+      "id": "N11",
+      "title": "Union européenne, RGPD, articles 5, 6, 9, 22, 35",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "scope": "Finalité, minimisation, licéité, catégories particulières selon la nature/finalité, décisions exclusivement automatisées significatives et analyse d’impact selon les conditions légales.",
+      "consulted": "2026-12-12"
+    }
+  ],
+  "events": [
+    {
+      "id": "BIOCOG-01",
+      "title": "Accès médical à la parole assistée par implant",
+      "territory": "Monde",
+      "population": "Personnes atteintes de paralysie sévère ou SLA",
+      "deadline": "2030-12-31",
+      "threshold": "Au moins une autorisation de mise sur le marché par FDA ou autorité compétente UE d’une interface neurale destinée à restituer une communication ouverte",
+      "conditions": "Bénéfice clinique, sécurité et financement suffisants ; essais prospectifs",
+      "resolution": "Décision publique d’autorisation et indication officielle (pas une simple autorisation d’essai)",
+      "estimation": {
+        "central_pct": 70,
+        "range_pct": [
+          45,
+          85
+        ],
+        "confidence": "moyenne",
+        "date": "2026-12-12",
+        "estimator": "ChatGPT GPT-6.2 (OpenAI)",
+        "calibrated": false,
+        "base_rate": null,
+        "rationale": "Précédent N5 et besoins cliniques ; absence de taux de base comparable, risques chirurgicaux et durabilité."
+      },
+      "signals": "Essais multicentriques, qualité de vie, effets indésirables, autorisations",
+      "impacts": "Restauration de l’autonomie ; coût, accès inégal, dépendance fournisseur.",
+      "impact_magnitude": null,
+      "ai_attributable_share": null,
+      "sources": [
+        "N5",
+        "N4",
+        "N9"
+      ]
+    },
+    {
+      "id": "BIOCOG-02",
+      "title": "Décodage portable de catégories visuelles sans calibration individuelle longue",
+      "territory": "Monde",
+      "population": "Adultes volontaires, EEG ou MEG portable",
+      "deadline": "2030-12-31",
+      "threshold": "Deux équipes indépendantes obtiennent ≥70 % de précision sur 10 catégories équilibrées, ≥100 participants au total, test sur individus jamais vus, calibration ≤15 min",
+      "conditions": "Capteurs portables assez informatifs et protocole évitant fuites de données",
+      "resolution": "Deux publications évaluées par les pairs avec protocole et résultats reproductibles",
+      "estimation": {
+        "central_pct": 40,
+        "range_pct": [
+          20,
+          65
+        ],
+        "confidence": "faible",
+        "date": "2026-12-12",
+        "estimator": "ChatGPT GPT-6.2 (OpenAI)",
+        "calibrated": false,
+        "base_rate": null,
+        "rationale": "N3 suggère transfert ; perte d’information, artefacts et changement de domaine ; MEG de laboratoire exclue."
+      },
+      "signals": "Résultats hors laboratoire, réplication, comparaison avec modèles sans signal",
+      "impacts": "Interfaces accessibles ; inférence de catégories limitée et erreurs.",
+      "impact_magnitude": null,
+      "ai_attributable_share": null,
+      "sources": [
+        "N1",
+        "N3",
+        "N4"
+      ]
+    },
+    {
+      "id": "BIOCOG-03",
+      "title": "Commercialisation d’un service grand public combinant signaux physiologiques et inférences",
+      "territory": "UE ou États-Unis",
+      "population": "Adultes consommateurs",
+      "deadline": "2030-12-31",
+      "threshold": "Au moins un produit commercial disponible combinant signal neural ou chimique et un autre canal physiologique pour proposer un score individuel d’état interne",
+      "conditions": "Capteurs stables et modèle économique viable ; conformité locale",
+      "resolution": "Documentation produit publique, achat possible, deux modalités et score explicites ; ne valide pas l’exactitude",
+      "estimation": {
+        "central_pct": 75,
+        "range_pct": [
+          50,
+          90
+        ],
+        "confidence": "faible",
+        "date": "2026-12-12",
+        "estimator": "ChatGPT GPT-6.2 (OpenAI)",
+        "calibrated": false,
+        "base_rate": null,
+        "rationale": "Précédents de capteurs et services de bien-être, N6–N8 ; aucune série d’adoption comparable ni validation de fusion."
+      },
+      "signals": "Produits vendus, études de terrain indépendantes, taux d’abandon",
+      "impacts": "Aide au suivi volontaire ; fausse certitude, fuite de données, extension des finalités.",
+      "impact_magnitude": null,
+      "ai_attributable_share": null,
+      "sources": [
+        "N3",
+        "N6",
+        "N7",
+        "N8",
+        "N9"
+      ]
+    },
+    {
+      "id": "BIOCOG-04",
+      "title": "Sanction ou décision publique liée à un usage coercitif de l’inférence biologique ou neurale",
+      "territory": "UE",
+      "population": "Travailleurs, élèves, assurés ou consommateurs",
+      "deadline": "2030-12-31",
+      "threshold": "Au moins une décision publique d’une autorité de contrôle ou juridiction constatant un manquement lié à une inférence d’état mental utilisant des données neurales ou chimiques",
+      "conditions": "Déploiement effectif, plainte ou contrôle, qualification juridique applicable",
+      "resolution": "Décision motivée publiée ; exclut les annonces d’enquête et les systèmes seulement audio/vidéo",
+      "estimation": {
+        "central_pct": 35,
+        "range_pct": [
+          15,
+          60
+        ],
+        "confidence": "faible",
+        "date": "2026-12-12",
+        "estimator": "ChatGPT GPT-6.2 (OpenAI)",
+        "calibrated": false,
+        "base_rate": null,
+        "rationale": "N9–N11 donnent des leviers, mais pas de fréquence de base pour ces modalités ; interdiction pouvant freiner l’adoption, sous-déclaration possible."
+      },
+      "signals": "Plaintes, enquêtes CNIL, décisions de justice, audits publics",
+      "impacts": "Protection des personnes ; discrimination et préjudices possibles avant sanction.",
+      "impact_magnitude": null,
+      "ai_attributable_share": null,
+      "sources": [
+        "N9",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "BIOCOG-05",
+      "title": "Reconstruction non invasive d’un souvenir autobiographique inédit sans coopération active",
+      "territory": "Monde",
+      "population": "Adultes volontaires pour la recherche, sans coopération active pendant le décodage",
+      "deadline": "2035-12-31",
+      "threshold": "Deux laboratoires indépendants reconstruisent des détails vérifiables d’événements autobiographiques non présentés pendant l’enregistrement ; tests préenregistrés en aveugle sur ≥50 personnes au total, supérieurs à un modèle sans signal et aux indices contextuels",
+      "conditions": "Décodeur généralisable, vérité de référence indépendante, éthique et consentement à la recherche",
+      "resolution": "Deux publications indépendantes répondant à tous les critères ; les scènes regardées et les souvenirs suggérés ne comptent pas",
+      "estimation": {
+        "central_pct": 10,
+        "range_pct": [
+          0,
+          25
+        ],
+        "confidence": "faible",
+        "date": "2026-12-12",
+        "estimator": "ChatGPT GPT-6.2 (OpenAI)",
+        "calibrated": false,
+        "base_rate": null,
+        "rationale": "N1 concerne la perception ; N4 exige coopération dans son protocole ; aucun précédent proche. Limite majeure : vérification des détails sans confondre hallucination et souvenir."
+      },
+      "signals": "Réplication de tâches de rappel, contrôles contre le contexte et modèles sans signal",
+      "impacts": "Applications cliniques hypothétiques ; risque grave pour intimité et justice, même si les reconstructions sont fausses.",
+      "impact_magnitude": null,
+      "ai_attributable_share": null,
+      "sources": [
+        "N1",
+        "N3",
+        "N4",
+        "N9"
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "role": "Chercheurs et fabricants",
+      "examples": "Careil, King, Huth, Tang ; Card, Stavisky, Brandman ; équipes capteurs chimiques",
+      "levers": "Publier protocoles, limites, tests externes, résultats négatifs ; fournir retrait du consentement et sécurité ; aucune accusation ni engagement individuel inféré."
+    },
+    {
+      "role": "Hôpitaux et autorités de dispositifs médicaux",
+      "examples": "CHU, ANSM, FDA et organismes compétents",
+      "levers": "Indication clinique, consentement, surveillance des implants, bénéfice patient et accès équitable ; validation indépendante."
+    },
+    {
+      "role": "Employeurs et établissements scolaires",
+      "examples": "Directions, DPO, CSE, représentants des élèves et familles",
+      "levers": "Ne pas déployer l’inférence d’émotions interdite ; refuser le scoring de performance biologique ; alternatives sans pénalité ; aide pédagogique volontaire légitime et évaluée."
+    },
+    {
+      "role": "Entreprises de consommation et assureurs",
+      "examples": "Responsables de traitement, éditeurs, assureurs",
+      "levers": "Minimisation, pas de réutilisation incompatible, éviter discrimination et conditionnement de l’accès ; audit, effacement et contestation."
+    },
+    {
+      "role": "Régulateurs et législateurs",
+      "examples": "CNIL et homologues, autorités IA, Parlement, juridictions",
+      "levers": "Contrôle, sanctions selon compétence, clarification des neurodonnées indirectes, interdiction ou encadrement ciblé, recours effectif."
+    },
+    {
+      "role": "Citoyens et associations",
+      "examples": "Patients, salariés, parents, associations de défense des droits",
+      "levers": "Demander finalité, données et durée ; choisir une alternative ; signaler les abus ; participer aux choix collectifs. La charge de la preuve ne doit pas reposer sur l’individu."
+    }
+  ],
+  "related_scenarios": [
+    {
+      "id": "SC-037",
+      "title": "Fusion cerveau informatique"
+    },
+    {
+      "id": "SC-038",
+      "title": "Interfaces cérébrales"
+    },
+    {
+      "id": "SC-040",
+      "title": "Numérisation esprit (hypothèse beaucoup plus spéculative)"
+    },
+    {
+      "id": "SC-067",
+      "title": "Surveillance"
+    },
+    {
+      "id": "SC-078",
+      "title": "Crise vérité"
+    },
+    {
+      "id": "SC-151",
+      "title": "Cryptographie et confidentialité"
+    }
+  ],
+  "causal_chain": [
+    "Mesurer un signal physique (IRMf, EEG, MEG, iEEG, fNIRS, sueur, composés volatils)",
+    "Contrôler qualité, provenance et consentement ; extraire caractéristiques",
+    "Apprendre une association entre signaux et références, éventuellement fusionner plusieurs modalités",
+    "Produire une estimation probabiliste ou une reconstruction générative, non une observation directe de la pensée",
+    "Décider ou agir : assistance choisie, service commercial, évaluation institutionnelle",
+    "Conséquences : autonomie, santé, discrimination, perte de confidentialité ; rétroaction vers collecte accrue"
+  ],
+  "limits": [
+    "Une hormone n’est pas nécessairement volatile ; cortisol dans la sueur ≠ reniflage à distance.",
+    "La perception de scènes, la parole intentionnelle et le souvenir libre sont des tâches différentes.",
+    "Une IA peut générer un résultat plausible mais faux ; la confiance visuelle n’est pas une preuve.",
+    "La fusion neurale/chimique est une hypothèse : aucune démonstration intégrée validée dans les sources consultées.",
+    "Pas de fréquence de base robuste, probabilités de jugement non calibrées, non additives, aucune probabilité conjointe ni ampleur populationnelle estimée.",
+    "Aucun usage coercitif n’est attribué aux chercheurs cités."
+  ],
+  "review": {
+    "next": "2027-06-30",
+    "raise": [
+      "réplication indépendante",
+      "validation hors laboratoire",
+      "dispositif autorisé",
+      "mesures de diffusion ou décisions publiques"
+    ],
+    "lower": [
+      "échec de réplication",
+      "performances expliquées par le contexte",
+      "contre-indications ou restrictions",
+      "absence d’adoption"
+    ],
+    "resolution": "Vérifier aux échéances les critères exacts ; à défaut de données, non résolu, et non zéro."
+  }
+}
