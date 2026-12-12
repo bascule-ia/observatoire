@@ -11662,8 +11662,12 @@
         "as_stated": "risque existentiel d'environ 1 sur 6 ce siècle, dont 1 sur 10 dû à l'IA",
         "stated_by": "auteur, à relire"
       },
-      "signals": [],
-      "counterevidence": [],
+      "signals": [
+        "2026-12-12 · Témoignage, pas une mesure : Barack Obama raconte qu'en 2015, Elon Musk lui a demandé une rencontre à la Maison Blanche pour l'avertir que « l'IA générale arrive et, si nous ne faisons rien maintenant, elle va détruire l'humanité » ; il le juge « sincère ». Sam Altman, aux débuts d'OpenAI, puis Dario Amodei lui ont fait part d'inquiétudes semblables : « ce n'est pas une ruse ». Musk répond avoir demandé une agence de régulation de la sûreté de l'IA. — Barack Obama, The Ezra Klein Show (New York Times), extraits cités par Business Insider et Gizmodo (09/12/2026)"
+      ],
+      "counterevidence": [
+        "2026-12-12 · Limites : souvenir rapporté onze ans après, sans archive publique de la rencontre ; propos connus par des extraits de presse, l'épisode n'a pas été écouté. Obama relève lui-même que ceux qui alertent le plus sur les risques sont aussi ceux qui accélèrent le développement : une inquiétude déclarée ne mesure pas le risque. — Business Insider (09/12/2026)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -11672,7 +11676,17 @@
       "title_fr": "Catastrophe existentielle",
       "title_en": null,
       "author_type": "external_lead",
-      "secondary_sources": [],
+      "secondary_sources": [
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/obama-says-musk-altman-amodei-084301299.html",
+          "author": "Business Insider (Natalie Musumeci)",
+          "title": "Obama says Musk, Altman, and Amodei warned him years ago about AI's dangers",
+          "date": "2026-12-09",
+          "reading": "presse",
+          "consulted": "2026-12-12",
+          "note": "Lu. Extraits de The Ezra Klein Show ; épisode audio non écouté. Citations recoupées dans Gizmodo (09/12/2026)."
+        }
+      ],
       "tracking": [
         {
           "date": "2026-11-24",
@@ -11697,6 +11711,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, probability, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-12",
+          "by": "Claude (Anthropic), ajout demandé par Clément le 12/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (témoignage d'Obama : avertissements de Musk, Altman et Amodei)"
         }
       ],
       "audit": {
@@ -11737,10 +11756,12 @@
       "horizon": null,
       "signals": [
         "2026-12-05 · L'affaiblissement de la surveillabilité des agents réduit une des principales protections contre des comportements non autorisés. — How AI systems are becoming harder to monitor (AI Security Institute (Royaume-Uni), 2026-12-02 ; DOC-VEI-0280)",
-        "2026-12-07 · Le MI6 demande trois choses aux laboratoires, de la Silicon Valley à Shanghai : des tests indépendants avant la sortie, pas après, y compris pour les modèles ouverts (« un modèle publié ne se rappelle pas ») ; la priorité aux défenseurs quand un modèle a une capacité offensive sérieuse ; un humain responsable au point de décision, l'autonomie accordée par paliers. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
+        "2026-12-07 · Le MI6 demande trois choses aux laboratoires, de la Silicon Valley à Shanghai : des tests indépendants avant la sortie, pas après, y compris pour les modèles ouverts (« un modèle publié ne se rappelle pas ») ; la priorité aux défenseurs quand un modèle a une capacité offensive sérieuse ; un humain responsable au point de décision, l'autonomie accordée par paliers. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)",
+        "2026-12-12 · Témoignage, pas une mesure : Barack Obama raconte qu'en 2015, Elon Musk lui a demandé une rencontre à la Maison Blanche pour l'avertir que « l'IA générale arrive et, si nous ne faisons rien maintenant, elle va détruire l'humanité » ; il le juge « sincère ». Sam Altman, aux débuts d'OpenAI, puis Dario Amodei lui ont fait part d'inquiétudes semblables : « ce n'est pas une ruse ». Musk répond avoir demandé une agence de régulation de la sûreté de l'IA. — Barack Obama, The Ezra Klein Show (New York Times), extraits cités par Business Insider et Gizmodo (09/12/2026)"
       ],
       "counterevidence": [
-        "2026-12-07 · Les dirigeants des laboratoires de pointe se sont engagés à garder une supervision humaine, engagement que le MI6 salue en demandant qu'il devienne concret ; le Royaume-Uni veut en faire un chantier de sa présidence du G20 en 2027. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)"
+        "2026-12-07 · Les dirigeants des laboratoires de pointe se sont engagés à garder une supervision humaine, engagement que le MI6 salue en demandant qu'il devienne concret ; le Royaume-Uni veut en faire un chantier de sa présidence du G20 en 2027. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)",
+        "2026-12-12 · Limites : souvenir rapporté onze ans après, sans archive publique de la rencontre ; propos connus par des extraits de presse, l'épisode n'a pas été écouté. Obama relève lui-même que ceux qui alertent le plus sur les risques sont aussi ceux qui accélèrent le développement : une inquiétude déclarée ne mesure pas le risque. — Business Insider (09/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -11786,6 +11807,15 @@
           "reading": "primaire",
           "consulted": "2026-12-07",
           "note": "Texte intégral lu sur GOV.UK. Déclaration d'un service de renseignement : avertissement et demandes, aucune mesure publiée."
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/obama-says-musk-altman-amodei-084301299.html",
+          "author": "Business Insider (Natalie Musumeci)",
+          "title": "Obama says Musk, Altman, and Amodei warned him years ago about AI's dangers",
+          "date": "2026-12-09",
+          "reading": "presse",
+          "consulted": "2026-12-12",
+          "note": "Lu. Extraits de The Ezra Klein Show ; épisode audio non écouté. Citations recoupées dans Gizmodo (09/12/2026)."
         }
       ],
       "tracking": [
@@ -11817,6 +11847,11 @@
           "date": "2026-12-07",
           "by": "Claude (Anthropic), discours de la cheffe du MI6 transmis par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (discours MI6, Doha)"
+        },
+        {
+          "date": "2026-12-12",
+          "by": "Claude (Anthropic), ajout demandé par Clément le 12/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (témoignage d'Obama : avertissements de Musk, Altman et Amodei)"
         }
       ],
       "audit": {
@@ -22419,6 +22454,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), vérification demandée par Clément le 12/12/2026, par PR",
       "summary": "SC-001, SC-005 : goût de recherche expérimental des modèles mesuré contre des experts humains (TasteVal : Opus 5.5 à 2,3 fois, doublement en 3 mois depuis décembre 2025), avec ses limites (8 tâches faciles à vérifier, pas de rupture en performance finale). Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-12",
+      "version": "0.5",
+      "by": "Claude (Anthropic), ajout demandé par Clément le 12/12/2026, par PR",
+      "summary": "SC-098, SC-097 : témoignage de Barack Obama (The Ezra Klein Show, 09/12/2026) : Musk l'a averti en 2015 que l'IA générale pourrait détruire l'humanité, avertissements semblables d'Altman et d'Amodei ; témoignage, pas une mesure. Aucune probabilité changée."
     }
   ],
   "ranking": {
