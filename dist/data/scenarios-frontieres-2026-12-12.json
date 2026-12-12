@@ -525,11 +525,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Intervention sur tâches plus variées, sécurité et autonomie."
+          "hypothese": "Intervention sur tâches plus variées, sécurité et autonomie.",
+          "id": "SC-152-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Erreurs physiques, dépendance, déplacement de tâches."
+          "hypothese": "Erreurs physiques, dépendance, déplacement de tâches.",
+          "id": "SC-152-N1"
         }
       ],
       "event_proposed": "D'ici fin 2032, publication d'essais indépendants sur trois sites ou flottes, en conditions nouvelles, avec intervention humaine, erreurs et coût/heure mesurés.",
@@ -549,7 +551,14 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-UCL",
+        "ACT-FRONT-DEEPMIND",
+        "ACT-FRONT-WEF"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-152"
     },
     {
       "id": "SC-153",
@@ -579,11 +588,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Cycles de recherche plus courts, accès à l'expérimentation."
+          "hypothese": "Cycles de recherche plus courts, accès à l'expérimentation.",
+          "id": "SC-153-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Résultats non reproductibles, dépendance instrumentale, biosécurité."
+          "hypothese": "Résultats non reproductibles, dépendance instrumentale, biosécurité.",
+          "id": "SC-153-N1"
         }
       ],
       "event_proposed": "D'ici fin 2032, trois laboratoires indépendants publient coût et délai par résultat reproduit, face à une référence humaine.",
@@ -600,7 +611,13 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-BERKELEY",
+        "ACT-FRONT-LIVERPOOL"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-153"
     },
     {
       "id": "SC-154",
@@ -630,11 +647,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Fuites détectées, qualité et gaspillage réduits."
+          "hypothese": "Fuites détectées, qualité et gaspillage réduits.",
+          "id": "SC-154-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Faux rejets, dérive, panne silencieuse ; pas de remplacement d'une alarme certifiée."
+          "hypothese": "Faux rejets, dérive, panne silencieuse ; pas de remplacement d'une alarme certifiée.",
+          "id": "SC-154-N1"
         }
       ],
       "event_proposed": "D'ici fin 2031, trois déploiements publient erreurs, coût, latence et maintenance face à méthode de référence.",
@@ -653,7 +672,16 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-WILTSCHKO",
+        "ACT-FRONT-MAINLAND",
+        "ACT-FRONT-BOSCH"
+      ],
+      "measurement_ids": [
+        "Q-FRONT-001"
+      ],
+      "event_id": "EVT-PROP-SC-154"
     },
     {
       "id": "SC-155",
@@ -680,11 +708,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Examens moins invasifs et accès plus précoce."
+          "hypothese": "Examens moins invasifs et accès plus précoce.",
+          "id": "SC-155-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Surdiagnostic, faux négatifs, anxiété et inégalités."
+          "hypothese": "Surdiagnostic, faux négatifs, anxiété et inégalités.",
+          "id": "SC-155-N1"
         }
       ],
       "event_proposed": "D'ici fin 2033, indication autorisée et essai prospectif multicentrique montrant un bénéfice clinique du triage.",
@@ -702,7 +732,22 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-WILTSCHKO",
+        "ACT-FRONT-MAINLAND"
+      ],
+      "measurement_ids": [
+        "Q-FRONT-001",
+        "Q-FRONT-007",
+        "Q-FRONT-008",
+        "Q-FRONT-009",
+        "Q-FRONT-010",
+        "Q-FRONT-011",
+        "Q-FRONT-012",
+        "Q-FRONT-013"
+      ],
+      "event_id": "EVT-PROP-SC-155"
     },
     {
       "id": "SC-156",
@@ -731,11 +776,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Suivi ciblé de santé, fertilité et stress."
+          "hypothese": "Suivi ciblé de santé, fertilité et stress.",
+          "id": "SC-156-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Données reproductives sensibles, fausse interprétation."
+          "hypothese": "Données reproductives sensibles, fausse interprétation.",
+          "id": "SC-156-N1"
         }
       ],
       "event_proposed": "D'ici fin 2033, indication autorisée pour un dispositif multihormonal, validation longitudinale indépendante contre référence appropriée.",
@@ -754,7 +801,18 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-GAO",
+        "ACT-FRONT-TU",
+        "ACT-FRONT-UCSD",
+        "ACT-FRONT-WEF"
+      ],
+      "measurement_ids": [
+        "Q-FRONT-005",
+        "Q-FRONT-006"
+      ],
+      "event_id": "EVT-PROP-SC-156"
     },
     {
       "id": "SC-157",
@@ -784,11 +842,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Authentification volontaire et recherche physiologique."
+          "hypothese": "Authentification volontaire et recherche physiologique.",
+          "id": "SC-157-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Identification sans consentement, erreurs de profilage, discrimination."
+          "hypothese": "Identification sans consentement, erreurs de profilage, discrimination.",
+          "id": "SC-157-N1"
         }
       ],
       "event_proposed": "D'ici fin 2035, publication d'une étude indépendante multisite de biométrie olfactive hors période et d'un texte ou décision portant sur la collecte chimique personnelle.",
@@ -808,7 +868,19 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-WILSON",
+        "ACT-FRONT-WYATT",
+        "ACT-FRONT-TANAKA",
+        "ACT-FRONT-EU"
+      ],
+      "measurement_ids": [
+        "Q-FRONT-002",
+        "Q-FRONT-003",
+        "Q-FRONT-004"
+      ],
+      "event_id": "EVT-PROP-SC-157"
     },
     {
       "id": "SC-158",
@@ -835,11 +907,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Biodiversité, santé publique et recherche."
+          "hypothese": "Biodiversité, santé publique et recherche.",
+          "id": "SC-158-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Captation génétique non consentie et réidentification ; conclusions erronées."
+          "hypothese": "Captation génétique non consentie et réidentification ; conclusions erronées.",
+          "id": "SC-158-N1"
         }
       ],
       "event_proposed": "D'ici fin 2035, publication d'une décision réglementaire ou protocole de référence traitant explicitement de l'ADN humain collecté dans l'environnement.",
@@ -856,7 +930,13 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-WHITMORE",
+        "ACT-FRONT-EU"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-158"
     },
     {
       "id": "SC-159",
@@ -883,11 +963,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Détection de chutes, bâtiments efficaces, sécurité."
+          "hypothese": "Détection de chutes, bâtiments efficaces, sécurité.",
+          "id": "SC-159-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Surveillance sans caméra, faux signaux et intrusion."
+          "hypothese": "Surveillance sans caméra, faux signaux et intrusion.",
+          "id": "SC-159-N1"
         }
       ],
       "event_proposed": "D'ici fin 2032, trois déploiements Wi-Fi sensing évalués indépendamment, précision et erreurs publiées en occupation réelle.",
@@ -904,7 +986,13 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-IEEE",
+        "ACT-FRONT-WEF"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-159"
     },
     {
       "id": "SC-160",
@@ -931,11 +1019,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Triage et suivi à distance."
+          "hypothese": "Triage et suivi à distance.",
+          "id": "SC-160-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Biais de langue, âge et équipement ; inférences abusives."
+          "hypothese": "Biais de langue, âge et équipement ; inférences abusives.",
+          "id": "SC-160-N1"
         }
       ],
       "event_proposed": "D'ici fin 2033, validation externe multicentrique et indication clinique autorisée pour un biomarqueur vocal.",
@@ -952,7 +1042,12 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-EU"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-160"
     },
     {
       "id": "SC-161",
@@ -978,11 +1073,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Suivi et accès hors hôpital."
+          "hypothese": "Suivi et accès hors hôpital.",
+          "id": "SC-161-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Alarmes excessives, erreurs et surcharge des soins."
+          "hypothese": "Alarmes excessives, erreurs et surcharge des soins.",
+          "id": "SC-161-N1"
         }
       ],
       "event_proposed": "D'ici fin 2033, étude indépendante prospective démontrant bénéfice clinique d'un dispositif portable continu.",
@@ -999,7 +1096,13 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-UCSD",
+        "ACT-FRONT-XU"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-161"
     },
     {
       "id": "SC-162",
@@ -1032,11 +1135,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Alerte contextualisée et suivi individuel."
+          "hypothese": "Alerte contextualisée et suivi individuel.",
+          "id": "SC-162-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Surveillance, inférences erronées, fuite de données, pression commerciale ou RH."
+          "hypothese": "Surveillance, inférences erronées, fuite de données, pression commerciale ou RH.",
+          "id": "SC-162-N1"
         }
       ],
       "event_proposed": "D'ici fin 2035, service volontaire avec validation publique par usage, désactivation et contrôle des accès.",
@@ -1057,7 +1162,19 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-GAO",
+        "ACT-FRONT-TU",
+        "ACT-FRONT-UCSD",
+        "ACT-FRONT-XU",
+        "ACT-FRONT-EU"
+      ],
+      "measurement_ids": [
+        "Q-FRONT-005",
+        "Q-FRONT-006"
+      ],
+      "event_id": "EVT-PROP-SC-162"
     },
     {
       "id": "SC-163",
@@ -1086,11 +1203,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Maintenance, anticipation des incidents, coordination."
+          "hypothese": "Maintenance, anticipation des incidents, coordination.",
+          "id": "SC-163-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Propagation d'erreurs, dépendance réseau, captation de données."
+          "hypothese": "Propagation d'erreurs, dépendance réseau, captation de données.",
+          "id": "SC-163-N1"
         }
       ],
       "event_proposed": "D'ici fin 2033, trois systèmes multi-fabricants publient gains, disponibilité et erreurs face à des capteurs isolés.",
@@ -1108,7 +1227,16 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-IEEE",
+        "ACT-FRONT-IBM",
+        "ACT-FRONT-WEF"
+      ],
+      "measurement_ids": [
+        "Q-FRONT-014"
+      ],
+      "event_id": "EVT-PROP-SC-163"
     },
     {
       "id": "SC-164",
@@ -1134,11 +1262,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Accessibilité, communication assistée."
+          "hypothese": "Accessibilité, communication assistée.",
+          "id": "SC-164-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Confusion entre tentative de parole et pensée, confidentialité."
+          "hypothese": "Confusion entre tentative de parole et pensée, confidentialité.",
+          "id": "SC-164-N1"
         }
       ],
       "event_proposed": "D'ici fin 2035, un dispositif validé auprès d'utilisateurs cibles publie débit, taux d'erreur et fatigue en usage réel.",
@@ -1154,7 +1284,10 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-164"
     },
     {
       "id": "SC-165",
@@ -1180,11 +1313,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Architecture de calcul et recherche neuroscientifique."
+          "hypothese": "Architecture de calcul et recherche neuroscientifique.",
+          "id": "SC-165-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Statut éthique, variabilité, durée de vie, coût de maintenance."
+          "hypothese": "Statut éthique, variabilité, durée de vie, coût de maintenance.",
+          "id": "SC-165-N1"
         }
       ],
       "event_proposed": "D'ici fin 2040, réplication indépendante avec coût énergétique système, stabilité et comparaison à tâche égale.",
@@ -1200,7 +1335,12 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-INDIANA"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-165"
     },
     {
       "id": "SC-166",
@@ -1226,11 +1366,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Traitement de maladies rares ; nouvelle économie de production."
+          "hypothese": "Traitement de maladies rares ; nouvelle économie de production.",
+          "id": "SC-166-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Inégalités, coût, effets hors cible, suivi de long terme."
+          "hypothese": "Inégalités, coût, effets hors cible, suivi de long terme.",
+          "id": "SC-166-N1"
         }
       ],
       "event_proposed": "D'ici fin 2035, publication d'un programme multi-patients montrant délai, coût, sécurité et résultats du modèle individualisé.",
@@ -1246,7 +1388,12 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-CHOP"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-166"
     },
     {
       "id": "SC-167",
@@ -1273,11 +1420,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Traitements ciblés et durables."
+          "hypothese": "Traitements ciblés et durables.",
+          "id": "SC-167-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Variabilité biologique, sécurité, réversibilité et contrôle."
+          "hypothese": "Variabilité biologique, sécurité, réversibilité et contrôle.",
+          "id": "SC-167-N1"
         }
       ],
       "event_proposed": "D'ici fin 2038, autorisation et essai clinique comparatif pour une thérapie vivante programmable clairement définie.",
@@ -1294,7 +1443,13 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-CHOP",
+        "ACT-FRONT-WEF"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-167"
     },
     {
       "id": "SC-168",
@@ -1321,11 +1476,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "IA locale, efficacité énergétique et réduction de latence."
+          "hypothese": "IA locale, efficacité énergétique et réduction de latence.",
+          "id": "SC-168-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Précision, vieillissement, dépendance de fabrication."
+          "hypothese": "Précision, vieillissement, dépendance de fabrication.",
+          "id": "SC-168-N1"
         }
       ],
       "event_proposed": "D'ici fin 2035, deux systèmes commerciaux comparés indépendamment à qualité égale, joules/tâche et coût complet mesurés.",
@@ -1341,7 +1498,14 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-IBM"
+      ],
+      "measurement_ids": [
+        "Q-FRONT-014"
+      ],
+      "event_id": "EVT-PROP-SC-168"
     },
     {
       "id": "SC-169",
@@ -1369,11 +1533,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Masse et consommation potentiellement réduites."
+          "hypothese": "Masse et consommation potentiellement réduites.",
+          "id": "SC-169-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Crash, réparation, recyclage et coût ; risque de dépendance."
+          "hypothese": "Crash, réparation, recyclage et coût ; risque de dépendance.",
+          "id": "SC-169-N1"
         }
       ],
       "event_proposed": "D'ici fin 2038, certification d'une application structurelle et comparaison cycle de vie au système séparé.",
@@ -1390,7 +1556,13 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-CHALMERS",
+        "ACT-FRONT-WEF"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-169"
     },
     {
       "id": "SC-170",
@@ -1416,11 +1588,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Économies électriques, confort et résilience."
+          "hypothese": "Économies électriques, confort et résilience.",
+          "id": "SC-170-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Résultats dépendants du climat ; coûts de rénovation."
+          "hypothese": "Résultats dépendants du climat ; coûts de rénovation.",
+          "id": "SC-170-N1"
         }
       ],
       "event_proposed": "D'ici fin 2035, études multi-climats sur économies nettes annuelles et coût sur durée de vie.",
@@ -1436,7 +1610,12 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-STANFORD"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-170"
     },
     {
       "id": "SC-171",
@@ -1462,11 +1641,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Flexibilité et valorisation de batteries déjà présentes."
+          "hypothese": "Flexibilité et valorisation de batteries déjà présentes.",
+          "id": "SC-171-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Vieillissement, conflits entre transport et réseau, cybersécurité."
+          "hypothese": "Vieillissement, conflits entre transport et réseau, cybersécurité.",
+          "id": "SC-171-N1"
         }
       ],
       "event_proposed": "D'ici fin 2033, déploiements multi-marques publiant flexibilité réellement livrée, coûts et dégradation.",
@@ -1482,7 +1663,12 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-IEA"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-171"
     },
     {
       "id": "SC-172",
@@ -1508,11 +1694,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Diversification alimentaire et production locale potentielle."
+          "hypothese": "Diversification alimentaire et production locale potentielle.",
+          "id": "SC-172-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Coûts, énergie, réglementation, concentration et déplacement agricole."
+          "hypothese": "Coûts, énergie, réglementation, concentration et déplacement agricole.",
+          "id": "SC-172-N1"
         }
       ],
       "event_proposed": "D'ici fin 2035, deux filières publient coûts complets et impacts environnementaux comparés à un produit équivalent.",
@@ -1528,7 +1716,12 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-FAO"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-172"
     },
     {
       "id": "SC-173",
@@ -1555,11 +1748,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Vérification indépendante et réduction d'émissions si réponse."
+          "hypothese": "Vérification indépendante et réduction d'émissions si réponse.",
+          "id": "SC-173-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Angles morts, fausse attribution et réponse absente."
+          "hypothese": "Angles morts, fausse attribution et réponse absente.",
+          "id": "SC-173-N1"
         }
       ],
       "event_proposed": "D'ici fin 2032, publication de taux de notifications suivies d'une mitigation vérifiée et couverture mesurée.",
@@ -1575,7 +1770,12 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-UNEP"
+      ],
+      "measurement_ids": [],
+      "event_id": "EVT-PROP-SC-173"
     },
     {
       "id": "SC-174",
@@ -1603,11 +1803,13 @@
       "consequences": [
         {
           "sens": "positive",
-          "hypothese": "Planification énergie, météo, robotique et agriculture."
+          "hypothese": "Planification énergie, météo, robotique et agriculture.",
+          "id": "SC-174-P1"
         },
         {
           "sens": "negative",
-          "hypothese": "Mauvaise calibration, dépendance et échecs hors distribution."
+          "hypothese": "Mauvaise calibration, dépendance et échecs hors distribution.",
+          "id": "SC-174-N1"
         }
       ],
       "event_proposed": "D'ici fin 2033, essais opérationnels indépendants publiant calibration, coût, temps et gain décisionnel face au système de référence.",
@@ -1624,7 +1826,17 @@
       "added": {
         "date": "2026-12-12",
         "by": "GPT-6.2, demande de Clément"
-      }
+      },
+      "actor_ids": [
+        "ACT-FRONT-DEEPMIND"
+      ],
+      "measurement_ids": [
+        "Q-FRONT-015",
+        "Q-FRONT-016",
+        "Q-FRONT-017",
+        "Q-FRONT-018"
+      ],
+      "event_id": "EVT-PROP-SC-174"
     }
   ],
   "archives": [
@@ -2485,6 +2697,1691 @@
       "from": "SC-174",
       "to": "SC-047",
       "type": "contexte_non_causal"
+    },
+    {
+      "from": "ACT-FRONT-WILTSCHKO",
+      "to": "REF-FRONT-001",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-MAINLAND",
+      "to": "REF-FRONT-001",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-BOSCH",
+      "to": "REF-FRONT-002",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-WILSON",
+      "to": "REF-FRONT-005",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-WYATT",
+      "to": "REF-FRONT-006",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-GAO",
+      "to": "REF-FRONT-007",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-GAO",
+      "to": "REF-FRONT-008",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-TU",
+      "to": "REF-FRONT-007",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-TANAKA",
+      "to": "REF-FRONT-011",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-WHITMORE",
+      "to": "REF-FRONT-013",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-IEEE",
+      "to": "REF-FRONT-014",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-UCSD",
+      "to": "REF-FRONT-016",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-UCSD",
+      "to": "REF-FRONT-017",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-XU",
+      "to": "REF-FRONT-016",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-UCL",
+      "to": "REF-FRONT-018",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-INDIANA",
+      "to": "REF-FRONT-020",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-CHOP",
+      "to": "REF-FRONT-021",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-BERKELEY",
+      "to": "REF-FRONT-022",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-LIVERPOOL",
+      "to": "REF-FRONT-023",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-IBM",
+      "to": "REF-FRONT-024",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-CHALMERS",
+      "to": "REF-FRONT-025",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-STANFORD",
+      "to": "REF-FRONT-026",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-IEA",
+      "to": "REF-FRONT-027",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-FAO",
+      "to": "REF-FRONT-028",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-UNEP",
+      "to": "REF-FRONT-029",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-DEEPMIND",
+      "to": "REF-FRONT-030",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-DEEPMIND",
+      "to": "REF-FRONT-031",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-OECD",
+      "to": "REF-FRONT-033",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-EIC",
+      "to": "REF-FRONT-034",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-WEF",
+      "to": "REF-FRONT-032",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "ACT-FRONT-EU",
+      "to": "REF-FRONT-035",
+      "type": "affiliation_ou_contribution_documentée"
+    },
+    {
+      "from": "REF-FRONT-001",
+      "to": "Q-FRONT-001",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-005",
+      "to": "Q-FRONT-002",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-005",
+      "to": "Q-FRONT-003",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-005",
+      "to": "Q-FRONT-004",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-007",
+      "to": "Q-FRONT-005",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-008",
+      "to": "Q-FRONT-006",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-009",
+      "to": "Q-FRONT-007",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-009",
+      "to": "Q-FRONT-008",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-009",
+      "to": "Q-FRONT-009",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-009",
+      "to": "Q-FRONT-010",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-010",
+      "to": "Q-FRONT-011",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-010",
+      "to": "Q-FRONT-012",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-010",
+      "to": "Q-FRONT-013",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-024",
+      "to": "Q-FRONT-014",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-030",
+      "to": "Q-FRONT-015",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-030",
+      "to": "Q-FRONT-016",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-030",
+      "to": "Q-FRONT-017",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-030",
+      "to": "Q-FRONT-018",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-033",
+      "to": "Q-FRONT-019",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "REF-FRONT-034",
+      "to": "Q-FRONT-020",
+      "type": "mesure_rapportée"
+    },
+    {
+      "from": "ACT-FRONT-UCL",
+      "to": "SC-152",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-DEEPMIND",
+      "to": "SC-152",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-WEF",
+      "to": "SC-152",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-152",
+      "to": "EVT-PROP-SC-152",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-152",
+      "to": "SC-152-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-152",
+      "to": "SC-152-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-BERKELEY",
+      "to": "SC-153",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-LIVERPOOL",
+      "to": "SC-153",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-153",
+      "to": "EVT-PROP-SC-153",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-153",
+      "to": "SC-153-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-153",
+      "to": "SC-153-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-WILTSCHKO",
+      "to": "SC-154",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-MAINLAND",
+      "to": "SC-154",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-BOSCH",
+      "to": "SC-154",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-001",
+      "to": "SC-154",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "SC-154",
+      "to": "EVT-PROP-SC-154",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-154",
+      "to": "SC-154-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-154",
+      "to": "SC-154-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-WILTSCHKO",
+      "to": "SC-155",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-MAINLAND",
+      "to": "SC-155",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-001",
+      "to": "SC-155",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-007",
+      "to": "SC-155",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-008",
+      "to": "SC-155",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-009",
+      "to": "SC-155",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-010",
+      "to": "SC-155",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-011",
+      "to": "SC-155",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-012",
+      "to": "SC-155",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-013",
+      "to": "SC-155",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "SC-155",
+      "to": "EVT-PROP-SC-155",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-155",
+      "to": "SC-155-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-155",
+      "to": "SC-155-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-GAO",
+      "to": "SC-156",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-TU",
+      "to": "SC-156",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-UCSD",
+      "to": "SC-156",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-WEF",
+      "to": "SC-156",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-005",
+      "to": "SC-156",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-006",
+      "to": "SC-156",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "SC-156",
+      "to": "EVT-PROP-SC-156",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-156",
+      "to": "SC-156-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-156",
+      "to": "SC-156-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-WILSON",
+      "to": "SC-157",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-WYATT",
+      "to": "SC-157",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-TANAKA",
+      "to": "SC-157",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-EU",
+      "to": "SC-157",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-002",
+      "to": "SC-157",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-003",
+      "to": "SC-157",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-004",
+      "to": "SC-157",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "SC-157",
+      "to": "EVT-PROP-SC-157",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-157",
+      "to": "SC-157-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-157",
+      "to": "SC-157-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-WHITMORE",
+      "to": "SC-158",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-EU",
+      "to": "SC-158",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-158",
+      "to": "EVT-PROP-SC-158",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-158",
+      "to": "SC-158-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-158",
+      "to": "SC-158-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-IEEE",
+      "to": "SC-159",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-WEF",
+      "to": "SC-159",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-159",
+      "to": "EVT-PROP-SC-159",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-159",
+      "to": "SC-159-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-159",
+      "to": "SC-159-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-EU",
+      "to": "SC-160",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-160",
+      "to": "EVT-PROP-SC-160",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-160",
+      "to": "SC-160-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-160",
+      "to": "SC-160-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-UCSD",
+      "to": "SC-161",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-XU",
+      "to": "SC-161",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-161",
+      "to": "EVT-PROP-SC-161",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-161",
+      "to": "SC-161-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-161",
+      "to": "SC-161-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-GAO",
+      "to": "SC-162",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-TU",
+      "to": "SC-162",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-UCSD",
+      "to": "SC-162",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-XU",
+      "to": "SC-162",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-EU",
+      "to": "SC-162",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-005",
+      "to": "SC-162",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-006",
+      "to": "SC-162",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "SC-162",
+      "to": "EVT-PROP-SC-162",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-162",
+      "to": "SC-162-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-162",
+      "to": "SC-162-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-IEEE",
+      "to": "SC-163",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-IBM",
+      "to": "SC-163",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-WEF",
+      "to": "SC-163",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-014",
+      "to": "SC-163",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "SC-163",
+      "to": "EVT-PROP-SC-163",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-163",
+      "to": "SC-163-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-163",
+      "to": "SC-163-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "SC-164",
+      "to": "EVT-PROP-SC-164",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-164",
+      "to": "SC-164-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-164",
+      "to": "SC-164-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-INDIANA",
+      "to": "SC-165",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-165",
+      "to": "EVT-PROP-SC-165",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-165",
+      "to": "SC-165-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-165",
+      "to": "SC-165-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-CHOP",
+      "to": "SC-166",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-166",
+      "to": "EVT-PROP-SC-166",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-166",
+      "to": "SC-166-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-166",
+      "to": "SC-166-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-CHOP",
+      "to": "SC-167",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-WEF",
+      "to": "SC-167",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-167",
+      "to": "EVT-PROP-SC-167",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-167",
+      "to": "SC-167-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-167",
+      "to": "SC-167-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-IBM",
+      "to": "SC-168",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-014",
+      "to": "SC-168",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "SC-168",
+      "to": "EVT-PROP-SC-168",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-168",
+      "to": "SC-168-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-168",
+      "to": "SC-168-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-CHALMERS",
+      "to": "SC-169",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "ACT-FRONT-WEF",
+      "to": "SC-169",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-169",
+      "to": "EVT-PROP-SC-169",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-169",
+      "to": "SC-169-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-169",
+      "to": "SC-169-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-STANFORD",
+      "to": "SC-170",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-170",
+      "to": "EVT-PROP-SC-170",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-170",
+      "to": "SC-170-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-170",
+      "to": "SC-170-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-IEA",
+      "to": "SC-171",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-171",
+      "to": "EVT-PROP-SC-171",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-171",
+      "to": "SC-171-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-171",
+      "to": "SC-171-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-FAO",
+      "to": "SC-172",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-172",
+      "to": "EVT-PROP-SC-172",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-172",
+      "to": "SC-172-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-172",
+      "to": "SC-172-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-UNEP",
+      "to": "SC-173",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "SC-173",
+      "to": "EVT-PROP-SC-173",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-173",
+      "to": "SC-173-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-173",
+      "to": "SC-173-N1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "ACT-FRONT-DEEPMIND",
+      "to": "SC-174",
+      "type": "expertise_source_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-015",
+      "to": "SC-174",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-016",
+      "to": "SC-174",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-017",
+      "to": "SC-174",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "Q-FRONT-018",
+      "to": "SC-174",
+      "type": "observation_contextuelle"
+    },
+    {
+      "from": "SC-174",
+      "to": "EVT-PROP-SC-174",
+      "type": "critère_de_constat_proposé"
+    },
+    {
+      "from": "EVT-PROP-SC-174",
+      "to": "SC-174-P1",
+      "type": "conséquence_conditionnelle"
+    },
+    {
+      "from": "EVT-PROP-SC-174",
+      "to": "SC-174-N1",
+      "type": "conséquence_conditionnelle"
+    }
+  ],
+  "actors": [
+    {
+      "id": "ACT-FRONT-WILTSCHKO",
+      "name": "Alex Wiltschko",
+      "territory": "USA",
+      "affiliation": "Osmo / Google Research (publication)",
+      "expertise": "Cartographie des odeurs",
+      "sources": [
+        "REF-FRONT-001"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-MAINLAND",
+      "name": "Joel Mainland",
+      "territory": "USA",
+      "affiliation": "Monell / University of Pennsylvania (publication)",
+      "expertise": "Perception olfactive",
+      "sources": [
+        "REF-FRONT-001"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-BOSCH",
+      "name": "Bosch Sensortec",
+      "territory": "Allemagne",
+      "affiliation": "Bosch",
+      "expertise": "Capteurs chimiques industriels",
+      "sources": [
+        "REF-FRONT-002"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-WILSON",
+      "name": "Clara Wilson",
+      "territory": "Royaume-Uni",
+      "affiliation": "Queen's University Belfast (publication)",
+      "expertise": "Discrimination canine d'odeurs de stress",
+      "sources": [
+        "REF-FRONT-005"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-WYATT",
+      "name": "Tristram Wyatt",
+      "territory": "Royaume-Uni",
+      "affiliation": "Oxford (publication)",
+      "expertise": "Critique des preuves de phéromones humaines",
+      "sources": [
+        "REF-FRONT-006"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-GAO",
+      "name": "Wei Gao",
+      "territory": "USA",
+      "affiliation": "Caltech (publication)",
+      "expertise": "Biocapteurs hormonaux",
+      "sources": [
+        "REF-FRONT-007",
+        "REF-FRONT-008"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-TU",
+      "name": "Jiaobing Tu",
+      "territory": "USA / Corée du Sud",
+      "affiliation": "Équipe Caltech / Sungkyunkwan (publication)",
+      "expertise": "Biosenseurs multihormonaux",
+      "sources": [
+        "REF-FRONT-007"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-TANAKA",
+      "name": "Wataru Tanaka",
+      "territory": "Japon",
+      "affiliation": "University of Tokyo (publication)",
+      "expertise": "Authentification olfactive",
+      "sources": [
+        "REF-FRONT-011"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-WHITMORE",
+      "name": "Liam Whitmore",
+      "territory": "International",
+      "affiliation": "Équipe de l'étude eDNA (2023)",
+      "expertise": "ADN environnemental humain",
+      "sources": [
+        "REF-FRONT-013"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-IEEE",
+      "name": "IEEE",
+      "territory": "International",
+      "affiliation": "Groupe 802.11",
+      "expertise": "Normalisation WLAN sensing",
+      "sources": [
+        "REF-FRONT-014"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-UCSD",
+      "name": "UC San Diego",
+      "territory": "USA",
+      "affiliation": "Équipes des publications",
+      "expertise": "Échographie portable et patch métabolique",
+      "sources": [
+        "REF-FRONT-016",
+        "REF-FRONT-017"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-XU",
+      "name": "Sheng Xu",
+      "territory": "USA",
+      "affiliation": "UC San Diego (publication)",
+      "expertise": "Échographie portable",
+      "sources": [
+        "REF-FRONT-016"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-UCL",
+      "name": "University College London",
+      "territory": "Royaume-Uni",
+      "affiliation": "UCL",
+      "expertise": "Peau robotique",
+      "sources": [
+        "REF-FRONT-018"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-INDIANA",
+      "name": "Indiana University",
+      "territory": "USA",
+      "affiliation": "Équipe de publication",
+      "expertise": "Calcul organoïde",
+      "sources": [
+        "REF-FRONT-020"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-CHOP",
+      "name": "Children's Hospital of Philadelphia / University of Pennsylvania",
+      "territory": "USA",
+      "affiliation": "Équipe clinique",
+      "expertise": "Édition génétique individualisée",
+      "sources": [
+        "REF-FRONT-021"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-BERKELEY",
+      "name": "Berkeley Lab",
+      "territory": "USA",
+      "affiliation": "A-Lab",
+      "expertise": "Laboratoire autonome de matériaux",
+      "sources": [
+        "REF-FRONT-022"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-LIVERPOOL",
+      "name": "University of Liverpool",
+      "territory": "Royaume-Uni",
+      "affiliation": "Équipe de recherche",
+      "expertise": "Robotique expérimentale chimique",
+      "sources": [
+        "REF-FRONT-023"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-IBM",
+      "name": "IBM Research",
+      "territory": "USA",
+      "affiliation": "IBM Research AI Hardware Center",
+      "expertise": "Calcul analogique en mémoire",
+      "sources": [
+        "REF-FRONT-024"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-CHALMERS",
+      "name": "Chalmers University of Technology",
+      "territory": "Suède",
+      "affiliation": "Recherche matériaux",
+      "expertise": "Batteries structurelles",
+      "sources": [
+        "REF-FRONT-025"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-STANFORD",
+      "name": "Stanford University",
+      "territory": "USA",
+      "affiliation": "Équipe de publication",
+      "expertise": "Refroidissement radiatif",
+      "sources": [
+        "REF-FRONT-026"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-IEA",
+      "name": "AIE",
+      "territory": "International",
+      "affiliation": "Agence internationale de l'énergie",
+      "expertise": "Intégration V2G",
+      "sources": [
+        "REF-FRONT-027"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-FAO",
+      "name": "FAO",
+      "territory": "International",
+      "affiliation": "Nations unies",
+      "expertise": "Sécurité alimentaire",
+      "sources": [
+        "REF-FRONT-028"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-UNEP",
+      "name": "PNUE / IMEO",
+      "territory": "International",
+      "affiliation": "Nations unies",
+      "expertise": "Détection et notification d'émissions",
+      "sources": [
+        "REF-FRONT-029"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-DEEPMIND",
+      "name": "Google DeepMind",
+      "territory": "Royaume-Uni / USA",
+      "affiliation": "Google",
+      "expertise": "Prévisions et modèles du monde",
+      "sources": [
+        "REF-FRONT-030",
+        "REF-FRONT-031"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-OECD",
+      "name": "OCDE",
+      "territory": "International",
+      "affiliation": "OCDE",
+      "expertise": "Méthodes de veille",
+      "sources": [
+        "REF-FRONT-033"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-EIC",
+      "name": "European Innovation Council",
+      "territory": "UE",
+      "affiliation": "Commission européenne",
+      "expertise": "Portefeuille deep tech",
+      "sources": [
+        "REF-FRONT-034"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-WEF",
+      "name": "WEF et Frontiers",
+      "territory": "International",
+      "affiliation": "Rapport conjoint",
+      "expertise": "Signaux interdisciplinaires",
+      "sources": [
+        "REF-FRONT-032"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    },
+    {
+      "id": "ACT-FRONT-EU",
+      "name": "Union européenne — législateurs",
+      "territory": "UE",
+      "affiliation": "Parlement européen et Conseil",
+      "expertise": "Encadrement des systèmes IA",
+      "sources": [
+        "REF-FRONT-035"
+      ],
+      "limit": "Affiliation de publication ou rôle institutionnel, pas une position ou un engagement attribué."
+    }
+  ],
+  "measurements": [
+    {
+      "id": "Q-FRONT-001",
+      "source": "REF-FRONT-001",
+      "metric": "Odorants initialement caractérisés",
+      "value": 400,
+      "unit": "odorants",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "expérience, 77 retirés du jeu final"
+    },
+    {
+      "id": "Q-FRONT-002",
+      "source": "REF-FRONT-005",
+      "metric": "Participants",
+      "value": 36,
+      "unit": "personnes",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "échantillons contrôlés"
+    },
+    {
+      "id": "Q-FRONT-003",
+      "source": "REF-FRONT-005",
+      "metric": "Essais discriminants",
+      "value": 720,
+      "unit": "essais",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "expérience sur quatre chiens"
+    },
+    {
+      "id": "Q-FRONT-004",
+      "source": "REF-FRONT-005",
+      "metric": "Taux de réussite",
+      "value": 93.75,
+      "unit": "%",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "performance canine, pas électronique"
+    },
+    {
+      "id": "Q-FRONT-005",
+      "source": "REF-FRONT-007",
+      "metric": "Hormones mesurées",
+      "value": 3,
+      "unit": "hormones",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "mesure au contact"
+    },
+    {
+      "id": "Q-FRONT-006",
+      "source": "REF-FRONT-008",
+      "metric": "Limite de détection",
+      "value": 0.14,
+      "unit": "pM",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "performance analytique"
+    },
+    {
+      "id": "Q-FRONT-007",
+      "source": "REF-FRONT-009",
+      "metric": "Nombre d'études",
+      "value": 52,
+      "unit": "études",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "méta-analyse de faisabilité"
+    },
+    {
+      "id": "Q-FRONT-008",
+      "source": "REF-FRONT-009",
+      "metric": "Patients atteints",
+      "value": 3677,
+      "unit": "personnes",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "pas population générale"
+    },
+    {
+      "id": "Q-FRONT-009",
+      "source": "REF-FRONT-009",
+      "metric": "Sensibilité agrégée",
+      "value": 90,
+      "unit": "%",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "hétérogénéité et biais"
+    },
+    {
+      "id": "Q-FRONT-010",
+      "source": "REF-FRONT-009",
+      "metric": "Spécificité agrégée",
+      "value": 87,
+      "unit": "%",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "hétérogénéité et biais"
+    },
+    {
+      "id": "Q-FRONT-011",
+      "source": "REF-FRONT-010",
+      "metric": "Nombre d'études",
+      "value": 37,
+      "unit": "études",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "périmètre différent"
+    },
+    {
+      "id": "Q-FRONT-012",
+      "source": "REF-FRONT-010",
+      "metric": "Cas",
+      "value": 1365,
+      "unit": "personnes",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "méta-analyse"
+    },
+    {
+      "id": "Q-FRONT-013",
+      "source": "REF-FRONT-010",
+      "metric": "Témoins",
+      "value": 2249,
+      "unit": "personnes",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "méta-analyse"
+    },
+    {
+      "id": "Q-FRONT-014",
+      "source": "REF-FRONT-024",
+      "metric": "Cœurs de la puce",
+      "value": 64,
+      "unit": "cœurs",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "prototype, pas mesure de coût total"
+    },
+    {
+      "id": "Q-FRONT-015",
+      "source": "REF-FRONT-030",
+      "metric": "Horizon de prévision",
+      "value": 15,
+      "unit": "jours",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "benchmark GenCast"
+    },
+    {
+      "id": "Q-FRONT-016",
+      "source": "REF-FRONT-030",
+      "metric": "Durée par trajectoire",
+      "value": 8,
+      "unit": "minutes",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "sur TPUv5"
+    },
+    {
+      "id": "Q-FRONT-017",
+      "source": "REF-FRONT-030",
+      "metric": "Cibles d'évaluation",
+      "value": 1320,
+      "unit": "cibles",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "benchmark de l'étude"
+    },
+    {
+      "id": "Q-FRONT-018",
+      "source": "REF-FRONT-030",
+      "metric": "Cibles où score meilleur que ENS",
+      "value": 97.2,
+      "unit": "%",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "benchmark, non taux de prévisions correctes"
+    },
+    {
+      "id": "Q-FRONT-019",
+      "source": "REF-FRONT-033",
+      "metric": "Exercices analysés",
+      "value": 129,
+      "unit": "exercices",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "2020–2025"
+    },
+    {
+      "id": "Q-FRONT-020",
+      "source": "REF-FRONT-034",
+      "metric": "Signaux technologiques",
+      "value": 25,
+      "unit": "signaux",
+      "nature": "mesure ou comptage rapporté par la source",
+      "limit": "portefeuille de projets"
+    }
+  ],
+  "events": [
+    {
+      "id": "EVT-PROP-SC-152",
+      "scenario": "SC-152",
+      "title": "IA physique : perception multimodale et action autonome",
+      "definition": "D'ici fin 2032, publication d'essais indépendants sur trois sites ou flottes, en conditions nouvelles, avec intervention humaine, erreurs et coût/heure mesurés.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-153",
+      "scenario": "SC-153",
+      "title": "Laboratoires autonomes : boucle hypothèse–expérience–validation",
+      "definition": "D'ici fin 2032, trois laboratoires indépendants publient coût et délai par résultat reproduit, face à une référence humaine.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-154",
+      "scenario": "SC-154",
+      "title": "Nez électroniques pour la sécurité et le contrôle qualité",
+      "definition": "D'ici fin 2031, trois déploiements publient erreurs, coût, latence et maintenance face à méthode de référence.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-155",
+      "scenario": "SC-155",
+      "title": "Triage médical par l'haleine",
+      "definition": "D'ici fin 2033, indication autorisée et essai prospectif multicentrique montrant un bénéfice clinique du triage.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-156",
+      "scenario": "SC-156",
+      "title": "Suivi hormonal volontaire et biocapteurs autonomes",
+      "definition": "D'ici fin 2033, indication autorisée pour un dispositif multihormonal, validation longitudinale indépendante contre référence appropriée.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-157",
+      "scenario": "SC-157",
+      "title": "Biométrie olfactive et opacité biologique",
+      "definition": "D'ici fin 2035, publication d'une étude indépendante multisite de biométrie olfactive hors période et d'un texte ou décision portant sur la collecte chimique personnelle.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-158",
+      "scenario": "SC-158",
+      "title": "Transparence génétique de l'environnement",
+      "definition": "D'ici fin 2035, publication d'une décision réglementaire ou protocole de référence traitant explicitement de l'ADN humain collecté dans l'environnement.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-159",
+      "scenario": "SC-159",
+      "title": "Bâtiments et réseaux radio capables de percevoir leur occupation",
+      "definition": "D'ici fin 2032, trois déploiements Wi-Fi sensing évalués indépendamment, précision et erreurs publiées en occupation réelle.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-160",
+      "scenario": "SC-160",
+      "title": "La voix devient un biomarqueur médical",
+      "definition": "D'ici fin 2033, validation externe multicentrique et indication clinique autorisée pour un biomarqueur vocal.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-161",
+      "scenario": "SC-161",
+      "title": "Échographie et physiologie portables",
+      "definition": "D'ici fin 2033, étude indépendante prospective démontrant bénéfice clinique d'un dispositif portable continu.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-162",
+      "scenario": "SC-162",
+      "title": "Assistant physiologique multimodal",
+      "definition": "D'ici fin 2035, service volontaire avec validation publique par usage, désactivation et contrôle des accès.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-163",
+      "scenario": "SC-163",
+      "title": "Capteurs collaboratifs et intelligence distribuée",
+      "definition": "D'ici fin 2033, trois systèmes multi-fabricants publient gains, disponibilité et erreurs face à des capteurs isolés.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-164",
+      "scenario": "SC-164",
+      "title": "Communication sans parole audible",
+      "definition": "D'ici fin 2035, un dispositif validé auprès d'utilisateurs cibles publie débit, taux d'erreur et fatigue en usage réel.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-165",
+      "scenario": "SC-165",
+      "title": "Calcul biologique sur organoïdes",
+      "definition": "D'ici fin 2040, réplication indépendante avec coût énergétique système, stabilité et comparaison à tâche égale.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-166",
+      "scenario": "SC-166",
+      "title": "Thérapie génétique fabriquée pour un patient",
+      "definition": "D'ici fin 2035, publication d'un programme multi-patients montrant délai, coût, sécurité et résultats du modèle individualisé.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-167",
+      "scenario": "SC-167",
+      "title": "Thérapies vivantes programmées",
+      "definition": "D'ici fin 2038, autorisation et essai clinique comparatif pour une thérapie vivante programmable clairement définie.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-168",
+      "scenario": "SC-168",
+      "title": "Calcul analogique et en mémoire",
+      "definition": "D'ici fin 2035, deux systèmes commerciaux comparés indépendamment à qualité égale, joules/tâche et coût complet mesurés.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-169",
+      "scenario": "SC-169",
+      "title": "Matériaux structurels qui stockent l'énergie",
+      "definition": "D'ici fin 2038, certification d'une application structurelle et comparaison cycle de vie au système séparé.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-170",
+      "scenario": "SC-170",
+      "title": "Refroidissement passif et bâtiments thermiquement intelligents",
+      "definition": "D'ici fin 2035, études multi-climats sur économies nettes annuelles et coût sur durée de vie.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-171",
+      "scenario": "SC-171",
+      "title": "Véhicules et bâtiments comme ressources électriques pilotables",
+      "definition": "D'ici fin 2033, déploiements multi-marques publiant flexibilité réellement livrée, coûts et dégradation.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-172",
+      "scenario": "SC-172",
+      "title": "Fermentation de précision : substitution industrielle conditionnelle",
+      "definition": "D'ici fin 2035, deux filières publient coûts complets et impacts environnementaux comparés à un produit équivalent.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-173",
+      "scenario": "SC-173",
+      "title": "Pollutions rendues observables et vérifiables",
+      "definition": "D'ici fin 2032, publication de taux de notifications suivies d'une mitigation vérifiée et couverture mesurée.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
+    },
+    {
+      "id": "EVT-PROP-SC-174",
+      "scenario": "SC-174",
+      "title": "Prévisions physiques accélérées et décisions anticipées",
+      "definition": "D'ici fin 2033, essais opérationnels indépendants publiant calibration, coût, temps et gain décisionnel face au système de référence.",
+      "status": "proposé non instruit ; non intégré à V13",
+      "probability": null,
+      "confidence": null,
+      "impact": null,
+      "ai_attribution": null
     }
   ]
 }
