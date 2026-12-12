@@ -41,7 +41,8 @@
    "ECONOMIE-IA-2026-12-08",
    "ECONOMIE-IA-2026-12-10",
    "DROITS-ALGORITHMES-2026-12-10",
-   "CAPACITES-IA-2026-12-12"
+   "CAPACITES-IA-2026-12-12",
+   "GOUVERNANCE-IA-2026-12-12"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -353,6 +354,14 @@
     "objet": "Goût de recherche expérimental des modèles mesuré contre des experts humains (TasteVal, P-Zero Research, octobre et 24/11/2026) : Opus 5.5 à 2,3 fois la meilleure tentative d'expert, doublement en 3 mois depuis décembre 2025 ; 8 tâches faciles à vérifier.",
     "controle_des_passages": {
      "passage retrouvé": 7
+    }
+   },
+   {
+    "date": "2026-12-12",
+    "famille": "GOUVERNANCE-IA-2026-12-12",
+    "objet": "Témoignage de Barack Obama (The Ezra Klein Show, 09/12/2026) sur les avertissements de Musk (2015), Altman et Amodei quant aux risques de l'IA générale ; extraits de presse, épisode non écouté.",
+    "controle_des_passages": {
+     "passage retrouvé": 4
     }
    }
   ]
@@ -10938,6 +10947,32 @@
    "conditions_reutilisation": "",
    "date_derniere_verification": "2026-12-12",
    "familles_de_veille": "CAPACITES-IA-2026-12-12",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0413",
+   "titre": "Obama says Musk, Altman, and Amodei warned him years ago about AI's dangers: 'This is not a ruse'",
+   "auteurs": "Natalie Musumeci",
+   "institutions": "Business Insider (repris par Yahoo News)",
+   "date_publication": "2026-12-09",
+   "url": "https://www.yahoo.com/news/politics/articles/obama-says-musk-altman-amodei-084301299.html",
+   "doi": "",
+   "type": "article de presse rapportant un entretien (témoignage)",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Extraits de l'entretien de Barack Obama dans The Ezra Klein Show (New York Times), cités mot pour mot, et réponse d'Elon Musk sur X. L'épisode audio n'a pas été écouté par l'observatoire ; mêmes citations contrôlées dans l'article de Gizmodo (AJ Dellinger, 09/12/2026).",
+   "population_etudiee": "",
+   "conclusions_principales": "[témoignage] Barack Obama raconte qu'en 2015 Elon Musk lui a demandé une rencontre à la Maison Blanche pour l'avertir que l'intelligence artificielle générale pourrait détruire l'humanité, et le juge sincère. [témoignage] Sam Altman, après la présidence d'Obama, et Dario Amodei lui ont exprimé des inquiétudes semblables ; « ce n'est pas une ruse ». [déclaration] Elon Musk répond avoir demandé une agence de régulation de la sûreté de l'IA. [constat relevé par Obama] Ceux qui alertent le plus sur les risques sont aussi ceux qui accélèrent le développement.",
+   "limites_methodologiques": "Souvenir rapporté onze ans après les faits ; aucune archive publique de la rencontre consultée. Propos connus par des extraits de presse, l'épisode n'a pas été écouté. Une inquiétude déclarée n'est pas une mesure du risque.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC | ACT-LAB-OPENAI",
+   "scenarios_associes": "SC-097 | SC-098",
+   "statut_acces": "acquis (texte intégral de l'article lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-12",
+   "familles_de_veille": "GOUVERNANCE-IA-2026-12-12",
    "sha256_piece": ""
   }
  ],
@@ -25433,6 +25468,18 @@
    "scenario": "SC-005",
    "lien": "renforce",
    "explication": "Le goût de recherche, goulot attendu une fois le code automatisé, double tous les 3 mois depuis décembre 2025 sur ce banc d'essai."
+  },
+  {
+   "document": "DOC-VEI-0413",
+   "scenario": "SC-098",
+   "lien": "documente",
+   "explication": "Trois dirigeants de laboratoires ont alerté un président sur une perte de contrôle possible, selon son témoignage."
+  },
+  {
+   "document": "DOC-VEI-0413",
+   "scenario": "SC-097",
+   "lien": "documente",
+   "explication": "Musk aurait averti Obama dès 2015 que l'IA générale pourrait détruire l'humanité ; témoignage, pas une mesure."
   }
  ],
  "acteurs_connaissances": [
