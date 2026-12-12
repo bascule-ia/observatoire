@@ -34,7 +34,7 @@ Règles du modèle (reprises de `exports-v13/observatoire.json`, champ `meta.reg
 | **Méthode** | `dist/exports-v13/02-METHODE-D-ESTIMATION.md`, `EXEMPLE-COMPLET.md`, `dist/method.md`, `dist/evaluation-method.md` | Lire avant d'interpréter une probabilité |
 | **Corrections appliquées à l'affichage** | `dist/corrections-finales-data.js` (faits et titulaires vérifiés ; rechiffrage du 4 décembre, clé `rechiffrage` ; ajouts des branches du 5 décembre, clé `ajouts_2026_12_05` ; clé `rechiffrage_2026_12_05` réservée aux réexamens de probabilité, vide au 5 décembre), `dist/fiches-consolidees-data.js` (fiches de conséquences), `dist/consequences-audit-data.js` | Générés, ne pas éditer à la main |
 | **Couche affichée** | `dist/explorateur-horizontal-data.json` (identique à `variantes/claude-2026-11-29/donnees.json`) | Générée : c'est ce que voit le lecteur |
-| **Scénarios prospectifs** | `referentiel/scenarios-top100.json`, `dist/data/scenarios.json`, `dist/data/evaluations.json` | Référentiel séparé des événements ; présélection, pas un classement validé |
+| **Scénarios prospectifs** | `referentiel/scenarios-top100.json`, `dist/data/scenarios.json`, `dist/data/evaluations.json` | Référentiel ouvert, sans plafond ni quota de scénarios ; séparé des événements ; classement éditorial révisable |
 | **Pages** | `dist/*.html`, `dist/en/` (anglais, partiel), `dist/scenarios/`, `dist/fiches/`, `dist/impacts/`, `dist/sujets/` | Générées ou éditoriales |
 | **Base de connaissances de la veille** (1er décembre 2026) | `dist/veille-2026-12.md`, `dist/data/connaissances.json`, `dist/exports-v13/documents.csv`, `donnees_quantitatives.csv`, `documents_scenarios.csv`, `documents_evenements.csv` (depuis le 5 décembre 2026 : document de veille relié à un événement, passage vérifié), `acteurs_connaissances.csv`, `acteurs_relations.csv`, `veille_*.csv`, `contradictions.csv`, `contradictions_evenements.csv` (depuis le 5 décembre 2026 : contradiction rattachée aux événements qu'elle touche ; `contradictions.csv` n'ayant pas de clé, identifiant `CTR-` + 8 premiers caractères hexadécimaux du SHA-1 de « famille_de_veille\|hypothese », jointure aussi possible par ces deux champs), `scenarios_emergents.csv` | Documents, données, acteurs (`ACT-VEI-…`), relations sourcées et ressources attendues ; chaque affirmation porte sa nature ; les scénarios émergents ne sont pas intégrés au référentiel |
 | **Travaux de recherche et lots reçus** | `echanges/` (matrice, arbitrages, lots reçus, retours), `recherche/` | Historique et justification ; pas une source de vérité directe |
@@ -51,7 +51,7 @@ Règles du modèle (reprises de `exports-v13/observatoire.json`, champ `meta.reg
 | Acteur | `ACT-…` (`ACT-VEI-…` pour les acteurs ajoutés par la veille) | `acteurs.csv`, clé `acteur` ; fiches de connaissance dans `acteurs_connaissances.csv` |
 | Document de la veille | `DOC-VEI-…` | `documents.csv`, clé `document` |
 | Source de référence | `REF-…` | `evenement_sources.csv`, champ `code` |
-| Scénario prospectif | `SC-001` à `SC-146` (pas des rangs) | `referentiel/scenarios-top100.json`, `dist/data/scenarios.json` |
+| Scénario prospectif | `SC-001` et suivants, sans plafond (pas des rangs) | `referentiel/scenarios-top100.json`, `dist/data/scenarios.json` |
 
 Limite connue : dans la couche affichée, les acteurs (`act`) sont numérotés par position. Pour un renvoi durable, utiliser `ACT-…` dans `acteurs.csv`.
 
@@ -108,3 +108,7 @@ Le 30 novembre 2026, cette suite, rejouée sur une copie neuve de ce dépôt, re
 - « Non mesuré » et « probabilité non estimée » signifient que l'information manque, pas que l'effet est nul.
 - Un bénéfice et un risque présentés côte à côte sont des possibilités, pas un bilan.
 - Les noms d'acteurs indiquent des titulaires de fonctions, datés. Ils ne valent ni engagement ni responsabilité personnelle.
+
+## Règle de couverture prospective — décision de Clément du 12 décembre 2026
+
+Aucune limite de 100 scénarios, ni aucun autre plafond numérique, ne s'applique à la découverte, à l'instruction, à l'intégration ou à la présentation des scénarios. Le nom historique `scenarios-top100.json` est conservé pour la compatibilité des scripts et des liens ; il ne définit pas la portée du référentiel. La sélection et le classement sont des aides à la lecture, jamais des quotas ni des conditions d'admission. Privilégier la couverture des mécanismes distincts, y compris les signaux faibles interdisciplinaires ; documenter les preuves, limites, doublons et angles morts, sans fabriquer de probabilité. Cette décision doit être répercutée dans le dépôt de travail privé avant le prochain export public.
