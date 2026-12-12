@@ -41,11 +41,13 @@
       },
       "signals": [
         "2026-12-05 · Accélération mesurée de la recherche en IA : Anthropic améliorerait ses modèles environ deux fois plus vite qu'entre mars 2024 et octobre 2025 (1,3 à 3 fois), majoritairement grâce à son propre usage de l'IA ; preuves en grande partie caviardées. — METR (05/11/2026)",
-        "2026-12-05 · L'horizon de tâche des modèles double environ tous les 3,6 mois sur les suites de METR ; METR juge que les preuves publiques ne permettent pas d'exclure une accélération drastique de la recherche en IA dans les deux prochaines années. — METR (20/11/2026)"
+        "2026-12-05 · L'horizon de tâche des modèles double environ tous les 3,6 mois sur les suites de METR ; METR juge que les preuves publiques ne permettent pas d'exclure une accélération drastique de la recherche en IA dans les deux prochaines années. — METR (20/11/2026)",
+        "2026-12-12 · Mesuré sur un banc d'essai : sur 8 tâches de R&D en IA, Opus 5.5 atteint le score de la meilleure tentative d'expert humain avec 2,3 fois moins de calcul expérimental (intervalle de confiance : 1,15 à 4,37), pour environ 1/30 du coût d'un expert. Ce « goût de recherche » expérimental (concevoir les expériences, en tirer les conclusions) double tous les 3 mois depuis décembre 2025 (1,7 à 5), contre tous les 14 mois avant. — TasteVal, P-Zero Research (arXiv 2610.06824, octobre 2026 ; page du 24/11/2026)"
       ],
       "counterevidence": [
         "2026-12-05 · Opus 5.5 « peu susceptible d'automatiser entièrement la R&D en IA » ; jugement et « goût » de chercheur encore en retrait des experts humains. — METR (22/09 et 20/11/2026)",
-        "2026-12-05 · Nuance : Un gain de productivité global de 20 % malgré 50 % de code généré montre que l’écriture du code n’est pas le goulot principal. — The World's Most Practical Agentic-Driven Digital Service Groups 2026 (Omdia (Raymond Zhan, analyste principal Cloud & AI), 2026-05-20 ; DOC-VEI-0307)"
+        "2026-12-05 · Nuance : Un gain de productivité global de 20 % malgré 50 % de code généré montre que l’écriture du code n’est pas le goulot principal. — The World's Most Practical Agentic-Driven Digital Service Groups 2026 (Omdia (Raymond Zhan, analyste principal Cloud & AI), 2026-05-20 ; DOC-VEI-0307)",
+        "2026-12-12 · Limites de cette mesure : tâches rapides et faciles à vérifier, donc les plus simples à optimiser pour les laboratoires ; référence humaine sans chercheurs de tout premier rang ; le choix des problèmes à étudier n'est pas mesuré ; tâches non publiées ; article non relu par des pairs. En performance finale normalisée, les mêmes auteurs ne trouvent aucune rupture de tendance (doublement en 14,6 mois). — TasteVal, P-Zero Research (octobre 2026)"
       ],
       "impacts": {
         "individual": null,
@@ -133,6 +135,15 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Chasse Chine et Asie du 5 décembre 2026, lu en source primaire (DOC-VEI-0307) : nuance le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://pzeroresearch.com/work/tasteval/",
+          "author": "P-Zero Research (Oliver Jaffe, Dane Sherburn)",
+          "title": "TasteVal",
+          "date": "2026-11-24",
+          "reading": "primaire",
+          "consulted": "2026-12-12",
+          "note": "Lu (page et résumé arXiv 2610.06824). Les valeurs des modèles évalués après l'article, visibles seulement sur le graphique, ne sont pas reprises."
         }
       ],
       "tracking": [
@@ -186,6 +197,11 @@
           "date": "2026-12-05",
           "by": "Claude (Anthropic), mise à jour après la remarque de Clément du 05/12/2026 (études antérieures datées), par PR",
           "what": "signals, counterevidence, secondary_sources"
+        },
+        {
+          "date": "2026-12-12",
+          "by": "Claude (Anthropic), vérification demandée par Clément le 12/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (goût de recherche expérimental mesuré contre des experts : TasteVal)"
         }
       ],
       "audit": {
@@ -606,10 +622,12 @@
       "signals": [
         "2026-12-07 · Pour la première fois, la cheffe d'un grand service de renseignement parle d'une auto-amélioration récursive « imminente » : il faut, dit-elle, des mécanismes pour que les capacités de l'IA ne dépassent pas notre capacité à les superviser ou à les contrôler. Déclaration, pas mesure ; aucune donnée publiée à l'appui. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)",
         "2026-12-07 · Base probable du « imminent » du MI6, déclarée par les laboratoires eux-mêmes : le 10/11/2026, Anthropic dit avoir atteint son seuil d'« automatisation de la R&D en IA », sur la foi de ses prochains modèles (Mythos 5.2 seul ne l'atteint pas) ; OpenAI dit que GPT-6.2 Astra est son premier modèle publié à atteindre le niveau « élevé » d'auto-amélioration (le plus bas de ses deux niveaux). — revue du Forecasting Research Institute (24/11/2026, données au 20/11)",
-        "2026-12-07 · Mesuré de l'extérieur, mais sur des preuves en partie caviardées : selon METR (05/11/2026), Anthropic progresse environ deux fois plus vite qu'avant (1,3 à 3 fois), surtout grâce à son propre usage de l'IA. Déclaré : en août 2026, les salariés d'Anthropic estimaient la part de l'IA dans le travail de construction d'un modèle à 51 %, et attendaient 80 % fin 2027 (médiane). — revue du Forecasting Research Institute (24/11/2026, données au 20/11)"
+        "2026-12-07 · Mesuré de l'extérieur, mais sur des preuves en partie caviardées : selon METR (05/11/2026), Anthropic progresse environ deux fois plus vite qu'avant (1,3 à 3 fois), surtout grâce à son propre usage de l'IA. Déclaré : en août 2026, les salariés d'Anthropic estimaient la part de l'IA dans le travail de construction d'un modèle à 51 %, et attendaient 80 % fin 2027 (médiane). — revue du Forecasting Research Institute (24/11/2026, données au 20/11)",
+        "2026-12-12 · Le goulot attendu une fois le code automatisé, le « goût de recherche » expérimental, progresse vite sur un banc d'essai : multiplicateur doublé tous les 3 mois depuis décembre 2025 (14 mois avant), Opus 5.5 à 2,3 fois la meilleure tentative d'expert sur 8 tâches. Extrapolation naïve des auteurs, pas une prévision : la probabilité d'une singularité par le seul goût de recherche passerait de 51 % à 88 % dans le modèle de l'AI Futures Project. — TasteVal, P-Zero Research (octobre et 24/11/2026)"
       ],
       "counterevidence": [
-        "2026-12-07 · En novembre 2026, l'IA est un assistant de recherche très capable, mais les humains apportent encore l'essentiel du jugement de recherche, et les mesures publiques ne montrent pas d'accélération nette des capacités ; les seuils franchis sont définis par chaque laboratoire et reposent en partie sur des attentes. Anthropic écrit ne pas prévoir de laisser Claude concevoir seul ses successeurs sans supervision humaine réelle. Le discours du MI6 ne cite lui-même aucune étude. — revue du Forecasting Research Institute (24/11/2026, données au 20/11)"
+        "2026-12-07 · En novembre 2026, l'IA est un assistant de recherche très capable, mais les humains apportent encore l'essentiel du jugement de recherche, et les mesures publiques ne montrent pas d'accélération nette des capacités ; les seuils franchis sont définis par chaque laboratoire et reposent en partie sur des attentes. Anthropic écrit ne pas prévoir de laisser Claude concevoir seul ses successeurs sans supervision humaine réelle. Le discours du MI6 ne cite lui-même aucune étude. — revue du Forecasting Research Institute (24/11/2026, données au 20/11)",
+        "2026-12-12 · Limites de cette mesure : tâches rapides et faciles à vérifier, donc les plus simples à optimiser pour les laboratoires ; référence humaine sans chercheurs de tout premier rang ; le choix des problèmes à étudier n'est pas mesuré ; tâches non publiées ; article non relu par des pairs. En performance finale normalisée, les mêmes auteurs ne trouvent aucune rupture de tendance (doublement en 14,6 mois). — TasteVal, P-Zero Research (octobre 2026)"
       ],
       "impacts": {
         "individual": null,
@@ -682,6 +700,15 @@
           "reading": "primaire",
           "consulted": "2026-12-07",
           "note": "Revue lue (données au 20/11/2026). Les déclarations d'OpenAI et d'Anthropic y sont citées avec page (fiche système GPT-6.2, fiche Mythos 5.2, S-1/A n° 2) ; ces documents n'ont pas été relus directement."
+        },
+        {
+          "url": "https://pzeroresearch.com/work/tasteval/",
+          "author": "P-Zero Research (Oliver Jaffe, Dane Sherburn)",
+          "title": "TasteVal",
+          "date": "2026-11-24",
+          "reading": "primaire",
+          "consulted": "2026-12-12",
+          "note": "Lu (page et résumé arXiv 2610.06824). Les valeurs des modèles évalués après l'article, visibles seulement sur le graphique, ne sont pas reprises."
         }
       ],
       "tracking": [
@@ -718,6 +745,11 @@
           "date": "2026-12-07",
           "by": "Claude (Anthropic), bases du discours du MI6, question de Clément du 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (bases du discours MI6)"
+        },
+        {
+          "date": "2026-12-12",
+          "by": "Claude (Anthropic), vérification demandée par Clément le 12/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (goût de recherche expérimental mesuré contre des experts : TasteVal)"
         }
       ],
       "audit": {
@@ -22381,6 +22413,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), vérification demandée par Clément le 10/12/2026, par PR",
       "summary": "SC-067 : notation des allocataires par la Cnaf (32 millions de personnes, 13 millions de scores par mois), 25 organisations devant le Conseil d'État, surreprésentation des parents isolés dans les contrôles (affirmation relayée), limite de source. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-12",
+      "version": "0.5",
+      "by": "Claude (Anthropic), vérification demandée par Clément le 12/12/2026, par PR",
+      "summary": "SC-001, SC-005 : goût de recherche expérimental des modèles mesuré contre des experts humains (TasteVal : Opus 5.5 à 2,3 fois, doublement en 3 mois depuis décembre 2025), avec ses limites (8 tâches faciles à vérifier, pas de rupture en performance finale). Aucune probabilité changée."
     }
   ],
   "ranking": {
