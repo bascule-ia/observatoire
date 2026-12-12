@@ -1,0 +1,1233 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-12",
+  "status": "index actif du référentiel ; anciennes données conservées comme instantané de provenance",
+  "rules": {
+    "no_cap": true,
+    "archive": "Les identifiants archivés ne constituent plus des scénarios actifs, ne sont ni classés ni comptés ; les preuves et échéances originales sont conservées. Ne pas archiver un scénario distinct, une contradiction ou une prévision réfutable non couverte.",
+    "probabilities": "Aucune probabilité ni classement nouveaux. Échéances et seuils sont des conventions de suivi.",
+    "merge": "Pour obtenir la vue active, prendre le registre historique, exclure les IDs archives, ajouter entries. Les anciennes fiches demeurent des références historiques. Aucun ID réutilisé."
+  },
+  "active": [
+    {
+      "id": "SC-001",
+      "title": "Superintelligence rapide",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-001"
+    },
+    {
+      "id": "SC-002",
+      "title": "AGI 2029 et singularité 2045",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-002"
+    },
+    {
+      "id": "SC-003",
+      "title": "Course géopolitique",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-003"
+    },
+    {
+      "id": "SC-004",
+      "title": "Siècle de progrès en dix ans",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-004"
+    },
+    {
+      "id": "SC-005",
+      "title": "Explosion récursive",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-005"
+    },
+    {
+      "id": "SC-006",
+      "title": "Plafonnement des architectures",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-006"
+    },
+    {
+      "id": "SC-007",
+      "title": "Intelligence bon marché",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-007"
+    },
+    {
+      "id": "SC-008",
+      "title": "Autonomie des agents",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-008"
+    },
+    {
+      "id": "SC-009",
+      "title": "Compréhension physique",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-009"
+    },
+    {
+      "id": "SC-010",
+      "title": "Ralentissement",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-010"
+    },
+    {
+      "id": "SC-011",
+      "title": "Fin du travail rémunéré",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-011"
+    },
+    {
+      "id": "SC-012",
+      "title": "Croissance explosive",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-012"
+    },
+    {
+      "id": "SC-013",
+      "title": "Gains modestes",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-013"
+    },
+    {
+      "id": "SC-014",
+      "title": "Réduction du temps de travail",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-014"
+    },
+    {
+      "id": "SC-015",
+      "title": "Post-travail",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-015"
+    },
+    {
+      "id": "SC-016",
+      "title": "Concentration du capital",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-016"
+    },
+    {
+      "id": "SC-017",
+      "title": "Revenu universel",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-017"
+    },
+    {
+      "id": "SC-018",
+      "title": "Abondance",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-018"
+    },
+    {
+      "id": "SC-019",
+      "title": "Érosion de la demande",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-019"
+    },
+    {
+      "id": "SC-020",
+      "title": "Instabilité macrofinancière",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-020"
+    },
+    {
+      "id": "SC-021",
+      "title": "Agents et applications",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-021"
+    },
+    {
+      "id": "SC-022",
+      "title": "Entreprise individuelle milliardaire",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-022"
+    },
+    {
+      "id": "SC-023",
+      "title": "Automatisation encadrement",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-023"
+    },
+    {
+      "id": "SC-024",
+      "title": "Réseaux agents",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-024"
+    },
+    {
+      "id": "SC-025",
+      "title": "Décentralisation",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-025"
+    },
+    {
+      "id": "SC-026",
+      "title": "IA locale",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-026"
+    },
+    {
+      "id": "SC-027",
+      "title": "Modèles ouverts",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-027"
+    },
+    {
+      "id": "SC-028",
+      "title": "Coût marginal nul",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-028"
+    },
+    {
+      "id": "SC-029",
+      "title": "Négociation machines",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-029"
+    },
+    {
+      "id": "SC-030",
+      "title": "Contrôle données",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-030"
+    },
+    {
+      "id": "SC-031",
+      "title": "Échappement longévité",
+      "theme": "Santé",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-031"
+    },
+    {
+      "id": "SC-032",
+      "title": "Réparation vieillissement",
+      "theme": "Santé",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-032"
+    },
+    {
+      "id": "SC-033",
+      "title": "Reprogrammation",
+      "theme": "Santé",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-033"
+    },
+    {
+      "id": "SC-034",
+      "title": "Régénération organes",
+      "theme": "Santé",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-034"
+    },
+    {
+      "id": "SC-035",
+      "title": "Médecine personnalisée",
+      "theme": "Santé",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-035"
+    },
+    {
+      "id": "SC-036",
+      "title": "Découverte médicaments",
+      "theme": "Santé",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-036"
+    },
+    {
+      "id": "SC-037",
+      "title": "Fusion cerveau informatique",
+      "theme": "Santé",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-037"
+    },
+    {
+      "id": "SC-038",
+      "title": "Interfaces cérébrales",
+      "theme": "Santé",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-038"
+    },
+    {
+      "id": "SC-039",
+      "title": "Modification génétique",
+      "theme": "Santé",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-039"
+    },
+    {
+      "id": "SC-040",
+      "title": "Numérisation esprit",
+      "theme": "Santé",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-040"
+    },
+    {
+      "id": "SC-041",
+      "title": "Humanoïdes",
+      "theme": "Industrie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-041"
+    },
+    {
+      "id": "SC-043",
+      "title": "Usines autonomes",
+      "theme": "Industrie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-043"
+    },
+    {
+      "id": "SC-044",
+      "title": "Relocalisation",
+      "theme": "Industrie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-044"
+    },
+    {
+      "id": "SC-045",
+      "title": "Fabrication additive",
+      "theme": "Industrie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-045"
+    },
+    {
+      "id": "SC-046",
+      "title": "Logistique autonome",
+      "theme": "Industrie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-046"
+    },
+    {
+      "id": "SC-047",
+      "title": "Transport autonome",
+      "theme": "Industrie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-047"
+    },
+    {
+      "id": "SC-048",
+      "title": "Construction robotisée",
+      "theme": "Industrie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-048"
+    },
+    {
+      "id": "SC-049",
+      "title": "Agriculture autonome",
+      "theme": "Industrie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-049"
+    },
+    {
+      "id": "SC-050",
+      "title": "Limites robotique",
+      "theme": "Industrie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-050"
+    },
+    {
+      "id": "SC-051",
+      "title": "Solaire économique",
+      "theme": "Ressources",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-051"
+    },
+    {
+      "id": "SC-052",
+      "title": "Déclin pétrole",
+      "theme": "Ressources",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-052"
+    },
+    {
+      "id": "SC-053",
+      "title": "Renaissance nucléaire",
+      "theme": "Ressources",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-053"
+    },
+    {
+      "id": "SC-054",
+      "title": "Fusion",
+      "theme": "Ressources",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-054"
+    },
+    {
+      "id": "SC-055",
+      "title": "Électricité limitante",
+      "theme": "Ressources",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-055"
+    },
+    {
+      "id": "SC-056",
+      "title": "Mines spatiales",
+      "theme": "Ressources",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-056"
+    },
+    {
+      "id": "SC-057",
+      "title": "Recyclage",
+      "theme": "Ressources",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-057"
+    },
+    {
+      "id": "SC-058",
+      "title": "Minerais critiques",
+      "theme": "Ressources",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-058"
+    },
+    {
+      "id": "SC-059",
+      "title": "Limites croissance",
+      "theme": "Ressources",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-059"
+    },
+    {
+      "id": "SC-060",
+      "title": "Contraintes matérielles",
+      "theme": "Ressources",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-060"
+    },
+    {
+      "id": "SC-061",
+      "title": "Rivalité Chine USA",
+      "theme": "Géopolitique",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-061"
+    },
+    {
+      "id": "SC-062",
+      "title": "Déclin américain",
+      "theme": "Géopolitique",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-062"
+    },
+    {
+      "id": "SC-063",
+      "title": "Démondialisation",
+      "theme": "Géopolitique",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-063"
+    },
+    {
+      "id": "SC-064",
+      "title": "Multipolarité",
+      "theme": "Géopolitique",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-064"
+    },
+    {
+      "id": "SC-065",
+      "title": "Blocs",
+      "theme": "Géopolitique",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-065"
+    },
+    {
+      "id": "SC-066",
+      "title": "Souveraineté calcul",
+      "theme": "Géopolitique",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-066"
+    },
+    {
+      "id": "SC-067",
+      "title": "Surveillance",
+      "theme": "Géopolitique",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-067"
+    },
+    {
+      "id": "SC-068",
+      "title": "Pouvoir technologique",
+      "theme": "Géopolitique",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-068"
+    },
+    {
+      "id": "SC-069",
+      "title": "Guerres autonomes",
+      "theme": "Géopolitique",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-069"
+    },
+    {
+      "id": "SC-070",
+      "title": "Compétition élites",
+      "theme": "Géopolitique",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-070"
+    },
+    {
+      "id": "SC-071",
+      "title": "Déclin démographique",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-071"
+    },
+    {
+      "id": "SC-072",
+      "title": "Population active",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-072"
+    },
+    {
+      "id": "SC-073",
+      "title": "Afrique démographique",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-073"
+    },
+    {
+      "id": "SC-074",
+      "title": "Fécondité",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-074"
+    },
+    {
+      "id": "SC-075",
+      "title": "Relations médiatisées",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-075"
+    },
+    {
+      "id": "SC-076",
+      "title": "Santé mentale",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-076"
+    },
+    {
+      "id": "SC-077",
+      "title": "Assemblées citoyennes",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-077"
+    },
+    {
+      "id": "SC-078",
+      "title": "Crise vérité",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-078"
+    },
+    {
+      "id": "SC-079",
+      "title": "Communautés réseau",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-079"
+    },
+    {
+      "id": "SC-080",
+      "title": "Éducation personnalisée",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-080"
+    },
+    {
+      "id": "SC-082",
+      "title": "Biologie programmable",
+      "theme": "Sciences",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-082"
+    },
+    {
+      "id": "SC-083",
+      "title": "Matériaux",
+      "theme": "Sciences",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-083"
+    },
+    {
+      "id": "SC-084",
+      "title": "Fermentation",
+      "theme": "Sciences",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-084"
+    },
+    {
+      "id": "SC-085",
+      "title": "Alimentation",
+      "theme": "Sciences",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-085"
+    },
+    {
+      "id": "SC-086",
+      "title": "Basculements climatiques",
+      "theme": "Sciences",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-086"
+    },
+    {
+      "id": "SC-087",
+      "title": "Territoires habitables",
+      "theme": "Sciences",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-087"
+    },
+    {
+      "id": "SC-088",
+      "title": "Eau douce",
+      "theme": "Sciences",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-088"
+    },
+    {
+      "id": "SC-089",
+      "title": "Géo-ingénierie",
+      "theme": "Sciences",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-089"
+    },
+    {
+      "id": "SC-090",
+      "title": "Révolution chimique",
+      "theme": "Sciences",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-090"
+    },
+    {
+      "id": "SC-091",
+      "title": "Dette et monnaie",
+      "theme": "Civilisation",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-091"
+    },
+    {
+      "id": "SC-092",
+      "title": "Instabilité dette",
+      "theme": "Civilisation",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-092"
+    },
+    {
+      "id": "SC-093",
+      "title": "Bulle technologique",
+      "theme": "Civilisation",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-093"
+    },
+    {
+      "id": "SC-094",
+      "title": "Fragilité systémique",
+      "theme": "Civilisation",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-094"
+    },
+    {
+      "id": "SC-095",
+      "title": "Complexité",
+      "theme": "Civilisation",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-095"
+    },
+    {
+      "id": "SC-096",
+      "title": "Civilisation spatiale",
+      "theme": "Civilisation",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-096"
+    },
+    {
+      "id": "SC-097",
+      "title": "Catastrophe existentielle",
+      "theme": "Civilisation",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-097"
+    },
+    {
+      "id": "SC-098",
+      "title": "Perte contrôle IA",
+      "theme": "Civilisation",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-098"
+    },
+    {
+      "id": "SC-099",
+      "title": "Post-biologique",
+      "theme": "Civilisation",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-099"
+    },
+    {
+      "id": "SC-100",
+      "title": "Abondance écologique",
+      "theme": "Civilisation",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-100"
+    },
+    {
+      "id": "SC-101",
+      "title": "Productivité : +0,4 à +0,9 point par an",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-101"
+    },
+    {
+      "id": "SC-102",
+      "title": "40 % des emplois exposés à l'IA",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-102"
+    },
+    {
+      "id": "SC-103",
+      "title": "PIB mondial +7 % en dix ans",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-103"
+    },
+    {
+      "id": "SC-104",
+      "title": "Scénarios IA 2030 pour les décideurs publics",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-104"
+    },
+    {
+      "id": "SC-105",
+      "title": "Quatre futurs pour l'emploi en 2030",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-105"
+    },
+    {
+      "id": "SC-106",
+      "title": "Date d'arrivée d'une IA générale (prévision collective)",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-106"
+    },
+    {
+      "id": "SC-107",
+      "title": "Décider avec le référentiel d'hier",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-107"
+    },
+    {
+      "id": "SC-108",
+      "title": "Banques mises en concurrence par des agents",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-108"
+    },
+    {
+      "id": "SC-109",
+      "title": "Monopoles devenus contestables",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-109"
+    },
+    {
+      "id": "SC-110",
+      "title": "Convergence des agents d'achat",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-110"
+    },
+    {
+      "id": "SC-111",
+      "title": "Logiciel du siège payé à l'usage",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-111"
+    },
+    {
+      "id": "SC-112",
+      "title": "Disparition du premier emploi",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-112"
+    },
+    {
+      "id": "SC-113",
+      "title": "Effondrement du financement de l'information",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-113"
+    },
+    {
+      "id": "SC-114",
+      "title": "Déception sur les gains de l'IA : krach et croissance amputée",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-114"
+    },
+    {
+      "id": "SC-115",
+      "title": "Le boom d'investissement dans l'IA peut se retourner",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-115"
+    },
+    {
+      "id": "SC-116",
+      "title": "Un siècle de développement en une décennie pour les pays pauvres",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-116"
+    },
+    {
+      "id": "SC-117",
+      "title": "Un travailleur sur quatre exposé : transformation plutôt que disparition",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-117"
+    },
+    {
+      "id": "SC-118",
+      "title": "Pas de destruction d'emplois visible, premiers signes de productivité",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-118"
+    },
+    {
+      "id": "SC-119",
+      "title": "Zone euro : plus de 4 points de productivité en dix ans",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-119"
+    },
+    {
+      "id": "SC-120",
+      "title": "États-Unis : +1,5 % de PIB en 2035, effet qui s'estompe",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-120"
+    },
+    {
+      "id": "SC-121",
+      "title": "6 à 7 % des salariés américains déplacés en dix ans",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-121"
+    },
+    {
+      "id": "SC-122",
+      "title": "57 % des heures de travail automatisables avec la technique actuelle",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-122"
+    },
+    {
+      "id": "SC-123",
+      "title": "170 millions d'emplois créés, 92 millions détruits d'ici 2030",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-123"
+    },
+    {
+      "id": "SC-124",
+      "title": "Marché de l'IA multiplié par 25 et fracture mondiale",
+      "theme": "Géopolitique",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-124"
+    },
+    {
+      "id": "SC-125",
+      "title": "Les économistes attendent un coup de pouce, pas une révolution",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-125"
+    },
+    {
+      "id": "SC-126",
+      "title": "Les capacités avancent plus vite que la gestion des risques",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-126"
+    },
+    {
+      "id": "SC-127",
+      "title": "Quatre chemins jusqu'en 2050, de la tendance à l'extinction",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-127"
+    },
+    {
+      "id": "SC-128",
+      "title": "Mieux réussir les devoirs, moins apprendre",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-128"
+    },
+    {
+      "id": "SC-129",
+      "title": "Pas encore de rupture visible sur le marché du travail",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-129"
+    },
+    {
+      "id": "SC-130",
+      "title": "L'IA comme affaire de choix collectifs",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-130"
+    },
+    {
+      "id": "SC-131",
+      "title": "Trois chemins jusqu'en 2030 : changement modeste, substantiel ou extrême",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-131"
+    },
+    {
+      "id": "SC-132",
+      "title": "Solde positif de 1,7 million d'emplois dans le monde d'ici 2030",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-132"
+    },
+    {
+      "id": "SC-133",
+      "title": "La Fed modélise trois chemins : essor partagé, emplois remplacés, déception",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-133"
+    },
+    {
+      "id": "SC-134",
+      "title": "Gel des flux d'embauche plutôt que licenciements",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-134"
+    },
+    {
+      "id": "SC-135",
+      "title": "Perturbation sans dividende dans les pays en développement",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-135"
+    },
+    {
+      "id": "SC-136",
+      "title": "La responsabilité remonte la chaîne de valeur de l'IA (travail des données)",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-136"
+    },
+    {
+      "id": "SC-137",
+      "title": "L'interdit officiel, l'usage officieux",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-137"
+    },
+    {
+      "id": "SC-138",
+      "title": "La défiance envers l'IA monte si elle n'est pas prise en charge",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-138"
+    },
+    {
+      "id": "SC-139",
+      "title": "L'IA conçoit le matériel, pas seulement le texte et le code",
+      "theme": "Industrie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-139"
+    },
+    {
+      "id": "SC-140",
+      "title": "La course au titre : beaucoup investissent, peu amortissent",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-140"
+    },
+    {
+      "id": "SC-141",
+      "title": "L'ADN métier devient explicite",
+      "theme": "Entreprise",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-141"
+    },
+    {
+      "id": "SC-142",
+      "title": "Temps technique, temps humain : un écart qui se creuse",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-142"
+    },
+    {
+      "id": "SC-143",
+      "title": "IA modérée : choc de confiance bancaire",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-143"
+    },
+    {
+      "id": "SC-144",
+      "title": "IA puissante et rapide : choc du crédit",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-144"
+    },
+    {
+      "id": "SC-145",
+      "title": "IA générale ou superintelligence : choc de gouvernance",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-145"
+    },
+    {
+      "id": "SC-146",
+      "title": "La bascule du code de 2026",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-146"
+    },
+    {
+      "id": "SC-147",
+      "title": "Le statu quo concentré",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-147"
+    },
+    {
+      "id": "SC-148",
+      "title": "La polarisation lente et ses quatre soupapes",
+      "theme": "Économie",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-148"
+    },
+    {
+      "id": "SC-149",
+      "title": "La masse redevient le moteur",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-149"
+    },
+    {
+      "id": "SC-150",
+      "title": "Deux étages : le monde d'en haut et le monde d'en bas",
+      "theme": "Société",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-150"
+    },
+    {
+      "id": "SC-151",
+      "title": "L'IA casse une partie de la cryptographie en usage",
+      "theme": "IA",
+      "source": "/data/scenarios.json",
+      "page": "/scenarios/sc-151"
+    },
+    {
+      "id": "SC-152",
+      "title": "IA physique : perception multimodale et action autonome",
+      "theme": "Industrie",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-152"
+    },
+    {
+      "id": "SC-153",
+      "title": "Laboratoires autonomes : boucle hypothèse–expérience–validation",
+      "theme": "Sciences",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-153"
+    },
+    {
+      "id": "SC-154",
+      "title": "Nez électroniques pour la sécurité et le contrôle qualité",
+      "theme": "Industrie",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-154"
+    },
+    {
+      "id": "SC-155",
+      "title": "Triage médical par l'haleine",
+      "theme": "Santé",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-155"
+    },
+    {
+      "id": "SC-156",
+      "title": "Suivi hormonal volontaire et biocapteurs autonomes",
+      "theme": "Santé",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-156"
+    },
+    {
+      "id": "SC-157",
+      "title": "Biométrie olfactive et opacité biologique",
+      "theme": "Société",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-157"
+    },
+    {
+      "id": "SC-158",
+      "title": "Transparence génétique de l'environnement",
+      "theme": "Société",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-158"
+    },
+    {
+      "id": "SC-159",
+      "title": "Bâtiments et réseaux radio capables de percevoir leur occupation",
+      "theme": "Industrie",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-159"
+    },
+    {
+      "id": "SC-160",
+      "title": "La voix devient un biomarqueur médical",
+      "theme": "Santé",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-160"
+    },
+    {
+      "id": "SC-161",
+      "title": "Échographie et physiologie portables",
+      "theme": "Santé",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-161"
+    },
+    {
+      "id": "SC-162",
+      "title": "Assistant physiologique multimodal",
+      "theme": "Santé",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-162"
+    },
+    {
+      "id": "SC-163",
+      "title": "Capteurs collaboratifs et intelligence distribuée",
+      "theme": "Industrie",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-163"
+    },
+    {
+      "id": "SC-164",
+      "title": "Communication sans parole audible",
+      "theme": "Santé",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-164"
+    },
+    {
+      "id": "SC-165",
+      "title": "Calcul biologique sur organoïdes",
+      "theme": "IA",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-165"
+    },
+    {
+      "id": "SC-166",
+      "title": "Thérapie génétique fabriquée pour un patient",
+      "theme": "Santé",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-166"
+    },
+    {
+      "id": "SC-167",
+      "title": "Thérapies vivantes programmées",
+      "theme": "Santé",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-167"
+    },
+    {
+      "id": "SC-168",
+      "title": "Calcul analogique et en mémoire",
+      "theme": "IA",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-168"
+    },
+    {
+      "id": "SC-169",
+      "title": "Matériaux structurels qui stockent l'énergie",
+      "theme": "Industrie",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-169"
+    },
+    {
+      "id": "SC-170",
+      "title": "Refroidissement passif et bâtiments thermiquement intelligents",
+      "theme": "Ressources",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-170"
+    },
+    {
+      "id": "SC-171",
+      "title": "Véhicules et bâtiments comme ressources électriques pilotables",
+      "theme": "Ressources",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-171"
+    },
+    {
+      "id": "SC-172",
+      "title": "Fermentation de précision : substitution industrielle conditionnelle",
+      "theme": "Sciences",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-172"
+    },
+    {
+      "id": "SC-173",
+      "title": "Pollutions rendues observables et vérifiables",
+      "theme": "Sciences",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-173"
+    },
+    {
+      "id": "SC-174",
+      "title": "Prévisions physiques accélérées et décisions anticipées",
+      "theme": "Sciences",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#SC-174"
+    }
+  ],
+  "archives": [
+    {
+      "id": "SC-042",
+      "replaced_by": "SC-152",
+      "date": "2026-12-12",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#archive-SC-042"
+    },
+    {
+      "id": "SC-081",
+      "replaced_by": "SC-153",
+      "date": "2026-12-12",
+      "source": "/data/scenarios-frontieres-2026-12-12.json",
+      "page": "/sujets/frontieres-technologiques#archive-SC-081"
+    }
+  ]
+}
