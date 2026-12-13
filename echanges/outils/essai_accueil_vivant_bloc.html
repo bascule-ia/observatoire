@@ -30,11 +30,13 @@
 .av-nuage button{all:unset;position:absolute;box-sizing:border-box;border-radius:50%;background:var(--mark);cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s,background .25s}
 .av-nuage button::after{content:'';position:absolute;inset:-3px}
 .av-nuage.chute button{transform:translateY(-260px);opacity:0}
+.av-nuage button.fb{background:color-mix(in srgb,var(--mark) 45%,var(--paper))}
 .av-nuage button.off{background:transparent;border:1.5px solid var(--line)}
 .av-nuage button.sel{background:var(--ink);outline:3px solid var(--mark);outline-offset:2px;z-index:2}
 .av-nuage button:hover,.av-nuage button:focus-visible{background:var(--ink)}
 .av-axe{position:relative;height:26px;font-size:13px;color:var(--muted);white-space:nowrap}.av-axe span{position:absolute;top:0;padding-top:9px;transform:translateX(-50%)}.av-axe span::before{content:'';position:absolute;left:50%;top:0;height:6px;border-left:2px solid var(--ink)}.av-axe b{color:var(--ink)}
 .av-sens{display:flex;justify-content:space-between;font:700 12px/1.2 'Archivo Narrow',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);padding-top:4px}
+.av-leg{font-weight:500;letter-spacing:.04em;color:var(--muted);display:flex;align-items:center;gap:6px}.av-leg i{width:11px;height:11px;border-radius:50%;background:var(--mark)}.av-leg i.fb{background:color-mix(in srgb,var(--mark) 45%,var(--paper));margin-left:8px}@media(max-width:700px){.av-sens{flex-wrap:wrap;gap:6px}.av-leg{order:3;width:100%}}
 .av-plus{display:none;font:700 13px/1 'Archivo Narrow',sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:9px 0;margin:-8px 0 12px;border:0;background:none;color:var(--mark);cursor:pointer}
 .av-fiche{background:var(--sheet,#fffdf8);border:2px solid var(--ink);padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:8px 34px;align-items:start}.av-fiche>div{display:flex;flex-direction:column;gap:8px}
 .av-chip{align-self:flex-start;font:700 12px/1 'Archivo Narrow',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 8px;border:1.5px solid var(--mark);color:var(--mark)}
@@ -100,7 +102,7 @@
  <div class="av-fam" id="av-fam" role="group" aria-label="Filtrer par enjeu"></div><button type="button" class="av-plus" id="av-plus" aria-expanded="false">Tous les enjeux +</button>
  <div class="av-corps">
   <div><div class="av-nuage chute" id="av-nuage"></div>
-   <div class="av-axe" id="av-axe" aria-hidden="true"></div><div class="av-sens" aria-hidden="true"><span>← peu probable</span><span>très probable →</span></div></div>
+   <div class="av-axe" id="av-axe" aria-hidden="true"></div><div class="av-sens" aria-hidden="true"><span>← peu probable</span><span class="av-leg"><i></i>confiance moyenne <i class="fb"></i>confiance faible</span><span>très probable →</span></div></div>
   <article class="av-fiche" id="av-fiche" aria-live="polite"></article>
  </div>
  <div class="av-carnet" id="av-carnet" hidden><span class="av-k">Votre carnet</span><ul></ul></div>
@@ -142,7 +144,7 @@ let fam=-1,sel=duJour,metier=null,lies=null,MT=null,MTp=null,carnet=lire('bascul
 $('av-fam').innerHTML=`<button type="button" data-f="-1" aria-pressed="true">Tout · ${A.ev.length}</button>`+A.fam.map((f,i)=>`<button type="button" data-f="${i}" aria-pressed="false" title="${esc(f.t)}">${esc(f.c)} · ${f.n}</button>`).join('');
 // Nuage : un point par événement, rangé par probabilité (pas de 5 %)
 const N=$('av-nuage');
-N.innerHTML=A.ev.map(e=>`<button type="button" data-e="${e.id}" aria-label="${esc(e.t)} : ${e.p} %"></button>`).join('');
+N.innerHTML=A.ev.map(e=>`<button type="button" data-e="${e.id}"${e.c==='faible'?' class="fb"':''} aria-label="${esc(e.t)} : ${e.p} %, confiance ${e.c||'non précisée'}"></button>`).join('');
 const pts=Object.fromEntries([...N.children].map(b=>[b.dataset.e,b]));
 function poser(){const W=N.clientWidth;if(!W)return;const pas=W>=560?5:10,nb=100/pas+1,bw=W/nb,cell=Math.min(22,Math.floor((bw-4)/2)),g=Math.max(2,Math.round(cell*.16)),cols={};let H=0;
   A.ev.forEach(e=>{const b=Math.round(e.p/pas);(cols[b]=cols[b]||[]).push(e)});
@@ -157,7 +159,7 @@ function fiche(){const e=E[sel],f=fam>=0?A.fam[fam]:(e.f.length?A.fam[e.f[0]]:nu
   $('av-fiche').innerHTML=`<div><span class="av-chip">${e.id===duJour?'Événement du jour · ':''}${e.o?'déjà constaté, poursuite estimée':'estimation'}</span><h2>${esc(e.t)}</h2>
    <div class="av-pc"><b>${e.p} %</b><span>${mots(e.p)}</span></div>
    ${e.i?`<p>Issue la plus probable : ${esc(e.i)}</p>`:''}</div><div><p class="d">${esc(e.d)}</p>
-   <p><b>On saura :</b> ${esc(e.e)}</p>
+   <p><b>On saura :</b> ${esc(e.e)}</p>${e.c?`<p><b>Confiance :</b> ${esc(e.c)}</p>`:''}
    <div class="av-act"><a class="av-b p" href="${url(e.id)}">Sources et limites →</a><button type="button" class="av-b" id="av-garder" aria-pressed="${dans}">${dans?'★ Gardé':'☆ Garder'}</button><button type="button" class="av-b" id="av-hasard">Un autre au hasard</button></div>
    ${f?`<div class="av-act" style="margin-top:0;padding-top:0"><button type="button" class="av-b" data-cqm="${f.id}">Explorer « ${esc(f.t)} » pas à pas</button></div>`:''}
    <p class="av-pro">Estimation de Claude, modèle d’IA, non calibrée.</p></div>`}
