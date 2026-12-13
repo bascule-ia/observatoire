@@ -12,6 +12,6 @@ explorer:t=>'Explorer « '+t+' » pas à pas',pro:'Estimation de Claude, modèle
 niv:['non exposé','exposition minimale','exposé, niveau 1 sur 4','exposé, niveau 2 sur 4','exposé, niveau 3 sur 4','exposé, niveau 4 sur 4'],
 metiers:'Métiers',evs:'Événements',groupe:'Groupe de métiers',autre:'Autre nom de : ',rappr:'Rapproché de : ',rien:'Rien trouvé. Essayez un autre mot.',
 votre:'Votre métier',allumes:(n,v)=>'<b>'+n+' événements</b> restent allumés dans le nuage : ceux de « '+v+' ».',sur1:'sur 1',
-oit:'Part des tâches que l’IA générative pourrait faire (OIT, 2025). Exposé ne veut pas dire remplacé.',taches:'Mes tâches pas à pas',pas:'Explorer pas à pas',changer:'Changer de métier',
+oit:'Part des tâches que l’IA générative pourrait faire (OIT, 2025). Exposé ne veut pas dire remplacé.',taches:'Mes tâches pas à pas',pas:'Explorer pas à pas',changer:'Fermer',
 nouveau:'Nouveau',depuis:(n,j)=>n?n+' nouveauté'+(n>1?'s':'')+' depuis votre visite du '+j:'Rien de neuf depuis votre visite du '+j,depuis0:n=>n+' chances réévaluées depuis le 4 décembre',
 averif:n=>n+' événement'+(n>1?'s':'')+' à vérifier'}};
