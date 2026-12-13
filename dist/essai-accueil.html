@@ -1,0 +1,491 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Bascule IA · Avant de décider, voyez ce que l’IA peut changer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Accueil depuis le 1er décembre 2026 (choix de Clément) : l'arbre devient une ligne. Une seule question à l'écran ; chaque réponse s'inscrit sous son étape, sur la ligne. */
+:root{--paper:#fbfbfa;--ink:#16181d;--muted:#5c606a;--line:#d9dbe0;--mark:#2a45c8;--mark-ink:#fbfbfa;--soft:#eef0f5;
+  --f:'Atkinson Hyperlegible',system-ui,sans-serif;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#121418;--ink:#eceef2;--muted:#9a9fab;--line:#2e323a;--mark:#8ea2ff;--mark-ink:#121418;--soft:#1b1e24;color-scheme:dark}}
+:root[data-theme=dark]{--paper:#121418;--ink:#eceef2;--muted:#9a9fab;--line:#2e323a;--mark:#8ea2ff;--mark-ink:#121418;--soft:#1b1e24;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.5 var(--f)}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding-block:0;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+/* en-tête */
+header{border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;align-items:center;gap:22px;padding-block:14px;flex-wrap:wrap}
+.logo{text-decoration:none;font-weight:700;font-size:22px;letter-spacing:-.01em}
+.logo span{color:var(--mark);margin-left:.28em}
+.logo line{stroke:currentColor;stroke-width:3.2;stroke-linecap:round}.logo circle{fill:var(--mark);stroke:var(--ink);stroke-width:1.5}.logo path{fill:currentColor}
+.by{color:var(--muted);text-decoration:none;font-size:15px;margin-right:auto}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:16px}
+nav a{text-decoration:none}nav a[aria-current]{box-shadow:0 3px 0 var(--mark)}
+/* accroche */
+.intro{padding:46px 0 10px}
+.intro h1{font-size:clamp(30px,4.4vw,52px);line-height:1.08;margin:0;letter-spacing:-.015em;max-width:20ch}
+.intro p{color:var(--muted);margin:14px 0 0;max-width:58ch}
+/* les deux entrées, toujours visibles */
+.entrees{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px 0 0}
+.entree{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:4px;padding:16px 18px;border:2px solid var(--line);background:var(--paper)}
+.entree .k{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.entree .t{font-size:clamp(19px,2vw,24px);font-weight:700;line-height:1.25}
+.entree .d{font-size:15px;color:var(--muted)}
+.entree:hover{border-color:var(--ink)}
+.entree[aria-pressed=true]{border-color:var(--mark);box-shadow:inset 0 0 0 1px var(--mark)}
+.entree[aria-pressed=true] .k{color:var(--mark)}
+.entrees.attente .entree{border-color:var(--ink)}
+/* la ligne */
+.rail{position:relative;display:grid;grid-template-columns:repeat(var(--n),1fr);margin:36px 0 8px;padding-top:6px}
+.rail::before{content:"";position:absolute;left:calc(50%/var(--n));right:calc(50%/var(--n));top:17px;border-top:2px dashed var(--line)}
+.rail .fill{position:absolute;left:calc(50%/var(--n));top:16px;height:4px;background:var(--mark);width:calc((100% - 100%/var(--n)) * var(--p,0));transition:width .7s cubic-bezier(.3,.7,.2,1)}
+.st{all:unset;position:relative;z-index:1;display:grid;justify-items:center;align-content:start;gap:6px;text-align:center;cursor:default;padding:0 6px;min-width:0}
+.st i{width:24px;height:24px;border-radius:50%;background:var(--paper);border:2px solid var(--line);display:block;transition:.3s}
+.st span{font-size:14px;color:var(--muted);line-height:1.25}
+.st.done{cursor:pointer}.st.done i{background:var(--mark);border-color:var(--mark)}
+.st.done:hover span{color:var(--ink);text-decoration:underline}
+.st.now i{border-color:var(--mark);border-width:3px;background:var(--paper);box-shadow:0 0 0 6px var(--paper),0 0 0 8px var(--ink)}
+.st.now span{color:var(--ink);font-weight:700}
+.st .val{font-size:15px;font-weight:700;color:var(--mark);padding:1px 2px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-width:100%}
+.st.done:hover .val{text-decoration:underline}
+.chg{font-size:14px;color:var(--muted);margin:14px 0 30px}
+@media(prefers-reduced-motion:no-preference){.st.now i{animation:pulse 2s ease-in-out infinite}}
+@keyframes pulse{50%{box-shadow:0 0 0 6px var(--paper),0 0 0 11px var(--ink)}}
+/* la question */
+.q{border-top:2px solid var(--ink);padding:24px 0 10px;scroll-margin-top:12px}
+.q h2{font-size:clamp(26px,3vw,38px);line-height:1.15;margin:0;letter-spacing:-.01em}
+.q .aide{color:var(--muted);margin:8px 0 22px;max-width:62ch}
+.opts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 34px}
+.opt{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:38px 1fr;gap:2px 12px;width:100%;padding:16px 4px 18px;border-bottom:1px solid var(--line);position:relative}
+.opt .k{grid-row:1/4;font-size:15px;font-weight:700;width:30px;height:30px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;margin-top:2px}
+.opt .t{font-weight:700;font-size:20px;line-height:1.3}
+.opt .d{color:var(--muted);font-size:16px;line-height:1.4}
+.opt .m{font-size:15px;margin-top:4px}
+.opt .m b{color:var(--mark)}
+.opt:hover .t{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.opt:hover .k,.opt:focus-visible .k{background:var(--mark);border-color:var(--mark);color:var(--mark-ink)}
+.opt.vide .t{color:var(--muted)}
+.note{font-size:15px;color:var(--muted);border-left:4px solid var(--mark);padding:2px 0 2px 12px;margin:0 0 18px;max-width:70ch}
+/* métiers (essai) */
+.metier{border:2px solid var(--ink);padding:16px 18px;margin:0 0 22px;max-width:760px}
+.metier label{display:block;font-weight:700;margin:0 0 8px}
+.metier input{width:100%;font:inherit;padding:10px 12px;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:0}
+.metier input:focus{border-color:var(--mark);outline:none}
+.res-m{list-style:none;margin:8px 0 0;padding:0}
+.res-m button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:9px 2px;cursor:pointer}
+.res-m button:hover{background:var(--soft)}.res-m .g{display:block;font-size:14px;color:var(--muted)}
+.fiche-m h3{margin:14px 0 2px;font-size:24px}
+.barm{position:relative;height:14px;max-width:420px;margin:8px 0 4px;background:linear-gradient(90deg,#3d9a5b,#d9b33a 50%,#c8503b)}
+.barm b{position:absolute;top:-6px;bottom:-6px;width:4px;background:var(--ink);box-shadow:0 0 0 2px var(--paper)}
+.barm i{position:absolute;top:20px;height:3px;background:var(--ink);opacity:.45}
+.barm-l{display:flex;justify-content:space-between;max-width:420px;font-size:14px;color:var(--muted);margin:12px 0 10px}
+.src-m{font-size:11px;line-height:1.4;color:var(--muted);margin:14px 0 0}
+.sc-m{margin:6px 0 14px;padding:0;list-style:none}.sc-m li{margin:0;border-bottom:1px solid var(--line)}
+.sc-d summary{cursor:pointer;padding:8px 0;font-weight:700}.sc-d summary::marker{color:var(--mark)}.sc-d div{padding:0 0 8px 18px;font-size:16px}.sc-d p{margin:4px 0}
+.fonctions{margin:4px 0 0}.fonctions summary{cursor:pointer;font-weight:700;padding:10px 0;color:var(--muted)}.fonctions[open] summary{margin-bottom:10px}
+
+/* le résultat */
+.res h2{max-width:28ch}
+.chance{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:14px 0 8px}
+.chance .pc{font-size:56px;font-weight:700;line-height:1}
+.chance .mots{font-size:20px}
+.bar{position:relative;height:12px;background:var(--soft);max-width:560px;margin:6px 0 6px}
+.bar i{position:absolute;top:0;bottom:0;background:var(--ink);opacity:.22}
+.bar b{position:absolute;top:-5px;bottom:-5px;width:4px;background:var(--ink)}
+.small{font-size:15px;color:var(--muted)}
+.def{font-size:19px;max-width:64ch;margin:14px 0 0}
+.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin-top:28px}
+.bloc{border-top:2px solid var(--ink);padding:14px 0 22px}
+.bloc h3{font-size:15px;margin:0 0 10px;text-transform:uppercase;letter-spacing:.06em}
+.bloc ul{margin:0;padding-left:20px}.bloc li{margin-bottom:8px}
+.bloc .st2{display:block;font-size:14px;color:var(--muted)}
+.bloc p{margin:0 0 8px}
+.suite{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 40px}
+.btn{all:unset;cursor:pointer;border:2px solid var(--ink);padding:10px 16px;font-weight:700;font-size:16px}
+.btn.plein{background:var(--ink);color:var(--paper)}
+.btn:hover{background:var(--mark);color:var(--mark-ink);border-color:var(--mark)}
+.prec{border-top:1px solid var(--line);padding:18px 0 40px;font-size:15px;color:var(--muted);max-width:80ch}
+.pied{border-top:1px solid var(--line);padding-block:18px 28px;font-size:14px;color:var(--muted)}.pied p{margin:0}
+/* premier pas, pour qui découvre */
+.pas{margin:26px 0 0;border:2px solid var(--line);max-width:760px}
+.pas>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none}
+.pas>summary::-webkit-details-marker{display:none}
+.pas>summary::before{content:"+";display:inline-block;width:1.2em;color:var(--mark)}
+.pas[open]>summary::before{content:"−"}
+.pas-corps{padding:0 16px 14px 36px}
+.pas-corps p{margin:0 0 10px;max-width:62ch}
+.exemple{border-left:3px solid var(--mark);padding:2px 0 2px 14px;margin:14px 0}
+.exemple .btn{margin-top:4px}
+.mot{all:unset;cursor:help;border-bottom:2px dotted currentColor}
+.mot:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.bulle{position:absolute;z-index:70;background:var(--ink);color:var(--paper);padding:10px 12px;font-size:15px;line-height:1.4;box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}
+/* animations */
+@media(prefers-reduced-motion:no-preference){
+ .q.entre{animation:entre .5s cubic-bezier(.2,.7,.2,1) both}
+ .q.entre .opt{animation:entre .45s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.12s + var(--i)*.05s)}
+ .res.entre .bloc{animation:entre .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.35s + var(--i)*.12s)}
+ .res.entre .bar i,.res.entre .bar b{animation:pousse .9s cubic-bezier(.2,.7,.2,1) .3s both;transform-origin:left}
+}
+@keyframes entre{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes pousse{from{transform:scaleX(0)}to{transform:none}}
+@keyframes surligne{from{background-size:0% 72%}to{background-size:100% 72%}}
+.vol{position:fixed;z-index:60;pointer-events:none;font-weight:700;background:var(--paper);color:var(--mark);border:2px solid var(--mark);padding:2px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 10px 24px -10px rgba(0,0,0,.35)}
+/* téléphone */
+@media(max-width:700px){
+ body{font-size:17px}
+ nav ul{width:100%;gap:18px;font-size:15px;overflow-x:auto}
+ .by{margin-right:0}
+ .intro{padding-top:26px}
+ .entrees{grid-template-columns:1fr 1fr;gap:8px}.entree{padding:12px}.entree .d{display:none}.entree .t{font-size:17px}
+ .rail{grid-template-columns:1fr;gap:12px;margin-top:22px}
+ .rail::before{left:11px;right:auto;top:12px;bottom:12px;border-top:0;border-left:2px dashed var(--line)}
+ .rail .fill{display:none}
+ .st{grid-template-columns:24px 1fr;justify-items:start;text-align:left;gap:2px 12px;padding:0}
+ .st i{grid-row:1/3}
+ .st .val{-webkit-line-clamp:2}
+ .st.futur{display:none}
+ .opts{grid-template-columns:1fr}
+ .grid4{grid-template-columns:1fr}
+ .chance .pc{font-size:44px}
+}
+</style>
+<!-- BASCULE APERCU START --><link rel="canonical" href="https://bascule-ia.org/"><meta name="description" content="Un outil gratuit et ouvert, sources à l’appui : pour chaque activité et chaque enjeu, les chemins possibles, leurs probabilités, leurs bénéfices et leurs risques, et les acteurs qui peuvent les orienter. Par Clément RICHIN."><meta property="og:type" content="website"><meta property="og:site_name" content="Bascule IA"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Bascule IA · Avant de décider, voyez ce que l’IA peut changer"><meta property="og:description" content="Un outil gratuit et ouvert, sources à l’appui : pour chaque activité et chaque enjeu, les chemins possibles, leurs probabilités, leurs bénéfices et leurs risques, et les acteurs qui peuvent les orienter. Par Clément RICHIN."><meta property="og:url" content="https://bascule-ia.org/"><meta property="og:image" content="https://bascule-ia.org/apercu-bascule-ia-2026-12-09.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Bascule IA, par Clément RICHIN : Avant de décider, voyez ce que l’IA peut changer."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://bascule-ia.org/apercu-bascule-ia-2026-12-09.png"><!-- BASCULE APERCU END --><link data-bascule-identite rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=Archivo+Narrow:wght@500;700&display=swap"><style data-bascule-identite>/* BASCULE IDENTITE START : identité visuelle commune avec Corobor (choix de Clément, 9/12/2026) : fond crème, bleu pétrole, titres Archivo très gras. */
+:root{--paper:#faf6ee;--sheet:#fffdf8;--ink:#111111;--muted:#6f6c66;--line:#e4e2dd;--soft:#f1ebdf;--accent:#17959b;--accent-soft:#e2f1f1;--mark:#17959b;--mark-ink:#ffffff;
+ --f:'Archivo',Arial,sans-serif;--f-display:'Archivo',Arial,sans-serif;--f-body:'Archivo',Arial,sans-serif;--f-mono:'Archivo Narrow','Archivo',Arial,sans-serif;--f-data:'Archivo Narrow','Archivo',Arial,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#0d0d0d;--sheet:#161616;--ink:#f4f1ea;--muted:#a09d96;--line:#2e2e2e;--soft:#1c1c1c;--accent:#3fb6bb;--accent-soft:#12302f;--mark:#3fb6bb;--mark-ink:#0d0d0d}}
+:root[data-theme=dark]{--paper:#0d0d0d;--sheet:#161616;--ink:#f4f1ea;--muted:#a09d96;--line:#2e2e2e;--soft:#1c1c1c;--accent:#3fb6bb;--accent-soft:#12302f;--mark:#3fb6bb;--mark-ink:#0d0d0d}
+body{font-family:var(--f-body)}
+h1,body[data-bascule-page] h1{font-family:var(--f-display)!important;font-weight:900!important;text-transform:uppercase;letter-spacing:-.04em!important;line-height:.95!important}
+h2,body[data-bascule-page] h2{font-family:var(--f-display)!important;font-weight:900!important;letter-spacing:-.03em!important;line-height:1.05!important}
+.bascule-logo,.logo{font-family:var(--f-display)!important;font-weight:900!important;letter-spacing:-.03em!important;text-transform:uppercase}
+.bascule-nav ul,nav ul{font:700 13px/1 'Archivo Narrow',sans-serif!important;letter-spacing:.14em;text-transform:uppercase}
+.bascule-nav li a[aria-current=page],.bascule-nav li a:hover,nav a[aria-current]{box-shadow:0 3px 0 var(--accent)!important;color:var(--ink)!important}
+.eyebrow,.entree .k,.t3-s .num{font-family:'Archivo Narrow',sans-serif!important;font-weight:700!important;letter-spacing:.16em!important;text-transform:uppercase}
+.entree{border-color:var(--ink)!important;border-radius:0!important}
+.entree .t{font-weight:800}
+@media(max-width:700px){.bascule-nav ul,nav ul{font-size:11px!important;letter-spacing:.06em!important}.bascule-nav li a,nav ul a{white-space:nowrap}}
+@media(max-width:700px){html body .bascule-nav ul,html body nav ul{letter-spacing:.02em!important;gap:0 12px!important;flex-wrap:wrap!important;overflow:visible!important}html body .bascule-nav ul li,html body nav ul li{margin:0!important}}
+/* BASCULE IDENTITE END */
+</style><!-- BASCULE HREFLANG START --><link rel="alternate" hreflang="fr" href="https://bascule-ia.org/"><link rel="alternate" hreflang="en" href="https://bascule-ia.org/en"><link rel="alternate" hreflang="x-default" href="https://bascule-ia.org/"><!-- BASCULE HREFLANG END --><script defer src="/audience-bascule.js"></script>
+</head>
+<body data-bascule-autonome>
+<script>/* Anciens liens vers l’arbre complet (#EVT-…, #consequences…) : ils restent valables. */(function(){var h=location.hash;if(h&&h.length>1&&!/^#(q|rail)$/.test(h))location.replace("arbre.html"+h)})();</script>
+<header><div class="wrap">
+ <a class="logo" href="./">Bascule<span>IA</span></a>
+ <a class="by" href="qui-je-suis">par Clément RICHIN</a>
+ <nav aria-label="Navigation principale"><ul><li><a href="./" aria-current="page">Explorer</a></li><li><a href="demarche">La démarche</a></li><li><a href="bibliotheque">Bibliothèque</a></li><li><a href="qui-je-suis">Qui je suis</a></li></ul></nav><!-- BASCULE LANGUE START --><style>.bascule-langue{display:flex;gap:.35em;align-items:center;font-size:16px;white-space:nowrap}.bascule-langue a{text-decoration:none}.bascule-langue a:hover{text-decoration:underline}@media(max-width:860px){header nav{order:2}.bascule-langue{order:1}}</style><div class="bascule-langue" role="group" aria-label="Langue"><b lang="fr" aria-current="true">FR</b><span aria-hidden="true">/</span><a href="/en" lang="en" hreflang="en">EN</a></div><!-- BASCULE LANGUE END -->
+</div></header>
+<main class="wrap">
+ <section class="intro"><h1>Avant de décider, voyez ce que l’IA peut changer.</h1> </section>
+ <details class="pas" id="premier-pas">
+  <summary>Nouveau sur le sujet&nbsp;? Commencez ici</summary>
+  <div class="pas-corps">
+   <p><b>L’IA</b>, ou intelligence artificielle, ce sont des programmes qui font des choses que seuls les humains faisaient&nbsp;: écrire un texte, répondre à une question, reconnaître un visage sur une photo.</p>
+   <p>Quand des entreprises, des écoles ou des services publics se mettent à les utiliser, cela peut changer le travail des gens, ce qu’ils gagnent, leur santé, ou qui décide de quoi.</p>
+   <p>Ce site rassemble ce que l’on sait, sources à l’appui&nbsp;: ce qui pourrait arriver, avec quelle chance, pour qui, et qui peut agir.</p>
+   <div class="exemple"><p><b>Un exemple.</b> Un programme écrit et trie le courrier d’un bureau à la place des secrétaires. On gagne du temps. Mais qui relit avant l’envoi&nbsp;? Et que deviennent les personnes qui faisaient ce travail&nbsp;?</p>
+   <button class="btn" type="button" id="voir-exemple">Voir cet exemple</button></div>
+   <p class="small">Les mots soulignés en pointillé s’expliquent quand on les touche.</p>
+  </div>
+ </details>
+ <div class="entrees" id="entrees" role="group" aria-label="Choisir une entrée"></div>
+ <div class="rail" id="rail"></div>
+ <p class="chg" id="retour" aria-live="polite"></p>
+ <section id="zone"><p class="small">Chargement des données…</p></section>
+<!-- ESSAI 13/12 START -->
+<style>
+section.t3 .t3-s:not(.ouvert)>div.fig{display:block!important}
+.t3-s .fig{margin:12px 0 4px}
+.enq{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;border:2px solid var(--ink);background:var(--sheet,#fffdf8);padding:26px;margin:44px 0 34px;text-decoration:none;color:inherit}
+.enq:hover{box-shadow:6px 6px 0 var(--mark)}
+.enq .k2{font:700 13px/1.2 'Archivo Narrow',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mark)}
+.enq h2{font-size:clamp(28px,3.6vw,44px);text-transform:uppercase;margin:8px 0 10px}
+.enq p{margin:0 0 14px;color:var(--muted)}
+.enq .go{font-weight:800}
+.enq .b{height:30px;background:var(--mark);margin:4px 0 12px}.enq .b.f{background:var(--muted)}
+.enq .l{font-size:15px;display:flex;justify-content:space-between}
+@media(max-width:800px){.enq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<a class="enq" href="enquetes/premier-emploi">
+ <div><div class="k2">Enquête · 4 chapitres</div><h2>Où sont passés les débutants&nbsp;?</h2><p>Ce qu’on mesure, ce qui va contre, ce qui peut arriver et qui peut agir.</p><span class="go">Lire l’enquête →</span></div>
+ <div aria-hidden="true"><div class="l"><span>Métiers les plus exposés</span><b>−28&nbsp;%</b></div><div class="b" style="width:100%"></div><div class="l"><span>Moins exposés</span><b>−8&nbsp;%</b></div><div class="b f" style="width:28.6%"></div><div class="l"><span>Embauches en CDI des 21-29 ans depuis fin 2022</span></div></div>
+</a>
+<!-- ESSAI 13/12 END -->
+<!-- BASCULE TOP3 START -->
+<style>
+.t3{margin:8px 0 40px}
+.t3-temps{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 18px}
+.t3-temps span{color:var(--muted);font-size:13px;margin-right:2px}
+.t3-temps button{font:inherit;font-size:13px;padding:3px 9px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;border-radius:999px}
+.t3-temps button[aria-pressed=true]{background:var(--ink);color:var(--paper)}@media(max-width:480px){.t3-temps span{display:none}}
+.t3-liste{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(max-width:900px){.t3-liste{grid-template-columns:1fr;gap:34px}}
+.t3-s{border-top:4px solid var(--ink);padding-top:14px}
+.t3-s .num{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.t3-s h2{font-size:22px;line-height:1.2;margin:6px 0 12px}
+.t3-s .fig{margin:6px 0 10px}
+.t3-s .gros{font-size:44px;font-weight:700;line-height:1;color:var(--mark)}
+.t3-s .gros small{font-size:18px;color:var(--ink);font-weight:700}
+.t3-s p{margin:0 0 10px;line-height:1.5}
+.t3-s .court{font-size:17px}
+.t3-s h3{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 6px}
+.t3-s ul{margin:0 0 8px;padding-left:18px;line-height:1.5}
+.t3-s .pro{color:var(--muted);font-size:14px}
+.t3-s a{color:var(--mark)}
+.t3 [data-n="2"],.t3 [data-n="3"]{display:none}
+.t3[data-temps="2"] [data-n="2"],.t3[data-temps="2"] [data-n="3"]{display:block}
+.pts{display:flex;flex-wrap:wrap;gap:4px;max-width:220px}
+.pts i{width:16px;height:16px;border-radius:50%;border:2px solid var(--mark)}
+.pts i.on{background:var(--mark)}
+.barre{height:16px;background:var(--mark);margin:4px 0 2px}
+.barre.fine{background:var(--ink)}
+.lib{font-size:14px;color:var(--muted);margin-bottom:8px}
+.t3:not(.actif) .t3-temps{display:none}.t3-s h2{font-size:17px;margin:4px 0 0}.t3-ouvrir{all:unset;cursor:pointer;display:block;width:100%}.t3-ouvrir:focus-visible{outline:2px solid var(--mark);outline-offset:3px}.t3-ouvrir::after{content:' +';color:var(--mark);font-weight:700}.t3-s.ouvert .t3-ouvrir::after{content:' −'}.t3-s{border-top-width:2px;padding-top:10px}.t3-s:not(.ouvert)>*:not(.num):not(h2){display:none!important}.t3-s.ouvert h2{font-size:21px;margin-bottom:10px}.t3-s .t3-temps{margin:10px 0 12px}.t3-temps span{display:none}.t3-liste{gap:18px}</style>
+<section class="t3" data-temps="1" aria-label="Trois sujets pour commencer">
+ <div class="t3-temps" role="group" aria-label="Temps de lecture"><span>Vous avez :</span>
+  <button type="button" data-t="1" aria-pressed="true">30 secondes</button>
+  <button type="button" data-t="2" aria-pressed="false">3 minutes</button>
+ </div>
+ <div class="t3-liste">
+
+ <article class="t3-s">
+  <div class="num">1 · EMPLOI</div>
+  <h2><button type="button" class="t3-ouvrir" aria-expanded="false">Les débutants sont moins embauchés dans les métiers exposés à l’IA</button></h2>
+  <div class="fig"><div class="gros">20,8 <small>points d’écart</small></div>
+   <div class="lib">embauches en CDI des 21-29 ans depuis fin 2022 : métiers très exposés à l’IA comparés aux moins exposés (France)</div></div>
+  <p class="court">C’est mesuré. Mais les entreprises qui utilisent beaucoup l’IA n’emploient pas moins de monde au total.</p>
+  <div data-n="2">
+   <h3>Ce qu’on mesure</h3>
+   <ul><li>Deux mesures françaises vont dans le même sens, et les États-Unis voient −19 % pour les 22-25 ans des métiers exposés.</li>
+   <li>En face : les entreprises qui utilisent beaucoup l’IA ne réduisent pas leur emploi total ; au Danemark, la baisse des débutants ne vient pas des entreprises qui adoptent l’IA.</li></ul>
+   <h3>Ce qui peut arriver</h3>
+   <p>Que ces embauches restent au moins 20 % sous leur niveau de 2022 à la mesure de 2029 : <b>environ 6 à 7 chances sur 10</b> (65 %).</p>
+   <p class="pro">Estimation de Claude, modèle d’IA, non calibrée.</p>
+  </div>
+  <div data-n="3">
+   <h3>Ce qui reste à prouver</h3>
+   <p>Les auteurs eux-mêmes ne concluent pas sur la cause : une partie du recul est un retour à la normale après les fortes embauches de 2021-2022, la fin des aides à l’apprentissage et la hausse des taux touchent les mêmes secteurs.</p>
+   <p><a href="/evenements/evt-emp-a1">L’événement en détail, ses sources et ses signaux</a> · <a href="/evenements/evt-emp-c1">Les entreprises qui adoptent l’IA embauchent-elles plus ?</a></p>
+  </div>
+ </article>
+
+ <article class="t3-s">
+  <div class="num">2 · DÉMOCRATIE</div>
+  <h2><button type="button" class="t3-ouvrir" aria-expanded="false">Présidentielle 2027 : des ingérences par IA, mais un vote faussé reste improbable</button></h2>
+  <div class="fig">
+   <div class="lib">Sur 20 chances…</div>
+   <div class="pts" aria-label="17 sur 20">
+    <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+   <div class="lib">17 : une opération d’ingérence par IA est constatée par l’État</div>
+   <div class="pts" aria-label="1 sur 20"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   <div class="lib">1 : une autorité juge le résultat faussé</div>
+  </div>
+  <p class="court">La menace est réelle, son effet sur le vote n’est pas mesuré.</p>
+  <div data-n="2">
+   <h3>Ce qu’on mesure</h3>
+   <ul><li>Des opérations ont été constatées à chaque scrutin récent ; des sites imitant la presse locale, alimentés par IA, existent déjà.</li>
+   <li>En face : les contenus faits par IA pèsent environ 1 % des contenus trompeurs signalés, et les effets de persuasion mesurés sont « au mieux modestes ».</li></ul>
+   <h3>Ce qui peut arriver</h3>
+   <p>Opération constatée publiquement d’ici fin 2027 : <b>85 %</b>. Résultat jugé significativement affecté : <b>5 %</b>.</p>
+   <p class="pro">Estimations de Claude, modèle d’IA, non calibrées.</p>
+  </div>
+  <div data-n="3">
+   <h3>Ce qui reste à prouver</h3>
+   <p>Être exposé à un contenu n’est pas y croire, et y croire n’est pas changer de vote. Une seule élection européenne a été annulée pour ce motif (Roumanie, 2024). Le risque le plus probable est la défiance, même sans effet sur le vote.</p>
+   <p><a href="/evenements/evt-pou-b3">L’événement en détail, ses sources et ses signaux</a></p>
+  </div>
+ </article>
+
+ <article class="t3-s">
+  <div class="num">3 · ÉNERGIE</div>
+  <h2><button type="button" class="t3-ouvrir" aria-expanded="false">Les centres de données réservent beaucoup plus d’électricité qu’ils n’en utilisent</button></h2>
+  <div class="fig">
+   <div class="barre" style="width:100%"></div><div class="lib">14 GW de raccordements attribués aux centres de données</div>
+   <div class="barre fine" style="width:5.5%"></div><div class="lib">0,77 GW réellement raccordés</div>
+  </div>
+  <p class="court">La demande annoncée est énorme ; la consommation, elle, monte lentement. Et la France exporte toujours beaucoup d’électricité.</p>
+  <div data-n="2">
+   <h3>Ce qu’on mesure</h3>
+   <ul><li>Consommation des centres de données : +5 % par an en moyenne sur 2022-2024 ; les sites ouverts entre 2021 et 2023 ont augmenté de 66 % en un an.</li>
+   <li>En face : la France a exporté 92,3 TWh en 2025 ; même au seuil haut, les centres de données ajouteraient moins de 10 TWh.</li></ul>
+   <h3>Ce qui peut arriver</h3>
+   <p>Consommation d’au moins 6 TWh en 2030 : <b>70 %</b> ; 8 TWh : <b>35 %</b> ; 12 TWh : <b>10 %</b>.</p>
+   <p class="pro">Estimations de Claude, modèle d’IA, non calibrées.</p>
+  </div>
+  <div data-n="3">
+   <h3>Ce qui reste à prouver</h3>
+   <p>Les projections passées ont surestimé : dans le monde, la consommation n’a pris que 6 % entre 2010 et 2018 quand le calcul était multiplié par plus de six. La contrainte, si elle vient, sera d’abord locale (réseaux, eau, projets contestés).</p>
+   <p><a href="/evenements/evt-res-t1">L’événement en détail, ses sources et ses signaux</a> · <a href="/evenements/evt-res-b4">La France reste-t-elle exportatrice ?</a></p>
+  </div>
+ </article>
+ </div>
+</section>
+<script>
+(function(){var s=document.querySelector('.t3');if(!s)return;var bar=s.querySelector('.t3-temps'),b=bar.querySelectorAll('button');
+function choisir(t){s.dataset.temps=t;b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.t===t)})}
+b.forEach(function(x){x.addEventListener('click',function(){choisir(x.dataset.t)})});
+s.querySelectorAll('.t3-s').forEach(function(a){var o=a.querySelector('.t3-ouvrir');o.addEventListener('click',function(){
+ var deja=a.classList.contains('ouvert');s.querySelectorAll('.t3-s').forEach(function(z){z.classList.remove('ouvert');z.querySelector('.t3-ouvrir').setAttribute('aria-expanded','false')});
+ if(deja){s.classList.remove('actif');s.insertBefore(bar,s.firstChild);return}
+ a.classList.add('ouvert');o.setAttribute('aria-expanded','true');a.querySelector('h2').after(bar);s.classList.add('actif');choisir('1');});});
+})();
+</script>
+<!-- BASCULE TOP3 END -->
+</main>
+<footer class="wrap pied"><p>Textes et données : <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="license">CC BY 4.0</a> · Code : MIT · par <a href="qui-je-suis">Clément RICHIN</a> · <a href="demarche#licence">Licence et réutilisation</a></p></footer>
+<p style="text-align:center;font-size:.8rem;margin:1.2rem"><a href="/confidentialite">Mesure d’audience</a></p>
+</body>
+<script>
+(function(){
+let D;const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pl=(n,w)=>n+' '+(n>1?w.split(' ').map(x=>x+'s').join(' '):w);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const S={mode:null,fn:null,pr:null,cq:null,ch:null,ev:null};
+let dernier=null; // dernière étape remplie, pour l'animation
+
+function mots(p){if(p==null)return 'non estimée';if(p>=95)return 'quasi certain';if(p<=5)return 'très peu probable';
+  const n=Math.round(p/10);return n<=1?'environ 1 chance sur 10':'environ '+n+' chances sur 10'}
+function probEv(e){if(e.is&&e.is.length){const m=e.is.reduce((a,b)=>b.p>a.p?b:a);return {p:m.p,lo:m.lo,hi:m.hi,txt:'issue la plus probable : '+m.s}}
+  if(e.p==null)return null;const [lo,hi]=e.r||[e.p,e.p];return {p:e.p,lo,hi}}
+
+// Regroupement « par conséquence », repris de l'accueil actuel (sans les perspectives sans événement).
+function groupes(g){const by=new Map(),why={};
+  g.ev.forEach(e=>{const cid=D.evChem[e]||'autre';const c=D.chem[cid];let k=cid;if(c&&c.nat){const [fn,pr]=c.th.split(' · ');k='fn:'+fn;why[e]=pr+' · '+c.t}
+    if(!by.has(k))by.set(k,[]);by.get(k).push(e)});
+  return [...by].map(([id,ev])=>id.startsWith('fn:')?{id,t:'Dans les entreprises : '+id.slice(3),r:'Effets des pratiques de cette fonction sur cet enjeu.',ev,why}:{id,t:(D.chem[id]||{t:'Autres'}).t,r:(D.chem[id]||{}).r||'',ev,why}).sort((a,b)=>(a.id.startsWith('fn:'))-(b.id.startsWith('fn:')))}
+
+function etapes(){
+  if(S.mode==='cq')return [['mode','Votre angle'],['cq','L’enjeu'],['ch','Par où'],['ev','Ce qui peut arriver'],['res','Ce que ça change']];
+  return [['mode','Votre angle'],['fn','Le métier'],['pr','La tâche'],['ch','La décision'],['ev','Ce qui peut arriver'],['res','Ce que ça change']];
+}
+const fnO=()=>D.fn.find(f=>f.id===S.fn), prO=()=>fnO()?.pr.find(p=>p.id===S.pr), cqO=()=>D.cq.find(c=>c.id===S.cq);
+function chemO(){if(S.mode==='cq')return groupes(cqO()).find(g=>g.id===S.ch);const c=D.chem[S.ch];return c?{id:S.ch,t:c.t,r:c.r,ev:c.ev}:null}
+function pool(){const c=chemO();if(!c)return {ev:[],trans:false};if(c.ev.length)return {ev:c.ev,trans:false,why:c.why};const p=prO();return {ev:p?p.rep.map(r=>r.e):[],trans:true,why:p?Object.fromEntries(p.rep.map(r=>[r.e,r.w])):{}}}
+function courante(){const E=etapes();for(const [k] of E){if(k==='res')return 'res';if(S[k]==null)return k}}
+
+function libelle(k){switch(k){case 'mode':return S.mode==='act'?'Mon activité':'La société';case 'fn':return fnO().t;case 'pr':return prO().t;
+  case 'cq':return cqO().t;case 'ch':return chemO().t;case 'ev':return D.ev[S.ev].t}}
+
+function entrees(){const z=$('#entrees');z.classList.toggle('attente',!S.mode);z.innerHTML=[['cq','Par conséquence','Qu’est-ce qui peut changer pour nous ?','Emploi, revenus, pouvoir, santé… quinze familles d’effets.'],['act','Par activité','Qu’est-ce qui peut changer dans mon activité ?','Votre métier parmi plus de 3 000, et ce que l’IA peut y changer.']].map(([v,k,t,d])=>`<button class="entree" data-mode="${v}" aria-pressed="${S.mode===v}"><span class="k">${k}</span><span class="t">${t}</span><span class="d">${d}</span></button>`).join('')}
+function rail(){const E=etapes().filter(([k])=>k!=='mode'),c=courante();if(!S.mode){$('#rail').innerHTML='';$('#rail').hidden=true;return}$('#rail').hidden=false;const i=E.findIndex(([k])=>k===c);const r=$('#rail');r.style.setProperty('--n',E.length);
+  r.innerHTML='<span class="fill"></span>'+E.map(([k,l],j)=>{const v=j<i&&k!=='res'?libelle(k):'';
+    return `<button class="st ${j<i?'done':j===i?'now':'futur'}" ${j<i?`data-back="${k}"`:'tabindex="-1"'} aria-label="${esc(l)}${v?' : '+esc(v)+', changer ce choix':''}"><i></i><span>${esc(l)}</span>${v?`<span class="val" data-val="${k}">${esc(v)}</span>`:''}</button>`}).join('');
+  requestAnimationFrame(()=>r.style.setProperty('--p',i/(E.length-1)))}
+
+function opt(i,v,t,d,m,cls){return `<li><button class="opt ${cls||''}" data-v="${esc(v)}" style="--i:${i}"><span class="k">${i+1}</span><span class="t">${esc(t)}</span>${d?`<span class="d">${esc(d)}</span>`:''}${m?`<span class="m">${m}</span>`:''}</button></li>`}
+const MOTS={
+ probabilite:'La chance qu’une chose arrive, de 0 % (jamais) à 100 % (sûr). 50 %, c’est une chance sur deux, comme pile ou face.',
+ evenement:'Un fait précis que l’on pourra vérifier à une date donnée. Par exemple : « au moins 25 % des grandes entreprises recrutent avec l’IA en 2027 ».',
+ fourchette:'L’écart entre l’estimation la plus basse et la plus haute. Plus elle est large, moins on est sûr.',
+ confiance:'À quel point les sources sont solides pour faire cette estimation : faible, moyenne ou forte.',
+ echeance:'La date à laquelle on saura si l’événement s’est produit.',
+ chemin:'Une décision possible face à l’IA, et ce qu’elle entraîne. Il y a toujours plusieurs chemins, y compris ne rien changer.',
+ acteur:'Une personne ou une organisation qui a le pouvoir d’agir : une entreprise, un ministère, un syndicat, une autorité de contrôle…',
+ attribuable:'La part d’un changement qui vient vraiment de l’IA, et pas d’autre chose comme la crise ou les prix.'};
+const g=(mot,k)=>`<button type="button" class="mot" data-mot="${k}">${mot}</button>`;
+function question(k){
+  let h='',aide='',o=[],note='';
+  if(k==='mode')return '<span id="q"></span>';
+  if(k==='fn'){h='Quel est votre métier ?';aide='<div class="metier"><label for="cherche-m">Tapez le nom de votre métier</label><input id="cherche-m" type="search" placeholder="Infirmier, comptable, chauffeur, enseignant…" autocomplete="off"><ul class="res-m" id="res-m"></ul><div class="fiche-m" id="fiche-m"></div></div>';
+    o=D.fn.map((f,i)=>opt(i,f.id,f.t,f.pr.map(p=>p.t).join(', '),''))}
+  if(k==='pr'){h='Quelle tâche ?';aide='Choisissez ce qui se fait au quotidien dans ce métier.';
+    o=fnO().pr.map((p,i)=>opt(i,p.id,p.t,'',pl(p.ch.length,'décision possible')))}
+  if(k==='cq'){h='Quel enjeu vous intéresse ?';aide='Quinze familles d’effets possibles de l’IA sur la société.';
+    o=D.cq.map((g,i)=>opt(i,g.id,g.t,'',pl(g.ev.length,'événement chiffré')))}
+  if(k==='ch'){if(S.mode==='act'){h='Que décide l’organisation face à l’IA ?';aide='Pour cette tâche, plusieurs décisions sont possibles. Chacune ouvre un '+g('chemin','chemin')+' différent.';
+      o=prO().ch.map((id,i)=>{const c=D.chem[id];return opt(i,id,c.t,c.r,c.ev.length?pl(c.ev.length,'événement chiffré'):'Pas encore d’événement chiffré propre',c.ev.length?'':'vide')})}
+    else{h='Par où cet effet peut-il passer ?';aide='Les événements de cet enjeu, regroupés selon le domaine où ils se jouent.';
+      o=groupes(cqO()).map((g,i)=>opt(i,g.id,g.t,g.r,pl(g.ev.length,'événement')))}}
+  if(k==='ev'){const P=pool();h='Qu’est-ce qui peut arriver ?';aide='Chaque '+g('événement','evenement')+' est précis et daté. Le chiffre est sa '+g('probabilité','probabilite')+' : la chance qu’il se produise, selon les sources réunies.';
+    if(P.trans)note='Ce chemin n’a pas encore d’événement chiffré à lui seul. Voici ce qui concerne toute la tâche, quel que soit le choix.';
+    o=P.ev.map((id,i)=>{const e=D.ev[id],q=probEv(e);return opt(i,id,e.t,e.d,q?`<b>${q.p} %</b> ${mots(q.p)} · ${esc(e.ech||'')}`:'Probabilité non estimée')})}
+  if(k==='fn')return `<div class="q" id="q"><h2>${h}</h2>${aide}<details class="fonctions"><summary>Ou parcourir les douze fonctions communes à toute organisation</summary><ul class="opts">${o.join('')}</ul></details></div>`;
+  return `<div class="q" id="q"><h2>${h}</h2><p class="aide">${aide}</p>${note?`<p class="note">${esc(note)}</p>`:''}<ul class="opts">${o.join('')}</ul></div>`;
+}
+function resultat(){const e=D.ev[S.ev],q=probEv(e);const dec=S.mode==='act'?D.dec[S.ch]:null;
+  const lst=(a,f)=>a&&a.length?'<ul>'+a.map(f).join('')+'</ul>':'<p class="small">Non documenté à ce jour.</p>';
+  const cq=c=>`<li>${esc(c.t)}<span class="st2">${esc(c.st||'niveau de preuve non établi')}</span></li>`;
+  const qd=dec&&dec.qd&&dec.qd.length?'<p><b>Sur ce chemin :</b> '+esc(dec.qd.slice(0,2).join(' ; '))+'</p>':'';
+  const c=chemO();const P=pool();const ctx=c?(P.trans?`<p class="note">Le chemin « ${esc(c.t)} » n’a pas encore d’événement chiffré propre. Cet événement concerne toute la tâche, quel que soit le choix.</p>`:`<p class="note">Événement suivi sur le chemin « ${esc(c.t)} »${c.r?' : '+esc(c.r.replace(/\.$/,''))+'.':'.'}</p>`):'';
+  return `<div class="q res" id="q"><p class="small" style="margin:0 0 6px">Ce qui peut arriver</p><h2>${esc(e.t)}</h2>${ctx}
+   ${q?`<div class="chance"><span class="pc">${q.p} %</span><span class="mots">${mots(q.p)}${q.txt?' · '+esc(q.txt):''}</span></div>
+   <div class="bar" role="img" aria-label="${q.p} %, fourchette ${q.lo} à ${q.hi} %"><i style="left:${q.lo}%;width:${Math.max(q.hi-q.lo,1)}%"></i><b style="left:calc(${q.p}% - 2px)"></b></div>
+   <p class="small">${g('Fourchette','fourchette')} de jugement ${q.lo} à ${q.hi} % · ${g('confiance','confiance')} ${esc(e.cf||'non précisée')} · ${g('échéance','echeance')} : ${esc(e.ech||'')}</p>`:'<p class="small">Probabilité non estimée.</p>'}
+   <p class="def">${esc(e.d||'')}</p>
+   <div class="grid4">
+    <div class="bloc" style="--i:0"><h3>Ce que cela peut apporter</h3>${lst(e.pos,cq)}</div>
+    <div class="bloc" style="--i:1"><h3>Ce que cela peut coûter</h3>${lst(e.neg,cq)}</div>
+    <div class="bloc" style="--i:2"><h3>Qui est touché, et quand</h3>${e.qui?`<p>${esc(e.qui)}</p>`:''}${e.quand?`<p>${esc(e.quand)}</p>`:''}${e.hl?`<p>${esc(e.hl.g)}</p>`:'<p class="small">Ampleur non établie par les données disponibles.</p>'}</div>
+    <div class="bloc" style="--i:3"><h3>Qui peut agir</h3><p class="small">Les ${g('acteurs','acteur')} nommés pour leur capacité d’agir.</p>${qd}${lst((e.act||[]).slice(0,4),a=>a.n==='non applicable'?`<li>${esc(a.r)}</li>`:`<li><b>${esc(/^titulaire/i.test(a.n)?'Titulaire non confirmé':a.n)}</b><span class="st2">${esc(a.r)}</span></li>`)}</div>
+   </div>
+   ${e.lim&&e.lim.length?`<p class="note">Ce que les chiffres ne disent pas : ${esc(e.lim.map(x=>x.t).join(' '))}</p>`:''}
+   <div class="suite"><button class="btn plein" data-back="ev">Voir un autre événement</button><button class="btn" data-back="ch">Changer de ${S.mode==='act'?'décision':'chemin'}</button><a class="btn" href="arbre#${esc(S.ev)}">Fiche complète et sources</a></div></div>`;
+}
+function vue(anim){const c=courante();entrees();rail();
+  const nb=etapes().filter(([k])=>k!=='res'&&k!=='mode'&&S[k]!=null).length;
+  $('#retour').textContent=nb?'Touchez une étape de la ligne pour changer ce choix.':'';
+  $('#zone').innerHTML=c==='res'?resultat():question(c);
+  if(anim&&!RM){const q=$('#q');q.classList.add('entre')}
+}
+function choisir(btn){const k=courante();const v=btn.dataset.v;const r0=btn.querySelector('.t').getBoundingClientRect();const txt=btn.querySelector('.t').textContent;
+  S[k]=v;dernier=k;vue(true);
+  const cible=document.querySelector(`.st [data-val="${k}"]`);
+  if(cible&&!RM){const r1=cible.getBoundingClientRect();const g=document.createElement('div');g.className='vol';g.textContent=txt;document.body.appendChild(g);
+    g.style.left=r0.left+'px';g.style.top=r0.top+'px';g.style.width=r0.width+'px';cible.style.opacity=0;
+    const a=g.animate([{transform:'none',width:r0.width+'px'},{transform:`translate(${r1.left-r0.left}px,${r1.top-r0.top}px)`,width:r1.width+'px'}],{duration:560,easing:'cubic-bezier(.3,.7,.2,1)'});
+    a.onfinish=()=>{g.remove();cible.style.opacity=1}}
+  setTimeout(()=>{const p=$('#rail').getBoundingClientRect();if(p.top<0||p.top>innerHeight*.5)window.scrollTo({top:scrollY+p.top-20,behavior:RM?'auto':'smooth'})},RM?0:420);
+}
+function retour(k){const E=etapes().map(x=>x[0]);const i=E.indexOf(k);E.slice(i).forEach(x=>{if(x!=='res')S[x]=null});if(k==='mode'){S.fn=S.pr=S.cq=S.ch=S.ev=null}dernier=null;vue(true)}
+const bulle=document.createElement('div');bulle.className='bulle';bulle.setAttribute('role','tooltip');bulle.hidden=true;document.body.appendChild(bulle);
+function montrer(b){bulle.textContent=MOTS[b.dataset.mot]||'';bulle.hidden=false;const r=b.getBoundingClientRect();const w=Math.min(320,innerWidth-32);bulle.style.width=w+'px';
+  bulle.style.left=Math.max(16,Math.min(r.left,innerWidth-w-16))+scrollX+'px';bulle.style.top=(r.bottom+scrollY+8)+'px'}
+document.addEventListener('click',e=>{const mt=e.target.closest('.mot');if(mt){e.preventDefault();if(!bulle.hidden&&bulle.dataset.k===mt.dataset.mot){bulle.hidden=true;return}bulle.dataset.k=mt.dataset.mot;montrer(mt);return}if(!e.target.closest('.bulle'))bulle.hidden=true;
+  if(e.target.id==='voir-exemple'){S.mode='act';S.fn='FN-ADMINISTRATION';S.pr='f-administration-et-secretariat-cas-3';S.ch=(D.fn.find(f=>f.id===S.fn).pr.find(p=>p.id===S.pr).ch.find(id=>D.chem[id].ev.length))||null;S.ev=null;dernier=null;vue(true);document.getElementById('premier-pas').open=false;setTimeout(()=>document.getElementById('rail').scrollIntoView({behavior:RM?'auto':'smooth'}),50);return}const m=e.target.closest('.entree');if(m){S.mode=m.dataset.mode;S.fn=S.pr=S.cq=S.ch=S.ev=null;dernier=null;vue(true);return}const o=e.target.closest('.opt');if(o){choisir(o);return}const b=e.target.closest('[data-back]');if(b){e.preventDefault();retour(b.dataset.back)}});
+document.addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea')||e.metaKey||e.ctrlKey||e.altKey)return;const n=+e.key;if(n>=1&&n<=9){const o=document.querySelectorAll('.opt')[n-1];if(o){e.preventDefault();choisir(o)}}});
+// Métiers (essai) : libellés ESCO (Commission européenne) et mesure d’exposition de l’OIT (2025).
+let MT=null,MTp=null;
+const sansAcc=x=>x.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[’‘ʼ]/g,"'").toLowerCase();
+function chargerM(){if(!MTp)MTp=fetch('data/metiers.json').then(r=>r.json()).then(d=>{d.m.forEach(x=>x.k=sansAcc(x[0]));MT=d;return d});return MTp}
+const NIV=['Non exposé','Exposition minimale','Exposé, niveau 1 sur 4','Exposé, niveau 2 sur 4','Exposé, niveau 3 sur 4','Exposé, niveau 4 sur 4 (le plus fort)'];
+function chercherM(v){const z=document.getElementById('res-m');if(!z)return;const q=sansAcc(v.trim());document.getElementById('fiche-m').innerHTML='';
+  if(q.length<2){z.innerHTML='';return}
+  chargerM().then(d=>{const mots=q.split(/\s+/);const r=d.m.filter(x=>mots.every(w=>x.k.includes(w))).sort((a,b)=>(a[3]==='g')-(b[3]==='g')||(a.k.startsWith(q)?0:1)-(b.k.startsWith(q)?0:1)||a[0].length-b[0].length).slice(0,8);
+    z.innerHTML=r.length?r.map(x=>`<li><button type="button" data-m="${esc(x[0])}" data-c="${x[1]}" data-a="${x[2]??''}" data-ak="${x[3]||''}">${esc(x[0])}<span class="g">${x[3]==='g'?'Groupe de métiers':x[4]?(x[5]==='e'?'Autre nom de : ':'Rapproché de : ')+esc(x[4]):esc(d.g[x[1]].fr)}</span></button></li>`).join(''):'<li class="small">Aucun métier trouvé. Essayez un autre mot.</li>'})}
+const virg=n=>String(n).replace('.',',');
+function usageM(a,ak){const t='<h4 style="margin:18px 0 4px">Ce que l’on observe déjà : l’usage réel de Claude</h4>';
+  if(ak==='g'||a===''||a==null)return '';const v=+a;
+  return t+`<div class="chance"><span class="pc" style="font-size:40px">${virg(v)}</span><span class="mots">sur 1</span></div>
+   <div class="barm" role="img" aria-label="Usage observé ${virg(v)} sur 1"><b style="left:calc(${v*100}% - 2px)"></b></div><div class="barm-l"><span>0 · pas d’usage observé</span><span>1 · tout le métier</span></div>
+   <p class="small">Part du temps de travail de ce métier pour laquelle des personnes utilisent déjà Claude dans leur travail (usage qui fait la tâche compté en entier, usage qui aide compté pour moitié). Mesure publiée par Anthropic, l’entreprise qui fait Claude, sur des conversations d’août et novembre 2025, pour ${ak==='e'?'le métier américain équivalent':ak==='p'?'le métier américain le plus proche':'un métier américain voisin, plus large ou plus étroit'}. Elle ne dit rien de ce qui se passe en France.</p>`}
+function scM(x,f){const T=MT.meta.sc,lien=id=>{const r=T[id]||{t:id},v=D.scs[id]||{};const l=(k,x)=>x?`<p><b>${k}</b> ${esc(x)}</p>`:'';
+    return `<li><details class="sc-d"><summary>${esc(v.t||r.t)}</summary><div>${l('Ce qu’il dit :',r.dit||v.m)}${l('Sa limite :',v.o)}${l('Porté par :',r.par)}${l('Échéance :',r.ech)}${l('Probabilité publiée :',r.p)}${r.p?'':'<p class="small">Pas de probabilité calibrée pour ce scénario.</p>'}${r.ref?`<p class="small">Référence : ${esc([r.ref.a,r.ref.t,r.ref.d].filter(Boolean).join(', '))}${r.ref.u?` · <a href="${esc(r.ref.u)}" rel="noopener" target="_blank">lire</a>`:''}</p>`:''}</div></details></li>`};
+  const site=f?[...new Set(f.pr.flatMap(p=>p.sc||[]))]:[];const prop=(x.sc||[]).filter(id=>!site.includes(id));const gen=MT.meta.general.filter(id=>!site.includes(id)&&!prop.includes(id));
+  let h='<h4 style="margin:18px 0 4px">Les scénarios qui concernent ce métier</h4>';
+  if(site.length)h+=`<p class="small" style="margin:0">Liés par le site aux tâches de « ${esc(f.t)} » :</p><ul class="sc-m">${site.slice(0,5).map(lien).join('')}</ul>`;
+  if(prop.length)h+=`<p class="small" style="margin:0">Rapprochés de ce groupe de métiers (proposition de Bascule IA, à relire) :</p><ul class="sc-m">${prop.map(lien).join('')}</ul>`;
+  h+=`<p class="small" style="margin:0">Sur l’emploi en général :</p><ul class="sc-m">${gen.map(lien).join('')}</ul>`;return h}
+function ficheM(nom,c,a,ak){const x=MT.g[c],f=x.fn&&D.fn.find(y=>y.id===x.fn);document.getElementById('res-m').innerHTML='';
+  const lo=Math.max(0,x.s-x.sd),hi=Math.min(1,x.s+x.sd);
+  document.getElementById('fiche-m').innerHTML=`<h3>${esc(nom)}</h3><p class="small" style="margin:0">Groupe de métiers : ${esc(x.fr)} (code international ${c})</p>
+   <div class="chance"><span class="pc">${virg(x.s)}</span><span class="mots">sur 1 · ${esc(NIV[x.gr])}</span></div>
+   <div class="barm" role="img" aria-label="Exposition moyenne ${virg(x.s)} sur 1"><i style="left:${lo*100}%;width:${(hi-lo)*100}%"></i><b style="left:calc(${x.s*100}% - 2px)"></b></div><div class="barm-l"><span>0 · peu exposé</span><span>1 · très exposé</span></div>
+   <p class="small">Pour chacune des ${x.n} tâches de ce groupe, l’OIT estime la part que l’IA générative pourrait faire, de 0 (rien) à 1 (tout) ; le trait noir est la moyenne, la ligne fine dessous l’écart entre les tâches. La couleur dit le degré d’exposition, pas si c’est bon ou mauvais. <b>Exposé ne veut pas dire remplacé</b> : c’est un potentiel technique, pas une prévision de pertes d’emploi.</p>
+   ${usageM(a,ak)}
+   ${f?`<p class="note">Dans ce site, ce métier se rattache à la fonction « ${esc(f.t)} » (rapprochement proposé par Bascule IA).</p><p><button class="btn plein" type="button" data-fnm="${f.id}">Voir les tâches et décisions de « ${esc(f.t)} »</button></p>`:`<p class="note">Vous pouvez poursuivre la ligne par un enjeu qui concerne ce métier.</p><p>${[x.cq,'CQ-EMPLOI'].filter((v,i,t)=>v&&t.indexOf(v)===i).map((id,i)=>{const c=D.cq.find(y=>y.id===id);return c?`<button class="btn ${i?'':'plein'}" type="button" data-cqm="${id}" style="margin:0 8px 8px 0">Poursuivre par « ${esc(c.t)} »</button>`:''}).join('')}</p>`}
+   ${scM(x,f)}
+   <p class="src-m">Source : OIT, <a href="https://doi.org/10.54394/HETP0387" rel="noopener">Generative AI and Jobs</a>, 2025 (CC BY 4.0) ; adaptation non approuvée par l’OIT. Noms des métiers : <a href="https://esco.ec.europa.eu/fr" rel="noopener">ESCO</a>, Commission européenne. Usage observé : <a href="https://www.anthropic.com/research/labor-market-impacts" rel="noopener">Anthropic Economic Index</a>, mars 2026 (CC BY) ; correspondance avec les métiers américains : table ESCO–O*NET (ESCO et ministère du Travail américain, 2022).</p>`}
+document.addEventListener('input',e=>{if(e.target.id==='cherche-m')chercherM(e.target.value)});
+document.addEventListener('focusin',e=>{if(e.target.id==='cherche-m')chargerM()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b){ficheM(b.dataset.m,b.dataset.c,b.dataset.a,b.dataset.ak);return}
+  const f=e.target.closest('[data-fnm]');if(f){S.fn=f.dataset.fnm;dernier='fn';vue(true);return}
+  const q=e.target.closest('[data-cqm]');if(q){S.mode='cq';S.fn=S.pr=S.ch=S.ev=null;S.cq=q.dataset.cqm;dernier='cq';vue(true);document.getElementById('rail').scrollIntoView({behavior:RM?'auto':'smooth'})}});
+window.Ligne={S,vue,choisir:(v)=>{const o=[...document.querySelectorAll('.opt')].find(x=>x.dataset.v===v)||document.querySelectorAll('.opt')[+v];if(o)choisir(o)}};
+fetch('explorateur-horizontal-data.json').then(r=>r.json()).then(d=>{D=d;vue(false)}).catch(()=>{document.getElementById('zone').innerHTML='<p class="note">Les données n’ont pas pu être chargées. Rechargez la page.</p>'});
+})();
+</script>
+</html>
