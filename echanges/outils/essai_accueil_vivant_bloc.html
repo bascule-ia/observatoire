@@ -1,0 +1,177 @@
+<!-- ESSAI ACCUEIL VIVANT START (13/12/2026) -->
+<style>
+.intro{padding:34px 0 0!important}
+.av-k{font:700 13px/1.2 'Archivo Narrow',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.av{margin:22px 0 40px}
+.av-top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.av-top p{margin:0;font-size:clamp(18px,2vw,22px);font-weight:700;max-width:34ch;line-height:1.25}
+.av-cherche{position:relative;flex:1 1 280px;max-width:420px}
+.av-cherche input{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:2px solid var(--ink);background:var(--sheet,#fffdf8);color:var(--ink);border-radius:0}
+.av-res{list-style:none;margin:0;padding:0;position:absolute;z-index:6;left:0;right:0;background:var(--sheet,#fffdf8);border:2px solid var(--ink);border-top:0}
+.av-res:empty{display:none}
+.av-res button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:10px;width:100%;padding:9px 12px;font-size:15px;line-height:1.25;border-top:1px solid var(--line)}
+.av-res button:hover,.av-res button:focus-visible{background:var(--soft)}
+.av-res b{color:var(--mark);min-width:3.2em}
+.av-fam{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:thin}
+.av-fam button{flex:none;font:700 13px/1 'Archivo Narrow',sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:9px 11px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;border-radius:0}
+.av-fam button[aria-pressed=true]{background:var(--mark);border-color:var(--mark);color:var(--mark-ink,#fff)}
+.av-corps{display:grid;gap:18px}
+.av-nuage{position:relative;border-bottom:2px solid var(--ink)}
+.av-nuage button{all:unset;position:absolute;box-sizing:border-box;border-radius:50%;background:var(--mark);cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s,background .25s}
+.av-nuage button::after{content:'';position:absolute;inset:-3px}
+.av-nuage.chute button{transform:translateY(-260px);opacity:0}
+.av-nuage button.off{background:transparent;border:1.5px solid var(--line)}
+.av-nuage button.sel{background:var(--ink);outline:3px solid var(--mark);outline-offset:2px;z-index:2}
+.av-nuage button:hover,.av-nuage button:focus-visible{background:var(--ink)}
+.av-axe{white-space:nowrap;display:flex;justify-content:space-between;font-size:13px;color:var(--muted);padding-top:6px}
+.av-axe b{color:var(--ink)}
+.av-fiche{background:var(--sheet,#fffdf8);border:2px solid var(--ink);padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:8px 34px;align-items:start}.av-fiche>div{display:flex;flex-direction:column;gap:8px}
+.av-chip{align-self:flex-start;font:700 12px/1 'Archivo Narrow',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 8px;border:1.5px solid var(--mark);color:var(--mark)}
+.av-fiche h2{font-size:clamp(21px,2.2vw,27px)!important;text-transform:none;margin:4px 0 0}
+.av-pc{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.av-pc b{font-weight:900;font-size:clamp(54px,7vw,76px);line-height:.95;letter-spacing:-.04em;color:var(--mark)}
+.av-pc span{font-weight:700}
+.av-fiche p{margin:0;font-size:15px;line-height:1.45}
+.av-fiche .d{color:var(--muted)}
+.av-act{display:flex;flex-wrap:wrap;gap:8px;padding-top:6px}
+.av-b{font:inherit;font-size:14px;font-weight:800;padding:10px 12px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;border-radius:0}
+.av-b.p{background:var(--mark);border-color:var(--mark);color:var(--mark-ink,#fff)}
+.av-pro{font-size:12.5px!important;color:var(--muted)}
+.av-carnet{margin:18px 0 0;border-top:2px solid var(--ink);padding-top:10px}
+.av-carnet[hidden]{display:none}
+.av-carnet ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.av-carnet button{font:inherit;font-size:14px;padding:8px 10px;border:1.5px solid var(--ink);background:var(--sheet,#fffdf8);color:var(--ink);cursor:pointer;text-align:left}
+.av-carnet b{color:var(--mark)}
+.av-titre{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:2px solid var(--ink);padding-top:16px;margin:54px 0 16px}
+.av-titre h2{font-size:clamp(26px,3.4vw,40px)!important;margin:0;text-transform:uppercase}
+.av-titre span{color:var(--mark);font-weight:700}
+.av-2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:34px}
+.av-2 h3{font-size:16px;margin:0 0 8px}
+.av-mv,.av-nv{list-style:none;margin:0;padding:0}
+.av-mv li{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:6px 16px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.av-mv a,.av-nv a{text-decoration:none;font-weight:700;line-height:1.25}
+.av-mv a:hover,.av-nv a:hover{text-decoration:underline}
+.av-mv .ch{font-weight:900;font-size:19px;white-space:nowrap;text-align:right}
+.av-mv .ch s{text-decoration:none;color:var(--muted);font-weight:500;font-size:15px}
+.av-mv .ch i{font-style:normal;color:var(--mark)}
+.av-tr{grid-column:1/-1;height:8px;background:var(--soft);position:relative}
+.av-tr i{position:absolute;top:0;height:100%;background:var(--mark);opacity:.35}
+.av-tr b{position:absolute;top:-4px;width:16px;height:16px;border-radius:50%;background:var(--mark);margin-left:-8px}
+.av-tr u{position:absolute;top:-2px;width:12px;height:12px;border-radius:50%;border:2px solid var(--muted);background:var(--paper);margin-left:-6px}
+.av-nv li{padding:11px 0;border-top:1px solid var(--line);display:grid;gap:2px}
+.av-nv .m,.av-mv .m{font:700 12px/1.2 'Archivo Narrow',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.av-neuf{background:var(--mark);color:var(--mark-ink,#fff);padding:2px 6px;margin-left:6px}
+.av-frise{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,1fr);gap:0;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.av-an{scroll-snap-align:start;border-top:4px dashed var(--ink);padding:12px 18px 0 0}
+.av-an .y{font-weight:900;font-size:44px;line-height:1;letter-spacing:-.04em}
+.av-an .n{color:var(--muted);font-size:14px;margin:2px 0 10px}
+.av-an ul{list-style:none;margin:0;padding:0}
+.av-an li{padding:8px 0;border-top:1px solid var(--line);font-size:14.5px;line-height:1.3;display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:6px}
+.av-an li b{color:var(--mark);font-weight:900}
+.av-an a{text-decoration:none}.av-an a:hover{text-decoration:underline}
+.enq{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;border:2px solid var(--ink);background:var(--sheet,#fffdf8);padding:26px;margin:54px 0 34px;text-decoration:none;color:inherit}
+.enq:hover{box-shadow:6px 6px 0 var(--mark)}
+.enq h2{font-size:clamp(28px,3.6vw,44px)!important;text-transform:uppercase;margin:8px 0 10px}
+.enq p{margin:0 0 14px;color:var(--muted)}
+.enq .b{height:30px;background:var(--mark);margin:4px 0 12px}.enq .b.f{background:var(--muted)}
+.enq .l{font-size:15px;display:flex;justify-content:space-between}
+@media(max-width:860px){.av-2,.enq,.av-fiche{grid-template-columns:minmax(0,1fr)}.av-mv li{grid-template-columns:minmax(0,1fr) auto}}
+@media(prefers-reduced-motion:reduce){.av-nuage button{transition:none}.av-nuage.chute button{transform:none;opacity:1}}
+</style>
+<section class="av" id="av" aria-label="Tous les événements suivis">
+ <div class="av-top">
+  <p>Chaque point est un événement daté que l’on pourra vérifier. Plus il est à droite, plus il a de chances d’arriver.</p>
+  <div class="av-cherche"><input id="av-q" type="search" placeholder="Cherchez : emploi, élections, électricité…" autocomplete="off" aria-label="Chercher un événement"><ul class="av-res" id="av-res"></ul></div>
+ </div>
+ <div class="av-fam" id="av-fam" role="group" aria-label="Filtrer par enjeu"></div>
+ <div class="av-corps">
+  <div><div class="av-nuage chute" id="av-nuage"></div>
+   <div class="av-axe"><span><b>← peu probable</b></span><span>1 chance sur 2</span><span><b>très probable →</b></span></div></div>
+  <article class="av-fiche" id="av-fiche" aria-live="polite"></article>
+ </div>
+ <div class="av-carnet" id="av-carnet" hidden><span class="av-k">Votre carnet</span><ul></ul></div>
+</section>
+<script defer src="essai-accueil-data.js"></script>
+<!-- COUPE -->
+<section aria-label="Ce qui a bougé">
+ <div class="av-titre"><h2>Ce qui a bougé</h2><span id="av-depuis"></span></div>
+ <div class="av-2">
+  <div><h3>Les chances réévaluées</h3><ul class="av-mv" id="av-mv"></ul></div>
+  <div><h3>Entré dans l’observatoire</h3><ul class="av-nv" id="av-nv"></ul></div>
+ </div>
+</section>
+<section aria-label="Ce qu’on saura, et quand">
+ <div class="av-titre"><h2>Ce qu’on saura, et quand</h2><span>Les paris les plus ouverts, année par année</span></div>
+ <div class="av-frise" id="av-frise" tabindex="0"></div>
+</section>
+<a class="enq" href="enquetes/premier-emploi">
+ <div><div class="av-k" style="color:var(--mark)">Enquête · 4 chapitres</div><h2>Où sont passés les débutants&nbsp;?</h2><p>Ce qu’on mesure, ce qui va contre, ce qui peut arriver et qui peut agir.</p><b>Lire l’enquête →</b></div>
+ <div aria-hidden="true"><div class="l"><span>Métiers les plus exposés</span><b>−28&nbsp;%</b></div><div class="b" style="width:100%"></div><div class="l"><span>Moins exposés</span><b>−8&nbsp;%</b></div><div class="b f" style="width:28.6%"></div><div class="l"><span>Embauches en CDI des 21-29 ans depuis fin 2022</span></div></div>
+</a>
+<script>
+addEventListener('DOMContentLoaded',()=>{
+const A=window.BASCULE_ACCUEIL;if(!A)return;
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sans=x=>x.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const mots=p=>{if(p>=95)return 'quasi certain';if(p<=5)return 'très peu probable';const n=Math.round(p/10);return n<=1?'environ 1 chance sur 10':'environ '+n+' chances sur 10'};
+const jour=s=>{const [y,m,d]=s.split('-');return (+d)+' '+['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'][m-1]};
+const url=id=>'/evenements/'+id.toLowerCase();
+const lire=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const ecrire=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const E=Object.fromEntries(A.ev.map(e=>[e.id,e]));
+A.ev.forEach(e=>e.k=sans(e.t+' '+e.d));
+let fam=-1,sel='EVT-EMP-A1',carnet=lire('bascule-carnet',[]).filter(id=>E[id]);
+
+// Familles
+$('av-fam').innerHTML=`<button type="button" data-f="-1" aria-pressed="true">Tout · ${A.ev.length}</button>`+A.fam.map((f,i)=>`<button type="button" data-f="${i}" aria-pressed="false" title="${esc(f.t)}">${esc(f.c)} · ${f.n}</button>`).join('');
+// Nuage : un point par événement, rangé par probabilité (pas de 5 %)
+const N=$('av-nuage');const cols={};A.ev.forEach(e=>{const b=Math.round(e.p/5);(cols[b]=cols[b]||[]).push(e)});
+N.innerHTML=A.ev.map(e=>`<button type="button" data-e="${e.id}" aria-label="${esc(e.t)} : ${e.p} %"></button>`).join('');
+const pts=Object.fromEntries([...N.children].map(b=>[b.dataset.e,b]));
+function poser(){const W=N.clientWidth,sub=W>=560?2:1,bw=W/21,cell=Math.min(22,Math.floor((bw-(sub>1?5:0))/sub)),g=Math.max(2,Math.round(cell*.16));let H=0;
+  Object.entries(cols).forEach(([b,l])=>l.forEach((e,i)=>{const x=b*bw+(i%sub)*cell,y=Math.floor(i/sub)*cell;const s=pts[e.id].style;s.left=x+'px';s.bottom=(y+3)+'px';s.width=s.height=(cell-g)+'px';H=Math.max(H,y+cell)}));
+  N.style.height=(H+8)+'px'}
+poser();new ResizeObserver(poser).observe(N);
+A.ev.forEach((e,i)=>pts[e.id].style.transitionDelay=(i*4)+'ms');
+requestAnimationFrame(()=>requestAnimationFrame(()=>{N.classList.remove('chute');setTimeout(()=>A.ev.forEach(e=>pts[e.id].style.transitionDelay=''),1700)}));
+function peindre(){A.ev.forEach(e=>{const b=pts[e.id];b.classList.toggle('off',fam>=0&&!e.f.includes(fam));b.classList.toggle('sel',e.id===sel)})}
+function fiche(){const e=E[sel],f=fam>=0?A.fam[fam]:(e.f.length?A.fam[e.f[0]]:null),dans=carnet.includes(e.id);
+  $('av-fiche').innerHTML=`<div><span class="av-chip">${e.o?'Déjà constaté · poursuite estimée':'Estimation'}</span><h2>${esc(e.t)}</h2>
+   <div class="av-pc"><b>${e.p} %</b><span>${mots(e.p)}</span></div>
+   ${e.i?`<p>Issue la plus probable : ${esc(e.i)}</p>`:''}</div><div><p class="d">${esc(e.d)}</p>
+   <p><b>On saura :</b> ${esc(e.e)}</p>
+   <div class="av-act"><a class="av-b p" href="${url(e.id)}">Sources et limites →</a><button type="button" class="av-b" id="av-garder" aria-pressed="${dans}">${dans?'★ Gardé':'☆ Garder'}</button><button type="button" class="av-b" id="av-hasard">Un autre au hasard</button></div>
+   ${f?`<div class="av-act" style="margin-top:0;padding-top:0"><button type="button" class="av-b" data-cqm="${f.id}">Explorer « ${esc(f.t)} » pas à pas</button></div>`:''}
+   <p class="av-pro">Estimation de Claude, modèle d’IA, non calibrée.</p></div>`}
+function voirCarnet(){const z=$('av-carnet');z.hidden=!carnet.length;z.querySelector('ul').innerHTML=carnet.map(id=>`<li><button type="button" data-c="${id}"><b>${E[id].p} %</b> ${esc(E[id].t)}</button></li>`).join('')}
+function choisir(id){sel=id;peindre();fiche()}
+N.addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(b)choisir(b.dataset.e)});
+N.addEventListener('mouseover',e=>{const b=e.target.closest('[data-e]');if(b&&matchMedia('(hover:hover)').matches)choisir(b.dataset.e)});
+$('av-fam').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;fam=+b.dataset.f;[...$('av-fam').children].forEach(x=>x.setAttribute('aria-pressed',x===b));
+  if(fam>=0&&!E[sel].f.includes(fam)){const l=A.ev.filter(x=>x.f.includes(fam));sel=l[Math.floor(l.length/2)].id}peindre();fiche()});
+$('av-fiche').addEventListener('click',e=>{if(e.target.id==='av-hasard'){const l=A.ev.filter(x=>fam<0||x.f.includes(fam));choisir(l[Math.floor(Math.random()*l.length)].id)}
+  if(e.target.id==='av-garder'){carnet=carnet.includes(sel)?carnet.filter(x=>x!==sel):[...carnet,sel];ecrire('bascule-carnet',carnet);fiche();voirCarnet()}});
+$('av-carnet').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)choisir(b.dataset.c)});
+// Recherche
+const R=$('av-res');
+$('av-q').addEventListener('input',e=>{const q=sans(e.target.value.trim()).split(/\s+/).filter(w=>w.length>1);
+  R.innerHTML=q.length?(A.ev.filter(x=>q.every(w=>x.k.includes(w))).sort((a,b)=>b.p-a.p).slice(0,6).map(x=>`<li><button type="button" data-e="${x.id}"><b>${x.p} %</b><span>${esc(x.t)}</span></button></li>`).join('')||'<li><button type="button" disabled>Aucun événement. Essayez un autre mot.</button></li>'):''});
+R.addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(b){choisir(b.dataset.e);R.innerHTML='';$('av-q').value=''}});
+peindre();fiche();voirCarnet();
+
+// Ce qui a bougé, avec repère de la dernière visite
+const vu=lire('bascule-visite',null),neuf=j=>vu&&j>vu?'<span class="av-neuf">Nouveau</span>':'';
+$('av-mv').innerHTML=A.mv.slice(0,7).map(m=>{const lo=Math.min(m.de,m.a),hi=Math.max(m.de,m.a);return `<li><div><div class="m">${jour(m.j)}${neuf(m.j)}</div><a href="${url(m.id)}">${esc(m.t)}</a></div><div class="ch"><s>${m.de} %</s> <i>${m.a>m.de?'↗':'↘'}</i> ${m.a} %</div><div class="av-tr" role="img" aria-label="de ${m.de} à ${m.a} %"><i style="left:${lo}%;width:${hi-lo}%"></i><u style="left:${m.de}%"></u><b style="left:${m.a}%"></b></div></li>`}).join('');
+$('av-nv').innerHTML=A.nv.map(n=>`<li><div class="m">${jour(n.j)} · ${esc(n.k)}${neuf(n.j)}</div><a href="${esc(n.u)}">${esc(n.t)}</a></li>`).join('');
+const nb=vu?A.nv.filter(n=>n.j>vu).length+A.mv.filter(m=>m.j>vu).length:0;
+$('av-depuis').textContent=vu?(nb?`${nb} nouveauté${nb>1?'s':''} depuis votre visite du ${jour(vu)}`:`Rien de neuf depuis votre visite du ${jour(vu)}`):`${A.mv.length} chances réévaluées depuis le 4 décembre`;
+const t=new Date(),auj=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');if(vu!==auj)ecrire('bascule-visite',auj);
+
+// Frise des échéances : les événements les plus proches d'une chance sur deux
+const ans=[[2027,2027,'2027'],[2028,2028,'2028'],[2029,2029,'2029'],[2030,2030,'2030'],[2031,2099,'2031+']];
+$('av-frise').innerHTML=ans.map(([a,b,l])=>{const L=A.ev.filter(e=>e.a>=a&&e.a<=b);const top=L.filter(e=>!e.i).sort((x,y)=>Math.abs(x.p-50)-Math.abs(y.p-50)||x.id.localeCompare(y.id)).slice(0,3);
+  return `<div class="av-an"><div class="y">${l}</div><div class="n">${L.length} événement${L.length>1?'s':''} à vérifier</div><ul>${top.map(e=>`<li><b>${e.p} %</b><a href="${url(e.id)}">${esc(e.t)}</a></li>`).join('')}</ul></div>`}).join('');
+});
+</script>
+<!-- ESSAI ACCUEIL VIVANT END -->
