@@ -77,3 +77,10 @@ h2,body[data-bascule-page] h2{font-family:var(--f-display)!important;font-weight
 @media(max-width:700px){.bascule-nav ul,nav ul{font-size:11px!important;letter-spacing:.06em!important}.bascule-nav li a,nav ul a{white-space:nowrap}}
 @media(max-width:700px){html body .bascule-nav ul,html body nav ul{letter-spacing:.02em!important;gap:0 12px!important;flex-wrap:wrap!important;overflow:visible!important}html body .bascule-nav ul li,html body nav ul li{margin:0!important}}
 /* BASCULE IDENTITE END */
+/* BASCULE ENTETE START : même en-tête que l'accueil sur toutes les pages (13/12/2026) : trait sur toute la largeur, contenu aligné sur la page. */
+html body .bascule-header{max-width:none!important;width:100%!important;border-bottom:2px solid var(--ink)!important}
+html body .bascule-nav{max-width:1200px!important;padding:14px 24px!important;border-bottom:0!important}
+html body .bascule-langue{font-size:16px!important}
+html body .bascule-langue a{color:var(--ink)!important}
+@media(max-width:860px){html body .bascule-nav{padding:12px 16px!important}}
+/* BASCULE ENTETE END */
