@@ -1,11 +1,11 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Où sont passés les débutants ? · Enquête · Bascule IA</title>
 <meta name="description" content="Enquête Bascule IA en quatre chapitres : les embauches de débutants reculent dans les métiers exposés à l’IA. Ce qui est mesuré, ce qui va contre, ce qui peut arriver et qui peut agir.">
-<meta name="robots" content="noindex">
+<link rel="canonical" href="https://bascule-ia.org/enquetes/premier-emploi"><link rel="alternate" hreflang="fr" href="https://bascule-ia.org/enquetes/premier-emploi"><link rel="alternate" hreflang="en" href="https://bascule-ia.org/en/enquetes/premier-emploi"><link rel="alternate" hreflang="x-default" href="https://bascule-ia.org/enquetes/premier-emploi">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=Archivo+Narrow:wght@500;700&display=swap">
 <style>
-/* Essai du 13/12/2026 : format « enquête en 4 chapitres » repris des maquettes GPT, dans l'identité Bascule IA (crème, encre, bleu pétrole, Archivo). Fond clair uniquement. */
+/* 13/12/2026 : format « enquête en 4 chapitres » repris des maquettes GPT, dans l'identité Bascule IA (crème, encre, bleu pétrole, Archivo). Fond clair uniquement. */
 :root{--paper:#faf6ee;--sheet:#fffdf8;--ink:#111;--muted:#6f6c66;--line:#e4e2dd;--soft:#f1ebdf;--mark:#17959b;--mark-soft:#e2f1f1;--warm:#b8691e;--warm-soft:#f8ead9;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:110px}
@@ -80,11 +80,12 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
 .r{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.r.vu{opacity:1;transform:none}
 @media(max-width:820px){.fiches,.contre,.sig,.trois{grid-template-columns:minmax(0,1fr)}.trois div{border-right:0;border-bottom:2px solid var(--ink)}.trois div:last-child{border-bottom:0}.acteurs{columns:1}.chap a{font-size:10px;letter-spacing:.04em}nav ul{gap:12px;font-size:11px;letter-spacing:.04em;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.r{opacity:1;transform:none}}
-</style></head><body>
+</style><script defer src="/audience-bascule.js"></script>
+</head><body>
 <header><div class="wrap">
  <a class="logo" href="/">Bascule<span>IA</span></a>
  <a class="by" href="/qui-je-suis">par Clément RICHIN</a>
- <nav aria-label="Navigation principale"><ul><li><a href="/">Explorer</a></li><li><a href="/demarche">La démarche</a></li><li><a href="/bibliotheque">Bibliothèque</a></li><li><a href="/qui-je-suis">Qui je suis</a></li></ul></nav>
+ <nav aria-label="Navigation principale"><ul><li><a href="/">Explorer</a></li><li><a href="/demarche">La démarche</a></li><li><a href="/bibliotheque">Bibliothèque</a></li><li><a href="/qui-je-suis">Qui je suis</a></li></ul></nav><div class="langue" role="group" aria-label="Langue" style="font-size:16px;white-space:nowrap"><b lang="fr" aria-current="true">FR</b> / <a href="/en/enquetes/premier-emploi" lang="en" hreflang="en" style="text-decoration:none">EN</a></div>
 </div></header>
 
 <nav class="chap" aria-label="Chapitres"><ol>
@@ -190,4 +191,5 @@ secs.forEach(s=>chapIO.observe(s));
 addEventListener('scroll',()=>{let k=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.45)k=i});liens.forEach((a,i)=>{a.classList.toggle('on',i===k);a.classList.toggle('vu',i<k)})},{passive:true});
 }
 </script>
+<p style="text-align:center;font-size:.8rem;margin:1.2rem"><a href="/confidentialite">Mesure d’audience</a></p>
 </body></html>
