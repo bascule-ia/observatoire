@@ -100,7 +100,7 @@ explorer:t=>'Explorer « '+t+' » pas à pas',pro:'Estimation de Claude, modèle
 niv:['non exposé','exposition minimale','exposé, niveau 1 sur 4','exposé, niveau 2 sur 4','exposé, niveau 3 sur 4','exposé, niveau 4 sur 4'],
 metiers:'Métiers',evs:'Événements',groupe:'Groupe de métiers',autre:'Autre nom de : ',rappr:'Rapproché de : ',rien:'Rien trouvé. Essayez un autre mot.',
 votre:'Votre métier',allumes:(n,v)=>'<b>'+n+' événements</b> restent allumés dans le nuage : ceux de « '+v+' ».',sur1:'sur 1',
-oit:'Part des tâches que l’IA générative pourrait faire (OIT, 2025). Exposé ne veut pas dire remplacé.',taches:'Mes tâches pas à pas',pas:'Explorer pas à pas',changer:'Changer de métier',
+oit:'Part des tâches que l’IA générative pourrait faire (OIT, 2025). Exposé ne veut pas dire remplacé.',taches:'Mes tâches pas à pas',pas:'Explorer pas à pas',changer:'Fermer',
 nouveau:'Nouveau',depuis:(n,j)=>n?n+' nouveauté'+(n>1?'s':'')+' depuis votre visite du '+j:'Rien de neuf depuis votre visite du '+j,depuis0:n=>n+' chances réévaluées depuis le 4 décembre',
 averif:n=>n+' événement'+(n>1?'s':'')+' à vérifier'}"""
 L_EN = r"""{intro:'214 dated events, one dot each. The further right a dot is, the more likely the event.',
@@ -117,7 +117,7 @@ explorer:t=>'Explore “'+t+'” step by step',pro:'Estimate by Claude, an AI mo
 niv:['not exposed','minimal exposure','exposed, level 1 of 4','exposed, level 2 of 4','exposed, level 3 of 4','exposed, level 4 of 4'],
 metiers:'Jobs',evs:'Events',groupe:'Group of occupations',autre:'Other name for: ',rappr:'Matched to: ',rien:'Nothing found. Try another word.',
 votre:'Your job',allumes:(n,v)=>'<b>'+n+' events</b> stay lit in the cloud: those of “'+v+'”.',sur1:'out of 1',
-oit:'Share of tasks generative AI could do (ILO, 2025). Exposed does not mean replaced.',taches:'My tasks step by step',pas:'Explore step by step',changer:'Change job',
+oit:'Share of tasks generative AI could do (ILO, 2025). Exposed does not mean replaced.',taches:'My tasks step by step',pas:'Explore step by step',changer:'Close',
 nouveau:'New',depuis:(n,j)=>n?n+' new item'+(n>1?'s':'')+' since your visit on '+j:'Nothing new since your visit on '+j,depuis0:n=>n+' chances re-estimated since 4 December',
 averif:n=>n+' event'+(n>1?'s':'')+' to check'}"""
 
