@@ -194,6 +194,16 @@ h2,body[data-bascule-page] h2{font-family:var(--f-display)!important;font-weight
 .av-res button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:10px;width:100%;padding:9px 12px;font-size:15px;line-height:1.25;border-top:1px solid var(--line)}
 .av-res button:hover,.av-res button:focus-visible{background:var(--soft)}
 .av-res b{color:var(--mark);min-width:3.2em}
+.av-res .g{font:700 12px/1 'Archivo Narrow',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:10px 12px 6px;border-top:1px solid var(--line)}
+.av-res small{display:block;color:var(--muted);font-size:13px}
+.av-metier{border:2px solid var(--mark);background:var(--sheet,#fffdf8);padding:14px 16px;margin:0 0 12px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto;gap:10px 26px;align-items:center}
+.av-metier[hidden]{display:none}
+.av-metier h2{font-size:clamp(20px,2.2vw,26px)!important;text-transform:none;margin:2px 0 4px}
+.av-metier p{margin:0;font-size:14.5px;line-height:1.4}
+.av-metier .s{font-weight:900;font-size:26px;color:var(--mark)}
+.av-expo{height:10px;background:var(--soft);position:relative;margin:6px 0 4px}.av-expo b{position:absolute;top:-4px;width:4px;height:18px;background:var(--ink)}.av-expo i{position:absolute;top:0;height:100%;background:var(--mark);opacity:.4}
+.av-metier .a{display:flex;flex-direction:column;gap:6px}
+@media(max-width:860px){.av-metier{grid-template-columns:minmax(0,1fr)}.av-metier .a{flex-direction:row;flex-wrap:wrap}}
 .av-fam{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 14px}
 .av-fam button{flex:none;font:700 13px/1 'Archivo Narrow',sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:9px 11px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;border-radius:0}
 .av-fam button[aria-pressed=true]{background:var(--mark);border-color:var(--mark);color:var(--mark-ink,#fff)}
@@ -205,8 +215,9 @@ h2,body[data-bascule-page] h2{font-family:var(--f-display)!important;font-weight
 .av-nuage button.off{background:transparent;border:1.5px solid var(--line)}
 .av-nuage button.sel{background:var(--ink);outline:3px solid var(--mark);outline-offset:2px;z-index:2}
 .av-nuage button:hover,.av-nuage button:focus-visible{background:var(--ink)}
-.av-axe{white-space:nowrap;display:flex;justify-content:space-between;font-size:13px;color:var(--muted);padding-top:6px}
-.av-axe b{color:var(--ink)}
+.av-axe{position:relative;height:26px;font-size:13px;color:var(--muted);white-space:nowrap}.av-axe span{position:absolute;top:0;padding-top:9px;transform:translateX(-50%)}.av-axe span::before{content:'';position:absolute;left:50%;top:0;height:6px;border-left:2px solid var(--ink)}.av-axe b{color:var(--ink)}
+.av-sens{display:flex;justify-content:space-between;font:700 12px/1.2 'Archivo Narrow',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);padding-top:4px}
+.av-plus{display:none;font:700 13px/1 'Archivo Narrow',sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:9px 0;margin:-8px 0 12px;border:0;background:none;color:var(--mark);cursor:pointer}
 .av-fiche{background:var(--sheet,#fffdf8);border:2px solid var(--ink);padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:8px 34px;align-items:start}.av-fiche>div{display:flex;flex-direction:column;gap:8px}
 .av-chip{align-self:flex-start;font:700 12px/1 'Archivo Narrow',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 8px;border:1.5px solid var(--mark);color:var(--mark)}
 .av-fiche h2{font-size:clamp(21px,2.2vw,27px)!important;text-transform:none;margin:4px 0 0}
@@ -257,18 +268,21 @@ h2,body[data-bascule-page] h2{font-family:var(--f-display)!important;font-weight
 .enq p{margin:0 0 14px;color:var(--muted)}
 .enq .b{height:30px;background:var(--mark);margin:4px 0 12px}.enq .b.f{background:var(--muted)}
 .enq .l{font-size:15px;display:flex;justify-content:space-between}
+@media(min-width:861px){.av-fiche{min-height:250px}}
+@media(max-width:700px){.av-plus{display:block}.av-fam:not(.tout) button:nth-child(n+7){display:none}.av-frise{grid-auto-flow:row;grid-auto-columns:auto;overflow:visible}.av-an{padding:12px 0 18px}.av-an .y{font-size:36px}.av-top p{font-size:17px}}
 @media(max-width:860px){.av-2,.enq,.av-fiche{grid-template-columns:minmax(0,1fr)}.av-mv li{grid-template-columns:minmax(0,1fr) auto}}
 @media(prefers-reduced-motion:reduce){.av-nuage button{transition:none}.av-nuage.chute button{transform:none;opacity:1}}
 </style>
 <section class="av" id="av" aria-label="Tous les événements suivis">
  <div class="av-top">
-  <p>Chaque point est un événement daté que l’on pourra vérifier. Plus il est à droite, plus il a de chances d’arriver.</p>
-  <div class="av-cherche"><input id="av-q" type="search" placeholder="Cherchez : emploi, élections, électricité…" autocomplete="off" aria-label="Chercher un événement"><ul class="av-res" id="av-res"></ul></div>
+  <p>214 événements datés, un point chacun. Plus un point est à droite, plus il a de chances d’arriver.</p>
+  <div class="av-cherche"><input id="av-q" type="search" placeholder="Votre métier : infirmier, comptable, enseignant…" autocomplete="off" aria-label="Chercher votre métier ou un sujet"><ul class="av-res" id="av-res"></ul></div>
  </div>
- <div class="av-fam" id="av-fam" role="group" aria-label="Filtrer par enjeu"></div>
+ <div class="av-metier" id="av-metier" hidden></div>
+ <div class="av-fam" id="av-fam" role="group" aria-label="Filtrer par enjeu"></div><button type="button" class="av-plus" id="av-plus" aria-expanded="false">Tous les enjeux +</button>
  <div class="av-corps">
   <div><div class="av-nuage chute" id="av-nuage"></div>
-   <div class="av-axe"><span><b>← peu probable</b></span><span>1 chance sur 2</span><span><b>très probable →</b></span></div></div>
+   <div class="av-axe" id="av-axe" aria-hidden="true"></div><div class="av-sens" aria-hidden="true"><span>← peu probable</span><span>très probable →</span></div></div>
   <article class="av-fiche" id="av-fiche" aria-live="polite"></article>
  </div>
  <div class="av-carnet" id="av-carnet" hidden><span class="av-k">Votre carnet</span><ul></ul></div>
@@ -318,23 +332,26 @@ const lire=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){re
 const ecrire=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const E=Object.fromEntries(A.ev.map(e=>[e.id,e]));
 A.ev.forEach(e=>e.k=sans(e.t+' '+e.d));
-let fam=-1,sel='EVT-EMP-A1',carnet=lire('bascule-carnet',[]).filter(id=>E[id]);
+const simples=A.ev.filter(e=>!e.i).map(e=>e.id).sort(),duJour=simples[Math.floor(Date.now()/864e5)%simples.length];
+let fam=-1,sel=duJour,metier=null,lies=null,MT=null,MTp=null,carnet=lire('bascule-carnet',[]).filter(id=>E[id]);
 
 // Familles
 $('av-fam').innerHTML=`<button type="button" data-f="-1" aria-pressed="true">Tout · ${A.ev.length}</button>`+A.fam.map((f,i)=>`<button type="button" data-f="${i}" aria-pressed="false" title="${esc(f.t)}">${esc(f.c)} · ${f.n}</button>`).join('');
 // Nuage : un point par événement, rangé par probabilité (pas de 5 %)
-const N=$('av-nuage');const cols={};A.ev.forEach(e=>{const b=Math.round(e.p/5);(cols[b]=cols[b]||[]).push(e)});
+const N=$('av-nuage');
 N.innerHTML=A.ev.map(e=>`<button type="button" data-e="${e.id}" aria-label="${esc(e.t)} : ${e.p} %"></button>`).join('');
 const pts=Object.fromEntries([...N.children].map(b=>[b.dataset.e,b]));
-function poser(){const W=N.clientWidth,sub=W>=560?2:1,bw=W/21,cell=Math.min(22,Math.floor((bw-(sub>1?5:0))/sub)),g=Math.max(2,Math.round(cell*.16));let H=0;
-  Object.entries(cols).forEach(([b,l])=>l.forEach((e,i)=>{const x=b*bw+(i%sub)*cell,y=Math.floor(i/sub)*cell;const s=pts[e.id].style;s.left=x+'px';s.bottom=(y+3)+'px';s.width=s.height=(cell-g)+'px';H=Math.max(H,y+cell)}));
-  N.style.height=(H+8)+'px'}
+function poser(){const W=N.clientWidth;if(!W)return;const pas=W>=560?5:10,nb=100/pas+1,bw=W/nb,cell=Math.min(22,Math.floor((bw-4)/2)),g=Math.max(2,Math.round(cell*.16)),cols={};let H=0;
+  A.ev.forEach(e=>{const b=Math.round(e.p/pas);(cols[b]=cols[b]||[]).push(e)});
+  Object.entries(cols).forEach(([b,l])=>l.forEach((e,i)=>{const x=b*bw+(i%2)*cell,y=Math.floor(i/2)*cell,s=pts[e.id].style;s.left=x+'px';s.bottom=(y+3)+'px';s.width=s.height=(cell-g)+'px';H=Math.max(H,y+cell)}));
+  N.style.height=(H+8)+'px';
+  $('av-axe').innerHTML=(pas===5?[0,25,50,75,100]:[0,50,100]).map(p=>`<span style="left:${(p/pas)*bw+cell-g/2}px">${p===50?'<b>50 %</b> · 1 chance sur 2':p+' %'}</span>`).join('')}
 poser();new ResizeObserver(poser).observe(N);
 A.ev.forEach((e,i)=>pts[e.id].style.transitionDelay=(i*4)+'ms');
 requestAnimationFrame(()=>requestAnimationFrame(()=>{N.classList.remove('chute');setTimeout(()=>A.ev.forEach(e=>pts[e.id].style.transitionDelay=''),1700)}));
-function peindre(){A.ev.forEach(e=>{const b=pts[e.id];b.classList.toggle('off',fam>=0&&!e.f.includes(fam));b.classList.toggle('sel',e.id===sel)})}
+function peindre(){A.ev.forEach(e=>{const b=pts[e.id];b.classList.toggle('off',(fam>=0&&!e.f.includes(fam))||(lies&&!lies.has(e.id)));b.classList.toggle('sel',e.id===sel)})}
 function fiche(){const e=E[sel],f=fam>=0?A.fam[fam]:(e.f.length?A.fam[e.f[0]]:null),dans=carnet.includes(e.id);
-  $('av-fiche').innerHTML=`<div><span class="av-chip">${e.o?'Déjà constaté · poursuite estimée':'Estimation'}</span><h2>${esc(e.t)}</h2>
+  $('av-fiche').innerHTML=`<div><span class="av-chip">${e.id===duJour?'Événement du jour · ':''}${e.o?'déjà constaté, poursuite estimée':'estimation'}</span><h2>${esc(e.t)}</h2>
    <div class="av-pc"><b>${e.p} %</b><span>${mots(e.p)}</span></div>
    ${e.i?`<p>Issue la plus probable : ${esc(e.i)}</p>`:''}</div><div><p class="d">${esc(e.d)}</p>
    <p><b>On saura :</b> ${esc(e.e)}</p>
@@ -345,16 +362,36 @@ function voirCarnet(){const z=$('av-carnet');z.hidden=!carnet.length;z.querySele
 function choisir(id){sel=id;peindre();fiche()}
 N.addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(b)choisir(b.dataset.e)});
 N.addEventListener('mouseover',e=>{const b=e.target.closest('[data-e]');if(b&&matchMedia('(hover:hover)').matches)choisir(b.dataset.e)});
-$('av-fam').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;fam=+b.dataset.f;[...$('av-fam').children].forEach(x=>x.setAttribute('aria-pressed',x===b));
+$('av-fam').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;fam=+b.dataset.f;quitterMetier(false);[...$('av-fam').children].forEach(x=>x.setAttribute('aria-pressed',x===b));
   if(fam>=0&&!E[sel].f.includes(fam)){const l=A.ev.filter(x=>x.f.includes(fam));sel=l[Math.floor(l.length/2)].id}peindre();fiche()});
-$('av-fiche').addEventListener('click',e=>{if(e.target.id==='av-hasard'){const l=A.ev.filter(x=>fam<0||x.f.includes(fam));choisir(l[Math.floor(Math.random()*l.length)].id)}
+$('av-fiche').addEventListener('click',e=>{if(e.target.id==='av-hasard'){const l=A.ev.filter(x=>(fam<0||x.f.includes(fam))&&(!lies||lies.has(x.id)));choisir(l[Math.floor(Math.random()*l.length)].id)}
   if(e.target.id==='av-garder'){carnet=carnet.includes(sel)?carnet.filter(x=>x!==sel):[...carnet,sel];ecrire('bascule-carnet',carnet);fiche();voirCarnet()}});
 $('av-carnet').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)choisir(b.dataset.c)});
-// Recherche
-const R=$('av-res');
-$('av-q').addEventListener('input',e=>{const q=sans(e.target.value.trim()).split(/\s+/).filter(w=>w.length>1);
-  R.innerHTML=q.length?(A.ev.filter(x=>q.every(w=>x.k.includes(w))).sort((a,b)=>b.p-a.p).slice(0,6).map(x=>`<li><button type="button" data-e="${x.id}"><b>${x.p} %</b><span>${esc(x.t)}</span></button></li>`).join('')||'<li><button type="button" disabled>Aucun événement. Essayez un autre mot.</button></li>'):''});
-R.addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(b){choisir(b.dataset.e);R.innerHTML='';$('av-q').value=''}});
+// Recherche : le métier d'abord (libellés ESCO, mesure OIT, comme l'exploration pas à pas), puis les événements
+const R=$('av-res'),Q=$('av-q'),virg=n=>String(n).replace('.',','),sansM=x=>sans(x).replace(/[’‘ʼ]/g,"'");
+const NIV=['non exposé','exposition minimale','exposé, niveau 1 sur 4','exposé, niveau 2 sur 4','exposé, niveau 3 sur 4','exposé, niveau 4 sur 4'];
+const charger=()=>MTp||(MTp=fetch('data/metiers.json').then(r=>r.json()).then(d=>{d.m.forEach(x=>x.k=sansM(x[0]));MT=d;return d}));
+function resultats(){const v=sansM(Q.value.trim());const q=v.split(/\s+/).filter(w=>w.length>1);if(!q.length){R.innerHTML='';return}
+  const evs=A.ev.filter(x=>q.every(w=>x.k.includes(w))).sort((a,b)=>b.p-a.p).slice(0,3);
+  const ms=MT?MT.m.map((x,i)=>[x,i]).filter(([x])=>q.every(w=>x.k.includes(w))).sort(([a],[b])=>(a[3]==='g')-(b[3]==='g')||(a.k.startsWith(v)?0:1)-(b.k.startsWith(v)?0:1)||a[0].length-b[0].length).slice(0,6):[];
+  R.innerHTML=(ms.length?'<li class="g">Métiers</li>'+ms.map(([x,i])=>`<li><button type="button" data-mi="${i}"><span>${esc(x[0])}<small>${x[3]==='g'?'Groupe de métiers':x[4]?(x[5]==='e'?'Autre nom de : ':'Rapproché de : ')+esc(x[4]):esc(MT.g[x[1]].fr)}</small></span></button></li>`).join(''):'')
+   +(evs.length?'<li class="g">Événements</li>'+evs.map(x=>`<li><button type="button" data-e="${x.id}"><b>${x.p} %</b><span>${esc(x.t)}</span></button></li>`).join(''):'')
+   ||(MT?'<li><button type="button" disabled>Rien trouvé. Essayez un autre mot.</button></li>':'')}
+Q.addEventListener('focus',()=>charger().then(resultats));
+Q.addEventListener('input',()=>{resultats();charger().then(resultats)});
+function quitterMetier(r){if(!metier)return;metier=null;lies=null;$('av-metier').hidden=true;if(r!==false){peindre();fiche()}}
+function choisirMetier(i){const x=MT.m[i],g=MT.g[x[1]],f=g.fn&&A.fn[g.fn],c=!f&&A.fam.findIndex(y=>y.id===(g.cq||'CQ-EMPLOI'));
+  const ids=f?f.ev:A.ev.filter(e=>e.f.includes(c)).map(e=>e.id);metier={nom:x[0]};lies=new Set(ids);fam=-1;[...$('av-fam').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===0));
+  const lo=Math.max(0,g.s-g.sd),hi=Math.min(1,g.s+g.sd),via=f?f.t:A.fam[c].t;
+  const z=$('av-metier');z.hidden=false;z.innerHTML=`<div><span class="av-k">Votre métier</span><h2 style="text-transform:none">${esc(x[0][0].toUpperCase()+x[0].slice(1))}</h2><p><b>${ids.length} événements</b> restent allumés dans le nuage : ceux de « ${esc(via)} ».</p></div>
+   <div><p><span class="s">${virg(g.s)}</span> sur 1 · ${esc(NIV[g.gr])}</p><div class="av-expo" role="img" aria-label="Exposition ${virg(g.s)} sur 1"><i style="left:${lo*100}%;width:${(hi-lo)*100}%"></i><b style="left:calc(${g.s*100}% - 2px)"></b></div><p class="av-pro">Part des tâches que l’IA générative pourrait faire (OIT, 2025). Exposé ne veut pas dire remplacé.</p></div>
+   <div class="a">${f?`<button type="button" class="av-b p" data-fnl="${g.fn}">Mes tâches pas à pas</button>`:`<button type="button" class="av-b p" data-cqm="${A.fam[c].id}">Explorer pas à pas</button>`}<button type="button" class="av-b" id="av-quitter">Changer de métier</button></div>`;
+  const l=A.ev.filter(e=>lies.has(e.id));sel=l[Math.floor(l.length/2)].id;peindre();fiche();R.innerHTML='';Q.value=''}
+R.addEventListener('click',e=>{const m=e.target.closest('[data-mi]');if(m){choisirMetier(+m.dataset.mi);return}const b=e.target.closest('[data-e]');if(b){choisir(b.dataset.e);R.innerHTML='';Q.value=''}});
+document.addEventListener('click',e=>{if(!e.target.closest('.av-cherche'))R.innerHTML='';});
+$('av-metier').addEventListener('click',e=>{if(e.target.id==='av-quitter'){quitterMetier();Q.focus()}
+  const b=e.target.closest('[data-fnl]');if(b&&window.Ligne){const S=Ligne.S;S.mode='act';S.fn=b.dataset.fnl;S.pr=S.cq=S.ch=S.ev=null;Ligne.vue(true);document.getElementById('rail').scrollIntoView({behavior:'smooth'})}});
+$('av-plus').addEventListener('click',e=>{const o=$('av-fam').classList.toggle('tout');e.target.setAttribute('aria-expanded',o);e.target.textContent=o?'Moins d’enjeux −':'Tous les enjeux +'});
 peindre();fiche();voirCarnet();
 
 // Ce qui a bougé, avec repère de la dernière visite

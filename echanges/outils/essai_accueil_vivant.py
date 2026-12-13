@@ -67,7 +67,17 @@ for n in nv:
 for x in ev:
     assert (DIST / 'evenements' / (x['id'].lower() + '.html')).exists(), x['id']
 
-data = {'asof': '2026-12-12', 'fam': fam, 'ev': ev, 'mv': mv, 'nv': nv}
+# Événements rattachés à chaque fonction (mêmes liens que l'exploration pas à pas : repères et chemins des tâches).
+ids = {x['id'] for x in ev}
+fn = {}
+for f in d['fn']:
+    s = set()
+    for pr in f['pr']:
+        s |= {r['e'] for r in pr['rep']}
+        for ch in pr['ch']:
+            s |= set(d['chem'][ch]['ev'])
+    fn[f['id']] = {'t': f['t'], 'ev': sorted(s & ids)}
+data = {'asof': '2026-12-12', 'fam': fam, 'ev': ev, 'mv': mv, 'nv': nv, 'fn': fn}
 (DIST / 'essai-accueil-data.js').write_text('window.BASCULE_ACCUEIL=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n', encoding='utf-8')
 
 t = (DIST / 'index.html').read_text(encoding='utf-8')
