@@ -12,6 +12,6 @@ explorer:t=>'Explore “'+t+'” step by step',pro:'Estimate by Claude, an AI mo
 niv:['not exposed','minimal exposure','exposed, level 1 of 4','exposed, level 2 of 4','exposed, level 3 of 4','exposed, level 4 of 4'],
 metiers:'Jobs',evs:'Events',groupe:'Group of occupations',autre:'Other name for: ',rappr:'Matched to: ',rien:'Nothing found. Try another word.',
 votre:'Your job',allumes:(n,v)=>'<b>'+n+' events</b> stay lit in the cloud: those of “'+v+'”.',sur1:'out of 1',
-oit:'Share of tasks generative AI could do (ILO, 2025). Exposed does not mean replaced.',taches:'My tasks step by step',pas:'Explore step by step',changer:'Change job',
+oit:'Share of tasks generative AI could do (ILO, 2025). Exposed does not mean replaced.',taches:'My tasks step by step',pas:'Explore step by step',changer:'Close',
 nouveau:'New',depuis:(n,j)=>n?n+' new item'+(n>1?'s':'')+' since your visit on '+j:'Nothing new since your visit on '+j,depuis0:n=>n+' chances re-estimated since 4 December',
 averif:n=>n+' event'+(n>1?'s':'')+' to check'}};
