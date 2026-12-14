@@ -43,7 +43,8 @@
    "DROITS-ALGORITHMES-2026-12-10",
    "CAPACITES-IA-2026-12-12",
    "GOUVERNANCE-IA-2026-12-12",
-   "CALCUL-CHINE-2026-12-14"
+   "CALCUL-CHINE-2026-12-14",
+   "CAPACITES-IA-2026-12-13"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -369,6 +370,14 @@
     "date": "2026-12-14",
     "famille": "CALCUL-CHINE-2026-12-14",
     "objet": "Centres de données chinois vides ou sous-utilisés : Le Monde (14/12/2026) et ses sources chinoises (CAICT via Economic Daily et Securities Times, conférence du Conseil des affaires de l'État, Hubei Radio & TV, plan d'action de 2024).",
+    "controle_des_passages": {
+     "passage retrouvé": 17
+    }
+   },
+   {
+    "date": "2026-12-13",
+    "famille": "CAPACITES-IA-2026-12-13",
+    "objet": "Projection « AECI 300 fin 2028 » (Anthropic Institute, 10/12/2026 : 69 % des cas, pas une probabilité) et lectures contraires (Garicano et Imas : gain par dollar en baisse de 69 % ; Cunningham et al. ; Pachocki, OpenAI).",
     "controle_des_passages": {
      "passage retrouvé": 17
     }
@@ -11139,6 +11148,110 @@
    "date_derniere_verification": "2026-12-14",
    "familles_de_veille": "CALCUL-CHINE-2026-12-14",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0420",
+   "titre": "Recursive Self-Improvement and the Pace of AI Progress (The Anthropic Institute Working Paper 2026-04)",
+   "auteurs": "Charles I. Jones | Johannes Hermle | Benjamin F. Jones | Anton Korinek | Christopher Tonetti | Peter McCrory",
+   "institutions": "The Anthropic Institute (Anthropic) | Stanford GSB",
+   "date_publication": "2026-12-10",
+   "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+   "doi": "",
+   "type": "document de travail d'économistes d'un laboratoire d'IA (non relu par des pairs ; avis des auteurs, pas d'Anthropic)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (modèles de pointe, données Anthropic)",
+   "methodologie": "Modèle économique de croissance par la R&D (moyens de recherche, idées de plus en plus difficiles à trouver, automatisation, maillons faibles) calibré sur l'accélération de l'indice AECI, version Anthropic de l'Epoch Capabilities Index d'Epoch AI. 216 cas (108 à part du calcul constante, 108 à part croissante) plus 3 exemples de progrès inégal, obtenus en faisant varier des paramètres mal connus ; robustesse testée sur 1 000 rééchantillonnages des évaluations.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré par le laboratoire] AECI d'environ 186 ; pente de 32 points par an depuis octobre 2025 contre 15 avant. [projection, pas une probabilité] L'AECI dépasse 300 fin 2028 dans 69 % des 216 cas (44 % à part du calcul constante, 94 % à part croissante ; 1 exemple sur 3 en progrès inégal) ; 39 % à 96 % selon l'incertitude de mesure. [projection] Un gel des moyens de recherche dès janvier 2027 décale le seuil d'environ un an en médiane ; attendre 1 à 3 mois avant d'utiliser un nouveau modèle pour la recherche le décale de 3 à 9 mois. [avis subjectif des auteurs] Plus d'une chance sur deux que, sans freinage, l'IA dépasse largement les meilleurs humains sur la plupart des tâches cognitives fin 2028.",
+   "limites_methodologiques": "Indice construit par le laboratoire sur des évaluations non tirées au hasard, plus faciles à faire progresser en code, mathématiques et énigmes ; fonction de production des idées supposée stable et extrapolée ; « l'intelligence n'est pas le PIB » (expériences réelles, autorisations) ; aucun freinage supposé ; parts de cas issues d'une grille de paramètres, pas des probabilités ; auteurs salariés du laboratoire mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC",
+   "scenarios_associes": "SC-001 | SC-005",
+   "statut_acces": "acquis (texte intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-13",
+   "familles_de_veille": "CAPACITES-IA-2026-12-13",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0421",
+   "titre": "Are We Approaching an Intelligence Explosion?",
+   "auteurs": "Luis Garicano | Alex Imas",
+   "institutions": "Ghosts of Electricity (Substack, à titre personnel)",
+   "date_publication": "2026-11-13",
+   "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence",
+   "doi": "",
+   "type": "analyse économique publiée en ligne (non relue par des pairs)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (données publiques d'Anthropic)",
+   "methodologie": "Exercice à la Bloom et al. (« les idées deviennent-elles plus difficiles à trouver ? ») sur les dépenses de R&D et les effectifs techniques d'Anthropic tirés de ses documents publics, rapportés à l'accélération de son indice de capacités.",
+   "population_etudiee": "",
+   "conclusions_principales": "[calcul comptable] Capacités 1,91 fois plus rapides après octobre 2025, mais R&D multipliée par 6,19 et effectifs techniques par 3,10 : gain de capacité par dollar en baisse d'environ 69 %, par employé-année de 38 %. [conclusion des auteurs] Pas au milieu d'une explosion d'intelligence, sans exclure qu'elle approche.",
+   "limites_methodologiques": "Calcul comptable, sans causalité (dit par les auteurs) ; données d'un seul laboratoire ; ne dit presque rien du moment où l'IA ferait l'essentiel de la recherche.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC",
+   "scenarios_associes": "SC-001 | SC-005",
+   "statut_acces": "acquis (texte intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-13",
+   "familles_de_veille": "CAPACITES-IA-2026-12-13",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0422",
+   "titre": "The Economics of Recursive Self-Improvement",
+   "auteurs": "Tom Cunningham | Lukas Althoff | Basil Halperin | Brian Jabarian | Andrew Koh | Arjun Ramani | Phil Trammell | Parker Whitfill | Cheryl Wu",
+   "institutions": "",
+   "date_publication": "2026-09-14",
+   "url": "https://arxiv.org/abs/2609.15802",
+   "doi": "",
+   "type": "prépublication arXiv (econ.GN, non relue par des pairs)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial",
+   "methodologie": "Modèles en graphes de rétroaction de la R&D en IA ; distinction capacités « étroites » et « larges » ; calibrage approximatif sur les données existantes.",
+   "population_etudiee": "",
+   "conclusions_principales": "[calcul approximatif] Les boucles de rétroaction ne sont pas encore assez fortes pour une accélération auto-entretenue, mais semblent se renforcer.",
+   "limites_methodologiques": "Résumé lu seulement ; calibrage approximatif selon les auteurs.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-005",
+   "statut_acces": "acquis (résumé lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-13",
+   "familles_de_veille": "CAPACITES-IA-2026-12-13",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0423",
+   "titre": "Perplexity and Intelligence",
+   "auteurs": "Jakub Pachocki",
+   "institutions": "OpenAI",
+   "date_publication": "2026-11-22",
+   "url": "https://openai.com/index/perplexity-and-intelligence/",
+   "doi": "",
+   "type": "billet du directeur scientifique d'un laboratoire d'IA",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (modèles OpenAI)",
+   "methodologie": "Lecture de l'évolution de la perplexité (erreur de prédiction de texte) des modèles internes d'OpenAI.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré par le laboratoire] Forte accélération en 2026, attribuée surtout à la recherche et au calcul investis de longue date, en plus petite part à l'automatisation. [avis] « Dès 2027 », une avalanche d'avancées fondamentales en préentraînement est envisageable. [proposition] Des limites communes entre laboratoires, fondées sur la perplexité.",
+   "limites_methodologiques": "Données internes non publiées en détail ; lien entre perplexité et tâches concrètes encore faible (dit par l'auteur).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-OPENAI",
+   "scenarios_associes": "SC-001 | SC-005",
+   "statut_acces": "acquis (texte intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-13",
+   "familles_de_veille": "CAPACITES-IA-2026-12-13",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -20315,6 +20428,50 @@
    "nature": "mesuré (banc d'essai)",
    "passage": "Measured by final normalized performance, frontier models show no trend break, doubling every 14.6 months.",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0420",
+   "grandeur": "Part des cas modélisés où l'indice AECI dépasse 300 fin 2028, sans freinage (grille de paramètres, pas une probabilité)",
+   "valeur": "69 (39 à 96 selon l'incertitude de mesure)",
+   "unite": "%",
+   "territoire": "mondial (modèles de pointe)",
+   "periode": "2026-2028",
+   "nature": "projection (modèle)",
+   "passage": "around 186 today, exceeds 300 by the end of 2028 in 69 percent of the cases we examine",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0420",
+   "grandeur": "Pente de l'indice AECI de la frontière depuis octobre 2025 (environ 15 points par an avant)",
+   "valeur": "32",
+   "unite": "points par an",
+   "territoire": "mondial (modèles Anthropic)",
+   "periode": "octobre 2025 - décembre 2026",
+   "nature": "mesuré (indice du laboratoire)",
+   "passage": "Since then, the slope has more than doubled, to 32 points per year",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0420",
+   "grandeur": "Report médian du seuil AECI 300 par un gel des moyens de recherche à partir de janvier 2027",
+   "valeur": "environ 12 (3 dans les cas explosifs)",
+   "unite": "mois",
+   "territoire": "mondial (modèles de pointe)",
+   "periode": "2027-2030",
+   "nature": "projection (modèle)",
+   "passage": "a freeze of inputs postpones an AECI of 300 by a median of about one year, but by only about 3 months in the explosive cases",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0421",
+   "grandeur": "Variation du gain de capacité par dollar de R&D chez Anthropic après octobre 2025",
+   "valeur": "-69",
+   "unite": "%",
+   "territoire": "mondial (Anthropic)",
+   "periode": "2025-2026",
+   "nature": "calcul comptable",
+   "passage": "So measured capability gains per dollar fell by approximately 69%, and measured gains per technical employee-year decreased by 38%",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -25777,6 +25934,48 @@
    "scenario": "SC-055",
    "lien": "documente",
    "explication": "Seuil chinois de plus de 80 % d'électricité verte pour les nouveaux centres de données des nœuds nationaux (fin 2025)."
+  },
+  {
+   "document": "DOC-VEI-0420",
+   "scenario": "SC-001",
+   "lien": "renforce",
+   "explication": "Projection d'un modèle calibré sur l'accélération mesurée : AECI 300 fin 2028 dans 69 % des cas étudiés, sans freinage (pas une probabilité)."
+  },
+  {
+   "document": "DOC-VEI-0420",
+   "scenario": "SC-005",
+   "lien": "renforce",
+   "explication": "Modèle de l'auto-amélioration récursive : la boucle IA → recherche en IA peut emballer les capacités avant une automatisation complète."
+  },
+  {
+   "document": "DOC-VEI-0421",
+   "scenario": "SC-001",
+   "lien": "nuance",
+   "explication": "Sur les mêmes données, l'accélération coûte de plus en plus cher : pas d'explosion en cours selon ce calcul."
+  },
+  {
+   "document": "DOC-VEI-0421",
+   "scenario": "SC-005",
+   "lien": "nuance",
+   "explication": "Les idées deviennent plus difficiles à trouver : l'accélération vient surtout de l'argent investi, pas d'une boucle auto-entretenue."
+  },
+  {
+   "document": "DOC-VEI-0422",
+   "scenario": "SC-005",
+   "lien": "nuance",
+   "explication": "Les boucles IA → recherche se renforcent mais ne sont pas encore auto-entretenues."
+  },
+  {
+   "document": "DOC-VEI-0423",
+   "scenario": "SC-001",
+   "lien": "documente",
+   "explication": "Un autre laboratoire voit aussi une forte accélération en 2026 et juge possible une avalanche d'avancées dès 2027."
+  },
+  {
+   "document": "DOC-VEI-0423",
+   "scenario": "SC-005",
+   "lien": "nuance",
+   "explication": "Chez OpenAI, l'accélération de 2026 viendrait surtout des investissements, l'automatisation n'en expliquant qu'une plus petite part."
   }
  ],
  "acteurs_connaissances": [
