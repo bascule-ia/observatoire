@@ -42,7 +42,8 @@
    "ECONOMIE-IA-2026-12-10",
    "DROITS-ALGORITHMES-2026-12-10",
    "CAPACITES-IA-2026-12-12",
-   "GOUVERNANCE-IA-2026-12-12"
+   "GOUVERNANCE-IA-2026-12-12",
+   "CALCUL-CHINE-2026-12-14"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -362,6 +363,14 @@
     "objet": "Témoignage de Barack Obama (The Ezra Klein Show, 09/12/2026) sur les avertissements de Musk (2015), Altman et Amodei quant aux risques de l'IA générale ; extraits de presse, épisode non écouté.",
     "controle_des_passages": {
      "passage retrouvé": 4
+    }
+   },
+   {
+    "date": "2026-12-14",
+    "famille": "CALCUL-CHINE-2026-12-14",
+    "objet": "Centres de données chinois vides ou sous-utilisés : Le Monde (14/12/2026) et ses sources chinoises (CAICT via Economic Daily et Securities Times, conférence du Conseil des affaires de l'État, Hubei Radio & TV, plan d'action de 2024).",
+    "controle_des_passages": {
+     "passage retrouvé": 17
     }
    }
   ]
@@ -10973,6 +10982,162 @@
    "conditions_reutilisation": "",
    "date_derniere_verification": "2026-12-12",
    "familles_de_veille": "GOUVERNANCE-IA-2026-12-12",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0414",
+   "titre": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+   "auteurs": "Jordan Pouille (correspondance à Pékin)",
+   "institutions": "Le Monde",
+   "date_publication": "2026-12-14",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
+   "doi": "",
+   "type": "article de presse (synthèse de sources chinoises)",
+   "langue": "français",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Article d'abonné lu dans le texte transmis par Clément ; non reproduit (reproduction interdite par Le Monde). Il s'appuie sur le Bureau d'information du Conseil des affaires de l'État, la CAICT, Economic Daily, Securities Times, 21 Jingji et China High-Tech. Chiffres recoupés à leur source chinoise quand elle a été retrouvée (voir les fiches du même jour).",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré, repris] Taux d'occupation des centres de données chinois de 71,4 % fin juin 2026, mais utilisation réelle des serveurs de 36,8 %. [constat] Les centres financés par les villes et les provinces, équipés de puces d'entrée ou de milieu de gamme, ne suivent pas les grands modèles ; les puces avancées sont concentrées chez DeepSeek, Alibaba, Tencent et ByteDance ; les moins bien équipés ferment, écrasés par les factures d'énergie et de maintenance. [rapporté] Une centaine de projets abandonnés en 2025 faute de financement privé ; projet de Hubei Radio & TV près de Wuhan (environ 320 M€) abandonné en octobre 2026. [règle] Des projets sont refusés quand leur consommation dépasse les quotas locaux ou que leur part d'énergie renouvelable reste sous les seuils, qui peuvent atteindre 80 %.",
+   "limites_methodologiques": "Article de synthèse. Le Monde attribue les 71,4 % à un rapport de septembre ; le chiffre a été donné à la conférence de presse du 20/07/2026. La centaine de projets abandonnés en 2025 et la citation de China High-Tech n'ont pas été retrouvées à leur source. Les 36,8 % portent sur le calcul d'IA en 2025.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055 | SC-061 | SC-066 | SC-093 | SC-114 | SC-115 | SC-140",
+   "statut_acces": "lu (texte d'abonné transmis par Clément, non reproduit)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-14",
+   "familles_de_veille": "CALCUL-CHINE-2026-12-14",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0415",
+   "titre": "“算力荒”“算力躺”并存怎么破",
+   "auteurs": "Economic Daily (经济日报), repris par Qianlong",
+   "institutions": "经济日报 (Economic Daily)",
+   "date_publication": "2026-11-09",
+   "url": "https://finance.qianlong.com/2026/1109/8748649.shtml",
+   "doi": "",
+   "type": "article de presse d'un quotidien d'État",
+   "langue": "chinois",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Article d'analyse ; le taux de 36,8 % vient de la CAICT (voir la fiche Securities Times du même jour). Lu dans sa reprise par Qianlong (finance.qianlong.com).",
+   "population_etudiee": "",
+   "conclusions_principales": "[repris, mesuré] Utilisation réelle du calcul d'IA national de 36,8 % : plus de six dixièmes inactifs, alors que le calcul haut de gamme manque au point qu'un grand fournisseur de modèles a suspendu les nouveaux abonnements. [constat] Les trois opérateurs télécoms sont bénéficiaires et les grands groupes du numérique tournent à plein ; les centres traditionnels et petits sont en grande partie déficitaires et forment, avec les plateformes publiques locales, l'essentiel du calcul inactif. [cause] Projets lancés sans clients identifiés ; configuration générale de moyen et bas de gamme. [proposition] Lier tout nouveau centre à une liste d'usages et à des contrats d'achat ; subventionner les utilisateurs (bons de calcul) plutôt que les constructeurs.",
+   "limites_methodologiques": "Article d'opinion d'un quotidien d'État ; chiffre de 2025, repris de la CAICT. Les cas de réglage portant l'utilisation à plus de 80 % sont anonymes.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-093 | SC-114 | SC-115 | SC-140",
+   "statut_acces": "acquis (texte intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-14",
+   "familles_de_veille": "CALCUL-CHINE-2026-12-14",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0416",
+   "titre": "智算中心“满载”与“闲置”并存 冷热不均倒逼机制重构",
+   "auteurs": "Securities Times (证券时报), repris par 10jqka",
+   "institutions": "证券时报 (Securities Times)",
+   "date_publication": "2026-09-29",
+   "url": "https://news.10jqka.com.cn/20260929/c680336425.shtml",
+   "doi": "",
+   "type": "enquête de presse financière",
+   "langue": "chinois",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Enquête auprès d'opérateurs et d'experts (certains sous pseudonyme) ; chiffres de la CAICT, d'Inspur et de l'Administration nationale des données. Lu dans sa reprise par 10jqka.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré, CAICT] En 2025, environ 3,8 milliards d'heures-cartes de calcul d'IA offertes pour 1,4 milliard utilisées : utilisation réelle d'environ 36,8 %. [mesuré, Inspur] Utilisation moyenne des processeurs graphiques des centres de calcul d'IA d'environ 30 % au premier trimestre 2026. [constat] Pas de surcapacité globale mais un déséquilibre : les grands groupes du numérique sont saturés, les centres des plateformes d'investissement des villes et des capitaux publics locaux largement vides, les petites grappes de mille cartes tournent à vide. [mesuré, ANDS] Plus de 500 centres de calcul d'IA en service et près de 400 en construction ou en projet à fin juin 2026. [estimation] 4 000 milliards de yuans d'investissement direct supplémentaire dans le réseau de calcul sur 2026-2030. [cas] Un centre passé aux puces Ascend de Huawei atteint 80 à 90 % d'utilisation après réglage par le fabricant.",
+   "limites_methodologiques": "Enquête de presse ; témoins en partie anonymes. Chiffres CAICT de 2025, Inspur du premier trimestre 2026. Les cartes non haut de gamme achetées avant 2026 pourraient ne pas être amorties, selon un témoin.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-061 | SC-066 | SC-093 | SC-114 | SC-115 | SC-140",
+   "statut_acces": "acquis (texte intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-14",
+   "familles_de_veille": "CALCUL-CHINE-2026-12-14",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0417",
+   "titre": "我国智能算力规模达 2185EFLOPS，全国算力设施整体上架率达 71.4%",
+   "auteurs": "IT之家 (归泷)",
+   "institutions": "IT之家, d'après la conférence du Bureau d'information du Conseil des affaires de l'État",
+   "date_publication": "2026-07-20",
+   "url": "https://www.ithome.com/0/978/943.htm",
+   "doi": "",
+   "type": "compte rendu de conférence de presse officielle",
+   "langue": "chinois",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Compte rendu des propos de Xie Cun, directeur de la gestion des télécommunications du ministère de l'Industrie et des Technologies de l'information, à la conférence du 20/07/2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Fin juin 2026 : 2 185 EFLOPS (FP16) de calcul d'IA, dont 55,9 % dans l'Est, 32,6 % dans l'Ouest ; taux d'occupation des baies (上架率) de 71,4 %.",
+   "limites_methodologiques": "Le taux d'occupation des baies mesure les serveurs installés, pas leur usage réel.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-140",
+   "statut_acces": "acquis (texte intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-14",
+   "familles_de_veille": "CALCUL-CHINE-2026-12-14",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0418",
+   "titre": "25亿元的光谷智算项目黄了！湖北广电两年算力布局搁浅：合作方3亿元生效资金迟迟未到位",
+   "auteurs": "黄博文 (National Business Daily)",
+   "institutions": "每日经济新闻 (National Business Daily)",
+   "date_publication": "2026-10-28",
+   "url": "https://www.nbd.com.cn/articles/2026-10-28/4625664.html",
+   "doi": "",
+   "type": "article de presse financière sur une annonce de société cotée",
+   "langue": "chinois",
+   "perimetre_geographique": "Chine (Hubei)",
+   "methodologie": "Article fondé sur l'annonce de Hubei Radio & TV (000665.SZ) du 28/10/2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait] Hubei Radio & TV met fin au centre de calcul d'IA de Guanggu (Wuhan) : 2,5 milliards de yuans d'investissement prévus, au moins 25 000 P de calcul ; le partenaire, le fonds Huaxinxin, n'a pas versé les 300 millions de yuans qui conditionnaient l'accord.",
+   "limites_methodologiques": "Un cas ; le devenir des bâtiments déjà construits n'est pas précisé.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-093 | SC-115 | SC-140",
+   "statut_acces": "acquis (texte intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-14",
+   "familles_de_veille": "CALCUL-CHINE-2026-12-14",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0419",
+   "titre": "数据中心绿色低碳发展专项行动计划",
+   "auteurs": "国家发展改革委, 工业和信息化部, 国家能源局, 国家数据局",
+   "institutions": "Commission nationale du développement et de la réforme ; MIIT ; Administration nationale de l'énergie ; Administration nationale des données",
+   "date_publication": "2024-07-23",
+   "url": "https://www.gov.cn/zhengce/zhengceku/202407/P020240724272072479001.pdf",
+   "doi": "",
+   "type": "plan d'action officiel",
+   "langue": "chinois",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Texte officiel lu en PDF sur gov.cn.",
+   "population_etudiee": "",
+   "conclusions_principales": "[règle] D'ici fin 2025, plus de 80 % d'électricité verte pour les nouveaux centres de données des nœuds nationaux de calcul ; mécanisme de coordination entre calcul et électricité.",
+   "limites_methodologiques": "Objectif réglementaire ; son respect effectif n'est pas mesuré ici.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055",
+   "statut_acces": "acquis (texte intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-14",
+   "familles_de_veille": "CALCUL-CHINE-2026-12-14",
    "sha256_piece": ""
   }
  ],
@@ -25480,6 +25645,138 @@
    "scenario": "SC-097",
    "lien": "documente",
    "explication": "Musk aurait averti Obama dès 2015 que l'IA générale pourrait détruire l'humanité ; témoignage, pas une mesure."
+  },
+  {
+   "document": "DOC-VEI-0414",
+   "scenario": "SC-140",
+   "lien": "renforce",
+   "explication": "En Chine, beaucoup de centres de calcul construits, peu utilisés et souvent déficitaires ; seuls les géants du numérique et les opérateurs tournent à plein."
+  },
+  {
+   "document": "DOC-VEI-0414",
+   "scenario": "SC-115",
+   "lien": "documente",
+   "explication": "Investissement public local dans le calcul d'IA retourné en Chine : centres vides, projets abandonnés faute de financement."
+  },
+  {
+   "document": "DOC-VEI-0414",
+   "scenario": "SC-093",
+   "lien": "documente",
+   "explication": "Surinvestissement d'infrastructure mesuré en Chine (36,8 % d'utilisation réelle), sans krach à ce jour."
+  },
+  {
+   "document": "DOC-VEI-0414",
+   "scenario": "SC-114",
+   "lien": "documente",
+   "explication": "Capacités de calcul inactives en Chine : décalage entre l'offre construite et la demande réelle, pas une baisse mesurée des gains de l'IA."
+  },
+  {
+   "document": "DOC-VEI-0414",
+   "scenario": "SC-055",
+   "lien": "documente",
+   "explication": "En Chine, quotas électriques locaux et seuils d'électricité renouvelable bloquent des projets ; factures d'énergie ferment des centres sous-utilisés."
+  },
+  {
+   "document": "DOC-VEI-0414",
+   "scenario": "SC-061",
+   "lien": "documente",
+   "explication": "En Chine, puces avancées concentrées chez quelques géants ; centres publics équipés de puces bas de gamme ; montée des puces Ascend."
+  },
+  {
+   "document": "DOC-VEI-0414",
+   "scenario": "SC-066",
+   "lien": "documente",
+   "explication": "Souveraineté de calcul chinoise : programme « Données de l'Est, Calcul de l'Ouest » et centres publics sous-utilisés."
+  },
+  {
+   "document": "DOC-VEI-0415",
+   "scenario": "SC-140",
+   "lien": "renforce",
+   "explication": "En Chine, beaucoup de centres de calcul construits, peu utilisés et souvent déficitaires ; seuls les géants du numérique et les opérateurs tournent à plein."
+  },
+  {
+   "document": "DOC-VEI-0415",
+   "scenario": "SC-115",
+   "lien": "documente",
+   "explication": "Investissement public local dans le calcul d'IA retourné en Chine : centres vides, projets abandonnés faute de financement."
+  },
+  {
+   "document": "DOC-VEI-0415",
+   "scenario": "SC-093",
+   "lien": "documente",
+   "explication": "Surinvestissement d'infrastructure mesuré en Chine (36,8 % d'utilisation réelle), sans krach à ce jour."
+  },
+  {
+   "document": "DOC-VEI-0415",
+   "scenario": "SC-114",
+   "lien": "documente",
+   "explication": "Capacités de calcul inactives en Chine : décalage entre l'offre construite et la demande réelle, pas une baisse mesurée des gains de l'IA."
+  },
+  {
+   "document": "DOC-VEI-0416",
+   "scenario": "SC-140",
+   "lien": "renforce",
+   "explication": "En Chine, beaucoup de centres de calcul construits, peu utilisés et souvent déficitaires ; seuls les géants du numérique et les opérateurs tournent à plein."
+  },
+  {
+   "document": "DOC-VEI-0416",
+   "scenario": "SC-115",
+   "lien": "documente",
+   "explication": "Investissement public local dans le calcul d'IA retourné en Chine : centres vides, projets abandonnés faute de financement."
+  },
+  {
+   "document": "DOC-VEI-0416",
+   "scenario": "SC-093",
+   "lien": "documente",
+   "explication": "Surinvestissement d'infrastructure mesuré en Chine (36,8 % d'utilisation réelle), sans krach à ce jour."
+  },
+  {
+   "document": "DOC-VEI-0416",
+   "scenario": "SC-114",
+   "lien": "documente",
+   "explication": "Capacités de calcul inactives en Chine : décalage entre l'offre construite et la demande réelle, pas une baisse mesurée des gains de l'IA."
+  },
+  {
+   "document": "DOC-VEI-0416",
+   "scenario": "SC-061",
+   "lien": "documente",
+   "explication": "En Chine, puces avancées concentrées chez quelques géants ; centres publics équipés de puces bas de gamme ; montée des puces Ascend."
+  },
+  {
+   "document": "DOC-VEI-0416",
+   "scenario": "SC-066",
+   "lien": "documente",
+   "explication": "Souveraineté de calcul chinoise : programme « Données de l'Est, Calcul de l'Ouest » et centres publics sous-utilisés."
+  },
+  {
+   "document": "DOC-VEI-0417",
+   "scenario": "SC-140",
+   "lien": "renforce",
+   "explication": "En Chine, beaucoup de centres de calcul construits, peu utilisés et souvent déficitaires ; seuls les géants du numérique et les opérateurs tournent à plein."
+  },
+  {
+   "document": "DOC-VEI-0418",
+   "scenario": "SC-140",
+   "lien": "renforce",
+   "explication": "En Chine, beaucoup de centres de calcul construits, peu utilisés et souvent déficitaires ; seuls les géants du numérique et les opérateurs tournent à plein."
+  },
+  {
+   "document": "DOC-VEI-0418",
+   "scenario": "SC-115",
+   "lien": "documente",
+   "explication": "Investissement public local dans le calcul d'IA retourné en Chine : centres vides, projets abandonnés faute de financement."
+  },
+  {
+   "document": "DOC-VEI-0418",
+   "scenario": "SC-093",
+   "lien": "documente",
+   "explication": "Surinvestissement d'infrastructure mesuré en Chine (36,8 % d'utilisation réelle), sans krach à ce jour."
+  },
+  {
+   "document": "DOC-VEI-0419",
+   "scenario": "SC-055",
+   "lien": "documente",
+   "explication": "Seuil chinois de plus de 80 % d'électricité verte pour les nouveaux centres de données des nœuds nationaux (fin 2025)."
   }
  ],
  "acteurs_connaissances": [
