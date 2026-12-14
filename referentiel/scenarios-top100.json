@@ -4786,7 +4786,7 @@
       "title": "Contrôle données",
       "reference_lead": "Berners-Lee",
       "status": "audited_first_pass",
-      "rank": 115,
+      "rank": 116,
       "probability": null,
       "primary_sources": [
         {
@@ -4986,7 +4986,7 @@
       "title": "Réparation vieillissement",
       "reference_lead": "de Grey",
       "status": "audited_first_pass",
-      "rank": 116,
+      "rank": 117,
       "probability": {
         "value": 0.5,
         "event": "échappement de la longévité",
@@ -6869,7 +6869,8 @@
       "signals": [
         "2026-12-01 · Projection de forte hausse de la consommation électrique de l'IA. — Rapport d'information n° 949 (2025-2026) sur l'empreinte environnementale de l'intelligence artificielle (Guillaume Chevrollier | Damien Michallet | Simon Uzenat, 2026-09-16 ; DOC-VEI-0155)",
         "2026-12-05 · Le texte lie explicitement l'alimentation des centres de données à des projets solaires. — Egypt National Artificial Intelligence Strategy – Second Edition (2025-2030) (Conseil national de l'IA (NCAI), 2025 ; DOC-VEI-0375)",
-        "2026-12-05 · La stratégie limite à moins de 50 % la part du réseau national dans l'alimentation des grappes de calcul IA, signe d'un réseau jugé insuffisant. — National Artificial Intelligence Strategy (September 2025) (Federal Ministry of Communications, Innovation and Digital Economy (FMCIDE), 2025-09-19 ; DOC-VEI-0383)"
+        "2026-12-05 · La stratégie limite à moins de 50 % la part du réseau national dans l'alimentation des grappes de calcul IA, signe d'un réseau jugé insuffisant. — National Artificial Intelligence Strategy (September 2025) (Federal Ministry of Communications, Innovation and Digital Economy (FMCIDE), 2025-09-19 ; DOC-VEI-0383)",
+        "2026-12-14 · Chine : les nouveaux centres de données des nœuds nationaux doivent tirer plus de 80 % de leur électricité de sources vertes dès fin 2025 ; selon Le Monde, des projets sont refusés ou annulés quand leur consommation prévue dépasse les quotas locaux, et les centres sous-utilisés ferment, écrasés par les factures d'énergie et de maintenance. — Plan d'action national du 23/07/2024 (NDRC, MIIT, NEA, ANDS) ; Le Monde (14/12/2026)"
       ],
       "counterevidence": [],
       "impacts": {
@@ -6942,6 +6943,24 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Passe Afrique du 5 décembre 2026, lu en source primaire (DOC-VEI-0383) : renforce le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://www.gov.cn/zhengce/zhengceku/202407/P020240724272072479001.pdf",
+          "author": "NDRC, MIIT, NEA, ANDS",
+          "title": "数据中心绿色低碳发展专项行动计划",
+          "date": "2024-07-23",
+          "reading": "officiel",
+          "consulted": "2026-12-14",
+          "note": "Texte officiel lu (gov.cn)."
+        },
+        {
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
+          "author": "Le Monde (Jordan Pouille)",
+          "title": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+          "date": "2026-12-14",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu (texte d'abonné transmis par Clément), non reproduit ; chiffres recoupés à leur source chinoise."
         }
       ],
       "tracking": [
@@ -6987,6 +7006,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), balayage du 24/11/2026 par PR",
           "what": "secondary_sources, tracking (balayage)"
+        },
+        {
+          "date": "2026-12-14",
+          "by": "Claude (Anthropic), ajout demandé par Clément le 14/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (centres de données chinois vides ou sous-utilisés, Le Monde et sources chinoises)"
         }
       ],
       "audit": {
@@ -7465,12 +7489,14 @@
         "2026-12-05 · Le texte s'inscrit dans la stratégie « IA+ » et la course industrielle, avec ancrage open source et fonds d'investissement publics. — 国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见（国办发〔2026〕29号） (Bureau général du Conseil des affaires de l'État (国务院办公厅), 2026-10-23 ; DOC-VEI-0308)",
         "2026-12-05 · Sur Terminal-Bench 4.0, Kimi K3.1 Pro (65,7) est déclaré au niveau de Claude Opus 5.5 (66,4), mais nettement derrière sur Program Bench (31,5 contre 65,0). — Kimi K3.1 Pro — model card (README) (Moonshot AI, 2026-11-02 ; DOC-VEI-0332)",
         "2026-12-06 · États-Unis face à la Chine, déclaré : Amazon Ergo est présenté comme le meilleur modèle ouvert américain pour le code, mais dans le tableau d'Amazon lui-même Kimi K3.1 Pro (Moonshot) reste devant sur 8 des 9 bancs publics (DeepSWE 77,9 contre 74,2). — Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License (Amazon Frontier Model Research, 2026-12-01 ; DOC-VEI-0389)",
-        "2026-12-10 · Sur OpenRouter, 69 % des jetons de la semaine précédant le 22/09/2026 vont à des laboratoires chinois, contre 72 % aux modèles à poids ouverts : les deux se recouvrent presque entièrement. Les modèles fermés, dominés par deux laboratoires américains et Google, gardent 73 % de la dépense. — OpenRouter, Inferred 01 (22/09/2026)"
+        "2026-12-10 · Sur OpenRouter, 69 % des jetons de la semaine précédant le 22/09/2026 vont à des laboratoires chinois, contre 72 % aux modèles à poids ouverts : les deux se recouvrent presque entièrement. Les modèles fermés, dominés par deux laboratoires américains et Google, gardent 73 % de la dépense. — OpenRouter, Inferred 01 (22/09/2026)",
+        "2026-12-14 · Chine : ce qui manque, c'est le calcul haut de gamme ; ce qui déborde, le calcul bas de gamme sans usage. Les puces avancées sont concentrées chez DeepSeek, Alibaba, Tencent et ByteDance ; les centres publics locaux, équipés de puces d'entrée ou de milieu de gamme, ne suivent pas les grands modèles. Un centre passé aux puces Ascend de Huawei atteint 80 à 90 % d'utilisation après réglage par le fabricant. — Le Monde (14/12/2026) ; Securities Times (29/09/2026)"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : DeepSeek lui-même reconnaît un écart avec le meilleur modèle américain en mode réflexion : rattrapage rapide mais pas parité revendiquée. — DeepSeek-V4 预览版发布 ; DeepSeek V4.1 Flash：更强、更快、更普惠 (DeepSeek, 2026-04-24 (V4 préversion) ; 2026-09-10 (V4.1 Flash) ; DOC-VEI-0306)",
         "2026-12-07 · Malgré la rivalité, le MI6 appelle à parler avec la Chine sur l'IA : lignes de crise, signalement des incidents, tests et évaluation, et principe partagé que les humains gardent le contrôle ; il reconnaît que les laboratoires chinois sont en pointe sur les modèles ouverts. — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)",
-        "2026-12-10 · Périmètre limité : OpenRouter ne couvre ni les API directes des laboratoires, ni les abonnements (ChatGPT, Claude, Copilot…), ni les modèles hébergés en interne. Une part de jetons n'est pas une part de marché : un jeton de petit modèle bon marché pèse autant qu'un jeton de modèle de pointe. — Limite relevée par l'observatoire"
+        "2026-12-10 · Périmètre limité : OpenRouter ne couvre ni les API directes des laboratoires, ni les abonnements (ChatGPT, Claude, Copilot…), ni les modèles hébergés en interne. Une part de jetons n'est pas une part de marché : un jeton de petit modèle bon marché pèse autant qu'un jeton de modèle de pointe. — Limite relevée par l'observatoire",
+        "2026-12-14 · Limites : la part des puces chinoises dans ces centres n'est pas chiffrée ; le cas Ascend à 80-90 % vient d'un témoin cité par la presse, pas d'une mesure publique. — Securities Times (29/09/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -7570,6 +7596,24 @@
           "reading": "primaire",
           "consulted": "2026-12-10",
           "note": "Lu. Données d'usage du 1/1/2025 au 20/9/2026, hors revendeurs."
+        },
+        {
+          "url": "https://news.10jqka.com.cn/20260929/c680336425.shtml",
+          "author": "Securities Times (证券时报)",
+          "title": "智算中心“满载”与“闲置”并存 冷热不均倒逼机制重构",
+          "date": "2026-09-29",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois (reprise 10jqka) ; chiffres CAICT, Inspur, ANDS."
+        },
+        {
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
+          "author": "Le Monde (Jordan Pouille)",
+          "title": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+          "date": "2026-12-14",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu (texte d'abonné transmis par Clément), non reproduit ; chiffres recoupés à leur source chinoise."
         }
       ],
       "tracking": [
@@ -7611,6 +7655,11 @@
           "date": "2026-12-10",
           "by": "Claude (Anthropic), vérification demandée par Clément le 10/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (bascule des jetons vers les modèles à poids ouverts sur OpenRouter)"
+        },
+        {
+          "date": "2026-12-14",
+          "by": "Claude (Anthropic), ajout demandé par Clément le 14/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (centres de données chinois vides ou sous-utilisés, Le Monde et sources chinoises)"
         }
       ],
       "audit": {
@@ -7634,7 +7683,7 @@
       "title": "Déclin américain",
       "reference_lead": "Dalio",
       "status": "audited_first_pass",
-      "rank": 117,
+      "rank": 118,
       "probability": null,
       "primary_sources": [
         {
@@ -8062,14 +8111,16 @@
         "2026-12-05 · 65 % des entreprises d'IA africaines déclarent le cloud et le calcul, surtout hébergés à l'étranger, comme premier coût. — AI Made in Africa: Voices from AI businesses across Africa (Abraham Kuuku Sam | Yonas Gebremichael Difer | Saba Tiku Beyene | Hangyul Lee-Song | Keertana Anandraj | Brian Muriiki | Audrey Chebet | Faith Omoniyi, 2026-10 ; DOC-VEI-0382)",
         "2026-12-07 · Israël ouvre le calcul national aux entreprises : bons de réduction de 30 % sur le supercalculateur national, exploité par Nebius, avec 688 puces B200 par mois jusqu'en avril 2029 et 512 B300 jusqu'à fin 2027 pour l'ensemble des candidats. — Israel Innovation Authority, appel ouvert le 08/10/2026",
         "2026-12-07 · Grèce : l'usine d'IA Pharos (supercalculateur DAEDALUS, programme EuroHPC) ouvre calcul, données et modèles aux chercheurs, au secteur public, aux startups et aux PME (santé, culture et langue, durabilité). — EuroHPC JU, fiche Pharos ; plan IA grec",
-        "2026-12-10 · Hors États-Unis et Chine, les laboratoires passent de près de 12 % des jetons hebdomadaires d'OpenRouter début 2025 à 2 % en septembre 2026 : l'ouverture des poids profite d'abord aux laboratoires chinois, pas à l'Europe. En contrepartie, un modèle à poids ouverts peut être hébergé chez soi, ce qu'un modèle fermé ne permet pas. — OpenRouter, Inferred 01 (22/09/2026)"
+        "2026-12-10 · Hors États-Unis et Chine, les laboratoires passent de près de 12 % des jetons hebdomadaires d'OpenRouter début 2025 à 2 % en septembre 2026 : l'ouverture des poids profite d'abord aux laboratoires chinois, pas à l'Europe. En contrepartie, un modèle à poids ouverts peut être hébergé chez soi, ce qu'un modèle fermé ne permet pas. — OpenRouter, Inferred 01 (22/09/2026)",
+        "2026-12-14 · Chine : ce qui manque, c'est le calcul haut de gamme ; ce qui déborde, le calcul bas de gamme sans usage. Les puces avancées sont concentrées chez DeepSeek, Alibaba, Tencent et ByteDance ; les centres publics locaux, équipés de puces d'entrée ou de milieu de gamme, ne suivent pas les grands modèles. Un centre passé aux puces Ascend de Huawei atteint 80 à 90 % d'utilisation après réglage par le fabricant. — Le Monde (14/12/2026) ; Securities Times (29/09/2026)"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Le Shift conteste que l'accueil de capacités de calcul sur le territoire renforce à lui seul la souveraineté : 9 % de la puissance réservée est portée par des acteurs français spécialisés. — Déploiement actuel et à venir des centres de données en France entre 2024 et 2050 — Enjeux énergétiques, climatiques et sociétaux (note d'analyse) (Pauline Denis, 2026-11-26 ; DOC-VEI-0279)",
         "2026-12-05 · Nuance : Des modèles chinois plus petits atteignent des scores de code comparables, ce qui réduit l'avantage de calcul brut. — MiniMax-M3.1-Flash — model card (README) (MiniMax, 2026-10-17 ; DOC-VEI-0333)",
         "2026-12-05 · Nuance : Le recul de 8,3 % des postes de développeurs suggère une dépendance croissante à des outils conçus ailleurs. — Two Futures for Jobs in an AI era — 2026 Global AI Jobs Barometer: South Africa Analysis (PwC, 2026-06-09 ; DOC-VEI-0356)",
         "2026-12-07 · Souveraineté partielle : le supercalculateur national israélien est exploité par une entreprise privée, et l'effet de ces accès subventionnés sur l'innovation n'est pas mesuré. — Israel Innovation Authority (08/10/2026)",
-        "2026-12-10 · Périmètre limité : OpenRouter ne couvre ni les API directes des laboratoires, ni les abonnements (ChatGPT, Claude, Copilot…), ni les modèles hébergés en interne. Une part de jetons n'est pas une part de marché : un jeton de petit modèle bon marché pèse autant qu'un jeton de modèle de pointe. — Limite relevée par l'observatoire"
+        "2026-12-10 · Périmètre limité : OpenRouter ne couvre ni les API directes des laboratoires, ni les abonnements (ChatGPT, Claude, Copilot…), ni les modèles hébergés en interne. Une part de jetons n'est pas une part de marché : un jeton de petit modèle bon marché pèse autant qu'un jeton de modèle de pointe. — Limite relevée par l'observatoire",
+        "2026-12-14 · Limites : la part des puces chinoises dans ces centres n'est pas chiffrée ; le cas Ascend à 80-90 % vient d'un témoin cité par la presse, pas d'une mesure publique. — Securities Times (29/09/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -8331,6 +8382,24 @@
           "reading": "primaire",
           "consulted": "2026-12-10",
           "note": "Lu. Données d'usage du 1/1/2025 au 20/9/2026, hors revendeurs."
+        },
+        {
+          "url": "https://news.10jqka.com.cn/20260929/c680336425.shtml",
+          "author": "Securities Times (证券时报)",
+          "title": "智算中心“满载”与“闲置”并存 冷热不均倒逼机制重构",
+          "date": "2026-09-29",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois (reprise 10jqka) ; chiffres CAICT, Inspur, ANDS."
+        },
+        {
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
+          "author": "Le Monde (Jordan Pouille)",
+          "title": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+          "date": "2026-12-14",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu (texte d'abonné transmis par Clément), non reproduit ; chiffres recoupés à leur source chinoise."
         }
       ],
       "tracking": [
@@ -8367,6 +8436,11 @@
           "date": "2026-12-10",
           "by": "Claude (Anthropic), vérification demandée par Clément le 10/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (bascule des jetons vers les modèles à poids ouverts sur OpenRouter)"
+        },
+        {
+          "date": "2026-12-14",
+          "by": "Claude (Anthropic), ajout demandé par Clément le 14/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (centres de données chinois vides ou sous-utilisés, Le Monde et sources chinoises)"
         }
       ],
       "audit": {
@@ -10672,7 +10746,7 @@
       "title": "Révolution chimique",
       "reference_lead": "Amodei",
       "status": "audited_first_pass",
-      "rank": 118,
+      "rank": 119,
       "probability": null,
       "primary_sources": [
         {
@@ -11034,10 +11108,13 @@
         "2026-12-01 · Correction des valorisations fondées sur l'IA. — Euro Area Stability Watch 2026 — Global shocks, domestic shields: Resilience under strain (Personnel de l'ESM, 2026-07-06 (lancement) ; données au 4 juin 2026 ; DOC-VEI-0181)",
         "2026-12-05 · La BCE mesure une prime de marché fondée sur des anticipations et avertit d'une réévaluation brutale en cas de déception. — Artificial intelligence and European firms: the cost of market-based financing (Bulletin économique 7/2026, encadré 6) (Irene Ferrari | Sofia Gori | Johannes Groß | Fabian Schupp | Sigurd Steffensen, 2026-11-12 ; DOC-VEI-0250)",
         "2026-12-05 · Valorisations tendues et très concentrées sur l'IA, corrections amplifiées par le levier des fonds et des ETF. — Financial Stability Report – November 2026 (Financial Policy Committee, 2026-11-26 ; DOC-VEI-0259)",
-        "2026-12-06 · Déclaré : la publicité dans ChatGPT atteint « 3 milliards de dollars annualisés » le 30 novembre 2026, un chiffre calculé sur la seule journée du Cyber Monday (environ 8,2 millions de dollars × 365) ; la directrice financière d'OpenAI dit elle-même ne pas vouloir le survendre. Palier précédent : 1 milliard fin août 2026. — ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls (Trishla Ostwal, Adweek, 2026-12-04 ; DOC-VEI-0393)"
+        "2026-12-06 · Déclaré : la publicité dans ChatGPT atteint « 3 milliards de dollars annualisés » le 30 novembre 2026, un chiffre calculé sur la seule journée du Cyber Monday (environ 8,2 millions de dollars × 365) ; la directrice financière d'OpenAI dit elle-même ne pas vouloir le survendre. Palier précédent : 1 milliard fin août 2026. — ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls (Trishla Ostwal, Adweek, 2026-12-04 ; DOC-VEI-0393)",
+        "2026-12-14 · Chine, mesuré : en 2025, 3,8 milliards d'heures-cartes de calcul d'IA offertes pour 1,4 milliard utilisées, soit 36,8 % d'utilisation réelle (CAICT) ; « plus de six dixièmes » du calcul d'IA inactif. Les baies sont pourtant occupées à 71,4 % fin juin 2026 : les serveurs sont installés mais tournent peu. Les centres des plateformes d'investissement des villes et les petits centres sont les plus vides et en grande partie déficitaires ; plus de 500 centres de calcul d'IA en service et près de 400 en construction ou en projet. — Le Monde (14/12/2026) ; Economic Daily (09/11/2026) ; Securities Times (29/09/2026) ; conférence du Conseil des affaires de l'État (20/07/2026)",
+        "2026-12-14 · Chine : le centre de calcul de Hubei Radio & TV près de Wuhan (2,5 milliards de yuans prévus) est abandonné en octobre 2026, l'investisseur privé n'ayant jamais versé les 300 millions de yuans qui conditionnaient l'accord ; selon Le Monde, une centaine de projets ont été abandonnés en 2025 faute de financement privé (chiffre non retrouvé à sa source). — National Business Daily (28/10/2026) ; Le Monde (14/12/2026)"
       ],
       "counterevidence": [
-        "2026-12-05 · Nuance : Pas de diagnostic de bulle : la demande liée à l'IA est présentée comme un soutien à la croissance, avec un risque sur sa durabilité. — Japan's Economy and Monetary Policy (discours du gouverneur Ueda à Nagoya) (Kazuo Ueda, 2026-11-30 ; DOC-VEI-0301)"
+        "2026-12-05 · Nuance : Pas de diagnostic de bulle : la demande liée à l'IA est présentée comme un soutien à la croissance, avec un risque sur sa durabilité. — Japan's Economy and Monetary Policy (discours du gouverneur Ueda à Nagoya) (Kazuo Ueda, 2026-11-30 ; DOC-VEI-0301)",
+        "2026-12-14 · Limites : la presse chinoise parle d'un déséquilibre de structure, pas d'une surcapacité globale : le calcul haut de gamme reste rare, les grands groupes du numérique tournent à plein et les trois opérateurs télécoms sont bénéficiaires. Les 36,8 % portent sur 2025 et sur le calcul d'IA ; l'État prévoit encore 4 000 milliards de yuans d'investissement dans le réseau de calcul sur 2026-2030. Rien n'est mesuré hors de Chine. — Securities Times (29/09/2026) ; Economic Daily (09/11/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -11209,6 +11286,42 @@
           "reading": "presse professionnelle",
           "consulted": "2026-12-06",
           "note": "Vérification du 6 décembre 2026 (DOC-VEI-0393) : documente le scénario, sans le trancher. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://finance.qianlong.com/2026/1109/8748649.shtml",
+          "author": "Economic Daily (经济日报)",
+          "title": "“算力荒”“算力躺”并存怎么破",
+          "date": "2026-11-09",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois (reprise Qianlong)."
+        },
+        {
+          "url": "https://news.10jqka.com.cn/20260929/c680336425.shtml",
+          "author": "Securities Times (证券时报)",
+          "title": "智算中心“满载”与“闲置”并存 冷热不均倒逼机制重构",
+          "date": "2026-09-29",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois (reprise 10jqka) ; chiffres CAICT, Inspur, ANDS."
+        },
+        {
+          "url": "https://www.nbd.com.cn/articles/2026-10-28/4625664.html",
+          "author": "National Business Daily (每日经济新闻)",
+          "title": "25亿元的光谷智算项目黄了！湖北广电两年算力布局搁浅：合作方3亿元生效资金迟迟未到位",
+          "date": "2026-10-28",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois."
+        },
+        {
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
+          "author": "Le Monde (Jordan Pouille)",
+          "title": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+          "date": "2026-12-14",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu (texte d'abonné transmis par Clément), non reproduit ; chiffres recoupés à leur source chinoise."
         }
       ],
       "tracking": [
@@ -11240,6 +11353,11 @@
           "date": "2026-12-06",
           "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
           "what": "signals, secondary_sources (publicité ChatGPT, revenu OpenAI)"
+        },
+        {
+          "date": "2026-12-14",
+          "by": "Claude (Anthropic), ajout demandé par Clément le 14/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (centres de données chinois vides ou sous-utilisés, Le Monde et sources chinoises)"
         }
       ],
       "audit": {
@@ -11954,7 +12072,7 @@
       "title": "Abondance écologique",
       "reference_lead": "Diamandis ; Raworth (deux thèses distinctes)",
       "status": "audited_first_pass",
-      "rank": 119,
+      "rank": 120,
       "probability": null,
       "primary_sources": [
         {
@@ -12964,7 +13082,7 @@
       "title": "Décider avec le référentiel d'hier",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 120,
+      "rank": 121,
       "probability": null,
       "primary_sources": [
         {
@@ -14542,10 +14660,12 @@
       },
       "signals": [
         "2026-12-01 · Si l'IA ne rapporte pas, l'auteur cite le risque d'une récession sévère. — Good AI – bad for banks? (OeNB Financial Stability Report 50) (Stefan Kerbl, 2025 (FSR 50 ; communiqué OeNB du 11 novembre 2025 selon résultat de recherche, non vérifié) ; DOC-VEI-0164)",
-        "2026-12-04 · Vu par une banque centrale : si les gains ou les bénéfices déçoivent, la correction des valorisations touche les détenteurs de titres et, indirectement, le patrimoine et la consommation des ménages ; l'auteur ne donne ni probabilité ni ampleur. — S. Kerbl, OeNB, Financial Stability Report 50 (2025), § 3.4"
+        "2026-12-04 · Vu par une banque centrale : si les gains ou les bénéfices déçoivent, la correction des valorisations touche les détenteurs de titres et, indirectement, le patrimoine et la consommation des ménages ; l'auteur ne donne ni probabilité ni ampleur. — S. Kerbl, OeNB, Financial Stability Report 50 (2025), § 3.4",
+        "2026-12-14 · Chine, mesuré : en 2025, 3,8 milliards d'heures-cartes de calcul d'IA offertes pour 1,4 milliard utilisées, soit 36,8 % d'utilisation réelle (CAICT) ; « plus de six dixièmes » du calcul d'IA inactif. Les baies sont pourtant occupées à 71,4 % fin juin 2026 : les serveurs sont installés mais tournent peu. Les centres des plateformes d'investissement des villes et les petits centres sont les plus vides et en grande partie déficitaires ; plus de 500 centres de calcul d'IA en service et près de 400 en construction ou en projet. — Le Monde (14/12/2026) ; Economic Daily (09/11/2026) ; Securities Times (29/09/2026) ; conférence du Conseil des affaires de l'État (20/07/2026)"
       ],
       "counterevidence": [
-        "2026-12-04 · Nuance : Furman (PIIE, 30/11/2026) : l'arrêt de l'investissement dans l'IA retirerait environ 0,3 point au niveau du PIB américain ; environ 75 % des dépenses vont à des biens importés et le boom n'a ajouté qu'environ 130 000 emplois (0,1 %) : l'effet direct d'un éclatement serait moindre que lors des booms passés, risques financiers non chiffrés. — What Pushes Back If AI Busts (Jason Furman, 2026-11-30 ; DOC-VEI-0219)"
+        "2026-12-04 · Nuance : Furman (PIIE, 30/11/2026) : l'arrêt de l'investissement dans l'IA retirerait environ 0,3 point au niveau du PIB américain ; environ 75 % des dépenses vont à des biens importés et le boom n'a ajouté qu'environ 130 000 emplois (0,1 %) : l'effet direct d'un éclatement serait moindre que lors des booms passés, risques financiers non chiffrés. — What Pushes Back If AI Busts (Jason Furman, 2026-11-30 ; DOC-VEI-0219)",
+        "2026-12-14 · Limites : la presse chinoise parle d'un déséquilibre de structure, pas d'une surcapacité globale : le calcul haut de gamme reste rare, les grands groupes du numérique tournent à plein et les trois opérateurs télécoms sont bénéficiaires. Les 36,8 % portent sur 2025 et sur le calcul d'IA ; l'État prévoit encore 4 000 milliards de yuans d'investissement dans le réseau de calcul sur 2026-2030. Rien n'est mesuré hors de Chine. — Securities Times (29/09/2026) ; Economic Daily (09/11/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -14600,6 +14720,33 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, lot 3 de minuit), lu en source primaire (DOC-VEI-0250) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://finance.qianlong.com/2026/1109/8748649.shtml",
+          "author": "Economic Daily (经济日报)",
+          "title": "“算力荒”“算力躺”并存怎么破",
+          "date": "2026-11-09",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois (reprise Qianlong)."
+        },
+        {
+          "url": "https://news.10jqka.com.cn/20260929/c680336425.shtml",
+          "author": "Securities Times (证券时报)",
+          "title": "智算中心“满载”与“闲置”并存 冷热不均倒逼机制重构",
+          "date": "2026-09-29",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois (reprise 10jqka) ; chiffres CAICT, Inspur, ANDS."
+        },
+        {
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
+          "author": "Le Monde (Jordan Pouille)",
+          "title": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+          "date": "2026-12-14",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu (texte d'abonné transmis par Clément), non reproduit ; chiffres recoupés à leur source chinoise."
         }
       ],
       "tracking": [
@@ -14624,7 +14771,13 @@
         "date": "2026-11-24",
         "by": "Claude (Anthropic), balayage du 24/11/2026 par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-14",
+          "by": "Claude (Anthropic), ajout demandé par Clément le 14/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (centres de données chinois vides ou sous-utilisés, Le Monde et sources chinoises)"
+        }
+      ],
       "note": null,
       "audit": {
         "date": "2026-11-24",
@@ -14677,10 +14830,13 @@
         "2026-12-04 · Une majorité de gérants (52 %, BofA, novembre 2026) attend une baisse des investissements d'un hyperscaler dans les six mois — The productivity shock that hasn't arrived – yet (diapositives, conférence MES–SUERF du 3 décembre 2026) (Hanifeh Khayyeri, 2026-12-03 ; DOC-VEI-0201)",
         "2026-12-05 · Van Nieuwerburgh et Su (NBER, nov. 2026) : dette ≈ 60 % de l'expansion du calcul ; dans un état de faible productivité simulé, 16,8 billions de dollars de pertes. — Clouds of Credit: Mapping the Financial Web Behind AI Compute (Stijn Van Nieuwerburgh | Zijin Su, 2026-11-16 ; DOC-VEI-0241)",
         "2026-12-05 · La Banque décrit les conditions d'un retournement : révision des revenus attendus de l'IA, écarts de crédit en hausse pour les emprunteurs liés à l'IA, crédit privé plus sélectif. — Financial Stability Report – November 2026 (Financial Policy Committee, 2026-11-26 ; DOC-VEI-0259)",
-        "2026-12-06 · Rapporté par la presse : OpenAI termine novembre 2026 à environ 50 milliards de dollars de revenu annualisé, à peu près comme deux mois plus tôt, près de 20 % sous sa prévision interne du quatrième trimestre (sources anonymes, pas de comptes audités). — ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls (Trishla Ostwal, Adweek, 2026-12-04 ; DOC-VEI-0393)"
+        "2026-12-06 · Rapporté par la presse : OpenAI termine novembre 2026 à environ 50 milliards de dollars de revenu annualisé, à peu près comme deux mois plus tôt, près de 20 % sous sa prévision interne du quatrième trimestre (sources anonymes, pas de comptes audités). — ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls (Trishla Ostwal, Adweek, 2026-12-04 ; DOC-VEI-0393)",
+        "2026-12-14 · Chine, mesuré : en 2025, 3,8 milliards d'heures-cartes de calcul d'IA offertes pour 1,4 milliard utilisées, soit 36,8 % d'utilisation réelle (CAICT) ; « plus de six dixièmes » du calcul d'IA inactif. Les baies sont pourtant occupées à 71,4 % fin juin 2026 : les serveurs sont installés mais tournent peu. Les centres des plateformes d'investissement des villes et les petits centres sont les plus vides et en grande partie déficitaires ; plus de 500 centres de calcul d'IA en service et près de 400 en construction ou en projet. — Le Monde (14/12/2026) ; Economic Daily (09/11/2026) ; Securities Times (29/09/2026) ; conférence du Conseil des affaires de l'État (20/07/2026)",
+        "2026-12-14 · Chine : le centre de calcul de Hubei Radio & TV près de Wuhan (2,5 milliards de yuans prévus) est abandonné en octobre 2026, l'investisseur privé n'ayant jamais versé les 300 millions de yuans qui conditionnaient l'accord ; selon Le Monde, une centaine de projets ont été abandonnés en 2025 faute de financement privé (chiffre non retrouvé à sa source). — National Business Daily (28/10/2026) ; Le Monde (14/12/2026)"
       ],
       "counterevidence": [
-        "2026-12-04 · Nuance : Furman (PIIE, 30/11/2026) : en cas de retournement, logement, baisse des taux et stabilisateurs budgétaires joueraient en sens inverse ; dommage net moindre que le dommage brut. — What Pushes Back If AI Busts (Jason Furman, 2026-11-30 ; DOC-VEI-0219)"
+        "2026-12-04 · Nuance : Furman (PIIE, 30/11/2026) : en cas de retournement, logement, baisse des taux et stabilisateurs budgétaires joueraient en sens inverse ; dommage net moindre que le dommage brut. — What Pushes Back If AI Busts (Jason Furman, 2026-11-30 ; DOC-VEI-0219)",
+        "2026-12-14 · Limites : la presse chinoise parle d'un déséquilibre de structure, pas d'une surcapacité globale : le calcul haut de gamme reste rare, les grands groupes du numérique tournent à plein et les trois opérateurs télécoms sont bénéficiaires. Les 36,8 % portent sur 2025 et sur le calcul d'IA ; l'État prévoit encore 4 000 milliards de yuans d'investissement dans le réseau de calcul sur 2026-2030. Rien n'est mesuré hors de Chine. — Securities Times (29/09/2026) ; Economic Daily (09/11/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -14897,6 +15053,42 @@
           "reading": "presse professionnelle",
           "consulted": "2026-12-06",
           "note": "Vérification du 6 décembre 2026 (DOC-VEI-0393) : documente le scénario, sans le trancher. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://finance.qianlong.com/2026/1109/8748649.shtml",
+          "author": "Economic Daily (经济日报)",
+          "title": "“算力荒”“算力躺”并存怎么破",
+          "date": "2026-11-09",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois (reprise Qianlong)."
+        },
+        {
+          "url": "https://news.10jqka.com.cn/20260929/c680336425.shtml",
+          "author": "Securities Times (证券时报)",
+          "title": "智算中心“满载”与“闲置”并存 冷热不均倒逼机制重构",
+          "date": "2026-09-29",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois (reprise 10jqka) ; chiffres CAICT, Inspur, ANDS."
+        },
+        {
+          "url": "https://www.nbd.com.cn/articles/2026-10-28/4625664.html",
+          "author": "National Business Daily (每日经济新闻)",
+          "title": "25亿元的光谷智算项目黄了！湖北广电两年算力布局搁浅：合作方3亿元生效资金迟迟未到位",
+          "date": "2026-10-28",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois."
+        },
+        {
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
+          "author": "Le Monde (Jordan Pouille)",
+          "title": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+          "date": "2026-12-14",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu (texte d'abonné transmis par Clément), non reproduit ; chiffres recoupés à leur source chinoise."
         }
       ],
       "tracking": [
@@ -14930,6 +15122,11 @@
           "date": "2026-12-06",
           "by": "Claude (Anthropic), vérification demandée par Clément le 06/12/2026, par PR",
           "what": "signals, secondary_sources (publicité ChatGPT, revenu OpenAI)"
+        },
+        {
+          "date": "2026-12-14",
+          "by": "Claude (Anthropic), ajout demandé par Clément le 14/12/2026, par PR",
+          "what": "signals, counterevidence, secondary_sources (centres de données chinois vides ou sous-utilisés, Le Monde et sources chinoises)"
         }
       ],
       "note": null,
@@ -19856,7 +20053,7 @@
       "title": "La défiance envers l'IA monte si elle n'est pas prise en charge",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 121,
+      "rank": 122,
       "probability": null,
       "primary_sources": [
         {
@@ -20346,7 +20543,7 @@
       "title": "La course au titre : beaucoup investissent, peu amortissent",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 122,
+      "rank": 114,
       "probability": null,
       "primary_sources": [
         {
@@ -20366,11 +20563,14 @@
         "2026-12-04 · Engagements hors bilan (baux, garanties) estimés de quelques centaines de milliards à plusieurs milliers de milliards de dollars selon le périmètre ; chiffres d'analystes non comparables. — UBS (2026)",
         "2026-12-04 · Une part de la dépense est un consommable : serveurs amortis sur 5 à 6 ans, Amazon passé de 6 à 5 ans pour une partie de ses serveurs au 1er janvier 2025 ; des critiques jugent le matériel d'IA sans valeur au bout de 3 ans. — Fortune, 15/04/2026",
         "2026-12-04 · Précédent du football : clubs européens au-delà de 30 Md€ de revenus en 2025 mais en perte agrégée ; défaillances de clubs ayant misé sur un titre (Leeds 2007, Rangers 2012, Parme 2015, Bordeaux 2024). — UEFA, European Club Finance and Investment Landscape 2025",
-        "2026-12-07 · Dans le secteur public aussi, beaucoup de projets d'IA restent au stade pilote, notamment parce qu'on ne sait pas en démontrer le retour sur investissement ; seuls 25 % des pays évaluent régulièrement leurs investissements numériques sur toute leur durée de vie, contre 89 % qui chiffrent le bénéfice attendu avant. Amortissement réel : non mesuré. — OCDE, The Case for Measuring… (30/11/2026)"
+        "2026-12-07 · Dans le secteur public aussi, beaucoup de projets d'IA restent au stade pilote, notamment parce qu'on ne sait pas en démontrer le retour sur investissement ; seuls 25 % des pays évaluent régulièrement leurs investissements numériques sur toute leur durée de vie, contre 89 % qui chiffrent le bénéfice attendu avant. Amortissement réel : non mesuré. — OCDE, The Case for Measuring… (30/11/2026)",
+        "2026-12-14 · Chine, mesuré : en 2025, 3,8 milliards d'heures-cartes de calcul d'IA offertes pour 1,4 milliard utilisées, soit 36,8 % d'utilisation réelle (CAICT) ; « plus de six dixièmes » du calcul d'IA inactif. Les baies sont pourtant occupées à 71,4 % fin juin 2026 : les serveurs sont installés mais tournent peu. Les centres des plateformes d'investissement des villes et les petits centres sont les plus vides et en grande partie déficitaires ; plus de 500 centres de calcul d'IA en service et près de 400 en construction ou en projet. — Le Monde (14/12/2026) ; Economic Daily (09/11/2026) ; Securities Times (29/09/2026) ; conférence du Conseil des affaires de l'État (20/07/2026)",
+        "2026-12-14 · Chine : le centre de calcul de Hubei Radio & TV près de Wuhan (2,5 milliards de yuans prévus) est abandonné en octobre 2026, l'investisseur privé n'ayant jamais versé les 300 millions de yuans qui conditionnaient l'accord ; selon Le Monde, une centaine de projets ont été abandonnés en 2025 faute de financement privé (chiffre non retrouvé à sa source). — National Business Daily (28/10/2026) ; Le Monde (14/12/2026)"
       ],
       "counterevidence": [
         "2026-12-04 · Les clubs disparaissent rarement : 85 des 88 clubs de la Football League anglaise de 1923 existent encore ; ils sont restructurés ou rachetés, actionnaires et créanciers perdent. Les acteurs de l'IA en difficulté sont eux aussi souvent absorbés plutôt que liquidés. — S. Szymanski",
-        "2026-12-04 · Les plus gros investisseurs financent surtout sur les bénéfices d'autres activités, et le marché de l'IA n'a pas forcément un seul gagnant (le cloud fait vivre plusieurs acteurs rentables) ; l'infrastructure lourde (bâtiments, énergie) reste utilisable."
+        "2026-12-04 · Les plus gros investisseurs financent surtout sur les bénéfices d'autres activités, et le marché de l'IA n'a pas forcément un seul gagnant (le cloud fait vivre plusieurs acteurs rentables) ; l'infrastructure lourde (bâtiments, énergie) reste utilisable.",
+        "2026-12-14 · Limites : la presse chinoise parle d'un déséquilibre de structure, pas d'une surcapacité globale : le calcul haut de gamme reste rare, les grands groupes du numérique tournent à plein et les trois opérateurs télécoms sont bénéficiaires. Les 36,8 % portent sur 2025 et sur le calcul d'IA ; l'État prévoit encore 4 000 milliards de yuans d'investissement dans le réseau de calcul sur 2026-2030. Rien n'est mesuré hors de Chine. — Securities Times (29/09/2026) ; Economic Daily (09/11/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -20452,6 +20652,51 @@
           "reading": "primaire",
           "consulted": "2026-12-07",
           "note": "Résumé, synthèse et avant-propos lus le 07/12/2026 dans le navigateur (oecd.org refuse curl) : 10 des 36 pays de l'OCDE couverts par le Digital Government Index 2025 (28 %) déclarent une mesure d'impact de leurs cas d'usage IA ; enquête Confiance 2026 : environ 4 personnes sur 10 ont une opinion positive de l'usage de l'IA par l'État."
+        },
+        {
+          "url": "https://finance.qianlong.com/2026/1109/8748649.shtml",
+          "author": "Economic Daily (经济日报)",
+          "title": "“算力荒”“算力躺”并存怎么破",
+          "date": "2026-11-09",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois (reprise Qianlong)."
+        },
+        {
+          "url": "https://news.10jqka.com.cn/20260929/c680336425.shtml",
+          "author": "Securities Times (证券时报)",
+          "title": "智算中心“满载”与“闲置”并存 冷热不均倒逼机制重构",
+          "date": "2026-09-29",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois (reprise 10jqka) ; chiffres CAICT, Inspur, ANDS."
+        },
+        {
+          "url": "https://www.ithome.com/0/978/943.htm",
+          "author": "IT之家, conférence du Conseil des affaires de l'État",
+          "title": "我国智能算力规模达 2185EFLOPS，全国算力设施整体上架率达 71.4%",
+          "date": "2026-07-20",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois."
+        },
+        {
+          "url": "https://www.nbd.com.cn/articles/2026-10-28/4625664.html",
+          "author": "National Business Daily (每日经济新闻)",
+          "title": "25亿元的光谷智算项目黄了！湖北广电两年算力布局搁浅：合作方3亿元生效资金迟迟未到位",
+          "date": "2026-10-28",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu en chinois."
+        },
+        {
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
+          "author": "Le Monde (Jordan Pouille)",
+          "title": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+          "date": "2026-12-14",
+          "reading": "presse",
+          "consulted": "2026-12-14",
+          "note": "Lu (texte d'abonné transmis par Clément), non reproduit ; chiffres recoupés à leur source chinoise."
         }
       ],
       "tracking": [
@@ -20461,6 +20706,21 @@
           "observation": "Aucune défaillance d'un grand acteur de l'IA de pointe à ce jour ; dette et engagements hors bilan en hausse mais non comparables entre sources ; la structure « un seul gagnant » du marché n'est pas mesurée.",
           "cap_indicator": null,
           "source": null
+        },
+        {
+          "date": "2026-12-14",
+          "verdict": "compatible",
+          "observation": "En Chine, mesuré : 36,8 % d'utilisation réelle du calcul d'IA en 2025 ; centres des plateformes publiques locales largement vides et déficitaires, projets abandonnés faute de financement, tandis que les grands groupes du numérique et les opérateurs tournent à plein ou sont bénéficiaires : beaucoup ont investi, peu amortissent. Toujours aucune défaillance d'un grand acteur de pointe ; rien de mesuré hors de Chine.",
+          "cap_indicator": null,
+          "source": "https://news.10jqka.com.cn/20260929/c680336425.shtml",
+          "jugement": "Claude (Anthropic) ; verdict précédent conservé ci-dessus (2026-12-04 : non mesurable)",
+          "sources_veille": [
+            "DOC-VEI-0414",
+            "DOC-VEI-0415",
+            "DOC-VEI-0416",
+            "DOC-VEI-0417",
+            "DOC-VEI-0418"
+          ]
         }
       ],
       "links": {
@@ -20481,6 +20741,11 @@
           "date": "2026-12-07",
           "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
+        },
+        {
+          "date": "2026-12-14",
+          "by": "Claude (Anthropic), ajout demandé par Clément le 14/12/2026, par PR",
+          "what": "tracking (nouveau verdict « compatible » ; « non mesurable » du 04/12 conservé), signals, counterevidence, secondary_sources (centres de données chinois vides ou sous-utilisés, Le Monde et sources chinoises)"
         }
       ],
       "note": "Comme les clubs de football qui s'endettent pour un titre qu'un seul gagnera, les acteurs de l'IA investissent pour être premiers alors que peu amortiront leurs dépenses ; ceux qui financent la course par la dette sans devenir premiers se fragilisent. Précision de Clément : une part de l'investissement est un consommable (puces amorties en quelques années), qui doit être rentabilisé avant la génération suivante.",
@@ -20492,9 +20757,9 @@
           "source": 1,
           "ampleur": 3,
           "proximite": 1.0,
-          "concordance": 1.5
+          "concordance": 2
         },
-        "ranking_value": 52.5,
+        "ranking_value": 55.0,
         "polarity": "mix",
         "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur, poids de source faible tant qu'elle n'a pas de bilan. Sens mitigé : faillites possibles, mais aussi baisse des prix et infrastructure réutilisable."
       }
@@ -21226,7 +21491,7 @@
       "title": "La bascule du code de 2026",
       "reference_lead": "Clément Richin, hypothèse de l'observatoire",
       "status": "audited_first_pass",
-      "rank": 114,
+      "rank": 115,
       "probability": null,
       "primary_sources": [
         {
@@ -22460,6 +22725,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), ajout demandé par Clément le 12/12/2026, par PR",
       "summary": "SC-098, SC-097 : témoignage de Barack Obama (The Ezra Klein Show, 09/12/2026) : Musk l'a averti en 2015 que l'IA générale pourrait détruire l'humanité, avertissements semblables d'Altman et d'Amodei ; témoignage, pas une mesure. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-14",
+      "version": "0.5",
+      "by": "Claude (Anthropic), ajout demandé par Clément le 14/12/2026, par PR",
+      "summary": "SC-140, SC-115, SC-093, SC-114, SC-055, SC-061, SC-066 : centres de données chinois sous-utilisés (36,8 % d'utilisation réelle du calcul d'IA en 2025, 71,4 % d'occupation des baies), projets abandonnés, seuil de 80 % d'électricité verte ; Le Monde du 14/12/2026 et sources chinoises. Réexamen : SC-140 passe de « non mesurable » à « compatible » (verdict précédent conservé) ; aucune probabilité changée."
     }
   ],
   "ranking": {
