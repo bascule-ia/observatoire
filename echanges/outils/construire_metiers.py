@@ -17,6 +17,12 @@ m('FN-JURIDIQUE','2611','2612','2619','3342','3411')
 m('FN-ADMINISTRATION','1219','3341','3343','3344','4110','4120','4131','4132','4226','4412','4415','4419')
 m('FN-COMMERCIAL','3334','3339')
 m('FN-MARKETING','4227')
+# Relecture du 15 décembre 2026 (métiers des prospects) : bureau d'études et méthodes, santé au travail,
+# directions d'établissements sanitaires et sociaux, administration publique.
+m('FN-PRODUCTION','1223','2144','3115','3118')
+m('FN-RH','2263')
+m('FN-DIRECTION','1342','1343','1344')
+m('FN-ADMINISTRATION','2422')
 
 # Scénarios du référentiel rapprochés des groupes de métiers (proposition Bascule IA, à relire).
 # Clé : début du code CITP-08 (1, 2 ou 3 chiffres) ; le préfixe le plus long l'emporte.
@@ -45,6 +51,17 @@ SCM.update({
  '3412':['SC-076'],'3434':['SC-041','SC-050'],'352':[],
  '421':['SC-108','SC-112'],'5165':['SC-047'],'52':['SC-110'],'5241':[],'531':['SC-080','SC-041'],'5411':[],
  '752':['SC-043','SC-042'],'753':['SC-043','SC-042'],'754':['SC-042'],'961':['SC-057','SC-050'],'9621':['SC-046'],
+})
+# Relecture du 15 décembre 2026 : scénarios propres aux groupes des métiers des prospects (proposition, à relire).
+SCM.update({
+ '1223':['SC-139','SC-141','SC-023','SC-107'],'2144':['SC-139','SC-141','SC-081','SC-083'],
+ '3115':['SC-139','SC-141','SC-043'],'3118':['SC-139','SC-141','SC-043'],'7214':['SC-042','SC-043','SC-141'],'7215':['SC-042','SC-043','SC-141'],
+ '2212':['SC-035','SC-036','SC-142','SC-137'],'2221':['SC-035','SC-142','SC-137'],'3256':['SC-035','SC-122','SC-112'],
+ '2263':['SC-142','SC-137','SC-076','SC-126'],'2634':['SC-076','SC-075','SC-142'],
+ '2635':['SC-076','SC-142','SC-104','SC-130'],'3412':['SC-076','SC-142','SC-104'],
+ '1342':['SC-023','SC-107','SC-142'],'1343':['SC-023','SC-107','SC-142','SC-071'],'1344':['SC-023','SC-107','SC-142','SC-104'],
+ '2114':['SC-081','SC-088','SC-141','SC-083'],'2133':['SC-086','SC-088','SC-081','SC-141'],
+ '2422':['SC-104','SC-130','SC-137','SC-107'],'2132':['SC-049','SC-085','SC-081'],
 })
 GENERAL=['SC-117','SC-129','SC-134']
 # Enjeu (famille de conséquences du site) par lequel poursuivre la ligne pour un métier non relié aux 12 fonctions.
