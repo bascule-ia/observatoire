@@ -1,0 +1,384 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-17",
+  "status": "hypothese_observatoire",
+  "rules": {
+    "probabilities": "Règle de Clément du 17/12/2026 : chaque hypothèse porte des probabilités par horizon. Ce sont des jugements de Claude (Anthropic), révisables, pas des fréquences mesurées ; elles ne servent pas au classement.",
+    "languages": "FR et EN publiés ensemble."
+  },
+  "entries": [
+    {
+      "id": "SC-181",
+      "theme": "Économie",
+      "title": "Les dirigeants, prochains exposés ?",
+      "title_fr": "Les dirigeants, prochains exposés ?",
+      "title_en": "Business leaders, the next to be exposed?",
+      "status": "exploratoire",
+      "rank": null,
+      "author_type": "observatory_hypothesis",
+      "reference_lead": "Clément Richin, hypothèse de l'observatoire (17/12/2026)",
+      "mechanism": "Aujourd'hui, les grands dirigeants semblent gagnants : l'IA baisse leurs coûts et monte leurs marges, pendant que le reste de la population craint pour son emploi. Mais si l'IA passe au monde physique (conception de puces, robots, usines pilotées), ce qui protège les dirigeants devient automatisable à son tour, et la rente peut glisser vers ceux qui possèdent le calcul et les modèles.",
+      "mechanism_en": "Today, top business leaders look like winners: AI lowers their costs and raises their margins, while the rest of the population fears for its jobs. But if AI moves into the physical world (chip design, robots, AI-run factories), what protects leaders becomes automatable in turn, and the rent may shift to those who own compute and models.",
+      "pathway": [
+        {
+          "step": "L'IA conçoit le matériel",
+          "detail": "Cartes et puces conçues avec l'IA, déjà en fabrication pour une partie (SC-139).",
+          "state": "en cours"
+        },
+        {
+          "step": "Le monde physique s'automatise",
+          "detail": "5 millions de robots en service, +9 % par an : le stock double en huit ans environ.",
+          "state": "lent"
+        },
+        {
+          "step": "Les décisions passent à l'IA",
+          "detail": "Les dirigeants prévoient 48 % des décisions opérationnelles codifiables prises sans humain en 2030, contre 25 % aujourd'hui.",
+          "state": "annoncé"
+        },
+        {
+          "step": "Coordination, achats et relation client deviennent des services",
+          "detail": "Ce qui faisait la valeur du dirigeant (coordonner, arbitrer, tenir le client) est vendu par les détenteurs des modèles.",
+          "state": "hypothèse"
+        },
+        {
+          "step": "Le dirigeant devient un métier exposé",
+          "detail": "Une entreprise presque sans direction humaine, adossée au calcul, peut concurrencer celle qu'il dirige.",
+          "state": "hypothèse"
+        }
+      ],
+      "pathway_en": [
+        {
+          "step": "AI designs hardware",
+          "detail": "Boards and chips designed with AI, some already taped out (SC-139).",
+          "state": "under way"
+        },
+        {
+          "step": "The physical world automates",
+          "detail": "5 million robots in operation, +9% a year: the stock doubles in about eight years.",
+          "state": "slow"
+        },
+        {
+          "step": "Decisions move to AI",
+          "detail": "CEOs expect 48% of codifiable operational decisions to be made without humans by 2030, up from 25% today.",
+          "state": "announced"
+        },
+        {
+          "step": "Coordination, purchasing and customer relations become services",
+          "detail": "What made a leader valuable (coordinating, arbitrating, holding the customer) is sold by model owners.",
+          "state": "hypothesis"
+        },
+        {
+          "step": "Business leadership becomes an exposed job",
+          "detail": "A company with almost no human management, backed by compute, can compete with the one they run.",
+          "state": "hypothesis"
+        }
+      ],
+      "event_proposed": "Événement suivi : d'ici la date indiquée, dans au moins un grand secteur physique (logistique, fabrication, agroalimentaire…), des entreprises où l'IA assure l'essentiel de la direction opérationnelle (planification, achats, production, relation client) détiennent au moins 10 % du marché d'un pays de l'OCDE ou de la Chine.",
+      "event_proposed_en": "Tracked event: by the date shown, in at least one major physical sector (logistics, manufacturing, food…), companies where AI handles most operational management (planning, purchasing, production, customer relations) hold at least 10% of the market of an OECD country or China.",
+      "probability": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-17",
+        "event_by_horizon": {
+          "2030-12-31": 0.1,
+          "2035-12-31": 0.3,
+          "2040-12-31": 0.5
+        },
+        "rent_capture_2035": {
+          "dirigeants_renforces": 0.45,
+          "detenteurs_du_calcul": 0.35,
+          "diffusion": 0.2
+        },
+        "why": "Pourquoi ces chiffres : la conception et les décisions avancent vite, mais le physique avance lentement (capital, énergie, raccordements, normes, assurance), le droit impose un représentant légal qui répond des décisions, et les essais d'agents « dirigeants » montrent encore des erreurs grossières et une forte manipulabilité. Le basculement serait donc réel mais étalé sur des années.",
+        "raise_if": "Ce qui ferait monter : une première entreprise rentable dirigée pour l'essentiel par l'IA dans un secteur physique ; des fournisseurs de modèles qui entrent sur les marchés de leurs clients ; des marges qui baissent chez les entreprises clientes pendant qu'elles montent chez les fournisseurs de calcul.",
+        "lower_if": "Ce qui ferait baisser : des accidents ou faillites d'entreprises pilotées par l'IA ; des règles qui imposent un humain responsable de chaque décision importante ; des modèles ouverts au niveau des meilleurs et un calcul bon marché (issue « diffusion ») ; des raccordements électriques qui restent bloqués."
+      },
+      "consequences": {
+        "favorable_non_mesure": [
+          "Créer une entreprise coûte moins cher : un petit entrepreneur, avec des robots et des modèles loués, peut concurrencer un grand groupe.",
+          "Les produits et services peuvent baisser de prix.",
+          "Les dirigeants, libérés du pilotage courant, peuvent se consacrer au sens, aux personnes et aux choix."
+        ],
+        "defavorable_non_mesure": [
+          "La rente se concentre chez quelques détenteurs du calcul et des modèles.",
+          "Les PME et ETI deviennent dépendantes de leurs propres fournisseurs d'IA, qui connaissent leurs données et leurs clients.",
+          "La décision quitte les territoires : moins de dirigeants locaux, plus de défiance envers l'IA (SC-138)."
+        ]
+      },
+      "signals": [
+        "Part des décisions opérationnelles prises par l'IA sans humain : 48 % attendus en 2030 par les dirigeants (IBM). Une mesure réelle au-dessus fait monter l'hypothèse.",
+        "Stock mondial de robots et part pilotée par une IA (IFR, chaque septembre).",
+        "Première entreprise rentable dirigée pour l'essentiel par l'IA dans un secteur physique.",
+        "Fournisseurs de modèles ou de calcul qui achètent ou créent des entreprises chez leurs clients (intégration verticale).",
+        "Part du travail dans la valeur ajoutée, et marges des fournisseurs de calcul comparées à celles de leurs clients.",
+        "Partage de la propriété du calcul (fonds, parts par personne) qui passe de l'idée à un texte ou à un budget."
+      ],
+      "signals_en": [
+        "Share of operational decisions made by AI without humans: 48% expected by CEOs for 2030 (IBM). A real measurement above that raises the hypothesis.",
+        "Global robot stock and share driven by AI (IFR, every September).",
+        "First profitable company run mostly by AI in a physical sector.",
+        "Model or compute providers buying or creating companies in their customers' markets (vertical integration).",
+        "Labour share of value added, and margins of compute providers compared with their customers'.",
+        "Shared ownership of compute (funds, per-person shares) moving from idea to a bill or a budget."
+      ],
+      "actors_and_decisions": [
+        {
+          "acteur": "États et autorités de concurrence",
+          "levier": "Garantir l'accès au calcul, l'interopérabilité et contrôler les rachats verticaux par les fournisseurs de modèles."
+        },
+        {
+          "acteur": "Législateurs fiscaux",
+          "levier": "Décider où taxer quand la valeur passe du travail au calcul : capital, rente de calcul, parts redistribuées."
+        },
+        {
+          "acteur": "Investisseurs publics (UE, États, régions)",
+          "levier": "Financer du calcul public et des modèles ouverts comme biens communs : c'est le levier de l'issue « diffusion »."
+        },
+        {
+          "acteur": "Dirigeants de PME et d'ETI",
+          "levier": "Garder la propriété de leurs données, de leurs procédés et de la relation client ; ne pas dépendre d'un seul fournisseur ; mutualiser."
+        },
+        {
+          "acteur": "Salariés, syndicats et représentants",
+          "levier": "Négocier une part des gains et un droit de regard sur les systèmes qui décident."
+        },
+        {
+          "acteur": "Assureurs et juristes",
+          "levier": "Dire qui répond d'une décision prise par une IA : c'est ce qui fixera le rythme réel."
+        },
+        {
+          "acteur": "Fournisseurs de modèles",
+          "levier": "Fixer des conditions d'accès et s'engager, ou non, à ne pas concurrencer leurs clients."
+        },
+        {
+          "acteur": "Chacun",
+          "levier": "Se former, placer son épargne dans des parts productives, choisir ses fournisseurs."
+        }
+      ],
+      "actors_and_decisions_en": [
+        {
+          "actor": "States and competition authorities",
+          "lever": "Guarantee access to compute and interoperability, and review vertical acquisitions by model providers."
+        },
+        {
+          "actor": "Tax legislators",
+          "lever": "Decide where to tax when value shifts from labour to compute: capital, compute rent, redistributed shares."
+        },
+        {
+          "actor": "Public investors (EU, states, regions)",
+          "lever": "Fund public compute and open models as commons: the lever for the 'diffusion' outcome."
+        },
+        {
+          "actor": "SME and mid-sized company leaders",
+          "lever": "Keep ownership of their data, processes and customer relationships; avoid single-provider dependence; pool resources."
+        },
+        {
+          "actor": "Employees, unions and representatives",
+          "lever": "Negotiate a share of the gains and oversight of the systems that decide."
+        },
+        {
+          "actor": "Insurers and lawyers",
+          "lever": "Say who is accountable for a decision made by AI: this will set the real pace."
+        },
+        {
+          "actor": "Model providers",
+          "lever": "Set access terms and commit, or not, to not competing with their customers."
+        },
+        {
+          "actor": "Everyone",
+          "lever": "Train, put savings into productive shares, choose their providers."
+        }
+      ],
+      "related": [
+        "SC-139",
+        "SC-023",
+        "SC-024",
+        "SC-110",
+        "SC-016",
+        "SC-140",
+        "SC-147",
+        "SC-150",
+        "SC-149",
+        "SC-017",
+        "SC-142",
+        "SC-138"
+      ],
+      "related_subjects": [
+        "economie",
+        "industrie",
+        "organisations",
+        "capacites"
+      ],
+      "sources": [
+        "REF-DIR-001",
+        "REF-DIR-002",
+        "REF-DIR-003",
+        "REF-DIR-004",
+        "REF-DIR-005",
+        "REF-DIR-006",
+        "REF-DIR-007",
+        "REF-DIR-008"
+      ],
+      "limitations": "Aucune mesure directe de l'exposition des dirigeants ; plusieurs chiffres sont des anticipations déclarées ; l'extrait d'Altman qui circule en décembre 2026 date de juillet 2025.",
+      "added": {
+        "date": "2026-12-17",
+        "by": "Claude (Anthropic), hypothèse de Clément du 17/12/2026, versée sur sa demande"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "REF-DIR-001",
+      "url": "https://ifr.org/ifr-press-releases/five-million-robots-now-operate-in-factories-globally",
+      "titre": "IFR, World Robotics 2026 : five million robots now operate in factories globally",
+      "date": "2026-09-24",
+      "lecture": "primaire",
+      "fr": "5 millions de robots industriels en service fin 2025 (+9 %), plus de 600 000 installés en 2025 (+11 %).",
+      "en": "5 million industrial robots in operation at end 2025 (+9%), more than 600,000 installed in 2025 (+11%).",
+      "lim_fr": "Robots industriels classiques ; ne dit pas quelle part est pilotée par une IA.",
+      "lim_en": "Conventional industrial robots; does not say what share is driven by AI."
+    },
+    {
+      "id": "REF-DIR-002",
+      "url": "https://newsroom.ibm.com/2026-05-04-ibm-study-ceos-are-reshaping-c-suite-roles-for-the-ai-era",
+      "titre": "IBM Institute for Business Value, CEO Study 2026",
+      "date": "2026-05-04",
+      "lecture": "primaire",
+      "fr": "2 000 dirigeants dans 33 pays : 64 % se disent à l'aise pour prendre des décisions stratégiques majeures à partir d'éléments produits par l'IA ; ils prévoient qu'en 2030, 48 % des décisions opérationnelles codifiables seront prises par l'IA sans intervention humaine, contre 25 % aujourd'hui.",
+      "en": "2,000 CEOs in 33 countries: 64% say they are comfortable making major strategic decisions based on AI-generated input; they expect that by 2030, 48% of codifiable operational decisions will be made by AI without human intervention, up from 25% today.",
+      "lim_fr": "Anticipations déclarées par des dirigeants, pas une mesure ; communiqué d'un fournisseur.",
+      "lim_en": "Expectations stated by executives, not a measurement; press release from a vendor."
+    },
+    {
+      "id": "REF-DIR-003",
+      "url": "https://www.anthropic.com/research/project-vend-2",
+      "titre": "Anthropic, Project Vend : phase two",
+      "date": "2025-12-18",
+      "lecture": "primaire",
+      "fr": "Une boutique tenue par un agent IA devient plus rentable et s'étend à New York et Londres ; mais l'agent « PDG » accorde environ huit fois plus de demandes laxistes qu'il n'en refuse, et les agents restent manipulables. Conclusion des auteurs : des agents proches de pouvoir gérer une entreprise, qui ont encore besoin d'un soutien humain important.",
+      "en": "A shop run by an AI agent becomes more profitable and expands to New York and London; but the AI 'CEO' agent approves about eight times as many lenient requests as it denies, and the agents remain open to manipulation. Authors' conclusion: agents close to being able to run a business, still needing substantial human support.",
+      "lim_fr": "Expérience d'un laboratoire sur une très petite activité ; modèles de 2025.",
+      "lim_en": "A lab experiment on a very small business; 2025 models."
+    },
+    {
+      "id": "REF-DIR-004",
+      "url": "https://arxiv.org/abs/2611.08175",
+      "titre": "Lot B7 de Bascule IA (29/11/2026) : conception de cartes et de puces par l'IA (voir SC-139)",
+      "titre_en": "Bascule IA batch B7 (29/11/2026): AI design of boards and chips (see SC-139)",
+      "date": "2026-11-29",
+      "lecture": "primaire",
+      "fr": "Taux de réussite de 0 à 100 % selon des bancs d'essai non comparables ; plus de 100 puces passées en fabrication avec un outil de conception par IA.",
+      "en": "Success rates from 0 to 100% on non-comparable benchmarks; more than 100 chips taped out with an AI design tool.",
+      "lim_fr": "Aucune série à banc constant pour dater la progression.",
+      "lim_en": "No constant-benchmark series to date the progress."
+    },
+    {
+      "id": "REF-DIR-005",
+      "url": "https://fred.stlouisfed.org/series/PRS85006173",
+      "titre": "BLS via FRED, part du travail dans le secteur marchand non agricole (indice 2017 = 100)",
+      "titre_en": "BLS via FRED, nonfarm business sector labor share (index 2017 = 100)",
+      "date": "2026-07-01",
+      "lecture": "primaire",
+      "fr": "93,729 au 3e trimestre 2026, plus bas de la série depuis 1947 (lu le 07/12/2026).",
+      "en": "93.729 in Q3 2026, the lowest since the series began in 1947 (read on 7 December 2026).",
+      "lim_fr": "États-Unis seulement ; la baisse a plusieurs causes, l'IA n'y est pas isolée.",
+      "lim_en": "United States only; the decline has several causes, AI is not isolated."
+    },
+    {
+      "id": "REF-DIR-006",
+      "url": "https://247wallst.com/investing/2026/05/01/hyperscalers-hit-700-billion-in-2026-ai-spending-plans/",
+      "titre": "Presse financière : investissements 2026 des quatre grands du nuage",
+      "titre_en": "Financial press: 2026 capital spending of the four largest cloud providers",
+      "date": "2026-05-01",
+      "lecture": "a_relire",
+      "fr": "Environ 700 à 725 milliards de dollars d'investissements prévus en 2026 par Amazon, Alphabet, Microsoft et Meta, presque le double de 2025.",
+      "en": "About $700-725 billion of planned 2026 capital spending by Amazon, Alphabet, Microsoft and Meta, nearly double 2025.",
+      "lim_fr": "Agrégat de presse, à relire sur les publications des sociétés ; périmètres différents.",
+      "lim_en": "Press aggregate, to be checked against company filings; different scopes."
+    },
+    {
+      "id": "REF-DIR-007",
+      "url": "https://moores.samaltman.com/",
+      "titre": "Sam Altman, Moore's Law for Everything",
+      "date": "2021-03-16",
+      "lecture": "primaire",
+      "fr": "Le pouvoir va glisser « du travail vers le capital » ; proposition d'un fonds national alimenté par une taxe annuelle de 2,5 % sur les grandes entreprises, payable en actions, et redistribué à chaque adulte en argent et en parts.",
+      "en": "Power will shift 'from labor to capital'; proposal for a national fund fed by a 2.5% annual tax on large companies, payable in shares, distributed to every adult in cash and shares.",
+      "lim_fr": "Essai d'opinion, pas un programme ; rien de mis en œuvre.",
+      "lim_en": "Opinion essay, not a programme; nothing implemented."
+    },
+    {
+      "id": "REF-DIR-008",
+      "url": "https://theneuron.ai/explainer-articles/sam-altmans-interview-with-theo-von-will-answer-all-your-burning-ai-questions/",
+      "titre": "Sam Altman, This Past Weekend w/ Theo Von n° 599 (résumé The Neuron)",
+      "titre_en": "Sam Altman, This Past Weekend w/ Theo Von #599 (The Neuron summary)",
+      "date": "2025-07-23",
+      "lecture": "secondaire",
+      "fr": "Altman préfère une « richesse de base universelle » au revenu de base : une part de la capacité mondiale de calcul (les jetons) attribuée à chaque personne, qui peut l'utiliser, la vendre ou la mettre en commun. Il l'avait déjà évoqué en mai 2024 (« universal basic compute », podcast All-In). L'extrait qui circule les 15-17/12/2026 reprend cette interview de juillet 2025 : aucune proposition nouvelle, aucun plan publié.",
+      "en": "Altman prefers 'universal basic wealth' to basic income: a share of the world's AI compute capacity (tokens) allocated to each person, who can use, sell or pool it. He had already floated it in May 2024 ('universal basic compute', All-In podcast). The clip circulating on 15-17 December 2026 comes from this July 2025 interview: no new proposal, no published plan.",
+      "lim_fr": "Résumé d'un tiers ; pas de transcription officielle relue.",
+      "lim_en": "Third-party summary; no official transcript checked."
+    }
+  ],
+  "relations": [
+    {
+      "from": "SC-181",
+      "to": "SC-139",
+      "type": "relie"
+    },
+    {
+      "from": "SC-181",
+      "to": "SC-023",
+      "type": "relie"
+    },
+    {
+      "from": "SC-181",
+      "to": "SC-024",
+      "type": "relie"
+    },
+    {
+      "from": "SC-181",
+      "to": "SC-110",
+      "type": "relie"
+    },
+    {
+      "from": "SC-181",
+      "to": "SC-016",
+      "type": "relie"
+    },
+    {
+      "from": "SC-181",
+      "to": "SC-140",
+      "type": "relie"
+    },
+    {
+      "from": "SC-181",
+      "to": "SC-147",
+      "type": "relie"
+    },
+    {
+      "from": "SC-181",
+      "to": "SC-150",
+      "type": "relie"
+    },
+    {
+      "from": "SC-181",
+      "to": "SC-149",
+      "type": "relie"
+    },
+    {
+      "from": "SC-181",
+      "to": "SC-017",
+      "type": "relie"
+    },
+    {
+      "from": "SC-181",
+      "to": "SC-142",
+      "type": "relie"
+    },
+    {
+      "from": "SC-181",
+      "to": "SC-138",
+      "type": "relie"
+    }
+  ]
+}
