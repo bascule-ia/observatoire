@@ -6,7 +6,8 @@
     "no_cap": true,
     "archive": "Les identifiants archivés ne constituent plus des scénarios actifs, ne sont ni classés ni comptés ; les preuves et échéances originales sont conservées. Ne pas archiver un scénario distinct, une contradiction ou une prévision réfutable non couverte.",
     "probabilities": "Aucune probabilité ni classement nouveaux. Échéances et seuils sont des conventions de suivi.",
-    "merge": "Pour obtenir la vue active, prendre le registre historique, exclure les IDs archives, ajouter entries. Les anciennes fiches demeurent des références historiques. Aucun ID réutilisé."
+    "merge": "Pour obtenir la vue active, prendre le registre historique, exclure les IDs archives, ajouter entries. Les anciennes fiches demeurent des références historiques. Aucun ID réutilisé.",
+    "probabilities_sc181": "Depuis la règle de Clément du 17/12/2026, une hypothèse nouvelle porte des probabilités par horizon (jugement de Claude, révisable), sans effet sur le classement. Premier cas : SC-181."
   },
   "active": [
     {
@@ -1254,6 +1255,13 @@
       "theme": "Société",
       "source": "/data/scenarios-opacite-humaine-2026-12-12.json",
       "page": "/sujets/opacite-humaine#SC-180"
+    },
+    {
+      "id": "SC-181",
+      "title": "Les dirigeants, prochains exposés ?",
+      "theme": "Économie",
+      "source": "/data/scenarios-dirigeants-exposes-2026-12-17.json",
+      "page": "/sujets/dirigeants-exposes"
     }
   ],
   "archives": [
