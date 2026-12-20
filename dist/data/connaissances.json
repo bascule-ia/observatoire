@@ -45,7 +45,8 @@
    "GOUVERNANCE-IA-2026-12-12",
    "CALCUL-CHINE-2026-12-14",
    "CAPACITES-IA-2026-12-13",
-   "IGF-NAIROBI-2026-12-15"
+   "IGF-NAIROBI-2026-12-15",
+   "CAPACITES-IA-2026-12-20"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -389,6 +390,14 @@
     "objet": "IGF 2026 (Nairobi), journées du 14 et 15/12 : transcriptions officielles du Secrétariat, 11 sessions retenues.",
     "controle_des_passages": {
      "passage retrouvé": 25
+    }
+   },
+   {
+    "date": "2026-12-20",
+    "famille": "CAPACITES-IA-2026-12-20",
+    "objet": "Captures du 20/12 vérifiées en source primaire : Anthropic (agents et AECI), METR (contre-estimation), Artificial Analysis v5.1, Turiq (Mistral 5 Flash), OpenAI (GPT-Live-1.2).",
+    "controle_des_passages": {
+     "passage retrouvé": 23
     }
    }
   ]
@@ -11547,6 +11556,136 @@
    "date_derniere_verification": "2026-12-15",
    "familles_de_veille": "IGF-NAIROBI-2026-12-15",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0435",
+   "titre": "Evidence from scaling agents at Anthropic",
+   "auteurs": "The Anthropic Institute",
+   "institutions": "Anthropic",
+   "date_publication": "2026-12-15",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "doi": "",
+   "type": "rapport d'un laboratoire d'IA sur ses propres données (non relu par des pairs)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (Anthropic)",
+   "methodologie": "Données internes d'Anthropic (effectifs, heures d'agents, messagerie interne, environ 20 000 sessions d'agents échantillonnées par mois, de mars à octobre 2026) et indice AECI de 21 modèles Claude, dont des modèles internes ; 14 tests contrôlés pour mesurer l'apport d'agents supplémentaires dans une équipe.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré par le laboratoire] Environ 43 000 agents au travail en même temps en octobre 2026 pour environ 5 300 salariés ; heures d'agents multipliées par 500 depuis l'automne 2025, effectifs restés sur leur tendance ; Claude a mené 26 % de la R&D en IA en août contre moins de 1 % en février ; indice AECI 2,2 fois au-dessus de sa tendance 2024-2025. [mesuré, tests contrôlés] Doubler une équipe d'agents ne double pas la vitesse : facteur d'échelle de 0,38 à 0,91 selon la tâche.",
+   "limites_methodologiques": "Le laboratoire dit lui-même qu'il est difficile de prouver la part des agents dans l'accélération ; le volume de messages et de code surestime presque certainement le gain ; une partie du travail des agents est contre-productive (exemple : 61 435 demandes d'autorisation en un jour) ; indice construit par le laboratoire, modèles internes non vérifiables de l'extérieur.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC",
+   "scenarios_associes": "SC-005 | SC-008",
+   "statut_acces": "acquis (page entière lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-20",
+   "familles_de_veille": "CAPACITES-IA-2026-12-20",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0436",
+   "titre": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+   "auteurs": "METR",
+   "institutions": "METR (Model Evaluation and Threat Research)",
+   "date_publication": "2026-11-05",
+   "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+   "doi": "",
+   "type": "évaluation indépendante d'un laboratoire par un organisme tiers",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (Anthropic)",
+   "methodologie": "Réestimation de la rupture de tendance de l'indice AECI d'Anthropic, modèles internes compris, avec intervalle de confiance et variantes (instantanés, évaluations, régularisation).",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimation indépendante] Accélération de 1,9 fois depuis octobre 2025 (intervalle de confiance à 95 % : 1,5 à 2,8) ; 1,9 à 2,2 selon les variantes ; environ deux ans de progrès habituel en un an.",
+   "limites_methodologiques": "Repose sur l'indice et les données d'Anthropic ; l'auteur juge possible un surapprentissage aux évaluations ou un artefact de la méthode AECI.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC",
+   "scenarios_associes": "SC-005",
+   "statut_acces": "acquis (page entière lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-20",
+   "familles_de_veille": "CAPACITES-IA-2026-12-20",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0437",
+   "titre": "Announcing Artificial Analysis Intelligence Index v5.1",
+   "auteurs": "Artificial Analysis",
+   "institutions": "Artificial Analysis",
+   "date_publication": "2026-12-18",
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+   "doi": "",
+   "type": "classement indépendant de modèles d'IA (évaluations rejouées par l'auteur)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial",
+   "methodologie": "Indice composé de 9 évaluations (agents, code, terminal, physique, documents, connaissances) ; coût moyen par tâche mesuré.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Claude Fable 5.2 (62) devance de peu GPT-6.3 Astra (61), puis Gemini 4 Neon (59) ; à score presque égal, coût par tâche de 32,63 $ contre 8,06 $ ; meilleur modèle à poids ouverts (Kimi K3.1 Pro, 43) à 19 points du premier ; Mistral 5 Flash à 37.",
+   "limites_methodologiques": "Scores de la v5.1 non comparables à ceux de la v5.0.2 (environ 3 points de moins en moyenne) ; choix des évaluations par l'auteur.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC | ACT-LAB-OPENAI | ACT-LAB-GDM | ACT-ENT-MISTRAL",
+   "scenarios_associes": "SC-007 | SC-027",
+   "statut_acces": "acquis (article entier lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-20",
+   "familles_de_veille": "CAPACITES-IA-2026-12-20",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0438",
+   "titre": "Mistral 5 Flash: an open European model at the US frontier",
+   "auteurs": "Boris Kantor",
+   "institutions": "Turiq AG (Zurich)",
+   "date_publication": "2026-12-18",
+   "url": "https://www.turiq.ch/bench/mistral-5-flash",
+   "doi": "",
+   "type": "banc d'essai publié par un éditeur de logiciels pour la finance (résultats de l'éditeur, non vérifiés par un tiers)",
+   "langue": "anglais",
+   "perimetre_geographique": "Suisse (banque privée)",
+   "methodologie": "18 cas de banque privée (lettres clients, revues KYC, recherche dans environ 200 documents) en allemand, français, italien et anglais, chaque cas joué une fois dans l'outil de l'éditeur et une fois sur le modèle seul ; un seul juge (GPT-6.2 Sol).",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré par l'éditeur] Mistral 5 Flash (poids ouverts, européen) obtient 83 : au niveau de Claude Fable 5.2 (82) et près de GPT-6.3 (85), pour 0,04 $ par cas contre 0,45 $ et 3,04 $. Sur le modèle seul, Fable 5.2 mène 86 à 83. Aucun modèle n'est prêt à travailler sans relecture.",
+   "limites_methodologiques": "18 cas, un passage, un juge : quelques points d'écart valent égalité ; modèles et prix en préversion ; l'outil de l'éditeur aide davantage les petits modèles ; ni travail autonome long, ni code, ni raisonnement difficile testés ; aucun hébergeur suisse ne propose encore ce modèle.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-ENT-MISTRAL",
+   "scenarios_associes": "SC-007 | SC-027 | SC-066",
+   "statut_acces": "acquis (page entière lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-20",
+   "familles_de_veille": "CAPACITES-IA-2026-12-20",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0439",
+   "titre": "Introducing GPT-Live-1.2 with full-duplex video",
+   "auteurs": "OpenAI",
+   "institutions": "OpenAI",
+   "date_publication": "2026-12-18",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "doi": "",
+   "type": "annonce de produit d'un laboratoire d'IA",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial",
+   "methodologie": "Annonce produit ; évaluations de sécurité résumées, détail dans la fiche système.",
+   "population_etudiee": "",
+   "conclusions_principales": "[annoncé] ChatGPT écoute, parle et voit en même temps (vidéo en direct, partage d'écran) et peut intervenir de lui-même quand il le juge utile ; modèle vocal par défaut pour les abonnés payants, disponible dans l'API.",
+   "limites_methodologiques": "Annonce du fournisseur ; disponibilité par pays non précisée ; vidéo réservée aux offres payantes.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-OPENAI",
+   "scenarios_associes": "SC-008",
+   "statut_acces": "acquis (page entière lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-20",
+   "familles_de_veille": "CAPACITES-IA-2026-12-20",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -20767,6 +20906,72 @@
    "nature": "calcul comptable",
    "passage": "So measured capability gains per dollar fell by approximately 69%, and measured gains per technical employee-year decreased by 38%",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0435",
+   "grandeur": "Agents au travail en même temps sur la principale plateforme interne d'Anthropic (pour environ 5 300 salariés)",
+   "valeur": "43 000",
+   "unite": "agents",
+   "territoire": "mondial (Anthropic)",
+   "periode": "octobre 2026",
+   "nature": "mesuré (données du laboratoire)",
+   "passage": "our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0435",
+   "grandeur": "Part de la R&D en IA d'Anthropic menée par Claude",
+   "valeur": "26 (moins de 1 en février)",
+   "unite": "%",
+   "territoire": "mondial (Anthropic)",
+   "periode": "août 2026",
+   "nature": "mesuré (données du laboratoire)",
+   "passage": "In August, Claude led 26% of our AI R&D, up from under 1% in February",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0435",
+   "grandeur": "Facteur d'échelle d'une équipe d'agents (1 = deux fois plus d'agents, deux fois plus vite), sur 14 tests internes",
+   "valeur": "0,38 à 0,91",
+   "unite": "facteur",
+   "territoire": "mondial (Anthropic)",
+   "periode": "2026",
+   "nature": "mesuré (tests contrôlés du laboratoire)",
+   "passage": "Across 14 internal tests, the team scaling factor varied widely by task, from 0.38 to 0.91",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0436",
+   "grandeur": "Accélération de l'indice AECI d'Anthropic depuis octobre 2025, estimation indépendante",
+   "valeur": "1,9 (1,5 à 2,8)",
+   "unite": "fois le rythme antérieur",
+   "territoire": "mondial (Anthropic)",
+   "periode": "octobre 2025 - octobre 2026",
+   "nature": "estimé (organisme indépendant)",
+   "passage": "have been growing at an estimated 1.9x the pre-October 2025 rate [95% confidence interval: 1.5–2.8x]",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0437",
+   "grandeur": "Écart entre le meilleur modèle à poids ouverts et le premier de l'Intelligence Index v5.1",
+   "valeur": "19",
+   "unite": "points",
+   "territoire": "mondial",
+   "periode": "décembre 2026",
+   "nature": "mesuré (classement indépendant)",
+   "passage": "remains the top open weights model at 43, 19 points behind the leader",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0438",
+   "grandeur": "Coût par cas de Mistral 5 Flash sur le banc bancaire de Turiq (GPT-6.3 : 0,45 $ ; Claude Fable 5.2 : 3,04 $)",
+   "valeur": "0,04",
+   "unite": "$ par cas",
+   "territoire": "Suisse",
+   "periode": "décembre 2026",
+   "nature": "mesuré par l'éditeur (prix de préversion)",
+   "passage": "A tenth of GPT-6.3 ($0.45) and about a seventieth of Claude Fable 5.2 ($3.04), at list prices",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -26391,6 +26596,60 @@
    "scenario": "SC-138",
    "lien": "documente",
    "explication": "Défiance générale envers l'information, terrain de la défiance envers l'IA."
+  },
+  {
+   "document": "DOC-VEI-0435",
+   "scenario": "SC-005",
+   "lien": "renforce",
+   "explication": "Le laboratoire mesure une IA qui mène déjà 26 % de sa propre R&D et un indice de capacités 2,2 fois au-dessus de sa tendance."
+  },
+  {
+   "document": "DOC-VEI-0435",
+   "scenario": "SC-008",
+   "lien": "renforce",
+   "explication": "Des dizaines de milliers d'agents travaillent en équipes chez Anthropic, plus nombreux que les salariés ; gain réel mais décroissant par agent ajouté."
+  },
+  {
+   "document": "DOC-VEI-0436",
+   "scenario": "SC-005",
+   "lien": "nuance",
+   "explication": "Un évaluateur indépendant confirme l'accélération mais l'estime à 1,9 fois, et n'exclut pas un artefact de l'indice."
+  },
+  {
+   "document": "DOC-VEI-0437",
+   "scenario": "SC-007",
+   "lien": "documente",
+   "explication": "Au sommet, deux modèles presque à égalité coûtent 32,63 $ et 8,06 $ par tâche : la même intelligence à des prix très différents."
+  },
+  {
+   "document": "DOC-VEI-0437",
+   "scenario": "SC-027",
+   "lien": "nuance",
+   "explication": "Le meilleur modèle à poids ouverts reste à 19 points du premier sur ce classement général."
+  },
+  {
+   "document": "DOC-VEI-0438",
+   "scenario": "SC-027",
+   "lien": "renforce",
+   "explication": "Sur du travail bancaire courant, un modèle européen à poids ouverts égale les meilleurs modèles fermés américains, pour un coût bien moindre (mesure d'un éditeur, 18 cas)."
+  },
+  {
+   "document": "DOC-VEI-0438",
+   "scenario": "SC-007",
+   "lien": "renforce",
+   "explication": "Même qualité mesurée pour 0,04 $ par cas contre 0,45 $ à 3,04 $ : le prix de l'intelligence courante s'effondre."
+  },
+  {
+   "document": "DOC-VEI-0438",
+   "scenario": "SC-066",
+   "lien": "documente",
+   "explication": "Pour ce travail, la souveraineté ne dépend plus du modèle mais de l'hébergement : aucun hébergeur suisse ne le propose encore."
+  },
+  {
+   "document": "DOC-VEI-0439",
+   "scenario": "SC-008",
+   "lien": "documente",
+   "explication": "L'assistant ne fait plus seulement répondre : il voit en continu et décide de lui-même quand intervenir."
   }
  ],
  "acteurs_connaissances": [
