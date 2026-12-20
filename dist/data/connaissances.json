@@ -399,6 +399,14 @@
     "controle_des_passages": {
      "passage retrouvé": 23
     }
+   },
+   {
+    "date": "2026-12-20",
+    "famille": "CAPACITES-IA-2026-12-20",
+    "objet": "Prédictions de code pour 2027 de Jarred Sumner (19/12, avis) et vérification de Sulat (20/12).",
+    "controle_des_passages": {
+     "passage retrouvé": 7
+    }
    }
   ]
  },
@@ -11686,6 +11694,58 @@
    "date_derniere_verification": "2026-12-20",
    "familles_de_veille": "CAPACITES-IA-2026-12-20",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0440",
+   "titre": "some coding predictions for 2027 (message X)",
+   "auteurs": "Jarred Sumner",
+   "institutions": "Anthropic (Bun, Claude Code)",
+   "date_publication": "2026-12-19",
+   "url": "https://x.com/jarredsumner/status/2134227982709625047",
+   "doi": "",
+   "type": "avis d'un développeur influent employé par un laboratoire d'IA (message court)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (logiciel)",
+   "methodologie": "Aucune : prédictions personnelles en quatre lignes.",
+   "population_etudiee": "",
+   "conclusions_principales": "[avis] En 2027 : les preuves formelles commencent à remplacer les tests unitaires ; des équipes de 1 à 2 personnes livrent des logiciels qui demandaient 1 000 ingénieurs ; Rust compile 10 fois plus vite ; une grande partie des logiciels est réécrite, plusieurs fois.",
+   "limites_methodologiques": "Prédiction sans méthode ni mesure ; auteur salarié d'un laboratoire qui vend des outils de code ; texte lu dans l'intégration du message, pas sur X.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC",
+   "scenarios_associes": "SC-022 | SC-146",
+   "statut_acces": "acquis (texte intégral du message, via son intégration)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-20",
+   "familles_de_veille": "CAPACITES-IA-2026-12-20",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0441",
+   "titre": "Jarred Sumner's four coding predictions for 2027",
+   "auteurs": "Sulat AI & Tech News",
+   "institutions": "Sulat",
+   "date_publication": "2026-12-20",
+   "url": "https://news.sulat.com/2026/12/20/sumner-2027-predictions/",
+   "doi": "",
+   "type": "analyse de presse spécialisée",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (logiciel)",
+   "methodologie": "Confrontation de chaque prédiction aux cas publiés (portage de Bun, runtime Copilot, feuille de route Rust 2026, mesures C++).",
+   "population_etudiee": "",
+   "conclusions_principales": "[faits publiés] Le portage de Bun (535 496 lignes) a pris 11 jours et environ 165 000 $ de calcul, contre environ trois ingénieurs pendant un an à la main ; compilation 3,4 fois plus rapide, pas 10. [constat de l'auteur] Aucun projet publié n'a remplacé ses tests par des preuves ; aucun nouveau produit à l'échelle annoncée n'a été fait par 1 à 2 personnes sans suite de tests existante.",
+   "limites_methodologiques": "Analyse d'un média, sur cas publiés seulement.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC",
+   "scenarios_associes": "SC-022 | SC-146",
+   "statut_acces": "acquis (article entier lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-20",
+   "familles_de_veille": "CAPACITES-IA-2026-12-20",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -20972,6 +21032,17 @@
    "nature": "mesuré par l'éditeur (prix de préversion)",
    "passage": "A tenth of GPT-6.3 ($0.45) and about a seventieth of Claude Fable 5.2 ($3.04), at list prices",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0441",
+   "grandeur": "Coût en calcul du portage de Bun vers Rust par agents (535 496 lignes, 11 jours ; à la main : environ 3 ingénieurs pendant un an)",
+   "valeur": "165 000",
+   "unite": "$",
+   "territoire": "mondial",
+   "periode": "2026",
+   "nature": "déclaré par le développeur, repris par la presse",
+   "passage": "around US$165,000 at API pricing, according to his write-up",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -26650,6 +26721,30 @@
    "scenario": "SC-008",
    "lien": "documente",
    "explication": "L'assistant ne fait plus seulement répondre : il voit en continu et décide de lui-même quand intervenir."
+  },
+  {
+   "document": "DOC-VEI-0440",
+   "scenario": "SC-146",
+   "lien": "renforce",
+   "explication": "Un développeur clé d'Anthropic prédit pour 2027 des réécritures massives de logiciels et des équipes de 1 à 2 personnes à la place de 1 000 ingénieurs (avis)."
+  },
+  {
+   "document": "DOC-VEI-0440",
+   "scenario": "SC-022",
+   "lien": "documente",
+   "explication": "Prédiction d'équipes de 1 à 2 personnes livrant ce qui demandait 1 000 ingénieurs (avis, non mesuré)."
+  },
+  {
+   "document": "DOC-VEI-0441",
+   "scenario": "SC-146",
+   "lien": "nuance",
+   "explication": "Les réécritures massives existent (Bun, Copilot), mais toutes s'appuient sur une suite de tests existante ; aucune preuve encore pour le reste."
+  },
+  {
+   "document": "DOC-VEI-0441",
+   "scenario": "SC-022",
+   "lien": "nuance",
+   "explication": "Aucun nouveau produit de cette taille fait par 1 à 2 personnes sans tests existants ; le portage de Bun équivaut à environ 3 ingénieurs-années, pas 1 000."
   }
  ],
  "acteurs_connaissances": [

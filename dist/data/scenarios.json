@@ -4028,8 +4028,12 @@
         "as_stated": "bientôt, grâce à l'IA (pari entre dirigeants)",
         "stated_by": "auteur, à relire"
       },
-      "signals": [],
-      "counterevidence": [],
+      "signals": [
+        "2026-12-20 · Avis : des équipes de 1 à 2 personnes livreraient en 2027 des logiciels qui demandaient 1 000 ingénieurs. — Jarred Sumner (Anthropic, créateur de Bun), message X du 19/12/2026"
+      ],
+      "counterevidence": [
+        "2026-12-20 · Vérification de presse : aucun projet publié n'a remplacé ses tests par des preuves ; aucun nouveau produit à cette échelle fait par 1 à 2 personnes sans suite de tests existante ; le portage de Bun équivaut à environ trois ingénieurs-années, et la compilation est 3,4 fois plus rapide, pas 10. — Sulat (20/12/2026)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -4047,6 +4051,24 @@
           "reading": "primaire",
           "consulted": "2026-12-05",
           "note": "Veille du 5 décembre 2026 (nuit du 4 au 5 décembre, 23 h 37), lu en source primaire (DOC-VEI-0233) : documente le scénario. Fiche : exports-v13/documents.csv."
+        },
+        {
+          "url": "https://x.com/jarredsumner/status/2134227982709625047",
+          "author": "Jarred Sumner",
+          "title": "some coding predictions for 2027",
+          "date": "2026-12-19",
+          "reading": "primaire",
+          "consulted": "2026-12-20",
+          "note": "Message lu en entier (via son intégration). Avis, pas une mesure."
+        },
+        {
+          "url": "https://news.sulat.com/2026/12/20/sumner-2027-predictions/",
+          "author": "Sulat AI & Tech News",
+          "title": "Jarred Sumner's four coding predictions for 2027",
+          "date": "2026-12-20",
+          "reading": "primaire",
+          "consulted": "2026-12-20",
+          "note": "Lu en entier."
         }
       ],
       "tracking": [
@@ -4073,6 +4095,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-20",
+          "by": "Claude (Anthropic), capture partagée par Clément le 20/12/2026, sources vérifiées, par PR",
+          "what": "signals, counterevidence, secondary_sources (prédictions 2027 de Jarred Sumner et vérification de presse)"
         }
       ],
       "audit": {
@@ -21999,7 +22026,9 @@
         "2026-12-05 · Chine, déclaré : le modèle ouvert Kimi K3.1 Pro annonce 75,5 sur DeepSWE contre 74,2 pour Opus 5.5, mais 31,5 contre 65,0 sur Program Bench ; bancs choisis par le laboratoire. — Moonshot AI (02/11/2026 ; DOC-VEI-0332)",
         "2026-12-07 · Écrire un logiciel entier devient mesurable : sur 186 logiciels complets à bâtir à partir d'une simple spécification (11 langages), le meilleur des 13 modèles testés en réussit 67,7 %. — E2E-SWE, arXiv 2609.38335 (29/09/2026)",
         "2026-12-06 · Déclaré : Amazon Ergo, agent de code ouvert, annonce 74,2 sur DeepSWE (le score que la fiche de Kimi attribue à Claude Opus 5.5, harnais différents) pour 1 $ / 3 $ par million de jetons ; Amazon reconnaît qu'il reste derrière les meilleurs modèles fermés au premier essai. — Amazon Ergo — model card (README) et Amazon Ergo Open-Weights License (Amazon Frontier Model Research, 2026-12-01 ; DOC-VEI-0389)",
-        "2026-12-15 · Témoignage, non mesuré : un chercheur en systèmes multi-agents, enseignant à l'université, voit « des équipes entières d'ingénieurs logiciels remplacées peu à peu par l'IA agentique » et s'interroge sur l'avenir du métier si 90 % du travail passe aux agents. — IGF 2026, OF #40 (15/12/2026)"
+        "2026-12-15 · Témoignage, non mesuré : un chercheur en systèmes multi-agents, enseignant à l'université, voit « des équipes entières d'ingénieurs logiciels remplacées peu à peu par l'IA agentique » et s'interroge sur l'avenir du métier si 90 % du travail passe aux agents. — IGF 2026, OF #40 (15/12/2026)",
+        "2026-12-20 · Avis, pas une mesure : pour 2027, le créateur de Bun, employé d'Anthropic, prédit que les preuves formelles commencent à remplacer les tests unitaires, que des équipes de 1 à 2 personnes livrent ce qui demandait 1 000 ingénieurs et qu'une grande partie des logiciels est réécrite, plusieurs fois. — Jarred Sumner (Anthropic, créateur de Bun), message X du 19/12/2026",
+        "2026-12-20 · Fait publié : le portage de Bun vers Rust (535 496 lignes) a pris 11 jours d'agents et environ 165 000 $ de calcul, contre environ trois ingénieurs pendant un an à la main. — Sulat (20/12/2026), d'après le compte rendu de Jarred Sumner"
       ],
       "counterevidence": [
         "2026-12-05 · Pas le saut d'un seul modèle : METR juge Opus 5.5 « une amélioration progressive » par rapport à Fable 5.1, « plutôt qu'un saut discontinu » ; la bascule mesurée s'étale sur 2026 (17 % en mars, plus de 40 % en septembre). — METR (22/09/2026) ; GitHub (2026)",
@@ -22013,7 +22042,8 @@
         "2026-12-05 · Nuance : Le principal syndicat patronal brésilien du numérique ne mentionne pas d'effet des agents de code et attribue le ralentissement CLT surtout à la réimposition des charges sociales. — Relatório Perspectivas do Mercado de Trabalho do Macrossetor TIC (maio de 2026) (Brasscom, 2026-05 ; DOC-VEI-0337)",
         "2026-12-05 · Nuance : Point de départ de la série : l'IA ne motive que 5 % des licenciements collectifs fin 2025, avant l'accélération mesurée en juin 2026 (DOC-MONDE-F2). — Snapshot: The Effect of AI on Employment in the High-Tech Industry (Israel Innovation Authority, Finance & Research Department, Policy Division | Zviran, 2026-01-29 ; DOC-VEI-0340)",
         "2026-12-05 · L'emploi tech total tient encore : 424 000 salariés en Israël au 1er trimestre 2026 ; au Brésil, le ralentissement de l'emploi formel des TIC est attribué aux charges sociales, pas à l'IA ; en Australie, aucun écart notable de retour à l'emploi selon l'exposition. — Autorité israélienne de l'innovation (08/2026) ; Brasscom (05/2026) ; Banque de réserve d'Australie (09/11/2026)",
-        "2026-12-07 · Faire vivre coûte plus que faire : à durée de tâche égale, chaque doublement du coût de cycle de vie (développer, faire tourner, contrôler cent fois) fait perdre environ 12 à 16 points de réussite aux modèles ; ce coût explique mieux la difficulté que la durée humaine (55 % contre 41 % de la variance). — METR, mise à jour du 20/11/2026 (annexe F)"
+        "2026-12-07 · Faire vivre coûte plus que faire : à durée de tâche égale, chaque doublement du coût de cycle de vie (développer, faire tourner, contrôler cent fois) fait perdre environ 12 à 16 points de réussite aux modèles ; ce coût explique mieux la difficulté que la durée humaine (55 % contre 41 % de la variance). — METR, mise à jour du 20/11/2026 (annexe F)",
+        "2026-12-20 · Vérification de presse : aucun projet publié n'a remplacé ses tests par des preuves ; aucun nouveau produit à cette échelle fait par 1 à 2 personnes sans suite de tests existante ; le portage de Bun équivaut à environ trois ingénieurs-années, et la compilation est 3,4 fois plus rapide, pas 10. — Sulat (20/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -22257,6 +22287,24 @@
           "reading": "transcription",
           "consulted": "2026-12-15",
           "note": "Transcription officielle lue en entier par navigateur ; passages cités retrouvés mot pour mot."
+        },
+        {
+          "url": "https://x.com/jarredsumner/status/2134227982709625047",
+          "author": "Jarred Sumner",
+          "title": "some coding predictions for 2027",
+          "date": "2026-12-19",
+          "reading": "primaire",
+          "consulted": "2026-12-20",
+          "note": "Message lu en entier (via son intégration). Avis, pas une mesure."
+        },
+        {
+          "url": "https://news.sulat.com/2026/12/20/sumner-2027-predictions/",
+          "author": "Sulat AI & Tech News",
+          "title": "Jarred Sumner's four coding predictions for 2027",
+          "date": "2026-12-20",
+          "reading": "primaire",
+          "consulted": "2026-12-20",
+          "note": "Lu en entier."
         }
       ],
       "tracking": [
@@ -22306,6 +22354,11 @@
           "date": "2026-12-15",
           "by": "Claude (Anthropic), ajout demandé par Clément le 15/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (IGF 2026, Nairobi, journées du 14 et 15/12)"
+        },
+        {
+          "date": "2026-12-20",
+          "by": "Claude (Anthropic), capture partagée par Clément le 20/12/2026, sources vérifiées, par PR",
+          "what": "signals, counterevidence, secondary_sources (prédictions 2027 de Jarred Sumner et vérification de presse)"
         }
       ],
       "note": "En 2026, l'écriture de logiciels change d'échelle : on confie le premier jet à des agents et on relit. Les mesures de productivité faites avant (essais de 2025, enquêtes de fin 2025 et de juin 2026) décrivent un monde dépassé et doivent être datées. Selon METR, la bascule est continue sur 2026 plutôt que due à un seul modèle.",
@@ -23230,6 +23283,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), captures partagées par Clément le 20/12/2026, sources primaires vérifiées, par PR",
       "summary": "SC-005, SC-007, SC-008, SC-027, SC-066 : agents chez Anthropic (43 000 agents, 26 % de la R&D, AECI 2,2× la tendance ; METR : 1,9×), Intelligence Index v5.1, Mistral 5 Flash au niveau des modèles fermés sur un banc bancaire suisse (éditeur, 18 cas), GPT-Live-1.2. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-20",
+      "version": "0.5",
+      "by": "Claude (Anthropic), capture partagée par Clément le 20/12/2026, sources vérifiées, par PR",
+      "summary": "SC-146, SC-022 : prédictions de code pour 2027 de Jarred Sumner (avis), avec le fait publié du portage de Bun et la vérification de Sulat. Aucune probabilité changée."
     }
   ],
   "ranking": {
