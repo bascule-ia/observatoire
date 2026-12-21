@@ -6145,6 +6145,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2035 3 %, 2045 10 %)"
         }
       ],
       "audit": {
@@ -6160,6 +6165,31 @@
         "ranking_value": 80.8,
         "polarity": "pos",
         "note": "Même bilan que SC-002 ; ambition sans preuve clinique."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2035-12-31": 0.03,
+          "2045-12-31": 0.1
+        },
+        "related": [
+          "SC-032",
+          "SC-033",
+          "SC-004",
+          "SC-036"
+        ],
+        "event": "D'ici la date indiquée, l'espérance de vie à 60 ans d'au moins un grand pays riche progresse de plus d'un an par année civile pendant trois années de suite (seuil de « l'échappement de la longévité »), selon son institut statistique.",
+        "event_en": "By the date shown, life expectancy at 60 in at least one large rich country rises by more than one year per calendar year for three years in a row (the 'longevity escape velocity' threshold), according to its statistics office.",
+        "why": "Pourquoi ces chiffres : l'espérance de vie progresse d'environ deux à trois mois par an dans les pays riches ; aucun traitement du vieillissement n'est approuvé, et même un traitement efficace mettrait des années à se diffuser.",
+        "why_en": "Why these figures: life expectancy rises by about two to three months a year in rich countries; no ageing treatment is approved, and even an effective one would take years to spread.",
+        "raise_if": "Ce qui ferait monter : un traitement du vieillissement approuvé (SC-032, SC-033) ; une découverte de médicaments très accélérée (SC-004).",
+        "raise_if_en": "What would raise them: an approved ageing treatment (SC-032, SC-033); greatly accelerated drug discovery (SC-004).",
+        "lower_if": "Ce qui ferait baisser : des échecs cliniques des molécules anti-âge ; des inégalités d'accès.",
+        "lower_if_en": "What would lower them: clinical failures of anti-ageing molecules; unequal access.",
+        "actors": "Qui peut agir : les agences du médicament (reconnaître le vieillissement comme indication), les chercheurs, les systèmes de santé et de retraite.",
+        "actors_en": "Who can act: medicines agencies (recognise ageing as an indication), researchers, health and pension systems.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -6232,6 +6262,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, probability, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 10 %, 2035 25 %)"
         }
       ],
       "audit": {
@@ -6247,6 +6282,31 @@
         "ranking_value": 52.5,
         "polarity": "pos",
         "note": "Intérêt direct (fondations de recherche qu'il dirige) ; date et formulation à relire."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.1,
+          "2035-12-31": 0.25
+        },
+        "related": [
+          "SC-031",
+          "SC-033",
+          "SC-034",
+          "SC-036"
+        ],
+        "event": "D'ici la date indiquée, la FDA ou l'Agence européenne du médicament approuvent un traitement dont l'indication est de ralentir le vieillissement ou de réparer ses dommages chez des personnes en bonne santé.",
+        "event_en": "By the date shown, the FDA or the European Medicines Agency approves a treatment whose indication is to slow ageing or repair its damage in healthy people.",
+        "why": "Pourquoi ces chiffres, bien en dessous des 50 % en 12 à 15 ans d'Aubrey de Grey : le vieillissement n'est pas une indication reconnue, les essais (metformine, rapamycine, sénolytiques) avancent lentement et l'approbation demande des années de suivi.",
+        "why_en": "Why these figures, well below Aubrey de Grey's 50% in 12 to 15 years: ageing is not a recognised indication, trials (metformin, rapamycin, senolytics) are slow and approval requires years of follow-up.",
+        "raise_if": "Ce qui ferait monter : des marqueurs du vieillissement acceptés comme critère d'essai ; un succès en phase 3.",
+        "raise_if_en": "What would raise them: ageing markers accepted as a trial endpoint; a phase 3 success.",
+        "lower_if": "Ce qui ferait baisser : des effets secondaires graves ; des résultats nuls chez l'humain.",
+        "lower_if_en": "What would lower them: serious side effects; null results in humans.",
+        "actors": "Qui peut agir : les agences du médicament, les financeurs publics et privés de la recherche, les assureurs santé.",
+        "actors_en": "Who can act: medicines agencies, public and private research funders, health insurers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -6305,6 +6365,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 15 %, 2035 35 %)"
         }
       ],
       "audit": {
@@ -6320,6 +6385,31 @@
         "ranking_value": 32.5,
         "polarity": "pos",
         "note": "Intérêts commerciaux, controverses publiques sur ses annonces."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.15,
+          "2035-12-31": 0.35
+        },
+        "related": [
+          "SC-032",
+          "SC-034",
+          "SC-039",
+          "SC-031"
+        ],
+        "event": "D'ici la date indiquée, un essai clinique de reprogrammation cellulaire partielle (rajeunissement épigénétique) chez l'humain publie des résultats d'efficacité de phase 2.",
+        "event_en": "By the date shown, a clinical trial of partial cellular reprogramming (epigenetic rejuvenation) in humans publishes phase 2 efficacy results.",
+        "why": "Pourquoi ces chiffres : la reprogrammation partielle fonctionne chez l'animal et les premiers essais humains, ciblés sur l'œil, sont annoncés ; passer à l'efficacité de phase 2 prend plusieurs années et le risque de tumeurs impose la prudence.",
+        "why_en": "Why these figures: partial reprogramming works in animals and the first human trials, targeting the eye, have been announced; reaching phase 2 efficacy takes several years and the risk of tumours requires caution.",
+        "raise_if": "Ce qui ferait monter : des résultats de sécurité positifs en phase 1 ; une conception des facteurs assistée par IA.",
+        "raise_if_en": "What would raise them: positive phase 1 safety results; AI-assisted design of the factors.",
+        "lower_if": "Ce qui ferait baisser : des cancers observés ; un arrêt d'essai.",
+        "lower_if_en": "What would lower them: observed cancers; a trial halt.",
+        "actors": "Qui peut agir : les agences du médicament, les entreprises de biotechnologie, les comités d'éthique, les patients volontaires.",
+        "actors_en": "Who can act: medicines agencies, biotech companies, ethics committees, volunteer patients.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -6384,6 +6474,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 10 %, 2035 30 %)"
         }
       ],
       "audit": {
@@ -6399,6 +6494,31 @@
         "ranking_value": 86.7,
         "polarity": "pos",
         "note": "Prix Nobel, résultats publiés et répliqués."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.1,
+          "2035-12-31": 0.3
+        },
+        "related": [
+          "SC-033",
+          "SC-032",
+          "SC-035",
+          "SC-166"
+        ],
+        "event": "D'ici la date indiquée, un organe ou tissu complexe fabriqué à partir de cellules reprogrammées (cellules iPS) obtient une autorisation de mise sur le marché dans un grand pays (Japon, États-Unis ou Union européenne).",
+        "event_en": "By the date shown, a complex organ or tissue made from reprogrammed cells (iPS cells) obtains marketing authorisation in a major country (Japan, United States or European Union).",
+        "why": "Pourquoi ces chiffres : le Japon a déjà autorisé de façon conditionnelle des traitements à base de cellules iPS (cœur, Parkinson en cours d'examen) ; un organe entier reste loin, mais des tissus plus simples avancent.",
+        "why_en": "Why these figures: Japan has already conditionally approved iPS-based treatments (heart, Parkinson's under review); a whole organ remains far off, but simpler tissues are progressing.",
+        "raise_if": "Ce qui ferait monter : une autorisation complète au Japon ; une baisse du coût de fabrication.",
+        "raise_if_en": "What would raise them: full approval in Japan; lower manufacturing cost.",
+        "lower_if": "Ce qui ferait baisser : des rejets ou tumeurs ; un coût prohibitif.",
+        "lower_if_en": "What would lower them: rejection or tumours; prohibitive cost.",
+        "actors": "Qui peut agir : les agences du médicament, les hôpitaux universitaires, les financeurs publics, les patients.",
+        "actors_en": "Who can act: medicines agencies, university hospitals, public funders, patients.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -6492,6 +6612,11 @@
           "date": "2026-12-07",
           "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 40 %, 2030 60 %)"
         }
       ],
       "audit": {
@@ -6507,6 +6632,31 @@
         "ranking_value": 86.7,
         "polarity": "pos",
         "note": "Chercheur clinicien, sans intérêt commercial majeur."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.4,
+          "2030-12-31": 0.6
+        },
+        "related": [
+          "SC-036",
+          "SC-076",
+          "SC-160",
+          "SC-004"
+        ],
+        "event": "D'ici la date indiquée, un système de santé national (NHS, Assurance maladie, Suède…) généralise un outil d'IA de dépistage ou de prédiction personnalisée validé par un essai randomisé, pour toute une population cible.",
+        "event_en": "By the date shown, a national health system (NHS, French health insurance, Sweden…) rolls out an AI screening or personalised prediction tool validated by a randomised trial, for an entire target population.",
+        "why": "Pourquoi ces chiffres : les preuves arrivent (essai randomisé suédois sur 59 810 femmes : un score d'IA sur mammographies négatives repère des cancers à venir ; essais britanniques en cours) ; la généralisation dépend du financement et de l'organisation des soins.",
+        "why_en": "Why these figures: evidence is arriving (Swedish randomised trial of 59,810 women: an AI score on negative mammograms spots future cancers; UK trials under way); rollout depends on funding and care organisation.",
+        "raise_if": "Ce qui ferait monter : une recommandation d'une autorité de santé (HAS, NICE).",
+        "raise_if_en": "What would raise them: a recommendation by a health authority (HAS, NICE).",
+        "lower_if": "Ce qui ferait baisser : des faux positifs coûteux ; des biais selon les populations.",
+        "lower_if_en": "What would lower them: costly false positives; biases across populations.",
+        "actors": "Qui peut agir : les autorités de santé (HAS, NICE), l'Assurance maladie, les hôpitaux et radiologues, les patients (consentement, données).",
+        "actors_en": "Who can act: health authorities (HAS, NICE), health insurers, hospitals and radiologists, patients (consent, data).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -6571,6 +6721,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 35 %, 2030 60 %)"
         }
       ],
       "audit": {
@@ -6586,6 +6741,31 @@
         "ranking_value": 69.2,
         "polarity": "pos",
         "note": "Intérêt direct (Isomorphic Labs) ; formule de 2025 sans méthode."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.35,
+          "2030-12-31": 0.6
+        },
+        "related": [
+          "SC-004",
+          "SC-082",
+          "SC-035",
+          "SC-090"
+        ],
+        "event": "D'ici la date indiquée, la FDA ou l'Agence européenne du médicament approuvent un médicament dont la cible et la molécule ont été trouvées principalement par IA, selon le dossier de l'entreprise.",
+        "event_en": "By the date shown, the FDA or the European Medicines Agency approves a drug whose target and molecule were found mainly by AI, according to the company's filing.",
+        "why": "Pourquoi ces chiffres : plusieurs molécules issues de l'IA sont en phase 2 ou 3 (Insilico, Isomorphic, Recursion) ; une approbation demande encore des années d'essais, et les taux d'échec en phase 2 restent élevés.",
+        "why_en": "Why these figures: several AI-derived molecules are in phase 2 or 3 (Insilico, Isomorphic, Recursion); approval still requires years of trials, and phase 2 failure rates remain high.",
+        "raise_if": "Ce qui ferait monter : un succès de phase 3 publié ; des essais plus courts acceptés.",
+        "raise_if_en": "What would raise them: a published phase 3 success; shorter trials accepted.",
+        "lower_if": "Ce qui ferait baisser : des échecs en série des molécules issues de l'IA.",
+        "lower_if_en": "What would lower them: a series of failures of AI-derived molecules.",
+        "actors": "Qui peut agir : les agences du médicament, les laboratoires, les financeurs, les patients (participation aux essais).",
+        "actors_en": "Who can act: medicines agencies, pharmaceutical companies, funders, patients (trial participation).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -6650,6 +6830,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2035 3 %, 2040 8 %)"
         }
       ],
       "audit": {
@@ -6665,6 +6850,31 @@
         "ranking_value": 64.2,
         "polarity": "mix",
         "note": "Proche de SC-038 et SC-099."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2035-12-31": 0.03,
+          "2040-12-31": 0.08
+        },
+        "related": [
+          "SC-038",
+          "SC-040",
+          "SC-099",
+          "SC-164"
+        ],
+        "event": "D'ici la date indiquée, une interface cérébrale permet à au moins 1 000 personnes en bonne santé d'interagir avec une IA par la pensée, dans un cadre autorisé.",
+        "event_en": "By the date shown, a brain interface allows at least 1,000 healthy people to interact with an AI by thought, in an authorised setting.",
+        "why": "Pourquoi ces chiffres : les implants restent réservés à des patients paralysés, en nombre très limité ; une chirurgie cérébrale chez des personnes en bonne santé pose des problèmes de sécurité et d'éthique qui ne seront pas levés vite.",
+        "why_en": "Why these figures: implants remain reserved for paralysed patients, in very small numbers; brain surgery in healthy people raises safety and ethical issues that will not be resolved quickly.",
+        "raise_if": "Ce qui ferait monter : des interfaces non invasives précises ; une chirurgie robotisée très sûre.",
+        "raise_if_en": "What would raise them: precise non-invasive interfaces; very safe robotic surgery.",
+        "lower_if": "Ce qui ferait baisser : des complications graves ; des règles protégeant la vie mentale (SC-180).",
+        "lower_if_en": "What would lower them: serious complications; rules protecting mental life (SC-180).",
+        "actors": "Qui peut agir : les agences de santé, les comités d'éthique, les législateurs (neurodroits), les fabricants.",
+        "actors_en": "Who can act: health agencies, ethics committees, legislators (neurorights), manufacturers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -6729,6 +6939,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 30 %, 2030 50 %)"
         }
       ],
       "audit": {
@@ -6744,6 +6959,31 @@
         "ranking_value": 43.3,
         "polarity": "mix",
         "note": "Intérêt direct ; calendriers de Musk souvent dépassés."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.3,
+          "2030-12-31": 0.5
+        },
+        "related": [
+          "SC-037",
+          "SC-164",
+          "SC-035",
+          "SC-180"
+        ],
+        "event": "D'ici la date indiquée, la FDA autorise la commercialisation (et non plus l'essai) d'un implant cérébral permettant à des patients paralysés de communiquer ou de commander un appareil.",
+        "event_en": "By the date shown, the FDA authorises the marketing (no longer just trials) of a brain implant allowing paralysed patients to communicate or control a device.",
+        "why": "Pourquoi ces chiffres : plusieurs implants (Neuralink, Synchron, Paradromics, Precision) sont en essai avec des résultats encourageants ; l'autorisation de mise sur le marché d'un dispositif implantable demande un suivi long.",
+        "why_en": "Why these figures: several implants (Neuralink, Synchron, Paradromics, Precision) are in trials with encouraging results; marketing authorisation for an implantable device requires long follow-up.",
+        "raise_if": "Ce qui ferait monter : une procédure accélérée (désignation « percée ») ; des données de sécurité à plusieurs années.",
+        "raise_if_en": "What would raise them: an accelerated procedure ('breakthrough' designation); multi-year safety data.",
+        "lower_if": "Ce qui ferait baisser : des dégradations des électrodes ; des incidents.",
+        "lower_if_en": "What would lower them: electrode degradation; incidents.",
+        "actors": "Qui peut agir : la FDA et les agences européennes, les fabricants, les associations de patients, les assureurs (remboursement).",
+        "actors_en": "Who can act: the FDA and European agencies, manufacturers, patient associations, insurers (reimbursement).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -6802,6 +7042,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 45 %, 2035 70 %)"
         }
       ],
       "audit": {
@@ -6817,6 +7062,31 @@
         "ranking_value": 63.3,
         "polarity": "mix",
         "note": "Chercheur de référence ; intérêts dans plusieurs jeunes pousses."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.45,
+          "2035-12-31": 0.7
+        },
+        "related": [
+          "SC-166",
+          "SC-167",
+          "SC-082",
+          "SC-033"
+        ],
+        "event": "D'ici la date indiquée, au moins dix thérapies par édition génétique (CRISPR, édition de bases ou de prime) sont approuvées par la FDA ou l'Agence européenne du médicament.",
+        "event_en": "By the date shown, at least ten gene-editing therapies (CRISPR, base or prime editing) are approved by the FDA or the European Medicines Agency.",
+        "why": "Pourquoi ces chiffres : la première (Casgevy) date de 2023 et le traitement sur mesure d'un bébé en 2025 a montré une voie rapide ; les pipelines sont nombreux, mais le coût et la fabrication freinent.",
+        "why_en": "Why these figures: the first (Casgevy) dates from 2023 and the custom treatment of a baby in 2025 showed a fast path; pipelines are many, but cost and manufacturing are brakes.",
+        "raise_if": "Ce qui ferait monter : un cadre réglementaire pour les thérapies sur mesure (SC-166) ; une conception assistée par IA.",
+        "raise_if_en": "What would raise them: a regulatory framework for custom therapies (SC-166); AI-assisted design.",
+        "lower_if": "Ce qui ferait baisser : des effets hors cible graves ; des prix insoutenables.",
+        "lower_if_en": "What would lower them: serious off-target effects; unsustainable prices.",
+        "actors": "Qui peut agir : les agences du médicament, les payeurs (prix), les laboratoires, les comités d'éthique (édition germinale interdite).",
+        "actors_en": "Who can act: medicines agencies, payers (pricing), pharmaceutical companies, ethics committees (germline editing banned).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -6881,6 +7151,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2050 5 %)"
         }
       ],
       "audit": {
@@ -6896,6 +7171,30 @@
         "ranking_value": 50.0,
         "polarity": "mix",
         "note": "Feuille de route publique, sans intérêt commercial."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2050-12-31": 0.05
+        },
+        "related": [
+          "SC-037",
+          "SC-099",
+          "SC-038",
+          "SC-180"
+        ],
+        "event": "D'ici la date indiquée, une émulation d'un cerveau de mammifère complet (souris au moins) reproduit son comportement de façon vérifiée par des pairs.",
+        "event_en": "By the date shown, an emulation of a complete mammal brain (at least a mouse) reproduces its behaviour, verified by peers.",
+        "why": "Pourquoi ces chiffres : la cartographie complète existe pour la mouche (2024) et progresse pour la souris, mais reproduire un comportement exige de comprendre la dynamique, pas seulement le câblage ; l'esprit humain est encore bien plus loin.",
+        "why_en": "Why these figures: a complete map exists for the fly (2024) and is progressing for the mouse, but reproducing behaviour requires understanding dynamics, not just wiring; the human mind is much further away.",
+        "raise_if": "Ce qui ferait monter : une émulation fonctionnelle de la mouche ; une IA qui accélère la neuroscience (SC-005).",
+        "raise_if_en": "What would raise them: a functional fly emulation; AI accelerating neuroscience (SC-005).",
+        "lower_if": "Ce qui ferait baisser : la découverte que l'échelle nécessaire est moléculaire.",
+        "lower_if_en": "What would lower them: discovering that the necessary scale is molecular.",
+        "actors": "Qui peut agir : les financeurs de la neuroscience, les chercheurs, les comités d'éthique.",
+        "actors_en": "Who can act: neuroscience funders, researchers, ethics committees.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -6960,6 +7259,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 25 %, 2030 45 %)"
         }
       ],
       "audit": {
@@ -6975,6 +7279,31 @@
         "ranking_value": 46.7,
         "polarity": "mix",
         "note": "Intérêt direct, calendriers répétés et dépassés."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.25,
+          "2030-12-31": 0.45
+        },
+        "related": [
+          "SC-009",
+          "SC-050",
+          "SC-043",
+          "SC-152"
+        ],
+        "event": "D'ici la date indiquée, les livraisons annuelles mondiales de robots humanoïdes dépassent 100 000 unités, selon la Fédération internationale de robotique ou un cabinet indépendant.",
+        "event_en": "By the date shown, global annual deliveries of humanoid robots exceed 100,000 units, according to the International Federation of Robotics or an independent firm.",
+        "why": "Pourquoi ces chiffres : les promesses de Musk (des milliers d'Optimus dès 2025) n'ont pas été tenues, mais la Chine industrialise vite (Unitree, UBTech) et les prix baissent ; 100 000 unités par an reste plus de dix fois les volumes de 2025.",
+        "why_en": "Why these figures: Musk's promises (thousands of Optimus by 2025) were not kept, but China is industrialising fast (Unitree, UBTech) and prices are falling; 100,000 units a year is still more than ten times 2025 volumes.",
+        "raise_if": "Ce qui ferait monter : un modèle généraliste fiable (SC-009, SC-152) ; des subventions chinoises massives.",
+        "raise_if_en": "What would raise them: a reliable general model (SC-009, SC-152); massive Chinese subsidies.",
+        "lower_if": "Ce qui ferait baisser : des usages réels décevants (SC-050) ; des accidents.",
+        "lower_if_en": "What would lower them: disappointing real uses (SC-050); accidents.",
+        "actors": "Qui peut agir : les fabricants, les industriels clients, les normalisateurs (sécurité), les États (politique industrielle, Chine en tête).",
+        "actors_en": "Who can act: manufacturers, industrial customers, standards bodies (safety), governments (industrial policy, China first).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -7136,6 +7465,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "reference_lead, primary_sources, horizon, tracking, attribution_check, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 25 %, 2035 45 %)"
         }
       ],
       "reference_lead_original": "Industrie 4.0",
@@ -7152,6 +7486,31 @@
         "ranking_value": 58.3,
         "polarity": "mix",
         "note": "Rapport public, porté par l'industrie allemande."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.25,
+          "2035-12-31": 0.45
+        },
+        "related": [
+          "SC-041",
+          "SC-044",
+          "SC-139",
+          "SC-050"
+        ],
+        "event": "D'ici la date indiquée, la Fédération internationale de robotique mesure une densité moyenne mondiale d'au moins 300 robots industriels pour 10 000 salariés de l'industrie manufacturière.",
+        "event_en": "By the date shown, the International Federation of Robotics measures a global average density of at least 300 industrial robots per 10,000 manufacturing employees.",
+        "why": "Pourquoi ces chiffres : la densité mondiale a doublé en sept ans (environ 160 en 2023) et 5 millions de robots tournent (IFR 2026, +9 %) ; les usines « sans lumière » existent en Chine, mais atteindre 300 demande un rythme soutenu hors Chine et Corée.",
+        "why_en": "Why these figures: global density doubled in seven years (about 160 in 2023) and 5 million robots are running (IFR 2026, +9%); 'lights-out' factories exist in China, but reaching 300 requires a sustained pace outside China and Korea.",
+        "raise_if": "Ce qui ferait monter : des robots pilotés par des modèles généralistes ; une pénurie de main-d'œuvre (SC-072).",
+        "raise_if_en": "What would raise them: robots driven by general models; labour shortages (SC-072).",
+        "lower_if": "Ce qui ferait baisser : un ralentissement industriel mondial ; des droits de douane qui freinent les échanges de robots.",
+        "lower_if_en": "What would lower them: a global industrial slowdown; tariffs slowing trade in robots.",
+        "actors": "Qui peut agir : les industriels, les États (aides à la modernisation des PME industrielles), les syndicats (conditions de transition), les écoles techniques.",
+        "actors_en": "Who can act: manufacturers, governments (support for SME modernisation), unions (transition conditions), technical schools.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -7235,6 +7594,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 30 %)"
         }
       ],
       "audit": {
@@ -7250,6 +7614,30 @@
         "ranking_value": 41.7,
         "polarity": "mix",
         "note": "Cabinet de conseil ; prévision datée et peu réalisée."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.3
+        },
+        "related": [
+          "SC-063",
+          "SC-043",
+          "SC-065",
+          "SC-046"
+        ],
+        "event": "D'ici la date indiquée, la part de l'industrie manufacturière dans l'emploi ou la valeur ajoutée américaine augmente d'au moins un point par rapport à 2024 (BEA, BLS).",
+        "event_en": "By the date shown, manufacturing's share of US employment or value added rises by at least one point from 2024 (BEA, BLS).",
+        "why": "Pourquoi ces chiffres : les droits de douane et les aides (CHIPS, IRA) attirent des usines, et l'automatisation rend la production locale plus rentable ; mais la part de l'industrie baisse depuis des décennies et les usines automatisées créent peu d'emplois.",
+        "why_en": "Why these figures: tariffs and subsidies (CHIPS, IRA) attract factories, and automation makes local production more profitable; but manufacturing's share has been falling for decades and automated factories create few jobs.",
+        "raise_if": "Ce qui ferait monter : des usines autonomes rentables (SC-043) ; une démondialisation accélérée (SC-063).",
+        "raise_if_en": "What would raise them: profitable autonomous factories (SC-043); accelerated deglobalisation (SC-063).",
+        "lower_if": "Ce qui ferait baisser : un retour en arrière sur les droits de douane ; une pénurie de main-d'œuvre qualifiée.",
+        "lower_if_en": "What would lower them: a reversal of tariffs; a shortage of skilled labour.",
+        "actors": "Qui peut agir : le gouvernement fédéral (commerce, aides), les États américains, les industriels, les écoles techniques.",
+        "actors_en": "Who can act: the federal government (trade, subsidies), US states, manufacturers, technical schools.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -7308,6 +7696,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 20 %, 2035 35 %)"
         }
       ],
       "audit": {
@@ -7323,6 +7716,31 @@
         "ranking_value": 50.0,
         "polarity": "pos",
         "note": "Chercheur, sans intérêt commercial majeur."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.2,
+          "2035-12-31": 0.35
+        },
+        "related": [
+          "SC-043",
+          "SC-083",
+          "SC-044",
+          "SC-048"
+        ],
+        "event": "D'ici la date indiquée, le marché mondial de la fabrication additive dépasse 50 milliards de dollars par an (rapport Wohlers ou équivalent).",
+        "event_en": "By the date shown, the global additive manufacturing market exceeds 50 billion dollars a year (Wohlers report or equivalent).",
+        "why": "Pourquoi ces chiffres : le marché tourne autour de 20 milliards de dollars et croît d'environ 15 à 20 % par an, avec des années plus lentes ; la fabrication « personnelle » de Gershenfeld reste marginale, la croissance vient de l'aéronautique et du médical.",
+        "why_en": "Why these figures: the market is around 20 billion dollars and grows about 15 to 20% a year, with slower years; Gershenfeld's 'personal' fabrication remains marginal, growth comes from aerospace and medical uses.",
+        "raise_if": "Ce qui ferait monter : des matériaux nouveaux conçus par IA (SC-083) ; une production de défense relocalisée.",
+        "raise_if_en": "What would raise them: new AI-designed materials (SC-083); relocated defence production.",
+        "lower_if": "Ce qui ferait baisser : une consolidation du secteur ; des coûts qui restent supérieurs à l'injection pour les grandes séries.",
+        "lower_if_en": "What would lower them: sector consolidation; costs remaining above injection moulding for large runs.",
+        "actors": "Qui peut agir : les industriels, les centres techniques, les États (défense, souveraineté industrielle), les écoles.",
+        "actors_en": "Who can act: manufacturers, technical centres, governments (defence, industrial sovereignty), schools.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -7381,6 +7799,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "reference_lead, primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 35 %)"
         }
       ],
       "reference_lead_original": "MIT CTL",
@@ -7397,6 +7820,30 @@
         "ranking_value": 58.3,
         "polarity": "mix",
         "note": "Auteur précisé ; pas de date."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.35
+        },
+        "related": [
+          "SC-047",
+          "SC-043",
+          "SC-041",
+          "SC-063"
+        ],
+        "event": "D'ici la date indiquée, au moins trois grands logisticiens (Amazon, DHL, JD.com…) déclarent que plus de 75 % des colis de leurs centres principaux sont traités sans intervention humaine, du déchargement à l'expédition.",
+        "event_en": "By the date shown, at least three large logistics players (Amazon, DHL, JD.com…) declare that more than 75% of parcels in their main centres are handled without human intervention, from unloading to dispatch.",
+        "why": "Pourquoi ces chiffres : Amazon dépasse le million de robots et vise une forte automatisation de ses entrepôts ; le chargement et le déchargement de colis variés restent difficiles, et le dernier kilomètre encore plus.",
+        "why_en": "Why these figures: Amazon has over a million robots and is targeting heavy warehouse automation; loading and unloading varied parcels remain hard, and the last mile even more so.",
+        "raise_if": "Ce qui ferait monter : des bras robotisés pilotés par des modèles généralistes ; des coûts de main-d'œuvre en hausse.",
+        "raise_if_en": "What would raise them: robot arms driven by general models; rising labour costs.",
+        "lower_if": "Ce qui ferait baisser : des pannes coûteuses ; un ralentissement du commerce en ligne.",
+        "lower_if_en": "What would lower them: costly breakdowns; slowing e-commerce.",
+        "actors": "Qui peut agir : les logisticiens, les syndicats (transitions), les collectivités (emploi local), les fabricants de robots.",
+        "actors_en": "Who can act: logistics players, unions (transitions), local authorities (local jobs), robot makers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -7461,6 +7908,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 3 %, 2035 10 %)"
         }
       ],
       "audit": {
@@ -7476,6 +7928,31 @@
         "ranking_value": 58.3,
         "polarity": "pos",
         "note": "Méthode publique ; calendrier très en avance sur les faits."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.03,
+          "2035-12-31": 0.1
+        },
+        "related": [
+          "SC-046",
+          "SC-050",
+          "SC-152",
+          "SC-171"
+        ],
+        "event": "D'ici la date indiquée, au moins 10 % des kilomètres parcourus en voiture dans une grande ville américaine le sont dans des véhicules sans conducteur, selon les autorités locales (bien en dessous des 95 % prévus par Seba pour tout le pays en 2030).",
+        "event_en": "By the date shown, at least 10% of car kilometres in a large US city are driven in driverless vehicles, according to local authorities (well below the 95% Seba predicted for the whole country by 2030).",
+        "why": "Pourquoi ces chiffres : les robotaxis se développent (Waymo dans plusieurs villes, Baidu en Chine), mais leur part du trafic reste très faible ; la prévision de Seba (95 % en 2030) est hors d'atteinte.",
+        "why_en": "Why these figures: robotaxis are expanding (Waymo in several cities, Baidu in China), but their share of traffic remains very small; Seba's forecast (95% by 2030) is out of reach.",
+        "raise_if": "Ce qui ferait monter : une baisse rapide du coût des véhicules ; des villes qui réservent des voies.",
+        "raise_if_en": "What would raise them: a fast fall in vehicle costs; cities reserving lanes.",
+        "lower_if": "Ce qui ferait baisser : un accident grave ; des règles locales restrictives.",
+        "lower_if_en": "What would lower them: a serious accident; restrictive local rules.",
+        "actors": "Qui peut agir : les régulateurs des transports, les villes, les assureurs, les opérateurs, les syndicats de chauffeurs.",
+        "actors_en": "Who can act: transport regulators, cities, insurers, operators, drivers' unions.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -7534,6 +8011,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "reference_lead, primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 10 %, 2035 25 %)"
         }
       ],
       "reference_lead_original": "McKinsey",
@@ -7550,6 +8032,31 @@
         "ranking_value": 44.2,
         "polarity": "pos",
         "note": "Cabinet de conseil ; scénario non daté."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.1,
+          "2035-12-31": 0.25
+        },
+        "related": [
+          "SC-043",
+          "SC-045",
+          "SC-041",
+          "SC-169"
+        ],
+        "event": "D'ici la date indiquée, la productivité du travail dans la construction progresse d'au moins 2 % par an en moyenne sur cinq ans dans un grand pays de l'OCDE, après des décennies de stagnation.",
+        "event_en": "By the date shown, labour productivity in construction grows by at least 2% a year on average over five years in a large OECD country, after decades of stagnation.",
+        "why": "Pourquoi ces chiffres : la productivité de la construction stagne depuis des décennies (McKinsey) ; robots de chantier, préfabrication et maquettes numériques progressent, mais la fragmentation du secteur et les normes freinent.",
+        "why_en": "Why these figures: construction productivity has stagnated for decades (McKinsey); site robots, prefabrication and digital models are progressing, but sector fragmentation and standards are brakes.",
+        "raise_if": "Ce qui ferait monter : une industrialisation par préfabrication ; une pénurie de main-d'œuvre qui force l'automatisation.",
+        "raise_if_en": "What would raise them: industrialisation through prefabrication; a labour shortage forcing automation.",
+        "lower_if": "Ce qui ferait baisser : une crise du logement qui réduit l'investissement.",
+        "lower_if_en": "What would lower them: a housing crisis reducing investment.",
+        "actors": "Qui peut agir : les maîtres d'ouvrage publics (commande), les entreprises du bâtiment, les normalisateurs, les écoles.",
+        "actors_en": "Who can act: public clients (procurement), building companies, standards bodies, schools.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -7610,6 +8117,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 15 %, 2035 35 %)"
         }
       ],
       "audit": {
@@ -7625,6 +8137,31 @@
         "ranking_value": null,
         "polarity": "pos",
         "note": "Non sourçable en l'état : Wageningen mène des recherches sur l'agriculture autonome, sans prévision publiée et datée trouvée. Gardée, hors classement."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.15,
+          "2035-12-31": 0.35
+        },
+        "related": [
+          "SC-085",
+          "SC-088",
+          "SC-041",
+          "SC-087"
+        ],
+        "event": "D'ici la date indiquée, au moins 10 % de la surface cultivée d'un grand pays agricole (États-Unis, Brésil, France, Chine) est travaillée par des engins autonomes sans conducteur à bord.",
+        "event_en": "By the date shown, at least 10% of the cultivated area of a large farming country (United States, Brazil, France, China) is worked by autonomous machines with no driver on board.",
+        "why": "Pourquoi ces chiffres : les tracteurs autonomes sont commercialisés (John Deere) et la Chine soutient fortement l'agriculture intelligente ; l'adoption à grande échelle dépend du prix, de la connexion des zones rurales et de la réglementation.",
+        "why_en": "Why these figures: autonomous tractors are on sale (John Deere) and China strongly supports smart farming; large-scale adoption depends on price, rural connectivity and regulation.",
+        "raise_if": "Ce qui ferait monter : une pénurie de main-d'œuvre agricole ; des engins plus petits et moins chers.",
+        "raise_if_en": "What would raise them: farm labour shortages; smaller and cheaper machines.",
+        "lower_if": "Ce qui ferait baisser : des coûts trop élevés pour les petites exploitations ; des problèmes de responsabilité.",
+        "lower_if_en": "What would lower them: costs too high for small farms; liability issues.",
+        "actors": "Qui peut agir : les agriculteurs et coopératives, les fabricants, les États (connexion rurale, aides), les chambres d'agriculture.",
+        "actors_en": "Who can act: farmers and cooperatives, manufacturers, governments (rural connectivity, subsidies), agricultural chambers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -7689,6 +8226,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 55 %)"
         }
       ],
       "audit": {
@@ -7704,6 +8246,30 @@
         "ranking_value": 91.7,
         "polarity": "neg",
         "note": "Seul auteur de la base qui publie le bilan de ses prévisions chaque année."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.55
+        },
+        "related": [
+          "SC-041",
+          "SC-009",
+          "SC-047",
+          "SC-006"
+        ],
+        "event": "En 2030, aucun robot humanoïde ou domestique généraliste n'est vendu à plus de 100 000 foyers dans le monde (selon l'IFR ou les fabricants), ce qui confirmerait la thèse de Brooks d'un progrès bien plus lent que les annonces.",
+        "event_en": "In 2030, no general-purpose humanoid or home robot is sold to more than 100,000 households worldwide (according to the IFR or manufacturers), which would confirm Brooks' thesis of progress much slower than announced.",
+        "why": "Pourquoi ces chiffres : l'histoire de la robotique et de la voiture autonome donne raison à Brooks ; mais les modèles « vision-langage-action » et la baisse des prix chinois rendent une diffusion domestique moins improbable qu'avant.",
+        "why_en": "Why these figures: the history of robotics and self-driving cars supports Brooks; but 'vision-language-action' models and falling Chinese prices make home diffusion less unlikely than before.",
+        "raise_if": "Ce qui ferait monter : des démonstrations qui restent téléopérées ; des accidents domestiques.",
+        "raise_if_en": "What would raise them: demonstrations that remain teleoperated; household accidents.",
+        "lower_if": "Ce qui ferait baisser : un robot domestique sous 10 000 dollars capable de tâches ménagères fiables (SC-009).",
+        "lower_if_en": "What would lower them: a home robot under 10,000 dollars capable of reliable household tasks (SC-009).",
+        "actors": "Qui peut agir : les fabricants (transparence sur la téléopération), les associations de consommateurs, les normalisateurs, les assureurs.",
+        "actors_en": "Who can act: manufacturers (transparency on teleoperation), consumer associations, standards bodies, insurers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -26333,7 +26899,7 @@
       "date": "2026-12-21",
       "version": "0.5",
       "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
-      "summary": "Rattrapage du chemin complet, lot 4 (référentiel) : estimation de l'observatoire (événement vérifiable, probabilités par horizon, qui peut agir, liens) pour SC-001, SC-002, SC-003, SC-004, SC-006, SC-007, SC-008, SC-009, SC-010, SC-011, SC-012, SC-013, SC-014, SC-015, SC-016, SC-017, SC-018, SC-019, SC-020, SC-021, SC-022, SC-023, SC-024, SC-025, SC-026, SC-027, SC-028, SC-029, SC-030, SC-071, SC-072, SC-073, SC-074, SC-075, SC-076, SC-077, SC-078, SC-079, SC-080, SC-101, SC-102, SC-103, SC-104, SC-105, SC-106, SC-112, SC-113, SC-114, SC-115, SC-116, SC-117, SC-118, SC-119, SC-120, SC-121, SC-122, SC-123, SC-124, SC-125, SC-126, SC-127, SC-128, SC-129, SC-130, SC-131, SC-132, SC-133, SC-134, SC-135, SC-136, SC-143, SC-144, SC-145, SC-151. Rangs, verdicts et probabilités héritées inchangés."
+      "summary": "Rattrapage du chemin complet, lot 4 (référentiel) : estimation de l'observatoire (événement vérifiable, probabilités par horizon, qui peut agir, liens) pour SC-001, SC-002, SC-003, SC-004, SC-006, SC-007, SC-008, SC-009, SC-010, SC-011, SC-012, SC-013, SC-014, SC-015, SC-016, SC-017, SC-018, SC-019, SC-020, SC-021, SC-022, SC-023, SC-024, SC-025, SC-026, SC-027, SC-028, SC-029, SC-030, SC-031, SC-032, SC-033, SC-034, SC-035, SC-036, SC-037, SC-038, SC-039, SC-040, SC-041, SC-043, SC-044, SC-045, SC-046, SC-047, SC-048, SC-049, SC-050, SC-071, SC-072, SC-073, SC-074, SC-075, SC-076, SC-077, SC-078, SC-079, SC-080, SC-101, SC-102, SC-103, SC-104, SC-105, SC-106, SC-112, SC-113, SC-114, SC-115, SC-116, SC-117, SC-118, SC-119, SC-120, SC-121, SC-122, SC-123, SC-124, SC-125, SC-126, SC-127, SC-128, SC-129, SC-130, SC-131, SC-132, SC-133, SC-134, SC-135, SC-136, SC-143, SC-144, SC-145, SC-151. Rangs, verdicts et probabilités héritées inchangés."
     }
   ],
   "ranking": {
