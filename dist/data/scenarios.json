@@ -13599,6 +13599,11 @@
           "date": "2026-12-07",
           "by": "Claude (Anthropic), panel OECD.AI Index transmis par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2027 35 %, 2030 70 %)"
         }
       ],
       "note": "Les durées d'amortissement, de retour sur investissement et de validité des compétences reposent sur une stabilité que l'IA remet en cause ; décisions prises avec des repères devenus faux.",
@@ -13615,6 +13620,31 @@
         "ranking_value": 52.5,
         "polarity": "neg",
         "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur, poids de source faible tant qu'elle n'a pas de bilan."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2027-12-31": 0.35,
+          "2030-12-31": 0.7
+        },
+        "related": [
+          "SC-142",
+          "SC-140",
+          "SC-146",
+          "SC-111"
+        ],
+        "event": "D'ici la date indiquée, une institution de contrôle (Cour des comptes, NAO, GAO, OCDE…) documente au moins trois décisions importantes (investissement, plan d'effectifs ou de formation) révisées ou dépréciées parce que l'IA a rendu fausses leurs hypothèses de durée ou de valeur.",
+        "event_en": "By the date shown, an audit body (Cour des comptes, NAO, GAO, OECD…) documents at least three major decisions (investment, workforce or training plan) revised or written down because AI made their assumptions about duration or value wrong.",
+        "why": "Pourquoi ces chiffres : les États décident avant de mesurer (10 pays sur 36 seulement déclarent une mesure d'impact) et suivent leurs engagements plutôt que leurs effets ; les durées d'amortissement et de validité des compétences reposent sur une stabilité que l'IA remet en cause. Le frein : il faut qu'un contrôleur relie explicitement la révision à l'IA, ce qui prend du temps.",
+        "why_en": "Why these figures: governments decide before measuring (only 10 of 36 countries report an impact measure) and track commitments rather than effects; depreciation periods and skills lifetimes rest on a stability that AI is undermining. The brake: an auditor has to link the revision explicitly to AI, which takes time.",
+        "raise_if": "Ce qui ferait monter : une dépréciation d'actifs ou un plan de formation abandonné attribué à l'IA dans des comptes publiés ; un rapport de contrôle sur les investissements numériques de l'État.",
+        "raise_if_en": "What would raise them: an asset write-down or an abandoned training plan attributed to AI in published accounts; an audit report on government digital investments.",
+        "lower_if": "Ce qui ferait baisser : la mesure d'impact avant décision se généralise (guide britannique, essais évalués en Australie) ; des durées d'amortissement raccourcies d'avance.",
+        "lower_if_en": "What would lower them: measuring impact before deciding becomes common (UK guide, evaluated trials in Australia); depreciation periods shortened in advance.",
+        "actors": "Qui peut agir : les directions financières (raccourcir les durées, chiffrer plusieurs scénarios) ; les DRH et les écoles (revoir la durée de validité des compétences) ; les États et les cours des comptes (mesurer avant et après) ; les auditeurs (questionner les hypothèses de durée).",
+        "actors_en": "Who can act: finance departments (shorten periods, cost several scenarios); HR departments and schools (review how long skills stay valid); governments and audit courts (measure before and after); auditors (challenge duration assumptions).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -13780,6 +13810,11 @@
           "date": "2026-12-01",
           "by": "Claude (Anthropic), décision de Clément du 01/12/2026 sur les scénarios émergents, par PR",
           "what": "secondary_sources, signals, counterevidence (scénario émergent versé)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 10 %, 2030 20 %, 2035 35 %)"
         }
       ],
       "note": "Des agents comparent et déplacent dépôts et crédits en continu : marges et stabilité des dépôts remises en cause.",
@@ -13796,6 +13831,33 @@
         "ranking_value": 44.2,
         "polarity": "mix",
         "note": "Hypothèse de l'observatoire."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.1,
+          "2030-12-31": 0.2,
+          "2035-12-31": 0.35
+        },
+        "related": [
+          "SC-143",
+          "SC-144",
+          "SC-145",
+          "SC-110",
+          "SC-094"
+        ],
+        "event": "D'ici la date indiquée, un superviseur bancaire (BCE, Fed, Banque d'Angleterre, ACPR…) attribue publiquement à des agents d'IA un transfert d'au moins 5 % des dépôts d'une banque en moins d'une semaine.",
+        "event_en": "By the date shown, a banking supervisor (ECB, Fed, Bank of England, ACPR…) publicly attributes to AI agents a transfer of at least 5% of a bank's deposits within one week.",
+        "why": "Pourquoi ces chiffres : des agents d'optimisation des dépôts sont annoncés et le risque est nommé (Apollo, Cloud Security Alliance), les virements instantanés existent ; mais aucun effet n'est mesuré sur les banques (Kerbl), l'adoption reste faible (10,6 % en 2024) et les agents ont besoin d'accès aux comptes que les règles encadrent encore.",
+        "why_en": "Why these figures: deposit-optimisation agents are announced and the risk is named (Apollo, Cloud Security Alliance), and instant transfers exist; but no effect is measured on banks (Kerbl), adoption remains low (10.6% in 2024) and agents need account access that rules still restrict.",
+        "raise_if": "Ce qui ferait monter : une banque ou un néo-courtier lance un agent qui déplace les dépôts automatiquement ; l'ouverture des données financières aux agents (projet européen FIDA) est adoptée ; un mouvement rapide inexpliqué de dépôts.",
+        "raise_if_en": "What would raise them: a bank or neo-broker launches an agent that moves deposits automatically; open financial data access for agents (EU FIDA proposal) is adopted; an unexplained rapid deposit outflow.",
+        "lower_if": "Ce qui ferait baisser : des plafonds ou délais imposés aux transferts automatiques ; des tests de résistance qui intègrent les agents ; des banques qui fidélisent par le service plutôt que par le taux.",
+        "lower_if_en": "What would lower them: caps or delays imposed on automated transfers; stress tests that include agents; banks that retain clients through service rather than rates.",
+        "actors": "Qui peut agir : les superviseurs (tests de résistance « agentiques », suivi des flux) ; les législateurs (conditions d'accès des agents aux comptes) ; les banques (offre, liquidité) ; les fournisseurs d'agents (garde-fous contre les mouvements simultanés) ; les clients (choisir ce qu'ils délèguent).",
+        "actors_en": "Who can act: supervisors (agentic stress tests, flow monitoring); legislators (terms of agent access to accounts); banks (offer, liquidity); agent providers (safeguards against simultaneous moves); customers (choose what they delegate).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -13882,6 +13944,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 25 %, 2030 40 %, 2035 55 %)"
         }
       ],
       "note": "Le coût de reproduction d'un service baisse ; des positions établies deviennent attaquables plus vite qu'avant.",
@@ -13898,6 +13965,32 @@
         "ranking_value": 44.2,
         "polarity": "pos",
         "note": "Hypothèse de l'observatoire."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.25,
+          "2030-12-31": 0.4,
+          "2035-12-31": 0.55
+        },
+        "related": [
+          "SC-111",
+          "SC-146",
+          "SC-110",
+          "SC-016"
+        ],
+        "event": "D'ici la date indiquée, une entreprise qui détient plus de la moitié d'un marché de logiciel ou de service numérique perd au moins 15 points de part en trois ans au profit d'entrants appuyés sur l'IA, selon une autorité de concurrence ou une mesure indépendante.",
+        "event_en": "By the date shown, a company holding more than half of a software or digital service market loses at least 15 points of share within three years to AI-based entrants, according to a competition authority or an independent measurement.",
+        "why": "Pourquoi ces chiffres : le coût de reproduction s'effondre (le portage de Bun vers Rust, 535 000 lignes, a pris 11 jours d'agents), et la rente de la frontière des modèles est contestée vite ; mais la distribution, l'intégration à une plateforme et les données restent des remparts (effet mesuré du mode IA de Google).",
+        "why_en": "Why these figures: the cost of reproduction is collapsing (porting Bun to Rust, 535,000 lines, took 11 days of agents) and the rent at the model frontier is contested quickly; but distribution, platform integration and data remain moats (measured effect of Google's AI Mode).",
+        "raise_if": "Ce qui ferait monter : un leader de logiciel d'entreprise qui recule nettement ; des obligations d'interopérabilité et de portabilité appliquées.",
+        "raise_if_en": "What would raise them: a leading enterprise software vendor clearly losing ground; interoperability and portability obligations enforced.",
+        "lower_if": "Ce qui ferait baisser : les dominants rachètent les entrants ; l'avantage passe aux données et à la distribution, pas au code.",
+        "lower_if_en": "What would lower them: incumbents buy the entrants; the advantage shifts to data and distribution, not code.",
+        "actors": "Qui peut agir : les autorités de concurrence (interopérabilité, portabilité, contrôle des rachats d'entrants) ; les acheteurs publics et privés (plusieurs fournisseurs, réversibilité) ; les entrants ; les dominants (s'ouvrir ou se fermer).",
+        "actors_en": "Who can act: competition authorities (interoperability, portability, review of entrant acquisitions); public and private buyers (several suppliers, reversibility); entrants; incumbents (open up or lock in).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -13970,6 +14063,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 15 %, 2030 35 %, 2035 60 %)"
         }
       ],
       "note": "Quand les achats passent par quelques assistants, la recommandation se concentre (cf. Boffa et al. : dans 20 catégories sur 100, un produit est cité en premier dans plus de 75 % des réponses).",
@@ -13986,6 +14084,32 @@
         "ranking_value": 46.7,
         "polarity": "neg",
         "note": "Hypothèse de l'observatoire."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.15,
+          "2030-12-31": 0.35,
+          "2035-12-31": 0.6
+        },
+        "related": [
+          "SC-109",
+          "SC-024",
+          "SC-108",
+          "SC-138"
+        ],
+        "event": "D'ici la date indiquée, une mesure indépendante établit que plus d'un quart des achats en ligne d'un grand pays (États-Unis, Chine, pays de l'UE) sont lancés ou conclus par un assistant d'IA.",
+        "event_en": "By the date shown, an independent measurement establishes that more than a quarter of online purchases in a major country (United States, China, an EU country) are initiated or completed by an AI assistant.",
+        "why": "Pourquoi ces chiffres : la concentration des recommandations est déjà mesurée (dans 20 catégories sur 100, un produit est cité en premier dans plus de 75 % des réponses) et des achats directs dans les assistants sont lancés ; mais la part des achats réellement passés par un assistant n'est pas mesurée et reste faible.",
+        "why_en": "Why these figures: concentration of recommendations is already measured (in 20 categories out of 100, one product is cited first in more than 75% of answers) and direct checkout in assistants is launching; but the share of purchases actually made through an assistant is not measured and remains small.",
+        "raise_if": "Ce qui ferait monter : un grand commerçant publie la part de ses ventes venues d'assistants ; les paiements délégués à des agents se standardisent.",
+        "raise_if_en": "What would raise them: a large retailer publishes the share of its sales coming from assistants; payments delegated to agents become standard.",
+        "lower_if": "Ce qui ferait baisser : la défiance des consommateurs (SC-138) ; des règles de neutralité du classement ; des erreurs d'achat très visibles.",
+        "lower_if_en": "What would lower them: consumer distrust (SC-138); ranking neutrality rules; highly visible purchasing errors.",
+        "actors": "Qui peut agir : les autorités de concurrence et de consommation (transparence du classement, règlement européen sur les marchés numériques) ; les fournisseurs d'assistants ; les commerçants et marques (données produits ouvertes) ; les acheteurs professionnels (diversifier leurs sources).",
+        "actors_en": "Who can act: competition and consumer authorities (ranking transparency, EU Digital Markets Act); assistant providers; retailers and brands (open product data); professional buyers (diversify their sources).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -14231,6 +14355,11 @@
           "date": "2026-12-07",
           "by": "Claude (Anthropic), recherche « construire ou acheter » demandée par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (construire ou acheter)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 20 %, 2030 40 %, 2035 60 %)"
         }
       ],
       "note": "Le modèle par licence et par poste cède devant la facturation à l'usage ou au résultat ; chiffres SaaS à recouper.",
@@ -14247,6 +14376,31 @@
         "ranking_value": 46.7,
         "polarity": "mix",
         "note": "Hypothèse de l'observatoire."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.2,
+          "2030-12-31": 0.4,
+          "2035-12-31": 0.6
+        },
+        "related": [
+          "SC-146",
+          "SC-109",
+          "SC-107"
+        ],
+        "event": "D'ici la date indiquée, au moins trois des dix plus grands éditeurs de logiciels d'entreprise tirent plus de 30 % de leurs revenus d'une facturation à l'usage ou au résultat (hors infrastructure de nuage), d'après leurs comptes publiés.",
+        "event_en": "By the date shown, at least three of the ten largest enterprise software vendors derive more than 30% of their revenue from usage- or outcome-based billing (excluding cloud infrastructure), according to their published accounts.",
+        "why": "Pourquoi ces chiffres : 32 % des répondants d'une enquête mondiale de 2026 ont renoncé à acheter un logiciel pour le construire avec des agents, et les éditeurs chinois d'ERP basculent vers des produits à agents ; mais les annonces de remplacement se dégonflent (Klarna) et les contrats pluriannuels par poste changent lentement.",
+        "why_en": "Why these figures: 32% of respondents to a 2026 global survey gave up buying software to build it with agents, and Chinese ERP vendors are shifting to agent-based products; but replacement announcements deflate (Klarna) and multi-year per-seat contracts change slowly.",
+        "raise_if": "Ce qui ferait monter : un grand éditeur abandonne la licence par poste ; les revenus par poste baissent dans les comptes.",
+        "raise_if_en": "What would raise them: a major vendor abandons per-seat licensing; per-seat revenue falls in the accounts.",
+        "lower_if": "Ce qui ferait baisser : les clients préfèrent des coûts prévisibles ; les éditeurs ajoutent l'IA en option payante au poste.",
+        "lower_if_en": "What would lower them: customers prefer predictable costs; vendors add AI as a paid per-seat option.",
+        "actors": "Qui peut agir : les éditeurs (modèle de prix) ; les DSI et acheteurs (négocier l'usage, la réversibilité, la propriété des données) ; les entreprises de services numériques (facturer au livrable) ; les auditeurs et normalisateurs comptables (reconnaissance des revenus à l'usage).",
+        "actors_en": "Who can act: vendors (pricing model); CIOs and buyers (negotiate usage, reversibility, data ownership); IT services firms (bill per deliverable); auditors and accounting standard-setters (recognition of usage revenue).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -20750,6 +20904,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), point de la semaine validé par Clément le 21/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (point de la semaine du 21/12)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2027 15 %, 2029 40 %, 2032 60 %)"
         }
       ],
       "note": "Quand une capacité est disponible, bon marché et invisible à l'usage (inférer émotions, comportements et réactions, déjà à partir de transcriptions texte), l'interdire officiellement n'empêche pas l'usage officieux. Le danger est l'écart entre usage déclaré et usage réel : une décision peut être influencée par une inférence que personne ne déclare, donc que personne ne peut contester. Image de Clément : avoir froid avec un tas de bois interdit dans le jardin. Cette hypothèse décrit un risque ; elle ne dit pas que la pratique serait permise : le Code du travail (L1221-9, L1222-4) et le RGPD interdisent déjà une collecte cachée.",
@@ -20766,6 +20925,31 @@
         "ranking_value": 44.2,
         "polarity": "neg",
         "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur, poids de source faible tant qu'elle n'a pas de bilan. Ampleur moyenne faute de mesure de l'usage officieux."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2027-12-31": 0.15,
+          "2029-12-31": 0.4,
+          "2032-12-31": 0.6
+        },
+        "related": [
+          "SC-141",
+          "SC-138",
+          "SC-067"
+        ],
+        "event": "D'ici la date indiquée, une autorité (CNIL ou autre autorité européenne de protection des données, inspection du travail, tribunal) sanctionne au moins une organisation pour avoir utilisé, sans le déclarer, une inférence d'émotions ou de traits de personnalité tirée de textes ou de transcriptions dans une décision sur des personnes (recrutement, évaluation, crédit).",
+        "event_en": "By the date shown, an authority (CNIL or another European data protection authority, labour inspectorate, court) sanctions at least one organisation for using, without disclosing it, an inference of emotions or personality traits drawn from texts or transcripts in a decision about people (hiring, appraisal, credit).",
+        "why": "Pourquoi ces chiffres : l'usage officieux est massif (en France, 67 % des salariés de bureau utilisateurs passent par des outils non fournis ; jusqu'à 40 % des agents publics ; près d'un salarié sur deux dans 47 pays reconnaît un usage contraire aux règles). Mais la capacité reste faible (corrélation maximale de 0,27) et, par définition, l'usage caché se détecte mal : une sanction suppose une plainte ou une fuite.",
+        "why_en": "Why these figures: unofficial use is widespread (in France, 67% of office workers who use AI go through tools not provided by their employer; up to 40% of public servants; nearly one employee in two across 47 countries admits use contrary to the rules). But the capability remains weak (maximum correlation of 0.27) and, by definition, hidden use is hard to detect: a sanction requires a complaint or a leak.",
+        "raise_if": "Ce qui ferait monter : une fuite ou une plainte sur un outil de recrutement ; des contrôles ciblés de la CNIL ; l'application des obligations de l'AI Act pour le recrutement (haut risque).",
+        "raise_if_en": "What would raise them: a leak or a complaint about a hiring tool; targeted CNIL inspections; enforcement of AI Act obligations for hiring (high risk).",
+        "lower_if": "Ce qui ferait baisser : des outils institutionnels encadrés qui réduisent l'usage fantôme ; des journaux d'usage obligatoires qui dissuadent.",
+        "lower_if_en": "What would lower them: governed institutional tools that reduce shadow use; mandatory usage logs that deter.",
+        "actors": "Qui peut agir : les employeurs (fournir des outils encadrés, tenir un registre des usages) ; la CNIL et les autorités de contrôle ; les représentants du personnel ; les éditeurs (journaux d'usage) ; chaque personne (droit d'accès du RGPD, article 15).",
+        "actors_en": "Who can act: employers (provide governed tools, keep a register of uses); the CNIL and supervisory authorities; staff representatives; vendors (usage logs); every person (GDPR right of access, article 15).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -21112,6 +21296,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), point de la semaine validé par Clément le 21/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (point de la semaine du 21/12)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2027 30 %, 2030 45 %)"
         }
       ],
       "note": "Dans tous les scénarios, une phase de rejet de l'IA et des robots se met en place ; elle existe déjà un peu et s'exacerbe si elle n'est pas prise en charge. Après la mise en concurrence des populations par la mondialisation, c'est la population mondiale face à l'IA. Dimension transversale, pas un chemin de plus. Effet supposé, à confronter : sans réponse, l'opposition se renforce.",
@@ -21128,6 +21317,31 @@
         "ranking_value": 52.5,
         "polarity": "mix",
         "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur, poids de source faible tant qu'elle n'a pas de bilan."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2027-12-31": 0.3,
+          "2030-12-31": 0.45
+        },
+        "related": [
+          "SC-142",
+          "SC-137",
+          "SC-150",
+          "SC-147"
+        ],
+        "event": "D'ici la date indiquée, la part des Américains « plus inquiets qu'enthousiastes » face à l'IA dépasse 60 % dans l'enquête du Pew Research Center (52 % en juin 2026).",
+        "event_en": "By the date shown, the share of Americans 'more concerned than excited' about AI exceeds 60% in the Pew Research Center survey (52% in June 2026).",
+        "why": "Pourquoi ces chiffres : l'inquiétude monte (37 % en 2021, 50 % en 2025, 52 % en 2026) et la confiance est basse (46 % dans 47 pays ; perceptions positives en France en recul de 5 points). Mais l'usage progresse vite (48 % des Français) et l'ambivalence domine plutôt que le rejet ; huit points de plus en trois ans restent un rythme élevé.",
+        "why_en": "Why these figures: concern is rising (37% in 2021, 50% in 2025, 52% in 2026) and trust is low (46% across 47 countries; positive perceptions in France down 5 points). But usage is growing fast (48% of French people) and ambivalence dominates rather than rejection; eight more points in three years would still be a fast pace.",
+        "raise_if": "Ce qui ferait monter : des licenciements massifs attribués à l'IA ; un accident ou un scandale très visible ; la montée du chômage des débutants.",
+        "raise_if_en": "What would raise them: mass layoffs attributed to AI; a highly visible accident or scandal; rising unemployment among entry-level workers.",
+        "lower_if": "Ce qui ferait baisser : des gains visibles et partagés ; des salariés associés aux choix ; des règles qui rassurent.",
+        "lower_if_en": "What would lower them: visible and shared gains; employees involved in decisions; reassuring rules.",
+        "actors": "Qui peut agir : les entreprises (associer les salariés, partager les gains) ; les États (filets de sécurité, information honnête) ; les laboratoires (transparence) ; les médias et éducateurs (expliquer sans affoler).",
+        "actors_en": "Who can act: companies (involve employees, share gains); governments (safety nets, honest information); labs (transparency); media and educators (explain without alarm).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -21282,7 +21496,13 @@
         "date": "2026-12-04",
         "by": "Claude (Anthropic), visions de Clément du 29/11/2026 intégrées sur son accord du 04/12/2026, par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2027 20 %, 2027 35 %, 2028 60 %, 2030 80 %)"
+        }
+      ],
       "note": "Des modèles d'IA conçoivent déjà des cartes électroniques avec un certain taux de réussite, et ce taux serait largement dépassé dans environ six mois (appréciation de Clément, 29/11/2026). Le monde matériel est donc touché, au-delà du monde intellectuel. Aucun autre scénario ni événement de l'observatoire ne traite de la conception du matériel par l'IA.",
       "audit": {
         "date": "2026-12-04",
@@ -21297,6 +21517,32 @@
         "ranking_value": 60.8,
         "polarity": "mix",
         "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur, poids de source faible tant qu'elle n'a pas de bilan."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2027-06-30": 0.2,
+          "2027-12-31": 0.35,
+          "2028-12-31": 0.6,
+          "2030-12-31": 0.8
+        },
+        "related": [
+          "SC-146",
+          "SC-141",
+          "SC-140"
+        ],
+        "event": "D'ici la date indiquée, un tiers indépendant mesure plus de 50 % de réussite d'un modèle d'IA sur un banc d'essai de conception matérielle proche de la production (HWE-Bench ou équivalent au niveau système ; 8,15 % en mars 2026).",
+        "event_en": "By the date shown, an independent third party measures more than 50% success for an AI model on a production-like hardware design benchmark (HWE-Bench or a system-level equivalent; 8.15% in March 2026).",
+        "why": "Pourquoi ces chiffres : les cartes électroniques avancent vite (schémas réussis à 81 %, routage de 95 à 100 %, plus de 100 puces en fabrication avec un outil d'IA), et les bancs de code sont passés de moins de 5 % à plus de 70 % en deux ans. Mais les bancs proches de la production restent bas (8 %, 34 %, 0 % au niveau système). L'horizon de Clément (environ six mois, soit mi-2027) est donc possible sans être le plus probable.",
+        "why_en": "Why these figures: circuit boards are advancing fast (81% successful schematics, 95 to 100% routing, more than 100 chips taped out with an AI tool), and coding benchmarks went from under 5% to over 70% in two years. But production-like benchmarks remain low (8%, 34%, 0% at system level). Clément's horizon (about six months, i.e. mid-2027) is therefore possible but not the most likely.",
+        "raise_if": "Ce qui ferait monter : un saut publié sur HWE-Bench ou CVDP ; une puce conçue de bout en bout par des agents qui passe en production commerciale.",
+        "raise_if_en": "What would raise them: a published jump on HWE-Bench or CVDP; a chip designed end to end by agents reaching commercial production.",
+        "lower_if": "Ce qui ferait baisser : les résultats restent confinés aux bancs simples ; la vérification et la certification ralentissent l'adoption.",
+        "lower_if_en": "What would lower them: results stay confined to simple benchmarks; verification and certification slow adoption.",
+        "actors": "Qui peut agir : les éditeurs d'outils de conception électronique (publier des bancs constants) ; les fondeurs (règles de validation) ; les écoles d'ingénieurs (former à la vérification) ; les États (souveraineté de la conception) ; les PME d'électronique (s'équiper ou se faire distancer).",
+        "actors_en": "Who can act: electronic design tool vendors (publish constant benchmarks); foundries (validation rules); engineering schools (train in verification); governments (design sovereignty); electronics SMEs (equip themselves or fall behind).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -21508,6 +21754,11 @@
           "date": "2026-12-14",
           "by": "Claude (Anthropic), ajout demandé par Clément le 14/12/2026, par PR",
           "what": "tracking (nouveau verdict « compatible » ; « non mesurable » du 04/12 conservé), signals, counterevidence, secondary_sources (centres de données chinois vides ou sous-utilisés, Le Monde et sources chinoises)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2027 25 %, 2028 45 %, 2030 65 %)"
         }
       ],
       "note": "Comme les clubs de football qui s'endettent pour un titre qu'un seul gagnera, les acteurs de l'IA investissent pour être premiers alors que peu amortiront leurs dépenses ; ceux qui financent la course par la dette sans devenir premiers se fragilisent. Précision de Clément : une part de l'investissement est un consommable (puces amorties en quelques années), qui doit être rentabilisé avant la génération suivante.",
@@ -21524,6 +21775,31 @@
         "ranking_value": 55.0,
         "polarity": "mix",
         "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur, poids de source faible tant qu'elle n'a pas de bilan. Sens mitigé : faillites possibles, mais aussi baisse des prix et infrastructure réutilisable."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2027-12-31": 0.25,
+          "2028-12-31": 0.45,
+          "2030-12-31": 0.65
+        },
+        "related": [
+          "SC-016",
+          "SC-107",
+          "SC-139"
+        ],
+        "event": "D'ici la date indiquée, au moins un acteur ayant investi plus de 10 milliards de dollars dans les modèles ou les centres de calcul d'IA fait défaut, se restructure sous la pression de ses créanciers ou est vendu en dessous de ce qu'il a coûté.",
+        "event_en": "By the date shown, at least one player that invested more than $10 billion in AI models or compute centres defaults, restructures under creditor pressure or is sold below its cost.",
+        "why": "Pourquoi ces chiffres : environ 700 milliards de dollars d'investissements prévus en 2026 par les quatre grands du nuage, des puces amorties en trois à six ans, et en Chine 36,8 % seulement du calcul d'IA offert réellement utilisé, avec des centres abandonnés. Mais les plus gros financent sur leurs bénéfices, et les acteurs fragiles sont souvent rachetés plutôt que liquidés.",
+        "why_en": "Why these figures: about $700 billion of planned 2026 capital spending by the four largest cloud providers, chips depreciated over three to six years, and in China only 36.8% of offered AI compute actually used, with abandoned centres. But the largest players finance from profits, and fragile players are often bought rather than liquidated.",
+        "raise_if": "Ce qui ferait monter : une hausse des taux ; une baisse des prix du calcul ; un financement par la dette qui se tend ; une génération de puces qui rend la précédente obsolète plus tôt.",
+        "raise_if_en": "What would raise them: higher interest rates; falling compute prices; tighter debt financing; a chip generation that makes the previous one obsolete sooner.",
+        "lower_if": "Ce qui ferait baisser : des revenus de l'IA qui rattrapent les dépenses ; des rachats amicaux qui évitent tout défaut.",
+        "lower_if_en": "What would lower them: AI revenue catching up with spending; friendly acquisitions that avoid any default.",
+        "actors": "Qui peut agir : les prêteurs et investisseurs (exiger des amortissements réalistes) ; les régulateurs financiers (exposition des banques à la dette de l'IA) ; les États (aides conditionnées à l'usage réel) ; les entreprises clientes (éviter de dépendre d'un acteur fragile).",
+        "actors_en": "Who can act: lenders and investors (demand realistic depreciation); financial regulators (bank exposure to AI debt); governments (subsidies conditional on actual use); client companies (avoid depending on a fragile player).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -21662,7 +21938,13 @@
         "date": "2026-12-04",
         "by": "Claude (Anthropic), hypothèse de Clément du 04/12/2026, par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 20 %, 2030 40 %, 2035 60 %)"
+        }
+      ],
       "note": "Le savoir-faire d'une organisation (savoir-faire, savoir-être, outils, données) était une sorte d'inconscient collectif, mal connu. L'IA le rend explicite par trois voies : structurer données et processus devient rapide, ce qui oblige à se demander qui on est et comment on fait ; les données livrent des explications ; l'enregistrement des gestes et des répétitions capture ce qui ne se disait pas. Revers : un savoir explicite se transmet, mais se capte, se surveille et se remplace aussi plus facilement (voir SC-137).",
       "audit": {
         "date": "2026-12-04",
@@ -21677,6 +21959,31 @@
         "ranking_value": 52.5,
         "polarity": "mix",
         "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur, poids de source faible tant qu'elle n'a pas de bilan. Sens mitigé : transmission et compréhension de soi, mais aussi appropriation et surveillance."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.2,
+          "2030-12-31": 0.4,
+          "2035-12-31": 0.6
+        },
+        "related": [
+          "SC-137",
+          "SC-142",
+          "SC-139"
+        ],
+        "event": "D'ici la date indiquée, l'Union européenne ou un grand pays adopte une règle (loi, accord collectif national ou décision d'une cour suprême) qui encadre la propriété ou la rémunération du savoir-faire d'un salarié capté par l'IA (double numérique, enregistrement des gestes).",
+        "event_en": "By the date shown, the European Union or a major country adopts a rule (law, national collective agreement or supreme court ruling) governing the ownership or remuneration of an employee's know-how captured by AI (digital twin, recording of gestures).",
+        "why": "Pourquoi ces chiffres : la captation est déjà mesurée (+15 % de productivité en moyenne, +30 % chez les moins expérimentés) et massive (de 100 000 à un million d'heures de vidéo de gestes) ; les doubles numériques de salariés font débat. Mais aucun texte ne traite encore la propriété de ce savoir, et le droit avance lentement.",
+        "why_en": "Why these figures: capture is already measured (+15% productivity on average, +30% for the least experienced) and massive (from 100,000 to one million hours of gesture video); employee digital twins are debated. But no text yet addresses ownership of this know-how, and the law moves slowly.",
+        "raise_if": "Ce qui ferait monter : un conflit social ou un procès sur un double numérique ; une négociation de branche sur la captation.",
+        "raise_if_en": "What would raise them: a labour dispute or lawsuit over a digital twin; an industry negotiation on capture.",
+        "lower_if": "Ce qui ferait baisser : le sujet reste traité par contrat, entreprise par entreprise ; la captation se fait hors de l'Europe.",
+        "lower_if_en": "What would lower them: the issue stays handled by contract, company by company; capture happens outside Europe.",
+        "actors": "Qui peut agir : les partenaires sociaux (accords sur la captation et le partage) ; les législateurs ; les entreprises (charte de captation, consentement, rémunération) ; les salariés ; les fournisseurs de robots et de données d'entraînement.",
+        "actors_en": "Who can act: social partners (agreements on capture and sharing); legislators; companies (capture charter, consent, remuneration); employees; robot and training-data providers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -21916,7 +22223,13 @@
         "date": "2026-12-04",
         "by": "Claude (Anthropic), hypothèse de Clément du 04/12/2026, par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2027 40 %, 2030 55 %)"
+        }
+      ],
       "note": "Chaque vague technique (industrialisation, électrification, informatique, mondialisation) a demandé un temps humain pour être comprise et mise en œuvre. Ce temps reste lent, alors que le temps technique raccourcit : avec l'IA, le référentiel bouge plus vite que la compréhension, l'écart s'accélère et perd des gens. Lié à SC-141 (rendre le savoir-faire explicite aide à rattraper) et SC-138 (un écart non pris en charge nourrit le rejet).",
       "audit": {
         "date": "2026-12-04",
@@ -21931,6 +22244,31 @@
         "ranking_value": 52.5,
         "polarity": "neg",
         "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur, poids de source faible tant qu'elle n'a pas de bilan. Vitesse d'adoption mesurée ; écart de compréhension non mesuré."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2027-12-31": 0.4,
+          "2030-12-31": 0.55
+        },
+        "related": [
+          "SC-141",
+          "SC-138",
+          "SC-107",
+          "SC-146"
+        ],
+        "event": "D'ici la date indiquée, Eurostat, l'OCDE ou un institut statistique national mesure qu'au moins la moitié des actifs d'un grand pays utilisent l'IA générative au travail, alors que moins d'un tiers d'entre eux ont reçu une formation fournie par leur employeur.",
+        "event_en": "By the date shown, Eurostat, the OECD or a national statistics institute measures that at least half of a major country's workers use generative AI at work, while fewer than a third of them have received training provided by their employer.",
+        "why": "Pourquoi ces chiffres : l'usage dépasse déjà l'encadrement (en France, 67 % des salariés utilisateurs passent par des outils non fournis) et la diffusion grand public va plus vite que l'ordinateur et internet. Mais au travail, l'IA générative ne s'est pas diffusée plus vite que l'ordinateur (27 % contre 25 %), et la mesure conjointe usage-formation reste rare.",
+        "why_en": "Why these figures: use already outpaces governance (in France, 67% of employees who use AI go through tools not provided by their employer) and consumer diffusion is faster than for computers and the internet. But at work, generative AI has not spread faster than the computer (27% versus 25%), and joint measurement of use and training remains rare.",
+        "raise_if": "Ce qui ferait monter : un usage au travail qui dépasse 50 % dans une enquête officielle ; des budgets de formation stables.",
+        "raise_if_en": "What would raise them: workplace use above 50% in an official survey; flat training budgets.",
+        "lower_if": "Ce qui ferait baisser : des plans de formation massifs financés (OPCO, fonds publics) ; des outils qui forment en même temps qu'ils servent.",
+        "lower_if_en": "What would lower them: large funded training plans (training funds, public money); tools that teach while they work.",
+        "actors": "Qui peut agir : les employeurs (former au rythme de l'outil) ; les États et les financeurs de la formation ; les écoles ; les éditeurs (outils qui expliquent) ; chacun (prendre le temps de comprendre).",
+        "actors_en": "Who can act: employers (train at the pace of the tool); governments and training funders; schools; vendors (tools that explain); everyone (taking time to understand).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -22628,6 +22966,11 @@
           "date": "2026-12-20",
           "by": "Claude (Anthropic), capture partagée par Clément le 20/12/2026, sources vérifiées, par PR",
           "what": "signals, counterevidence, secondary_sources (prédictions 2027 de Jarred Sumner et vérification de presse)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2027 55 %, 2028 75 %)"
         }
       ],
       "note": "En 2026, l'écriture de logiciels change d'échelle : on confie le premier jet à des agents et on relit. Les mesures de productivité faites avant (essais de 2025, enquêtes de fin 2025 et de juin 2026) décrivent un monde dépassé et doivent être datées. Selon METR, la bascule est continue sur 2026 plutôt que due à un seul modèle.",
@@ -22644,6 +22987,31 @@
         "ranking_value": 55.0,
         "polarity": "mix",
         "note": "Hypothèse de l'observatoire : classée comme les autres, sans faveur. Usage et capacités mesurés par deux sources indépendantes l'une de l'autre ; effets sur la productivité et l'emploi non mesurés."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2027-12-31": 0.55,
+          "2028-12-31": 0.75
+        },
+        "related": [
+          "SC-111",
+          "SC-109",
+          "SC-139",
+          "SC-142"
+        ],
+        "event": "D'ici la date indiquée, GitHub ou une mesure indépendante établit que plus de 60 % des demandes de fusion (pull requests) sur les dépôts publics sont commencées par un agent (plus de 40 % en septembre 2026, 17 % en mars).",
+        "event_en": "By the date shown, GitHub or an independent measurement establishes that more than 60% of pull requests on public repositories are started by an agent (over 40% in September 2026, 17% in March).",
+        "why": "Pourquoi ces chiffres : la part a plus que doublé en six mois, les coûts baissent (un agent ouvert annoncé à 1 $ par million de jetons) et des portages entiers se font en jours. Mais la progression mesurée est continue plutôt que par sauts (METR), le jugement humain reste nécessaire à la relecture, et une part du code ne passe jamais par des dépôts publics.",
+        "why_en": "Why these figures: the share more than doubled in six months, costs are falling (an open agent announced at $1 per million tokens) and whole ports are done in days. But measured progress is continuous rather than stepwise (METR), human judgment remains necessary for review, and part of the code never goes through public repositories.",
+        "raise_if": "Ce qui ferait monter : un nouveau relevé Octoverse au-dessus de 50 % ; des équipes de une ou deux personnes qui livrent des produits entiers.",
+        "raise_if_en": "What would raise them: a new Octoverse reading above 50%; teams of one or two people shipping entire products.",
+        "lower_if": "Ce qui ferait baisser : des incidents de sécurité liés au code d'agents ; des règles de relecture obligatoire ; un plafond de qualité.",
+        "lower_if_en": "What would lower them: security incidents linked to agent code; mandatory review rules; a quality ceiling.",
+        "actors": "Qui peut agir : les entreprises (relecture, sécurité, emploi des débutants) ; les écoles (apprendre à spécifier et à relire) ; les développeurs ; les plateformes (mesurer et publier) ; les États (emploi des jeunes diplômés).",
+        "actors_en": "Who can act: companies (review, security, entry-level jobs); schools (learn to specify and review); developers; platforms (measure and publish); governments (young graduates' employment).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -22724,7 +23092,13 @@
         "date": "2026-12-07",
         "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2035 45 %, 2040 40 %)"
+        }
+      ],
       "note": "Issue intermédiaire : des ajustements modestes (taxe sur l'IA, dividende numérique, aides ciblées) freinent la concentration des gains de l'IA sans la renverser ; les inégalités montent doucement, le revenu médian progresse encore, sans rupture. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
       "audit": {
         "date": "2026-12-07",
@@ -22739,6 +23113,32 @@
         "ranking_value": 64.2,
         "polarity": "mix",
         "note": "Hypothèse de l'observatoire, classée sans faveur. Seule issue du spectre proche des prévisions médianes publiées (sans condition)."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2035-12-31": 0.45,
+          "2040-12-31": 0.4
+        },
+        "related": [
+          "SC-148",
+          "SC-149",
+          "SC-150",
+          "SC-016",
+          "SC-017"
+        ],
+        "event": "À la date indiquée, aux États-Unis, la part du patrimoine des 10 % les plus riches est entre 71 et 78 %, le revenu médian réel dépasse celui de 2026, et aucun dispositif nouveau de redistribution des gains de l'IA ne dépasse 2 % du PIB.",
+        "event_en": "At the date shown, in the United States, the wealth share of the top 10% is between 71% and 78%, real median income exceeds its 2026 level, and no new mechanism redistributing AI gains exceeds 2% of GDP.",
+        "why": "Pourquoi ces chiffres : c'est la trajectoire centrale des économistes interrogés (73,2 % en 2030, 75 % en 2050) et l'inertie politique la favorise. Mais elle n'est pas stable si l'IA progresse vite (80 % en 2050 dans le scénario rapide). Les quatre fiches SC-147 à SC-150 forment un spectre ; en 2040, ordres de grandeur : statu quo concentré 40 %, issue A 20 %, issue B 12 %, et 28 % pour une situation qu'aucune ne décrit nettement.",
+        "why_en": "Why these figures: this is the central trajectory of the economists surveyed (73.2% in 2030, 75% in 2050) and political inertia favours it. But it is not stable if AI progresses fast (80% in 2050 in the fast scenario). The four files SC-147 to SC-150 form a spectrum; by 2040, orders of magnitude: concentrated status quo 40%, outcome A 20%, outcome B 12%, and 28% for a situation none of them clearly describes.",
+        "raise_if": "Ce qui ferait monter : des ajustements modestes votés (taxe ciblée, aides) ; une croissance qui continue de profiter un peu au revenu médian.",
+        "raise_if_en": "What would raise them: modest adjustments passed (targeted tax, support); growth that still slightly benefits median income.",
+        "lower_if": "Ce qui ferait baisser : une accélération forte des capacités (vers B) ou une réforme de grande ampleur (vers A).",
+        "lower_if_en": "What would lower them: a strong acceleration of capabilities (towards B) or a large-scale reform (towards A).",
+        "actors": "Qui peut agir : les législateurs et gouvernements (fiscalité du capital et du calcul, fonds de richesse, transferts) ; les entreprises (partage de la valeur, intéressement, actionnariat salarié) ; les syndicats ; les fonds souverains ; les laboratoires d'IA (fonds proposés, accès au calcul) ; les citoyens (vote, épargne).",
+        "actors_en": "Who can act: legislators and governments (taxation of capital and compute, wealth funds, transfers); companies (value sharing, profit sharing, employee ownership); unions; sovereign funds; AI labs (proposed funds, access to compute); citizens (vote, savings).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -22829,7 +23229,13 @@
         "date": "2026-12-07",
         "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 45 %)"
+        }
+      ],
       "note": "Ni krach ni prospérité partagée : le milieu (le col blanc médian, l'expertise codifiable) s'érode sans événement assez spectaculaire pour déclencher une réaction. Quatre soupapes retardent le choc de demande : la dette, la hausse du prix des actifs, une redistribution forcée mais tardive, l'apparition de nouveaux besoins. Chemin qui mène vers l'issue A (SC-149) ou B (SC-150). Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
       "audit": {
         "date": "2026-12-07",
@@ -22844,6 +23250,30 @@
         "ranking_value": 52.5,
         "polarity": "neg",
         "note": "Hypothèse de l'observatoire, classée sans faveur. Chemin plausible mais mesures de consommation divergentes selon la source."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.45
+        },
+        "related": [
+          "SC-147",
+          "SC-149",
+          "SC-150",
+          "SC-019"
+        ],
+        "event": "D'ici la date indiquée, aux États-Unis, l'indice de la part du travail reste sous 95 (base 100 en 2017) chaque année de 2027 à 2030 et l'emploi des professions intermédiaires de bureau recule, sans récession attribuée à l'IA.",
+        "event_en": "By the date shown, in the United States, the labour share index stays below 95 (2017 = 100) every year from 2027 to 2030 and middle-skill office employment declines, without a recession attributed to AI.",
+        "why": "Pourquoi ces chiffres : la part du travail est déjà à 93,7, son plus bas depuis 1947, et les soupapes (dette record, prix des actifs) amortissent le choc. Mais l'enquête officielle ne voit pas encore de consommation en K et la dette des ménages est stable ; une récession pour d'autres causes brouillerait la mesure. Les quatre fiches SC-147 à SC-150 forment un spectre ; en 2040, ordres de grandeur : statu quo concentré 40 %, issue A 20 %, issue B 12 %, et 28 % pour une situation qu'aucune ne décrit nettement.",
+        "why_en": "Why these figures: the labour share is already at 93.7, its lowest since 1947, and the safety valves (record debt, asset prices) cushion the shock. But the official survey does not yet show K-shaped consumption and household debt is stable; a recession from other causes would blur the measurement. The four files SC-147 to SC-150 form a spectrum; by 2040, orders of magnitude: concentrated status quo 40%, outcome A 20%, outcome B 12%, and 28% for a situation none of them clearly describes.",
+        "raise_if": "Ce qui ferait monter : le chômage des diplômés et des débutants qui monte lentement ; une dette publique qui finance la demande.",
+        "raise_if_en": "What would raise them: slowly rising unemployment among graduates and entry-level workers; public debt financing demand.",
+        "lower_if": "Ce qui ferait baisser : un rebond de la part du travail ; un choc brutal qui force une réaction rapide.",
+        "lower_if_en": "What would lower them: a rebound in the labour share; an abrupt shock that forces a rapid response.",
+        "actors": "Qui peut agir : les législateurs et gouvernements (fiscalité du capital et du calcul, fonds de richesse, transferts) ; les entreprises (partage de la valeur, intéressement, actionnariat salarié) ; les syndicats ; les fonds souverains ; les laboratoires d'IA (fonds proposés, accès au calcul) ; les citoyens (vote, épargne).",
+        "actors_en": "Who can act: legislators and governments (taxation of capital and compute, wealth funds, transfers); companies (value sharing, profit sharing, employee ownership); unions; sovereign funds; AI labs (proposed funds, access to compute); citizens (vote, savings).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -22933,7 +23363,13 @@
         "date": "2026-12-07",
         "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2035 10 %, 2040 20 %)"
+        }
+      ],
       "note": "Issue A : redistribution qui rend à la masse un vrai pouvoir d'achat et un statut (taxation des capteurs de valeur, transferts, emplois, parts de capital). La logique de Ford se reconstitue : payer assez pour que l'on achète. Possible, mais par choix politique, pas mécaniquement. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
       "audit": {
         "date": "2026-12-07",
@@ -22948,6 +23384,31 @@
         "ranking_value": 52.5,
         "polarity": "pos",
         "note": "Hypothèse de l'observatoire, classée sans faveur. Dépend de choix politiques ; aucune trajectoire mesurée ne la montre engagée."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2035-12-31": 0.1,
+          "2040-12-31": 0.2
+        },
+        "related": [
+          "SC-147",
+          "SC-148",
+          "SC-150",
+          "SC-017"
+        ],
+        "event": "D'ici la date indiquée, un dispositif nouveau de redistribution des gains de l'IA (dividende, fonds de richesse, taxe sur l'automatisation, parts de calcul) de plus de 2 % du PIB fonctionne dans au moins un pays du G7 ou en Chine.",
+        "event_en": "By the date shown, a new mechanism redistributing AI gains (dividend, wealth fund, automation tax, compute shares) worth more than 2% of GDP operates in at least one G7 country or China.",
+        "why": "Pourquoi ces chiffres : l'idée circule (fonds public proposé par OpenAI, parts de calcul évoquées par Altman, public américain favorable au revenu universel à 47,9 %), mais les économistes jugent sa mise en œuvre très improbable (0,4 %) et aucune taxe dédiée n'existe. Possible par choix politique, souvent après une crise. Les quatre fiches SC-147 à SC-150 forment un spectre ; en 2040, ordres de grandeur : statu quo concentré 40 %, issue A 20 %, issue B 12 %, et 28 % pour une situation qu'aucune ne décrit nettement.",
+        "why_en": "Why these figures: the idea is circulating (public fund proposed by OpenAI, compute shares floated by Altman, 47.9% of Americans in favour of universal basic income), but economists consider implementation very unlikely (0.4%) and no dedicated tax exists. Possible through political choice, often after a crisis. The four files SC-147 to SC-150 form a spectrum; by 2040, orders of magnitude: concentrated status quo 40%, outcome A 20%, outcome B 12%, and 28% for a situation none of them clearly describes.",
+        "raise_if": "Ce qui ferait monter : une crise sociale liée à l'emploi ; un premier fonds alimenté par les entreprises d'IA ; un vote populaire.",
+        "raise_if_en": "What would raise them: a jobs-related social crisis; a first fund fed by AI companies; a popular vote.",
+        "lower_if": "Ce qui ferait baisser : la concurrence fiscale entre pays ; une croissance qui masque la question.",
+        "lower_if_en": "What would lower them: tax competition between countries; growth that masks the issue.",
+        "actors": "Qui peut agir : les législateurs et gouvernements (fiscalité du capital et du calcul, fonds de richesse, transferts) ; les entreprises (partage de la valeur, intéressement, actionnariat salarié) ; les syndicats ; les fonds souverains ; les laboratoires d'IA (fonds proposés, accès au calcul) ; les citoyens (vote, épargne).",
+        "actors_en": "Who can act: legislators and governments (taxation of capital and compute, wealth funds, transfers); companies (value sharing, profit sharing, employee ownership); unions; sovereign funds; AI labs (proposed funds, access to compute); citizens (vote, savings).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -23037,7 +23498,13 @@
         "date": "2026-12-07",
         "by": "Claude (Anthropic), hypothèses de Clément versées sur son accord du 07/12/2026, par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2035 7 %, 2040 12 %)"
+        }
+      ],
       "note": "Issue B : l'élite possède l'infrastructure productive (calcul, énergie, foncier, données) et vit de rentes ; une mince couche d'intendants fait tourner les systèmes ; la masse, plus nécessaire ni pour produire ni pour acheter, est maintenue à un plancher. Deux économies qui ne communiquent plus : le bas n'alimente plus le haut, le haut n'a plus besoin du bas. Images : Zalem au-dessus de la Décharge (Gunnm, Yukito Kishiro, 1990) ; la station Elysium au-dessus de la Terre (Elysium, Neill Blomkamp, 2013). Le « néo-féodalisme numérique » est cette issue. Objection de Clément : des rentiers qui se vendent entre eux ne font pas une économie de croissance ; B serait stagnante ou transitoire. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
       "audit": {
         "date": "2026-12-07",
@@ -23052,6 +23519,32 @@
         "ranking_value": 52.5,
         "polarity": "neg",
         "note": "Hypothèse de l'observatoire, classée sans faveur. Issue extrême du spectre ; seules les prévisions conditionnelles au scénario rapide s'en approchent."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2035-12-31": 0.07,
+          "2040-12-31": 0.12
+        },
+        "related": [
+          "SC-147",
+          "SC-148",
+          "SC-149",
+          "SC-016",
+          "SC-005"
+        ],
+        "event": "À la date indiquée, aux États-Unis, la part du patrimoine des 10 % les plus riches dépasse 80 % et l'indice de la part du travail passe sous 85 (base 100 en 2017), avec un revenu médian réel stagnant ou en baisse.",
+        "event_en": "At the date shown, in the United States, the wealth share of the top 10% exceeds 80% and the labour share index falls below 85 (2017 = 100), with real median income flat or falling.",
+        "why": "Pourquoi ces chiffres : c'est ce que prévoient les économistes dans le scénario rapide (80 % en 2050), mais ils jugent ce scénario le moins probable (14 %). Et l'objection de Clément tient : des rentiers qui se vendent entre eux ne font pas une économie de croissance, l'issue serait stagnante ou transitoire. Les quatre fiches SC-147 à SC-150 forment un spectre ; en 2040, ordres de grandeur : statu quo concentré 40 %, issue A 20 %, issue B 12 %, et 28 % pour une situation qu'aucune ne décrit nettement.",
+        "why_en": "Why these figures: this is what economists forecast in the fast scenario (80% in 2050), but they consider that scenario the least likely (14%). And Clément's objection holds: rentiers selling to one another do not make a growth economy, so the outcome would be stagnant or transitional. The four files SC-147 to SC-150 form a spectrum; by 2040, orders of magnitude: concentrated status quo 40%, outcome A 20%, outcome B 12%, and 28% for a situation none of them clearly describes.",
+        "raise_if": "Ce qui ferait monter : une accélération des capacités (SC-005) ; une concentration du calcul ; l'absence de toute redistribution.",
+        "raise_if_en": "What would raise them: an acceleration of capabilities (SC-005); concentration of compute; no redistribution at all.",
+        "lower_if": "Ce qui ferait baisser : une redistribution (issue A) ; une diffusion des modèles ouverts et du calcul ; une réaction sociale (SC-138).",
+        "lower_if_en": "What would lower them: redistribution (outcome A); diffusion of open models and compute; a social reaction (SC-138).",
+        "actors": "Qui peut agir : les législateurs et gouvernements (fiscalité du capital et du calcul, fonds de richesse, transferts) ; les entreprises (partage de la valeur, intéressement, actionnariat salarié) ; les syndicats ; les fonds souverains ; les laboratoires d'IA (fonds proposés, accès au calcul) ; les citoyens (vote, épargne).",
+        "actors_en": "Who can act: legislators and governments (taxation of capital and compute, wealth funds, transfers); companies (value sharing, profit sharing, employee ownership); unions; sovereign funds; AI labs (proposed funds, access to compute); citizens (vote, savings).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -23576,6 +24069,18 @@
       "version": "0.5",
       "by": "Claude (Anthropic), point de la semaine validé par Clément le 21/12/2026, par PR",
       "summary": "SC-005 : première estimation de l'observatoire (jugement de Claude, révisable) sur un événement vérifiable (l'IA mène plus de la moitié de la R&D d'un laboratoire de pointe et l'indice progresse trois fois plus vite que sa tendance pendant un an) : 15 % fin 2027, 30 % fin 2028, 45 % fin 2030, 60 % fin 2035. Probabilité héritée (Müller et Bostrom), rang et verdicts inchangés."
+    },
+    {
+      "date": "2026-12-21",
+      "version": "0.5",
+      "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+      "summary": "Rattrapage du chemin complet : estimation de l'observatoire (événement vérifiable, probabilités par horizon, qui peut agir, liens) pour les 16 hypothèses de Clément SC-107, SC-108, SC-109, SC-110, SC-111, SC-137, SC-138, SC-139, SC-140, SC-141, SC-142, SC-146, SC-147, SC-148, SC-149, SC-150. Rangs, verdicts et probabilités héritées inchangés."
+    },
+    {
+      "date": "2026-12-21",
+      "version": "0.5",
+      "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+      "summary": "Rattrapage du chemin complet : estimation de l'observatoire (événement vérifiable, probabilités par horizon, qui peut agir, liens) pour les 16 hypothèses de Clément SC-107, SC-108, SC-109, SC-110, SC-111, SC-137, SC-138, SC-139, SC-140, SC-141, SC-142, SC-146, SC-147, SC-148, SC-149, SC-150. Rangs, verdicts et probabilités héritées inchangés."
     }
   ],
   "ranking": {
