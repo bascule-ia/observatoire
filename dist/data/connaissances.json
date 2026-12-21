@@ -48,7 +48,8 @@
    "IGF-NAIROBI-2026-12-15",
    "CAPACITES-IA-2026-12-20",
    "TRAVAIL-IA-2026-12-21",
-   "EMPLOI-USAGE-CONFIANCE-2026-12-21"
+   "EMPLOI-USAGE-CONFIANCE-2026-12-21",
+   "CAPACITES-IA-2026-12-21-OPUS-5-6"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -424,6 +425,14 @@
     "objet": "Point de la semaine du 21/12 : Dorn et al. (chômage suisse), OCDE 2026 (via presse), SB 951 (via analyse juridique), OpinionWay pour Cegid, IGF-IGAS-IGA, Université de Melbourne et KPMG.",
     "controle_des_passages": {
      "passage retrouvé": 32
+    }
+   },
+   {
+    "date": "2026-12-21",
+    "famille": "CAPACITES-IA-2026-12-21-OPUS-5-6",
+    "objet": "Capture du 21/12 vérifiée en source primaire : annonce et fiche système de Claude Opus 5.6 et Sonnet 5.6 (Anthropic).",
+    "controle_des_passages": {
+     "passage retrouvé": 22
     }
    }
   ]
@@ -11946,6 +11955,58 @@
    "date_derniere_verification": "2026-12-21",
    "familles_de_veille": "EMPLOI-USAGE-CONFIANCE-2026-12-21",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0456",
+   "titre": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "auteurs": "Anthropic",
+   "institutions": "Anthropic",
+   "date_publication": "2026-12-21",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "doi": "",
+   "type": "annonce de modèles d'un laboratoire d'IA (résultats du laboratoire)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial",
+   "methodologie": "Annonce produit avec tableau de résultats (évaluations du laboratoire et d'Artificial Analysis), courbes score/coût, essais du laboratoire et retours de clients ayant testé les modèles avant leur sortie.",
+   "population_etudiee": "",
+   "conclusions_principales": "[annoncé] Opus 5.6 et Sonnet 5.6, au même prix que leurs prédécesseurs ; Sonnet 5.6 devient le modèle par défaut de l'offre gratuite. [mesuré, Artificial Analysis] Opus 5.6 en tête de l'Intelligence Index v5.1 (65) ; à effort « High », il égale le meilleur score de GPT-6.3 Astra (61) pour environ un tiers du coût. [essais du laboratoire] Un plan de circuit imprimé servant aussi de moteur passe tous les contrôles 3 fois sur 5 (jamais avec Opus 5.5). Garde-fous qui redirigent des demandes sensibles (biologie, cybersécurité, cryptographie, préentraînement de modèles) vers un modèle plus ancien.",
+   "limites_methodologiques": "Annonce du fournisseur ; plans de circuits simulés et non fabriqués ; retours de clients choisis par le laboratoire ; coûts d'Opus 5.6 et Sonnet 5.6 estimés par le laboratoire à partir des comptes de jetons d'Artificial Analysis.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC",
+   "scenarios_associes": "SC-007 | SC-126 | SC-139",
+   "statut_acces": "acquis (page entière lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-21",
+   "familles_de_veille": "CAPACITES-IA-2026-12-21-OPUS-5-6",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "titre": "System Card: Claude Opus 5.6 and Sonnet 5.6",
+   "auteurs": "Anthropic",
+   "institutions": "Anthropic",
+   "date_publication": "2026-12-21",
+   "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+   "doi": "",
+   "type": "fiche système d'un laboratoire d'IA (évaluations de capacités et de risques, non relue par des pairs)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial",
+   "methodologie": "Évaluations de capacités (Table 8.1.A : 20 évaluations, modèles Claude et concurrents), évaluations de risques au titre de la politique de mise à l'échelle responsable (RSP) et du cadre de conformité (FCF), tests de contournement par des testeurs externes.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré par le laboratoire] Opus 5.6 égale ou dépasse Claude Fable 5.2 sur de nombreuses évaluations ; Sonnet 5.6 est proche d'Opus 5.5. Sur 97 problèmes de recherche inédits représentant chacun environ un mois de travail, Opus 5.6 obtient 76,6 % contre 38,9 % pour Opus 5.5 ; conception assistée (BenchCAD 2.1) 91,4 contre 65,3. [jugement du laboratoire] Opus 5.6 franchit le seuil CB-2 (pourrait remplacer l'expertise rare nécessaire à de nouvelles armes chimiques ou biologiques, sans garde-fous) ; sortie retardée pour renforcer les garde-fous ; risque jugé faible, avec une forte incertitude. Le seuil « R&D automatisée dans des domaines clés » est franchi (modèle interne plus puissant), mais par aucun des deux modèles publiés pris isolément.",
+   "limites_methodologiques": "Évaluations du laboratoire, sauf celles d'Artificial Analysis ; scores des autres développeurs « tels que déclarés », protocoles pouvant différer ; banc de recherche interne et non publié ; avec le filtre de cryptanalyse actif, le score d'Opus 5.6 tombe à 65,2 % ; sur GDPval-AA (travail de bureau, mesuré par Artificial Analysis), Opus 5.6 (1766) passe derrière Opus 5.5 (1866) ; Gemini 4 Neon mène AutomationBench (71 contre 63) ; des testeurs externes ont contourné les garde-fous en découpant une tâche en demandes anodines.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC | ACT-LAB-OPENAI | ACT-LAB-GDM",
+   "scenarios_associes": "SC-001 | SC-005 | SC-007 | SC-126 | SC-139",
+   "statut_acces": "acquis (fiche lue : résumé, sections 2.1, 8.1, 8.9, 8.14.3)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-21",
+   "familles_de_veille": "CAPACITES-IA-2026-12-21-OPUS-5-6",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -21331,6 +21392,39 @@
    "nature": "mesuré (enquête)",
    "passage": "Only 46 percent are willing to trust AI systems.",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0456",
+   "grandeur": "Score d'Opus 5.6 à l'Intelligence Index v5.1 d'Artificial Analysis, effort maximal (GPT-6.3 Astra : 61 ; Opus 5.5 : 55)",
+   "valeur": "65",
+   "unite": "points",
+   "territoire": "mondial",
+   "periode": "décembre 2026",
+   "nature": "mesuré (classement indépendant, cité par le laboratoire)",
+   "passage": "Opus 5.6 tops the chart at Max effort (65), and at High effort it matches GPT-6.3 Astra’s best score (61) for about one-third of the cost",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "grandeur": "Score d'Opus 5.6 sur 97 problèmes de recherche inédits (environ un mois de travail chacun), contre 38,9 % pour Opus 5.5",
+   "valeur": "76,6",
+   "unite": "%",
+   "territoire": "mondial",
+   "periode": "décembre 2026",
+   "nature": "mesuré (banc interne du laboratoire)",
+   "passage": "Opus 5.6 scored 76.6% on this evaluation, compared with 38.9% for Opus 5.5 and 44.4% for Fable 5.2",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "grandeur": "Elo d'Opus 5.6 sur GDPval-AA v2.1 (220 tâches de 44 métiers, Artificial Analysis), derrière Opus 5.5 (1866)",
+   "valeur": "1766",
+   "unite": "Elo",
+   "territoire": "mondial",
+   "periode": "décembre 2026",
+   "nature": "mesuré (évaluateur indépendant)",
+   "passage": "At Max effort, Opus 5.6 scored an Elo of 1766, behind Opus 5.5 (1866)",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -27141,6 +27235,54 @@
    "scenario": "SC-137",
    "lien": "renforce",
    "explication": "Dans 47 pays, près d'un salarié utilisateur sur deux reconnaît un usage contraire aux règles de son organisation."
+  },
+  {
+   "document": "DOC-VEI-0456",
+   "scenario": "SC-007",
+   "lien": "renforce",
+   "explication": "Même prix que la génération précédente, et le score de pointe de GPT-6.3 Astra atteint pour environ un tiers du coût ; un modèle proche d'Opus 5.5 devient gratuit par défaut."
+  },
+  {
+   "document": "DOC-VEI-0456",
+   "scenario": "SC-126",
+   "lien": "documente",
+   "explication": "Le laboratoire dit retarder la sortie pour renforcer ses garde-fous, qui redirigent des demandes sensibles vers un modèle plus ancien, en acceptant de bloquer des usages légitimes."
+  },
+  {
+   "document": "DOC-VEI-0456",
+   "scenario": "SC-139",
+   "lien": "renforce",
+   "explication": "Le modèle choisit les composants, conçoit le circuit et dessine la carte d'un moteur, puis s'adapte à un cahier des charges modifié (en simulation)."
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "scenario": "SC-001",
+   "lien": "renforce",
+   "explication": "Trois mois après Opus 5.5, le score double sur des problèmes de recherche d'environ un mois chacun (76,6 % contre 38,9 %) ; nuancé par le recul sur le travail de bureau mesuré par Artificial Analysis."
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "scenario": "SC-005",
+   "lien": "renforce",
+   "explication": "Le laboratoire déclare franchi son seuil « R&D automatisée dans des domaines clés », avec un modèle interne ; aucun des deux modèles publiés ne l'atteint seul."
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "scenario": "SC-126",
+   "lien": "renforce",
+   "explication": "Le laboratoire juge franchi le seuil des nouvelles armes chimiques et biologiques, retarde la sortie pour renforcer les garde-fous, et des testeurs externes les contournent encore dans certains cas."
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "scenario": "SC-007",
+   "lien": "nuance",
+   "explication": "Le classement de prix et de scores mêle évaluations du laboratoire et scores « tels que déclarés » par les concurrents ; sur le travail de bureau (GDPval-AA), Opus 5.6 recule face à Opus 5.5."
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "scenario": "SC-139",
+   "lien": "renforce",
+   "explication": "Conception assistée par ordinateur (BenchCAD 2.1) : 91,4 contre 65,3 pour Opus 5.5."
   }
  ],
  "acteurs_connaissances": [

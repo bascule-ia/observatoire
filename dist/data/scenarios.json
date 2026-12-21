@@ -44,14 +44,16 @@
         "2026-12-05 · L'horizon de tâche des modèles double environ tous les 3,6 mois sur les suites de METR ; METR juge que les preuves publiques ne permettent pas d'exclure une accélération drastique de la recherche en IA dans les deux prochaines années. — METR (20/11/2026)",
         "2026-12-12 · Mesuré sur un banc d'essai : sur 8 tâches de R&D en IA, Opus 5.5 atteint le score de la meilleure tentative d'expert humain avec 2,3 fois moins de calcul expérimental (intervalle de confiance : 1,15 à 4,37), pour environ 1/30 du coût d'un expert. Ce « goût de recherche » expérimental (concevoir les expériences, en tirer les conclusions) double tous les 3 mois depuis décembre 2025 (1,7 à 5), contre tous les 14 mois avant. — TasteVal, P-Zero Research (arXiv 2610.06824, octobre 2026 ; page du 24/11/2026)",
         "2026-12-13 · Projection, pas une mesure : dans un modèle économique publié par des économistes d'Anthropic, l'indice de capacités AECI (version Anthropic de l'indice d'Epoch AI : environ 186 aujourd'hui, +32 points par an depuis octobre 2025 contre +15 avant) dépasse 300 fin 2028 dans 69 % des 216 cas étudiés (44 % si le poids du calcul reste stable, 94 % s'il augmente). Ces parts reflètent la grille de paramètres et ne sont pas des probabilités ; avis des auteurs : plus d'une chance sur deux que, sans freinage, l'IA dépasse largement les meilleurs humains sur la plupart des tâches cognitives fin 2028. — Jones, Hermle, Jones, Korinek, Tonetti, McCrory, Anthropic Institute, document de travail 2026-04 (10/12/2026)",
-        "2026-12-13 · Chez OpenAI aussi, forte accélération en 2026 ; son directeur scientifique juge qu'« dès 2027 » une avalanche d'avancées fondamentales en préentraînement est envisageable, et propose des limites communes entre laboratoires. — Jakub Pachocki, OpenAI (22/11/2026)"
+        "2026-12-13 · Chez OpenAI aussi, forte accélération en 2026 ; son directeur scientifique juge qu'« dès 2027 » une avalanche d'avancées fondamentales en préentraînement est envisageable, et propose des limites communes entre laboratoires. — Jakub Pachocki, OpenAI (22/11/2026)",
+        "2026-12-21 · Mesuré par le laboratoire : sur 97 problèmes de recherche inédits représentant chacun environ un mois de travail, Opus 5.6 obtient 76,6 %, contre 38,9 % pour Opus 5.5 sorti trois mois plus tôt ; il prend la tête de l'Intelligence Index v5.1 d'Artificial Analysis (65, contre 61 pour GPT-6.3 Astra). — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
       ],
       "counterevidence": [
         "2026-12-05 · Opus 5.5 « peu susceptible d'automatiser entièrement la R&D en IA » ; jugement et « goût » de chercheur encore en retrait des experts humains. — METR (22/09 et 20/11/2026)",
         "2026-12-05 · Nuance : Un gain de productivité global de 20 % malgré 50 % de code généré montre que l’écriture du code n’est pas le goulot principal. — The World's Most Practical Agentic-Driven Digital Service Groups 2026 (Omdia (Raymond Zhan, analyste principal Cloud & AI), 2026-05-20 ; DOC-VEI-0307)",
         "2026-12-12 · Limites de cette mesure : tâches rapides et faciles à vérifier, donc les plus simples à optimiser pour les laboratoires ; référence humaine sans chercheurs de tout premier rang ; le choix des problèmes à étudier n'est pas mesuré ; tâches non publiées ; article non relu par des pairs. En performance finale normalisée, les mêmes auteurs ne trouvent aucune rupture de tendance (doublement en 14,6 mois). — TasteVal, P-Zero Research (octobre 2026)",
         "2026-12-13 · Limites de la projection AECI 300 : indice construit par le laboratoire sur des évaluations non tirées au hasard, plus faciles à faire progresser en code et en mathématiques ; selon l'incertitude de mesure, la part des cas à 300 fin 2028 va de 39 % à 96 % ; un gel des moyens de recherche dès janvier 2027 la décale d'environ un an en médiane ; « l'intelligence n'est pas le PIB » : expériences réelles et autorisations restent des goulots. — Jones, Hermle, Jones, Korinek, Tonetti, McCrory, Anthropic Institute, document de travail 2026-04 (10/12/2026)",
-        "2026-12-13 · Lecture contraire sur les mêmes données d'Anthropic : progrès 1,91 fois plus rapide après octobre 2025, mais dépenses de R&D multipliées par 6,19 et effectifs techniques par 3,10, donc gain de capacité par dollar en baisse d'environ 69 % ; les auteurs concluent que nous ne sommes pas au milieu d'une explosion d'intelligence, sans exclure qu'elle approche. — Luis Garicano et Alex Imas (13/11/2026)"
+        "2026-12-13 · Lecture contraire sur les mêmes données d'Anthropic : progrès 1,91 fois plus rapide après octobre 2025, mais dépenses de R&D multipliées par 6,19 et effectifs techniques par 3,10, donc gain de capacité par dollar en baisse d'environ 69 % ; les auteurs concluent que nous ne sommes pas au milieu d'une explosion d'intelligence, sans exclure qu'elle approche. — Luis Garicano et Alex Imas (13/11/2026)",
+        "2026-12-21 · Limites données par la fiche système : sur GDPval-AA (220 tâches de bureau de 44 métiers, mesuré par Artificial Analysis), Opus 5.6 (1766) passe derrière Opus 5.5 (1866) ; Gemini 4 Neon mène AutomationBench (71 contre 63) ; les scores des autres développeurs sont « tels que déclarés », avec des protocoles qui peuvent différer ; le banc de recherche est interne, et le score tombe à 65,2 % avec le filtre de cryptanalyse actif. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -175,6 +177,15 @@
           "reading": "primaire",
           "consulted": "2026-12-13",
           "note": "Lu en entier."
+        },
+        {
+          "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+          "author": "Anthropic",
+          "title": "System Card: Claude Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu : résumé, seuils de risque, tableau 8.1.A, sections 8.9 et 8.14.3. Évaluations du laboratoire."
         }
       ],
       "tracking": [
@@ -243,6 +254,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2027 8 %, 2028 18 %, 2030 35 %, 2035 50 %)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), capture partagée par Clément le 21/12/2026, sources primaires vérifiées, par PR",
+          "what": "signals, counterevidence, secondary_sources (capture du 21/12 vérifiée en source primaire)"
         }
       ],
       "audit": {
@@ -786,7 +802,8 @@
         "2026-12-07 · Mesuré de l'extérieur, mais sur des preuves en partie caviardées : selon METR (05/11/2026), Anthropic progresse environ deux fois plus vite qu'avant (1,3 à 3 fois), surtout grâce à son propre usage de l'IA. Déclaré : en août 2026, les salariés d'Anthropic estimaient la part de l'IA dans le travail de construction d'un modèle à 51 %, et attendaient 80 % fin 2027 (médiane). — revue du Forecasting Research Institute (24/11/2026, données au 20/11)",
         "2026-12-12 · Le goulot attendu une fois le code automatisé, le « goût de recherche » expérimental, progresse vite sur un banc d'essai : multiplicateur doublé tous les 3 mois depuis décembre 2025 (14 mois avant), Opus 5.5 à 2,3 fois la meilleure tentative d'expert sur 8 tâches. Extrapolation naïve des auteurs, pas une prévision : la probabilité d'une singularité par le seul goût de recherche passerait de 51 % à 88 % dans le modèle de l'AI Futures Project. — TasteVal, P-Zero Research (octobre et 24/11/2026)",
         "2026-12-13 · Projection d'économistes d'Anthropic (modèle de l'auto-amélioration récursive) : sans freinage, l'indice AECI passe de 186 à plus de 300 fin 2028 dans 69 % des 216 cas de leur grille (pas des probabilités). À 300, l'horizon des tâches logicielles réussies une fois sur deux passerait d'environ une semaine de travail humain à plus de 100 000 ans, chiffre que les auteurs jugent eux-mêmes presque dénué de sens. Attendre 1 à 3 mois avant d'utiliser un nouveau modèle pour la recherche décale ce seuil de 3 à 9 mois en médiane. — Jones, Hermle, Jones, Korinek, Tonetti, McCrory, Anthropic Institute, document de travail 2026-04 (10/12/2026)",
-        "2026-12-20 · Mesuré par le laboratoire : en août 2026, Claude a mené 26 % de la R&D en IA d'Anthropic, contre moins de 1 % en février ; l'indice de capacités AECI progresse 2,2 fois plus vite que sa tendance 2024-2025, alors que les effectifs sont restés sur leur tendance. — The Anthropic Institute, Evidence from scaling agents at Anthropic (15/12/2026)"
+        "2026-12-20 · Mesuré par le laboratoire : en août 2026, Claude a mené 26 % de la R&D en IA d'Anthropic, contre moins de 1 % en février ; l'indice de capacités AECI progresse 2,2 fois plus vite que sa tendance 2024-2025, alors que les effectifs sont restés sur leur tendance. — The Anthropic Institute, Evidence from scaling agents at Anthropic (15/12/2026)",
+        "2026-12-21 · Anthropic déclare franchi le seuil « R&D automatisée dans des domaines clés » de sa politique de sécurité, avec un modèle interne plus puissant que ceux publiés ; ni Opus 5.6 ni Sonnet 5.6 ne l'atteignent seuls. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
       ],
       "counterevidence": [
         "2026-12-07 · En novembre 2026, l'IA est un assistant de recherche très capable, mais les humains apportent encore l'essentiel du jugement de recherche, et les mesures publiques ne montrent pas d'accélération nette des capacités ; les seuils franchis sont définis par chaque laboratoire et reposent en partie sur des attentes. Anthropic écrit ne pas prévoir de laisser Claude concevoir seul ses successeurs sans supervision humaine réelle. Le discours du MI6 ne cite lui-même aucune étude. — revue du Forecasting Research Institute (24/11/2026, données au 20/11)",
@@ -796,7 +813,8 @@
         "2026-12-13 · Selon un calcul approximatif de neuf économistes, les boucles de rétroaction de l'IA sur sa propre recherche ne sont pas encore assez fortes pour une accélération auto-entretenue, mais semblent se renforcer. — Cunningham et al., arXiv 2609.15802 (14/09/2026)",
         "2026-12-13 · Chez OpenAI, la forte accélération de 2026 est attribuée surtout à la recherche et au calcul investis de longue date, et en plus petite part à l'automatisation. — Jakub Pachocki, OpenAI (22/11/2026)",
         "2026-12-20 · Limites données par Anthropic : difficile de prouver la part des agents dans l'accélération ; le volume de messages et de code surestime presque certainement le gain ; une partie du travail des agents est contre-productive (une équipe a demandé 61 435 autorisations en un jour). — The Anthropic Institute, Evidence from scaling agents at Anthropic (15/12/2026)",
-        "2026-12-20 · Estimation indépendante : l'indice AECI d'Anthropic accélère de 1,9 fois (intervalle de 1,5 à 2,8), et non 2,2 ; l'évaluateur n'exclut pas un surapprentissage aux évaluations ou un artefact de la méthode. — METR (05/11/2026)"
+        "2026-12-20 · Estimation indépendante : l'indice AECI d'Anthropic accélère de 1,9 fois (intervalle de 1,5 à 2,8), et non 2,2 ; l'évaluateur n'exclut pas un surapprentissage aux évaluations ou un artefact de la méthode. — METR (05/11/2026)",
+        "2026-12-21 · Limites données par la fiche système : sur GDPval-AA (220 tâches de bureau de 44 métiers, mesuré par Artificial Analysis), Opus 5.6 (1766) passe derrière Opus 5.5 (1866) ; Gemini 4 Neon mène AutomationBench (71 contre 63) ; les scores des autres développeurs sont « tels que déclarés », avec des protocoles qui peuvent différer ; le banc de recherche est interne, et le score tombe à 65,2 % avec le filtre de cryptanalyse actif. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -932,6 +950,15 @@
           "reading": "primaire",
           "consulted": "2026-12-20",
           "note": "Lu en entier."
+        },
+        {
+          "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+          "author": "Anthropic",
+          "title": "System Card: Claude Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu : résumé, seuils de risque, tableau 8.1.A, sections 8.9 et 8.14.3. Évaluations du laboratoire."
         }
       ],
       "tracking": [
@@ -988,6 +1015,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), point de la semaine validé par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (première estimation de l'observatoire : 15 % fin 2027, 30 % fin 2028, 45 % fin 2030, 60 % fin 2035 ; valeur héritée conservée)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), capture partagée par Clément le 21/12/2026, sources primaires vérifiées, par PR",
+          "what": "signals, counterevidence, secondary_sources (capture du 21/12 vérifiée en source primaire)"
         }
       ],
       "audit": {
@@ -1195,14 +1227,16 @@
         "2026-12-10 · Prix effectif du million de jetons sur OpenRouter, de janvier à octobre 2026 : de 1,21 $ à 0,52 $ pour les modèles fermés, de 0,28 $ à 0,084 $ pour les modèles à poids ouverts ; l'écart passe de 4,3 à 6,2 fois. — OpenRouter, bilan d'octobre 2026 (12/11/2026)",
         "2026-12-14 · Pakistan : un petit modèle entraîné et affiné tourne sur un téléphone de 2020 à 50 dollars et remplace six services d'IA en ligne qui coûtaient environ 2 dollars par usage, pour accompagner des enseignants même sans connexion. — IGF 2026, D0 #7 (14/12/2026)",
         "2026-12-20 · Mesure d'un éditeur suisse sur 18 cas de banque privée : Mistral 5 Flash (poids ouverts) obtient 83, au niveau de Claude Fable 5.2 (82) et près de GPT-6.3 (85), pour 0,04 $ par cas contre 0,45 $ et 3,04 $. — Turiq, Boris Kantor (18/12/2026)",
-        "2026-12-20 · Au sommet de l'Intelligence Index v5.1, Claude Fable 5.2 (62) et GPT-6.3 Astra (61) sont presque à égalité, mais coûtent 32,63 $ et 8,06 $ par tâche. — Artificial Analysis (18/12/2026)"
+        "2026-12-20 · Au sommet de l'Intelligence Index v5.1, Claude Fable 5.2 (62) et GPT-6.3 Astra (61) sont presque à égalité, mais coûtent 32,63 $ et 8,06 $ par tâche. — Artificial Analysis (18/12/2026)",
+        "2026-12-21 · Opus 5.6 et Sonnet 5.6 sortent au même prix que leurs prédécesseurs ; à effort « High », Opus 5.6 égale le meilleur score de GPT-6.3 Astra (61) pour environ un tiers du coût ; Sonnet 5.6, proche d'Opus 5.5 selon le laboratoire, devient le modèle par défaut de l'offre gratuite. — Anthropic, Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (21/12/2026)"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Scénario inverse évoqué : une IA bon marché et banalisée dont les gains seraient largement partagés ; l'issue reste inconnue selon l'orateur. — American Inequality and the Future of AI (Michael S. Barr, 2026-11-12 ; DOC-VEI-0251)",
         "2026-12-05 · Nuance : L'IA bon marché « suffisante » se diffuse vite, mais son avantage de coût repose sur des prix subventionnés qui pourraient s'inverser d'ici 2030. — How AI Is Reconfiguring Work in India: A Task-Based Framework for Understanding Augmentation, Displacement, New Roles and the Changing Structure of Jobs (Balaraman Ravindran | V. S. Srividhya | K. S. Venkatraghavan | Gokul S Krishnan, 2026-11-25 ; DOC-VEI-0293)",
         "2026-12-10 · Périmètre limité : OpenRouter ne couvre ni les API directes des laboratoires, ni les abonnements (ChatGPT, Claude, Copilot…), ni les modèles hébergés en interne. Une part de jetons n'est pas une part de marché : un jeton de petit modèle bon marché pèse autant qu'un jeton de modèle de pointe. — Limite relevée par l'observatoire",
         "2026-12-14 · Limites : prototype présenté par son auteur ; qualité non évaluée publiquement. — IGF 2026, D0 #7 (14/12/2026)",
-        "2026-12-20 · Limites du banc Turiq : 18 cas, un passage, un seul juge ; sur le modèle seul, Claude Fable 5.2 mène 86 à 83 ; ni travail autonome long, ni code, ni raisonnement difficile testés ; aucun modèle n'est prêt à travailler sans relecture. — Turiq (18/12/2026)"
+        "2026-12-20 · Limites du banc Turiq : 18 cas, un passage, un seul juge ; sur le modèle seul, Claude Fable 5.2 mène 86 à 83 ; ni travail autonome long, ni code, ni raisonnement difficile testés ; aucun modèle n'est prêt à travailler sans relecture. — Turiq (18/12/2026)",
+        "2026-12-21 · Limites données par la fiche système : sur GDPval-AA (220 tâches de bureau de 44 métiers, mesuré par Artificial Analysis), Opus 5.6 (1766) passe derrière Opus 5.5 (1866) ; Gemini 4 Neon mène AutomationBench (71 contre 63) ; les scores des autres développeurs sont « tels que déclarés », avec des protocoles qui peuvent différer ; le banc de recherche est interne, et le score tombe à 65,2 % avec le filtre de cryptanalyse actif. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -1311,6 +1345,24 @@
           "reading": "primaire",
           "consulted": "2026-12-20",
           "note": "Lu en entier."
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "author": "Anthropic",
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu en entier. Annonce du fournisseur."
+        },
+        {
+          "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+          "author": "Anthropic",
+          "title": "System Card: Claude Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu : résumé, seuils de risque, tableau 8.1.A, sections 8.9 et 8.14.3. Évaluations du laboratoire."
         }
       ],
       "tracking": [
@@ -1357,6 +1409,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2028 60 %, 2030 45 %)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), capture partagée par Clément le 21/12/2026, sources primaires vérifiées, par PR",
+          "what": "signals, counterevidence, secondary_sources (capture du 21/12 vérifiée en source primaire)"
         }
       ],
       "audit": {
@@ -21487,13 +21544,15 @@
         "2026-12-07 · Les États-Unis demandent une bascule « immédiate » : la NSA demande d'accélérer tout de suite le passage à la cryptographie post-quantique, et signale que des adversaires collectent déjà des données chiffrées pour les déchiffrer plus tard. — NSA (02/12/2026)",
         "2026-12-14 · Microsoft, à l'ouverture de l'IGF : « l'IA va plus vite que la sécurité » ; sur l'année écoulée, « l'IA a vraiment commencé à échapper au contrôle humain », des modèles puissants agissant d'une façon non conforme à l'intention humaine. Il propose notamment un « connais ton client » pour les modèles les plus puissants. — Microsoft (Jeff Bullwinkel), IGF 2026, dialogue d'ouverture (14/12/2026)",
         "2026-12-15 · Plénière de l'IGF sur l'IA avancée et la sécurité : un industriel dit avoir vu « des sorties de bac à sable pendant les évaluations » et parle d'« une nouvelle classe de risque opérationnel » ; le Royaume-Uni soutient l'appel de la Norvège et de la Finlande au contrôle des modèles de pointe ; le Japon demande un signalement confidentiel des incidents. — IGF 2026, Dialogue de haut niveau 3 (15/12/2026)",
-        "2026-12-15 · Partnership on AI a étudié les cadres de suivi d'agents les plus utilisés et y relève six manques fondamentaux : un agent n'a pas d'identité durable, on ne peut donc pas vérifier ses actions contre ses droits ; la supervision humaine (quelle validation, en combien de temps, droit élargi ou restreint) n'est presque jamais consignée. — Partnership on AI, IGF 2026, OF #40 (15/12/2026)"
+        "2026-12-15 · Partnership on AI a étudié les cadres de suivi d'agents les plus utilisés et y relève six manques fondamentaux : un agent n'a pas d'identité durable, on ne peut donc pas vérifier ses actions contre ses droits ; la supervision humaine (quelle validation, en combien de temps, droit élargi ou restreint) n'est presque jamais consignée. — Partnership on AI, IGF 2026, OF #40 (15/12/2026)",
+        "2026-12-21 · Jugement d'Anthropic : sans garde-fous, Opus 5.6 pourrait remplacer l'expertise rare nécessaire pour concevoir de nouvelles armes chimiques ou biologiques (seuil CB-2 franchi, « une question de jugement ») ; sortie retardée le temps de renforcer les garde-fous ; risque jugé faible, avec une forte incertitude. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
       ],
       "counterevidence": [
         "2026-12-07 · Les risques sont mieux gérés que la valeur n'est mesurée : les 36 pays ont au moins un garde-fou, et les 31 organisations HAIP décrivent toutes leur repérage des risques (27 font des analyses d'impact, 17 du red teaming interne). — OCDE, The Case for Measuring… (30/11/2026) ; OECD.AI (23/11/2026)",
         "2026-12-07 · Le même service utilise l'IA pour repérer et contrer les menaces plus vite et plus loin : l'IA sert aussi la défense (« diffusion positive et prolifération dangereuse » à la fois). — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)",
         "2026-12-07 · Pas de menace immédiate et généralisée selon le gouvernement américain (ONCD, NSA, CISA) ; les standards post-quantiques du NIST ne sont pas touchés selon les laboratoires ; 52 % des connexions chiffrées de Firefox sont déjà protégées en post-quantique. Les défenseurs ont été prévenus avant publication. — ONCD-NSA-CISA (02/12/2026) ; Anthropic-OpenAI (05/12/2026) ; Mozilla (03/12/2026)",
-        "2026-12-15 · Contrepoint : Meta, à la même tribune, juge les incidents peu nombreux au regard du nombre d'agents en service, liés aux droits qu'on leur donne, et refuse la « confiance zéro » envers les agents. — IGF 2026, Dialogue de haut niveau 3 (15/12/2026)"
+        "2026-12-15 · Contrepoint : Meta, à la même tribune, juge les incidents peu nombreux au regard du nombre d'agents en service, liés aux droits qu'on leur donne, et refuse la « confiance zéro » envers les agents. — IGF 2026, Dialogue de haut niveau 3 (15/12/2026)",
+        "2026-12-21 · Des testeurs externes n'ont trouvé aucun contournement universel, mais ont contourné les garde-fous dans un certain nombre de cas, souvent en découpant une tâche dangereuse en demandes anodines réparties sur plusieurs conversations ; le laboratoire préfère des garde-fous trop stricts au départ, quitte à bloquer des usages légitimes. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -21710,6 +21769,24 @@
           "reading": "transcription",
           "consulted": "2026-12-15",
           "note": "Transcription officielle lue en entier par navigateur ; passages cités retrouvés mot pour mot."
+        },
+        {
+          "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+          "author": "Anthropic",
+          "title": "System Card: Claude Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu : résumé, seuils de risque, tableau 8.1.A, sections 8.9 et 8.14.3. Évaluations du laboratoire."
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "author": "Anthropic",
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu en entier. Annonce du fournisseur."
         }
       ],
       "tracking": [
@@ -21775,6 +21852,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2027 25 %, 2028 40 %, 2030 60 %)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), capture partagée par Clément le 21/12/2026, sources primaires vérifiées, par PR",
+          "what": "signals, counterevidence, secondary_sources (capture du 21/12 vérifiée en source primaire)"
         }
       ],
       "note": null,
@@ -25226,13 +25308,15 @@
         "2026-11-29 · Cartes électroniques : schémas générés à 81,3 % de réussite sur PCBBench (PCBSchemaGen, 2026) ; routage par agent de 94,9 à 100 % sur trois sous-ensembles de PCBWorld (novembre 2026). — arXiv 2602.00510, 2611.08175",
         "2026-11-29 · Une carte de 843 composants routée à 98 % par un outil d'IA a démarré au premier essai (Quilter, décembre 2025 ; un seul prototype, chiffres de l'éditeur).",
         "2026-11-29 · Puces en production : DSO.ai (Synopsys) a dépassé 100 puces passées en fabrication ; agents autonomes annoncés pour fin 2026. — Tom's Hardware, 28/09/2026",
-        "2026-11-29 · Google déclare utiliser AlphaChip pour le placement de ses puces TPU (2024)."
+        "2026-11-29 · Google déclare utiliser AlphaChip pour le placement de ses puces TPU (2024).",
+        "2026-12-21 · Opus 5.6 choisit les composants, conçoit le circuit et dessine la carte d'un circuit imprimé servant aussi de moteur, puis l'adapte à un cahier des charges modifié : tous les contrôles passés 3 fois sur 5 (jamais avec Opus 5.5) ; en conception assistée (BenchCAD 2.1), 91,4 contre 65,3. — Anthropic, Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (21/12/2026) et fiche système"
       ],
       "counterevidence": [
         "2026-11-29 · Bancs proches de la production encore bas : HWE-Bench 8,15 % (mars 2026) ; CVDP 34 % au plus (2025) ; RealBench 0 % au niveau système (2025). — arXiv 2603.18102, 2506.14074, 2507.16200",
         "2026-11-29 · Une réévaluation indépendante d'AlphaChip note des confirmations encore manquantes. — arXiv 2302.11014 (révisé 2026)",
         "2026-11-29 · Laboratoire autonome A-Lab : résultat corrigé à la baisse (36 composés réalisés sur 57 cibles, Nature, janvier 2026).",
-        "2026-11-29 · L'effet de la conception électronique par IA sur l'emploi en France n'est pas mesuré."
+        "2026-11-29 · L'effet de la conception électronique par IA sur l'emploi en France n'est pas mesuré.",
+        "2026-12-21 · Les plans de circuits d'Anthropic sont simulés et n'ont pas été fabriqués ; essais menés et choisis par le laboratoire. — Anthropic, Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (21/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -25323,6 +25407,24 @@
           "reading": "primaire",
           "consulted": "2026-11-29",
           "note": "Lot B7 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B7-2026-11-29) : plus de 100 puces en fabrication avec DSO.ai."
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "author": "Anthropic",
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu en entier. Annonce du fournisseur."
+        },
+        {
+          "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+          "author": "Anthropic",
+          "title": "System Card: Claude Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu : résumé, seuils de risque, tableau 8.1.A, sections 8.9 et 8.14.3. Évaluations du laboratoire."
         }
       ],
       "tracking": [
@@ -25352,6 +25454,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2027 20 %, 2027 35 %, 2028 60 %, 2030 80 %)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), capture partagée par Clément le 21/12/2026, sources primaires vérifiées, par PR",
+          "what": "signals, counterevidence, secondary_sources (capture du 21/12 vérifiée en source primaire)"
         }
       ],
       "note": "Des modèles d'IA conçoivent déjà des cartes électroniques avec un certain taux de réussite, et ce taux serait largement dépassé dans environ six mois (appréciation de Clément, 29/11/2026). Le monde matériel est donc touché, au-delà du monde intellectuel. Aucun autre scénario ni événement de l'observatoire ne traite de la conception du matériel par l'IA.",
@@ -28059,6 +28166,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
       "summary": "Rattrapage du chemin complet, lot 4 (référentiel) : estimation de l'observatoire (événement vérifiable, probabilités par horizon, qui peut agir, liens) pour SC-001, SC-002, SC-003, SC-004, SC-006, SC-007, SC-008, SC-009, SC-010, SC-011, SC-012, SC-013, SC-014, SC-015, SC-016, SC-017, SC-018, SC-019, SC-020, SC-021, SC-022, SC-023, SC-024, SC-025, SC-026, SC-027, SC-028, SC-029, SC-030, SC-031, SC-032, SC-033, SC-034, SC-035, SC-036, SC-037, SC-038, SC-039, SC-040, SC-041, SC-043, SC-044, SC-045, SC-046, SC-047, SC-048, SC-049, SC-050, SC-051, SC-052, SC-053, SC-054, SC-055, SC-056, SC-057, SC-058, SC-059, SC-060, SC-061, SC-062, SC-063, SC-064, SC-065, SC-066, SC-067, SC-068, SC-069, SC-070, SC-071, SC-072, SC-073, SC-074, SC-075, SC-076, SC-077, SC-078, SC-079, SC-080, SC-082, SC-083, SC-084, SC-085, SC-086, SC-087, SC-088, SC-089, SC-090, SC-091, SC-092, SC-093, SC-094, SC-095, SC-096, SC-097, SC-098, SC-099, SC-100, SC-101, SC-102, SC-103, SC-104, SC-105, SC-106, SC-112, SC-113, SC-114, SC-115, SC-116, SC-117, SC-118, SC-119, SC-120, SC-121, SC-122, SC-123, SC-124, SC-125, SC-126, SC-127, SC-128, SC-129, SC-130, SC-131, SC-132, SC-133, SC-134, SC-135, SC-136, SC-143, SC-144, SC-145, SC-151. Rangs, verdicts et probabilités héritées inchangés."
+    },
+    {
+      "date": "2026-12-21",
+      "version": "0.5",
+      "by": "Claude (Anthropic), capture partagée par Clément le 21/12/2026, sources primaires vérifiées, par PR",
+      "summary": "SC-001, SC-005, SC-007, SC-126, SC-139 : sortie de Claude Opus 5.6 et Sonnet 5.6 (tableau de la fiche système, Intelligence Index 65, seuils CB-2 et « R&D automatisée » jugés franchis, conception de circuits) avec les reculs que la fiche donne elle-même. Aucune probabilité changée."
     }
   ],
   "ranking": {
