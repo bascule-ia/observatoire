@@ -238,6 +238,11 @@
           "date": "2026-12-13",
           "by": "Claude (Anthropic), vérification demandée par Clément le 13/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (projection AECI 300 fin 2028 et lectures contraires)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2027 8 %, 2028 18 %, 2030 35 %, 2035 50 %)"
         }
       ],
       "audit": {
@@ -253,6 +258,33 @@
         "ranking_value": 100.0,
         "polarity": "mix",
         "note": "Méthode publique (modèle de calendrier), auteurs sans intérêt commercial, bilan vérifiable du texte de 2021 de Kokotajlo. Deux fins possibles (course ou ralentissement)."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2027-12-31": 0.08,
+          "2028-12-31": 0.18,
+          "2030-12-31": 0.35,
+          "2035-12-31": 0.5
+        },
+        "related": [
+          "SC-005",
+          "SC-002",
+          "SC-098",
+          "SC-146"
+        ],
+        "event": "D'ici la date indiquée, un évaluateur indépendant (METR, institut public de sûreté de l'IA) conclut qu'un système d'IA mène seul la recherche en IA mieux que les meilleurs chercheurs humains, sur des projets complets et pas seulement des tâches isolées.",
+        "event_en": "By the date shown, an independent evaluator (METR, a public AI safety institute) concludes that an AI system conducts AI research on its own better than the best human researchers, on complete projects and not only isolated tasks.",
+        "why": "Pourquoi ces chiffres, plus bas que les 50 % de mai 2027 des auteurs : METR mesure une accélération réelle de la recherche dans un laboratoire (1,3 à 3 fois), mais juge Opus 5.5 « peu susceptible » d'automatiser entièrement la R&D en IA, et le « goût » de chercheur reste en retrait. Un chercheur surhumain est un seuil plus haut que l'IA qui mène la moitié de la recherche (SC-005 : 15 % fin 2027).",
+        "why_en": "Why these figures, lower than the authors' 50% by May 2027: METR measures a real speed-up of research inside one lab (1.3 to 3 times), but judges Opus 5.5 'unlikely' to fully automate AI R&D, and research taste still lags. A superhuman researcher is a higher bar than AI running half of research (SC-005: 15% by end 2027).",
+        "raise_if": "Ce qui ferait monter : une mesure indépendante d'un doublement de la vitesse de progrès d'un laboratoire tous les quelques mois ; un modèle qui propose et mène seul une avancée reconnue par les pairs.",
+        "raise_if_en": "What would raise them: an independent measurement of a lab's rate of progress doubling every few months; a model that proposes and carries out on its own an advance recognised by peers.",
+        "lower_if": "Ce qui ferait baisser : des évaluations où le jugement de recherche stagne malgré des modèles plus grands ; une limite de calcul ou d'électricité qui freine l'entraînement.",
+        "lower_if_en": "What would lower them: evaluations where research judgement stalls despite bigger models; a compute or electricity limit that slows training.",
+        "actors": "Qui peut agir : les laboratoires (publier leurs mesures internes d'accélération), les instituts publics de sûreté (évaluer avant déploiement), les États (exiger ces évaluations pour les modèles de pointe), les chercheurs (proposer des tests de recherche complète).",
+        "actors_en": "Who can act: labs (publish their internal speed-up measurements), public safety institutes (evaluate before deployment), governments (require these evaluations for frontier models), researchers (design tests of complete research).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -317,6 +349,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2027 25 %, 2029 55 %, 2035 75 %)"
         }
       ],
       "audit": {
@@ -332,6 +369,32 @@
         "ranking_value": 83.3,
         "polarity": "mix",
         "note": "Bilan public et ancien, discuté (autoévaluation favorable, relectures externes plus sévères). Employé de Google."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2027-12-31": 0.25,
+          "2029-12-31": 0.55,
+          "2035-12-31": 0.75
+        },
+        "related": [
+          "SC-001",
+          "SC-106",
+          "SC-099",
+          "SC-138"
+        ],
+        "event": "D'ici la date indiquée, une IA réussit, dans un protocole public et documenté, un test de Turing exigeant : au moins deux heures d'entretien par des juges experts, comparée à des humains, et jugée humaine au moins aussi souvent qu'eux. La « singularité » de 2045 n'est pas mesurable et n'est pas chiffrée.",
+        "event_en": "By the date shown, an AI passes, in a public and documented protocol, a demanding Turing test: at least two hours of interviews by expert judges, compared with humans, and judged human at least as often as they are. The 2045 'singularity' is not measurable and is not given a figure.",
+        "why": "Pourquoi ces chiffres : les modèles de 2025-2026 trompent déjà des juges sur des échanges courts ; le frein n'est plus la capacité mais l'organisation d'un test long et rigoureux, que personne n'a encore tenu dans les règles du pari Kurzweil–Kapor.",
+        "why_en": "Why these figures: 2025-2026 models already fool judges in short exchanges; the brake is no longer capability but organising a long and rigorous test, which nobody has yet run under the rules of the Kurzweil–Kapor bet.",
+        "raise_if": "Ce qui ferait monter : un laboratoire universitaire ou une fondation qui finance un test long, avec juges experts et protocole publié.",
+        "raise_if_en": "What would raise them: a university lab or foundation funding a long test, with expert judges and a published protocol.",
+        "lower_if": "Ce qui ferait baisser : des juges experts qui démasquent régulièrement les IA sur la durée (mémoire, cohérence, vécu).",
+        "lower_if_en": "What would lower them: expert judges who regularly unmask AIs over time (memory, consistency, lived experience).",
+        "actors": "Qui peut agir : les chercheurs et les fondations (organiser le test), les régulateurs (obliger l'IA à se déclarer comme telle, ce que le test rend d'autant plus nécessaire), les plateformes (signaler les comptes automatisés).",
+        "actors_en": "Who can act: researchers and foundations (organise the test), regulators (require AI to declare itself as such, which the test makes all the more necessary), platforms (flag automated accounts).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -408,6 +471,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 10 %, 2030 35 %, 2035 60 %)"
         }
       ],
       "audit": {
@@ -423,6 +491,32 @@
         "ranking_value": 71.7,
         "polarity": "neg",
         "note": "Raisonnement public (ordres de grandeur), aucun bilan, intérêt direct : l'auteur a fondé un fonds d'investissement du même nom."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.1,
+          "2030-12-31": 0.35,
+          "2035-12-31": 0.6
+        },
+        "related": [
+          "SC-061",
+          "SC-066",
+          "SC-055",
+          "SC-140"
+        ],
+        "event": "D'ici la date indiquée, un ensemble de calcul d'IA d'au moins 10 gigawatts est en service (pas seulement annoncé) pour un même acteur sur un même site ou réseau d'entraînement, aux États-Unis, en Chine ou ailleurs.",
+        "event_en": "By the date shown, an AI compute complex of at least 10 gigawatts is in service (not merely announced) for a single player on one site or training network, in the United States, China or elsewhere.",
+        "why": "Pourquoi ces chiffres : les plus grands campus annoncés visent 5 GW et plus, et l'investissement des géants dépasse 700 milliards de dollars par an ; mais l'électricité raccordée suit mal (14 GW réservés contre 0,77 GW raccordés dans un exemple suivi par l'observatoire) et les data centers chinois sont en partie sous-utilisés.",
+        "why_en": "Why these figures: the largest announced campuses target 5 GW and more, and the giants' investment exceeds 700 billion dollars a year; but connected electricity lags (14 GW reserved against 0.77 GW connected in one case tracked by the observatory) and Chinese data centres are partly under-used.",
+        "raise_if": "Ce qui ferait monter : des raccordements électriques accélérés par décision publique ; des centrales dédiées (nucléaire, gaz) mises en service près des campus.",
+        "raise_if_en": "What would raise them: grid connections accelerated by public decision; dedicated power plants (nuclear, gas) brought into service next to campuses.",
+        "lower_if": "Ce qui ferait baisser : un retournement de l'investissement (SC-115) ; des gains d'efficacité qui rendent les très grands campus inutiles ; des refus locaux d'implantation.",
+        "lower_if_en": "What would lower them: a reversal in investment (SC-115); efficiency gains that make very large campuses unnecessary; local refusals to host them.",
+        "actors": "Qui peut agir : les États (contrôles à l'exportation, raccordements, conditions d'implantation), les gestionnaires de réseau, les collectivités (accepter ou non un campus), les investisseurs (financer ou freiner la course).",
+        "actors_en": "Who can act: governments (export controls, grid connections, siting conditions), grid operators, local authorities (accept a campus or not), investors (fund or slow the race).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -603,6 +697,11 @@
           "date": "2026-12-08",
           "by": "Claude (Anthropic), vérification demandée par Clément le 08/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (preuves mathématiques obtenues avec Claude)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 5 %, 2035 20 %, 2040 35 %)"
         }
       ],
       "audit": {
@@ -618,6 +717,32 @@
         "ranking_value": 58.3,
         "polarity": "pos",
         "note": "Conflit d'intérêts à signaler : l'auteur dirige Anthropic, qui fabrique Claude, l'agent qui fait cet audit. Raisonnement public, pas de modèle chiffré."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.05,
+          "2035-12-31": 0.2,
+          "2040-12-31": 0.35
+        },
+        "related": [
+          "SC-036",
+          "SC-082",
+          "SC-031",
+          "SC-090"
+        ],
+        "event": "D'ici la date indiquée, l'agence américaine du médicament (FDA) approuve en une année au moins 100 nouvelles molécules, soit environ le double de la moyenne 2015-2024 (près de 50 par an), signe d'une biologie réellement « compressée ».",
+        "event_en": "By the date shown, the US Food and Drug Administration approves at least 100 new molecular entities in a single year, about double the 2015-2024 average (close to 50 a year), a sign of genuinely 'compressed' biology.",
+        "why": "Pourquoi ces chiffres : l'IA accélère la découverte (cibles, molécules, et des annonces de problèmes mathématiques résolus, non vérifiées), mais les essais cliniques, la fabrication et la validation réglementaire prennent encore des années ; une partie des travaux montre aussi que l'IA approfondit plus qu'elle n'élargit la frontière.",
+        "why_en": "Why these figures: AI speeds up discovery (targets, molecules, and announcements of solved mathematical problems, not verified), but clinical trials, manufacturing and regulatory validation still take years; some studies also show AI deepening rather than extending the frontier.",
+        "raise_if": "Ce qui ferait monter : des essais cliniques plus courts acceptés par les agences grâce à la simulation ; des taux de succès en phase 2 nettement plus hauts pour les molécules issues de l'IA.",
+        "raise_if_en": "What would raise them: shorter clinical trials accepted by agencies thanks to simulation; clearly higher phase 2 success rates for AI-derived molecules.",
+        "lower_if": "Ce qui ferait baisser : des molécules issues de l'IA qui échouent en phase 2 autant que les autres ; une capacité d'essais cliniques saturée.",
+        "lower_if_en": "What would lower them: AI-derived molecules failing in phase 2 as often as others; saturated clinical trial capacity.",
+        "actors": "Qui peut agir : les agences du médicament (adapter la preuve demandée), les laboratoires pharmaceutiques et académiques, les financeurs publics de la recherche, les patients (participation aux essais).",
+        "actors_en": "Who can act: medicines agencies (adapt the evidence required), pharmaceutical and academic labs, public research funders, patients (trial participation).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -990,6 +1115,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 10 %, 2030 20 %, 2035 40 %)"
         }
       ],
       "audit": {
@@ -1005,6 +1135,32 @@
         "ranking_value": 64.2,
         "polarity": "mix",
         "note": "Prix Turing, argumentation publique ; intérêt pour sa propre architecture (départ de Meta pour fonder une société, fin 2025)."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.1,
+          "2030-12-31": 0.2,
+          "2035-12-31": 0.4
+        },
+        "related": [
+          "SC-010",
+          "SC-009",
+          "SC-001",
+          "SC-008"
+        ],
+        "event": "D'ici la date indiquée, le modèle en tête des classements indépendants (Epoch AI, LMArena ou équivalent) n'est plus principalement un grand modèle de langage qui prédit le mot suivant, mais repose sur une autre architecture (modèle du monde, JEPA ou autre).",
+        "event_en": "By the date shown, the model at the top of independent rankings (Epoch AI, LMArena or equivalent) is no longer mainly a large language model predicting the next word, but rests on another architecture (world model, JEPA or other).",
+        "why": "Pourquoi ces chiffres : les modèles de langage continuent de progresser en 2026 (code, mathématiques, agents) et intègrent déjà images, sons et raisonnement ; un remplacement complet exigerait qu'une autre approche les dépasse sur leur propre terrain. Les hybrides sont plus probables qu'une rupture nette.",
+        "why_en": "Why these figures: language models keep improving in 2026 (code, mathematics, agents) and already integrate images, sound and reasoning; full replacement would require another approach to beat them on their own ground. Hybrids are more likely than a clean break.",
+        "raise_if": "Ce qui ferait monter : un plafonnement mesuré des modèles de langage (SC-010) ; un modèle du monde qui bat les meilleurs sur la planification ou la robotique.",
+        "raise_if_en": "What would raise them: a measured plateau of language models (SC-010); a world model that beats the best on planning or robotics.",
+        "lower_if": "Ce qui ferait baisser : la poursuite de la tendance de METR (tâches de plus en plus longues) avec la même architecture.",
+        "lower_if_en": "What would lower them: METR's trend (ever longer tasks) continuing with the same architecture.",
+        "actors": "Qui peut agir : les financeurs de la recherche (ne pas tout miser sur une architecture), les laboratoires, les évaluateurs indépendants (tester ce que les modèles ne savent pas faire).",
+        "actors_en": "Who can act: research funders (not betting everything on one architecture), labs, independent evaluators (test what models cannot do).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -1196,6 +1352,11 @@
           "date": "2026-12-20",
           "by": "Claude (Anthropic), captures partagées par Clément le 20/12/2026, sources primaires vérifiées, par PR",
           "what": "signals, counterevidence, secondary_sources (captures du 20/12 vérifiées en source primaire)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 60 %, 2030 45 %)"
         }
       ],
       "audit": {
@@ -1211,6 +1372,31 @@
         "ranking_value": 76.7,
         "polarity": "mix",
         "note": "Tendance de coût vérifiable ; intérêt direct (PDG d'OpenAI)."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.6,
+          "2030-12-31": 0.45
+        },
+        "related": [
+          "SC-027",
+          "SC-028",
+          "SC-026",
+          "SC-016"
+        ],
+        "event": "Jusqu'à la date indiquée, le prix d'un niveau de capacité donné (même score sur un test de référence) continue de baisser d'au moins dix fois par an en moyenne, selon les relevés d'Epoch AI ou d'un organisme équivalent.",
+        "event_en": "Up to the date shown, the price of a given capability level (same score on a reference test) keeps falling by at least ten times a year on average, according to Epoch AI or an equivalent body.",
+        "why": "Pourquoi ces chiffres : la baisse observée depuis 2023 va de 9 à plusieurs centaines de fois par an selon le niveau, et les petits modèles ouverts (DeepSeek V4.1 Flash, mémoire divisée par 4) l'entretiennent ; mais plus on avance, plus les gains faciles s'épuisent, et le prix de l'électricité et des puces peut remonter.",
+        "why_en": "Why these figures: the decline observed since 2023 ranges from 9 to several hundred times a year depending on the level, and small open models (DeepSeek V4.1 Flash, memory divided by 4) sustain it; but the further it goes, the more the easy gains run out, and electricity and chip prices may rise.",
+        "raise_if": "Ce qui ferait monter : de nouveaux gains d'efficacité (distillation, puces spécialisées, calcul en mémoire, SC-168) ; une concurrence vive des modèles ouverts.",
+        "raise_if_en": "What would raise them: new efficiency gains (distillation, specialised chips, in-memory computing, SC-168); strong competition from open models.",
+        "lower_if": "Ce qui ferait baisser : une pénurie de puces ou d'électricité ; une concentration du marché qui maintient les prix.",
+        "lower_if_en": "What would lower them: a chip or electricity shortage; market concentration that keeps prices up.",
+        "actors": "Qui peut agir : les autorités de la concurrence (garder le marché ouvert), les entreprises clientes (mettre les fournisseurs en concurrence), les éditeurs de modèles ouverts, les États (énergie).",
+        "actors_en": "Who can act: competition authorities (keep the market open), client companies (make suppliers compete), open model publishers, governments (energy).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -1548,6 +1734,11 @@
           "date": "2026-12-20",
           "by": "Claude (Anthropic), captures partagées par Clément le 20/12/2026, sources primaires vérifiées, par PR",
           "what": "signals, counterevidence, secondary_sources (captures du 20/12 vérifiées en source primaire)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2027 30 %, 2028 55 %, 2030 75 %)"
         }
       ],
       "audit": {
@@ -1563,6 +1754,32 @@
         "ranking_value": 100.0,
         "polarity": "mix",
         "note": "Méthode et données publiques, organisme à but non lucratif, mesures répétées."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2027-12-31": 0.3,
+          "2028-12-31": 0.55,
+          "2030-12-31": 0.75
+        },
+        "related": [
+          "SC-021",
+          "SC-024",
+          "SC-146",
+          "SC-122"
+        ],
+        "event": "D'ici la date indiquée, METR (ou un évaluateur équivalent) mesure qu'un agent réussit une fois sur deux des tâches qui demandent à un professionnel environ un mois de travail (160 heures).",
+        "event_en": "By the date shown, METR (or an equivalent evaluator) measures that an agent succeeds half the time at tasks that take a professional about a month of work (160 hours).",
+        "why": "Pourquoi ces chiffres : la durée des tâches réussies double environ tous les 7 mois depuis 2019, plus vite encore depuis 2024 ; il reste environ trois doublements à faire. Limite : les tests de METR approchent de la saturation et les tâches longues réelles sont plus désordonnées que les tâches mesurées.",
+        "why_en": "Why these figures: the length of tasks completed has doubled about every 7 months since 2019, faster still since 2024; about three doublings remain. Limit: METR's tests are nearing saturation and real long tasks are messier than measured ones.",
+        "raise_if": "Ce qui ferait monter : un doublement plus rapide mesuré sur la dernière année ; des agents qui tiennent plusieurs jours en entreprise sans reprise humaine.",
+        "raise_if_en": "What would raise them: a faster doubling measured over the last year; agents that run for several days in companies without human takeover.",
+        "lower_if": "Ce qui ferait baisser : un ralentissement de la tendance (SC-010) ; des erreurs qui s'accumulent sur les tâches longues.",
+        "lower_if_en": "What would lower them: a slowdown in the trend (SC-010); errors that accumulate on long tasks.",
+        "actors": "Qui peut agir : les entreprises (décider quelles tâches confier, avec quel contrôle humain), les évaluateurs (tests de tâches longues réelles), les régulateurs (responsabilité des actes d'un agent), les salariés et leurs représentants.",
+        "actors_en": "Who can act: companies (decide which tasks to delegate, with what human control), evaluators (tests of real long tasks), regulators (liability for an agent's acts), employees and their representatives.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -1627,6 +1844,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 10 %, 2030 30 %, 2035 60 %)"
         }
       ],
       "audit": {
@@ -1642,6 +1864,32 @@
         "ranking_value": 60.8,
         "polarity": "mix",
         "note": "Prix Nobel, réalisations vérifiables (AlphaFold) ; intérêt direct (Google)."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.1,
+          "2030-12-31": 0.3,
+          "2035-12-31": 0.6
+        },
+        "related": [
+          "SC-041",
+          "SC-050",
+          "SC-043",
+          "SC-139"
+        ],
+        "event": "D'ici la date indiquée, un robot piloté par un modèle généraliste réalise sans téléopération, dans des logements qu'il ne connaît pas, au moins 80 % d'une batterie publique de tâches ménagères, évaluée par un tiers.",
+        "event_en": "By the date shown, a robot driven by a general model completes without teleoperation, in homes it does not know, at least 80% of a public set of household tasks, assessed by a third party.",
+        "why": "Pourquoi ces chiffres : les modèles « vision-langage-action » progressent vite en laboratoire et 5 millions de robots industriels tournent déjà (IFR 2026), mais les démonstrations de robots domestiques restent souvent téléopérées ou mises en scène ; la fiabilité dans un lieu inconnu est le vrai seuil.",
+        "why_en": "Why these figures: 'vision-language-action' models progress fast in the lab and 5 million industrial robots are already running (IFR 2026), but home robot demonstrations are often teleoperated or staged; reliability in an unknown place is the real threshold.",
+        "raise_if": "Ce qui ferait monter : un test public de ce type (comme les tests de METR pour le logiciel) ; une baisse rapide du prix des humanoïdes.",
+        "raise_if_en": "What would raise them: a public test of this kind (like METR's tests for software); a fast fall in humanoid prices.",
+        "lower_if": "Ce qui ferait baisser : des taux d'échec élevés hors laboratoire ; des accidents qui freinent l'entrée dans les foyers.",
+        "lower_if_en": "What would lower them: high failure rates outside the lab; accidents that slow entry into homes.",
+        "actors": "Qui peut agir : les fabricants (publier des tests indépendants, sans téléopération cachée), les normalisateurs (sécurité des robots au contact des personnes), les assureurs, les pouvoirs publics (aide à domicile, dépendance).",
+        "actors_en": "Who can act: manufacturers (publish independent tests, without hidden teleoperation), standards bodies (safety of robots near people), insurers, public authorities (home care, dependency).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -1757,6 +2005,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), balayage du 24/11/2026 par PR",
           "what": "secondary_sources, tracking (balayage)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 15 %, 2030 25 %)"
         }
       ],
       "reference_lead_original": "OCDE",
@@ -1773,6 +2026,31 @@
         "ranking_value": 78.3,
         "polarity": "mix",
         "note": "Thèse argumentée et publique ; bilan discuté (l'auteur reconnaît des progrès qu'il n'avait pas prévus)."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.15,
+          "2030-12-31": 0.25
+        },
+        "related": [
+          "SC-006",
+          "SC-114",
+          "SC-013",
+          "SC-115"
+        ],
+        "event": "D'ici la date indiquée, deux années de suite, la meilleure note d'un modèle sur un indice de capacités indépendant (Epoch Capabilities Index ou équivalent) progresse moins de la moitié de son rythme 2023-2025.",
+        "event_en": "By the date shown, for two years in a row, the best model score on an independent capability index (Epoch Capabilities Index or equivalent) grows at less than half its 2023-2025 pace.",
+        "why": "Pourquoi ces chiffres : la fin du stock de textes humains et le coût croissant de l'entraînement sont réels, mais l'apprentissage par renforcement, les données synthétiques et le raisonnement ont pris le relais en 2025-2026 ; la diffusion lente dans les administrations (moins de 15 % en douane en Asie-Pacifique) est un ralentissement de l'usage, pas des capacités.",
+        "why_en": "Why these figures: the exhaustion of human text and the rising cost of training are real, but reinforcement learning, synthetic data and reasoning took over in 2025-2026; slow diffusion in administrations (under 15% in customs in Asia-Pacific) is a slowdown in use, not in capabilities.",
+        "raise_if": "Ce qui ferait monter : plusieurs grands modèles décevants de suite ; un retournement de l'investissement (SC-115) ; une limite d'électricité (SC-055).",
+        "raise_if_en": "What would raise them: several disappointing major models in a row; a reversal in investment (SC-115); an electricity limit (SC-055).",
+        "lower_if": "Ce qui ferait baisser : la poursuite de la tendance de METR ; un saut de capacités attribué à une nouvelle méthode.",
+        "lower_if_en": "What would lower them: METR's trend continuing; a capability jump attributed to a new method.",
+        "actors": "Qui peut agir : les évaluateurs indépendants (suivre les capacités, pas les annonces), les investisseurs (ne pas parier sur une seule trajectoire), les décideurs publics (préparer les deux cas, accélération et palier).",
+        "actors_en": "Who can act: independent evaluators (track capabilities, not announcements), investors (do not bet on a single path), public decision-makers (prepare for both cases, acceleration and plateau).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -13453,6 +13731,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 15 %, 2030 30 %, 2032 50 %, 2035 65 %)"
         }
       ],
       "note": "Distribution publiée par la plateforme ; à relever à date fixe.",
@@ -13469,6 +13752,33 @@
         "ranking_value": 91.7,
         "polarity": "mix",
         "note": "Prévision collective, bilan public des prévisionnistes."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.15,
+          "2030-12-31": 0.3,
+          "2032-12-31": 0.5,
+          "2035-12-31": 0.65
+        },
+        "related": [
+          "SC-002",
+          "SC-001",
+          "SC-009",
+          "SC-005"
+        ],
+        "event": "D'ici la date indiquée, la question 5121 de Metaculus (« Date d'arrivée d'une IA générale », critères de test publiés) est résolue positivement.",
+        "event_en": "By the date shown, Metaculus question 5121 ('Date of artificial general intelligence', published test criteria) resolves positive.",
+        "why": "Pourquoi ces chiffres : ils restent proches de la médiane des prévisionnistes (2031-2032) ; les critères mêlent conversation, robotique et tests académiques, et la robotique (SC-009) reste la partie la plus lente.",
+        "why_en": "Why these figures: they stay close to the forecasters' median (2031-2032); the criteria combine conversation, robotics and academic tests, and robotics (SC-009) remains the slowest part.",
+        "raise_if": "Ce qui ferait monter : un robot qui passe le volet physique des critères ; une baisse rapide de la médiane collective.",
+        "raise_if_en": "What would raise them: a robot passing the physical part of the criteria; a fast fall in the collective median.",
+        "lower_if": "Ce qui ferait baisser : un plafonnement mesuré (SC-010) ; une remise en cause des critères par les prévisionnistes.",
+        "lower_if_en": "What would lower them: a measured plateau (SC-010); forecasters challenging the criteria.",
+        "actors": "Qui peut agir : les prévisionnistes et évaluateurs (clarifier les critères), les décideurs publics (se préparer à la médiane plutôt qu'à une date unique), les laboratoires (publier des résultats vérifiables).",
+        "actors_en": "Who can act: forecasters and evaluators (clarify criteria), public decision-makers (prepare for the median rather than a single date), labs (publish verifiable results).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -18255,6 +18565,11 @@
           "date": "2026-12-15",
           "by": "Claude (Anthropic), ajout demandé par Clément le 15/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (IGF 2026, Nairobi, journées du 14 et 15/12)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2027 25 %, 2028 40 %, 2030 60 %)"
         }
       ],
       "note": null,
@@ -18271,6 +18586,32 @@
         "polarity": "neg",
         "note": "Synthèse scientifique internationale, sans recommandation politique.",
         "ranking_value": 95.0
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2027-12-31": 0.25,
+          "2028-12-31": 0.4,
+          "2030-12-31": 0.6
+        },
+        "related": [
+          "SC-151",
+          "SC-098",
+          "SC-094",
+          "SC-030"
+        ],
+        "event": "D'ici la date indiquée, un gouvernement ou une agence officielle attribue publiquement à une cyberattaque ou à un détournement assisté par IA un incident d'au moins un milliard de dollars de dommages ou une coupure d'une infrastructure critique.",
+        "event_en": "By the date shown, a government or official agency publicly attributes to an AI-assisted cyberattack or misuse an incident causing at least one billion dollars of damage or an outage of critical infrastructure.",
+        "why": "Pourquoi ces chiffres : les capacités offensives progressent (outils biologiques détournables : 23 % des plus performants, 3 % protégés ; attaques assistées déjà documentées), et le Conseil de stabilité financière reconnaît le retard de la gestion des risques des agents ; le frein est l'attribution officielle, lente et prudente.",
+        "why_en": "Why these figures: offensive capabilities are progressing (misusable biological tools: 23% of the best, 3% protected; assisted attacks already documented), and the Financial Stability Board acknowledges that agent risk management lags; the brake is official attribution, slow and cautious.",
+        "raise_if": "Ce qui ferait monter : une faille massive découverte et exploitée par IA (voir SC-151) ; des agents autonomes utilisés par des groupes criminels.",
+        "raise_if_en": "What would raise them: a massive flaw found and exploited by AI (see SC-151); autonomous agents used by criminal groups.",
+        "lower_if": "Ce qui ferait baisser : des défenses elles aussi automatisées qui gagnent la course ; des évaluations avant déploiement rendues obligatoires.",
+        "lower_if_en": "What would lower them: defences, also automated, that win the race; pre-deployment evaluations made mandatory.",
+        "actors": "Qui peut agir : les agences de cybersécurité (ANSSI, CISA…), les opérateurs d'infrastructures critiques, les laboratoires (protéger les modèles, filtrer les usages), les régulateurs financiers, les assureurs.",
+        "actors_en": "Who can act: cybersecurity agencies (ANSSI, CISA…), critical infrastructure operators, labs (secure models, filter uses), financial regulators, insurers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -23644,7 +23985,13 @@
         "date": "2026-12-07",
         "by": "Claude (Anthropic), scénario dédié décidé par Clément le 07/12/2026, par PR"
       },
-      "changes": [],
+      "changes": [
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2027 15 %, 2028 25 %, 2030 35 %)"
+        }
+      ],
       "note": "Ce que cela voudrait dire si la faille est réelle et s'étend : les secrets chiffrés aujourd'hui (santé, défense, affaires) deviennent lisibles demain ; les certificats qui authentifient banques, paiements et services publics doivent être remplacés ; une partie du matériel (cartes, objets connectés, équipements industriels) dont la cryptographie ne se met pas à jour devient à changer. À l'inverse, la migration post-quantique, déjà engagée, en sort accélérée. Probabilité : non mesurable tant que l'algorithme n'est pas nommé. Lié à SC-126 (capacités et risques), SC-094 (fragilité systémique), SC-067 (surveillance) et SC-143 (confiance bancaire).",
       "audit": {
         "date": "2026-12-07",
@@ -23659,6 +24006,32 @@
         "ranking_value": 64.2,
         "polarity": "mix",
         "note": "Sources primaires concordantes (deux laboratoires, trois agences américaines, deux navigateurs), mais déclaratives : aucune mesure publique de la faille. Défavorable pour la confidentialité passée, favorable pour l'accélération de la migration."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2027-12-31": 0.15,
+          "2028-12-31": 0.25,
+          "2030-12-31": 0.35
+        },
+        "related": [
+          "SC-126",
+          "SC-143",
+          "SC-094",
+          "SC-067"
+        ],
+        "event": "D'ici la date indiquée, une faiblesse trouvée avec l'IA dans un algorithme à clé publique très utilisé (RSA, courbes elliptiques P-256 ou équivalent) est publiée et confirmée par le NIST, l'ANSSI ou la NSA, avec une recommandation d'abandon accéléré.",
+        "event_en": "By the date shown, a weakness found with AI in a widely used public-key algorithm (RSA, P-256 elliptic curves or equivalent) is published and confirmed by NIST, ANSSI or NSA, with a recommendation for accelerated retirement.",
+        "why": "Pourquoi ces chiffres : Anthropic et OpenAI déclarent chacun avoir trouvé des faiblesses mathématiques et migrent leurs propres systèmes, mais l'algorithme visé n'est pas nommé ; le gouvernement américain ne voit pas de menace immédiate, et les standards post-quantiques ne sont pas touchés selon les laboratoires.",
+        "why_en": "Why these figures: Anthropic and OpenAI each say they found mathematical weaknesses and are migrating their own systems, but the targeted algorithm is not named; the US government sees no immediate threat, and post-quantum standards are not affected according to the labs.",
+        "raise_if": "Ce qui ferait monter : la publication de la méthode ; une alerte d'urgence d'une agence ; une migration accélérée imposée aux banques.",
+        "raise_if_en": "What would raise them: publication of the method; an emergency alert from an agency; an accelerated migration imposed on banks.",
+        "lower_if": "Ce qui ferait baisser : une revue indépendante qui juge la faiblesse marginale ou limitée à des paramètres faibles.",
+        "lower_if_en": "What would lower them: an independent review judging the weakness marginal or limited to weak parameters.",
+        "actors": "Qui peut agir : les agences de sécurité (NIST, ANSSI, BSI), les banques et opérateurs (migrer vers le post-quantique sans attendre), les éditeurs de navigateurs et de systèmes, les laboratoires (divulgation coordonnée).",
+        "actors_en": "Who can act: security agencies (NIST, ANSSI, BSI), banks and operators (migrate to post-quantum without waiting), browser and system vendors, labs (coordinated disclosure).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     }
   ],
@@ -24081,6 +24454,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
       "summary": "Rattrapage du chemin complet : estimation de l'observatoire (événement vérifiable, probabilités par horizon, qui peut agir, liens) pour les 16 hypothèses de Clément SC-107, SC-108, SC-109, SC-110, SC-111, SC-137, SC-138, SC-139, SC-140, SC-141, SC-142, SC-146, SC-147, SC-148, SC-149, SC-150. Rangs, verdicts et probabilités héritées inchangés."
+    },
+    {
+      "date": "2026-12-21",
+      "version": "0.5",
+      "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+      "summary": "Rattrapage du chemin complet, lot 4 (référentiel) : estimation de l'observatoire (événement vérifiable, probabilités par horizon, qui peut agir, liens) pour SC-001, SC-002, SC-003, SC-004, SC-006, SC-007, SC-008, SC-009, SC-010, SC-106, SC-126, SC-151. Rangs, verdicts et probabilités héritées inchangés."
     }
   ],
   "ranking": {
