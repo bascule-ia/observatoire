@@ -47,7 +47,8 @@
    "CAPACITES-IA-2026-12-13",
    "IGF-NAIROBI-2026-12-15",
    "CAPACITES-IA-2026-12-20",
-   "TRAVAIL-IA-2026-12-21"
+   "TRAVAIL-IA-2026-12-21",
+   "EMPLOI-USAGE-CONFIANCE-2026-12-21"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -415,6 +416,14 @@
     "objet": "Mannequins générés par IA dans la mode en ligne (BFM Tech du 21/12, d'après le Guardian du 19/12).",
     "controle_des_passages": {
      "passage retrouvé": 5
+    }
+   },
+   {
+    "date": "2026-12-21",
+    "famille": "EMPLOI-USAGE-CONFIANCE-2026-12-21",
+    "objet": "Point de la semaine du 21/12 : Dorn et al. (chômage suisse), OCDE 2026 (via presse), SB 951 (via analyse juridique), OpinionWay pour Cegid, IGF-IGAS-IGA, Université de Melbourne et KPMG.",
+    "controle_des_passages": {
+     "passage retrouvé": 32
     }
    }
   ]
@@ -11781,6 +11790,162 @@
    "date_derniere_verification": "2026-12-21",
    "familles_de_veille": "TRAVAIL-IA-2026-12-21",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0450",
+   "titre": "Generative AI and Unemployment",
+   "auteurs": "David Dorn | Giulian Etingin-Frati | Jeremias Klaeui | Andreas I. Mueller | Michael Siegenthaler",
+   "institutions": "Université de Zurich | KOF, EPF de Zurich | CREST-ENSAE",
+   "date_publication": "2026-12-11",
+   "url": "https://www.urpp-equality.uzh.ch/dam/jcr:c3eb31e1-95cf-40d9-91d2-8b696fcb51a9/105_DEKMS-Unemployment.pdf",
+   "doi": "",
+   "type": "document de travail universitaire (URPP Equality of Opportunity n° 105, non relu par des pairs)",
+   "langue": "anglais",
+   "perimetre_geographique": "Suisse",
+   "methodologie": "Registres de l'assurance chômage suisse (SECO), stocks et flux par métier et secteur, novembre 2017 à octobre 2026 ; comparaison de métiers plus ou moins exposés à l'IA générative dans un même secteur (étude d'événement) ; adoption de l'IA par secteur tirée des enquêtes d'entreprises du KOF pour passer d'un effet relatif à un effet en niveau.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré, effet relatif] Depuis ChatGPT, le chômage des métiers au 90e centile d'exposition a progressé d'environ 44 % de plus qu'au 10e centile ; effet plus fort chez les diplômés de l'université et dans les secteurs qui adoptent le plus l'IA ; deux tiers par plus d'entrées au chômage. [estimé, sous hypothèse] +0,8 point de taux de chômage, plus de la moitié de la hausse du chômage privé, sans signe de plafonnement.",
+   "limites_methodologiques": "Document de travail provisoire ; l'effet en niveau suppose qu'il n'y a aucun effet dans les secteurs qui n'adoptent pas l'IA ; la méthode ne permet pas qu'une même exposition fasse monter le chômage dans certains cas et baisser dans d'autres ; pays à fort usage de l'IA et faible protection de l'emploi, donc non transposable tel quel.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-102 | SC-112 | SC-118 | SC-129 | SC-134",
+   "statut_acces": "acquis (PDF entier lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-21",
+   "familles_de_veille": "EMPLOI-USAGE-CONFIANCE-2026-12-21",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0451",
+   "titre": "The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers",
+   "auteurs": "OCDE",
+   "institutions": "OCDE",
+   "date_publication": "2026-12-01",
+   "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+   "doi": "",
+   "type": "enquêtes d'une organisation internationale (lues via un compte rendu de presse)",
+   "langue": "anglais",
+   "perimetre_geographique": "13 pays de l’OCDE et Japon",
+   "methodologie": "Enquêtes 2026 auprès de plus de 8 000 employeurs et 22 000 actifs ; rapport refusé au serveur, chiffres lus dans le compte rendu de 75secondes (2/12/2026).",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré par les employeurs] Parmi les entreprises qui utilisent l'IA, 39 % ont augmenté leurs effectifs sur un an, 11 % les ont réduits (12 % chez les autres) ; à peine 1 % attribuent d'abord leurs coupes à l'IA ; quand l'IA réduit les effectifs, les débutants sont plus touchés (47 % des employeurs concernés) et le gel des embauches (38 %) domine les licenciements secs (28 %).",
+   "limites_methodologiques": "Déclarations d'employeurs ; lu via un compte rendu de presse, le rapport de l'OCDE n'a pas pu être relu depuis le serveur.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-VEI-ORGANISATION-DE-COOPERATION-ET-DE-DEVELO",
+   "scenarios_associes": "SC-112 | SC-118 | SC-129 | SC-134",
+   "statut_acces": "lu via compte rendu (75secondes, 2/12/2026) ; rapport OCDE inaccessible depuis le serveur",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-21",
+   "familles_de_veille": "EMPLOI-USAGE-CONFIANCE-2026-12-21",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0452",
+   "titre": "SB 951 : déclaration des licenciements collectifs dus à l’IA (WARN Act de Californie)",
+   "auteurs": "Législature de Californie",
+   "institutions": "État de Californie",
+   "date_publication": "2026-09-30",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB951",
+   "doi": "",
+   "type": "loi (lue via l’analyse d’un cabinet d’avocats)",
+   "langue": "anglais",
+   "perimetre_geographique": "Californie (États-Unis)",
+   "methodologie": "Texte officiel refusé au serveur ; contenu lu dans l'analyse de Fisher Phillips du 1/10/2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[loi] À partir du 1/01/2027, tout licenciement collectif dû « en tout ou en partie substantielle » à l'IA ou à l'automatisation doit être déclaré comme tel (postes, fonctions automatisées, type de système) ; bilan public trimestriel de l'administration.",
+   "limites_methodologiques": "Aucun critère de ce qui est une cause « substantielle » ; sanctions en cas de déclaration inexacte incertaines ; texte officiel non relu.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-129 | SC-130",
+   "statut_acces": "lu via analyse juridique (Fisher Phillips, 1/10/2026) ; texte officiel inaccessible depuis le serveur",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-21",
+   "familles_de_veille": "EMPLOI-USAGE-CONFIANCE-2026-12-21",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0453",
+   "titre": "Intelligence artificielle en entreprise (étude « Le moment de vérité de l'IA en entreprise »)",
+   "auteurs": "OpinionWay",
+   "institutions": "Cegid | OpinionWay",
+   "date_publication": "2026-09-03",
+   "url": "https://www.cegid.com/fr/wp-content/uploads/sites/7/2026/09/cegid-sondage-opinionway-ia-en-entreprise.pdf",
+   "doi": "",
+   "type": "sondage commandé par un éditeur de logiciels (communiqué)",
+   "langue": "français",
+   "perimetre_geographique": "France, Espagne, Portugal, Allemagne",
+   "methodologie": "2 006 salariés de bureau (500 en France), méthode des quotas, norme ISO 20252 ; marge d'incertitude de 2 à 4,5 points pour 500 répondants.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] En France, 67 % des salariés qui utilisent l'IA recourent à des outils non fournis par leur entreprise (77 % en PME, 81 % en ETI) ; 39 % disposent d'outils d'IA fournis ; perceptions positives en baisse de 5 points (62 %).",
+   "limites_methodologiques": "Sondage d'éditeur, déclaratif, salariés de bureau du secteur privé seulement.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-137 | SC-138",
+   "statut_acces": "acquis (communiqué entier lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-21",
+   "familles_de_veille": "EMPLOI-USAGE-CONFIANCE-2026-12-21",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0454",
+   "titre": "Le déploiement de l'intelligence artificielle dans les administrations publiques : analyse comparée, enjeux et conditions de réussite",
+   "auteurs": "Pierre Cunéo | Fabienne Bartoli | Jérôme Letier et al.",
+   "institutions": "Inspection générale des finances | IGAS | IGA",
+   "date_publication": "2026-04-01",
+   "url": "https://www.igf.gouv.fr/rapports-de-mission/le-deploiement-de-lintelligence-artificielle-dans-les-administrations-publiques",
+   "doi": "",
+   "type": "rapport d'inspections générales de l'État",
+   "langue": "français",
+   "perimetre_geographique": "France (administrations publiques)",
+   "methodologie": "Mission conjointe des trois inspections ; comparaison internationale et entretiens.",
+   "population_etudiee": "",
+   "conclusions_principales": "[cité par le rapport] Le « shadow IA » pourrait concerner jusqu'à 40 % des agents publics, d'après une étude du SNDGCT (septembre 2025) sur les collectivités ; taux d'échec des expérimentations de 70 à 95 %.",
+   "limites_methodologiques": "Le chiffre de 40 % vient d'une étude syndicale sur les collectivités, pas d'une mesure de la mission.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-137",
+   "statut_acces": "acquis (PDF lu, synthèse et notes)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-21",
+   "familles_de_veille": "EMPLOI-USAGE-CONFIANCE-2026-12-21",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0455",
+   "titre": "Trust, attitudes and use of AI: A global study 2025",
+   "auteurs": "Nicole Gillespie | Steve Lockey et al.",
+   "institutions": "Université de Melbourne | KPMG",
+   "date_publication": "2025-04-29",
+   "url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2025/05/trust-attitudes-and-use-of-ai-global-report.pdf",
+   "doi": "",
+   "type": "enquête internationale universitaire",
+   "langue": "anglais",
+   "perimetre_geographique": "47 pays (dont France et Chine)",
+   "methodologie": "Enquête en ligne auprès de 48 340 personnes dans 47 pays, de novembre 2024 à mi-janvier 2025, questionnaire traduit et rétro-traduit.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] 46 % prêts à faire confiance aux systèmes d'IA (39 % dans les économies avancées, 57 % dans les émergentes) ; près d'un salarié utilisateur sur deux reconnaît un usage contraire aux règles ; 48-49 % ont versé des informations sensibles dans des outils publics.",
+   "limites_methodologiques": "Mesure de fin 2024 - début 2025, antérieure aux modèles de l'automne 2026 ; déclaratif.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-137 | SC-138",
+   "statut_acces": "acquis (rapport de 27 pages lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-21",
+   "familles_de_veille": "EMPLOI-USAGE-CONFIANCE-2026-12-21",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -21089,6 +21254,83 @@
    "nature": "déclaré par la marque, rapporté par la presse",
    "passage": "Plus de 90% de ses campagnes seraient, selon la marque, au moins assistées par l'intelligence artificielle",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0450",
+   "grandeur": "Hausse supplémentaire du chômage des métiers les plus exposés à l'IA générative (90e centile) par rapport aux moins exposés (10e centile), depuis ChatGPT",
+   "valeur": "44",
+   "unite": "%",
+   "territoire": "Suisse",
+   "periode": "novembre 2022 - octobre 2026",
+   "nature": "mesuré (registres, effet relatif)",
+   "passage": "unemployment in occupations at the 90th percentile of exposure rose 44 percent more than in those at the 10th percentile",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0450",
+   "grandeur": "Hausse du taux de chômage attribuée à l'IA générative (plus de la moitié de la hausse du chômage privé)",
+   "valeur": "0,8",
+   "unite": "point de pourcentage",
+   "territoire": "Suisse",
+   "periode": "2022-2026",
+   "nature": "estimé (hypothèse : aucun effet dans les secteurs sans adoption)",
+   "passage": "GenAI raised the unemployment rate by 0.8 percentage points, accounting for more than half of the observed increase in private-sector unemployment",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0450",
+   "grandeur": "Hausse du nombre de chômeurs inscrits diplômés de l'université",
+   "valeur": "129",
+   "unite": "%",
+   "territoire": "Suisse",
+   "periode": "août-octobre 2022 à août-octobre 2026",
+   "nature": "mesuré (registres)",
+   "passage": "rose by 129 percent among university graduates",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0451",
+   "grandeur": "Entreprises qui utilisent l'IA et attribuent d'abord leurs réductions d'effectifs à l'IA",
+   "valeur": "1",
+   "unite": "%",
+   "territoire": "13 pays de l’OCDE et Japon",
+   "periode": "2026",
+   "nature": "déclaré (enquête employeurs, lu via presse)",
+   "passage": "à peine 1 % des entreprises équipées imputent principalement leurs coupes d’effectifs à l’intelligence artificielle",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0453",
+   "grandeur": "Salariés utilisateurs d'IA qui recourent à des outils non fournis par leur entreprise",
+   "valeur": "67",
+   "unite": "%",
+   "territoire": "France",
+   "periode": "2026",
+   "nature": "déclaré (sondage)",
+   "passage": "en France, 67 % des salariés qui utilisent l'IA déclarent recourir à des outils qui ne sont pas fournis par leur entreprise",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0454",
+   "grandeur": "Agents publics qui pourraient utiliser l'IA hors de tout cadre (« shadow IA »)",
+   "valeur": "jusqu'à 40",
+   "unite": "%",
+   "territoire": "France",
+   "periode": "2025-2026",
+   "nature": "cité (étude SNDGCT de septembre 2025, collectivités)",
+   "passage": "pourrait concerner jusqu’à 40 % des agents publics",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0455",
+   "grandeur": "Personnes prêtes à faire confiance aux systèmes d'IA",
+   "valeur": "46",
+   "unite": "%",
+   "territoire": "47 pays",
+   "periode": "novembre 2024 - janvier 2025",
+   "nature": "mesuré (enquête)",
+   "passage": "Only 46 percent are willing to trust AI systems.",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -26803,6 +27045,102 @@
    "scenario": "SC-078",
    "lien": "documente",
    "explication": "Des images de mannequins générées par IA sont montrées aux clients sans le leur dire ; les agences réclament un étiquetage."
+  },
+  {
+   "document": "DOC-VEI-0450",
+   "scenario": "SC-102",
+   "lien": "renforce",
+   "explication": "En Suisse, les métiers les plus exposés à l'IA générative voient leur chômage monter nettement plus vite que les autres."
+  },
+  {
+   "document": "DOC-VEI-0450",
+   "scenario": "SC-129",
+   "lien": "fragilise",
+   "explication": "Une rupture devient visible dans les registres suisses : +0,8 point de chômage attribué à l'IA générative, sans plafonnement."
+  },
+  {
+   "document": "DOC-VEI-0450",
+   "scenario": "SC-118",
+   "lien": "nuance",
+   "explication": "Destruction d'emplois mesurée dans un pays à fort usage de l'IA et faible protection de l'emploi."
+  },
+  {
+   "document": "DOC-VEI-0450",
+   "scenario": "SC-112",
+   "lien": "nuance",
+   "explication": "L'effet ne se limite pas aux débutants : il touche presque tous les âges, surtout les diplômés de l'université."
+  },
+  {
+   "document": "DOC-VEI-0450",
+   "scenario": "SC-134",
+   "lien": "nuance",
+   "explication": "Les deux tiers de la hausse viennent de plus d'entrées au chômage : pas seulement un gel des embauches."
+  },
+  {
+   "document": "DOC-VEI-0451",
+   "scenario": "SC-118",
+   "lien": "renforce",
+   "explication": "Pas de vague de licenciements dus à l'IA : à peine 1 % des entreprises équipées lui attribuent d'abord leurs coupes."
+  },
+  {
+   "document": "DOC-VEI-0451",
+   "scenario": "SC-129",
+   "lien": "renforce",
+   "explication": "Les entreprises qui utilisent l'IA ne réduisent pas plus leurs effectifs que les autres (11 % contre 12 %)."
+  },
+  {
+   "document": "DOC-VEI-0451",
+   "scenario": "SC-134",
+   "lien": "renforce",
+   "explication": "Quand l'IA réduit les effectifs, le gel des embauches (38 %) l'emporte sur les licenciements secs (28 %)."
+  },
+  {
+   "document": "DOC-VEI-0451",
+   "scenario": "SC-112",
+   "lien": "renforce",
+   "explication": "Quand l'IA réduit les effectifs, les débutants sont plus touchés que les seniors selon 47 % des employeurs concernés."
+  },
+  {
+   "document": "DOC-VEI-0452",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Un choix collectif concret : rendre publics les licenciements dus à l'IA."
+  },
+  {
+   "document": "DOC-VEI-0452",
+   "scenario": "SC-129",
+   "lien": "documente",
+   "explication": "À partir de 2027, une mesure publique des licenciements dus à l'IA existera en Californie."
+  },
+  {
+   "document": "DOC-VEI-0453",
+   "scenario": "SC-137",
+   "lien": "renforce",
+   "explication": "L'usage officieux est la norme : deux utilisateurs sur trois passent par des outils non fournis."
+  },
+  {
+   "document": "DOC-VEI-0453",
+   "scenario": "SC-138",
+   "lien": "renforce",
+   "explication": "En France, les perceptions positives de l'IA reculent le plus en Europe (62 %, -5 points)."
+  },
+  {
+   "document": "DOC-VEI-0454",
+   "scenario": "SC-137",
+   "lien": "renforce",
+   "explication": "Dans le public aussi, l'usage hors cadre pourrait concerner jusqu'à 40 % des agents."
+  },
+  {
+   "document": "DOC-VEI-0455",
+   "scenario": "SC-138",
+   "lien": "documente",
+   "explication": "Mesure de référence de la confiance dans 47 pays : moins d'une personne sur deux prête à faire confiance à l'IA."
+  },
+  {
+   "document": "DOC-VEI-0455",
+   "scenario": "SC-137",
+   "lien": "renforce",
+   "explication": "Dans 47 pays, près d'un salarié utilisateur sur deux reconnaît un usage contraire aux règles de son organisation."
   }
  ],
  "acteurs_connaissances": [
