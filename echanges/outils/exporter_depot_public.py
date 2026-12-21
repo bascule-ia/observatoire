@@ -29,6 +29,7 @@ def ignorer(dossier, noms):
 
 
 def main():
+    raise SystemExit('Désactivé le 21/12/2026 : ce dépôt est la seule source, un export écraserait le travail récent (VEILLE.md).')
     ap = argparse.ArgumentParser()
     ap.add_argument('sortie')
     ap.add_argument('--depot', default='https://github.com/bascule-ia/observatoire')
