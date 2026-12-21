@@ -4,6 +4,7 @@ dans chaque fiche ; liens cliquables dans les deux sens (rubrique « Les autres 
 Idempotent. Usage, depuis la racine : python3 -I echanges/entrants/rattrapage-2026-12-21-hypotheses/estimer.py [--ecrire]"""
 import argparse, hashlib, html, json, os, re, sys
 
+sys.dont_write_bytecode = True
 ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ICI)
 from donnees import S  # noqa: E402
 R = os.path.abspath(os.path.join(ICI, '../../..')) + '/'

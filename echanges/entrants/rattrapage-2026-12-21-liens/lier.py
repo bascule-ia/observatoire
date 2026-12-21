@@ -6,6 +6,7 @@ dossiers du 12/12 qui s'y réfèrent. Les mentions « SC-xxx » du texte devienn
 Un lien n'est ni une cause ni une probabilité jointe. Idempotent. Usage, depuis la racine : python3 -I echanges/entrants/rattrapage-2026-12-21-liens/lier.py"""
 import collections, html, json, os, re, sys
 
+sys.dont_write_bytecode = True
 ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ICI)
 from editorial import ED  # noqa: E402
 R = os.path.abspath(os.path.join(ICI, '../../..')) + '/dist/'
