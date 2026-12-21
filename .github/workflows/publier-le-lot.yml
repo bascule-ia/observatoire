@@ -1,0 +1,76 @@
+# Publie le lot de veille du jour : une seule mise en ligne par jour (règle dans VEILLE.md).
+# Indépendant de tout assistant : Claude, GPT ou Clément remplissent la branche veille/AAAA-MM-JJ.
+name: Publier le lot de veille
+
+on:
+  schedule:
+    - cron: '17 16 * * *'   # fin d'après-midi à Paris
+    - cron: '17 4 * * *'    # rattrapage si GitHub a pris du retard
+  workflow_dispatch:
+    inputs:
+      tout:
+        description: Publier aussi le lot du jour avant 17 h
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: read
+  actions: write
+
+concurrency:
+  group: publier-le-lot
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Contrôler puis publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TOUT: ${{ inputs.tout }}
+        run: |
+          set -euo pipefail
+          jour=$(TZ=Europe/Paris date +%F)
+          heure=$(TZ=Europe/Paris date +%H)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Seules les demandes ouvertes, non brouillon, depuis ce dépôt, sur une branche veille/AAAA-MM-JJ.
+          lots=$(gh pr list --base main --state open --limit 50 \
+            --json headRefName,isDraft,isCrossRepository \
+            --jq '.[] | select((.isDraft or .isCrossRepository) | not) | .headRefName' \
+            | grep -E '^veille/[0-9]{4}-[0-9]{2}-[0-9]{2}$' | sort || true)
+          publie=0
+          echec=0
+          for branche in $lots; do
+            date_lot=${branche#veille/}
+            if [[ "$date_lot" > "$jour" ]]; then continue; fi
+            if [[ "$date_lot" == "$jour" && "$TOUT" != "true" && $((10#$heure)) -lt 17 ]]; then continue; fi
+            echo "== $branche"
+            git fetch -q origin main "$branche"
+            # Contrôles pris sur main : un lot ne peut pas les assouplir lui-même.
+            git checkout -q -B essai origin/main
+            cp echanges/outils/verifier_lot.py "$RUNNER_TEMP/verifier_lot.py"
+            if python3 -B "$RUNNER_TEMP/verifier_lot.py" origin/main "origin/$branche" \
+               && git merge -q --no-ff "origin/$branche" -m "Lot de veille du $date_lot" \
+               && node check-v13.cjs && node check-horizontal.cjs \
+               && git push -q origin HEAD:main; then
+              publie=1
+            else
+              echo "::error::Lot $branche non publié (voir ci-dessus)."
+              git merge --abort 2>/dev/null || true
+              echec=1
+            fi
+          done
+          # Une poussée faite par GitHub Actions ne réveille pas les autres tâches : on les lance ici.
+          if [[ $publie == 1 ]]; then
+            gh workflow run indexnow.yml --ref main
+            gh workflow run hugging-face.yml --ref main
+          fi
+          exit $echec
