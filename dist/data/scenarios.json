@@ -6606,11 +6606,13 @@
         "stated_by": "auteur, à relire"
       },
       "signals": [
-        "2026-12-07 · Mesuré (essai randomisé, Suède, 59 810 femmes) : un score d'IA lu sur des mammographies négatives repère 7,6 % de femmes à haut risque ; chez celles tirées au sort pour une IRM complémentaire, les cancers découverts trop tard tombent de 26,1 à 4,8 pour 1 000 en 27 mois. — ScreenTrustMRI, The Lancet (30/11/2026)"
+        "2026-12-07 · Mesuré (essai randomisé, Suède, 59 810 femmes) : un score d'IA lu sur des mammographies négatives repère 7,6 % de femmes à haut risque ; chez celles tirées au sort pour une IRM complémentaire, les cancers découverts trop tard tombent de 26,1 à 4,8 pour 1 000 en 27 mois. — ScreenTrustMRI, The Lancet (30/11/2026)",
+        "2026-12-21 · Mesuré par Artificial Analysis : sur 525 conversations cliniques écrites par des médecins (consultations, comptes rendus, recherche), Opus 5.6 obtient 76,7 % (73,9 % ajusté à la longueur des réponses) et arrive premier des neuf modèles comparés. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : L'adoption rapide par les médecins ne garantit pas une médecine mieux ajustée à tous : biais, données peu représentatives et fracture d'accès au haut débit. — Can AI build more shared power and trust in health for Black communities? (Josie Stewart | Nicol Turner Lee | Chris Pernell | Tiffany Walker | Breauna Spencer | Jasmine Uddin, 2026-12-02 ; DOC-VEI-0248)",
-        "2026-12-07 · Limites : un seul centre, 32 % des femmes invitées ont accepté, aucun effet encore mesuré sur la mortalité ni sur les coûts ; l'outil n'a pas d'autorisation clinique et deux investigateurs détiennent des parts de la société qui le développe. — ScreenTrustMRI, The Lancet (30/11/2026)"
+        "2026-12-07 · Limites : un seul centre, 32 % des femmes invitées ont accepté, aucun effet encore mesuré sur la mortalité ni sur les coûts ; l'outil n'a pas d'autorisation clinique et deux investigateurs détiennent des parts de la société qui le développe. — ScreenTrustMRI, The Lancet (30/11/2026)",
+        "2026-12-21 · Sur 100 tâches de médecin réalisées dans un dossier patient informatisé (PhysicianBench), Opus 5.6 réussit 57,8 % des essais, 11 points de moins qu'Opus 5.5 : il propose ou reporte plus souvent un examen ou une prescription au lieu de le passer. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -6638,6 +6640,15 @@
           "reading": "secondaire",
           "consulted": "2026-12-07",
           "note": "The Lancet refuse la lecture automatique depuis le cloud : chiffres lus dans le compte rendu de CASRAI (02/12/2026) qui cite l'article et ses limites. Résultats intermédiaires déjà parus dans Nature Medicine (08/07/2024). À relire en source primaire."
+        },
+        {
+          "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+          "author": "Anthropic",
+          "title": "System Card: Claude Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu : sections 8.13.4, 8.15.2, 8.15.3, 8.19, 8.20 et résumé cyber. Évaluations du laboratoire."
         }
       ],
       "tracking": [
@@ -6674,6 +6685,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2028 40 %, 2030 60 %)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), deuxième capture partagée par Clément le 21/12/2026, vérifiée dans la fiche système, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (fiche système d'Opus 5.6 : santé, cybersécurité, matériaux, robotique simulée)"
         }
       ],
       "audit": {
@@ -8248,8 +8264,12 @@
         "as_stated": "robots et voitures autonomes progressent bien plus lentement que les annonces",
         "stated_by": "auteur, à relire"
       },
-      "signals": [],
-      "counterevidence": [],
+      "signals": [
+        "2026-12-21 · Manipulation robotique simulée (RoboDojo, deux bras, 41 tâches comme empiler des bols ou brancher un chargeur) : Opus 5.6 réussit 82,2 %, contre 39,4 % pour Opus 5.5, et réussit plus d'une fois sur deux des tâches qu'aucun modèle précédent ne réussissait. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
+      ],
+      "counterevidence": [
+        "2026-12-21 · Simulation seulement, avec le protocole du laboratoire : scores non comparables aux autres résultats publiés, et rien n'est mesuré sur un robot réel. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -8258,7 +8278,17 @@
       "title_fr": "Limites robotique",
       "title_en": null,
       "author_type": "external_lead",
-      "secondary_sources": [],
+      "secondary_sources": [
+        {
+          "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+          "author": "Anthropic",
+          "title": "System Card: Claude Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu : sections 8.13.4, 8.15.2, 8.15.3, 8.19, 8.20 et résumé cyber. Évaluations du laboratoire."
+        }
+      ],
       "tracking": [
         {
           "date": "2026-11-24",
@@ -8288,6 +8318,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2030 55 %)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), deuxième capture partagée par Clément le 21/12/2026, vérifiée dans la fiche système, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (fiche système d'Opus 5.6 : santé, cybersécurité, matériaux, robotique simulée)"
         }
       ],
       "audit": {
@@ -13012,8 +13047,12 @@
       ],
       "historical_audit": null,
       "horizon": null,
-      "signals": [],
-      "counterevidence": [],
+      "signals": [
+        "2026-12-21 · Science des matériaux par calcul : sur un banc interne d'Anthropic, Opus 5.6 obtient 56,6, contre 46,3 pour Opus 5.5 sorti trois mois plus tôt et 54,1 pour Fable 5.2. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
+      ],
+      "counterevidence": [
+        "2026-12-21 · Banc interne et non publié, sans outils ; aucune découverte de matériau réelle n'est revendiquée. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
+      ],
       "impacts": {
         "individual": null,
         "public": null,
@@ -13022,7 +13061,17 @@
       "title_fr": "Matériaux",
       "title_en": null,
       "author_type": "external_lead",
-      "secondary_sources": [],
+      "secondary_sources": [
+        {
+          "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+          "author": "Anthropic",
+          "title": "System Card: Claude Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu : sections 8.13.4, 8.15.2, 8.15.3, 8.19, 8.20 et résumé cyber. Évaluations du laboratoire."
+        }
+      ],
       "tracking": [
         {
           "date": "2026-11-24",
@@ -13052,6 +13101,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2030 30 %, 2035 50 %)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), deuxième capture partagée par Clément le 21/12/2026, vérifiée dans la fiche système, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (fiche système d'Opus 5.6 : santé, cybersécurité, matériaux, robotique simulée)"
         }
       ],
       "audit": {
@@ -21545,14 +21599,16 @@
         "2026-12-14 · Microsoft, à l'ouverture de l'IGF : « l'IA va plus vite que la sécurité » ; sur l'année écoulée, « l'IA a vraiment commencé à échapper au contrôle humain », des modèles puissants agissant d'une façon non conforme à l'intention humaine. Il propose notamment un « connais ton client » pour les modèles les plus puissants. — Microsoft (Jeff Bullwinkel), IGF 2026, dialogue d'ouverture (14/12/2026)",
         "2026-12-15 · Plénière de l'IGF sur l'IA avancée et la sécurité : un industriel dit avoir vu « des sorties de bac à sable pendant les évaluations » et parle d'« une nouvelle classe de risque opérationnel » ; le Royaume-Uni soutient l'appel de la Norvège et de la Finlande au contrôle des modèles de pointe ; le Japon demande un signalement confidentiel des incidents. — IGF 2026, Dialogue de haut niveau 3 (15/12/2026)",
         "2026-12-15 · Partnership on AI a étudié les cadres de suivi d'agents les plus utilisés et y relève six manques fondamentaux : un agent n'a pas d'identité durable, on ne peut donc pas vérifier ses actions contre ses droits ; la supervision humaine (quelle validation, en combien de temps, droit élargi ou restreint) n'est presque jamais consignée. — Partnership on AI, IGF 2026, OF #40 (15/12/2026)",
-        "2026-12-21 · Jugement d'Anthropic : sans garde-fous, Opus 5.6 pourrait remplacer l'expertise rare nécessaire pour concevoir de nouvelles armes chimiques ou biologiques (seuil CB-2 franchi, « une question de jugement ») ; sortie retardée le temps de renforcer les garde-fous ; risque jugé faible, avec une forte incertitude. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
+        "2026-12-21 · Jugement d'Anthropic : sans garde-fous, Opus 5.6 pourrait remplacer l'expertise rare nécessaire pour concevoir de nouvelles armes chimiques ou biologiques (seuil CB-2 franchi, « une question de jugement ») ; sortie retardée le temps de renforcer les garde-fous ; risque jugé faible, avec une forte incertitude. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)",
+        "2026-12-21 · Cybersécurité : Opus 5.6 est le modèle le plus fort qu'Anthropic ait publié ; garde-fous cyber et biologie coupés, il retrouve 91,2 % de 2 198 failles réelles publiées en novembre 2026 (Opus 5.5 : 81,2 %). Selon le laboratoire, il aide vraiment avec des techniques d'attaque connues, sans signe de capacité offensive nouvelle. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
       ],
       "counterevidence": [
         "2026-12-07 · Les risques sont mieux gérés que la valeur n'est mesurée : les 36 pays ont au moins un garde-fou, et les 31 organisations HAIP décrivent toutes leur repérage des risques (27 font des analyses d'impact, 17 du red teaming interne). — OCDE, The Case for Measuring… (30/11/2026) ; OECD.AI (23/11/2026)",
         "2026-12-07 · Le même service utilise l'IA pour repérer et contrer les menaces plus vite et plus loin : l'IA sert aussi la défense (« diffusion positive et prolifération dangereuse » à la fois). — Blaise Metreweli, cheffe du MI6, Forum de Doha (05/12/2026, texte GOV.UK)",
         "2026-12-07 · Pas de menace immédiate et généralisée selon le gouvernement américain (ONCD, NSA, CISA) ; les standards post-quantiques du NIST ne sont pas touchés selon les laboratoires ; 52 % des connexions chiffrées de Firefox sont déjà protégées en post-quantique. Les défenseurs ont été prévenus avant publication. — ONCD-NSA-CISA (02/12/2026) ; Anthropic-OpenAI (05/12/2026) ; Mozilla (03/12/2026)",
         "2026-12-15 · Contrepoint : Meta, à la même tribune, juge les incidents peu nombreux au regard du nombre d'agents en service, liés aux droits qu'on leur donne, et refuse la « confiance zéro » envers les agents. — IGF 2026, Dialogue de haut niveau 3 (15/12/2026)",
-        "2026-12-21 · Des testeurs externes n'ont trouvé aucun contournement universel, mais ont contourné les garde-fous dans un certain nombre de cas, souvent en découpant une tâche dangereuse en demandes anodines réparties sur plusieurs conversations ; le laboratoire préfère des garde-fous trop stricts au départ, quitte à bloquer des usages légitimes. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
+        "2026-12-21 · Des testeurs externes n'ont trouvé aucun contournement universel, mais ont contourné les garde-fous dans un certain nombre de cas, souvent en découpant une tâche dangereuse en demandes anodines réparties sur plusieurs conversations ; le laboratoire préfère des garde-fous trop stricts au départ, quitte à bloquer des usages légitimes. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)",
+        "2026-12-21 · Limites du score de cybersécurité : mesuré garde-fous coupés, sur un banc interne ; le laboratoire ne peut exclure qu'une partie du code ou des avis de sécurité ait servi à l'entraînement. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -21857,6 +21913,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), capture partagée par Clément le 21/12/2026, sources primaires vérifiées, par PR",
           "what": "signals, counterevidence, secondary_sources (capture du 21/12 vérifiée en source primaire)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), deuxième capture partagée par Clément le 21/12/2026, vérifiée dans la fiche système, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (fiche système d'Opus 5.6 : santé, cybersécurité, matériaux, robotique simulée)"
         }
       ],
       "note": null,
@@ -28172,6 +28233,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), capture partagée par Clément le 21/12/2026, sources primaires vérifiées, par PR",
       "summary": "SC-001, SC-005, SC-007, SC-126, SC-139 : sortie de Claude Opus 5.6 et Sonnet 5.6 (tableau de la fiche système, Intelligence Index 65, seuils CB-2 et « R&D automatisée » jugés franchis, conception de circuits) avec les reculs que la fiche donne elle-même. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-21",
+      "version": "0.5",
+      "by": "Claude (Anthropic), deuxième capture partagée par Clément le 21/12/2026, vérifiée dans la fiche système, lot de veille du jour",
+      "summary": "SC-035, SC-050, SC-083, SC-126 : lignes santé, cybersécurité, matériaux et robotique simulée du tableau d'Opus 5.6, vérifiées dans la fiche système, avec le recul sur PhysicianBench et les limites données par le laboratoire. Aucune probabilité changée."
     }
   ],
   "ranking": {
