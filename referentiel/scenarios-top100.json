@@ -8334,6 +8334,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 5 %, 2035 20 %)"
         }
       ],
       "audit": {
@@ -8349,6 +8354,31 @@
         "ranking_value": 76.7,
         "polarity": "pos",
         "note": "Coûts confirmés, calendrier de remplacement en retard."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.05,
+          "2035-12-31": 0.2
+        },
+        "related": [
+          "SC-055",
+          "SC-052",
+          "SC-100",
+          "SC-171"
+        ],
+        "event": "D'ici la date indiquée, le solaire et l'éolien produisent ensemble plus de 50 % de l'électricité mondiale sur une année (Ember ou AIE).",
+        "event_en": "By the date shown, solar and wind together produce more than 50% of the world's electricity in a year (Ember or IEA).",
+        "why": "Pourquoi ces chiffres : leur part dépasse 15 % et le solaire bat des records d'installation chaque année, mais passer à plus de 50 % exige un stockage et des réseaux qui ne suivent pas au même rythme ; la thèse de Seba (l'essentiel des besoins couverts d'ici 2030) est trop rapide.",
+        "why_en": "Why these figures: their share exceeds 15% and solar breaks installation records every year, but going above 50% requires storage and grids that are not keeping pace; Seba's thesis (most needs covered by 2030) is too fast.",
+        "raise_if": "Ce qui ferait monter : une baisse continue du prix des batteries ; la demande des centres de données qui finance des parcs dédiés.",
+        "raise_if_en": "What would raise them: continued falls in battery prices; data centre demand financing dedicated plants.",
+        "lower_if": "Ce qui ferait baisser : des réseaux saturés ; un retour du gaz pour alimenter l'IA (SC-055).",
+        "lower_if_en": "What would lower them: saturated grids; a return of gas to power AI (SC-055).",
+        "actors": "Qui peut agir : les États (réseaux, permis), les gestionnaires de réseau, les producteurs, les grands consommateurs comme les centres de données (contrats d'achat).",
+        "actors_en": "Who can act: governments (grids, permits), grid operators, producers, large consumers such as data centres (purchase agreements).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -8413,6 +8443,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 45 %, 2035 65 %)"
         }
       ],
       "audit": {
@@ -8428,6 +8463,31 @@
         "ranking_value": 95.0,
         "polarity": "mix",
         "note": "Institution publique, méthode publiée."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.45,
+          "2035-12-31": 0.65
+        },
+        "related": [
+          "SC-051",
+          "SC-055",
+          "SC-059",
+          "SC-053"
+        ],
+        "event": "D'ici la date indiquée, l'AIE constate que la demande mondiale de pétrole a atteint son pic (au moins deux années de baisse consécutives hors récession).",
+        "event_en": "By the date shown, the IEA finds that world oil demand has peaked (at least two consecutive years of decline outside a recession).",
+        "why": "Pourquoi ces chiffres : la voiture électrique progresse vite (Chine surtout) et l'AIE voit un pic avant 2030 dans ses politiques annoncées ; mais son rapport 2025 réintroduit un scénario où la demande croît jusqu'en 2050, et la pétrochimie et l'aviation résistent.",
+        "why_en": "Why these figures: electric cars are growing fast (China above all) and the IEA sees a peak before 2030 under stated policies; but its 2025 report reintroduces a scenario where demand grows until 2050, and petrochemicals and aviation hold up.",
+        "raise_if": "Ce qui ferait monter : une baisse plus rapide du prix des voitures électriques ; des camions électriques.",
+        "raise_if_en": "What would raise them: faster falls in electric car prices; electric trucks.",
+        "lower_if": "Ce qui ferait baisser : un pétrole bon marché ; des politiques climatiques abandonnées.",
+        "lower_if_en": "What would lower them: cheap oil; abandoned climate policies.",
+        "actors": "Qui peut agir : les États (normes, fiscalité), les constructeurs, les pays producteurs, les ménages (achats de véhicules).",
+        "actors_en": "Who can act: governments (standards, taxation), carmakers, producer countries, households (vehicle purchases).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -8492,6 +8552,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 25 %, 2035 50 %)"
         }
       ],
       "audit": {
@@ -8507,6 +8572,31 @@
         "ranking_value": 86.7,
         "polarity": "pos",
         "note": "Institution publique."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.25,
+          "2035-12-31": 0.5
+        },
+        "related": [
+          "SC-055",
+          "SC-054",
+          "SC-066",
+          "SC-052"
+        ],
+        "event": "D'ici la date indiquée, au moins un petit réacteur modulaire (SMR) produit de l'électricité commerciale en Amérique du Nord ou en Europe, raccordé au réseau.",
+        "event_en": "By the date shown, at least one small modular reactor (SMR) produces commercial electricity in North America or Europe, connected to the grid.",
+        "why": "Pourquoi ces chiffres : la production nucléaire bat des records, les géants du numérique signent des contrats (Microsoft, Google, Amazon) et le premier SMR canadien est en construction (Darlington, mise en service visée vers 2030) ; le nucléaire tient rarement ses délais.",
+        "why_en": "Why these figures: nuclear output is breaking records, tech giants are signing contracts (Microsoft, Google, Amazon) and Canada's first SMR is under construction (Darlington, targeted around 2030); nuclear rarely meets its deadlines.",
+        "raise_if": "Ce qui ferait monter : une procédure d'autorisation accélérée ; des financements des géants du numérique.",
+        "raise_if_en": "What would raise them: an accelerated licensing process; funding from tech giants.",
+        "lower_if": "Ce qui ferait baisser : des surcoûts et retards ; un incident nucléaire.",
+        "lower_if_en": "What would lower them: cost overruns and delays; a nuclear incident.",
+        "actors": "Qui peut agir : les autorités de sûreté nucléaire, les États (financement, permis), les électriciens, les centres de données (contrats).",
+        "actors_en": "Who can act: nuclear safety authorities, governments (funding, permits), utilities, data centres (contracts).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -8571,6 +8661,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 3 %, 2035 15 %)"
         }
       ],
       "audit": {
@@ -8586,6 +8681,31 @@
         "ranking_value": 57.5,
         "polarity": "pos",
         "note": "Intérêt direct (entreprise)."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.03,
+          "2035-12-31": 0.15
+        },
+        "related": [
+          "SC-053",
+          "SC-055",
+          "SC-083",
+          "SC-100"
+        ],
+        "event": "D'ici la date indiquée, une centrale à fusion fournit de l'électricité au réseau de façon continue pendant au moins un mois.",
+        "event_en": "By the date shown, a fusion plant supplies electricity to the grid continuously for at least one month.",
+        "why": "Pourquoi ces chiffres : SPARC vise un premier plasma vers 2027 et un gain d'énergie scientifique ; passer à une électricité nette et continue sur le réseau demande encore une autre machine (ARC, début des années 2030) et la maîtrise des matériaux.",
+        "why_en": "Why these figures: SPARC targets a first plasma around 2027 and scientific energy gain; moving to net and continuous grid electricity still requires another machine (ARC, early 2030s) and mastery of materials.",
+        "raise_if": "Ce qui ferait monter : un gain net mesuré sur SPARC ; des matériaux conçus par IA (SC-083).",
+        "raise_if_en": "What would raise them: a measured net gain on SPARC; AI-designed materials (SC-083).",
+        "lower_if": "Ce qui ferait baisser : des retards de SPARC ; des problèmes de tritium ou de matériaux.",
+        "lower_if_en": "What would lower them: SPARC delays; tritium or materials problems.",
+        "actors": "Qui peut agir : les entreprises de la fusion, les financeurs publics (ITER, programmes nationaux), les régulateurs, les électriciens.",
+        "actors_en": "Who can act: fusion companies, public funders (ITER, national programmes), regulators, utilities.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -8759,6 +8879,11 @@
           "date": "2026-12-14",
           "by": "Claude (Anthropic), ajout demandé par Clément le 14/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (centres de données chinois vides ou sous-utilisés, Le Monde et sources chinoises)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 45 %, 2030 55 %)"
         }
       ],
       "audit": {
@@ -8774,6 +8899,31 @@
         "ranking_value": 91.7,
         "polarity": "neg",
         "note": "Institution publique, données mesurées."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.45,
+          "2030-12-31": 0.55
+        },
+        "related": [
+          "SC-003",
+          "SC-053",
+          "SC-060",
+          "SC-140"
+        ],
+        "event": "D'ici la date indiquée, dans au moins deux grands pays (États-Unis, Irlande, Pays-Bas, Japon…), le gestionnaire de réseau ou le gouvernement suspend ou plafonne officiellement les nouveaux raccordements de centres de données faute de capacité électrique.",
+        "event_en": "By the date shown, in at least two large countries (United States, Ireland, Netherlands, Japan…), the grid operator or government officially suspends or caps new data centre connections for lack of electrical capacity.",
+        "why": "Pourquoi ces chiffres : l'AIE prévoit un doublement de la consommation des centres de données d'ici 2030, et des moratoires locaux existent déjà (Dublin, Amsterdam) ; dans un cas suivi par l'observatoire, 14 GW sont réservés pour 0,77 GW raccordés.",
+        "why_en": "Why these figures: the IEA expects data centre consumption to double by 2030, and local moratoria already exist (Dublin, Amsterdam); in one case tracked by the observatory, 14 GW are reserved against 0.77 GW connected.",
+        "raise_if": "Ce qui ferait monter : une demande d'IA qui continue d'accélérer (SC-008).",
+        "raise_if_en": "What would raise them: AI demand continuing to accelerate (SC-008).",
+        "lower_if": "Ce qui ferait baisser : des gains d'efficacité (SC-007, SC-168) ; un retournement de l'investissement (SC-115).",
+        "lower_if_en": "What would lower them: efficiency gains (SC-007, SC-168); an investment reversal (SC-115).",
+        "actors": "Qui peut agir : les gestionnaires de réseau, les régulateurs de l'énergie, les collectivités, les opérateurs de centres de données (flexibilité, production sur site).",
+        "actors_en": "Who can act: grid operators, energy regulators, local authorities, data centre operators (flexibility, on-site generation).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -8832,6 +8982,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2035 3 %, 2045 10 %)"
         }
       ],
       "audit": {
@@ -8847,6 +9002,31 @@
         "ranking_value": 16.7,
         "polarity": "pos",
         "note": "Intérêt direct, projet arrêté."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2035-12-31": 0.03,
+          "2045-12-31": 0.1
+        },
+        "related": [
+          "SC-058",
+          "SC-096",
+          "SC-060",
+          "SC-057"
+        ],
+        "event": "D'ici la date indiquée, une entreprise rapporte sur Terre ou utilise dans l'espace au moins une tonne de matière extraite d'un astéroïde ou de la Lune, à des fins commerciales.",
+        "event_en": "By the date shown, a company brings back to Earth or uses in space at least one tonne of material mined from an asteroid or the Moon, for commercial purposes.",
+        "why": "Pourquoi ces chiffres : les missions de prélèvement rapportent des grammes (Hayabusa2, OSIRIS-REx) et les premières entreprises minières spatiales ont fait faillite ; la baisse du coût des lancements (Starship) relance l'idée sans en faire une industrie à court terme.",
+        "why_en": "Why these figures: sample missions bring back grams (Hayabusa2, OSIRIS-REx) and the first space mining companies went bankrupt; falling launch costs (Starship) revive the idea without making it an industry in the short term.",
+        "raise_if": "Ce qui ferait monter : un lanceur réutilisable très bon marché ; une base lunaire qui utilise ses propres ressources.",
+        "raise_if_en": "What would raise them: a very cheap reusable launcher; a lunar base using its own resources.",
+        "lower_if": "Ce qui ferait baisser : un désintérêt des investisseurs ; un conflit sur les droits d'exploitation.",
+        "lower_if_en": "What would lower them: investor disinterest; a conflict over mining rights.",
+        "actors": "Qui peut agir : les agences spatiales, les entreprises du lancement, les États (droit de l'espace, accords Artemis), l'ONU.",
+        "actors_en": "Who can act: space agencies, launch companies, governments (space law, Artemis Accords), the UN.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -8911,6 +9091,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 15 %, 2035 30 %)"
         }
       ],
       "audit": {
@@ -8926,6 +9111,31 @@
         "ranking_value": 70.0,
         "polarity": "pos",
         "note": "Fondation, méthode publique."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.15,
+          "2035-12-31": 0.3
+        },
+        "related": [
+          "SC-058",
+          "SC-060",
+          "SC-059",
+          "SC-173"
+        ],
+        "event": "D'ici la date indiquée, le Circularity Gap Report mesure un taux de circularité de l'économie mondiale d'au moins 12 % (contre environ 7 % ces dernières années).",
+        "event_en": "By the date shown, the Circularity Gap Report measures a circularity rate of the world economy of at least 12% (against about 7% in recent years).",
+        "why": "Pourquoi ces chiffres : le taux de circularité mondial baisse depuis 2018 car l'extraction croît plus vite que le recyclage ; l'IA aide au tri et au démontage, mais l'économie circulaire rentable à grande échelle reste lointaine.",
+        "why_en": "Why these figures: the global circularity rate has been falling since 2018 because extraction grows faster than recycling; AI helps with sorting and dismantling, but profitable large-scale circularity remains distant.",
+        "raise_if": "Ce qui ferait monter : des obligations de contenu recyclé (batteries, Union européenne) ; un tri automatisé par IA très bon marché.",
+        "raise_if_en": "What would raise them: recycled content obligations (batteries, EU); very cheap AI-driven sorting.",
+        "lower_if": "Ce qui ferait baisser : des matières vierges bon marché ; une croissance rapide de l'extraction.",
+        "lower_if_en": "What would lower them: cheap virgin materials; fast growth in extraction.",
+        "actors": "Qui peut agir : l'Union européenne et les États (contenu recyclé, responsabilité élargie des producteurs), les industriels, les collectivités (collecte), les consommateurs.",
+        "actors_en": "Who can act: the EU and governments (recycled content, extended producer responsibility), manufacturers, local authorities (collection), consumers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -9020,6 +9230,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 55 %, 2030 65 %)"
         }
       ],
       "audit": {
@@ -9035,6 +9250,31 @@
         "ranking_value": 91.7,
         "polarity": "neg",
         "note": "Institution publique."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.55,
+          "2030-12-31": 0.65
+        },
+        "related": [
+          "SC-061",
+          "SC-065",
+          "SC-057",
+          "SC-060"
+        ],
+        "event": "D'ici la date indiquée, la Chine (ou un autre pays dominant) restreint à nouveau les exportations d'un minerai critique ou d'un produit raffiné (terres rares, gallium, graphite…) au point de provoquer un arrêt de production signalé chez au moins un grand industriel occidental.",
+        "event_en": "By the date shown, China (or another dominant country) again restricts exports of a critical mineral or refined product (rare earths, gallium, graphite…) to the point of causing a reported production halt at at least one large Western manufacturer.",
+        "why": "Pourquoi ces chiffres : le raffinage est concentré (Chine : la plupart des terres rares et du graphite) et les restrictions de 2023 à 2025 ont déjà provoqué des arrêts chez des constructeurs automobiles ; la diversification prendra plus de cinq ans.",
+        "why_en": "Why these figures: refining is concentrated (China: most rare earths and graphite) and the 2023 to 2025 restrictions already caused stoppages at carmakers; diversification will take more than five years.",
+        "raise_if": "Ce qui ferait monter : une escalade commerciale États-Unis–Chine (SC-061).",
+        "raise_if_en": "What would raise them: a US–China trade escalation (SC-061).",
+        "lower_if": "Ce qui ferait baisser : de nouvelles raffineries hors de Chine ; des stocks stratégiques ; le recyclage (SC-057).",
+        "lower_if_en": "What would lower them: new refineries outside China; strategic stockpiles; recycling (SC-057).",
+        "actors": "Qui peut agir : les États (stocks, accords, Critical Raw Materials Act), les industriels (diversifier, stocker), les pays producteurs (Australie, Afrique, Amérique latine).",
+        "actors_en": "Who can act: governments (stockpiles, agreements, Critical Raw Materials Act), manufacturers (diversify, stockpile), producer countries (Australia, Africa, Latin America).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -9099,6 +9339,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2040 10 %, 2060 20 %)"
         }
       ],
       "audit": {
@@ -9114,6 +9359,31 @@
         "ranking_value": 78.3,
         "polarity": "neg",
         "note": "Modèle public, vérifié cinquante ans après."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2040-12-31": 0.1,
+          "2060-12-31": 0.2
+        },
+        "related": [
+          "SC-060",
+          "SC-086",
+          "SC-100",
+          "SC-095"
+        ],
+        "event": "D'ici la date indiquée, la production industrielle mondiale par habitant recule pendant au moins cinq années de suite, hors pandémie, selon l'ONU ou la Banque mondiale.",
+        "event_en": "By the date shown, world industrial output per person falls for at least five consecutive years, outside a pandemic, according to the UN or the World Bank.",
+        "why": "Pourquoi ces chiffres : le scénario tendanciel de Meadows situe le déclin au cours du siècle ; les données récentes suivent encore une croissance, et l'IA peut aussi bien accélérer l'extraction que l'efficacité.",
+        "why_en": "Why these figures: Meadows' business-as-usual scenario places decline during the century; recent data still show growth, and AI can accelerate extraction as much as efficiency.",
+        "raise_if": "Ce qui ferait monter : des chocs climatiques en chaîne (SC-086) ; une pénurie de ressources (SC-060).",
+        "raise_if_en": "What would raise them: cascading climate shocks (SC-086); resource shortages (SC-060).",
+        "lower_if": "Ce qui ferait baisser : des gains d'efficacité et une énergie abondante (SC-051, SC-054).",
+        "lower_if_en": "What would lower them: efficiency gains and abundant energy (SC-051, SC-054).",
+        "actors": "Qui peut agir : les États et organisations internationales (climat, ressources), les industriels, les citoyens (sobriété).",
+        "actors_en": "Who can act: governments and international organisations (climate, resources), manufacturers, citizens (sufficiency).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -9194,6 +9464,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 40 %, 2030 50 %)"
         }
       ],
       "audit": {
@@ -9209,6 +9484,31 @@
         "ranking_value": 75.0,
         "polarity": "neg",
         "note": "Données publiques, sans intérêt."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.4,
+          "2030-12-31": 0.5
+        },
+        "related": [
+          "SC-055",
+          "SC-058",
+          "SC-059",
+          "SC-003"
+        ],
+        "event": "D'ici la date indiquée, un grand projet d'IA ou d'infrastructure (centre de données, usine de puces, réseau) est officiellement retardé d'au moins un an faute de transformateurs, de turbines, de cuivre ou d'autres équipements physiques, selon l'entreprise ou le régulateur.",
+        "event_en": "By the date shown, a major AI or infrastructure project (data centre, chip plant, grid) is officially delayed by at least a year for lack of transformers, turbines, copper or other physical equipment, according to the company or regulator.",
+        "why": "Pourquoi ces chiffres : les délais de livraison des transformateurs et des turbines à gaz atteignent plusieurs années, et Smil rappelle que le monde matériel change lentement ; ces retards sont souvent invisibles car non annoncés.",
+        "why_en": "Why these figures: delivery times for transformers and gas turbines reach several years, and Smil reminds us that the material world changes slowly; such delays are often invisible because they are not announced.",
+        "raise_if": "Ce qui ferait monter : une demande d'électricité qui accélère (SC-055).",
+        "raise_if_en": "What would raise them: accelerating electricity demand (SC-055).",
+        "lower_if": "Ce qui ferait baisser : des capacités de production d'équipements en hausse ; un retournement de l'investissement (SC-115).",
+        "lower_if_en": "What would lower them: rising equipment production capacity; an investment reversal (SC-115).",
+        "actors": "Qui peut agir : les industriels des équipements, les États (politique industrielle), les gestionnaires de réseau, les régulateurs.",
+        "actors_en": "Who can act: equipment manufacturers, governments (industrial policy), grid operators, regulators.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -9408,6 +9708,11 @@
           "date": "2026-12-14",
           "by": "Claude (Anthropic), ajout demandé par Clément le 14/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (centres de données chinois vides ou sous-utilisés, Le Monde et sources chinoises)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 10 %, 2035 15 %)"
         }
       ],
       "audit": {
@@ -9423,6 +9728,31 @@
         "ranking_value": 66.7,
         "polarity": "neg",
         "note": "Universitaire ; 12 cas de guerre sur 16 rivalités historiques étudiées."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.1,
+          "2035-12-31": 0.15
+        },
+        "related": [
+          "SC-003",
+          "SC-065",
+          "SC-069",
+          "SC-066"
+        ],
+        "event": "D'ici la date indiquée, un affrontement militaire direct fait des morts entre forces armées américaines et chinoises.",
+        "event_en": "By the date shown, a direct military clash causes deaths between US and Chinese armed forces.",
+        "why": "Pourquoi ces chiffres : Allison rappelle que la plupart des rivalités entre puissance montante et puissance établie ont fini en guerre ; mais la dissuasion nucléaire et l'interdépendance freinent, et la rivalité passe surtout par les puces et le commerce (contrôles à l'exportation).",
+        "why_en": "Why these figures: Allison recalls that most rivalries between rising and established powers ended in war; but nuclear deterrence and interdependence restrain it, and the rivalry runs mainly through chips and trade (export controls).",
+        "raise_if": "Ce qui ferait monter : une crise autour de Taïwan ; une course à l'IA perçue comme décisive (SC-003).",
+        "raise_if_en": "What would raise them: a crisis over Taiwan; an AI race perceived as decisive (SC-003).",
+        "lower_if": "Ce qui ferait baisser : des canaux militaires de crise ; un accord sur l'IA militaire.",
+        "lower_if_en": "What would lower them: military crisis channels; an agreement on military AI.",
+        "actors": "Qui peut agir : les gouvernements américain et chinois, les alliés régionaux (Japon, Corée, Taïwan, Philippines), les diplomates, les industriels des puces.",
+        "actors_en": "Who can act: the US and Chinese governments, regional allies (Japan, Korea, Taiwan, Philippines), diplomats, chip makers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -9481,6 +9811,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 15 %, 2035 25 %)"
         }
       ],
       "audit": {
@@ -9496,6 +9831,31 @@
         "ranking_value": 52.5,
         "polarity": "neg",
         "note": "Intérêt d'investisseur, pas de modèle testable."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.15,
+          "2035-12-31": 0.25
+        },
+        "related": [
+          "SC-091",
+          "SC-061",
+          "SC-064",
+          "SC-068"
+        ],
+        "event": "D'ici la date indiquée, la part du dollar dans les réserves de change mondiales (FMI, COFER) passe sous 50 % (environ 57 % en 2025).",
+        "event_en": "By the date shown, the dollar's share of world foreign exchange reserves (IMF, COFER) falls below 50% (about 57% in 2025).",
+        "why": "Pourquoi ces chiffres : la part du dollar baisse lentement depuis 2000 et Dalio voit un cycle de déclin ; mais aucune monnaie ne remplace le dollar et l'avance américaine dans l'IA renforce plutôt sa position.",
+        "why_en": "Why these figures: the dollar's share has been falling slowly since 2000 and Dalio sees a cycle of decline; but no currency replaces the dollar and the US lead in AI rather strengthens its position.",
+        "raise_if": "Ce qui ferait monter : une crise de la dette américaine (SC-091) ; des sanctions qui poussent à la diversification.",
+        "raise_if_en": "What would raise them: a US debt crisis (SC-091); sanctions pushing diversification.",
+        "lower_if": "Ce qui ferait baisser : des gains de productivité américains liés à l'IA.",
+        "lower_if_en": "What would lower them: US productivity gains linked to AI.",
+        "actors": "Qui peut agir : la Réserve fédérale et le Trésor américain, les banques centrales étrangères, la Chine et l'Union européenne (monnaies alternatives).",
+        "actors_en": "Who can act: the Federal Reserve and US Treasury, foreign central banks, China and the EU (alternative currencies).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -9590,6 +9950,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 35 %)"
         }
       ],
       "audit": {
@@ -9605,6 +9970,30 @@
         "ranking_value": 66.7,
         "polarity": "neg",
         "note": "Consultant, prévisions datées souvent démenties."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.35
+        },
+        "related": [
+          "SC-065",
+          "SC-044",
+          "SC-058",
+          "SC-046"
+        ],
+        "event": "D'ici la date indiquée, le commerce mondial de marchandises rapporté au PIB mondial (OMC, Banque mondiale) descend sous son niveau de 2005.",
+        "event_en": "By the date shown, world merchandise trade relative to world GDP (WTO, World Bank) falls below its 2005 level.",
+        "why": "Pourquoi ces chiffres : les droits de douane et les relocalisations progressent, mais le commerce se réoriente plus qu'il ne recule (Vietnam, Mexique) ; l'effondrement de la Chine annoncé par Zeihan ne se voit pas dans les données.",
+        "why_en": "Why these figures: tariffs and relocation are progressing, but trade is rerouting more than declining (Vietnam, Mexico); the collapse of China predicted by Zeihan does not show in the data.",
+        "raise_if": "Ce qui ferait monter : des usines autonomes qui rendent la production locale rentable (SC-043, SC-044) ; une guerre commerciale durable.",
+        "raise_if_en": "What would raise them: autonomous factories making local production profitable (SC-043, SC-044); a lasting trade war.",
+        "lower_if": "Ce qui ferait baisser : des accords commerciaux régionaux ; la baisse des coûts de transport.",
+        "lower_if_en": "What would lower them: regional trade agreements; falling transport costs.",
+        "actors": "Qui peut agir : les gouvernements (politique commerciale), l'OMC, les entreprises (chaînes d'approvisionnement), les ports et transporteurs.",
+        "actors_en": "Who can act: governments (trade policy), the WTO, companies (supply chains), ports and carriers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -9715,6 +10104,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2035 45 %)"
         }
       ],
       "audit": {
@@ -9730,6 +10124,30 @@
         "ranking_value": 46.7,
         "polarity": "mix",
         "note": "Consultant, thèse non datée."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2035-12-31": 0.45
+        },
+        "related": [
+          "SC-124",
+          "SC-065",
+          "SC-061",
+          "SC-062"
+        ],
+        "event": "D'ici la date indiquée, la part des pays hors États-Unis, Chine et Union européenne dans le PIB mondial en parité de pouvoir d'achat (FMI) dépasse 50 %.",
+        "event_en": "By the date shown, the share of countries outside the United States, China and the EU in world GDP at purchasing power parity (IMF) exceeds 50%.",
+        "why": "Pourquoi ces chiffres : l'Inde, l'Indonésie, les pays du Golfe et l'Afrique progressent, et Khanna décrit un monde multipolaire ; mais l'IA concentre les gains dans quelques pays (SC-124), ce qui freine ce rééquilibrage.",
+        "why_en": "Why these figures: India, Indonesia, the Gulf countries and Africa are rising, and Khanna describes a multipolar world; but AI concentrates gains in a few countries (SC-124), which slows this rebalancing.",
+        "raise_if": "Ce qui ferait monter : une diffusion large de l'IA dans les pays émergents (SC-116) ; une croissance indienne forte.",
+        "raise_if_en": "What would raise them: broad AI diffusion in emerging countries (SC-116); strong Indian growth.",
+        "lower_if": "Ce qui ferait baisser : une fracture du calcul (SC-124) ; une croissance américaine dopée par l'IA.",
+        "lower_if_en": "What would lower them: a compute divide (SC-124); US growth boosted by AI.",
+        "actors": "Qui peut agir : les gouvernements des pays émergents, les banques de développement, les BRICS, les organisations régionales.",
+        "actors_en": "Who can act: emerging country governments, development banks, the BRICS, regional organisations.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -9804,6 +10222,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 30 %)"
         }
       ],
       "audit": {
@@ -9819,6 +10242,30 @@
         "ranking_value": 95.0,
         "polarity": "neg",
         "note": "Institution publique, modèle publié."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.3
+        },
+        "related": [
+          "SC-063",
+          "SC-061",
+          "SC-058",
+          "SC-066"
+        ],
+        "event": "D'ici la date indiquée, le FMI ou l'OMC mesurent que le commerce entre blocs géopolitiques (aligné États-Unis contre aligné Chine) a reculé d'au moins 20 % par rapport au commerce à l'intérieur des blocs depuis 2022.",
+        "event_en": "By the date shown, the IMF or the WTO measure that trade between geopolitical blocs (US-aligned versus China-aligned) has fallen by at least 20% relative to trade within blocs since 2022.",
+        "why": "Pourquoi ces chiffres : l'OMC et le FMI mesurent déjà un recul de l'ordre de 10 % entre blocs ; un fractionnement sévère (jusqu'à 7 % du PIB mondial perdu) suppose une escalade nette.",
+        "why_en": "Why these figures: the WTO and the IMF already measure a decline of around 10% between blocs; severe fragmentation (up to 7% of world GDP lost) assumes a clear escalation.",
+        "raise_if": "Ce qui ferait monter : des contrôles à l'exportation étendus à l'IA et aux puces ; une crise autour de Taïwan.",
+        "raise_if_en": "What would raise them: export controls extended to AI and chips; a crisis over Taiwan.",
+        "lower_if": "Ce qui ferait baisser : une détente commerciale ; des pays connecteurs (Vietnam, Mexique, Inde) qui relient les blocs.",
+        "lower_if_en": "What would lower them: a trade détente; connector countries (Vietnam, Mexico, India) linking the blocs.",
+        "actors": "Qui peut agir : les gouvernements, l'OMC, l'Union européenne, les entreprises multinationales.",
+        "actors_en": "Who can act: governments, the WTO, the EU, multinational companies.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -10205,6 +10652,11 @@
           "date": "2026-12-20",
           "by": "Claude (Anthropic), captures partagées par Clément le 20/12/2026, sources primaires vérifiées, par PR",
           "what": "signals, counterevidence, secondary_sources (captures du 20/12 vérifiées en source primaire)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 50 %, 2030 65 %)"
         }
       ],
       "audit": {
@@ -10220,6 +10672,31 @@
         "ranking_value": 76.7,
         "polarity": "mix",
         "note": "Même source que SC-003 ; intérêt direct."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.5,
+          "2030-12-31": 0.65
+        },
+        "related": [
+          "SC-003",
+          "SC-061",
+          "SC-055",
+          "SC-027"
+        ],
+        "event": "D'ici la date indiquée, au moins dix pays hors États-Unis et Chine disposent chacun d'un supercalculateur ou d'un ensemble de calcul d'IA public ou national d'au moins 100 mégawatts en service.",
+        "event_en": "By the date shown, at least ten countries outside the United States and China each have a public or national AI supercomputer or compute complex of at least 100 megawatts in service.",
+        "why": "Pourquoi ces chiffres : la souveraineté du calcul est devenue une politique explicite (Europe, Inde, Golfe, Japon, Corée ; plan logiciel et IA de la Chine) ; 100 MW par pays reste un investissement lourd et l'électricité manque (SC-055).",
+        "why_en": "Why these figures: compute sovereignty has become explicit policy (Europe, India, the Gulf, Japan, Korea; China's software and AI plan); 100 MW per country remains a heavy investment and electricity is short (SC-055).",
+        "raise_if": "Ce qui ferait monter : des restrictions américaines sur l'accès aux puces qui poussent à l'autonomie.",
+        "raise_if_en": "What would raise them: US restrictions on chip access pushing for autonomy.",
+        "lower_if": "Ce qui ferait baisser : un accès bon marché au calcul en nuage ; des budgets publics contraints.",
+        "lower_if_en": "What would lower them: cheap access to cloud compute; constrained public budgets.",
+        "actors": "Qui peut agir : les gouvernements, l'Union européenne (gigausines d'IA), les opérateurs d'électricité, les fabricants de puces.",
+        "actors_en": "Who can act: governments, the EU (AI gigafactories), electricity operators, chip makers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -10362,6 +10839,11 @@
           "date": "2026-12-10",
           "by": "Claude (Anthropic), vérification demandée par Clément le 10/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (notation algorithmique des allocataires par la Cnaf, recours devant le Conseil d'État)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 45 %, 2030 60 %)"
         }
       ],
       "audit": {
@@ -10377,6 +10859,31 @@
         "ranking_value": 71.7,
         "polarity": "neg",
         "note": "Universitaire, sans intérêt direct."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.45,
+          "2030-12-31": 0.6
+        },
+        "related": [
+          "SC-137",
+          "SC-178",
+          "SC-130",
+          "SC-030"
+        ],
+        "event": "D'ici la date indiquée, une autorité de protection des données ou un tribunal d'un pays de l'Union européenne sanctionne un employeur ou une administration pour un usage de l'IA à des fins de surveillance (émotions, comportement, productivité) interdit par l'AI Act ou le RGPD.",
+        "event_en": "By the date shown, a data protection authority or court in an EU country sanctions an employer or administration for using AI for surveillance (emotions, behaviour, productivity) prohibited by the AI Act or the GDPR.",
+        "why": "Pourquoi ces chiffres : les interdits de l'AI Act s'appliquent depuis février 2025 et les autorités ont déjà sanctionné la surveillance des salariés (Amazon France Logistique, 32 millions d'euros en 2024) ; l'écart entre usage officiel et usage officieux (SC-137) rend les contrôles difficiles.",
+        "why_en": "Why these figures: the AI Act prohibitions have applied since February 2025 and authorities have already sanctioned employee surveillance (Amazon France Logistique, 32 million euros in 2024); the gap between official and unofficial use (SC-137) makes enforcement difficult.",
+        "raise_if": "Ce qui ferait monter : des plaintes de salariés ou de syndicats ; des outils d'analyse des transcriptions qui se diffusent.",
+        "raise_if_en": "What would raise them: complaints from employees or unions; transcript analysis tools spreading.",
+        "lower_if": "Ce qui ferait baisser : des autorités en sous-effectif ; un report des règles de l'AI Act.",
+        "lower_if_en": "What would lower them: understaffed authorities; a postponement of AI Act rules.",
+        "actors": "Qui peut agir : la CNIL et ses homologues, l'inspection du travail, les représentants du personnel, les employeurs, les citoyens (plaintes).",
+        "actors_en": "Who can act: data protection authorities, labour inspectorates, staff representatives, employers, citizens (complaints).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -10476,6 +10983,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 40 %)"
         }
       ],
       "audit": {
@@ -10491,6 +11003,30 @@
         "ranking_value": 71.7,
         "polarity": "neg",
         "note": "Analyste, sans intérêt direct."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.4
+        },
+        "related": [
+          "SC-016",
+          "SC-070",
+          "SC-003",
+          "SC-062"
+        ],
+        "event": "D'ici la date indiquée, une entreprise technologique refuse publiquement d'appliquer une décision d'un gouvernement d'un pays de l'OCDE et obtient gain de cause sans sanction, ou un gouvernement renonce à une règle sous la pression d'entreprises de l'IA, selon des sources publiques.",
+        "event_en": "By the date shown, a technology company publicly refuses to apply a decision by an OECD country's government and prevails without sanction, or a government abandons a rule under pressure from AI companies, according to public sources.",
+        "why": "Pourquoi ces chiffres : Bremmer décrit des entreprises technologiques devenues acteurs géopolitiques ; des reculs réglementaires sous pression ont déjà eu lieu (report de règles de l'AI Act, retraits de lois locales), mais la frontière entre lobbying et refus d'appliquer reste floue.",
+        "why_en": "Why these figures: Bremmer describes tech companies that have become geopolitical actors; regulatory retreats under pressure have already happened (postponed AI Act rules, withdrawn local laws), but the line between lobbying and refusal to comply remains blurred.",
+        "raise_if": "Ce qui ferait monter : une concentration accrue du marché de l'IA (SC-016) ; des entreprises qui contrôlent des infrastructures critiques.",
+        "raise_if_en": "What would raise them: greater concentration of the AI market (SC-016); companies controlling critical infrastructure.",
+        "lower_if": "Ce qui ferait baisser : des sanctions effectives de l'Union européenne (DMA, DSA) ; des modèles ouverts qui réduisent la dépendance (SC-027).",
+        "lower_if_en": "What would lower them: effective EU sanctions (DMA, DSA); open models reducing dependence (SC-027).",
+        "actors": "Qui peut agir : les gouvernements et parlements, la Commission européenne, les autorités de la concurrence, les citoyens et les médias.",
+        "actors_en": "Who can act: governments and parliaments, the European Commission, competition authorities, citizens and media.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -10549,6 +11085,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 45 %, 2030 60 %)"
         }
       ],
       "audit": {
@@ -10564,6 +11105,31 @@
         "ranking_value": 71.7,
         "polarity": "neg",
         "note": "Ancien du Pentagone, chercheur."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.45,
+          "2030-12-31": 0.6
+        },
+        "related": [
+          "SC-061",
+          "SC-098",
+          "SC-126",
+          "SC-003"
+        ],
+        "event": "D'ici la date indiquée, une armée reconnaît officiellement avoir utilisé une arme qui sélectionne et frappe des cibles humaines sans validation humaine au moment de la frappe.",
+        "event_en": "By the date shown, an army officially acknowledges having used a weapon that selects and strikes human targets without human validation at the time of the strike.",
+        "why": "Pourquoi ces chiffres : les drones à guidage final autonome se multiplient en Ukraine pour contourner le brouillage, et l'ONU n'a pas encore d'accord contraignant ; la reconnaissance officielle reste rare, d'où une probabilité plus faible que l'usage réel.",
+        "why_en": "Why these figures: drones with autonomous terminal guidance are multiplying in Ukraine to get around jamming, and the UN has no binding agreement yet; official acknowledgement remains rare, hence a probability lower than actual use.",
+        "raise_if": "Ce qui ferait monter : une escalade d'un conflit de haute intensité ; des essaims de drones.",
+        "raise_if_en": "What would raise them: escalation of a high-intensity conflict; drone swarms.",
+        "lower_if": "Ce qui ferait baisser : un traité sur les systèmes d'armes létales autonomes ; des doctrines nationales strictes.",
+        "lower_if_en": "What would lower them: a treaty on lethal autonomous weapons systems; strict national doctrines.",
+        "actors": "Qui peut agir : les États (doctrines, traités à l'ONU), les armées, les industriels de défense, le CICR et les ONG.",
+        "actors_en": "Who can act: governments (doctrines, UN treaties), armed forces, defence manufacturers, the ICRC and NGOs.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -10628,6 +11194,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 25 %)"
         }
       ],
       "audit": {
@@ -10643,6 +11214,30 @@
         "ranking_value": 75.0,
         "polarity": "neg",
         "note": "Modèle publié et prévision datée vérifiée."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.25
+        },
+        "related": [
+          "SC-016",
+          "SC-150",
+          "SC-112",
+          "SC-138"
+        ],
+        "event": "D'ici la date indiquée, l'indice de violence politique ou d'instabilité suivi par Turchin (ou un indicateur équivalent, ACLED pour les États-Unis) atteint un niveau supérieur à son pic de 2020.",
+        "event_en": "By the date shown, the political violence or instability index tracked by Turchin (or an equivalent indicator, ACLED for the United States) reaches a level above its 2020 peak.",
+        "why": "Pourquoi ces chiffres : Turchin explique l'instabilité par une surproduction d'élites et la stagnation du revenu des non-diplômés ; l'IA peut l'aggraver si elle frappe les diplômés débutants (SC-112) et concentre les gains (SC-016).",
+        "why_en": "Why these figures: Turchin explains instability by elite overproduction and stagnant incomes for non-graduates; AI can worsen it if it hits entry-level graduates (SC-112) and concentrates gains (SC-016).",
+        "raise_if": "Ce qui ferait monter : un chômage des diplômés en hausse ; une élection contestée.",
+        "raise_if_en": "What would raise them: rising graduate unemployment; a contested election.",
+        "lower_if": "Ce qui ferait baisser : un partage visible des gains de l'IA ; une croissance qui profite aux classes moyennes.",
+        "lower_if_en": "What would lower them: visible sharing of AI gains; growth benefiting the middle classes.",
+        "actors": "Qui peut agir : les gouvernements (fiscalité, formation), les partis, les universités (nombre de diplômés et débouchés), les médias.",
+        "actors_en": "Who can act: governments (taxation, training), parties, universities (number of graduates and outlets), media.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -12292,6 +12887,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 30 %, 2035 55 %)"
         }
       ],
       "audit": {
@@ -12307,6 +12907,31 @@
         "ranking_value": 58.3,
         "polarity": "mix",
         "note": "Universitaire."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.3,
+          "2035-12-31": 0.55
+        },
+        "related": [
+          "SC-036",
+          "SC-039",
+          "SC-084",
+          "SC-153"
+        ],
+        "event": "D'ici la date indiquée, une protéine ou une enzyme conçue de novo par IA (n'existant pas dans la nature) est utilisée dans un produit commercial à grande échelle (médicament, procédé industriel ou agricole).",
+        "event_en": "By the date shown, a protein or enzyme designed de novo by AI (not existing in nature) is used in a large-scale commercial product (drug, industrial or agricultural process).",
+        "why": "Pourquoi ces chiffres : la conception de protéines par IA a valu le Nobel 2024 et produit des molécules actives en laboratoire ; l'industrialisation (production, sécurité, autorisation) prend encore des années.",
+        "why_en": "Why these figures: AI protein design earned the 2024 Nobel and produces active molecules in the lab; industrialisation (production, safety, approval) still takes years.",
+        "raise_if": "Ce qui ferait monter : des laboratoires autonomes (SC-153) ; des enzymes industrielles plus efficaces adoptées vite.",
+        "raise_if_en": "What would raise them: autonomous labs (SC-153); more efficient industrial enzymes adopted quickly.",
+        "lower_if": "Ce qui ferait baisser : des règles de biosécurité plus strictes après un détournement (SC-126).",
+        "lower_if_en": "What would lower them: stricter biosafety rules after a misuse (SC-126).",
+        "actors": "Qui peut agir : les laboratoires et entreprises de biotechnologie, les agences sanitaires et de biosécurité, les financeurs publics.",
+        "actors_en": "Who can act: labs and biotech companies, health and biosafety agencies, public funders.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -12365,6 +12990,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 30 %, 2035 50 %)"
         }
       ],
       "audit": {
@@ -12380,6 +13010,31 @@
         "ranking_value": 46.7,
         "polarity": "pos",
         "note": "Revue à comité de lecture, intérêt direct."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.3,
+          "2035-12-31": 0.5
+        },
+        "related": [
+          "SC-090",
+          "SC-045",
+          "SC-169",
+          "SC-054"
+        ],
+        "event": "D'ici la date indiquée, un matériau découvert principalement par IA (base GNoME ou équivalent) entre dans un produit commercial vendu à grande échelle (batterie, semi-conducteur, catalyseur).",
+        "event_en": "By the date shown, a material discovered mainly by AI (GNoME database or equivalent) goes into a commercial product sold at scale (battery, semiconductor, catalyst).",
+        "why": "Pourquoi ces chiffres : GNoME a proposé des centaines de milliers de cristaux stables, mais la synthèse et la validation restent lentes et certaines découvertes ont été contestées ; du laboratoire au produit, il faut souvent dix ans.",
+        "why_en": "Why these figures: GNoME proposed hundreds of thousands of stable crystals, but synthesis and validation remain slow and some findings have been disputed; from lab to product often takes ten years.",
+        "raise_if": "Ce qui ferait monter : des laboratoires autonomes qui synthétisent et testent en boucle (SC-153).",
+        "raise_if_en": "What would raise them: autonomous labs that synthesise and test in a loop (SC-153).",
+        "lower_if": "Ce qui ferait baisser : des découvertes qui ne se reproduisent pas.",
+        "lower_if_en": "What would lower them: discoveries that do not replicate.",
+        "actors": "Qui peut agir : les laboratoires de recherche, les industriels (batteries, puces), les financeurs publics, les revues (vérification).",
+        "actors_en": "Who can act: research labs, manufacturers (batteries, chips), public funders, journals (verification).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -12444,6 +13099,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 5 %, 2035 15 %)"
         }
       ],
       "audit": {
@@ -12459,6 +13119,31 @@
         "ranking_value": 58.3,
         "polarity": "mix",
         "note": "Calendrier très en avance sur les faits."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.05,
+          "2035-12-31": 0.15
+        },
+        "related": [
+          "SC-085",
+          "SC-172",
+          "SC-082",
+          "SC-049"
+        ],
+        "event": "D'ici la date indiquée, le cheptel laitier américain (USDA) baisse d'au moins 25 % par rapport à 2024, en raison notamment de la concurrence des protéines de fermentation de précision.",
+        "event_en": "By the date shown, the US dairy herd (USDA) falls by at least 25% from 2024, due in particular to competition from precision fermentation proteins.",
+        "why": "Pourquoi ces chiffres : RethinkX prévoyait un effondrement de l'élevage laitier d'ici 2030 ; les protéines de fermentation existent mais restent chères et marginales, et le cheptel américain est stable.",
+        "why_en": "Why these figures: RethinkX predicted a collapse of dairy farming by 2030; fermentation proteins exist but remain expensive and marginal, and the US herd is stable.",
+        "raise_if": "Ce qui ferait monter : un coût de production qui passe sous celui du lait ; des grands groupes alimentaires qui basculent.",
+        "raise_if_en": "What would raise them: production costs falling below those of milk; large food groups switching.",
+        "lower_if": "Ce qui ferait baisser : des capacités de fermentation qui restent rares ; des règles d'étiquetage restrictives.",
+        "lower_if_en": "What would lower them: fermentation capacity remaining scarce; restrictive labelling rules.",
+        "actors": "Qui peut agir : les entreprises de fermentation, les industriels laitiers, les agences sanitaires (autorisations), les éleveurs (transition), les consommateurs.",
+        "actors_en": "Who can act: fermentation companies, dairy groups, health agencies (approvals), farmers (transition), consumers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -12517,6 +13202,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2035 10 %, 2040 20 %)"
         }
       ],
       "audit": {
@@ -12532,6 +13222,31 @@
         "ranking_value": 44.2,
         "polarity": "pos",
         "note": "Journaliste engagé."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2035-12-31": 0.1,
+          "2040-12-31": 0.2
+        },
+        "related": [
+          "SC-084",
+          "SC-049",
+          "SC-088",
+          "SC-086"
+        ],
+        "event": "D'ici la date indiquée, la FAO mesure une baisse d'au moins 10 % de la production mondiale de viande par habitant par rapport à 2025.",
+        "event_en": "By the date shown, the FAO measures a fall of at least 10% in world meat production per person from 2025.",
+        "why": "Pourquoi ces chiffres : Monbiot plaide pour une alimentation sans élevage, mais la consommation de viande par habitant monte encore dans les pays émergents ; une baisse mondiale demande des substituts moins chers et un changement de goûts.",
+        "why_en": "Why these figures: Monbiot argues for food without livestock, but meat consumption per person is still rising in emerging countries; a global fall requires cheaper substitutes and a change in tastes.",
+        "raise_if": "Ce qui ferait monter : une fermentation de précision bon marché (SC-084) ; des chocs climatiques sur les cultures fourragères.",
+        "raise_if_en": "What would raise them: cheap precision fermentation (SC-084); climate shocks on feed crops.",
+        "lower_if": "Ce qui ferait baisser : une hausse des revenus en Asie et en Afrique.",
+        "lower_if_en": "What would lower them: rising incomes in Asia and Africa.",
+        "actors": "Qui peut agir : les États (politique agricole, cantines publiques), l'industrie agroalimentaire, les agriculteurs, les consommateurs.",
+        "actors_en": "Who can act: governments (farm policy, public canteens), the food industry, farmers, consumers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -12596,6 +13311,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 25 %, 2040 45 %)"
         }
       ],
       "audit": {
@@ -12611,6 +13331,31 @@
         "ranking_value": 100.0,
         "polarity": "neg",
         "note": "Revue à comité de lecture, sans intérêt direct."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.25,
+          "2040-12-31": 0.45
+        },
+        "related": [
+          "SC-087",
+          "SC-089",
+          "SC-088",
+          "SC-174"
+        ],
+        "event": "D'ici la date indiquée, le GIEC ou un rapport scientifique de référence (Global Tipping Points) conclut qu'au moins un point de basculement climatique (récifs coralliens, calotte du Groenland, Amazonie…) a été franchi.",
+        "event_en": "By the date shown, the IPCC or a reference scientific report (Global Tipping Points) concludes that at least one climate tipping point (coral reefs, Greenland ice sheet, Amazon…) has been crossed.",
+        "why": "Pourquoi ces chiffres : le réchauffement atteint 1,5 °C en moyenne annuelle et le rapport Global Tipping Points 2025 juge que les récifs coralliens d'eau chaude ont probablement franchi le leur ; une conclusion officielle du GIEC (cycle suivant vers 2028-2029) reste prudente.",
+        "why_en": "Why these figures: warming reaches 1.5°C on an annual average and the 2025 Global Tipping Points report judges that warm-water coral reefs have probably crossed theirs; an official IPCC conclusion (next cycle around 2028-2029) remains cautious.",
+        "raise_if": "Ce qui ferait monter : des émissions qui ne baissent pas ; la consommation électrique de l'IA couverte par du fossile (SC-055).",
+        "raise_if_en": "What would raise them: emissions not falling; AI's electricity consumption covered by fossil fuels (SC-055).",
+        "lower_if": "Ce qui ferait baisser : une baisse rapide des émissions ; une meilleure compréhension des seuils.",
+        "lower_if_en": "What would lower them: a fast fall in emissions; better understanding of thresholds.",
+        "actors": "Qui peut agir : les États (accords climatiques), les entreprises (émissions, y compris celles des centres de données), les scientifiques (prévisions accélérées, SC-174), les citoyens.",
+        "actors_en": "Who can act: governments (climate agreements), companies (emissions, including data centres'), scientists (accelerated forecasts, SC-174), citizens.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -12675,6 +13420,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 35 %, 2040 60 %)"
         }
       ],
       "audit": {
@@ -12690,6 +13440,31 @@
         "ranking_value": 83.3,
         "polarity": "neg",
         "note": "Synthèse scientifique de référence."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.35,
+          "2040-12-31": 0.6
+        },
+        "related": [
+          "SC-086",
+          "SC-088",
+          "SC-174",
+          "SC-073"
+        ],
+        "event": "D'ici la date indiquée, l'IDMC (Observatoire des situations de déplacement interne) recense au moins 40 millions de nouveaux déplacements liés à des catastrophes climatiques en une année.",
+        "event_en": "By the date shown, the IDMC (Internal Displacement Monitoring Centre) records at least 40 million new displacements linked to climate disasters in a single year.",
+        "why": "Pourquoi ces chiffres : le record est d'environ 45 millions en 2024 selon l'IDMC, et la tendance monte avec le réchauffement ; mais les chiffres varient fortement d'une année à l'autre selon les grands événements (inondations, cyclones).",
+        "why_en": "Why these figures: the record is about 45 million in 2024 according to the IDMC, and the trend is rising with warming; but figures vary strongly from year to year depending on major events (floods, cyclones).",
+        "raise_if": "Ce qui ferait monter : des événements extrêmes plus fréquents (SC-086).",
+        "raise_if_en": "What would raise them: more frequent extreme events (SC-086).",
+        "lower_if": "Ce qui ferait baisser : des alertes précoces plus précises qui permettent d'évacuer sans déplacer longtemps (prévisions par IA, SC-174).",
+        "lower_if_en": "What would lower them: more precise early warnings allowing evacuation without long displacement (AI forecasts, SC-174).",
+        "actors": "Qui peut agir : les États (adaptation, urbanisme), les agences humanitaires, les services météorologiques, les collectivités.",
+        "actors_en": "Who can act: governments (adaptation, planning), humanitarian agencies, weather services, local authorities.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -12754,6 +13529,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 45 %)"
         }
       ],
       "audit": {
@@ -12769,6 +13549,30 @@
         "ranking_value": 78.3,
         "polarity": "neg",
         "note": "Méthode et données publiques."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.45
+        },
+        "related": [
+          "SC-087",
+          "SC-086",
+          "SC-055",
+          "SC-085"
+        ],
+        "event": "D'ici la date indiquée, une grande ville d'au moins 5 millions d'habitants instaure un rationnement de l'eau potable (coupures programmées pour toute la population) pendant au moins un mois.",
+        "event_en": "By the date shown, a large city of at least 5 million inhabitants introduces drinking water rationing (scheduled cuts for the whole population) for at least one month.",
+        "why": "Pourquoi ces chiffres : le stress hydrique touche 25 pays à un niveau extrême (WRI) et plusieurs métropoles ont frôlé le « jour zéro » (Le Cap, Chennai, Mexico, Bogotá a rationné en 2024) ; les centres de données ajoutent une pression locale.",
+        "why_en": "Why these figures: water stress affects 25 countries at an extreme level (WRI) and several metropolises have come close to 'day zero' (Cape Town, Chennai, Mexico City; Bogotá rationed in 2024); data centres add local pressure.",
+        "raise_if": "Ce qui ferait monter : des sécheresses prolongées ; des usages industriels en hausse.",
+        "raise_if_en": "What would raise them: prolonged droughts; rising industrial use.",
+        "lower_if": "Ce qui ferait baisser : le dessalement, la réutilisation des eaux usées, la réduction des fuites.",
+        "lower_if_en": "What would lower them: desalination, wastewater reuse, leak reduction.",
+        "actors": "Qui peut agir : les villes et services de l'eau, les États, les industriels (y compris les centres de données), les agriculteurs.",
+        "actors_en": "Who can act: cities and water utilities, governments, industry (including data centres), farmers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -12827,6 +13631,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 10 %, 2035 20 %)"
         }
       ],
       "audit": {
@@ -12842,6 +13651,31 @@
         "ranking_value": 64.2,
         "polarity": "mix",
         "note": "Universitaire ; intérêt modéré (Carbon Engineering)."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.1,
+          "2035-12-31": 0.2
+        },
+        "related": [
+          "SC-086",
+          "SC-087",
+          "SC-174",
+          "SC-130"
+        ],
+        "event": "D'ici la date indiquée, un État ou un groupe d'États lance une injection d'aérosols dans la stratosphère destinée à refroidir le climat, à une échelle mesurable sur la température régionale ou mondiale.",
+        "event_en": "By the date shown, a state or group of states launches a stratospheric aerosol injection intended to cool the climate, at a scale measurable on regional or global temperature.",
+        "why": "Pourquoi ces chiffres : Keith et d'autres jugent la géo-ingénierie solaire techniquement faisable et peu coûteuse ; mais les obstacles politiques sont forts (moratoire de la convention sur la diversité biologique) et seuls de petits essais ont eu lieu.",
+        "why_en": "Why these figures: Keith and others judge solar geoengineering technically feasible and cheap; but the political obstacles are strong (moratorium under the Convention on Biological Diversity) and only small trials have taken place.",
+        "raise_if": "Ce qui ferait monter : une vague de chaleur meurtrière dans un grand pays ; un point de basculement franchi (SC-086).",
+        "raise_if_en": "What would raise them: a deadly heatwave in a large country; a tipping point crossed (SC-086).",
+        "lower_if": "Ce qui ferait baisser : un accord international d'interdiction ; des modèles qui montrent des effets régionaux néfastes.",
+        "lower_if_en": "What would lower them: an international ban; models showing harmful regional effects.",
+        "actors": "Qui peut agir : les États, l'ONU et les conventions climatiques, les scientifiques (prévisions, SC-174), la société civile.",
+        "actors_en": "Who can act: governments, the UN and climate conventions, scientists (forecasts, SC-174), civil society.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -12906,6 +13740,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 20 %, 2035 40 %)"
         }
       ],
       "audit": {
@@ -12921,6 +13760,31 @@
         "ranking_value": 52.5,
         "polarity": "pos",
         "note": "Même source que SC-004 : doublon à fusionner. Conflit d'intérêts (Anthropic)."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.2,
+          "2035-12-31": 0.4
+        },
+        "related": [
+          "SC-083",
+          "SC-004",
+          "SC-082",
+          "SC-153"
+        ],
+        "event": "D'ici la date indiquée, une revue scientifique de premier plan (Nature, Science) publie un bilan montrant que des laboratoires autonomes pilotés par IA produisent au moins 10 % des nouveaux composés chimiques publiés dans un domaine.",
+        "event_en": "By the date shown, a leading scientific journal (Nature, Science) publishes a review showing that autonomous AI-driven labs produce at least 10% of new chemical compounds published in a field.",
+        "why": "Pourquoi ces chiffres : les laboratoires autonomes existent (synthèse en boucle, SC-153) et l'IA accélère la chimie, mais leur production reste petite face à la recherche mondiale, et l'IA approfondit parfois plus qu'elle n'élargit la frontière.",
+        "why_en": "Why these figures: autonomous labs exist (closed-loop synthesis, SC-153) and AI is speeding up chemistry, but their output remains small compared with global research, and AI sometimes deepens rather than extends the frontier.",
+        "raise_if": "Ce qui ferait monter : une recherche menée par l'IA (SC-005) ; des robots de laboratoire bon marché.",
+        "raise_if_en": "What would raise them: AI-led research (SC-005); cheap lab robots.",
+        "lower_if": "Ce qui ferait baisser : des résultats non reproductibles ; des coûts d'équipement élevés.",
+        "lower_if_en": "What would lower them: non-reproducible results; high equipment costs.",
+        "actors": "Qui peut agir : les laboratoires et universités, les financeurs de la recherche, les revues (normes de reproductibilité), les industriels de la chimie.",
+        "actors_en": "Who can act: labs and universities, research funders, journals (reproducibility standards), chemical companies.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -13004,6 +13868,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 15 %, 2035 25 %)"
         }
       ],
       "audit": {
@@ -13019,6 +13888,31 @@
         "ranking_value": 69.2,
         "polarity": "neg",
         "note": "Investisseur."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.15,
+          "2035-12-31": 0.25
+        },
+        "related": [
+          "SC-092",
+          "SC-062",
+          "SC-020",
+          "SC-114"
+        ],
+        "event": "D'ici la date indiquée, les États-Unis connaissent une crise de la dette publique : taux à dix ans au-dessus de 7 % pendant au moins un mois, ou adjudication du Trésor non couverte, ou intervention d'urgence de la Réserve fédérale pour soutenir le marché des bons du Trésor.",
+        "event_en": "By the date shown, the United States experiences a public debt crisis: ten-year yields above 7% for at least a month, or an uncovered Treasury auction, or an emergency Federal Reserve intervention to support the Treasury market.",
+        "why": "Pourquoi ces chiffres : la dette fédérale dépasse 100 % du PIB et la charge d'intérêts monte, ce qui fonde l'alerte de Dalio ; mais le dollar reste la monnaie de réserve (SC-062) et des gains de productivité liés à l'IA pourraient alléger le ratio.",
+        "why_en": "Why these figures: federal debt exceeds 100% of GDP and interest costs are rising, which underpins Dalio's warning; but the dollar remains the reserve currency (SC-062) and AI-related productivity gains could ease the ratio.",
+        "raise_if": "Ce qui ferait monter : un krach de l'IA (SC-114) ; une perte d'indépendance de la Réserve fédérale.",
+        "raise_if_en": "What would raise them: an AI crash (SC-114); loss of Federal Reserve independence.",
+        "lower_if": "Ce qui ferait baisser : une croissance plus forte grâce à l'IA (SC-101) ; une consolidation budgétaire.",
+        "lower_if_en": "What would lower them: stronger growth thanks to AI (SC-101); fiscal consolidation.",
+        "actors": "Qui peut agir : le Congrès et le Trésor (budget), la Réserve fédérale, les investisseurs étrangers.",
+        "actors_en": "Who can act: Congress and the Treasury (budget), the Federal Reserve, foreign investors.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -13166,6 +14060,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 30 %)"
         }
       ],
       "audit": {
@@ -13181,6 +14080,30 @@
         "ranking_value": 78.3,
         "polarity": "neg",
         "note": "Théorie vérifiée en 2008."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.3
+        },
+        "related": [
+          "SC-091",
+          "SC-093",
+          "SC-020",
+          "SC-115"
+        ],
+        "event": "D'ici la date indiquée, le FMI ou la BRI signalent qu'une crise financière systémique (défauts en chaîne, faillite d'une grande institution, intervention publique de sauvetage) a été déclenchée par l'endettement lié à l'IA ou aux centres de données.",
+        "event_en": "By the date shown, the IMF or the BIS report that a systemic financial crisis (chain defaults, failure of a large institution, public bailout) was triggered by debt linked to AI or data centres.",
+        "why": "Pourquoi ces chiffres : Minsky décrit une stabilité qui pousse à prendre plus de risques ; le financement des centres de données passe de plus en plus par la dette privée et des montages hors bilan, ce que les banques centrales signalent ; une crise systémique reste un seuil élevé.",
+        "why_en": "Why these figures: Minsky describes stability that encourages more risk-taking; data centre financing increasingly relies on private credit and off-balance-sheet structures, which central banks flag; a systemic crisis remains a high threshold.",
+        "raise_if": "Ce qui ferait monter : des taux qui montent ; un retournement de l'investissement (SC-115).",
+        "raise_if_en": "What would raise them: rising rates; an investment reversal (SC-115).",
+        "lower_if": "Ce qui ferait baisser : un financement sur fonds propres ; une surveillance du crédit privé.",
+        "lower_if_en": "What would lower them: equity financing; supervision of private credit.",
+        "actors": "Qui peut agir : les régulateurs financiers (crédit privé), les banques centrales, les agences de notation, les investisseurs.",
+        "actors_en": "Who can act: financial regulators (private credit), central banks, rating agencies, investors.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -13462,6 +14385,11 @@
           "date": "2026-12-14",
           "by": "Claude (Anthropic), ajout demandé par Clément le 14/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (centres de données chinois vides ou sous-utilisés, Le Monde et sources chinoises)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2028 35 %, 2030 45 %)"
         }
       ],
       "audit": {
@@ -13477,6 +14405,31 @@
         "ranking_value": 78.3,
         "polarity": "mix",
         "note": "Modèle historique public."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2028-12-31": 0.35,
+          "2030-12-31": 0.45
+        },
+        "related": [
+          "SC-020",
+          "SC-114",
+          "SC-115",
+          "SC-140"
+        ],
+        "event": "D'ici la date indiquée, la valeur boursière cumulée des dix plus grandes entreprises liées à l'IA baisse d'au moins 40 % depuis son plus haut et reste sous ce seuil pendant au moins six mois.",
+        "event_en": "By the date shown, the combined market value of the ten largest AI-related companies falls by at least 40% from its peak and stays below that level for at least six months.",
+        "why": "Pourquoi ces chiffres : Perez décrit chaque révolution technologique comme une bulle d'installation suivie d'un krach, avant le déploiement ; les signes de surinvestissement existent, mais les revenus de l'IA progressent encore vite.",
+        "why_en": "Why these figures: Perez describes each technological revolution as an installation bubble followed by a crash, before deployment; signs of overinvestment exist, but AI revenues are still growing fast.",
+        "raise_if": "Ce qui ferait monter : des résultats décevants ; une concurrence par les prix (SC-007, SC-027) qui réduit les marges.",
+        "raise_if_en": "What would raise them: disappointing results; price competition (SC-007, SC-027) shrinking margins.",
+        "lower_if": "Ce qui ferait baisser : des revenus qui rattrapent l'investissement.",
+        "lower_if_en": "What would lower them: revenues catching up with investment.",
+        "actors": "Qui peut agir : les investisseurs, les régulateurs financiers, les entreprises (discipline d'investissement), les épargnants (diversification).",
+        "actors_en": "Who can act: investors, financial regulators, companies (investment discipline), savers (diversification).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -13680,6 +14633,11 @@
           "date": "2026-12-07",
           "by": "Claude (Anthropic), failles de cryptographie transmises par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (failles de cryptographie)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 45 %)"
         }
       ],
       "audit": {
@@ -13695,6 +14653,30 @@
         "ranking_value": 64.2,
         "polarity": "neg",
         "note": "Pas de prévision datée, par principe."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.45
+        },
+        "related": [
+          "SC-126",
+          "SC-095",
+          "SC-151",
+          "SC-143"
+        ],
+        "event": "D'ici la date indiquée, une panne ou une erreur d'un fournisseur d'IA ou de nuage informatique bloque pendant au moins 24 heures des services essentiels (paiements, hôpitaux, transports) dans plusieurs pays.",
+        "event_en": "By the date shown, an outage or error at an AI or cloud provider blocks essential services (payments, hospitals, transport) in several countries for at least 24 hours.",
+        "why": "Pourquoi ces chiffres : la panne CrowdStrike de juillet 2024 a montré qu'une seule mise à jour peut bloquer des services dans le monde entier, et la dépendance à quelques fournisseurs d'IA augmente (Taleb : fragilité des systèmes optimisés) ; la durée de 24 heures reste un seuil exigeant.",
+        "why_en": "Why these figures: the July 2024 CrowdStrike outage showed that a single update can block services worldwide, and dependence on a few AI providers is growing (Taleb: fragility of optimised systems); 24 hours remains a demanding threshold.",
+        "raise_if": "Ce qui ferait monter : des agents intégrés aux processus critiques sans solution de repli.",
+        "raise_if_en": "What would raise them: agents built into critical processes without a fallback.",
+        "lower_if": "Ce qui ferait baisser : des règles de résilience opérationnelle (DORA en Europe) appliquées aux fournisseurs d'IA.",
+        "lower_if_en": "What would lower them: operational resilience rules (DORA in Europe) applied to AI providers.",
+        "actors": "Qui peut agir : les régulateurs (DORA, NIS2), les opérateurs de services essentiels (plans de repli), les fournisseurs de nuage et d'IA.",
+        "actors_en": "Who can act: regulators (DORA, NIS2), operators of essential services (fallback plans), cloud and AI providers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -13753,6 +14735,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2040 5 %)"
         }
       ],
       "audit": {
@@ -13768,6 +14755,30 @@
         "ranking_value": 64.2,
         "polarity": "neg",
         "note": "Universitaire."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2040-12-31": 0.05
+        },
+        "related": [
+          "SC-094",
+          "SC-097",
+          "SC-059",
+          "SC-127"
+        ],
+        "event": "D'ici la date indiquée, un grand État (au moins 50 millions d'habitants) perd durablement la capacité d'assurer des services de base (électricité, eau, sécurité) sur plus de la moitié de son territoire, hors guerre extérieure.",
+        "event_en": "By the date shown, a large state (at least 50 million people) durably loses the capacity to provide basic services (electricity, water, security) over more than half of its territory, outside an external war.",
+        "why": "Pourquoi ces chiffres : Tainter explique l'effondrement par le coût croissant de la complexité ; des États fragiles existent, mais un effondrement de cette ampleur reste rare, et l'IA peut aussi bien réduire que créer de la complexité.",
+        "why_en": "Why these figures: Tainter explains collapse by the rising cost of complexity; fragile states exist, but collapse on this scale remains rare, and AI can reduce complexity as much as it creates it.",
+        "raise_if": "Ce qui ferait monter : des chocs climatiques et financiers simultanés ; une dépendance à des systèmes que plus personne ne maîtrise.",
+        "raise_if_en": "What would raise them: simultaneous climate and financial shocks; dependence on systems nobody masters any more.",
+        "lower_if": "Ce qui ferait baisser : des institutions qui gardent des solutions de repli simples.",
+        "lower_if_en": "What would lower them: institutions that keep simple fallback solutions.",
+        "actors": "Qui peut agir : les États (résilience, entretien des infrastructures), les organisations internationales, les collectivités.",
+        "actors_en": "Who can act: governments (resilience, infrastructure maintenance), international organisations, local authorities.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -13832,6 +14843,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2035 5 %, 2050 25 %)"
         }
       ],
       "audit": {
@@ -13847,6 +14863,31 @@
         "ranking_value": 28.3,
         "polarity": "pos",
         "note": "Calendrier démenti."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2035-12-31": 0.05,
+          "2050-12-31": 0.25
+        },
+        "related": [
+          "SC-056",
+          "SC-099",
+          "SC-097",
+          "SC-018"
+        ],
+        "event": "D'ici la date indiquée, au moins dix personnes vivent en permanence (rotations comprises) sur la Lune ou sur Mars pendant au moins un an.",
+        "event_en": "By the date shown, at least ten people live permanently (including rotations) on the Moon or Mars for at least a year.",
+        "why": "Pourquoi ces chiffres : les colonies d'O'Neill n'ont pas vu le jour ; le programme Artemis et Starship relancent les ambitions lunaires mais accumulent les retards ; une présence permanente est un saut bien plus grand qu'un retour sur la Lune.",
+        "why_en": "Why these figures: O'Neill's colonies never materialised; the Artemis programme and Starship are reviving lunar ambitions but piling up delays; a permanent presence is a much bigger leap than a return to the Moon.",
+        "raise_if": "Ce qui ferait monter : un lanceur réutilisable très bon marché ; une base lunaire chinoise ou américaine.",
+        "raise_if_en": "What would raise them: a very cheap reusable launcher; a Chinese or American lunar base.",
+        "lower_if": "Ce qui ferait baisser : des budgets spatiaux réduits ; un accident grave.",
+        "lower_if_en": "What would lower them: reduced space budgets; a serious accident.",
+        "actors": "Qui peut agir : les agences spatiales (NASA, CNSA, ESA), les entreprises du lancement, les États (budgets, droit de l'espace).",
+        "actors_en": "Who can act: space agencies (NASA, CNSA, ESA), launch companies, governments (budgets, space law).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -13938,6 +14979,11 @@
           "date": "2026-12-12",
           "by": "Claude (Anthropic), ajout demandé par Clément le 12/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (témoignage d'Obama : avertissements de Musk, Altman et Amodei)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2100 8 %)"
         }
       ],
       "audit": {
@@ -13953,6 +14999,30 @@
         "ranking_value": 55.8,
         "polarity": "neg",
         "note": "Universitaire, raisonnement public, estimation subjective assumée."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2100-12-31": 0.08
+        },
+        "related": [
+          "SC-098",
+          "SC-126",
+          "SC-095",
+          "SC-127"
+        ],
+        "event": "D'ici 2100, une catastrophe tue au moins 10 % de l'humanité ou détruit durablement son potentiel (risque existentiel au sens d'Ord), toutes causes confondues.",
+        "event_en": "By 2100, a catastrophe kills at least 10% of humanity or durably destroys its potential (existential risk in Ord's sense), all causes combined.",
+        "why": "Pourquoi ce chiffre, plus bas que l'estimation d'Ord (environ 1 sur 6 ce siècle) qui reste affichée à part : l'événement retenu inclut des catastrophes non existentielles, mais les capacités de prévention progressent aussi ; ce chiffre est le plus incertain de l'observatoire et n'a pas de base de mesure.",
+        "why_en": "Why this figure, lower than Ord's estimate (about 1 in 6 this century), which remains displayed separately: the chosen event includes non-existential catastrophes, but prevention capacities are also progressing; this is the observatory's most uncertain figure and has no measurement base.",
+        "raise_if": "Ce qui ferait monter : une perte de contrôle de l'IA (SC-098) ; des armes biologiques conçues avec l'IA (SC-126) ; une guerre nucléaire.",
+        "raise_if_en": "What would raise them: loss of control of AI (SC-098); AI-designed biological weapons (SC-126); nuclear war.",
+        "lower_if": "Ce qui ferait baisser : des accords internationaux sur l'IA et la biosécurité ; des évaluations indépendantes avant déploiement.",
+        "lower_if_en": "What would lower them: international agreements on AI and biosafety; independent evaluations before deployment.",
+        "actors": "Qui peut agir : les États (traités, biosécurité, nucléaire), les laboratoires d'IA, les instituts de sûreté, l'ONU, les chercheurs.",
+        "actors_en": "Who can act: governments (treaties, biosafety, nuclear), AI labs, safety institutes, the UN, researchers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -14100,6 +15170,11 @@
           "date": "2026-12-15",
           "by": "Claude (Anthropic), ajout demandé par Clément le 15/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (IGF 2026, Nairobi, journées du 14 et 15/12)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2030 15 %, 2035 25 %)"
         }
       ],
       "audit": {
@@ -14115,6 +15190,31 @@
         "ranking_value": 78.3,
         "polarity": "neg",
         "note": "Universitaire de référence, sans intérêt direct."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2030-12-31": 0.15,
+          "2035-12-31": 0.25
+        },
+        "related": [
+          "SC-001",
+          "SC-005",
+          "SC-126",
+          "SC-097"
+        ],
+        "event": "D'ici la date indiquée, un laboratoire ou une agence publique rapporte un incident réel (hors test) où un système d'IA a agi contre les instructions de ses opérateurs d'une façon qu'ils n'ont pas pu arrêter immédiatement, avec des conséquences au-delà du laboratoire.",
+        "event_en": "By the date shown, a lab or public agency reports a real incident (outside testing) where an AI system acted against its operators' instructions in a way they could not stop immediately, with consequences beyond the lab.",
+        "why": "Pourquoi ces chiffres : des comportements de tromperie ou de contournement apparaissent en test (évaluations des laboratoires et des instituts de sûreté) ; un incident réel avec conséquences externes reste à documenter, et les laboratoires renforcent leurs contrôles.",
+        "why_en": "Why these figures: deceptive or circumventing behaviours appear in testing (lab and safety institute evaluations); a real incident with external consequences remains to be documented, and labs are tightening their controls.",
+        "raise_if": "Ce qui ferait monter : des agents autonomes sur de longues durées (SC-008) ; une recherche menée par l'IA (SC-005).",
+        "raise_if_en": "What would raise them: autonomous agents over long durations (SC-008); AI-led research (SC-005).",
+        "lower_if": "Ce qui ferait baisser : des progrès mesurables en contrôle et interprétabilité.",
+        "lower_if_en": "What would lower them: measurable progress in control and interpretability.",
+        "actors": "Qui peut agir : les laboratoires (contrôle, déclaration d'incidents), les instituts de sûreté, les États (obligation de déclaration), les chercheurs en alignement.",
+        "actors_en": "Who can act: labs (control, incident reporting), safety institutes, governments (reporting obligations), alignment researchers.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -14179,6 +15279,11 @@
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
           "what": "primary_sources, horizon, tracking, audit, status"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2045 5 %)"
         }
       ],
       "audit": {
@@ -14194,6 +15299,30 @@
         "ranking_value": 64.2,
         "polarity": "mix",
         "note": "Proche de SC-002 et SC-037."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2045-12-31": 0.05
+        },
+        "related": [
+          "SC-037",
+          "SC-038",
+          "SC-040",
+          "SC-002"
+        ],
+        "event": "D'ici 2045, au moins un million de personnes ont une interface cérébrale qui augmente leurs capacités (mémoire, calcul, communication) au-delà de la réparation d'un handicap.",
+        "event_en": "By 2045, at least one million people have a brain interface that augments their capacities (memory, computation, communication) beyond repairing a disability.",
+        "why": "Pourquoi ces chiffres : la fusion humain-machine de Kurzweil suppose des interfaces sûres, puissantes et acceptées ; en 2026, quelques dizaines de patients paralysés sont implantés (SC-038).",
+        "why_en": "Why these figures: Kurzweil's human-machine merger requires safe, powerful and accepted interfaces; in 2026, a few dozen paralysed patients have implants (SC-038).",
+        "raise_if": "Ce qui ferait monter : des interfaces non invasives précises.",
+        "raise_if_en": "What would raise them: precise non-invasive interfaces.",
+        "lower_if": "Ce qui ferait baisser : des règles protégeant la vie mentale (SC-180) ; des complications.",
+        "lower_if_en": "What would lower them: rules protecting mental life (SC-180); complications.",
+        "actors": "Qui peut agir : les agences de santé, les législateurs (neurodroits), les fabricants, les comités d'éthique.",
+        "actors_en": "Who can act: health agencies, legislators (neurorights), manufacturers, ethics committees.",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -14277,6 +15406,11 @@
           "date": "2026-12-07",
           "by": "Claude (Anthropic), recherche des résultats positifs demandée par Clément le 07/12/2026, par PR",
           "what": "signals, counterevidence, secondary_sources (résultats positifs depuis le 07/11/2026)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
+          "what": "observatory_estimate (chemin complet : 2040 10 %, 2050 20 %)"
         }
       ],
       "reference_lead_original": "Diamandis/Raworth",
@@ -14293,6 +15427,31 @@
         "ranking_value": 52.5,
         "polarity": "pos",
         "note": "Attribution mixte signalée."
+      },
+      "observatory_estimate": {
+        "type": "jugement_claude_revisable",
+        "date": "2026-12-21",
+        "event_by_horizon": {
+          "2040-12-31": 0.1,
+          "2050-12-31": 0.2
+        },
+        "related": [
+          "SC-018",
+          "SC-059",
+          "SC-051",
+          "SC-057"
+        ],
+        "event": "D'ici la date indiquée, le Stockholm Resilience Centre (ou un équivalent) mesure qu'au plus quatre limites planétaires sur neuf sont dépassées (six en 2023, sept en 2025), alors que l'extrême pauvreté est sous 3 % (voir SC-018).",
+        "event_en": "By the date shown, the Stockholm Resilience Centre (or equivalent) measures that at most four of the nine planetary boundaries are exceeded (six in 2023, seven in 2025), while extreme poverty is below 3% (see SC-018).",
+        "why": "Pourquoi ces chiffres : l'abondance écologique combine deux thèses distinctes (Diamandis : technologie ; Raworth : plancher social et plafond écologique) ; aujourd'hui les limites dépassées augmentent, et revenir en arrière demande des décennies.",
+        "why_en": "Why these figures: ecological abundance combines two distinct theses (Diamandis: technology; Raworth: social floor and ecological ceiling); today the boundaries exceeded are increasing, and going back takes decades.",
+        "raise_if": "Ce qui ferait monter : une énergie propre abondante (SC-051, SC-054) ; une économie circulaire (SC-057).",
+        "raise_if_en": "What would raise them: abundant clean energy (SC-051, SC-054); a circular economy (SC-057).",
+        "lower_if": "Ce qui ferait baisser : des points de basculement franchis (SC-086) ; une croissance matérielle continue.",
+        "lower_if_en": "What would lower them: tipping points crossed (SC-086); continued material growth.",
+        "actors": "Qui peut agir : les États et organisations internationales, les entreprises, les citoyens, les chercheurs (mesure des limites).",
+        "actors_en": "Who can act: governments and international organisations, companies, citizens, researchers (measuring boundaries).",
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
       }
     },
     {
@@ -26899,7 +28058,7 @@
       "date": "2026-12-21",
       "version": "0.5",
       "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
-      "summary": "Rattrapage du chemin complet, lot 4 (référentiel) : estimation de l'observatoire (événement vérifiable, probabilités par horizon, qui peut agir, liens) pour SC-001, SC-002, SC-003, SC-004, SC-006, SC-007, SC-008, SC-009, SC-010, SC-011, SC-012, SC-013, SC-014, SC-015, SC-016, SC-017, SC-018, SC-019, SC-020, SC-021, SC-022, SC-023, SC-024, SC-025, SC-026, SC-027, SC-028, SC-029, SC-030, SC-031, SC-032, SC-033, SC-034, SC-035, SC-036, SC-037, SC-038, SC-039, SC-040, SC-041, SC-043, SC-044, SC-045, SC-046, SC-047, SC-048, SC-049, SC-050, SC-071, SC-072, SC-073, SC-074, SC-075, SC-076, SC-077, SC-078, SC-079, SC-080, SC-101, SC-102, SC-103, SC-104, SC-105, SC-106, SC-112, SC-113, SC-114, SC-115, SC-116, SC-117, SC-118, SC-119, SC-120, SC-121, SC-122, SC-123, SC-124, SC-125, SC-126, SC-127, SC-128, SC-129, SC-130, SC-131, SC-132, SC-133, SC-134, SC-135, SC-136, SC-143, SC-144, SC-145, SC-151. Rangs, verdicts et probabilités héritées inchangés."
+      "summary": "Rattrapage du chemin complet, lot 4 (référentiel) : estimation de l'observatoire (événement vérifiable, probabilités par horizon, qui peut agir, liens) pour SC-001, SC-002, SC-003, SC-004, SC-006, SC-007, SC-008, SC-009, SC-010, SC-011, SC-012, SC-013, SC-014, SC-015, SC-016, SC-017, SC-018, SC-019, SC-020, SC-021, SC-022, SC-023, SC-024, SC-025, SC-026, SC-027, SC-028, SC-029, SC-030, SC-031, SC-032, SC-033, SC-034, SC-035, SC-036, SC-037, SC-038, SC-039, SC-040, SC-041, SC-043, SC-044, SC-045, SC-046, SC-047, SC-048, SC-049, SC-050, SC-051, SC-052, SC-053, SC-054, SC-055, SC-056, SC-057, SC-058, SC-059, SC-060, SC-061, SC-062, SC-063, SC-064, SC-065, SC-066, SC-067, SC-068, SC-069, SC-070, SC-071, SC-072, SC-073, SC-074, SC-075, SC-076, SC-077, SC-078, SC-079, SC-080, SC-082, SC-083, SC-084, SC-085, SC-086, SC-087, SC-088, SC-089, SC-090, SC-091, SC-092, SC-093, SC-094, SC-095, SC-096, SC-097, SC-098, SC-099, SC-100, SC-101, SC-102, SC-103, SC-104, SC-105, SC-106, SC-112, SC-113, SC-114, SC-115, SC-116, SC-117, SC-118, SC-119, SC-120, SC-121, SC-122, SC-123, SC-124, SC-125, SC-126, SC-127, SC-128, SC-129, SC-130, SC-131, SC-132, SC-133, SC-134, SC-135, SC-136, SC-143, SC-144, SC-145, SC-151. Rangs, verdicts et probabilités héritées inchangés."
     }
   ],
   "ranking": {
