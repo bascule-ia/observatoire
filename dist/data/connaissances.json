@@ -46,7 +46,8 @@
    "CALCUL-CHINE-2026-12-14",
    "CAPACITES-IA-2026-12-13",
    "IGF-NAIROBI-2026-12-15",
-   "CAPACITES-IA-2026-12-20"
+   "CAPACITES-IA-2026-12-20",
+   "CAPACITES-IA-2026-12-21"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -398,6 +399,14 @@
     "objet": "Captures du 20/12 vérifiées en source primaire : Anthropic (agents et AECI), METR (contre-estimation), Artificial Analysis v5.1, Turiq (Mistral 5 Flash), OpenAI (GPT-Live-1.2).",
     "controle_des_passages": {
      "passage retrouvé": 23
+    }
+   },
+   {
+    "date": "2026-12-21",
+    "famille": "CAPACITES-IA-2026-12-21",
+    "objet": "Veille du 21/12 : OpenAI (supervision humaine de la recherche menée par agents) et Epoch AI (indice ECI « naïf »), sources primaires.",
+    "controle_des_passages": {
+     "passage retrouvé": 10
     }
    }
   ]
@@ -11686,6 +11695,58 @@
    "date_derniere_verification": "2026-12-20",
    "familles_de_veille": "CAPACITES-IA-2026-12-20",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0442",
+   "titre": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "auteurs": "OpenAI",
+   "institutions": "OpenAI",
+   "date_publication": "2026-12-18",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "doi": "",
+   "type": "étude d'un laboratoire d'IA sur ses propres données (non relue par des pairs)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (OpenAI)",
+   "methodologie": "Classifieur appliqué à 150 000 fenêtres de contexte internes (1er avril - 30 novembre 2026) pour repérer les décisions de conception de recherche prises par Codex, classées en 5 niveaux ; questionnaire à 94 chercheurs (540 questions) sur ce que leur agent a fait ; quiz à 201 chercheurs sur les systèmes internes ; 10 entretiens avec des décideurs.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré par le laboratoire] Décisions de conception de recherche prises par Codex multipliées par 16 d'avril à novembre (trafic multiplié par 8) ; 20 % des conversations des chercheurs en contiennent au moins une ; peu d'exemples encore au niveau le plus élevé (choix des directions de recherche). Codex signale un peu moins de la moitié de ses décisions ; sur les décisions jugées les plus importantes, les chercheurs retrouvent ce qu'a fait l'agent 51 % du temps (33 % au hasard).",
+   "limites_methodologiques": "Données internes du laboratoire ; questionnaire posé après coup, qui peut sous-estimer ce que les chercheurs savaient sur le moment ; la plupart des décisions des agents changent peu les résultats ; les résultats importants sont revus par ailleurs.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-OPENAI",
+   "scenarios_associes": "SC-005",
+   "statut_acces": "acquis (page entière lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-21",
+   "familles_de_veille": "CAPACITES-IA-2026-12-21",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0443",
+   "titre": "Faulty benchmarking could understate frontier AI progress",
+   "auteurs": "Emilia Álvarez | Alexander Barry",
+   "institutions": "Epoch AI",
+   "date_publication": "2026-12-14",
+   "url": "https://epoch.ai/data-insights/naive-eci-frontier",
+   "doi": "",
+   "type": "analyse d'un institut de recherche indépendant (données ouvertes)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial",
+   "methodologie": "Comparaison de l'indice de capacités ECI publié (58 évaluations, 267 modèles) avec un indice « naïf » (77 évaluations, 274 modèles) qui ajoute 19 évaluations jugées défectueuses ou mal documentées et retire les plafonds de score ; même modèle bayésien, mêmes ancrages.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Le meilleur modèle (Fable 5.2) obtient 168 sur l'indice naïf contre 172 sur l'indice publié : 4 points, environ trois mois de progrès, assez selon les auteurs pour changer le jugement sur une accélération de la R&D en IA ; les deux indices concordent jusqu'à GPT-5, puis l'écart grandit ; trois quarts de l'écart viennent des plafonds.",
+   "limites_methodologiques": "Test d'un indice construit sans soin, pas une nouvelle mesure de référence ; ajustement difficile (divergences dans environ un tiers des tirages), résultat d'un seul tirage ; données arrêtées au 7/12/2026, sans GPT-6.3 Astra.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-005",
+   "statut_acces": "acquis (page entière lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-21",
+   "familles_de_veille": "CAPACITES-IA-2026-12-21",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -20972,6 +21033,39 @@
    "nature": "mesuré par l'éditeur (prix de préversion)",
    "passage": "A tenth of GPT-6.3 ($0.45) and about a seventieth of Claude Fable 5.2 ($3.04), at list prices",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0442",
+   "grandeur": "Décisions de conception de recherche prises par Codex chez OpenAI (hors traitements en masse), avril → novembre 2026",
+   "valeur": "16 (trafic : 8)",
+   "unite": "fois",
+   "territoire": "mondial (OpenAI)",
+   "periode": "avril - novembre 2026",
+   "nature": "mesuré (données du laboratoire)",
+   "passage": "the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0442",
+   "grandeur": "Part des décisions jugées les plus importantes dont le chercheur retrouve ce qu'a fait son agent (hasard : 33 %)",
+   "valeur": "51",
+   "unite": "%",
+   "territoire": "mondial (OpenAI)",
+   "periode": "2026",
+   "nature": "mesuré (questionnaire du laboratoire)",
+   "passage": "For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0443",
+   "grandeur": "Score du meilleur modèle (Fable 5.2) sur un indice ECI « naïf » sans tri des évaluations (indice publié : 172)",
+   "valeur": "168",
+   "unite": "points ECI",
+   "territoire": "mondial",
+   "periode": "décembre 2026",
+   "nature": "mesuré (institut indépendant)",
+   "passage": "Fable 5.2, the most capable model at the time, scored 168 on the naïve ECI, compared with 172 on the true ECI",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -26650,6 +26744,18 @@
    "scenario": "SC-008",
    "lien": "documente",
    "explication": "L'assistant ne fait plus seulement répondre : il voit en continu et décide de lui-même quand intervenir."
+  },
+  {
+   "document": "DOC-VEI-0442",
+   "scenario": "SC-005",
+   "lien": "documente",
+   "explication": "L'IA prend déjà 16 fois plus de décisions de conception dans la recherche d'OpenAI qu'en avril, mais presque pas encore celles qui fixent les directions de recherche."
+  },
+  {
+   "document": "DOC-VEI-0443",
+   "scenario": "SC-005",
+   "lien": "nuance",
+   "explication": "La mesure de l'accélération dépend de la qualité des évaluations : un indice mal construit décale le meilleur modèle d'environ trois mois de progrès."
   }
  ],
  "acteurs_connaissances": [

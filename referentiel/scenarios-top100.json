@@ -661,7 +661,8 @@
         "2026-12-07 · Mesuré de l'extérieur, mais sur des preuves en partie caviardées : selon METR (05/11/2026), Anthropic progresse environ deux fois plus vite qu'avant (1,3 à 3 fois), surtout grâce à son propre usage de l'IA. Déclaré : en août 2026, les salariés d'Anthropic estimaient la part de l'IA dans le travail de construction d'un modèle à 51 %, et attendaient 80 % fin 2027 (médiane). — revue du Forecasting Research Institute (24/11/2026, données au 20/11)",
         "2026-12-12 · Le goulot attendu une fois le code automatisé, le « goût de recherche » expérimental, progresse vite sur un banc d'essai : multiplicateur doublé tous les 3 mois depuis décembre 2025 (14 mois avant), Opus 5.5 à 2,3 fois la meilleure tentative d'expert sur 8 tâches. Extrapolation naïve des auteurs, pas une prévision : la probabilité d'une singularité par le seul goût de recherche passerait de 51 % à 88 % dans le modèle de l'AI Futures Project. — TasteVal, P-Zero Research (octobre et 24/11/2026)",
         "2026-12-13 · Projection d'économistes d'Anthropic (modèle de l'auto-amélioration récursive) : sans freinage, l'indice AECI passe de 186 à plus de 300 fin 2028 dans 69 % des 216 cas de leur grille (pas des probabilités). À 300, l'horizon des tâches logicielles réussies une fois sur deux passerait d'environ une semaine de travail humain à plus de 100 000 ans, chiffre que les auteurs jugent eux-mêmes presque dénué de sens. Attendre 1 à 3 mois avant d'utiliser un nouveau modèle pour la recherche décale ce seuil de 3 à 9 mois en médiane. — Jones, Hermle, Jones, Korinek, Tonetti, McCrory, Anthropic Institute, document de travail 2026-04 (10/12/2026)",
-        "2026-12-20 · Mesuré par le laboratoire : en août 2026, Claude a mené 26 % de la R&D en IA d'Anthropic, contre moins de 1 % en février ; l'indice de capacités AECI progresse 2,2 fois plus vite que sa tendance 2024-2025, alors que les effectifs sont restés sur leur tendance. — The Anthropic Institute, Evidence from scaling agents at Anthropic (15/12/2026)"
+        "2026-12-20 · Mesuré par le laboratoire : en août 2026, Claude a mené 26 % de la R&D en IA d'Anthropic, contre moins de 1 % en février ; l'indice de capacités AECI progresse 2,2 fois plus vite que sa tendance 2024-2025, alors que les effectifs sont restés sur leur tendance. — The Anthropic Institute, Evidence from scaling agents at Anthropic (15/12/2026)",
+        "2026-12-21 · Mesuré par le laboratoire : chez OpenAI, les décisions de conception de recherche prises par Codex ont été multipliées par 16 d'avril à novembre 2026 (trafic multiplié par 8) ; 20 % des conversations des chercheurs en contiennent au moins une, mais presque aucune ne fixe encore la direction de la recherche. Codex ne signale qu'un peu moins de la moitié de ses décisions ; sur les plus importantes, les chercheurs retrouvent ce qu'a fait l'agent 51 % du temps (33 % au hasard). — OpenAI, Staying in the loop (18/12/2026)"
       ],
       "counterevidence": [
         "2026-12-07 · En novembre 2026, l'IA est un assistant de recherche très capable, mais les humains apportent encore l'essentiel du jugement de recherche, et les mesures publiques ne montrent pas d'accélération nette des capacités ; les seuils franchis sont définis par chaque laboratoire et reposent en partie sur des attentes. Anthropic écrit ne pas prévoir de laisser Claude concevoir seul ses successeurs sans supervision humaine réelle. Le discours du MI6 ne cite lui-même aucune étude. — revue du Forecasting Research Institute (24/11/2026, données au 20/11)",
@@ -671,7 +672,9 @@
         "2026-12-13 · Selon un calcul approximatif de neuf économistes, les boucles de rétroaction de l'IA sur sa propre recherche ne sont pas encore assez fortes pour une accélération auto-entretenue, mais semblent se renforcer. — Cunningham et al., arXiv 2609.15802 (14/09/2026)",
         "2026-12-13 · Chez OpenAI, la forte accélération de 2026 est attribuée surtout à la recherche et au calcul investis de longue date, et en plus petite part à l'automatisation. — Jakub Pachocki, OpenAI (22/11/2026)",
         "2026-12-20 · Limites données par Anthropic : difficile de prouver la part des agents dans l'accélération ; le volume de messages et de code surestime presque certainement le gain ; une partie du travail des agents est contre-productive (une équipe a demandé 61 435 autorisations en un jour). — The Anthropic Institute, Evidence from scaling agents at Anthropic (15/12/2026)",
-        "2026-12-20 · Estimation indépendante : l'indice AECI d'Anthropic accélère de 1,9 fois (intervalle de 1,5 à 2,8), et non 2,2 ; l'évaluateur n'exclut pas un surapprentissage aux évaluations ou un artefact de la méthode. — METR (05/11/2026)"
+        "2026-12-20 · Estimation indépendante : l'indice AECI d'Anthropic accélère de 1,9 fois (intervalle de 1,5 à 2,8), et non 2,2 ; l'évaluateur n'exclut pas un surapprentissage aux évaluations ou un artefact de la méthode. — METR (05/11/2026)",
+        "2026-12-21 · Limites données par OpenAI : données internes ; questionnaire posé après coup ; la plupart des décisions des agents changent peu les résultats, et les résultats importants sont revus par ailleurs. — OpenAI, Staying in the loop (18/12/2026)",
+        "2026-12-21 · Limite de mesure : un indice de capacités construit sans trier la qualité des évaluations place le meilleur modèle à 168 au lieu de 172, soit environ trois mois de progrès, assez selon les auteurs pour changer le jugement sur une accélération de la R&D en IA ; trois quarts de l'écart viennent des plafonds de score. — Epoch AI, Álvarez et Barry, Faulty benchmarking could understate frontier AI progress (14/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -807,6 +810,24 @@
           "reading": "primaire",
           "consulted": "2026-12-20",
           "note": "Lu en entier."
+        },
+        {
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "author": "OpenAI",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "date": "2026-12-18",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu en entier. Données du laboratoire sur lui-même."
+        },
+        {
+          "url": "https://epoch.ai/data-insights/naive-eci-frontier",
+          "author": "Emilia Álvarez, Alexander Barry (Epoch AI)",
+          "title": "Faulty benchmarking could understate frontier AI progress",
+          "date": "2026-12-14",
+          "reading": "primaire",
+          "consulted": "2026-12-21",
+          "note": "Lu en entier."
         }
       ],
       "tracking": [
@@ -858,6 +879,11 @@
           "date": "2026-12-20",
           "by": "Claude (Anthropic), captures partagées par Clément le 20/12/2026, sources primaires vérifiées, par PR",
           "what": "signals, counterevidence, secondary_sources (captures du 20/12 vérifiées en source primaire)"
+        },
+        {
+          "date": "2026-12-21",
+          "by": "Claude (Anthropic), veille hebdomadaire du lundi demandée par Clément, sources primaires vérifiées, par PR",
+          "what": "signals, counterevidence, secondary_sources (veille capacités IA du 21/12)"
         }
       ],
       "audit": {
@@ -23230,6 +23256,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), captures partagées par Clément le 20/12/2026, sources primaires vérifiées, par PR",
       "summary": "SC-005, SC-007, SC-008, SC-027, SC-066 : agents chez Anthropic (43 000 agents, 26 % de la R&D, AECI 2,2× la tendance ; METR : 1,9×), Intelligence Index v5.1, Mistral 5 Flash au niveau des modèles fermés sur un banc bancaire suisse (éditeur, 18 cas), GPT-Live-1.2. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-21",
+      "version": "0.5",
+      "by": "Claude (Anthropic), veille hebdomadaire du lundi demandée par Clément, sources primaires vérifiées, par PR",
+      "summary": "SC-005 : décisions de recherche prises par les agents chez OpenAI (×16 d'avril à novembre, presque aucune au niveau des directions de recherche) et effet de la qualité des évaluations sur l'indice ECI d'Epoch AI (environ trois mois de progrès). Aucune probabilité changée."
     }
   ],
   "ranking": {
