@@ -5,6 +5,7 @@ dans chaque fiche ; liens cliquables dans les deux sens (rubrique « Les autres 
 Idempotent. Usage, depuis la racine : python3 -I echanges/entrants/rattrapage-2026-12-21-referentiel/estimer.py [--ecrire]"""
 import argparse, hashlib, html, json, os, re, sys
 
+sys.dont_write_bytecode = True
 ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ICI)
 import glob, importlib  # noqa: E402
 S = {}
@@ -17,6 +18,11 @@ e = lambda s: html.escape(s, quote=True)
 FR_M = {'03': 'mars', '06': 'mi', '12': 'Fin'}
 
 
+ACT = json.load(open(R + 'dist/data/scenarios-actifs.json', encoding='utf-8'))['active']
+DOSSIER = {a['id']: a['page'] for a in ACT if '#' in a['page']}
+TR_EN = json.load(open(R + 'echanges/entrants/rattrapage-2026-12-21-dossiers-en/traductions-en.json', encoding='utf-8'))
+
+
 def lib(d, en):
     y, m = d[:4], d[5:7]
     if m == '06':
@@ -26,6 +32,9 @@ def lib(d, en):
 
 def titres(en):
     out = {}
+    for a in ACT:
+        if a['id'] in DOSSIER:
+            out[a['id']] = TR_EN.get(a['title'], a['title']) if en else a['title']
     for f in os.listdir(R + ('dist/en/scenarios' if en else 'dist/scenarios')):
         m = re.search(r'<h1>(.*?)</h1>', open(R + ('dist/en/scenarios/' if en else 'dist/scenarios/') + f, encoding='utf-8').read(), re.S)
         if m:
@@ -39,7 +48,9 @@ def bloc(sid, v, en, T):
     barres = ''.join('<div class="dx-bar"><span>%s</span><span class="dx-track"><span class="dx-fill" style="width:%d%%"></span></span><b>%s</b></div>'
                      % (lib(d, en), round(p * 100), pct(p)) for d, p in v['H'])
     pref = '/en' if en else ''
-    liens = ' · '.join('<a href="%s/scenarios/%s">%s — %s</a>' % (pref, s.lower(), s, e(T.get(s, s))) for s in v['L'])
+    def url(x):
+        return pref + DOSSIER[x] if x in DOSSIER else '%s/scenarios/%s' % (pref, x.lower())
+    liens = ' · '.join('<a href="%s">%s — %s</a>' % (url(x), x, e(T.get(x, x))) for x in v['L'])
     titre = "Observatory estimate (Claude's judgement, revisable)" if en else "Estimation de l'observatoire (jugement de Claude, révisable)"
     note = ("Estimated on %s at Clément's request (full pathway for every scenario). Any probability stated by the source author is kept separately; rank and assessment unchanged." if en
             else "Estimée le %s à la demande de Clément (chemin complet pour chaque scénario). La probabilité éventuellement donnée par l'auteur de la source reste à part ; rang et évaluation inchangés.") % DATE
@@ -85,7 +96,7 @@ def main():
     E = {x['id']: x for x in data['entries']}
     avant = {k: (x.get('rank'), json.dumps(x.get('probability')), json.dumps(x.get('tracking'))) for k, x in E.items()}
     for sid, v in S.items():
-        assert sid in E and all(l in E for l in v['L']), sid
+        assert sid in E and all(l in E or l in DOSSIER for l in v['L']), sid
         est = dict(type='jugement_claude_revisable', date=DATE, event_by_horizon={d: p for d, p in v['H']}, related=v['L'],
                    event=v['event'], event_en=v['event_en'], why=v['why'], why_en=v['why_en'], raise_if=v['up'], raise_if_en=v['up_en'],
                    lower_if=v['down'], lower_if_en=v['down_en'], actors=v['who'], actors_en=v['who_en'],
@@ -120,7 +131,7 @@ def main():
         cible = '<section><h2>Historical audit of the file</h2>' if en else '<section><h2>Audit historique du dossier</h2>'
         for sid, v in S.items():
             poser(base + sid.lower() + '.html', sid, bloc(sid, v, en, T), cible)
-            for l in v['L']:
+            for l in [x for x in v['L'] if x not in DOSSIER]:
                 n += chip(base + sid.lower() + '.html', l, T, en)
                 n += chip(base + l.lower() + '.html', sid, T, en)
     print('pages :', 2 * len(S), 'blocs ; liens ajoutés :', n)
