@@ -63,12 +63,16 @@ mv.sort(key=lambda m: (-abs(m['a'] - m['de']), m['id']))
 
 # Entrées récentes dans l'observatoire (journal Git du dépôt public, pages déjà en ligne).
 nv = [
+ {'j': '2026-12-21', 't': 'En Suisse, l’IA générative aurait ajouté 0,8 point de chômage', 'u': '/scenarios/sc-129', 'k': 'Mesure'},
+ {'j': '2026-12-21', 't': 'Explosion récursive : première estimation de l’observatoire', 'u': '/scenarios/sc-005', 'k': 'Estimation'},
+ {'j': '2026-12-21', 't': 'Au travail, deux utilisateurs d’IA sur trois passent par des outils non fournis', 'u': '/scenarios/sc-137', 'k': 'Mesure'},
+ {'j': '2026-12-20', 't': 'Chez Anthropic, 43 000 agents et 26 % de la recherche menée par l’IA', 'u': '/scenarios/sc-008', 'k': 'Mesure'},
+ {'j': '2026-12-17', 't': 'Les dirigeants, prochains exposés ?', 'u': '/sujets/dirigeants-exposes', 'k': 'Hypothèse'},
+ {'j': '2026-12-15', 't': 'IGF de Nairobi : agents, sécurité et gouvernance mondiale', 'u': '/scenarios/sc-126', 'k': 'Signaux'},
+ {'j': '2026-12-14', 't': 'Chine : à peine 37 % du calcul d’IA réellement utilisé', 'u': '/scenarios/sc-140', 'k': 'Mesure'},
  {'j': '2026-12-12', 't': 'Les modèles jugent-ils une piste de recherche mieux que des experts ?', 'u': '/scenarios/sc-001', 'k': 'Mesure'},
  {'j': '2026-12-12', 't': '29 nouveaux futurs : frontières technologiques', 'u': '/sujets/frontieres-technologiques', 'k': 'Scénarios'},
  {'j': '2026-12-12', 't': 'La fin de l’opacité humaine ?', 'u': '/sujets/opacite-humaine', 'k': 'Dossier'},
- {'j': '2026-12-12', 't': 'Obama : dès 2015, Musk l’avait averti du risque de l’IA générale', 'u': '/scenarios/sc-097', 'k': 'Témoignage'},
- {'j': '2026-12-10', 't': 'La Cnaf note 13 millions d’allocataires par mois avec un algorithme', 'u': '/scenarios/sc-067', 'k': 'Mesure'},
- {'j': '2026-12-10', 't': 'Modèles à poids ouverts : jusqu’à 79 % de l’usage sur OpenRouter', 'u': '/scenarios/sc-027', 'k': 'Mesure'},
 ]
 for n in nv:
     assert (DIST / (n['u'].lstrip('/') + '.html')).exists(), n['u']
@@ -127,7 +131,7 @@ def ecrire(nom, data, L):
 
 for x in ev:
     x['w'] = 1 if x['c'] == 'faible' else 0
-data = {'asof': '2026-12-12', 'fam': fam, 'ev': ev, 'mv': mv, 'nv': nv, 'fn': fn}
+data = {'asof': '2026-12-21', 'fam': fam, 'ev': ev, 'mv': mv, 'nv': nv, 'fn': fn}
 ecrire('accueil-vivant-data.js', data, L_FR)
 
 # Anglais : mêmes identifiants et mêmes chiffres, libellés de la couche anglaise déjà publiée.
@@ -137,7 +141,16 @@ def en_ev(x):
     return dict(x, t=e['t'], d=e.get('d', ''), e=e.get('ech', ''), c=e.get('cf') or '', i=issue)
 cqen = {c['id']: c['t'] for c in den['cq']}
 fnen = {f['id']: f['t'] for f in den['fn']}
-NV_EN = {'/scenarios/sc-001': ('Do models judge a research lead better than experts?', 'Measure'),
+NV_EN = {'/scenarios/sc-129': ('In Switzerland, generative AI may have added 0.8 points of unemployment', 'Measure'),
+         '/scenarios/sc-005': ('Recursive explosion: the observatory’s first estimate', 'Estimate'),
+         '/scenarios/sc-137': ('At work, two in three AI users rely on tools their employer does not provide', 'Measure'),
+         '/scenarios/sc-008': ('At Anthropic, 43,000 agents and 26% of research led by AI', 'Measure'),
+         '/sujets/dirigeants-exposes': ('Business leaders, the next ones exposed?', 'Hypothesis'),
+         '/scenarios/sc-126': ('IGF in Nairobi: agents, safety and global governance', 'Signals'),
+         '/scenarios/sc-140': ('China: barely 37% of AI compute actually used', 'Measure'),
+         '/sujets/frontieres-technologiques': ('29 new futures: technology frontiers', 'Scenarios'),
+         '/sujets/opacite-humaine': ('The end of human opacity?', 'File'),
+         '/scenarios/sc-001': ('Do models judge a research lead better than experts?', 'Measure'),
          '/scenarios/sc-097': ('Obama: as early as 2015, Musk warned him about the risk of general AI', 'Testimony'),
          '/scenarios/sc-067': ('France’s family benefits fund scores 13 million recipients a month with an algorithm', 'Measure'),
          '/scenarios/sc-027': ('Open-weight models: up to 79% of usage on OpenRouter', 'Measure')}
