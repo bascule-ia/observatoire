@@ -1,5 +1,7 @@
 # Bascule IA — porte d'entrée pour les agents
 
+**Pour ajouter une information ou publier : lire d'abord [VEILLE.md](VEILLE.md)** (source unique, un lot par jour, ce qui se publie sans demander).
+
 Cette page suffit pour trouver les données, leur provenance et la façon de reconstruire le site, sans historique de conversation. Elle décrit le dépôt tel qu'il est publié. Auditer ces fichiers ne revient pas à valider le fond : les contrôles automatiques vérifient la cohérence, pas le sens des sources.
 
 Citer : « Bascule IA, par Clément RICHIN », avec l'adresse de la page ou du fichier utilisé. Textes et données : CC BY 4.0. Code : MIT.
@@ -94,13 +96,13 @@ BASCULE_URL=http://127.0.0.1:8765/exploration-detaillee.html node echanges/outil
 
 Le 30 novembre 2026, cette suite, rejouée sur une copie neuve de ce dépôt, redonne `dist/` et `variantes/` à l'identique, fichier par fichier ; les deux contrôles sont conformes et le contrôle des parcours donne 946 conformes sur 946, sans erreur JavaScript.
 
-`echanges/outils/exporter_depot_public.py` est l'outil qui produit ce dépôt à partir du dépôt de travail : il retire les textes intégraux d'études de tiers et refuse l'export si un marqueur de données privées est trouvé.
+`echanges/outils/exporter_depot_public.py` a produit la première version de ce dépôt ; il est désactivé depuis le 21 décembre 2026 (voir VEILLE.md).
 
 ## 6. Version publiée
 
 - Le site publié est le contenu de `dist/` sur la branche `main`. Chaque page porte une version de cache (`?v=AAAAMMJJx`) pour ses données.
 - `dist/explorateur-horizontal-data.json`, champ `meta`, donne la date et la base des données affichées.
-- Le dépôt de travail d'origine est privé. Ce dépôt public en est l'instantané publiable, sans données personnelles. Chaque mise à jour est un commit daté.
+- Ce dépôt public est la seule source de Bascule IA depuis le 21 décembre 2026, sans données personnelles. Chaque mise à jour est un commit daté.
 
 ## 7. Ce qu'un agent ne doit pas conclure
 
@@ -111,15 +113,15 @@ Le 30 novembre 2026, cette suite, rejouée sur une copie neuve de ce dépôt, re
 
 ## Règle de couverture prospective — décision de Clément du 12 décembre 2026
 
-Aucune limite de 100 scénarios, ni aucun autre plafond numérique, ne s'applique à la découverte, à l'instruction, à l'intégration ou à la présentation des scénarios. Le nom historique `scenarios-top100.json` est conservé pour la compatibilité des scripts et des liens ; il ne définit pas la portée du référentiel. La sélection et le classement sont des aides à la lecture, jamais des quotas ni des conditions d'admission. Privilégier la couverture des mécanismes distincts, y compris les signaux faibles interdisciplinaires ; documenter les preuves, limites, doublons et angles morts, sans fabriquer de probabilité. Cette décision doit être répercutée dans le dépôt de travail privé avant le prochain export public.
+Aucune limite de 100 scénarios, ni aucun autre plafond numérique, ne s'applique à la découverte, à l'instruction, à l'intégration ou à la présentation des scénarios. Le nom historique `scenarios-top100.json` est conservé pour la compatibilité des scripts et des liens ; il ne définit pas la portée du référentiel. La sélection et le classement sont des aides à la lecture, jamais des quotas ni des conditions d'admission. Privilégier la couverture des mécanismes distincts, y compris les signaux faibles interdisciplinaires ; documenter les preuves, limites, doublons et angles morts, sans fabriquer de probabilité. 
 
 ## Registre actif et archivage — décision du 2026-12-12
 
-Le registre actif est `dist/data/scenarios-actifs.json` : index sans plafond, à lire avant les instantanés historiques. Chaque entrée pointe vers sa fiche et son fichier source. L'extension `dist/data/scenarios-frontieres-2026-12-12.json` contient 23 nouveaux scénarios actifs exploratoires, 35 sources, 28 acteurs, 20 mesures, 23 événements proposés non instruits et 320 relations et les objets historiques intégraux. SC-042 est remplacé par SC-152, SC-081 par SC-153. Un scénario remplacé est archivé, exclu des comptes et classements actifs ; sa fiche, ses sources, sa thèse, ses échéances et ses anciennes estimations restent consultables comme références historiques. Aucun identifiant réutilisé. Ne pas archiver les alternatives contradictoires ou les événements distincts. Aucune probabilité ni classement ajouté. Dossier : `dist/sujets/frontieres-technologiques.html`. Les fichiers monolithiques historiques (`referentiel/scenarios-top100.json`, `dist/data/scenarios.json`, évaluations et catalogues) demeurent des instantanés en attente de régénération ; utiliser l'index actif pour exclure les archives. Reporter l'extension et l'index dans le dépôt de travail privé avant le prochain export.
+Le registre actif est `dist/data/scenarios-actifs.json` : index sans plafond, à lire avant les instantanés historiques. Chaque entrée pointe vers sa fiche et son fichier source. L'extension `dist/data/scenarios-frontieres-2026-12-12.json` contient 23 nouveaux scénarios actifs exploratoires, 35 sources, 28 acteurs, 20 mesures, 23 événements proposés non instruits et 320 relations et les objets historiques intégraux. SC-042 est remplacé par SC-152, SC-081 par SC-153. Un scénario remplacé est archivé, exclu des comptes et classements actifs ; sa fiche, ses sources, sa thèse, ses échéances et ses anciennes estimations restent consultables comme références historiques. Aucun identifiant réutilisé. Ne pas archiver les alternatives contradictoires ou les événements distincts. Aucune probabilité ni classement ajouté. Dossier : `dist/sujets/frontieres-technologiques.html`. Les fichiers monolithiques historiques (`referentiel/scenarios-top100.json`, `dist/data/scenarios.json`, évaluations et catalogues) demeurent des instantanés en attente de régénération ; utiliser l'index actif pour exclure les archives.
 
 ## Extension opacité humaine — 12 décembre 2026
 
-Six scénarios actifs exploratoires SC-175 à SC-180, 11 sources, 11 acteurs, 8 mesures/intentions chiffrées, 116 relations et six événements proposés : `dist/data/scenarios-opacite-humaine-2026-12-12.json`. Page `dist/sujets/opacite-humaine.html`, reliée aux frontières technologiques et au registre actif. Aucun scénario archivé : les mécanismes sont distincts de SC-067, SC-078, SC-157 et SC-162. Aucun chiffre prospectif ni classement actif ajouté. Registre actif : 178 scénarios, 2 archives à cette mise à jour. Reporter dans le dépôt de travail privé avant export ; les anciens instantanés monolithiques restent à régénérer.
+Six scénarios actifs exploratoires SC-175 à SC-180, 11 sources, 11 acteurs, 8 mesures/intentions chiffrées, 116 relations et six événements proposés : `dist/data/scenarios-opacite-humaine-2026-12-12.json`. Page `dist/sujets/opacite-humaine.html`, reliée aux frontières technologiques et au registre actif. Aucun scénario archivé : les mécanismes sont distincts de SC-067, SC-078, SC-157 et SC-162. Aucun chiffre prospectif ni classement actif ajouté. Registre actif : 178 scénarios, 2 archives à cette mise à jour. Les anciens instantanés monolithiques restent à régénérer.
 
 Version anglaise des deux dossiers du 12/12 (21/12/2026, règle FR+EN de Clément) : `dist/en/sujets/frontieres-technologiques.html` et `dist/en/sujets/opacite-humaine.html`, produites par `echanges/entrants/rattrapage-2026-12-21-dossiers-en/pages_en.py` à partir de `traductions-en.json` (clé = texte FR exact). Toute retouche d'une page FR de ces dossiers : ajouter la traduction des textes nouveaux puis relancer ce script (idempotent).
 
@@ -129,7 +131,7 @@ Estimations de l'observatoire pour tout le référentiel (21/12/2026, lot 4 du r
 
 ## Hypothèse SC-181 « Les dirigeants, prochains exposés » — 17 décembre 2026
 
-Hypothèse signée de Clément RICHIN, premier scénario publié selon sa règle du 17/12/2026 : chemin complet (probabilités par horizon, jugement de Claude révisable et sans effet sur le classement ; liens avec les autres hypothèses et sujets ; « qui peut agir » ; signaux ; sources), en FR et en EN. Données : `dist/data/scenarios-dirigeants-exposes-2026-12-17.json`. Pages : `dist/sujets/dirigeants-exposes.html` et `dist/en/sujets/dirigeants-exposes.html`, reliées depuis 12 fiches de scénarios (SC-016, 017, 023, 024, 110, 138, 139, 140, 142, 147, 149, 150) et le dossier Économie. Registre actif : 179 scénarios. Installateur idempotent dans le dépôt de travail privé : `bascule-ia/echanges/entrants/hypothese-2026-12-17-dirigeants-exposes/installer.py <dist>`.
+Hypothèse signée de Clément RICHIN, premier scénario publié selon sa règle du 17/12/2026 : chemin complet (probabilités par horizon, jugement de Claude révisable et sans effet sur le classement ; liens avec les autres hypothèses et sujets ; « qui peut agir » ; signaux ; sources), en FR et en EN. Données : `dist/data/scenarios-dirigeants-exposes-2026-12-17.json`. Pages : `dist/sujets/dirigeants-exposes.html` et `dist/en/sujets/dirigeants-exposes.html`, reliées depuis 12 fiches de scénarios (SC-016, 017, 023, 024, 110, 138, 139, 140, 142, 147, 149, 150) et le dossier Économie. Registre actif : 179 scénarios. Installateur idempotent : `echanges/entrants/hypothese-2026-12-17-dirigeants-exposes/installer.py <dist>`.
 
 ## Hypothèse SC-182 « Après les mannequins, toute la production d'images ? » — 21 décembre 2026
 
