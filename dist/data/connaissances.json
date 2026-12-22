@@ -434,6 +434,14 @@
     "controle_des_passages": {
      "passage retrouvé": 22
     }
+   },
+   {
+    "date": "2026-12-21",
+    "famille": "CAPACITES-IA-2026-12-21-OPUS-5-6",
+    "objet": "Suite du 21/12 : santé, cybersécurité, matériaux et robotique simulée vérifiés dans la fiche système d'Opus 5.6 (DOC-VEI-0457).",
+    "controle_des_passages": {
+     "passage retrouvé": 12
+    }
    }
   ]
  },
@@ -12000,7 +12008,7 @@
    "incertitudes": "",
    "sources_contradictoires": "",
    "acteurs_associes": "ACT-LAB-ANTHROPIC | ACT-LAB-OPENAI | ACT-LAB-GDM",
-   "scenarios_associes": "SC-001 | SC-005 | SC-007 | SC-126 | SC-139",
+   "scenarios_associes": "SC-001 | SC-005 | SC-007 | SC-035 | SC-050 | SC-083 | SC-126 | SC-139",
    "statut_acces": "acquis (fiche lue : résumé, sections 2.1, 8.1, 8.9, 8.14.3)",
    "transcription": "",
    "conditions_reutilisation": "",
@@ -21425,6 +21433,61 @@
    "nature": "mesuré (évaluateur indépendant)",
    "passage": "At Max effort, Opus 5.6 scored an Elo of 1766, behind Opus 5.5 (1866)",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "grandeur": "Score d'Opus 5.6 sur HealthBench Professional (525 conversations cliniques écrites par des médecins, mesuré par Artificial Analysis), score brut ; Opus 5.5 : 71,4",
+   "valeur": "76,7 (73,9 ajusté à la longueur)",
+   "unite": "%",
+   "territoire": "mondial",
+   "periode": "décembre 2026",
+   "nature": "mesuré (évaluateur indépendant)",
+   "passage": "Opus 5.6 scored 76.7% (73.9% adjusted). It ranked first of the nine models shown on both raw and length-adjusted scores",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "grandeur": "Taux de réussite d'Opus 5.6 sur PhysicianBench (100 tâches de médecin dans un dossier patient informatisé), 11 points sous Opus 5.5",
+   "valeur": "57,8",
+   "unite": "% des essais",
+   "territoire": "mondial",
+   "periode": "décembre 2026",
+   "nature": "mesuré (banc public, essais du laboratoire)",
+   "passage": "Opus 5.6 passed 57.8% of attempts, 11.0 points below Opus 5.5 and 7.6 below Fable 5.2",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "grandeur": "Failles réelles retrouvées par Opus 5.6 parmi 2 198 avis de sécurité de novembre 2026 (garde-fous cyber et biologie coupés) ; Opus 5.5 : 81,2",
+   "valeur": "91,2",
+   "unite": "%",
+   "territoire": "mondial",
+   "periode": "novembre-décembre 2026",
+   "nature": "mesuré (banc interne du laboratoire)",
+   "passage": "At Max effort, with cyber and biology safeguards turned off, Opus 5.6 rediscovered 91.2% of the advisories",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "grandeur": "Score d'Opus 5.6 sur le banc interne de science des matériaux par calcul (sans outils) ; Opus 5.5 : 46,3 ; Fable 5.2 : 54,1",
+   "valeur": "56,6",
+   "unite": "points",
+   "territoire": "mondial",
+   "periode": "décembre 2026",
+   "nature": "mesuré (banc interne du laboratoire)",
+   "passage": "At Max effort, Opus 5.6 scored 56.6, whereas Fable 5.2 scored 54.1, Opus 5.5 scored 46.3, and Sonnet 5.5 scored 41.2",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "grandeur": "Réussite d'Opus 5.6 sur RoboDojo (manipulation à deux bras simulée, 41 tâches) ; Opus 5.5 : 39,4",
+   "valeur": "82,2",
+   "unite": "%",
+   "territoire": "mondial",
+   "periode": "décembre 2026",
+   "nature": "mesuré (banc public, simulation, essais du laboratoire)",
+   "passage": "Opus 5.6 scored 82.2%, about twice as high as Opus 5.5 (39.4%) and well above Fable 5.2 (64.9%)",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -27283,6 +27346,24 @@
    "scenario": "SC-139",
    "lien": "renforce",
    "explication": "Conception assistée par ordinateur (BenchCAD 2.1) : 91,4 contre 65,3 pour Opus 5.5."
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "scenario": "SC-035",
+   "lien": "documente",
+   "explication": "Sur 525 conversations cliniques écrites par des médecins, Opus 5.6 arrive premier (76,7 %, mesure d'Artificial Analysis), mais recule sur les tâches de médecin dans un dossier patient (PhysicianBench, 11 points sous Opus 5.5)."
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "scenario": "SC-083",
+   "lien": "documente",
+   "explication": "Banc interne de science des matériaux par calcul : 56,6 contre 46,3 pour Opus 5.5, sans outils."
+  },
+  {
+   "document": "DOC-VEI-0457",
+   "scenario": "SC-050",
+   "lien": "nuance",
+   "explication": "En manipulation robotique simulée, le score double en trois mois (82,2 % contre 39,4 %) ; rien n'est encore mesuré sur un robot réel."
   }
  ],
  "acteurs_connaissances": [
