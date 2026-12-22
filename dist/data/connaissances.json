@@ -49,7 +49,8 @@
    "CAPACITES-IA-2026-12-20",
    "TRAVAIL-IA-2026-12-21",
    "EMPLOI-USAGE-CONFIANCE-2026-12-21",
-   "CAPACITES-IA-2026-12-21-OPUS-5-6"
+   "CAPACITES-IA-2026-12-21-OPUS-5-6",
+   "CAPACITES-IA-2026-12-22"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -441,6 +442,14 @@
     "objet": "Suite du 21/12 : santé, cybersécurité, matériaux et robotique simulée vérifiés dans la fiche système d'Opus 5.6 (DOC-VEI-0457).",
     "controle_des_passages": {
      "passage retrouvé": 12
+    }
+   },
+   {
+    "date": "2026-12-22",
+    "famille": "CAPACITES-IA-2026-12-22",
+    "objet": "Capture du 22/12 vérifiée en source primaire : Anthropic, How AI is changing AI research (21/12/2026).",
+    "controle_des_passages": {
+     "passage retrouvé": 15
     }
    }
   ]
@@ -12015,6 +12024,32 @@
    "date_derniere_verification": "2026-12-21",
    "familles_de_veille": "CAPACITES-IA-2026-12-21-OPUS-5-6",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0460",
+   "titre": "How AI is changing AI research",
+   "auteurs": "Anthropic",
+   "institutions": "Anthropic",
+   "date_publication": "2026-12-21",
+   "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+   "doi": "",
+   "type": "rapport d'un laboratoire d'IA sur ses propres données (non relu par des pairs)",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (Anthropic)",
+   "methodologie": "Indice d'automatisation de la R&D d'Anthropic : 542 lignes de travail notées sur six niveaux définis par Epoch AI (AL0 aucune IA à AL5 entièrement automatisé), à partir des traces de travail internes ; jeu élargi d'environ 200 salariés tirés chaque semaine (5 597 lignes de travail, janvier à octobre 2026) ; notation faite par des agents Claude ; dépenses d'agents au prix public de l'API.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré par le laboratoire] Fin novembre 2026, environ la moitié (51 %) du travail de R&D en IA est au niveau AL4 ou plus (l'IA mène la tâche, l'humain dirige et valide), contre moins de 1 % en février et 26 % en août ; aucun domaine n'est entièrement automatisé. En octobre, 75 % des tâches d'analyse et de construction sont à AL4 ou plus, contre 14 % des décisions. La dépense d'agents du chercheur médian est multipliée par 100 depuis janvier, le travail achevé par personne par environ 9. Le temps consacré à la réduction des risques a presque triplé ; le prochain grand préentraînement est retardé.",
+   "limites_methodologiques": "Chiffres non calibrés, à prendre comme approximatifs ; notation faite par Claude ; données du laboratoire sur lui-même, sans vérification extérieure ; certains canaux privés et groupes de recherche restreints manquent ; pondération par le temps humain, pas par la contribution aux progrès ; le volume d'activité ne prouve pas un progrès plus rapide.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-ANTHROPIC",
+   "scenarios_associes": "SC-005 | SC-008 | SC-126",
+   "statut_acces": "acquis (page entière lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-22",
+   "familles_de_veille": "CAPACITES-IA-2026-12-22",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -21488,6 +21523,39 @@
    "nature": "mesuré (banc public, simulation, essais du laboratoire)",
    "passage": "Opus 5.6 scored 82.2%, about twice as high as Opus 5.5 (39.4%) and well above Fable 5.2 (64.9%)",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0460",
+   "grandeur": "Part du travail de R&D en IA d'Anthropic au niveau d'automatisation AL4 ou plus (l'IA mène, l'humain dirige) ; août : 26 % ; février : moins de 1 %",
+   "valeur": "environ 50 (51 sur le graphique)",
+   "unite": "%",
+   "territoire": "mondial (Anthropic)",
+   "periode": "fin novembre 2026",
+   "nature": "mesuré (données du laboratoire, non calibrées)",
+   "passage": "By late November, the share of AI R&D work at AL4 had risen to about half, up from under 1% in February and 26% in August",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0460",
+   "grandeur": "Croissance de janvier à octobre 2026 : dépense d'agents du chercheur médian, lignes de code par contributeur, travail achevé par personne",
+   "valeur": "×100 / ×30 / ×9",
+   "unite": "multiplicateur",
+   "territoire": "mondial (Anthropic)",
+   "periode": "janvier-octobre 2026",
+   "nature": "mesuré (données du laboratoire)",
+   "passage": "From January to October, the median researcher’s spend grew about 100 times, whereas lines of code per contributor grew about 30 times on average, and completed work per person grew about nine times",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0460",
+   "grandeur": "Part des tâches d'analyse et de construction à AL4 ou plus, contre les tâches de décision (choisir sur quoi travailler)",
+   "valeur": "75 contre 14",
+   "unite": "%",
+   "territoire": "mondial (Anthropic)",
+   "periode": "octobre 2026",
+   "nature": "mesuré (données du laboratoire)",
+   "passage": "in October, about 75% of analysis and building tasks—like writing code or interpreting experiments—were conducted at AL4 or above, compared with only 14% of deciding tasks, like choosing what to work on next",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -27364,6 +27432,24 @@
    "scenario": "SC-050",
    "lien": "nuance",
    "explication": "En manipulation robotique simulée, le score double en trois mois (82,2 % contre 39,4 %) ; rien n'est encore mesuré sur un robot réel."
+  },
+  {
+   "document": "DOC-VEI-0460",
+   "scenario": "SC-005",
+   "lien": "renforce",
+   "explication": "La moitié de la R&D en IA du laboratoire est désormais menée par l'IA sous direction humaine (51 % fin novembre, 26 % en août) ; aucun domaine entièrement automatisé, et le travail achevé croît bien moins vite que l'usage des agents."
+  },
+  {
+   "document": "DOC-VEI-0460",
+   "scenario": "SC-008",
+   "lien": "renforce",
+   "explication": "Les chercheurs deviennent des gestionnaires d'agents : 75 % des tâches d'analyse et de construction menées par l'IA, mais 14 % seulement des décisions."
+  },
+  {
+   "document": "DOC-VEI-0460",
+   "scenario": "SC-126",
+   "lien": "nuance",
+   "explication": "Le laboratoire dit ralentir lui-même : préentraînement retardé, temps consacré aux risques presque triplé, et appel à une régulation comprenant une limite de vitesse à l'auto-amélioration."
   }
  ],
  "acteurs_connaissances": [
