@@ -6,7 +6,7 @@ Ce script écrit dist/evenements/<id>.html (une page par événement, servie à
 /evenements/<id>) et dist/evenements/index.html (la liste), à partir de
 dist/exports-v13/observatoire.json, sans rien changer au contenu existant.
 
-Rejouable. À lancer avant ouvrir_referencement.py, qui ajoute ces pages au plan du site.
+Rejouable. À lancer avant ouvrir_referencement.py, qui ajoute les balises de partage et le plan du site.
 """
 from pathlib import Path
 from html import escape
@@ -184,10 +184,6 @@ def page(ev, ctx, nav, pied):
     tete = ('<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<meta name="author" content="Clément RICHIN">'
             f'<meta name="description" content="{e(desc)}"><title>{e(titre)}</title>'
-            '<meta property="og:type" content="article"><meta property="og:site_name" content="Bascule IA"><meta property="og:locale" content="fr_FR">'
-            f'<meta property="og:title" content="{e(titre)}"><meta property="og:description" content="{e(desc)}">'
-            f'<meta property="og:url" content="{adresse}"><meta property="og:image" content="{SITE}/apercu-bascule-ia-2026-12-09.png">'
-            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/apercu-bascule-ia-2026-12-09.png">'
             '<link rel="stylesheet" href="/style.css"><link data-bascule-charte rel="stylesheet" href="../bascule-charte.css">'
             '</head><body data-bascule-page="document">')
     return tete + nav + '<main class="standalone">' + ''.join(h) + '</main>' + pied + '</body></html>\n'
