@@ -137,3 +137,7 @@ Hypothèse signée de Clément RICHIN, premier scénario publié selon sa règle
 ## Hypothèse SC-182 « Après les mannequins, toute la production d'images ? » — 21 décembre 2026
 
 Hypothèse signée de Clément RICHIN (21/12/2026), à partir de l'article sur les mannequins remplacés par l'IA, selon sa règle du 17/12/2026 : chemin complet (probabilités par horizon 2028, 2030, 2035 et trois issues pour 2030, jugement de Claude révisable et sans effet sur le classement ; liens ; « qui peut agir » ; signaux ; 6 sources), en FR et en EN. Données : `dist/data/scenarios-production-images-2026-12-21.json`. Pages : `dist/sujets/production-images.html` et `dist/en/sujets/production-images.html`, reliées depuis 8 fiches (SC-007, 022, 028, 078, 112, 117, 138, 150) et le dossier Économie. Registre actif : 180 scénarios. Installateur idempotent : `echanges/entrants/hypothese-2026-12-21-production-images/installer.py`.
+
+## Hypothèses de l'observatoire SC-183 à SC-186 — 23 décembre 2026
+
+Ajout approuvé par Clément : trouver des failles / les réparer (SC-183), jeunes et métiers exposés (SC-184), responsables sans comprendre (SC-185), électricité sous condition (SC-186). Chemin complet FR et EN, probabilités par horizon (jugement de Claude, révisable, hors classement). Données : `dist/data/scenarios-<slug>-2026-12-23.json` ; pages : `dist/sujets/` et `dist/en/sujets/`. Registre actif : 184 scénarios. Installateur idempotent : `echanges/entrants/hypotheses-2026-12-23/installer.py`.
