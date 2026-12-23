@@ -8505,5 +8505,78 @@
    }
   ],
   "lecture": "secondaire"
+ },
+ {
+  "texte": "microsoft-01.txt",
+  "url": "https://arxiv.org/abs/2507.07935",
+  "titre": "Working with AI: Measuring the Applicability of Generative AI to Occupations",
+  "auteurs": "Kiran Tomlinson | Sonia Jaffe | Will Wang | Scott Counts | Siddharth Suri",
+  "institutions": "Microsoft Research",
+  "date_publication": "2026-10-23",
+  "type": "article de recherche (NeurIPS 2026)",
+  "langue": "anglais",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "200 000 conversations anonymes avec Bing Copilot, de janvier à septembre 2024, classées par activité de travail O*NET ; score par métier combinant couverture des activités, réussite et portée de l'aide.",
+  "conclusions": "[mesuré] Score le plus haut : interprètes et traducteurs (0,492), puis historiens (0,462). | [mesuré] La plupart des métiers ont une part de travail d'information où l'IA sert déjà. | [mesuré] Lien faible entre score et salaire (r = 0,13). | [avis] Les auteurs écrivent qu'en déduire des pertes d'emploi serait une erreur.",
+  "limites": "Données de 2024, avant les progrès récents des modèles ; un seul outil, américain ; découpage des métiers centré sur les États-Unis ; les auteurs travaillent chez Microsoft, qui vend l'outil étudié. Le score ne mesure ni emplois perdus ni gain de productivité.",
+  "statut": "acquis (version 7 : résumé, résultats, discussion et tableau des scores lus)",
+  "quanti": [
+   {
+    "grandeur": "score d'applicabilité de l'IA, interprètes et traducteurs",
+    "valeur": 0.492,
+    "unite": "score de 0 à 1",
+    "territoire": "États-Unis",
+    "periode": "janv. à sept. 2024",
+    "nature": "mesuré",
+    "passage": "Interpreters and Translators* (0.492)"
+   },
+   {
+    "grandeur": "corrélation entre score d'applicabilité et salaire",
+    "valeur": 0.13,
+    "unite": "coefficient r (pondéré par l'emploi)",
+    "territoire": "États-Unis",
+    "periode": "janv. à sept. 2024",
+    "nature": "mesuré",
+    "passage": "employment-weighted r = 0.13"
+   }
+  ],
+  "passages": [
+   "This would be a mistake, as downstream consequences of new technologies are very hard to predict and can be counterintuitive",
+   "AI’s effects on employment and wages will depend on hard-to-predict business decisions as well as the emergence of new types of work.",
+   "our data on AI usage are from 2024; models have improved dramatically since then."
+  ],
+  "scenarios": [
+   [
+    "SC-102",
+    "nuance",
+    "Mesure où l'IA peut servir dans chaque métier ; les auteurs refusent d'en déduire des pertes d'emploi."
+   ],
+   [
+    "SC-117",
+    "renforce",
+    "L'IA sert à une partie des tâches de la plupart des métiers : le travail change sans que la disparition soit démontrée."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-102",
+    "champ": "signals",
+    "fr": "2026-12-24 · Mesuré sur 200 000 conversations avec Copilot aux États-Unis en 2024 : l'IA sert à une part des tâches de la plupart des métiers. Le score, de 0 à 1, va de 0,49 pour les traducteurs à 0,01 pour les couvreurs. — Tomlinson et al. (Microsoft Research), Working with AI (version du 23/10/2026)",
+    "en": "2026-12-24 · Measured on 200,000 US conversations with Copilot in 2024: AI helps with some of the tasks of most occupations. The score, from 0 to 1, ranges from 0.49 for translators to 0.01 for roofers. — Tomlinson et al. (Microsoft Research), Working with AI (version of 23/10/2026)"
+   },
+   {
+    "sc": "SC-102",
+    "champ": "counterevidence",
+    "fr": "2026-12-24 · Ce score dit où l'IA peut servir, pas quels emplois vont disparaître : pour les auteurs, en déduire des pertes d'emploi « serait une erreur ». Limites : données de 2024, un seul outil, étude faite par Microsoft, qui le vend. — Tomlinson et al. (Microsoft Research), Working with AI (version du 23/10/2026)",
+    "en": "2026-12-24 · This score shows where AI can help, not which jobs will disappear: the authors say that inferring job losses from it “would be a mistake”. Limits: 2024 data, a single tool, a study by Microsoft, which sells it. — Tomlinson et al. (Microsoft Research), Working with AI (version of 23/10/2026)"
+   },
+   {
+    "sc": "SC-117",
+    "champ": "signals",
+    "fr": "2026-12-24 · Mesuré par l'usage réel de Copilot aux États-Unis en 2024 : l'IA touche une part des tâches de la plupart des métiers, surtout écrire, chercher et transmettre l'information. L'étude ne mesure pas d'effet sur l'emploi. — Tomlinson et al. (Microsoft Research), Working with AI (version du 23/10/2026)",
+    "en": "2026-12-24 · Measured from actual use of Copilot in the United States in 2024: AI touches some of the tasks of most occupations, mainly writing, finding and passing on information. The study does not measure any effect on employment. — Tomlinson et al. (Microsoft Research), Working with AI (version of 23/10/2026)"
+   }
+  ],
+  "lecture": "primaire"
  }
 ]

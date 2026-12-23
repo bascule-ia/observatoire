@@ -477,6 +477,14 @@
     "controle_des_passages": {
      "passage retrouvé": 482
     }
+   },
+   {
+    "date": "2026-12-24",
+    "famille": "FICHES-2026-12-24",
+    "objet": "Fiches de scénarios peu documentées complétées le 24/12/2026 : au moins un signal et un élément contradictoire chacune.",
+    "controle_des_passages": {
+     "passage retrouvé": 487
+    }
    }
   ]
  },
@@ -17666,6 +17674,32 @@
    "date_derniere_verification": "2026-12-24",
    "familles_de_veille": "FICHES-2026-12-24",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0676",
+   "titre": "Working with AI: Measuring the Applicability of Generative AI to Occupations",
+   "auteurs": "Kiran Tomlinson | Sonia Jaffe | Will Wang | Scott Counts | Siddharth Suri",
+   "institutions": "Microsoft Research",
+   "date_publication": "2026-10-23",
+   "url": "https://arxiv.org/abs/2507.07935",
+   "doi": "",
+   "type": "article de recherche (NeurIPS 2026)",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "200 000 conversations anonymes avec Bing Copilot, de janvier à septembre 2024, classées par activité de travail O*NET ; score par métier combinant couverture des activités, réussite et portée de l'aide.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Score le plus haut : interprètes et traducteurs (0,492), puis historiens (0,462). | [mesuré] La plupart des métiers ont une part de travail d'information où l'IA sert déjà. | [mesuré] Lien faible entre score et salaire (r = 0,13). | [avis] Les auteurs écrivent qu'en déduire des pertes d'emploi serait une erreur.",
+   "limites_methodologiques": "Données de 2024, avant les progrès récents des modèles ; un seul outil, américain ; découpage des métiers centré sur les États-Unis ; les auteurs travaillent chez Microsoft, qui vend l'outil étudié. Le score ne mesure ni emplois perdus ni gain de productivité.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-102 | SC-117",
+   "statut_acces": "acquis (version 7 : résumé, résultats, discussion et tableau des scores lus)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-24",
+   "familles_de_veille": "FICHES-2026-12-24",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -30395,6 +30429,28 @@
    "nature": "déclaré",
    "passage": "35.8 percent said it was justified for at least one of the 21 objectives, down significantly from 38.7 percent in 2025.",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0676",
+   "grandeur": "score d'applicabilité de l'IA, interprètes et traducteurs",
+   "valeur": 0.492,
+   "unite": "score de 0 à 1",
+   "territoire": "États-Unis",
+   "periode": "janv. à sept. 2024",
+   "nature": "mesuré",
+   "passage": "Interpreters and Translators* (0.492)",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0676",
+   "grandeur": "corrélation entre score d'applicabilité et salaire",
+   "valeur": 0.13,
+   "unite": "coefficient r (pondéré par l'emploi)",
+   "territoire": "États-Unis",
+   "periode": "janv. à sept. 2024",
+   "nature": "mesuré",
+   "passage": "employment-weighted r = 0.13",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -37939,6 +37995,18 @@
    "scenario": "SC-070",
    "lien": "nuance",
    "explication": "Le soutien à la violence recule, même si la crainte d'une guerre civile monte."
+  },
+  {
+   "document": "DOC-VEI-0676",
+   "scenario": "SC-102",
+   "lien": "nuance",
+   "explication": "Mesure où l'IA peut servir dans chaque métier ; les auteurs refusent d'en déduire des pertes d'emploi."
+  },
+  {
+   "document": "DOC-VEI-0676",
+   "scenario": "SC-117",
+   "lien": "renforce",
+   "explication": "L'IA sert à une partie des tâches de la plupart des métiers : le travail change sans que la disparition soit démontrée."
   }
  ],
  "acteurs_connaissances": [
