@@ -65,6 +65,10 @@ mv.sort(key=lambda m: (-abs(m['a'] - m['de']), m['id']))
 
 # Entrées récentes dans l'observatoire (journal Git du dépôt public, pages déjà en ligne).
 nv = [
+ {'j': '2026-12-23', 't': 'Trouver des failles va plus vite que les réparer', 'u': '/sujets/correction-des-failles', 'k': 'Hypothèse'},
+ {'j': '2026-12-23', 't': 'Les jeunes quittent les métiers exposés avant les pertes d’emploi', 'u': '/sujets/jeunes-metiers-exposes', 'k': 'Hypothèse'},
+ {'j': '2026-12-23', 't': 'Responsables sans comprendre', 'u': '/sujets/responsables-sans-comprendre', 'k': 'Hypothèse'},
+ {'j': '2026-12-23', 't': 'L’électricité accordée sous condition', 'u': '/sujets/electricite-sous-condition', 'k': 'Hypothèse'},
  {'j': '2026-12-23', 't': 'Entreprises : une sur trois utilise l’IA dans l’Union européenne, contre une sur cinq un an plus tôt', 'u': '/scenarios/sc-013', 'k': 'Mesure'},
  {'j': '2026-12-23', 't': 'Failles logicielles : l’IA en trouve à grande échelle, la correction ne suit qu’en partie', 'u': '/scenarios/sc-094', 'k': 'Mesure'},
  {'j': '2026-12-23', 't': 'Singapour : plus d’entreprises utilisatrices d’IA déclarent réduire leurs effectifs', 'u': '/scenarios/sc-134', 'k': 'Mesure'},
@@ -146,7 +150,11 @@ def en_ev(x):
     return dict(x, t=e['t'], d=e.get('d', ''), e=e.get('ech', ''), c=e.get('cf') or '', i=issue)
 cqen = {c['id']: c['t'] for c in den['cq']}
 fnen = {f['id']: f['t'] for f in den['fn']}
-NV_EN = {'/scenarios/sc-013': ('EU businesses: one in three now uses AI, up from one in five a year earlier', 'Measure'),
+NV_EN = {'/sujets/correction-des-failles': ('Finding flaws is faster than fixing them', 'Hypothesis'),
+         '/sujets/jeunes-metiers-exposes': ('Young people leave exposed careers before the jobs are lost', 'Hypothesis'),
+         '/sujets/responsables-sans-comprendre': ('Accountable without understanding', 'Hypothesis'),
+         '/sujets/electricite-sous-condition': ('Electricity granted on conditions', 'Hypothesis'),
+         '/scenarios/sc-013': ('EU businesses: one in three now uses AI, up from one in five a year earlier', 'Measure'),
          '/scenarios/sc-094': ('Software flaws: AI finds them at scale, fixing only partly keeps up', 'Measure'),
          '/scenarios/sc-134': ('Singapore: more AI-adopting firms report cutting headcount', 'Measure'),
          '/scenarios/sc-129': ('In Switzerland, generative AI may have added 0.8 points of unemployment', 'Measure'),

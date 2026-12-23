@@ -1,0 +1,276 @@
+{
+ "schema_version": "1.0",
+ "date": "2026-12-23",
+ "status": "hypothese_observatoire",
+ "rules": {
+  "probabilities": "Probabilités par horizon : jugements de Claude (Anthropic), révisables, pas des fréquences mesurées ; elles ne servent pas au classement.",
+  "languages": "FR et EN publiés ensemble."
+ },
+ "entries": [
+  {
+   "id": "SC-186",
+   "theme": "Ressources",
+   "title": "L'électricité accordée sous condition",
+   "title_fr": "L'électricité accordée sous condition",
+   "title_en": "Electricity granted on conditions",
+   "status": "exploratoire",
+   "rank": null,
+   "author_type": "observatory_hypothesis",
+   "reference_lead": "Bascule IA, hypothèse de l'observatoire (23/12/2026)",
+   "mechanism": "Face aux demandes des centres de données, le raccordement au réseau cesse d'être automatique : il faut apporter une production nouvelle ou accepter de s'effacer quand le réseau manque d'électricité. Les projets se déplacent ou produisent sur place, et les pouvoirs publics arbitrent entre les usages.",
+   "mechanism_en": "Faced with data centre requests, grid connection is no longer automatic: you have to bring new generation or agree to step back when the grid is short. Projects move or generate on site, and public authorities choose between uses.",
+   "pathway": [
+    {
+     "step": "Les demandes débordent",
+     "detail": "Au Texas, 177,4 GW demandés dans les réponses analysées.",
+     "state": "en cours"
+    },
+    {
+     "step": "Les premières conditions",
+     "detail": "Irlande (production pilotable, 12/2025), Texas (coupure en cas de crise, 2025), Suède (pause sauf production nouvelle, 12/2026).",
+     "state": "en cours"
+    },
+    {
+     "step": "D'autres réseaux imitent",
+     "detail": "La condition devient une règle courante de raccordement.",
+     "state": "hypothèse"
+    },
+    {
+     "step": "Production sur place et déplacements",
+     "detail": "Centrales dédiées, batteries, projets qui partent là où les règles sont plus souples.",
+     "state": "hypothèse"
+    },
+    {
+     "step": "Arbitrage entre usages",
+     "detail": "Qui passe d'abord : logements, industrie, calcul ?",
+     "state": "hypothèse"
+    }
+   ],
+   "pathway_en": [
+    {
+     "step": "Requests overflow",
+     "detail": "In Texas, 177.4 GW requested in the responses analysed.",
+     "state": "under way"
+    },
+    {
+     "step": "First conditions",
+     "detail": "Ireland (dispatchable generation, 12/2025), Texas (cut-off in a crisis, 2025), Sweden (pause unless new generation, 12/2026).",
+     "state": "under way"
+    },
+    {
+     "step": "Other grids follow",
+     "detail": "The condition becomes a common connection rule.",
+     "state": "hypothesis"
+    },
+    {
+     "step": "On-site power and relocation",
+     "detail": "Dedicated plants, batteries, projects moving where rules are looser.",
+     "state": "hypothesis"
+    },
+    {
+     "step": "Choosing between uses",
+     "detail": "Who comes first: homes, industry, computing?",
+     "state": "hypothesis"
+    }
+   ],
+   "event_proposed": "Événement suivi : d'ici la date indiquée, au moins six pays (pour les États-Unis, un État ou un gestionnaire de réseau suffit) ont une règle officielle qui conditionne le raccordement des nouveaux centres de données ou grands consommateurs à l'apport d'une production ou d'un stockage nouveaux, ou à leur coupure sur demande.",
+   "event_proposed_en": "Tracked event: by the date shown, at least six countries (for the United States, one state or grid operator is enough) have an official rule making the connection of new data centres or large users conditional on bringing new generation or storage, or on being cut off on request.",
+   "probability": {
+    "type": "jugement_claude_revisable",
+    "date": "2026-12-23",
+    "event_by_horizon": {
+     "2027-12-31": 0.2,
+     "2028-12-31": 0.4,
+     "2030-12-31": 0.7
+    },
+    "why": "Pourquoi ces chiffres : trois pays ont déjà une règle de ce genre et la pression sur les réseaux est forte. Mais il en faut six, les règles prennent des années et plusieurs pays préfèrent attirer les centres de données. La Suède est pour l'instant le seul cas de pause générale parmi les sources lues.",
+    "why_en": "Why these numbers: three countries already have a rule of this kind and pressure on grids is high. But six are needed, rules take years and several countries prefer to attract data centres. Sweden is so far the only general pause among the sources read.",
+    "raise_if": "Ce qui ferait monter : d'autres gestionnaires de réseau imitent la Suède ou l'Irlande ; les contrats avec coupure se répandent ; les centres hors réseau augmentent.",
+    "raise_if_en": "What would raise it: other grid operators follow Sweden or Ireland; interruptible contracts spread; more off-grid centres.",
+    "lower_if": "Ce qui ferait baisser : la Suède lève sa pause sans condition ; la production suit la demande ; les demandes spéculatives sont retirées.",
+    "lower_if_en": "What would lower it: Sweden lifts its pause with no conditions; supply keeps up with demand; speculative requests are withdrawn."
+   },
+   "consequences": {
+    "favorable_non_mesure": [
+     "Les foyers et les entreprises existantes sont mieux protégés des coupures et des hausses de prix.",
+     "Les nouveaux consommateurs financent de la production nouvelle.",
+     "Des centres capables de s'effacer aident à équilibrer le réseau."
+    ],
+    "defavorable_non_mesure": [
+     "Production sur place au gaz ou au diesel : plus d'émissions et de nuisances locales.",
+     "Les grands acteurs paient leur centrale, les petits attendent.",
+     "Les autres industries à électrifier sont freinées aussi."
+    ],
+    "favorable_non_mesure_en": [
+     "Households and existing firms are better protected from cuts and price rises.",
+     "New users fund new generation.",
+     "Centres able to step back help balance the grid."
+    ],
+    "defavorable_non_mesure_en": [
+     "On-site gas or diesel generation: more emissions and local nuisance.",
+     "Large players pay for their own plant, small ones wait.",
+     "Other industries that need to electrify are held back too."
+    ]
+   },
+   "signals": [
+    "Nouvelles règles de raccordement publiées par les régulateurs et gestionnaires de réseau.",
+    "Contrats de raccordement avec coupure possible.",
+    "Puissance produite sur place par les centres de données.",
+    "Sort de la pause suédoise au 30/06/2027."
+   ],
+   "signals_en": [
+    "New connection rules published by regulators and grid operators.",
+    "Connection contracts allowing cut-off.",
+    "Power generated on site by data centres.",
+    "What happens to the Swedish pause on 30/06/2027."
+   ],
+   "actors_and_decisions": [
+    {
+     "acteur": "Gestionnaires de réseau et régulateurs",
+     "levier": "Écrire des conditions claires et publier la file d'attente."
+    },
+    {
+     "acteur": "Gouvernements et parlements",
+     "levier": "Dire quels usages passent d'abord et qui paie les lignes."
+    },
+    {
+     "acteur": "Exploitants de centres de données",
+     "levier": "Apporter une production propre, accepter de s'effacer, publier leur consommation."
+    },
+    {
+     "acteur": "Collectivités",
+     "levier": "Négocier l'implantation : nuisances, eau, retombées locales."
+    },
+    {
+     "acteur": "Industriels et habitants",
+     "levier": "Participer aux consultations sur les priorités de raccordement."
+    }
+   ],
+   "actors_and_decisions_en": [
+    {
+     "actor": "Grid operators and regulators",
+     "lever": "Write clear conditions and publish the queue."
+    },
+    {
+     "actor": "Governments and parliaments",
+     "lever": "Say which uses come first and who pays for the lines."
+    },
+    {
+     "actor": "Data centre operators",
+     "lever": "Bring clean generation, accept stepping back, publish consumption."
+    },
+    {
+     "actor": "Local authorities",
+     "lever": "Negotiate siting: nuisance, water, local benefits."
+    },
+    {
+     "actor": "Industry and residents",
+     "lever": "Take part in consultations on connection priorities."
+    }
+   ],
+   "related": [
+    "SC-055",
+    "SC-066",
+    "SC-043",
+    "SC-060",
+    "SC-088"
+   ],
+   "related_subjects": [
+    "ressources"
+   ],
+   "sources": [
+    "REF-HYP-010",
+    "REF-HYP-011",
+    "REF-HYP-012",
+    "REF-HYP-013"
+   ],
+   "documents": [
+    "DOC-VEI-0472",
+    "DOC-VEI-0471"
+   ],
+   "objection": "Objection : ces règles peuvent rester des exceptions dans les réseaux saturés ; ailleurs, les gouvernements se disputent les centres de données et les raccordent sans condition.",
+   "objection_en": "Objection: such rules may remain exceptions on congested grids; elsewhere, governments compete for data centres and connect them without conditions.",
+   "overlap": "Proche de SC-055 (électricité limitante), dont il est une suite : SC-055 suit les suspensions et plafonds, celui-ci les conditions posées au raccordement.",
+   "overlap_en": "Close to SC-055 (electricity as a limit), which it extends: SC-055 tracks suspensions and caps, this one the conditions set for connection.",
+   "limitations": "Effet des conditions sur les investissements non mesuré ; les textes irlandais et texans sont lus par des résumés ; la pause suédoise est temporaire.",
+   "limitations_en": "Effect of the conditions on investment not measured; the Irish and Texan texts are read through summaries; the Swedish pause is temporary.",
+   "added": {
+    "date": "2026-12-23",
+    "by": "Claude (Anthropic), à partir de la veille du 23/12/2026 ; ajout approuvé par Clément RICHIN"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "REF-HYP-010",
+   "url": "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/",
+   "titre": "Svenska kraftnät : pause des nouveaux grands raccordements",
+   "date": "2026-12-03",
+   "lecture": "primaire",
+   "fr": "Suède : pas de nouvelle réponse aux demandes de 50 MW ou plus jusqu'au 30/06/2027, sauf pour les projets qui apportent une production nouvelle équivalente dans la bonne zone.",
+   "en": "Sweden: no new answers to requests of 50 MW or more until 30/06/2027, except for projects bringing equivalent new generation in the right area.",
+   "lim_fr": "Pause temporaire ; les centres de données ne sont pas seuls en cause.",
+   "lim_en": "Temporary pause; data centres are not the only cause."
+  },
+  {
+   "id": "REF-HYP-011",
+   "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+   "titre": "ERCOT : data center state and community impact report 2026",
+   "date": "2026-12-10",
+   "lecture": "primaire",
+   "fr": "Texas : 429 réponses analysées, 177,4 GW demandés ; 47 sites seulement prévoient de réduire leur consommation sur demande.",
+   "en": "Texas: 429 responses analysed, 177.4 GW requested; only 47 facilities plan to join a demand-response programme.",
+   "lim_fr": "Demandes déclarées, non vérifiées ; beaucoup de projets peuvent ne jamais exister.",
+   "lim_en": "Declared requests, unverified; many projects may never be built."
+  },
+  {
+   "id": "REF-HYP-012",
+   "url": "https://www.dlapiper.com/en/insights/publications/2026/01/new-irish-large-energy-users-connection-policy",
+   "titre": "DLA Piper : new Irish large energy users connection policy (décision du régulateur du 12/12/2025)",
+   "date": "2026-01-07",
+   "lecture": "secondaire",
+   "fr": "Irlande : un centre de données de plus de 10 MVA est examiné sur sa capacité à apporter une production pilotable sur place ou à proximité, des renouvelables nouvelles couvrant au moins 80 % de sa consommation, et son emplacement.",
+   "en": "Ireland: a data centre above 10 MVA is assessed on its ability to provide new on-site or nearby dispatchable generation, new renewables covering at least 80% of annual demand, and its location.",
+   "lim_fr": "Résumé d'un cabinet d'avocats ; texte du régulateur non lu.",
+   "lim_en": "Law firm summary; regulator's text not read."
+  },
+  {
+   "id": "REF-HYP-013",
+   "url": "https://www.utilitydive.com/news/texas-law-gives-grid-operator-power-to-disconnect-data-centers-during-crisis/751587/",
+   "titre": "Utility Dive : Texas law gives grid operator power to disconnect data centers during crisis (loi SB 6)",
+   "date": "2025-06-25",
+   "lecture": "secondaire",
+   "fr": "Texas : les grands consommateurs non critiques doivent accepter d'être coupés en cas de délestage ; obligation d'équipement pour ceux de 75 MW ou plus raccordés à partir de 2026.",
+   "en": "Texas: large non-critical users must accept being cut during firm load shedding; loads of 75 MW or more connecting from 2026 must install shut-off equipment.",
+   "lim_fr": "Article de presse spécialisée ; règles d'application en cours d'écriture.",
+   "lim_en": "Trade press article; implementing rules still being written."
+  }
+ ],
+ "relations": [
+  {
+   "from": "SC-186",
+   "to": "SC-055",
+   "type": "relie"
+  },
+  {
+   "from": "SC-186",
+   "to": "SC-066",
+   "type": "relie"
+  },
+  {
+   "from": "SC-186",
+   "to": "SC-043",
+   "type": "relie"
+  },
+  {
+   "from": "SC-186",
+   "to": "SC-060",
+   "type": "relie"
+  },
+  {
+   "from": "SC-186",
+   "to": "SC-088",
+   "type": "relie"
+  }
+ ]
+}

@@ -60,7 +60,11 @@ for f in fichiers:
 for f in ('referentiel/scenarios-top100.json', 'dist/data/scenarios.json',
           'dist/data/scenarios-frontieres-2026-12-12.json', 'dist/data/scenarios-opacite-humaine-2026-12-12.json',
           'dist/data/scenarios-dirigeants-exposes-2026-12-17.json',
-          'dist/data/scenarios-production-images-2026-12-21.json'):
+          'dist/data/scenarios-production-images-2026-12-21.json',
+          'dist/data/scenarios-correction-des-failles-2026-12-23.json',
+          'dist/data/scenarios-jeunes-metiers-exposes-2026-12-23.json',
+          'dist/data/scenarios-responsables-sans-comprendre-2026-12-23.json',
+          'dist/data/scenarios-electricite-sous-condition-2026-12-23.json'):
     connus |= releve(depart, f)[1]
 
 if nouveaux - connus:
