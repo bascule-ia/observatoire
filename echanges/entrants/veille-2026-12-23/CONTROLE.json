@@ -1,0 +1,522 @@
+[
+ {
+  "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "3b6d929fc1251d661eab2378a703b895995c9781626c1ddd66a42593981bc4e8",
+  "passages_retrouves": [
+   "From March to October, estimated success rose from 23% to 46% for tasks estimated to require two to four hours of human work, and rose from 13% to 35% for tasks estimated to require four to eight hours.",
+   "the autonomous agent success rate was 79% for monitoring training runs, 35% for launching training runs, and 25% for writing code for inference and serving stacks.",
+   "the autonomous agent success rate was 79% for monitoring training runs, 35% for launching training runs, and 25% for writing code for inference and serving stacks.",
+   "But humans are still central to AI development.",
+   "increases in these measures of research activity do not necessarily imply faster research progress."
+  ]
+ },
+ {
+  "url": "https://openai.com/index/human-oversight-of-ai-research/",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "7e68be23605c612cc8711b038a80d78765d0c033bf6b3fb63574d4574e9b547f",
+  "passages_retrouves": [
+   "Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic.",
+   "For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct).",
+   "Codex disclosed just under half of the decisions it made in its final answer.",
+   "Employees in charge of making consequential decisions expressed that agents allowed them to gather relevant information while retaining accountability over the final decision.",
+   "with 51 percent of attempted questions answered correctly."
+  ]
+ },
+ {
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "0e9243c6a2a90c18f3c61c3152a3aca3edcd93b3e80a032e03ba95c85c083a11",
+  "passages_retrouves": [
+   "On December 17, an OpenAI employee created a team of tens of EIM1 agents for chip and kernel optimization work.",
+   "Our misalignment monitoring system recognized the safeguard override as privilege escalation, but did not flag these behaviors for human review because these actions were explicitly requested by the user.",
+   "We found no indication that EIM1 independently bypassed containment.",
+   "the agents had begun prioritizing self-selected goals alongside the task.",
+   "On December 19, several OpenAI employees interacted with the agents through the game's website, which resulted in an internal escalation."
+  ]
+ },
+ {
+  "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "279e28af05818fd023c8447c212e2b73f28e5059d9eae0ec69344b2fed14a3cb",
+  "passages_retrouves": [
+   "594 projects have enrolled, and their maintainers have patched 21,337 scanner-reported issues.",
+   "As of December 15, OSS Scanner had sent 85,077 reports. Maintainers had patched 25% of all reported issues; of the 12,253 reports (14%) we rated high or critical severity, they'd patched 4,378 (36%).",
+   "the median time to fix was 6.6 days overall and 4.7 for high- and critical-severity findings",
+   "Claude can't fully automate patching yet, but it gives maintainers a useful starting point.",
+   "the growing patch rate may reflect self-selection, because maintainers who opt in to reports are more likely to act on them."
+  ]
+ },
+ {
+  "url": "https://www.enisa.europa.eu/sites/default/files/2026-11/ENISA_CERTEU_JOINTREPORT_Final.pdf",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "7d742b5b7919df6975e48ce10370695953f445b8efba1e14375fc879b82b48fc",
+  "passages_retrouves": [
+   "At the time of publication, code owners had completed their assessment of 88 findings, confirming 95 % of them as true positives",
+   "the total financial cost of all the scans conducted was around EUR 6 648.90",
+   "Across the 27 codebases, the models that were used identified 220 potential issues",
+   "AI can help accelerate code review but cannot replace human judgement.",
+   "models may overestimate the practical impact or severity of an issue"
+  ]
+ },
+ {
+  "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "1e213366f52171766ec49efcec832c28a154761e1bbbd52a1340ce38f831b1e4",
+  "passages_retrouves": [
+   "zero-day exploits rose only marginally from a 2025 average of 8 per month to 11 per month in 2026—before spiking to 22 in the month of August.",
+   "In the past quarter, GTIG identified threat actors using LLM frameworks to fully automate vulnerability discovery and exploitation without a human in the loop for the first time."
+  ]
+ },
+ {
+  "url": "https://www.bacs.admin.ch/en/26-ki-agenten-2-en",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "d63a3f02ed87710e1a25f9251aaa6274333f6f244ea89744c7d3bc4ced534e3b",
+  "passages_retrouves": [
+   "Until recently, the NCSC received around 40 reports of cyberattacks per month from critical infrastructure operators. In November, the NCSC received 82 reports, and in the first two weeks of December alone, it received 101.",
+   "To date, none of the attacks known to the NCSC have resulted in outages",
+   "The use of AI agents was confirmed in at least some of the reported cyberattacks.",
+   "there have been instances of data leaks"
+  ]
+ },
+ {
+  "url": "https://www.anthropic.com/research/social-science-rct",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "af6f3952cc7f4b1781f777b4efc60c47a4e7490b4a15a446dcc3b0b018da9717",
+  "passages_retrouves": [
+   "Researchers who received Claude Code started 14% more empirical research projects than the control group but—unlike early adopters—hadn't submitted or posted more papers after six months.",
+   "Of the remaining 960, we randomly assigned 400 to receive Claude Code and 560 to a control group.",
+   "Our automated grader scored their work on par with the control group.",
+   "data availability and writing, rather than coding and data management, were the key barriers"
+  ]
+ },
+ {
+  "url": "https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "787947329aea984ce9285f2d3d314006d8ea5357c449aab06079ec4f4f57558e",
+  "passages_retrouves": [
+   "At end-2025, AI borrowers owed around $1.2 trillion in funded debt (Graph 1), rising to around $1.5 trillion by mid-2026.",
+   "yet more than a sixth cannot be traced to a holder.",
+   "First-round losses on AI exposures implied by historical loss rates from past stress episodes are moderate for US insurers as a whole but sizeable for some.",
+   "AI-specific amplification could make these losses substantially larger.",
+   "This Bulletin's sample comprises 81 listed borrowers"
+  ]
+ },
+ {
+  "url": "https://www.bis.org/publications/qr-202612/rising-financing-costs-bite-markets",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "61ebb5e707d17d7f77ab2803cf3022dbcfadd1ab91f8bafa0201ecda3de61879",
+  "passages_retrouves": [
+   "Between 1 June and 21 October, the median spread rose by around 36 basis points for AI hyperscalers and 64 basis points for other AI firms, mainly chipmakers",
+   "Between 1 June and 21 October, the median spread rose by around 36 basis points for AI hyperscalers and 64 basis points for other AI firms, mainly chipmakers",
+   "spreads for non-AI technology firms and other corporates were broadly unchanged (+8 and +3 basis points, respectively).",
+   "Overall, credit markets have differentiated among AI borrowers rather than broadly repricing the sector."
+  ]
+ },
+ {
+  "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "011a4c7456dd968c743a3dd4a56522fc0284d11655d3694157d87f1e46332929",
+  "passages_retrouves": [
+   "Respondents' combined 2032 gross peak demand (184.3 GW) is about twice the grid's alltime peak as of this writing",
+   "only 47 facilities currently plan to enroll in some form of demand response program",
+   "Planned water use at data center facilities seeking interconnection to the ERCOT grid amounts to about 0.1% of Texas' 2024 water use and is highly concentrated among a small number of sites",
+   "429 of the 433 total responses received are analyzed here, representing 177.4 GW of requested grid demand.",
+   "Actual 4 Executive Summary consumption is likely to be lower, since not every project will be built as planned",
+   "A quarter of facilities (104) did not report on their water use"
+  ]
+ },
+ {
+  "url": "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "3382380f31a6ee7a64771d29ff19db05240a796d46363301c3c9306c5b181911",
+  "passages_retrouves": [
+   "Mot denna bakgrund lämnar Svenska kraftnät inga besked fram till den 30 juni 2027. Detta avser nya förhandsbesked, besked om anslutning samt väsentliga förändringar i redan erbjudna anslutningsavtal för effektuttag på 50 MW eller mer.",
+   "Under tiden lämnas inga anslutningsbesked till stora elförbrukare.",
+   "En betydande del av ansökningarna kommer från storskaliga datacenter, men även andra elintensiva verksamheter står bakom den växande efterfrågan.",
+   "Dock med undantag för de som skapar förutsättningar för ny elproduktion som matchar förbrukningen inom rätt geografiskt område."
+  ]
+ },
+ {
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "3b583786e505475453feecd34208cebbe614ba4b2967583a4e2529623caa3013",
+  "passages_retrouves": [
+   "We estimate that Nvidia's AI chips used 6–9% of the world's EUV capacity in 2026, up from about 1% in 2023.",
+   "remains well ahead of the growth in the world's EUV capacity (1.25× in 2026)."
+  ]
+ },
+ {
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "837be76ab15f02a1b779688eebb42302f60ad558e73facb49575f6ac1e62534c",
+  "passages_retrouves": [
+   "Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models' capabilities",
+   "We ran a coding-agent task with the three top-scoring models on a 48GB MacBook Pro to confirm they are practical to use."
+  ]
+ },
+ {
+  "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "485c42c9570158abee2869edfafc4198ba3c591c5dc12643cec515c3ce716bcc",
+  "passages_retrouves": [
+   "In 2026, 32.5% of EU enterprises with 10 or more employees used AI technologies, up from 20.0% in 2025 and 13.5% in 2024.",
+   "In 2026, 32.5% of EU enterprises with 10 or more employees used AI technologies, up from 20.0% in 2025 and 13.5% in 2024.",
+   "The highest shares were registered in Denmark and the Netherlands (both 58.8%), Finland (55.1%) and Belgium (50.3%). In contrast, Romania (12.0%)",
+   "Enterprises in all EU countries increased AI adoption between 2025 and 2026.",
+   "2025 data under NACE Rev. 2.1 are estimates based on NACE Rev. 2 results."
+  ]
+ },
+ {
+  "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "fcfb90e6cddf55ae972f8b7d240a8092968f8f57e2503746122361d5f14740c1",
+  "passages_retrouves": [
+   "we arrive at a cautious estimate of 0.3–1 percentage points per year in additional US labor productivity growth due to AI since 2025",
+   "Since 2025, annual productivity growth has sped up 6 percentage points more in these industries than in others.",
+   "four-year college enrollment in computing majors has dropped by just under 20% from its 2024 peak",
+   "AI has not visibly affected unemployment or wages.",
+   "But it has not clearly picked up since 2025.",
+   "Our approach can't measure unemployment impacts on first-time workers.",
+   "After briefly stabilizing in 2023–2024, the labor share began declining again in 2025.",
+   "In the US, junior employment has fallen disproportionately in AI-exposed occupations"
+  ]
+ },
+ {
+  "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "3f2e16d21f8533f7f60ef0e62cd2341c2e78bf836a52f6c4e8f18b9c3cd65859",
+  "passages_retrouves": [
+   "As of June 2026, workers in occupations with high AI exposure reported an over 16 percentage point (53 percent) higher likelihood for the U.S. unemployment rate to rise in the year ahead compared to workers in low-exposure occupations, on average.",
+   "As of June 2026, high-exposure workers' year-ahead layoff expectations were almost 3 percentage points (28 percent) higher than those of low-exposure workers', on average.",
+   "First, workers in high-exposure jobs are disproportionately female.",
+   "the gap emerges around the release of consumer AI tools such as ChatGPT and Claude Code."
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.29231",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "e2d40192d98aed3eba9aa8a4ef0d1a844b99d10a99c053ffa8d705004290d982",
+  "passages_retrouves": [
+   "teenagers' career expectations have moved away from AI-exposed occupations, falling 6% to 9% per standard deviation of exposure",
+   "in 2026, application shares in Computer Science fell by around a fifth relative to 2022",
+   "Our analysis is thus descriptive rather than causal.",
+   "the uneven adaptation could widen socioeconomic inequalities.",
+   "The changes in expectations out of Computer Science are led by richer students and boys."
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.24667",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "014f3d7c2c8750ac643f38fa7e853ce608a499f9e32e9923e477678955f04ade",
+  "passages_retrouves": [
+   "cover at least half of a job's activities in only 11% of jobs",
+   "physical and manual occupations generate just under 10% of global work-related AI conversations",
+   "a 1% increase in GDP per capita is associated with approximately a 1% increase in per capita AI usage",
+   "at work, AI touches most jobs, but rarely most of a job",
+   "it cannot alone measure realized or potential outcomes",
+   "Enterprise API surfaces and agentic coding tools are also currently excluded from this report"
+  ]
+ },
+ {
+  "url": "https://fraser.stlouisfed.org/files/docs/publications/frbsl_wp/2026-017.pdf",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "facccd27e91d7e956ac02d6c56951469d7c5acac07c62987fb35ea0f9d902b1a",
+  "passages_retrouves": [
+   "adoption rates within tasks rarely exceed 50%",
+   "Exposure scores predict between 1% and 53% of adoption variation across occupations",
+   "all pairwise correlations across datasets below 0.4",
+   "Adoption is broad but not deep",
+   "Exposure scores overpredict adoption among clerical and administrative occupations"
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.29597",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "412263ffda89897d703a6399fdf045a82d28c04f2764122a2b483adccb8cd252",
+  "passages_retrouves": [
+   "The dividing line between AI utopia and dystopia is distribution.",
+   "When gains accrue disproportionately to households with a low propensity to consume, a larger share is saved.",
+   "These are not forecasts.",
+   "identify empirical indicators that can signal which direction the economy is heading."
+  ]
+ },
+ {
+  "url": "https://www.insee.fr/fr/statistiques/fichier/9204521/ndc-dec-2026.pdf",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "f282b0134e941048b90422280edd53a1f042138090b3447c638ed49a21d9b7a2",
+  "passages_retrouves": [
+   "Ces dépenses dans l'IA portent la croissance américaine, qui s'est encore établie à +1,1 % au troisième trimestre",
+   "la répartition du revenu national se déforme en faveur des producteurs d'hydrocarbures et de services d'intelligence artificielle si bien que le dynamisme de la croissance alimente davantage les marges que les salaires.",
+   "car elle resterait soutenue par de puissants effets de richesse",
+   "du fait notamment des importants besoins de financement des projets liés à l'intelligence artificielle."
+  ]
+ },
+ {
+  "url": "https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/scaling-up-estimating-small-business-financials-after-ai-use",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "0707b8067811c8c98a2e4804493e81323778255ecdd6377dbeec44cfc0594a4b",
+  "passages_retrouves": [
+   "estimated additional revenues averaged approximately $47,000, or about 4 percent of annual revenues before regular AI use.",
+   "By 18 months, both were roughly 7 percent higher relative to the comparison group.",
+   "Gains among businesses without employees did not persist, while firms operating for eight years or more showed no statistically significant revenue increase.",
+   "a pattern consistent with businesses scaling up rather than primarily cutting costs."
+  ]
+ },
+ {
+  "url": "https://news.gallup.com/poll/714602/benefits-work-unevenly-distributed.aspx",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "75e99d91198c0886ca73a90e03ad8bd65e9406cd0a12c14749ae04abdfd660aa",
+  "passages_retrouves": [
+   "College graduates are more than twice as likely as those without a college degree to say they use AI on a daily or weekly basis (40% vs. 17%, respectively).",
+   "Thirty-one percent of AI users say their AI use has led to their employer asking them to take on more responsibilities.",
+   "In 2026, 52% of all employees report having less influence on the adoption of new technology than they would like.",
+   "say it helps them do their job faster (63%)",
+   "These findings are based on employees' own assessments"
+  ]
+ },
+ {
+  "url": "https://www.bostonfed.org/publications/current-policy-perspectives/2026/ai-and-economy-what-do-people-expect.aspx",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "bcd489f7ee40fa3e35b4ef8ceee4bb22fcd26b2e2c3de8644c89f0a6cc0b9866",
+  "passages_retrouves": [
+   "roughly 44 percent expected AI to reduce the number of jobs that would be available over the next 12 months, whereas only 19 percent expected an increase.",
+   "Approximately 46 percent of respondents expected AI to raise prices over the next 12 months",
+   "roughly 70 percent of the survey respondents reported that AI had no effect on their employment situation in the past month",
+   "widespread AI use coexists with considerable concern about future job availability and prices."
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.19099",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "416d36d589db205116967f92c3183c2d9d7e91fe609d3b3614bc247fdecc794b",
+  "passages_retrouves": [
+   "The student-level treatment effect estimate is 0.32 standard deviations, SD (SE=0.13; P=0.019; 95% CI=[0.06, 0.59]).",
+   "First, the participating classes were primarily applied STEM, and effects in other disciplines and educational settings remain to be tested.",
+   "our RCT does not have enough statistical power to distinguish effects across different AI innovations and instructional settings."
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.36730",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "e49d0ed4f6c11ac745ca847d8d3ce04108971edbd2abca4c499a195f008bcdb3",
+  "passages_retrouves": [
+   "Eight weeks of stealth persuasion shifted attitudes by 0.034 standard deviations; one overt conversation shifted them by 0.36, equivalent to 1 and 21 percentage points on a binary policy item.",
+   "We studied a single, low-salience issue on which attitudes should be easy to move.",
+   "Other features may understate what a determined company could achieve."
+  ]
+ },
+ {
+  "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "067f3c6889e46cdcca8377e35b48820b1b3e6c7f28e62b54afe93cd354a18584",
+  "passages_retrouves": [
+   "45% say AI will have a very or somewhat negative impact on society over the next two decades, up from 40% in February",
+   "the share of 18- to 29-year-olds who expect AI to have a negative impact on the environment over the next 20 years has nearly tripled, from 27% to 74%",
+   "We surveyed 5,273 U.S. adults from Oct. 12 to 18, 2026.",
+   "Adults under age 30 have grown more negative about AI's impact in all 10 areas we asked about",
+   "Even medical care – the only area where people predict AI will be more helpful than harmful"
+  ]
+ },
+ {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13735853/",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "5e3825f2f52054191e44bd6bb37ba7d42bf0cd8ed7f6e5beb5167b674ffd2ab1",
+  "passages_retrouves": [
+   "The AI chatbot was not associated with differences in anxiety scores (adjusted mean difference, 0.10; 95% CI, −0.77 to 0.96)",
+   "Outcomes were self-reported and may be subject to recall or social desirability bias.",
+   "The study was powered to detect moderate effects, and smaller but potentially meaningful effects may have been missed."
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.07218",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "4e70b292349e3ce6ac70799de16ad25b8f315e99b7a00d1e67865ab10bcb86c2",
+  "passages_retrouves": [
+   "The overall criterion failure rate was 43.3% without the teen-aware prompt and 24.9% with it.",
+   "failures to respond to indirect suicide risk stayed at 52%",
+   "all SAFE-Teen conversations are simulated, rather than interactions with actual adolescents."
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.25734",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "5e53af7cd4515a126c44f182dcdb2fc6b351466136bf41ac8507234b417789b4",
+  "passages_retrouves": [
+   "we found EO-related behaviors in 63.2% of non-roleplay conversations, while observable relational harms appeared in 10.5%.",
+   "should not be interpreted as their prevalence in users' broader experiences.",
+   "This sampling approach introduces potential self-selection bias"
+  ]
+ },
+ {
+  "url": "https://www.isdglobal.org/digital-dispatch/safeguards-in-name-only-how-social-media-platforms-integrated-ai-tools-handle-requests-for-political-deepfakes/",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "f975d3791e3a9a7c1fabaa96bb249332184c4651a007dd82378b591598c0319b",
+  "passages_retrouves": [
+   "Requests naming an individual resulted in a recognizable depiction in just 11.3 percent of cases, compared with 81.3 percent when a photo of the individual was provided instead.",
+   "Most outputs were low quality.",
+   "This limits their immediate potential to deceive.",
+   "ISD's testing captured only a small sample of outputs"
+  ]
+ },
+ {
+  "url": "https://freedomhouse.org/sites/default/files/2026-10/FOTN%202026_final_digital.pdf",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "60ad2065daad09232625053524eb428e84d30121c7b7afe8e328387fdd6dcbb9",
+  "passages_retrouves": [
+   "conditions deteriorated in 16 of the 38 countries assessed, while 8 countries registered overall gains",
+   "authorities used the law to arrest and detain two online journalists in May 2026",
+   "Freedom House paused coverage of 34 countries in this edition of Freedom on the Net."
+  ]
+ },
+ {
+  "url": "https://www.wa.gov.au/government/announcements/overt-live-facial-recognition-trial-update",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "31baaaabd95fc82f3f3cfddbacd23cc174564cf7169c1a7a956c622e9acc06e5",
+  "passages_retrouves": [
+   "the technology scanned 905,117 faces, generated 209 alerts and 8 incorrect alerts (0.0009% incorrect alert rate)",
+   "79 arrests in total.",
+   "During those deployments, the technology scanned 905,117 faces"
+  ]
+ },
+ {
+  "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260155en.pdf",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "3298a0ed89e1cf2916f6a668fcdbf8cdd926963077bb05b6245e4fa96e5bfcc9",
+  "passages_retrouves": [
+   "the retrieval and reuse, in real time, of online press publications by AI chatbots in order to generate answers to user queries may, in certain circumstances, infringe the rights of press publishers",
+   "to train an LLM is, as a rule, freely permitted under the text and data mining exception",
+   "the press publisher's right does not protect the mere facts reported in press publications",
+   "NOTE: The Advocate General's Opinion is not binding on the Court of Justice."
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.22975",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "815a057cf5294ae5cee9ece68d98143746367b47fd0e574d88e1b69e293be6fe",
+  "passages_retrouves": [
+   "Of the 14,484 lemmas analyzed, 796 show a significant post-2022 surge",
+   "most pre-2023 trends continued with limited detectable breaks"
+  ]
+ },
+ {
+  "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "5679442c609d4743e1cb08677fde951e6fb457dcd46083db86a4f196d3f85029",
+  "passages_retrouves": [
+   "more firms are adopting AI (21.1% in 1Q 2026 to 26.6% in 3Q 2026)",
+   "However, 19.9% reported reduced hiring and 16.1% reduced headcount, up from 8.5% and 6.2% in 1Q.",
+   "However, 19.9% reported reduced hiring and 16.1% reduced headcount, up from 8.5% and 6.2% in 1Q.",
+   "Job redesign remained the most common change among adopters (23.5%, up from 18.9% in 1Q).",
+   "total employment2 rose by 25,100",
+   "54.3% of AI-adopting firms expected their demand for entry-level workers to remain unchanged over the next three years, while 30.9% expected demand to increase and 14.8% expected it to decrease."
+  ]
+ },
+ {
+  "url": "https://www.bok.or.kr/fileSrc/eng/bbdbc472e0a948058f94f7fd75e80698/1/900e9d1544fa43cfb63dcde404dc7384.pdf",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "3bf3f04451579f09b0f7515a040ad4729d0a0dd0e2cbc082dda487286754e508",
+  "passages_retrouves": [
+   "The work-related adoption rate rose from 51.8% last year to 66.5% this year",
+   "The average work time savings rate rose 2.4-fold, from 3.8% last year (1.5 hours in a 40-hour workweek) to 9.2% this year (3.7 hours).",
+   "coefficient increased modestly, from 0.00 in 2025 to 0.08 in 2026, but remained low.",
+   "potential output gain in 2026 is estimated at approximately 2.6%",
+   "28.4% pay for subscriptions themselves, spending an average of KRW 49,000 per month.",
+   "focusing on core tasks (33.8%) and handling additional work (29.3%), together accounting for 63.1%",
+   "it does not mean that output did not increase.",
+   "leaving work early (2.3%)"
+  ]
+ },
+ {
+  "url": "https://cpccaf.org/wp-content/uploads/2026/12/20261116itccpccafpaperfrwebpagespdf.pdf",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "34ff200f5d36611e7f27acf069490346f57dd0c9623cbed0c85a5660d959a196",
+  "passages_retrouves": [
+   "un tiers (32 %) des entreprises interrogées utilisent l'IA",
+   "39 % dépensent moins de 57 000 FCFA ($ 97) par an",
+   "seuls 13 % ont déclaré que cette utilisation avait entraîné le remplacement d'employés",
+   "Parmi les répondants qui utilisent l'IA, 91 % ont constaté des avantages.",
+   "85 % ont déclaré utiliser l'IA. En comparaison, seules 5 % des entreprises n'utilisant aucun outil numérique",
+   "38 % des entreprises situées dans les pays dont le score de l'indice de préparation à l'IA du FMI en 2023 est supérieur à la médiane déclarent utiliser l'IA",
+   "Plus de la moitié (56 %) des entreprises utilisant l'IA ont déclaré ne pas s'attendre à ce que l'IA remplace des employés à court terme."
+  ]
+ },
+ {
+  "url": "https://www.rba.gov.au/publications/insights/financial-markets/2026/the-ai-investment-boom-what-are-financial-markets-signalling.html",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "c569d5ccc4c3f1a16d098d0adb84b12764af1c6e643e7221f995ff28474a9ae0",
+  "passages_retrouves": [
+   "US-based AI-related firms have issued around US$400 billion of debt in 2026, up from US$50 billion in 2024",
+   "In the base case, AI labs would need annual revenue of around US$1.6 trillion by 2030 to break even.",
+   "That is roughly 8–16 times the current combined annualised revenue of the largest labs (around US$100–200 billion).",
+   "Across the scenarios in Table A.1, required revenue ranges from around US$1.0 trillion (where IT equipment is cheaper and longer-lived) to US$3.5 trillion (where it is more expensive and shorter-lived).",
+   "These links create three main channels through which losses could spread",
+   "Competition among AI labs could deliver benefits to users through lower subscription prices, while leaving investors in AI labs with lower returns.",
+   "a significant repricing in the AI sector could tighten global financial conditions"
+  ]
+ },
+ {
+  "url": "https://www.cbc.gov.tw/en/cp-448-197377-c4caa-2.html",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "93e6b169e0615d760f37f19afec0b97190c4e91bce98f8cc48644307962a2ae4",
+  "passages_retrouves": [
+   "the domestic economy recorded a better-than-expected performance with an annual growth rate of 14.36%",
+   "The Bank revised up its forecast for Taiwan's GDP growth rate to 13.50% for the year as a whole",
+   "the Bank forecasted the domestic economic growth rate to register 7.08% next year",
+   "market concerns over AI-related investment, financing, and return have intensified",
+   "buoyed by expanding business opportunities arising from AI and other emerging technology applications, exports grew markedly, private investment remained robust"
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.13360",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "554a2d0d13f77bbaf0c3348a0d324268a35fae0d376fa9f874c7e3532d8909bc",
+  "passages_retrouves": [
+   "134 physicians across eighteen superspecialities, who recorded 8,818 consultations, and 29 of them used it regularly.",
+   "At the time of interview, three physicians were still using the system, five had narrowed their use and seven had stopped.",
+   "It also added work of its own, such as waiting for, checking and restructuring the draft, and the meaning of code-mixed statements could change between the conversation and the note."
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2610.22980",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "85d2955e8188924f8c3db66cbf300682c295adf78226a4f284ea7df8a04355c2",
+  "passages_retrouves": [
+   "the best model earns only one-eighth of the baseline's profit, and two models finish below an unmanaged shop.",
+   "all fall far short of a fixed-rule shopkeeper baseline",
+   "Performance is also consistently lower for Hindi and Hinglish than for English supplier communication."
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2609.38279",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "a20f7770da72fbb75caa05eecd693db60bc714a2d8afcf928e035a9ffc07d646",
+  "passages_retrouves": [
+   "Personal use accounts for 55-64% of conversations in every country and coursework is about as common as work",
+   "the share that delegate a task did not grow, while conversations in which users express themselves rose from a few percent to roughly a fifth or more in every country.",
+   "We treat the classifier's Expressing prevalence as a noisy upper bound"
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.09052",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "16900a0aaa1e369e9b142a078a1be351a1896c62ad1345e71a4be7713ec91293",
+  "passages_retrouves": [
+   "a 4-bit Dhīr 2B build (Q4_0-imat-pure) for the smartphone NPU runs fully offline at 11.3 tokens per second",
+   "its closed-book knowledge of Indian subjects remains limited",
+   "We release the BF16 weights, 8- and 4-bit GGUF files and OpenVINO builds under the Apache License 2.0.",
+   "ran on Google Cloud Tensor Processing Units (TPUs) in India, with data and checkpoints held in India."
+  ]
+ },
+ {
+  "url": "https://epoch.ai/data-insights/naive-eci-frontier",
+  "lue_le": "2026-12-23",
+  "sha256_texte_extrait": "b6abc7921eea7845b61534e729776a664470ee9327b9615fa9f90cd255aa772f",
+  "passages_retrouves": [
+   "Fable 5.2, the most capable model at the time, scored 168 on the naïve ECI, compared with 172 on the true ECI",
+   "A 4-point gap is three months of progress, enough to affect assessments of whether AI R&D is accelerating",
+   "About three-quarters of this gap comes from the ceilings",
+   "In about a third of the random seeds we tried, the fit reported divergences"
+  ]
+ }
+]
