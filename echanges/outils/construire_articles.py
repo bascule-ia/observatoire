@@ -91,6 +91,11 @@ def lire(fichier):
             raise SystemExit(f'{fichier.name} : « {k} » manque dans l’en-tête.')
     for k in ('title', 'description'):
         d[k] = d[k].replace("'", '’')
+    corps = m[2]
+    if fichier.name.endswith('.fr.md'):  # espaces insécables françaises : pas de « ? » ou de « % » seul en début de ligne
+        def fines(x):
+            return re.sub(r' (?=[?!;»%])| (?=:\s)|(?<=«) |(?<=\d) (?=\d{3}\b)', '\u00a0', x)
+        d['title'], d['description'], corps = fines(d['title']), fines(d['description']), fines(corps)
     for k in ('sources', 'fiches'):
         if isinstance(d.get(k), str):
             d[k] = [d[k]]
@@ -99,7 +104,7 @@ def lire(fichier):
     for k in ('date', 'updated'):
         if d.get(k) and not re.fullmatch(r'\d{4}-\d\d-\d\d', d[k]):
             raise SystemExit(f'{fichier.name} : {k} au format AAAA-MM-JJ.')
-    return d, m[2]
+    return d, corps
 
 
 # --- Markdown --------------------------------------------------------------------------------------------------------
