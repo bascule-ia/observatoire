@@ -63,10 +63,13 @@ mv.sort(key=lambda m: (-abs(m['a'] - m['de']), m['id']))
 
 # Entrées récentes dans l'observatoire (journal Git du dépôt public, pages déjà en ligne).
 nv = [
+ {'j': '2026-12-23', 't': 'Entreprises : une sur trois utilise l’IA dans l’Union européenne, contre une sur cinq un an plus tôt', 'u': '/scenarios/sc-013', 'k': 'Mesure'},
+ {'j': '2026-12-23', 't': 'Failles logicielles : l’IA en trouve à grande échelle, la correction ne suit qu’en partie', 'u': '/scenarios/sc-094', 'k': 'Mesure'},
+ {'j': '2026-12-23', 't': 'Singapour : plus d’entreprises utilisatrices d’IA déclarent réduire leurs effectifs', 'u': '/scenarios/sc-134', 'k': 'Mesure'},
  {'j': '2026-12-21', 't': 'En Suisse, l’IA générative aurait ajouté 0,8 point de chômage', 'u': '/scenarios/sc-129', 'k': 'Mesure'},
  {'j': '2026-12-21', 't': 'Explosion récursive : première estimation de l’observatoire', 'u': '/scenarios/sc-005', 'k': 'Estimation'},
  {'j': '2026-12-21', 't': 'Au travail, deux utilisateurs d’IA sur trois passent par des outils non fournis', 'u': '/scenarios/sc-137', 'k': 'Mesure'},
- {'j': '2026-12-20', 't': 'Chez Anthropic, 43 000 agents et 26 % de la recherche menée par l’IA', 'u': '/scenarios/sc-008', 'k': 'Mesure'},
+ {'j': '2026-12-20', 't': 'Chez Anthropic, 43 000 agents en octobre ; l’IA mène environ la moitié de la recherche (51 % fin novembre)', 'u': '/scenarios/sc-008', 'k': 'Mesure'},
  {'j': '2026-12-17', 't': 'Les dirigeants, prochains exposés ?', 'u': '/sujets/dirigeants-exposes', 'k': 'Hypothèse'},
  {'j': '2026-12-15', 't': 'IGF de Nairobi : agents, sécurité et gouvernance mondiale', 'u': '/scenarios/sc-126', 'k': 'Signaux'},
  {'j': '2026-12-14', 't': 'Chine : à peine 37 % du calcul d’IA réellement utilisé', 'u': '/scenarios/sc-140', 'k': 'Mesure'},
@@ -131,7 +134,7 @@ def ecrire(nom, data, L):
 
 for x in ev:
     x['w'] = 1 if x['c'] == 'faible' else 0
-data = {'asof': '2026-12-21', 'fam': fam, 'ev': ev, 'mv': mv, 'nv': nv, 'fn': fn}
+data = {'asof': '2026-12-23', 'fam': fam, 'ev': ev, 'mv': mv, 'nv': nv, 'fn': fn}
 ecrire('accueil-vivant-data.js', data, L_FR)
 
 # Anglais : mêmes identifiants et mêmes chiffres, libellés de la couche anglaise déjà publiée.
@@ -141,10 +144,13 @@ def en_ev(x):
     return dict(x, t=e['t'], d=e.get('d', ''), e=e.get('ech', ''), c=e.get('cf') or '', i=issue)
 cqen = {c['id']: c['t'] for c in den['cq']}
 fnen = {f['id']: f['t'] for f in den['fn']}
-NV_EN = {'/scenarios/sc-129': ('In Switzerland, generative AI may have added 0.8 points of unemployment', 'Measure'),
+NV_EN = {'/scenarios/sc-013': ('EU businesses: one in three now uses AI, up from one in five a year earlier', 'Measure'),
+         '/scenarios/sc-094': ('Software flaws: AI finds them at scale, fixing only partly keeps up', 'Measure'),
+         '/scenarios/sc-134': ('Singapore: more AI-adopting firms report cutting headcount', 'Measure'),
+         '/scenarios/sc-129': ('In Switzerland, generative AI may have added 0.8 points of unemployment', 'Measure'),
          '/scenarios/sc-005': ('Recursive explosion: the observatory’s first estimate', 'Estimate'),
          '/scenarios/sc-137': ('At work, two in three AI users rely on tools their employer does not provide', 'Measure'),
-         '/scenarios/sc-008': ('At Anthropic, 43,000 agents and 26% of research led by AI', 'Measure'),
+         '/scenarios/sc-008': ('At Anthropic, 43,000 agents in October; AI leads about half of research (51% at the end of November)', 'Measure'),
          '/sujets/dirigeants-exposes': ('Business leaders, the next ones exposed?', 'Hypothesis'),
          '/scenarios/sc-126': ('IGF in Nairobi: agents, safety and global governance', 'Signals'),
          '/scenarios/sc-140': ('China: barely 37% of AI compute actually used', 'Measure'),
