@@ -197,3 +197,6 @@ for page in ('index.html', 'en.html'):
     t = t.replace('<!-- BASCULE TOP3 START -->', B0 + bas.strip('\n') + B1 + '\n<!-- BASCULE TOP3 START -->', 1)
     (DIST / page).write_text(t, encoding='utf-8')
 print(len(ev), 'événements,', len(mv), 'réestimations,', len(nv), 'entrées')
+
+import construire_flux  # flux Atom FR et EN, à partir des mêmes entrées
+construire_flux.construire()
