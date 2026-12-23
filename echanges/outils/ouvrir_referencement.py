@@ -40,6 +40,8 @@ APERCUS = {
     'en/employment-choices.html': (None, 'AI makes it possible to produce as much with less human work: what do we do with the time and gains freed up? The possible pathways and who can act.'),
     'arbre.html': (None, 'L’arbre de Bascule IA, étape par étape : pour chaque activité et chaque enjeu, les chemins possibles, leurs probabilités, leurs bénéfices et leurs risques, et qui peut agir.'),
 }
+# Titre et description alignés sur les recherches relevées le 23/12/2026 (FR et EN) ; le titre affiché dans la page ne change pas.
+TITRES = json.loads((Path(__file__).parent / 'titres_recherche.json').read_text(encoding='utf-8'))
 # Description commune à près de 400 pages : on la remplace par une description propre à la page.
 GENERIQUES = ('Pratiques, transformations et conséquences de l’IA : analyses sourcées par Clément RICHIN.',
               'Practices, transformations and consequences of AI: sourced analyses by Clément RICHIN.')
@@ -159,7 +161,9 @@ def ouvrir(path):
     html = re.sub(r'<!-- BASCULE DONNEES START -->.*?<!-- BASCULE DONNEES END -->', '', html, flags=re.S)
     # Le bloc ci-dessous est le seul à porter ces balises.
     html = re.sub(r'<link rel="canonical"[^>]*>|<meta (?:property="og:|name="twitter:)[^>]*>', '', html)
-    titre, desc = APERCUS.get(rel, (None, None))
+    titre, desc = TITRES.get(rel) or APERCUS.get(rel, (None, None))
+    if rel in TITRES:
+        html = re.sub(r'<title>.*?</title>', lambda _: '<title>' + escape(titre, quote=False) + '</title>', html, count=1, flags=re.S)
     titre = titre or texte(re.search(r'<title>(.*?)</title>', html, re.S)[1])
     m = re.search(r'<meta name="description" content="([^"]*)">', html)
     ancienne = unescape(avant[1]) if avant else ''
