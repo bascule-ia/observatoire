@@ -86,6 +86,8 @@ python3 -B echanges/outils/harmoniser_rubriques.py          # en-tête, pied de 
 python3 -B echanges/outils/ouvrir_referencement.py         # adresses canoniques, aperçus de lien, robots.txt, sitemap.xml
 ```
 
+Partage et référencement (23/12/2026) : `ouvrir_referencement.py` est la seule source des balises de partage (Open Graph, image, description), du balisage schema.org (WebSite sur l'accueil, Dataset sur `/evenements/`) et du plan du site, en français et en anglais ; il ne touche pas au contenu des pages et se relance seul après toute page ajoutée. Images de partage : `node echanges/outils/apercu/generer.cjs` (Playwright), avant lui, pour un nouveau dossier ou un nouvel article. Articles : `python3 -B echanges/outils/construire_articles.py <dossier>` lit `<slug>.fr.md` et `<slug>.en.md` (en-tête décrit en haut du script) et écrit `dist/articles/`, `dist/en/articles/` et leurs listes ; `--retirer <slug>` les enlève.
+
 Contrôles :
 
 ```sh
