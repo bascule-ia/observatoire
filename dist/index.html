@@ -317,7 +317,7 @@ h2,body[data-bascule-page] h2{font-family:var(--f-display)!important;font-weight
  <div aria-hidden="true"><div class="l"><span data-l="enq1"></span><b data-l="enqv1"></b></div><div class="b" style="width:100%"></div><div class="l"><span data-l="enq2"></span><b data-l="enqv2"></b></div><div class="b f" style="width:28.6%"></div><div class="l"><span data-l="enq3"></span></div></div>
 </a>
 <script>
-{const EN=document.documentElement.lang==='en',s=document.createElement('script');s.src='/accueil-vivant-data'+(EN?'-en':'')+'.js?v=20261221a';s.onload=()=>{
+{const EN=document.documentElement.lang==='en',s=document.createElement('script');s.src='/accueil-vivant-data'+(EN?'-en':'')+'.js?v=20261223b';s.onload=()=>{
 const A=window.BASCULE_ACCUEIL;if(!A)return;const L=A.L;
 document.querySelectorAll('[data-l]').forEach(e=>e.textContent=L[e.dataset.l]);
 document.getElementById('av-q').placeholder=L.cherche;document.getElementById('av-q').setAttribute('aria-label',L.chercheA);document.getElementById('av-fam').setAttribute('aria-label',L.filtrer);document.getElementById('av-enq').href=L.enqu;
@@ -499,13 +499,13 @@ $('av-frise').innerHTML=ans.map(([a,b,l])=>{const liste=A.ev.filter(e=>e.a>=a&&e
    <div class="barre" style="width:100%"></div><div class="lib">21 GW réservés pour des centres de données (<a href="https://www.rte-france.com/bases-electricite/consommation-electricite/essor-data-centers-france" rel="noopener">RTE, décembre 2026</a> ; 14 GW fin novembre 2025)</div>
    <div class="barre fine" style="width:3.8%"></div><div class="lib">0,8 GW réellement raccordés (0,77 fin 2025)</div>
   </div>
-  <p class="court">La demande annoncée est énorme ; la consommation, elle, a monté lentement jusqu’ici. La projection de RTE du <a href="https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf" rel="noopener">2 décembre 2026</a> est plus haute (11 à 21 TWh en 2030, contre environ 5 en 2025) : les estimations ci-dessous sont à réexaminer. Et la France exporte toujours beaucoup d’électricité.</p>
+  <p class="court">La demande annoncée est énorme ; la consommation, elle, a monté lentement jusqu’ici. La projection de RTE du <a href="https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf" rel="noopener">2 décembre 2026</a> est plus haute (11 à 21 TWh en 2030, contre environ 5 en 2025) : les estimations ci-dessous ont été relevées le 23/12/2026. Et la France exporte toujours beaucoup d’électricité.</p>
   <div data-n="2">
    <h3>Ce qu’on mesure</h3>
    <ul><li>Consommation des centres de données : +5 % par an en moyenne sur 2022-2024 ; les sites ouverts entre 2021 et 2023 ont augmenté de 66 % en un an.</li>
    <li>En face : la France a exporté 92,3 TWh en 2025 ; même au seuil haut, les centres de données ajouteraient moins de 10 TWh (la projection haute de RTE, 21 TWh en 2030, en ajouterait environ 16).</li></ul>
    <h3>Ce qui peut arriver</h3>
-   <p>Consommation d’au moins 6 TWh en 2030 : <b>70 %</b> ; 8 TWh : <b>35 %</b> ; 12 TWh : <b>10 %</b>.</p>
+   <p>Consommation d’au moins 6 TWh en 2030 : <b>80 %</b> ; 8 TWh : <b>55 %</b> ; 12 TWh : <b>25 %</b>.</p>
    <p class="pro">Estimations de Claude, modèle d’IA, non calibrées.</p>
   </div>
   <div data-n="3">

@@ -234,6 +234,7 @@ def corriger(ev, H, C):
         ev['estimation_actuelle'] = est
     if ev.get('estimations_par_seuil'):
         ev['estimations_par_seuil'] = [{'seuil': x['s'], 'centrale_pct': x['p']} for x in h['is']]
+    ev['estimations_selon_un_choix'] = [{'choix': x['c'], 'centrale_pct': x['p'], 'note': x.get('n')} for x in h['ch']]
     r = dict(ev.get('raisonnement') or {})
     fa = (C.get('faits') or {}).get(ev['id']) or {}
     b = r.get('frequence_de_base')

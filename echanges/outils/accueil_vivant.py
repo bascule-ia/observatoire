@@ -54,6 +54,8 @@ for k, l in hist.items():
         mv.append({'id': k, 't': d['ev'][k]['t'], 'de': int(l0[-1]['centrale_pct']), 'a': int(l4[-1]['centrale_pct']), 'j': '2026-12-04'})
 for k, de, a in [('EVT-EMP-A6', 75, 70), ('EVT-EMP-B3', 45, 35), ('EVT-EMP-T2', 30, 25), ('EVT-EMP-C1', 65, 60)]:
     mv.append({'id': k, 't': d['ev'][k]['t'], 'de': de, 'a': a, 'j': '2026-12-05'})
+for k, de, a in [('EVT-POP-A1', 40, 95), ('EVT-ORG-A1', 60, 90), ('EVT-EMP-T1', 60, 92), ('EVT-POU-A1', 55, 92), ('EVT-ORG-A2', 35, 45), ('EVT-RES-T1', 70, 80), ('EVT-RES-T2', 75, 85)]:
+    mv.append({'id': k, 't': d['ev'][k]['t'], 'de': de, 'a': a, 'j': '2026-12-23'})
 cur = {x['id']: x['p'] for x in ev}
 for m in mv:  # garde-fou : l'arrivée doit être la valeur affichée aujourd'hui, sauf réestimation ultérieure
     m['ok'] = cur.get(m['id']) == m['a']
