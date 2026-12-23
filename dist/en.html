@@ -317,7 +317,7 @@ h2,body[data-bascule-page] h2{font-family:var(--f-display)!important;font-weight
  <div aria-hidden="true"><div class="l"><span data-l="enq1"></span><b data-l="enqv1"></b></div><div class="b" style="width:100%"></div><div class="l"><span data-l="enq2"></span><b data-l="enqv2"></b></div><div class="b f" style="width:28.6%"></div><div class="l"><span data-l="enq3"></span></div></div>
 </a>
 <script>
-{const EN=document.documentElement.lang==='en',s=document.createElement('script');s.src='/accueil-vivant-data'+(EN?'-en':'')+'.js?v=20261221a';s.onload=()=>{
+{const EN=document.documentElement.lang==='en',s=document.createElement('script');s.src='/accueil-vivant-data'+(EN?'-en':'')+'.js?v=20261223c';s.onload=()=>{
 const A=window.BASCULE_ACCUEIL;if(!A)return;const L=A.L;
 document.querySelectorAll('[data-l]').forEach(e=>e.textContent=L[e.dataset.l]);
 document.getElementById('av-q').placeholder=L.cherche;document.getElementById('av-q').setAttribute('aria-label',L.chercheA);document.getElementById('av-fam').setAttribute('aria-label',L.filtrer);document.getElementById('av-enq').href=L.enqu;
@@ -499,13 +499,13 @@ $('av-frise').innerHTML=ans.map(([a,b,l])=>{const liste=A.ev.filter(e=>e.a>=a&&e
    <div class="barre" style="width:100%"></div><div class="lib">21 GW reserved for data centres (<a href="https://www.rte-france.com/bases-electricite/consommation-electricite/essor-data-centers-france" rel="noopener">RTE, December 2026</a>; 14 GW at the end of November 2025)</div>
    <div class="barre fine" style="width:3.8%"></div><div class="lib">0.8 GW actually connected (0.77 at the end of 2025)</div>
   </div>
-  <p class="court">Announced demand is huge; actual consumption has so far risen slowly. RTE’s projection of <a href="https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf" rel="noopener">2 December 2026</a> is higher (11 to 21 TWh in 2030, against about 5 in 2025): the estimates below need to be re-examined. And France still exports a lot of electricity.</p>
+  <p class="court">Announced demand is huge; actual consumption has so far risen slowly. RTE’s projection of <a href="https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf" rel="noopener">2 December 2026</a> is higher (11 to 21 TWh in 2030, against about 5 in 2025): the estimates below were raised on 23 December 2026. And France still exports a lot of electricity.</p>
   <div data-n="2">
    <h3>What is measured</h3>
    <ul><li>Data centre consumption: +5% a year on average over 2022-2024; sites opened between 2021 and 2023 grew 66% in one year.</li>
-   <li>On the other side: France exported 92.3 TWh in 2025; even at the high threshold, data centres would add less than 10 TWh (RTE’s high projection, 21 TWh in 2030, would add about 16).</li></ul>
+   <li>On the other side: France exported 92.3 TWh in 2025; in RTE’s high projection (21 TWh in 2030), data centres would add about 16 TWh.</li></ul>
    <h3>What may happen</h3>
-   <p>Consumption of at least 6 TWh in 2030: <b>70%</b> ; 8 TWh: <b>35%</b> ; 12 TWh: <b>10%</b>.</p>
+   <p>Consumption of at least 6 TWh in 2030: <b>80%</b> ; 8 TWh: <b>55%</b> ; 12 TWh: <b>25%</b>.</p>
    <p class="pro">Estimates by Claude, an AI model, not calibrated.</p>
   </div>
   <div data-n="3">
