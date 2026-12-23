@@ -52,7 +52,8 @@
    "CAPACITES-IA-2026-12-21-OPUS-5-6",
    "CAPACITES-IA-2026-12-22",
    "MONDE-2026-12-23",
-   "FICHES-2026-12-24"
+   "FICHES-2026-12-24",
+   "MOBILISATIONS-2026-12-24"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -484,6 +485,14 @@
     "objet": "Fiches de scénarios peu documentées complétées le 24/12/2026 : au moins un signal et un élément contradictoire chacune.",
     "controle_des_passages": {
      "passage retrouvé": 487
+    }
+   },
+   {
+    "date": "2026-12-24",
+    "famille": "MOBILISATIONS-2026-12-24",
+    "objet": "Marche annoncée pour geler l'IA (13 mars 2027) et manifestations de 2026 pour une pause.",
+    "controle_des_passages": {
+     "passage retrouvé": 7
     }
    }
   ]
@@ -17699,6 +17708,58 @@
    "conditions_reutilisation": "",
    "date_derniere_verification": "2026-12-24",
    "familles_de_veille": "FICHES-2026-12-24",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0677",
+   "titre": "March to Freeze AI — Saturday, March 13, 2027",
+   "auteurs": "March to Freeze AI",
+   "institutions": "March to Freeze AI (projet porté par Ban RSI)",
+   "date_publication": "2026-12",
+   "url": "https://marchtofreeze.ai/",
+   "doi": "",
+   "type": "page d'une organisation militante",
+   "langue": "anglais",
+   "perimetre_geographique": "San Francisco, Londres",
+   "methodologie": "Annonce des organisateurs et compteur d'inscriptions affiché sur leur site.",
+   "population_etudiee": "",
+   "conclusions_principales": "[annoncé] Marche pour geler l'IA le samedi 13 mars 2027 à San Francisco et à Londres. | [déclaré] Environ 1 200 inscriptions affichées le 23/12/2026, dont 1 023 à Londres. | [revendication] Traité mondial pour suspendre temporairement l'entraînement des IA les plus puissantes.",
+   "limites_methodologiques": "Événement annoncé, pas encore tenu ; compteur tenu par les organisateurs, non vérifié ; une inscription n'est pas une présence ; aucune ville française affichée. Date exacte de mise en ligne non relevée.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-138",
+   "statut_acces": "acquis (page lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-24",
+   "familles_de_veille": "MOBILISATIONS-2026-12-24",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0678",
+   "titre": "PauseAI Protests",
+   "auteurs": "PauseAI",
+   "institutions": "PauseAI",
+   "date_publication": "2026-12",
+   "url": "https://pauseai.info/protests",
+   "doi": "",
+   "type": "page d'une organisation militante",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial",
+   "methodologie": "Liste des manifestations tenue par l'organisation.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] En 2026, manifestations dans plusieurs pays, dont Paris, Grenoble et Toulouse en France. | [déclaré] Plus de 300 personnes à Londres le 28 février, plus de 1 000 le 21 novembre.",
+   "limites_methodologiques": "Liste et effectifs déclarés par l'organisation, non vérifiés ; la plupart des dates n'ont pas d'effectif.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-138",
+   "statut_acces": "acquis (page lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-24",
+   "familles_de_veille": "MOBILISATIONS-2026-12-24",
    "sha256_piece": ""
   }
  ],
@@ -38007,6 +38068,18 @@
    "scenario": "SC-117",
    "lien": "renforce",
    "explication": "L'IA sert à une partie des tâches de la plupart des métiers : le travail change sans que la disparition soit démontrée."
+  },
+  {
+   "document": "DOC-VEI-0677",
+   "scenario": "SC-138",
+   "lien": "renforce",
+   "explication": "Le rejet de l'IA s'organise en manifestations coordonnées entre plusieurs pays."
+  },
+  {
+   "document": "DOC-VEI-0678",
+   "scenario": "SC-138",
+   "lien": "renforce",
+   "explication": "Les manifestations déclarées se répètent dans plusieurs pays, France comprise."
   }
  ],
  "acteurs_connaissances": [
