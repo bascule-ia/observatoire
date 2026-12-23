@@ -1,0 +1,291 @@
+{
+ "schema_version": "1.0",
+ "date": "2026-12-23",
+ "status": "hypothese_observatoire",
+ "rules": {
+  "probabilities": "Probabilités par horizon : jugements de Claude (Anthropic), révisables, pas des fréquences mesurées ; elles ne servent pas au classement.",
+  "languages": "FR et EN publiés ensemble."
+ },
+ "entries": [
+  {
+   "id": "SC-183",
+   "theme": "IA",
+   "title": "Trouver des failles va plus vite que les réparer",
+   "title_fr": "Trouver des failles va plus vite que les réparer",
+   "title_en": "Finding flaws is faster than fixing them",
+   "status": "exploratoire",
+   "rank": null,
+   "author_type": "observatory_hypothesis",
+   "reference_lead": "Bascule IA, hypothèse de l'observatoire (23/12/2026)",
+   "mechanism": "L'IA sait désormais chercher des failles dans les logiciels à grande échelle, pour les défenseurs comme pour les attaquants. Trouver devient rapide et peu cher ; vérifier, corriger et installer le correctif demande toujours des personnes et du temps. La sécurité dépend alors surtout de la capacité à réparer, et les organisations sans équipe (petites entreprises, communes, hôpitaux, projets libres peu soutenus) risquent de décrocher.",
+   "mechanism_en": "AI can now search software for flaws at scale, for defenders and attackers alike. Finding is becoming fast and cheap; checking, fixing and installing the fix still takes people and time. Security then depends mostly on the ability to repair, and organisations without a team (small firms, local authorities, hospitals, poorly supported open-source projects) risk falling behind.",
+   "pathway": [
+    {
+     "step": "La découverte s'industrialise",
+     "detail": "85 077 signalements en deux mois sur 594 projets libres.",
+     "state": "en cours"
+    },
+    {
+     "step": "La file d'attente grossit",
+     "detail": "Au 15/12, les trois quarts de ces signalements n'étaient pas corrigés.",
+     "state": "en cours"
+    },
+    {
+     "step": "Les attaques s'automatisent",
+     "detail": "Premières attaques observées qui trouvent et exploitent des failles sans humain.",
+     "state": "en cours"
+    },
+    {
+     "step": "Les organisations sans équipe décrochent",
+     "detail": "Elles appliquent les correctifs trop tard, ou jamais.",
+     "state": "craint"
+    },
+    {
+     "step": "Ou la réparation rattrape",
+     "detail": "L'IA écrit aussi des correctifs ; des mises à jour automatiques sûres résorbent la file.",
+     "state": "hypothèse"
+    }
+   ],
+   "pathway_en": [
+    {
+     "step": "Discovery goes industrial",
+     "detail": "85,077 reports in two months across 594 open-source projects.",
+     "state": "under way"
+    },
+    {
+     "step": "The queue grows",
+     "detail": "By 15 December, three quarters of those reports were unpatched.",
+     "state": "under way"
+    },
+    {
+     "step": "Attacks become automated",
+     "detail": "First observed attacks that find and exploit flaws with no human.",
+     "state": "under way"
+    },
+    {
+     "step": "Organisations without a team fall behind",
+     "detail": "They apply fixes too late, or never.",
+     "state": "feared"
+    },
+    {
+     "step": "Or repair catches up",
+     "detail": "AI also writes fixes; safe automatic updates clear the queue.",
+     "state": "hypothesis"
+    }
+   ],
+   "event_proposed": "Événement suivi : d'ici la date indiquée, une agence publique de cybersécurité (ENISA, CISA, agence nationale) publie une mesure montrant que les failles graves connues et non corrigées augmentent sur au moins un an dans les systèmes qu'elle suit, ou que les attaques arrivent en général avant les correctifs, et cite l'IA parmi les causes.",
+   "event_proposed_en": "Tracked event: by the date shown, a public cybersecurity agency (ENISA, CISA, a national agency) publishes a measure showing that known, unpatched severe flaws are rising over at least a year in the systems it tracks, or that attacks typically arrive before fixes, and names AI among the causes.",
+   "probability": {
+    "type": "jugement_claude_revisable",
+    "date": "2026-12-23",
+    "event_by_horizon": {
+     "2027-12-31": 0.3,
+     "2028-12-31": 0.45,
+     "2030-12-31": 0.6
+    },
+    "why": "Pourquoi ces chiffres : la découverte automatisée et la file non corrigée sont déjà mesurées, et les agences alertent. Mais il faut qu'une agence publie une telle mesure en citant l'IA, et les défenses progressent aussi (correctifs écrits par l'IA, mises à jour automatiques).",
+    "why_en": "Why these numbers: automated discovery and the unpatched queue are already measured, and agencies are warning. But an agency has to publish such a measure and name AI, and defences are improving too (AI-written fixes, automatic updates).",
+    "raise_if": "Ce qui ferait monter : un délai entre correctif et attaque qui raccourcit ; une file non corrigée qui grossit ; des pannes ou des pertes mesurées dans des organisations sans équipe.",
+    "raise_if_en": "What would raise it: a shrinking delay between fix and attack; a growing unpatched queue; measured outages or losses in organisations without a team.",
+    "lower_if": "Ce qui ferait baisser : des taux et des délais de correction qui s'améliorent alors que les signalements augmentent ; des correctifs automatiques sûrs ; aucune hausse des dommages.",
+    "lower_if_en": "What would lower it: patch rates and times improving while reports rise; safe automatic fixes; no rise in damage."
+   },
+   "consequences": {
+    "favorable_non_mesure": [
+     "Des failles anciennes sont trouvées et corrigées avant d'être exploitées.",
+     "Une petite organisation peut faire vérifier son code pour un coût faible.",
+     "L'IA aide aussi à écrire les correctifs."
+    ],
+    "defavorable_non_mesure": [
+     "Les attaquants exploitent les failles avant que les correctifs soient installés.",
+     "Les mainteneurs bénévoles et les petites équipes sont débordés.",
+     "L'écart se creuse entre organisations équipées et les autres."
+    ],
+    "favorable_non_mesure_en": [
+     "Old flaws are found and fixed before they are exploited.",
+     "A small organisation can have its code checked at low cost.",
+     "AI also helps write the fixes."
+    ],
+    "defavorable_non_mesure_en": [
+     "Attackers exploit flaws before fixes are installed.",
+     "Volunteer maintainers and small teams are overwhelmed.",
+     "The gap widens between equipped organisations and the rest."
+    ]
+   },
+   "signals": [
+    "Part des failles signalées qui sont corrigées, et délai de correction.",
+    "Délai entre la publication d'un correctif et les premières attaques.",
+    "Déclarations d'incidents publiées par les agences nationales.",
+    "Attaques menées sans humain observées et leurs victimes."
+   ],
+   "signals_en": [
+    "Share of reported flaws that get fixed, and time to fix.",
+    "Delay between the release of a fix and the first attacks.",
+    "Incident reports published by national agencies.",
+    "Observed attacks run without humans, and their victims."
+   ],
+   "actors_and_decisions": [
+    {
+     "acteur": "États et agences de cybersécurité",
+     "levier": "Mesurer la file non corrigée ; offrir un appui aux petites structures."
+    },
+    {
+     "acteur": "Éditeurs de logiciels et fournisseurs de nuage",
+     "levier": "Mises à jour automatiques sûres ; soutenir leurs logiciels plus longtemps."
+    },
+    {
+     "acteur": "Entreprises, collectivités, hôpitaux",
+     "levier": "Savoir quels logiciels ils utilisent et qui les met à jour ; mutualiser une équipe."
+    },
+    {
+     "acteur": "Développeurs d'IA",
+     "levier": "Livrer le correctif avec le signalement ; financer les mainteneurs."
+    },
+    {
+     "acteur": "Projets libres et leurs financeurs",
+     "levier": "Payer du temps de correction, pas seulement de nouvelles fonctions."
+    }
+   ],
+   "actors_and_decisions_en": [
+    {
+     "actor": "States and cybersecurity agencies",
+     "lever": "Measure the unpatched queue; support small organisations."
+    },
+    {
+     "actor": "Software and cloud providers",
+     "lever": "Safe automatic updates; longer support."
+    },
+    {
+     "actor": "Firms, local authorities, hospitals",
+     "lever": "Know which software they run and who updates it; share a team."
+    },
+    {
+     "actor": "AI developers",
+     "lever": "Deliver a fix with each report; fund maintainers."
+    },
+    {
+     "actor": "Open-source projects and funders",
+     "lever": "Pay for repair time, not only new features."
+    }
+   ],
+   "related": [
+    "SC-126",
+    "SC-094",
+    "SC-151",
+    "SC-008",
+    "SC-021"
+   ],
+   "related_subjects": [
+    "capacites",
+    "organisations"
+   ],
+   "sources": [
+    "REF-HYP-001",
+    "REF-HYP-002",
+    "REF-HYP-003",
+    "REF-HYP-004",
+    "REF-HYP-005"
+   ],
+   "documents": [
+    "DOC-VEI-0464",
+    "DOC-VEI-0465",
+    "DOC-VEI-0466",
+    "DOC-VEI-0467"
+   ],
+   "objection": "Objection : l'IA aide autant à réparer qu'à attaquer, les grands fournisseurs corrigent pour tout le monde par mise à jour automatique, et aucune panne n'est à ce jour attribuée à ces attaques en Suisse. Le décrochage pourrait rester limité aux vieux systèmes.",
+   "objection_en": "Objection: AI helps repair as much as attack, large providers fix for everyone through automatic updates, and no outage has so far been attributed to these attacks in Switzerland. The gap could stay limited to old systems.",
+   "overlap": "Proche de SC-126 (capacités et gestion des risques) et de SC-094 (pannes en chaîne) sans les répéter : il porte sur la réparation des failles.",
+   "overlap_en": "Close to SC-126 (capabilities and risk management) and SC-094 (chain failures) without repeating them: it is about repairing flaws.",
+   "limitations": "Aucune source ne mesure encore la part des dommages due à l'IA, ni le retard des organisations sans équipe.",
+   "limitations_en": "No source yet measures AI's share of the damage, or how far organisations without a team lag.",
+   "added": {
+    "date": "2026-12-23",
+    "by": "Claude (Anthropic), à partir de la veille du 23/12/2026 ; ajout approuvé par Clément RICHIN"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "REF-HYP-001",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "titre": "Anthropic : OSS Scanner, early results and updates",
+   "date": "2026-12-22",
+   "lecture": "primaire",
+   "fr": "594 projets libres, du 15/10 au 15/12/2026 : 85 077 signalements, un quart corrigés (36 % des graves) ; délai médian de correction 6,6 jours ; 85 % des correctifs écrits par l'IA réglaient le problème sans en créer un autre, contre 62 % de ceux des mainteneurs.",
+   "en": "594 open-source projects, 15/10 to 15/12/2026: 85,077 reports, a quarter patched (36% of severe ones); median time to fix 6.6 days; 85% of AI-written patches fixed the issue without adding a new one, against 62% of maintainers' patches.",
+   "lim_fr": "L'éditeur évalue son propre outil ; projets volontaires ; non corrigé ne veut pas dire exploité.",
+   "lim_en": "The vendor assesses its own tool; volunteer projects; unpatched does not mean exploited."
+  },
+  {
+   "id": "REF-HYP-002",
+   "url": "https://www.enisa.europa.eu/sites/default/files/2026-11/ENISA_CERTEU_JOINTREPORT_Final.pdf",
+   "titre": "ENISA et CERT-UE : joint advisory on the use of frontier AI models for code review",
+   "date": "2026-11-12",
+   "lecture": "primaire",
+   "fr": "27 bases de code d'organismes de l'UE : 95 % des 88 alertes vérifiées étaient réelles, pour un coût d'environ 6 650 euros ; la gravité est parfois surestimée et l'humain reste nécessaire.",
+   "en": "27 codebases of EU bodies: 95% of 88 checked findings were real, at a cost of about EUR 6,650; severity is sometimes overstated and humans are still needed.",
+   "lim_fr": "88 alertes vérifiées sur 220 ; failles manquées non mesurées.",
+   "lim_en": "88 of 220 findings checked; missed flaws not measured."
+  },
+  {
+   "id": "REF-HYP-003",
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+   "titre": "Google Threat Intelligence Group : agentic threat activity crosses a significant threshold",
+   "date": "2026-11-16",
+   "lecture": "primaire",
+   "fr": "Pour la première fois, Google observe des attaquants qui trouvent et exploitent des failles sans intervention humaine ; les failles inédites exploitées montent peu (8 à 11 par mois en moyenne, pic à 22 en août).",
+   "en": "For the first time, Google observes attackers finding and exploiting flaws with no human in the loop; exploited previously unknown flaws rose only slightly (8 to 11 a month on average, peaking at 22 in August).",
+   "lim_fr": "Vision d'une seule entreprise, qui vend aussi des défenses ; ampleur non chiffrée.",
+   "lim_en": "One company's view, which also sells defences; scale not quantified."
+  },
+  {
+   "id": "REF-HYP-004",
+   "url": "https://www.bacs.admin.ch/en/26-ki-agenten-2-en",
+   "titre": "Office fédéral suisse de la cybersécurité : AI agents are changing the cyberthreat situation",
+   "date": "2026-12-16",
+   "lecture": "primaire",
+   "fr": "Déclarations d'attaques contre les infrastructures critiques : environ 40 par mois auparavant, 82 en novembre, 101 sur la première quinzaine de décembre ; aucune panne causée à ce jour.",
+   "en": "Attack reports from critical infrastructure: about 40 a month before, 82 in November, 101 in the first half of December; no outage caused so far.",
+   "lim_fr": "Part due aux agents non mesurée ; une déclaration n'est pas une attaque réussie.",
+   "lim_en": "Share due to agents not measured; a report is not a successful attack."
+  },
+  {
+   "id": "REF-HYP-005",
+   "url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union",
+   "titre": "ENISA, réseau des CSIRT et Europol : joint statement on the increased level of cyber threat activities",
+   "date": "2026-12-18",
+   "lecture": "primaire",
+   "fr": "Des outils d'attaque à base d'agents ont déjà servi dans l'UE ; la charge des défenseurs pourrait rester élevée.",
+   "en": "Agent-based attack frameworks have already been used in the EU; the load on defenders may stay high.",
+   "lim_fr": "Aucun chiffre ni victime nommée.",
+   "lim_en": "No figures and no named victims."
+  }
+ ],
+ "relations": [
+  {
+   "from": "SC-183",
+   "to": "SC-126",
+   "type": "relie"
+  },
+  {
+   "from": "SC-183",
+   "to": "SC-094",
+   "type": "relie"
+  },
+  {
+   "from": "SC-183",
+   "to": "SC-151",
+   "type": "relie"
+  },
+  {
+   "from": "SC-183",
+   "to": "SC-008",
+   "type": "relie"
+  },
+  {
+   "from": "SC-183",
+   "to": "SC-021",
+   "type": "relie"
+  }
+ ]
+}
