@@ -65,6 +65,9 @@ mv.sort(key=lambda m: (-abs(m['a'] - m['de']), m['id']))
 
 # Entrées récentes dans l'observatoire (journal Git du dépôt public, pages déjà en ligne).
 nv = [
+ {'j': '2026-12-24', 't': 'Voitures sans conducteur : 68 % d’accidents en moins que les humains, selon un institut indépendant', 'u': '/scenarios/sc-047', 'k': 'Mesure'},
+ {'j': '2026-12-24', 't': 'Robots humanoïdes : près de quatre fois plus de livraisons en un an', 'u': '/scenarios/sc-041', 'k': 'Mesure'},
+ {'j': '2026-12-24', 't': 'La Chine autorise la vente d’un implant cerveau-machine', 'u': '/scenarios/sc-038', 'k': 'Signaux'},
  {'j': '2026-12-23', 't': 'Trouver des failles va plus vite que les réparer', 'u': '/sujets/correction-des-failles', 'k': 'Hypothèse'},
  {'j': '2026-12-23', 't': 'Les jeunes quittent les métiers exposés avant les pertes d’emploi', 'u': '/sujets/jeunes-metiers-exposes', 'k': 'Hypothèse'},
  {'j': '2026-12-23', 't': 'Responsables sans comprendre', 'u': '/sujets/responsables-sans-comprendre', 'k': 'Hypothèse'},
@@ -140,7 +143,7 @@ def ecrire(nom, data, L):
 
 for x in ev:
     x['w'] = 1 if x['c'] == 'faible' else 0
-data = {'asof': '2026-12-23', 'fam': fam, 'ev': ev, 'mv': mv, 'nv': nv, 'fn': fn}
+data = {'asof': '2026-12-24', 'fam': fam, 'ev': ev, 'mv': mv, 'nv': nv, 'fn': fn}
 ecrire('accueil-vivant-data.js', data, L_FR)
 
 # Anglais : mêmes identifiants et mêmes chiffres, libellés de la couche anglaise déjà publiée.
@@ -150,7 +153,10 @@ def en_ev(x):
     return dict(x, t=e['t'], d=e.get('d', ''), e=e.get('ech', ''), c=e.get('cf') or '', i=issue)
 cqen = {c['id']: c['t'] for c in den['cq']}
 fnen = {f['id']: f['t'] for f in den['fn']}
-NV_EN = {'/sujets/correction-des-failles': ('Finding flaws is faster than fixing them', 'Hypothesis'),
+NV_EN = {'/scenarios/sc-047': ('Driverless cars: 68% fewer crashes than humans, says an independent institute', 'Measure'),
+         '/scenarios/sc-041': ('Humanoid robots: almost four times as many shipments in a year', 'Measure'),
+         '/scenarios/sc-038': ('China authorises the sale of a brain-computer implant', 'Signals'),
+         '/sujets/correction-des-failles': ('Finding flaws is faster than fixing them', 'Hypothesis'),
          '/sujets/jeunes-metiers-exposes': ('Young people leave exposed careers before the jobs are lost', 'Hypothesis'),
          '/sujets/responsables-sans-comprendre': ('Accountable without understanding', 'Hypothesis'),
          '/sujets/electricite-sous-condition': ('Electricity granted on conditions', 'Hypothesis'),
