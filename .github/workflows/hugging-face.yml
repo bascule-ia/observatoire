@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'dist/exports-v13/**'
+      - 'dist/data/scenarios*.json'
       - 'referentiel/**'
       - 'hugging-face/**'
       - '.github/workflows/hugging-face.yml'
@@ -24,12 +25,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Préparer le paquet
-        run: |
-          mkdir -p paquet/data
-          cp hugging-face/README.md paquet/
-          cp dist/exports-v13/*.csv dist/exports-v13/*.md dist/exports-v13/observatoire.json paquet/data/
-          cp referentiel/scenarios-top100.json paquet/data/
-          ls paquet/data | wc -l
+        run: python3 -B hugging-face/preparer.py paquet
       - name: Envoyer vers Hugging Face
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
