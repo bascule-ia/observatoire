@@ -4,7 +4,7 @@ Vaut pour Claude, GPT/Codex, tout autre outil et toute personne. Aucun rôle n'e
 
 ## 1. Une seule source
 
-Ce dépôt (`bascule-ia/observatoire`) est la seule source de Bascule IA. On ne recopie rien ailleurs : les autres projets renvoient ici par un lien. `echanges/outils/exporter_depot_public.py` (ancien export depuis un dépôt privé) est désactivé. Les textes intégraux d'études de tiers ne sont jamais publiés ici : on cite l'URL.
+Ce dépôt (`bascule-ia/observatoire`) est la seule source de Bascule IA. On ne recopie rien ailleurs : les autres projets renvoient ici par un lien. L'ancien outil d'export depuis un dépôt privé a été retiré le 24 décembre 2026. Les textes intégraux d'études de tiers ne sont jamais publiés ici : on cite l'URL.
 
 ## 2. Un lot par jour
 
