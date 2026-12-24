@@ -18,9 +18,8 @@ BASCULE = pathlib.Path(__file__).resolve().parents[2]
 CAP = BASCULE.parent
 A_COPIER = ['dist', 'variantes', 'echanges', 'recherche', 'check-v13.cjs', 'check-horizontal.cjs', 'PROVENANCE.json']
 TEXTE = {'.html', '.js', '.cjs', '.css', '.json', '.md', '.txt', '.csv', '.py', '.xml', '.svg'}
-# Marqueurs de la vie privée de CAP : leur présence bloque l'export.
-INTERDITS = [r'isybuy', r'clement\.richin@', r'C:[\\/]+Users[\\/]+cleme', r'/home/user/cap-framework',
-             r'github\.com/Kzi3/cap-framework', r'docs/perso', r'docs/pro/contrat', r'arr[êe]t maladie de Cl[ée]ment']
+# Les marqueurs qui bloquaient l'export sont gardés hors de ce dépôt public ; l'outil est désactivé (voir main).
+INTERDITS = []
 
 
 def ignorer(dossier, noms):
