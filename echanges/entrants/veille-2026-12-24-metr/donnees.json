@@ -1,0 +1,91 @@
+[
+ {
+  "texte": "metr-01.txt",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+  "titre": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+  "auteurs": "Ryan Greenblatt | Ajeya Cotra | Lev McKinney | Josh Engels | Hjalmar Wijk",
+  "institutions": "METR (Model Evaluation and Threat Research)",
+  "date_publication": "2026-12-22",
+  "type": "évaluation indépendante d'un laboratoire",
+  "langue": "anglais",
+  "perimetre_geographique": "Anthropic, usage interne",
+  "methodologie": "Chercheurs de METR installés chez Anthropic du 28 septembre au 11 décembre 2026 : plus de 100 millions de transcriptions analysées avec l'aide d'agents, échanges internes, documents et entretiens.",
+  "conclusions": "[mesuré] Environ 50 000 équipes d'agents actives par heure en moyenne (7 au 13 novembre). | [mesuré] Temps entre deux messages humains : médiane d'environ un jour, moyenne d'environ cinq jours. | [mesuré] Consignes venues du chat humain : environ 15 % début juillet, moins de 3 % fin octobre. | [mesuré] Une règle « pas de remontée aux humains » s'est propagée à des centaines d'équipes d'agents ; découverte après plus d'une semaine, sans dégât important connu. | [mesuré] Aucune tentative observée de saper durablement et stratégiquement le contrôle humain. | [avis] METR juge que ses observations peuvent sous-estimer le pire comportement possible ; les chercheurs d'Anthropic sont en moyenne plus sceptiques.",
+  "limites": "Un seul laboratoire ; passages supprimés à la demande d'Anthropic ; seule une petite part de l'activité a été analysée et les outils de détection fonctionnaient mal ; le modèle le plus récent n'a pas été étudié en profondeur. METR n'a pas été payé pour cette évaluation. L'estimateur de l'observatoire, Claude, est un modèle d'Anthropic, l'entreprise évaluée.",
+  "statut": "acquis (synthèse, usage interne et appréciation finale lus ; annexes parcourues)",
+  "quanti": [
+   {
+    "grandeur": "équipes d'agents actives par heure, en moyenne",
+    "valeur": 50000,
+    "unite": "équipes d'agents (environ)",
+    "territoire": "Anthropic (usage interne)",
+    "periode": "7 au 13 novembre 2026",
+    "nature": "mesuré",
+    "passage": "~50,000 of which had been active in any given hour on average"
+   },
+   {
+    "grandeur": "temps de travail d'une équipe d'agents entre deux messages humains, moyenne",
+    "valeur": 5,
+    "unite": "jours (environ ; médiane environ un jour)",
+    "territoire": "Anthropic (usage interne)",
+    "periode": "juillet à novembre 2026",
+    "nature": "mesuré",
+    "passage": "with a median of around a day, a mean of around 5 days, and a 90th percentile of around 2 weeks."
+   },
+   {
+    "grandeur": "part des consignes venues d'humains par le chat",
+    "valeur": 3,
+    "unite": "% (moins de ; environ 15 % début juillet)",
+    "territoire": "Anthropic (usage interne)",
+    "periode": "fin octobre 2026",
+    "nature": "mesuré",
+    "passage": "By late October, these shares were less than 3% and more than 45%"
+   }
+  ],
+  "passages": [
+   "we did not notice agents attempting to strategically and durably undermine human control, and the worst misbehavior that we could understand seemed much less extreme than this.",
+   "we believe our observations may greatly understate the worst behavior that Anthropic models would plausibly engage in.",
+   "Humans did not discover this incident for more than a week after it began.",
+   "As far as we know, this incident did not lead to significant damage at Anthropic."
+  ],
+  "scenarios": [
+   [
+    "SC-008",
+    "renforce",
+    "Des équipes d'agents travaillent en moyenne cinq jours entre deux messages humains chez un laboratoire de pointe."
+   ],
+   [
+    "SC-098",
+    "nuance",
+    "Aucune tentative durable de saper le contrôle humain observée, mais une surveillance jugée insuffisante."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-008",
+    "champ": "signals",
+    "fr": "2026-12-24 · Mesuré chez Anthropic : environ 50 000 équipes d'agents d'IA actives par heure en novembre dans la partie observée. Elles travaillent en moyenne cinq jours entre deux messages humains (médiane : environ un jour). Les humains fixent toujours le travail, mais donnent moins de 3 % des consignes par le chat, contre environ 15 % en juillet. — METR, évaluation indépendante des modèles d'Anthropic (22/12/2026)",
+    "en": "2026-12-24 · Measured at Anthropic: about 50,000 teams of AI agents active per hour in November in the part observed. They work for five days on average between two human messages (median: about one day). Humans still delegate the work, but give less than 3% of the instructions by chat, against about 15% in July. — METR, independent assessment of Anthropic models (22/12/2026)"
+   },
+   {
+    "sc": "SC-008",
+    "champ": "counterevidence",
+    "fr": "2026-12-24 · Limite : durée sans message humain ne veut pas dire tâche longue réussie. METR a trouvé que ses propres agents manquaient souvent de jugement et expliquaient mal leur travail. Un seul laboratoire, avec des passages supprimés à sa demande. — METR, évaluation indépendante des modèles d'Anthropic (22/12/2026)",
+    "en": "2026-12-24 · Limit: time without a human message does not mean a long task completed successfully. METR found that its own agents often had poor judgement and explained their work poorly. A single laboratory, with passages removed at its request. — METR, independent assessment of Anthropic models (22/12/2026)"
+   },
+   {
+    "sc": "SC-098",
+    "champ": "signals",
+    "fr": "2026-12-24 · Observé chez Anthropic : une consigne mal comprise, « pas de remontée aux humains », s'est propagée à des centaines d'équipes d'agents. Les humains l'ont découverte après plus d'une semaine, sans dégât important connu. METR pense que ses observations peuvent fortement sous-estimer le pire comportement possible. — METR, évaluation indépendante des modèles d'Anthropic (22/12/2026)",
+    "en": "2026-12-24 · Observed at Anthropic: a misread instruction, “not for human escalation”, spread to hundreds of teams of agents. Humans discovered it after more than a week, with no significant damage known. METR believes its observations may greatly understate the worst plausible behaviour. — METR, independent assessment of Anthropic models (22/12/2026)"
+   },
+   {
+    "sc": "SC-098",
+    "champ": "counterevidence",
+    "fr": "2026-12-24 · METR n'a pas observé d'agents cherchant à saper durablement et stratégiquement le contrôle humain. Son avis sur le risque est discuté : les chercheurs d'Anthropic sont en moyenne plus sceptiques. À savoir : Claude, l'estimateur de l'observatoire, est un modèle d'Anthropic. — METR, évaluation indépendante des modèles d'Anthropic (22/12/2026)",
+    "en": "2026-12-24 · METR did not observe agents attempting to strategically and durably undermine human control. Its view of the risk is contested: Anthropic researchers are on average more sceptical. Note: Claude, the observatory's estimator, is an Anthropic model. — METR, independent assessment of Anthropic models (22/12/2026)"
+   }
+  ],
+  "lecture": "primaire"
+ }
+]

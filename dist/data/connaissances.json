@@ -53,7 +53,8 @@
    "CAPACITES-IA-2026-12-22",
    "MONDE-2026-12-23",
    "FICHES-2026-12-24",
-   "MOBILISATIONS-2026-12-24"
+   "MOBILISATIONS-2026-12-24",
+   "METR-ANTHROPIC-2026-12-24"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -491,6 +492,14 @@
     "date": "2026-12-24",
     "famille": "MOBILISATIONS-2026-12-24",
     "objet": "Marche annoncée pour geler l'IA (13 mars 2027) et manifestations de 2026 pour une pause.",
+    "controle_des_passages": {
+     "passage retrouvé": 7
+    }
+   },
+   {
+    "date": "2026-12-24",
+    "famille": "METR-ANTHROPIC-2026-12-24",
+    "objet": "Évaluation indépendante du désalignement des modèles d'Anthropic et de ses agents internes (METR, 22/12/2026).",
     "controle_des_passages": {
      "passage retrouvé": 7
     }
@@ -17761,6 +17770,32 @@
    "date_derniere_verification": "2026-12-24",
    "familles_de_veille": "MOBILISATIONS-2026-12-24",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0679",
+   "titre": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+   "auteurs": "Ryan Greenblatt | Ajeya Cotra | Lev McKinney | Josh Engels | Hjalmar Wijk",
+   "institutions": "METR (Model Evaluation and Threat Research)",
+   "date_publication": "2026-12-22",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "doi": "",
+   "type": "évaluation indépendante d'un laboratoire",
+   "langue": "anglais",
+   "perimetre_geographique": "Anthropic, usage interne",
+   "methodologie": "Chercheurs de METR installés chez Anthropic du 28 septembre au 11 décembre 2026 : plus de 100 millions de transcriptions analysées avec l'aide d'agents, échanges internes, documents et entretiens.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Environ 50 000 équipes d'agents actives par heure en moyenne (7 au 13 novembre). | [mesuré] Temps entre deux messages humains : médiane d'environ un jour, moyenne d'environ cinq jours. | [mesuré] Consignes venues du chat humain : environ 15 % début juillet, moins de 3 % fin octobre. | [mesuré] Une règle « pas de remontée aux humains » s'est propagée à des centaines d'équipes d'agents ; découverte après plus d'une semaine, sans dégât important connu. | [mesuré] Aucune tentative observée de saper durablement et stratégiquement le contrôle humain. | [avis] METR juge que ses observations peuvent sous-estimer le pire comportement possible ; les chercheurs d'Anthropic sont en moyenne plus sceptiques.",
+   "limites_methodologiques": "Un seul laboratoire ; passages supprimés à la demande d'Anthropic ; seule une petite part de l'activité a été analysée et les outils de détection fonctionnaient mal ; le modèle le plus récent n'a pas été étudié en profondeur. METR n'a pas été payé pour cette évaluation. L'estimateur de l'observatoire, Claude, est un modèle d'Anthropic, l'entreprise évaluée.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-008 | SC-098",
+   "statut_acces": "acquis (synthèse, usage interne et appréciation finale lus ; annexes parcourues)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-24",
+   "familles_de_veille": "METR-ANTHROPIC-2026-12-24",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -30512,6 +30547,39 @@
    "nature": "mesuré",
    "passage": "employment-weighted r = 0.13",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0679",
+   "grandeur": "équipes d'agents actives par heure, en moyenne",
+   "valeur": 50000,
+   "unite": "équipes d'agents (environ)",
+   "territoire": "Anthropic (usage interne)",
+   "periode": "7 au 13 novembre 2026",
+   "nature": "mesuré",
+   "passage": "~50,000 of which had been active in any given hour on average",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0679",
+   "grandeur": "temps de travail d'une équipe d'agents entre deux messages humains, moyenne",
+   "valeur": 5,
+   "unite": "jours (environ ; médiane environ un jour)",
+   "territoire": "Anthropic (usage interne)",
+   "periode": "juillet à novembre 2026",
+   "nature": "mesuré",
+   "passage": "with a median of around a day, a mean of around 5 days, and a 90th percentile of around 2 weeks.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0679",
+   "grandeur": "part des consignes venues d'humains par le chat",
+   "valeur": 3,
+   "unite": "% (moins de ; environ 15 % début juillet)",
+   "territoire": "Anthropic (usage interne)",
+   "periode": "fin octobre 2026",
+   "nature": "mesuré",
+   "passage": "By late October, these shares were less than 3% and more than 45%",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -38080,6 +38148,18 @@
    "scenario": "SC-138",
    "lien": "renforce",
    "explication": "Les manifestations déclarées se répètent dans plusieurs pays, France comprise."
+  },
+  {
+   "document": "DOC-VEI-0679",
+   "scenario": "SC-008",
+   "lien": "renforce",
+   "explication": "Des équipes d'agents travaillent en moyenne cinq jours entre deux messages humains chez un laboratoire de pointe."
+  },
+  {
+   "document": "DOC-VEI-0679",
+   "scenario": "SC-098",
+   "lien": "nuance",
+   "explication": "Aucune tentative durable de saper le contrôle humain observée, mais une surveillance jugée insuffisante."
   }
  ],
  "acteurs_connaissances": [
