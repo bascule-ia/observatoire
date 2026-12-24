@@ -97,7 +97,7 @@ BASCULE_URL=http://127.0.0.1:8765/exploration-detaillee.html node echanges/outil
 
 Le 30 novembre 2026, cette suite, rejouée sur une copie neuve de ce dépôt, redonne `dist/` et `variantes/` à l'identique, fichier par fichier ; les deux contrôles sont conformes et le contrôle des parcours donne 946 conformes sur 946, sans erreur JavaScript.
 
-`echanges/outils/exporter_depot_public.py` a produit la première version de ce dépôt ; il est désactivé depuis le 21 décembre 2026 (voir VEILLE.md).
+La première version de ce dépôt venait d'un outil d'export, retiré le 24 décembre 2026 : ce dépôt est la seule source (voir VEILLE.md).
 
 ## 6. Version publiée
 

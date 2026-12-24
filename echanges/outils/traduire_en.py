@@ -17,7 +17,6 @@ Principe (proposition du 7/12/2026, fil « Traduire intégralement Bascule IA en
   expression régulière + modèle, où ⟦n⟧ = groupe n traduit à son tour par la mémoire) ;
 - le texte des liens vers une source externe (titre du document) n'est jamais traduit.
 Le script ne touche ni aux balises, ni aux classes, ni aux scripts : la présentation est inchangée.
-Il est appelé par exporter_depot_public.py sur la copie publique.
 """
 import argparse
 import html
