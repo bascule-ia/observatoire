@@ -2,7 +2,7 @@
 
 Usage : python3 -B bascule-ia/echanges/outils/langues_en.py <dossier dist> [--rapport <fichier.json>]
 
-À lancer après traduire_en.py (exporter_depot_public.py le fait). Le script :
+À lancer après traduire_en.py. Le script :
 1. crée la page anglaise de chaque page française qui n'en a pas (événements, bibliothèque…),
    à partir de la page française (même présentation, mêmes balises), traduite par la mémoire
    bascule-ia/traduction/memoire-en.json ; une page n'est créée que si tout son texte est
