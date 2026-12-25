@@ -1,0 +1,12 @@
+#!/bin/sh
+# Ce dépôt est public : une branche poussée est déjà publiée. Activer une fois : git config core.hooksPath .githooks
+# La liste privée (dépôt privé CAP, voisin de celui-ci) est utilisée quand elle est là.
+liste="${REPERES_FICHIER:-../cap-framework/docs/securite/reperes-prives.txt}"
+while read -r _ lot _ _; do
+  case "$lot" in 0000000000*) continue;; esac
+  if [ -f "$liste" ]; then
+    python3 -B echanges/outils/controle_donnees.py origin/main "$lot" --reperes "$liste" || exit 1
+  else
+    python3 -B echanges/outils/controle_donnees.py origin/main "$lot" || exit 1
+  fi
+done
