@@ -82,7 +82,8 @@ def traduire_texte(n, fr_en, rempl, motifs, prof=0):
     return None if est_francais(n) else n
 
 
-LIEN_EXTERNE = re.compile(r'<a\b[^>]*href=["\']https?://(?!(?:www\.)?bascule-ia\.org)', re.I)
+# Liens dont le texte reste tel quel : documents externes, et le logo (le nom est « Bascule IA » aussi en anglais).
+LIEN_EXTERNE = re.compile(r'<a\b[^>]*(?:href=["\']https?://(?!(?:www\.)?bascule-ia\.org)|class="logo")', re.I)
 
 
 @functools.lru_cache(maxsize=None)
