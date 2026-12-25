@@ -115,7 +115,10 @@ def relier(texte, rel_page, pages, fr_vers_en):
     sortie = []
     for m in T.JETON.finditer(texte):
         b = m.group(1)
-        if b is not None and not b.startswith(('<script', '<style', '<!--', '<SCRIPT', '<STYLE')):
+        if b is not None and b.lower().startswith('<script'):
+            # Seule la balise ouvrante : un src relatif serait cherché sous /en/, où il n'existe pas.
+            sortie.append(re.sub(r'\A<[^>]*>', balise, b))
+        elif b is not None and not b.startswith(('<style', '<!--', '<STYLE')):
             sortie.append(balise(m))
         else:
             sortie.append(m.group(0))
@@ -123,7 +126,7 @@ def relier(texte, rel_page, pages, fr_vers_en):
 
 
 def entete_anglaise(texte, rel_fr, rel_en):
-    texte = re.sub(r'<html\b([^>]*)\blang="fr"', r'<html\1lang="en"', texte, count=1)
+    texte = re.sub(r'<html\b([^>]*)\blang=("?)fr\2(?=[\s>])', r'<html\1lang=\2en\2', texte, count=1)
     texte = texte.replace('content="fr_FR"', 'content="en_GB"')
     for attr in ('href', 'content'):
         texte = texte.replace(f'{attr}="{adresse(rel_fr)}"', f'{attr}="{adresse(rel_en)}"')

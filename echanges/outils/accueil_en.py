@@ -20,6 +20,7 @@ ESCO = pathlib.Path(__file__).resolve().parents[2] / 'traduction' / 'esco-en.jso
 
 # Chaînes du script de l'accueil : (français exact dans index.html, anglais).
 SCRIPT = [
+    ("location.replace(\"bibliotheque\"+h)", "location.replace(\"/en/bibliotheque\"+h)"),
     ("location.replace(\"arbre.html\"+h)",
      "location.replace(/^#EV[TP]-/i.test(h)?\"/en/evenements/\"+h.slice(1).toLowerCase():\"/en/bibliotheque\"+h)"),
     ("const pl=(n,w)=>n+' '+(n>1?w.split(' ').map(x=>x+'s').join(' '):w);",
