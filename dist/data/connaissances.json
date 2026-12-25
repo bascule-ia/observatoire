@@ -71,7 +71,8 @@
    "MONDE-2026-12-25-S",
    "MONDE-2026-12-25-T",
    "MONDE-2026-12-25-W",
-   "MONDE-2026-12-25-X"
+   "MONDE-2026-12-25-X",
+   "MONDE-2026-12-25-Y"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -655,6 +656,14 @@
     "objet": "Passe du 25/12/2026, lot x : liens document-événement relus et un élément contradictoire sur les matériaux (SC-083).",
     "controle_des_passages": {
      "passage repris de la relecture": 11
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "famille": "MONDE-2026-12-25-Y",
+    "objet": "Passe du 25/12/2026, lot y : accidents du travail dans l’industrie manufacturière, un permis de centre de données suspendu, conseillers numériques.",
+    "controle_des_passages": {
+     "passage retrouvé": 3
     }
    }
   ]
@@ -25957,6 +25966,84 @@
    "date_derniere_verification": "2026-12-25",
    "familles_de_veille": "MONDE-2026-12-25-X",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0988",
+   "titre": "Risques professionnels : sinistralité par secteur d’activité (NAF 1 et NAF 5), industrie manufacturière, 2024 et 2025",
+   "auteurs": "Assurance Maladie - Risques professionnels",
+   "institutions": "Caisse nationale de l’Assurance Maladie",
+   "date_publication": "2026-11-30",
+   "url": "https://data.ameli.fr/api/explore/v2.1/catalog/datasets/risques-professionnels-sinistralite-par-secteur-dactivite-naf-1-et-naf-5-maj/records?where=code_naf5%3D%22TOUS%22%20and%20code_naf1%3D%22C%22%20and%20risque%3D%22Accidents%20du%20travail%22&order_by=annee%20desc&limit=2",
+   "doi": "",
+   "type": "jeu de données officiel",
+   "langue": "fr",
+   "perimetre_geographique": "France, salariés du régime général",
+   "methodologie": "Données ouvertes : accidents, salariés et indice de fréquence par section NAF. Date indiquée : dernière modification du jeu.",
+   "population_etudiee": "",
+   "conclusions_principales": "Industrie manufacturière (section C), indice de fréquence des accidents du travail : 23,8 pour 1 000 salariés en 2025, contre 24,5 en 2024.",
+   "limites_methodologiques": "Industrie manufacturière seule, alors que l’événement vise l’industrie ; régime général seulement ; année 2025, avant l’année jugée (2027) ; aucun effet de l’IA ou de l’automatisation isolé.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "",
+   "statut_acces": "acquis (primaire lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-25",
+   "familles_de_veille": "MONDE-2026-12-25-Y",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0989",
+   "titre": "Tribunal administratif de Grenoble, référé n° 2605946 du 10 juillet 2026 : suspension du permis de construire d’un centre de données",
+   "auteurs": "Tribunal administratif de Grenoble",
+   "institutions": "Tribunal administratif de Grenoble",
+   "date_publication": "2026-07-10",
+   "url": "https://grenoble.tribunal-administratif.fr/content/download/240702/document/2605946_Datacenter.pdf",
+   "doi": "",
+   "type": "décision de justice (référé)",
+   "langue": "fr",
+   "perimetre_geographique": "France (Drôme)",
+   "methodologie": "Ordonnance du juge des référés, texte intégral lu.",
+   "population_etudiee": "",
+   "conclusions_principales": "Le juge des référés suspend l’exécution d’un permis de construire du 18 décembre 2025 pour un centre de données dont la puissance électrique nécessaire à terme dépasse 60 MW, faute d’étude d’impact.",
+   "limites_methodologiques": "Un seul cas, suspension provisoire en référé ; jugement au fond et suites d’un éventuel pourvoi non vérifiés ; ne dit rien du nombre de projets bloqués en France.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-138",
+   "statut_acces": "acquis (primaire lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-25",
+   "familles_de_veille": "MONDE-2026-12-25-Y",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0990",
+   "titre": "Question écrite n° 6174 : impact de la baisse des crédits des conseillers numériques (réponse du Gouvernement)",
+   "auteurs": "Ministère de l’Aménagement du territoire et de la Décentralisation",
+   "institutions": "Assemblée nationale",
+   "date_publication": "2026-01-20",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE6174",
+   "doi": "",
+   "type": "réponse ministérielle à une question écrite",
+   "langue": "fr",
+   "perimetre_geographique": "France",
+   "methodologie": "Réponse publiée au Journal officiel du 20 janvier 2026 ; aucune méthode de comptage indiquée.",
+   "population_etudiee": "",
+   "conclusions_principales": "Selon le Gouvernement, 2 900 conseillers numériques formés étaient en poste fin 2025.",
+   "limites_methodologiques": "Déclaration du Gouvernement sans méthode de comptage ; ne distingue pas les financements ; ne dit rien des effectifs de 2026 ou 2027.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "",
+   "statut_acces": "acquis (primaire lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-25",
+   "familles_de_veille": "MONDE-2026-12-25-Y",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -50418,6 +50505,12 @@
    "scenario": "SC-083",
    "lien": "nuance",
    "explication": "La relecture des 43 matériaux annoncés par un laboratoire autonome conclut qu'aucun n'est nouveau."
+  },
+  {
+   "document": "DOC-VEI-0989",
+   "scenario": "SC-138",
+   "lien": "documente",
+   "explication": "Un permis de centre de données suspendu en référé faute d’étude d’impact."
   }
  ],
  "acteurs_connaissances": [
@@ -64485,6 +64578,36 @@
    "valeur": "de 13 % à 35 %",
    "passage": "rose from 13% to 35% for tasks estimated to require four to eight hours",
    "explication": "Sur des tâches de recherche internes de 4 à 8 heures, la réussite estimée des agents monte vite, mais cette mesure n'est pas comparable au critère. Réserve : Mesure interne d'un éditeur, tâches de recherche, méthode différente de METR : non comparable au critère.",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0988",
+   "evenement": "EVT-IND-A3",
+   "lien": "contexte",
+   "grandeur": "Indice de fréquence des accidents du travail, industrie manufacturière, 2025",
+   "valeur": "23,8 pour 1 000 salariés (24,5 en 2024)",
+   "passage": "\"nb_sinistres\": \"65278\", \"nb_salaries\": \"2740279\", \"indice_frequence\": \"23.8\"",
+   "explication": "En 2025, la seule industrie manufacturière est à 23,8 pour 1 000, encore au-dessus du seuil de 23. Réserve : périmètre plus étroit que l’industrie visée, année antérieure à 2027, aucun effet de l’IA isolé.",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0989",
+   "evenement": "EVT-RES-A1",
+   "lien": "contexte",
+   "grandeur": "Permis d’un centre de données de 20 MW ou plus suspendu",
+   "valeur": "1 cas (plus de 60 MW à terme)",
+   "passage": "La puissance électrique nécessaire à terme au projet est de plus de 60 MW.",
+   "explication": "Un cas de permis suspendu pour un projet de plus de 20 MW. Réserve : antérieur à la période 2027-2030, donc hors du compte des cinq projets ; suspension provisoire.",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0990",
+   "evenement": "EVT-POP-B1",
+   "lien": "contexte",
+   "grandeur": "Conseillers numériques en poste, fin 2025",
+   "valeur": "2 900",
+   "passage": "Fin 2025, 2900 professionnels formés étaient en poste sur le terrain.",
+   "explication": "Fin 2025, 2 900 conseillers numériques étaient en poste selon le Gouvernement, au-dessus du seuil de 1 000. Réserve : sans méthode publiée ; ne préjuge pas de l’effectif de fin 2027.",
    "date": "2026-12-25"
   }
  ],
