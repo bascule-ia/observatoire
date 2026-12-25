@@ -3434,7 +3434,9 @@
         "as_stated": "niveau de vie multiplié par 4 à 8 en cent ans ; semaine de 15 heures vers 2030",
         "stated_by": "auteur, à relire"
       },
-      "signals": [],
+      "signals": [
+        "2026-09-08 · États-Unis : le sénateur Sanders et le représentant Takano annoncent le redépôt d'une proposition de loi pour une semaine normale de 32 heures sans perte de salaire ni d'avantages, en invoquant les gains de l'IA et de l'automatisation. Proposition non adoptée."
+      ],
       "counterevidence": [
         "2026-12-23 · 31 % des utilisateurs disent qu'on leur demande davantage de responsabilités : le temps gagné ne devient pas forcément du temps libre. Limite : déclaratif, heures non mesurées. — Jones (Gallup), AI Benefits at Work Unevenly Distributed (06/10/2026)",
         "2026-12-23 · Corée : 63,1 % des utilisateurs consacrent d'abord le temps gagné à leurs tâches principales ou à du travail en plus ; 2,3 % partent plus tôt. — Suh, Oh et Yoon (Banque de Corée), AI Diffusion and Productivity Effects (17/11/2026)",
@@ -3485,6 +3487,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (prépublication). Limites : Prépublication, non relue par des pairs. Association par métier, pas effet causal démontré. La hausse des heures ne se retrouve pas avec le modèle à effets fixes (0,01) et ne veut pas dire que les mêmes personnes travaillent plus longtemps. Exposition notée par des modèles d'IA."
+        },
+        {
+          "url": "https://www.sanders.senate.gov/press-releases/news-sanders-takano-reintroduce-bill-to-move-toward-32-hour-workweek-ensure-americas-workers-benefit-from-ai-and-automation/",
+          "author": "Sénat des États-Unis (bureau de B. Sanders)",
+          "title": "NEWS: Sanders, Takano Reintroduce Bill to Move Toward 32-Hour Workweek, Ensure America’s Workers Benefit from AI and Automation",
+          "date": "2026-09-08",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (communiqué entier lu). Limites : Proposition de loi, non adoptée ; portée par l'opposition ; texte de loi non lu. Le lien avec l'IA est l'argument des auteurs, pas un effet mesuré."
         }
       ],
       "tracking": [
@@ -3531,6 +3542,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe mondiale du 25/12, suite)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot h)"
         }
       ],
       "audit": {
@@ -15121,7 +15137,8 @@
         "2026-12-25 · Aux élections américaines de mi-mandat, 11 % des adultes se sont informés auprès d'un agent conversationnel, surtout en complément d'autres sources. La moitié des votants qui ont fait des recherches avec l'IA disent qu'elle a probablement ou sûrement changé leur manière de voter. Enquête en ligne, déclarative, sur un échantillon non tiré au hasard. — Epoch AI (23/12/2026)",
         "2026-12-23 · À l'ONU, deux détecteurs repèrent au moins en partie du texte produit par IA dans 43 à 53 % des déclarations nationales en 2026 (aucune avant ChatGPT), plus souvent dans les pays à petite diplomatie et à faible revenu, sans preuve solide que les contenus s'uniformisent. Limite : les détecteurs peuvent se tromper. — Lundgren et Walterskirchen, prépublication (23/12/2026), résumé",
         "2026-09-30 · Pakistan (373 étudiants en médecine et médecins engagés dans la recherche, enquête en ligne de mai 2026, résumé lu) : 59,2 % disent ne généralement pas vérifier les réponses de l'IA avant de les utiliser ; 40,2 % n'avaient jamais entendu qu'elle peut inventer des références. Échantillon de volontaires, non représentatif.",
-        "2026-09-16 · Kazakhstan (Parquet général) : 119 faits d'escroquerie au faux investissement enregistrés en un mois et demi. Le schéma décrit utilise des vidéos hypertruquées de personnalités et de fausses plateformes « IA » ; le communiqué ne dit pas combien de cas y recourent et ne donne pas de comparaison."
+        "2026-09-16 · Kazakhstan (Parquet général) : 119 faits d'escroquerie au faux investissement enregistrés en un mois et demi. Le schéma décrit utilise des vidéos hypertruquées de personnalités et de fausses plateformes « IA » ; le communiqué ne dit pas combien de cas y recourent et ne donne pas de comparaison.",
+        "2026-12-02 · Rumor Scanner (Bangladesh) : en novembre, 39 contenus fabriqués avec l'IA relevés, dans un bilan de 342 fausses informations (mois précédents : août 67, septembre 66, octobre 38 images ou vidéos ; formulations différentes, tendance non établie). Décompte d'un seul vérificateur, non exhaustif ; effet sur les opinions non mesuré."
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Un scénario favorable est aussi évoqué : une information mieux adaptée pour des communautés négligées. — Are AI agents about to take over the internet? What newsrooms can do now (Marina Adami, 2026-11-25 ; DOC-VEI-0290)",
@@ -15310,6 +15327,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (communiqué lu). Limites : La part des 119 faits impliquant réellement une hypertrucage n'est pas détaillée ; pas de montant total ni de comparaison dans le temps."
+        },
+        {
+          "url": "https://rumorscanner.com/en/press-release-november-2026",
+          "author": "Rumor Scanner (organisation de vérification des faits, Bangladesh)",
+          "title": "342 Instances of Misinformation Identified in November (bilans mensuels d'août à novembre 2026)",
+          "date": "2026-12-02",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis. Limites : Cas repérés et vérifiés par une seule organisation, pas un recensement ; sélection des cas et critère « généré par IA » non décrits dans ces bilans ; effet sur les opinions non mesuré ; la formulation varie d'un mois à l'autre."
         }
       ],
       "tracking": [
@@ -15381,6 +15407,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe mondiale du 25/12, suite)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot h)"
         }
       ],
       "audit": {
@@ -17695,7 +17726,8 @@
       "counterevidence": [
         "2026-12-05 · Nuance : Pas de diagnostic de bulle : la demande liée à l'IA est présentée comme un soutien à la croissance, avec un risque sur sa durabilité. — Japan's Economy and Monetary Policy (discours du gouverneur Ueda à Nagoya) (Kazuo Ueda, 2026-11-30 ; DOC-VEI-0301)",
         "2026-12-14 · Limites : la presse chinoise parle d'un déséquilibre de structure, pas d'une surcapacité globale : le calcul haut de gamme reste rare, les grands groupes du numérique tournent à plein et les trois opérateurs télécoms sont bénéficiaires. Les 36,8 % portent sur 2025 et sur le calcul d'IA ; l'État prévoit encore 4 000 milliards de yuans d'investissement dans le réseau de calcul sur 2026-2030. Rien n'est mesuré hors de Chine. — Securities Times (29/09/2026) ; Economic Daily (09/11/2026)",
-        "2026-12-23 · Le marché du crédit distingue entre emprunteurs de l'IA, avec des écarts très marqués entre géants du nuage, au lieu de traiter le secteur en bloc. — BRI (Abbassi, Aldasoro, Rishabh), Revue trimestrielle, encadré B (07/12/2026)"
+        "2026-12-23 · Le marché du crédit distingue entre emprunteurs de l'IA, avec des écarts très marqués entre géants du nuage, au lieu de traiter le secteur en bloc. — BRI (Abbassi, Aldasoro, Rishabh), Revue trimestrielle, encadré B (07/12/2026)",
+        "2026-12 · Furman (PIIE) : les valorisations boursières sont bien moins excessives qu'en 2000 et reflètent en grande partie la hausse des revenus des grandes entreprises. Analyse du même auteur que le billet du 30/11 déjà cité (pas une confirmation indépendante), qui n'exclut pas un fort recul."
       ],
       "impacts": {
         "individual": null,
@@ -17930,6 +17962,15 @@
           "reading": "primaire",
           "consulted": "2026-12-23",
           "note": "note d'analyse. Limites : Limite principale : le chiffre de rentabilité vient d'un modèle très simplifié, sensible au coût et à la durée de vie du matériel (de 1 000 à 3 500 milliards selon les hypothèses). Avis des auteurs, non de la banque centrale."
+        },
+        {
+          "url": "https://www.piie.com/sites/default/files/2026-12/wp26-20.pdf",
+          "author": "Peterson Institute for International Economics",
+          "title": "What If the AI Boom Is a Bubble and It Bursts? Investment, Wealth, the Financial System, and the Economy’s Shock Absorbers (PIIE Working Paper 26-20)",
+          "date": "2026-12",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (résumé et parties utiles lus). Limites : Simulation conditionnelle, ni mesure ni probabilité ; non revue ni approuvée par la Réserve fédérale. Si 60 % de l'investissement était importé au lieu de 75 %, la perte serait d'environ 1,2 point. L'auteur indique avoir fait le travail de données et les simulations avec Claude (Anthropic), qui a aussi vérifié les faits et fait une première édition. Résumé, conclusion et passages utiles lus."
         }
       ],
       "tracking": [
@@ -17976,6 +18017,11 @@
           "date": "2026-12-23",
           "by": "Claude (Anthropic), passe mondiale demandée par Clément le 23/12/2026, source lue à la page d'origine, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe mondiale du 23/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot h)"
         }
       ],
       "audit": {
@@ -22818,7 +22864,8 @@
         "2026-12-01 · Si l'IA ne rapporte pas, l'auteur cite le risque d'une récession sévère. — Good AI – bad for banks? (OeNB Financial Stability Report 50) (Stefan Kerbl, 2025 (FSR 50 ; communiqué OeNB du 11 novembre 2025 selon résultat de recherche, non vérifié) ; DOC-VEI-0164)",
         "2026-12-04 · Vu par une banque centrale : si les gains ou les bénéfices déçoivent, la correction des valorisations touche les détenteurs de titres et, indirectement, le patrimoine et la consommation des ménages ; l'auteur ne donne ni probabilité ni ampleur. — S. Kerbl, OeNB, Financial Stability Report 50 (2025), § 3.4",
         "2026-12-14 · Chine, mesuré : en 2025, 3,8 milliards d'heures-cartes de calcul d'IA offertes pour 1,4 milliard utilisées, soit 36,8 % d'utilisation réelle (CAICT) ; « plus de six dixièmes » du calcul d'IA inactif. Les baies sont pourtant occupées à 71,4 % fin juin 2026 : les serveurs sont installés mais tournent peu. Les centres des plateformes d'investissement des villes et les petits centres sont les plus vides et en grande partie déficitaires ; plus de 500 centres de calcul d'IA en service et près de 400 en construction ou en projet. — Le Monde (14/12/2026) ; Economic Daily (09/11/2026) ; Securities Times (29/09/2026) ; conférence du Conseil des affaires de l'État (20/07/2026)",
-        "2026-12-23 · Selon les auteurs, une forte réévaluation du secteur de l'IA, si les revenus déçoivent, pourrait durcir les conditions financières mondiales (risque, non mesuré). — Shaw, Miller et Lewis (Reserve Bank of Australia), The AI Investment Boom (11/12/2026)"
+        "2026-12-23 · Selon les auteurs, une forte réévaluation du secteur de l'IA, si les revenus déçoivent, pourrait durcir les conditions financières mondiales (risque, non mesuré). — Shaw, Miller et Lewis (Reserve Bank of Australia), The AI Investment Boom (11/12/2026)",
+        "2026-12 · Furman (PIIE), simulation conditionnelle pour les États-Unis : un éclatement de la bulle de l'IA (fin du boom d'investissement, bourse à -25 %, tensions financières, avec les amortisseurs dont des baisses de taux) abaisserait la croissance d'environ 1 point la première année, à environ 1 % ; net ralentissement, pas une récession, selon l'auteur. Ni mesure ni probabilité."
       ],
       "counterevidence": [
         "2026-12-04 · Nuance : Furman (PIIE, 30/11/2026) : l'arrêt de l'investissement dans l'IA retirerait environ 0,3 point au niveau du PIB américain ; environ 75 % des dépenses vont à des biens importés et le boom n'a ajouté qu'environ 130 000 emplois (0,1 %) : l'effet direct d'un éclatement serait moindre que lors des booms passés, risques financiers non chiffrés. — What Pushes Back If AI Busts (Jason Furman, 2026-11-30 ; DOC-VEI-0219)",
@@ -22913,6 +22960,15 @@
           "reading": "primaire",
           "consulted": "2026-12-23",
           "note": "note d'analyse. Limites : Limite principale : le chiffre de rentabilité vient d'un modèle très simplifié, sensible au coût et à la durée de vie du matériel (de 1 000 à 3 500 milliards selon les hypothèses). Avis des auteurs, non de la banque centrale."
+        },
+        {
+          "url": "https://www.piie.com/sites/default/files/2026-12/wp26-20.pdf",
+          "author": "Peterson Institute for International Economics",
+          "title": "What If the AI Boom Is a Bubble and It Bursts? Investment, Wealth, the Financial System, and the Economy’s Shock Absorbers (PIIE Working Paper 26-20)",
+          "date": "2026-12",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (résumé et parties utiles lus). Limites : Simulation conditionnelle, ni mesure ni probabilité ; non revue ni approuvée par la Réserve fédérale. Si 60 % de l'investissement était importé au lieu de 75 %, la perte serait d'environ 1,2 point. L'auteur indique avoir fait le travail de données et les simulations avec Claude (Anthropic), qui a aussi vérifié les faits et fait une première édition. Résumé, conclusion et passages utiles lus."
         }
       ],
       "tracking": [
@@ -22952,6 +23008,11 @@
           "date": "2026-12-23",
           "by": "Claude (Anthropic), passe mondiale demandée par Clément le 23/12/2026, source lue à la page d'origine, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe mondiale du 23/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot h)"
         }
       ],
       "note": null,
@@ -23780,7 +23841,8 @@
         "2026-12-24 · Mesuré par l'usage réel de Copilot aux États-Unis en 2024 : l'IA touche une part des tâches de la plupart des métiers, surtout écrire, chercher et transmettre l'information. L'étude ne mesure pas d'effet sur l'emploi. — Tomlinson et al. (Microsoft Research), Working with AI (version du 23/10/2026)",
         "2026-12-25 · OIT : en Amérique latine et Caraïbes, 2 à 5 % des emplois sont dans les métiers les plus automatisables par l'IA générative ; une part bien plus grande pourrait être complétée plutôt que remplacée. C'est une exposition estimée, pas des pertes mesurées. — OIT, Panorama Laboral 2026 (09/12/2026)",
         "2026-12-25 · Argentine, simulation à 2036 : l'IA pourrait toucher des tâches représentant 44 % du temps de travail ; la plus grande partie se réorganiserait dans le même métier, avec un excédent possible dans l'appui administratif. Projection, pas une mesure. — CIPPEC et Accenture (entreprise qui vend des services d'IA), El Eslabón Humano (12/2026)",
-        "2026-12-25 · Australie, prévision à cinq ans : à cause de l'IA, l'emploi croîtrait moins vite dans les métiers bousculés (0,6 % par an au lieu de 1,3 %, soit 147 000 emplois d'écart) et plus vite dans les métiers complétés (2,3 % au lieu de 1,4 %, soit 88 300 de plus). Projection, pas des licenciements. — Deloitte Access Economics (14/12/2026)"
+        "2026-12-25 · Australie, prévision à cinq ans : à cause de l'IA, l'emploi croîtrait moins vite dans les métiers bousculés (0,6 % par an au lieu de 1,3 %, soit 147 000 emplois d'écart) et plus vite dans les métiers complétés (2,3 % au lieu de 1,4 %, soit 88 300 de plus). Projection, pas des licenciements. — Deloitte Access Economics (14/12/2026)",
+        "2026-09-18 · Japon, attentes déclarées (JILPT, mars-avril 2026) : 58,5 % des salariés réguliers répondants pensent qu'une partie des tâches de leur travail sera remplacée par l'IA ou d'autres techniques, 17,2 % la plus grande partie, 2,0 % la totalité ; pour les emplois de bureau, 29,2 % des entreprises concernées attendent une baisse d'effectifs avec l'IA générative (maintenant ou d'ici 1 à 2 ans), 4,9 % une hausse, 66,0 % aucun changement. Pas une mesure d'effet ; taux de réponse faibles."
       ],
       "counterevidence": [
         "2026-12-04 · Pour ces indépendants, l'effet observé est une perte de missions et de revenus, pas une transformation. — The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market (Xiang Hui | Oren Reshef | Luofeng Zhou, 2023 (CESifo WP 10601) ; Organization Science, 2024 ; DOC-VEI-0193)",
@@ -24327,6 +24389,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (rapport officiel : points clés et méthode lus). Limites : Exposition et usages d'un seul outil (Claude), pas l'adoption par les travailleurs israéliens ni le remplacement ; demandeurs d'emploi seulement ; pas de causalité. Les passages chiffrés du relevé viennent de l'article de presse lu d'abord : https://www.pc.co.il/featured/462174/"
+        },
+        {
+          "url": "https://www.jil.go.jp/press/documents/20260918.pdf",
+          "author": "The Japan Institute for Labour Policy and Training (JILPT)",
+          "title": "労働者の働き方の現状と意識の変化に関する調査（企業調査・労働者調査）",
+          "date": "2026-09-18",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (rapport de résultats, parties IA). Limites : Attentes déclarées, aucun effet observé ; faibles taux de réponse ; salariés réguliers seulement, choisis via l'employeur. Les pourcentages d'effectifs excluent les non-réponses et les métiers jugés presque sans IA. Seules les parties sur l'IA ont été lues."
         }
       ],
       "tracking": [
@@ -24395,6 +24466,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe des trous géographiques du 25/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot h)"
         }
       ],
       "note": null,
@@ -34307,6 +34383,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
       "summary": "12 sources : signaux et éléments contradictoires ajoutés à 2 scénarios. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-25",
+      "version": "0.5",
+      "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+      "summary": "4 sources : signaux et éléments contradictoires ajoutés à 5 scénarios. Aucune probabilité changée."
     }
   ],
   "ranking": {
