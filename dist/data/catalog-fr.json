@@ -196,7 +196,7 @@
           "cas": "Comité de direction et pilotage",
           "frequence": "Chaque mois, chaque semaine",
           "hier": "Des tableaux de bord mensuels, des décisions au rythme humain.",
-          "aujourdhui": "38 % des employeurs utilisent ou testent l’IA ; 22 % ont formé leurs équipes (France Travail, nov. 2026).",
+          "aujourdhui": "38 % des employeurs utilisent ou testent l’IA ; parmi les employeurs utilisateurs, 22 % ont formé leurs équipes (France Travail, nov. 2026).",
           "statut": "mesuré",
           "demain": "Des décisions prises en continu, sur des données en temps réel.",
           "sources_hier": [],
@@ -247,7 +247,7 @@
           "cas": "Financement",
           "frequence": "Chaque année",
           "hier": "Les clients sont fidèles : leur inertie fait 58 % de la valeur des dépôts d’une banque américaine moyenne.",
-          "aujourdhui": "Aucune fuite de dépôts causée par des agents n’est observée. En France, environ 5 % des clients changent de banque chaque année.",
+          "aujourdhui": "Aucune fuite de dépôts causée par des agents n’est observée. En France, le taux d’attrition bancaire était d’environ 6 % en 2024 (Vertone, repris par la presse).",
           "statut": "mesuré",
           "demain": "Des agents qui comparent taux et frais en permanence : compression des marges, puis risque de liquidité.",
           "sources_hier": [
@@ -343,7 +343,7 @@
           "cas": "Politique de compétences",
           "frequence": "Tous les 3 à 5 ans",
           "hier": "On anticipe les compétences à partir des métiers connus.",
-          "aujourdhui": "Près de 5 millions de salariés français (16,3 %) concernés d’ici 2 à 5 ans (Coface et OEM). 22 % des employeurs ont formé leurs équipes à l’IA.",
+          "aujourdhui": "Près de 5 millions de salariés français (16,3 %) concernés d’ici 2 à 5 ans (Coface et OEM). 22 % des employeurs utilisateurs de l’IA ont formé leurs équipes.",
           "statut": "mesuré",
           "demain": "Une « garantie d’employabilité IA » à la charge de l’employeur (proposition de l’Institut Delors).",
           "sources_hier": [],
@@ -1413,7 +1413,7 @@
       "e": "HEC LIFT Working Paper",
       "d": "octobre 2026",
       "u": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
-      "loc": "Résultats sur les embauches en CDI des 21-29 ans par tercile d’exposition",
+      "loc": "Résultats sur les embauches en CDI des 21-29 ans par quintile d’exposition",
       "per": "France, toutes les entreprises, novembre 2022 à mars 2026",
       "met": "Données de paie exhaustives (DSN) ; comparaison des métiers les plus et les moins exposés à l’IA.",
       "lec": "primaire",
@@ -1733,14 +1733,14 @@
     },
     {
       "id": "mobilite",
-      "a": "ACPR ; presse",
+      "a": "Vertone ; presse",
       "t": "Mobilité bancaire en France",
-      "e": "ACPR (2020) ; MoneyRadar, Boursorama",
-      "d": "2020-2024",
+      "e": "Vertone (2024) ; MoneyRadar",
+      "d": "2024",
       "u": "https://moneyradar.org/articles-economie-societe/la-grande-migration-bancaire/",
       "loc": "",
       "per": "France",
-      "met": "Environ 5 % de clients changent de banque par an (4,7 % en 2020 selon l’ACPR).",
+      "met": "Taux d’attrition bancaire d’environ 6 % en 2024 (Vertone, repris par MoneyRadar).",
       "lec": "presse",
       "cons": "23/11/2026"
     },
@@ -1766,7 +1766,7 @@
       "u": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "loc": "Série BAMLH0A0HYM2",
       "per": "Obligations américaines à haut rendement",
-      "met": "Dernière valeur : 3,76 %.",
+      "met": "Valeur du 20/11/2026 : 3,76 %.",
       "lec": "collecte",
       "cons": "24/11/2026"
     },
@@ -5987,7 +5987,7 @@
           {
             "date": "2026-11-24",
             "verdict": "non_realise",
-            "observation": "Écart de crédit à haut rendement à 3,76 % au 24/11/2026 : pas de tension visible.",
+            "observation": "Écart de crédit à haut rendement à 3,76 % au 20/11/2026 : pas de tension visible.",
             "cap_indicator": "i17",
             "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
           }
@@ -17237,7 +17237,7 @@
           {
             "date": "2026-11-24",
             "verdict": "compatible",
-            "observation": "Investissement toujours en hausse ; écarts de crédit à haut rendement calmes (3,76 % le 24/11/2026).",
+            "observation": "Investissement toujours en hausse ; écarts de crédit à haut rendement calmes (3,76 % le 20/11/2026).",
             "cap_indicator": null,
             "source": null
           }
