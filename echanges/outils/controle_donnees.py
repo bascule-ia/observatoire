@@ -117,6 +117,26 @@ def lignes_ajoutees(avant, apres):
     return {i for i, l in enumerate(apres.split(b'\n'), 1) if l not in anciennes}
 
 
+def comparer(depart, lot, privees):
+    """Ce que « lot » ajoute par rapport à « depart »."""
+    refus = []
+    statut = git('diff', '--name-status', '--no-renames', '-z', depart, lot).split('\0')[:-1]
+    for etat, f in zip(statut[::2], statut[1::2]):
+        if etat == 'D' or f == CE_FICHIER:
+            continue
+        apres = lire(lot, f)
+        if etat == 'A' or ILLISIBLES.search(f) or IMAGES.search(f) or f.endswith('.zip'):
+            refus += examiner(f, apres, privees, nouveau=True)
+        else:
+            avant = lire(depart, f)
+            ajoutees = lignes_ajoutees(avant, apres)
+            trouves = examiner(f, apres, privees, ajoutees)
+            if trouves:  # ce qui était déjà publié dans ce fichier ne compte pas
+                trouves = examiner(f, apres, privees, ajoutees, deja=valeurs(avant, privees))
+            refus += trouves
+    return refus
+
+
 def main(argv):
     liste = os.environ.get('REPERES_PRIVES', '')
     if '--reperes' in argv:
@@ -134,20 +154,14 @@ def main(argv):
     else:
         base, lot = (argv + ['origin/main', 'HEAD'][len(argv):])[:2]
         depart = git('merge-base', base, lot).strip()
-        statut = git('diff', '--name-status', '--no-renames', '-z', depart, lot).split('\0')[:-1]
-        for etat, f in zip(statut[::2], statut[1::2]):
-            if etat == 'D' or f == CE_FICHIER:
-                continue
-            apres = lire(lot, f)
-            if etat == 'A' or ILLISIBLES.search(f) or IMAGES.search(f) or f.endswith('.zip'):
-                refus += examiner(f, apres, privees, nouveau=True)
-            else:
-                avant = lire(depart, f)
-                ajoutees = lignes_ajoutees(avant, apres)
-                trouves = examiner(f, apres, privees, ajoutees)
-                if trouves:  # ce qui était déjà publié dans ce fichier ne compte pas
-                    trouves = examiner(f, apres, privees, ajoutees, deja=valeurs(avant, privees))
-                refus += trouves
+        refus += comparer(depart, lot, privees)
+        # Ce qui a été ajouté puis retiré reste lisible dans l'historique public : chaque commit est relu.
+        deja_dit = set(refus)
+        for c in git('rev-list', '--no-merges', f'{depart}..{lot}').split():
+            for r in comparer(f'{c}^', c, privees):
+                if r not in deja_dit:
+                    deja_dit.add(r)
+                    refus.append(f'historique, commit {c[:8]} : {r}')
         # Les messages et les auteurs des commits sont publics eux aussi.
         for bloc in git('log', '--format=%h%x01%ae %ce %an %B%x00', f'{depart}..{lot}').split('\0'):
             if '\x01' in bloc:

@@ -38,6 +38,7 @@ Ce dépôt est public : **une branche poussée est déjà publiée**, le contrô
 
 - Une fois par clone : `git config core.hooksPath .githooks`. L'envoi est alors refusé si le contrôle échoue.
 - À la main : `python3 -B echanges/outils/controle_donnees.py` (ajouter `--reperes <liste privée>` ; la liste est dans le dépôt privé CAP, jamais ici).
+- Chaque commit de la branche est relu : retirer une donnée par un commit suivant ne suffit pas, elle reste publique dans l'historique. Il faut repartir d'une branche propre.
 - La machine ne voit que des formes (adresses, numéros, clés, chemins, liste de noms). Relire aussi ce qui est ajouté : aucun nom de client ou de proche, aucune situation reconnaissable, aucun extrait d'échange privé.
 - Un refus se corrige dans le contenu, jamais en assouplissant le contrôle. Une adresse institutionnelle légitime s'ajoute à `PUBLIQUES`, dans une demande à part.
 
