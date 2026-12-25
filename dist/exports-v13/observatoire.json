@@ -226,10 +226,10 @@
     {
      "type": "donnée de référence",
      "code": "REF-IA-ENT-UTIL-GE250-2025",
-     "libelle": "58 % des entreprises de 250 salariés ou plus",
-     "organisme_ou_source": "Insee",
+     "libelle": "73,0 % des entreprises de 250 salariés ou plus en 2026 (Eurostat ; 58 % en 2025, Insee)",
+     "organisme_ou_source": "Eurostat / Insee",
      "nature": "donnée observée",
-     "limite": ""
+     "limite": "2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "probabilité ou estimation publiée par un tiers",
@@ -10135,12 +10135,12 @@
     "qui": "Environ 170 000 petites et moyennes entreprises ; les 4,8 millions de microentreprises ne sont pas mesurées par cette enquête.",
     "combien": [
      {
-      "grandeur": "Écart avec la cible publique de 80 % en 2030",
-      "valeur": 64.96,
+      "grandeur": "Écart en 2026 avec la cible publique de 80 % en 2030",
+      "valeur": 52.5,
       "unite": "points",
       "nature": "calcul Bascule",
       "formule": "80-ref('REF-ORG-IA-TAILLE-FR-10-49-2025')",
-      "note": "La cible vise les petites, moyennes et intermédiaires ; l’enquête ne mesure ici que les 10-49."
+      "note": "La cible vise les petites, moyennes et intermédiaires ; l’enquête ne mesure ici que les 10-49. 27,5 % des 10-49 en 2026 ; 65 points en 2025."
      },
      {
       "grandeur": "Microentreprises hors du champ mesuré",
@@ -10222,26 +10222,26 @@
     {
      "type": "donnée de référence",
      "code": "REF-ORG-IA-TAILLE-FR-10-49-2025",
-     "libelle": "15,0 % en 2025",
+     "libelle": "27,5 % en 2026 (15,0 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "Adoption déclarée (au moins un usage), ni intensité, ni productivité. La liste des technologies change entre 2021 et 2025 (ajout de la génération d'images en 2025)."
+     "limite": "Adoption déclarée (au moins un usage), ni intensité, ni productivité. La liste des technologies change entre 2021 et 2025 (ajout de la génération d'images en 2025). 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "donnée de référence",
      "code": "REF-ORG-IA-TAILLE-EU-10-49-2025",
-     "libelle": "Union européenne : 17,0 %",
+     "libelle": "Union européenne : 28,8 % en 2026 (17,0 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "Adoption déclarée (au moins un usage), ni intensité, ni productivité. La liste des technologies change entre 2021 et 2025 (ajout de la génération d'images en 2025)."
+     "limite": "Adoption déclarée (au moins un usage), ni intensité, ni productivité. La liste des technologies change entre 2021 et 2025 (ajout de la génération d'images en 2025). 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "donnée de référence",
      "code": "REF-ORG-IA-TAILLE-DK-10-49-2025",
-     "libelle": "Danemark : 37,5 %",
+     "libelle": "Danemark : 54,8 % en 2026 (37,5 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "Adoption déclarée (au moins un usage), ni intensité, ni productivité. La liste des technologies change entre 2021 et 2025 (ajout de la génération d'images en 2025)."
+     "limite": "Adoption déclarée (au moins un usage), ni intensité, ni productivité. La liste des technologies change entre 2021 et 2025 (ajout de la génération d'images en 2025). 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "probabilité ou estimation publiée par un tiers",
@@ -10428,12 +10428,12 @@
     "qui": "Petites entreprises.",
     "combien": [
      {
-      "grandeur": "Écart en 2025",
-      "valeur": 42.97,
+      "grandeur": "Écart en 2026",
+      "valeur": 45.5,
       "unite": "points",
       "nature": "calcul Bascule",
       "formule": "ref('REF-ORG-IA-TAILLE-FR-GE250-2025')-ref('REF-ORG-IA-TAILLE-FR-10-49-2025')",
-      "note": ""
+      "note": "73,0 % contre 27,5 % ; 43 points en 2025."
      },
      {
       "grandeur": "Écart en 2021",
@@ -10489,18 +10489,18 @@
     {
      "type": "donnée de référence",
      "code": "REF-ORG-IA-TAILLE-FR-GE250-2025",
-     "libelle": "grandes : 58,0 % en 2025",
+     "libelle": "grandes : 73,0 % en 2026 (58,0 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "Adoption déclarée (au moins un usage), ni intensité, ni productivité. La liste des technologies change entre 2021 et 2025 (ajout de la génération d'images en 2025)."
+     "limite": "Adoption déclarée (au moins un usage), ni intensité, ni productivité. La liste des technologies change entre 2021 et 2025 (ajout de la génération d'images en 2025). 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "donnée de référence",
      "code": "REF-ORG-IA-TAILLE-FR-10-49-2025",
-     "libelle": "petites : 15,0 % en 2025, soit 43 points d’écart contre 26 en 2021",
+     "libelle": "petites : 27,5 % en 2026, soit 45,5 points d’écart (15,0 % et 43 points en 2025 ; 26 en 2021)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "Adoption déclarée (au moins un usage), ni intensité, ni productivité. La liste des technologies change entre 2021 et 2025 (ajout de la génération d'images en 2025)."
+     "limite": "Adoption déclarée (au moins un usage), ni intensité, ni productivité. La liste des technologies change entre 2021 et 2025 (ajout de la génération d'images en 2025). 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "donnée de référence",
@@ -12011,8 +12011,8 @@
      "Progression rapide chez les jeunes."
     ],
     "contre": [
-     "Écart de 70 points entre les plus jeunes et les plus âgés.",
-     "Écart de un à trois selon le diplôme.",
+     "Écart de 66 points entre les 16-24 ans et les 65-74 ans (2026 ; 70 en 2025).",
+     "Écart de un à deux et demi selon le diplôme (2026 : 28,3 % contre 72,9 %, 25-64 ans ; un à trois en 2025).",
      "La question porte sur un usage volontaire d’un « outil » : l’IA intégrée peut ne pas être déclarée."
     ],
     "ferait_monter": [
@@ -12058,12 +12058,12 @@
       "note": ""
      },
      {
-      "grandeur": "Écart entre les 16-24 ans et les 65-74 ans",
-      "valeur": 69.88,
+      "grandeur": "Écart entre les 16-24 ans et les 65-74 ans, 2026",
+      "valeur": 65.7,
       "unite": "points",
       "nature": "calcul Bascule",
       "formule": "ref('REF-POU-USAGEIA-EUROSTAT-16-24-2025')-ref('REF-POU-USAGEIA-EUROSTAT-65-74-2025')",
-      "note": ""
+      "note": "84,9 % contre 19,1 % ; 69,9 points en 2025."
      }
     ],
     "quand": "Mesure annuelle.",
@@ -18178,18 +18178,18 @@
     {
      "type": "donnée de référence",
      "code": "REF-IND-IA-C-TANY-FR-2025",
-     "libelle": "16,9 % utilisent au moins une technologie d’IA, contre 7,4 % en 2024",
+     "libelle": "29,8 % utilisent au moins une technologie d’IA en 2026, contre 16,9 % en 2025 et 7,4 % en 2024",
      "organisme_ou_source": "Eurostat / Insee",
      "nature": "donnée observée",
-     "limite": "Usage déclaré d'au moins une technologie (souvent IA générative de texte), pas intensité ni effet ; la hausse 2024-2025 est surtout tirée par l'IA générative : la finalité « production » reste à 3,5 %."
+     "limite": "Usage déclaré d'au moins une technologie (souvent IA générative de texte), pas intensité ni effet ; la hausse 2024-2025 est surtout tirée par l'IA générative : la finalité « production » reste à 3,5 % (2025). 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "donnée de référence",
      "code": "REF-IND-IA-C-TAR-FR-2025",
-     "libelle": "2 % utilisent une IA de déplacement autonome de machines",
+     "libelle": "1,9 % utilisent une IA de déplacement autonome de machines en 2026 (2 % en 2025)",
      "organisme_ou_source": "Eurostat / Insee",
      "nature": "donnée observée",
-     "limite": "Usage déclaré d'au moins une technologie (souvent IA générative de texte), pas intensité ni effet ; la hausse 2024-2025 est surtout tirée par l'IA générative : la finalité « production » reste à 3,5 %."
+     "limite": "Usage déclaré d'au moins une technologie (souvent IA générative de texte), pas intensité ni effet ; la hausse 2024-2025 est surtout tirée par l'IA générative : la finalité « production » reste à 3,5 % (2025). 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "preuve du socle",
@@ -19417,7 +19417,7 @@
     ],
     "contre": [
      "Écart entre enquêtes : la mesure dépend de la question.",
-     "Chez les 55-74 ans peu diplômés, 5 % seulement."
+     "Chez les 55-74 ans peu diplômés, 12 % seulement en 2026 (5 % en 2025)."
     ],
     "ferait_monter": [
      "Chiffre 2026 au-dessus de 10 %."
@@ -20159,12 +20159,12 @@
     "qui": "Habitants des zones rurales.",
     "combien": [
      {
-      "grandeur": "Écart en 2025",
-      "valeur": 18.06,
+      "grandeur": "Écart en 2026",
+      "valeur": 14.9,
       "unite": "points",
       "nature": "calcul Bascule",
       "formule": "ref('REF-POP-IAG-VILLE-2025')-ref('REF-POP-IAG-RURAL-2025')",
-      "note": ""
+      "note": "60,9 % en ville, 46,1 % en zone rurale ; 18,1 points en 2025."
      }
     ],
     "quand": "2026-2027.",
@@ -29679,18 +29679,18 @@
     {
      "type": "donnée de référence",
      "code": "REF-PD-05",
-     "libelle": "25,0 % en 2025",
+     "libelle": "30,7 % en 2026 (25,0 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "technologie (RPA à base d'IA, aide à la décision) et non usage par la direction ; 13,83 % en 2024 ; pour l'ensemble des 10+ : 4,48 % (déjà au socle, E850)"
+     "limite": "technologie (RPA à base d'IA, aide à la décision) et non usage par la direction ; 13,83 % en 2024 ; pour l'ensemble des 10+ : 4,48 % en 2025 (déjà au socle, E850). 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "donnée de référence",
      "code": "REF-PD-06",
-     "libelle": "3,4 % pour les 10 à 49 personnes",
+     "libelle": "5,8 % pour les 10 à 49 personnes en 2026 (3,4 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "écart de taille d'un facteur 7 avec les 250+"
+     "limite": "écart de taille d’un facteur 5,3 avec les 250+ en 2026 (7 en 2025). 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "probabilité ou estimation publiée par un tiers",
@@ -32934,10 +32934,10 @@
     {
      "type": "donnée de référence",
      "code": "REF-PCV-08",
-     "libelle": "18,2 % des entreprises françaises utilisent au moins une technologie d’IA",
+     "libelle": "31,3 % des entreprises françaises utilisent au moins une technologie d’IA en 2026 (18,2 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "Sert de repère : l'usage pour le marketing ou les ventes n'est qu'une partie de cet ensemble."
+     "limite": "Sert de repère : l'usage pour le marketing ou les ventes n'est qu'une partie de cet ensemble. 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "donnée de référence",
@@ -33062,10 +33062,10 @@
     {
      "type": "donnée de référence",
      "code": "REF-PCV-08",
-     "libelle": "18,2 % des entreprises utilisent une technologie d’IA",
+     "libelle": "31,3 % des entreprises utilisent une technologie d’IA en 2026 (18,2 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "Sert de repère : l'usage pour le marketing ou les ventes n'est qu'une partie de cet ensemble."
+     "limite": "Sert de repère : l'usage pour le marketing ou les ventes n'est qu'une partie de cet ensemble. 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     }
    ],
    "ce_qui_reste_inconnu": "Usage réel."
@@ -33676,7 +33676,7 @@
     {
      "type": "donnée de référence",
      "code": "REF-PMC-008",
-     "libelle": "37 % des personnes utilisent une IA générative",
+     "libelle": "54,6 % des 16-74 ans utilisent une IA générative en 2026 (37,5 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
      "limite": "Usage déclaré de l'IA générative, pas part des recherches passant par un assistant ; pas de série 2024 dans l'extrait."
@@ -35104,12 +35104,12 @@
     "qui": "Contrôleurs qualité, opérateurs.",
     "combien": [
      {
-      "grandeur": "Rapport d’usage entre grandes entreprises et petites",
-      "valeur": 6.69,
+      "grandeur": "Rapport d’usage entre grandes entreprises et petites, 2026",
+      "valeur": 5.1,
       "unite": "fois",
       "nature": "calcul Bascule",
       "formule": "ref('REF-PPO-IA-TIR-GE250-FR-2025')/ref('REF-PPO-IA-TIR-10-49-FR-2025')",
-      "note": "Tous secteurs."
+      "note": "25,5 % contre 5,0 %, tous secteurs ; 6,7 fois en 2025."
      }
     ],
     "quand": "2026-2027.",
@@ -35143,10 +35143,10 @@
     {
      "type": "donnée de référence",
      "code": "REF-PPO-IA-TIR-C-FR-2025",
-     "libelle": "2,9 % en 2025",
+     "libelle": "5,1 % en 2026 (2,9 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "Proxy du contrôle qualité par vision, non spécifique. UE-27 : 3,14 % en 2025. Part d'entreprises (pas de salariés ni d'intensité d'usage) ; déclaratif ; pas de distinction maintenance / contrôle qualité / ordonnancement à l'intérieur de la finalité « processus de production »."
+     "limite": "Proxy du contrôle qualité par vision, non spécifique. UE-27 : 5,4 % en 2026 (3,14 % en 2025). Valeur française 2025 estimée par Eurostat dans le jeu 2026. Part d'entreprises (pas de salariés ni d'intensité d'usage) ; déclaratif ; pas de distinction maintenance / contrôle qualité / ordonnancement à l'intérieur de la finalité « processus de production ». 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "donnée de référence",
@@ -35159,10 +35159,10 @@
     {
      "type": "donnée de référence",
      "code": "REF-PPO-IA-TIR-GE250-FR-2025",
-     "libelle": "19,4 % pour les entreprises de 250 salariés ou plus, tous secteurs",
+     "libelle": "25,5 % pour les entreprises de 250 salariés ou plus en 2026, tous secteurs (19,4 % en 2025) ; 10-49 salariés : 5,0 % (2,9 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "Tous secteurs ; usage non limité au contrôle qualité. 10-49 salariés : 2,9 %."
+     "limite": "Tous secteurs ; usage non limité au contrôle qualité. 10-49 salariés : 2,9 % en 2025. 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     }
    ],
    "ce_qui_reste_inconnu": "Rebuts et faux rejets."
@@ -35425,10 +35425,10 @@
     {
      "type": "donnée de référence",
      "code": "REF-PPO-IA-TML-C-FR-2025",
-     "libelle": "3,7 % en 2025",
+     "libelle": "5,6 % en 2026 (3,7 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "Technique utilisée pour la maintenance prédictive et la prévision, mais aussi pour d'autres usages (ventes, finance). Part d'entreprises (pas de salariés ni d'intensité d'usage) ; déclaratif ; pas de distinction maintenance / contrôle qualité / ordonnancement à l'intérieur de la finalité « processus de production »."
+     "limite": "Technique utilisée pour la maintenance prédictive et la prévision, mais aussi pour d'autres usages (ventes, finance). Part d'entreprises (pas de salariés ni d'intensité d'usage) ; déclaratif ; pas de distinction maintenance / contrôle qualité / ordonnancement à l'intérieur de la finalité « processus de production ». 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "donnée de référence",
@@ -36777,10 +36777,10 @@
     {
      "type": "donnée de référence",
      "code": "REF-PSC-14",
-     "libelle": "38,7 % des grandes entreprises utilisent la génération de langage",
+     "libelle": "51,6 % des grandes entreprises utilisent la génération de langage en 2026 (38,7 % en 2025)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
-     "limite": "Technologie toutes finalités confondues : ne mesure pas l’usage pour répondre aux clients"
+     "limite": "Technologie toutes finalités confondues : ne mesure pas l’usage pour répondre aux clients. 2026 : champ NACE Rev. 2.1 ; comparaison avec 2025 à lire avec prudence."
     },
     {
      "type": "donnée de référence",
