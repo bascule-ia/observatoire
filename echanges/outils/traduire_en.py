@@ -19,6 +19,7 @@ Principe (proposition du 7/12/2026, fil « Traduire intégralement Bascule IA en
 Le script ne touche ni aux balises, ni aux classes, ni aux scripts : la présentation est inchangée.
 """
 import argparse
+import functools
 import html
 import json
 import pathlib
@@ -84,6 +85,21 @@ def traduire_texte(n, fr_en, rempl, motifs, prof=0):
 LIEN_EXTERNE = re.compile(r'<a\b[^>]*href=["\']https?://(?!(?:www\.)?bascule-ia\.org)', re.I)
 
 
+@functools.lru_cache(maxsize=None)
+def annotations():
+    a = json.loads(MEMOIRE.read_text(encoding='utf-8')).get('annotations', {})
+    return sorted(a.items(), key=lambda x: -len(x[0]))
+
+
+def annoter(brut):
+    """Traduit nos annotations de référence (mémoire, section « annotations »), y compris dans le texte
+    d'un lien externe ; le titre du document reste dans sa langue."""
+    s = t = html.unescape(brut)
+    for fr, en in annotations():
+        t = t.replace(fr, en)
+    return brut if t == s else html.escape(t, quote=False)
+
+
 def traduire_page(texte, fr_en, rempl, motifs, manquants, page):
     def cherche(brut):
         n = norm(brut)
@@ -113,6 +129,7 @@ def traduire_page(texte, fr_en, rempl, motifs, manquants, page):
                 balise = ATTR.sub(attr, balise)
             sortie.append(balise)
             continue
+        brut = annoter(brut)
         t = None if externe else cherche(brut)
         if t is None:
             sortie.append(brut)

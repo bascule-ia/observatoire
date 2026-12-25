@@ -6,7 +6,7 @@ enqk:'Enquête · 4 chapitres',enqt:'Où sont passés les débutants ?',enqp:'Ce
 enq1:'Métiers les plus exposés',enqv1:'−28 %',enq2:'Moins exposés',enqv2:'−8 %',enq3:'Embauches en CDI des 21-29 ans depuis fin 2022',enqu:'/enquetes/premier-emploi',
 pc:' %',dp:' : ',un2:'1 chance sur 2',mois:['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'],
 mots:p=>{if(p>=95)return 'quasi certain';if(p<=5)return 'très peu probable';const n=Math.round(p/10);return n<=1?'environ 1 chance sur 10':'environ '+n+' chances sur 10'},
-evu:'/evenements/',metu:'/data/metiers.json',tout:'Tout',dujour:'Événement du jour',constate:'déjà constaté, poursuite estimée',estim:'estimation',
+evu:'/evenements/',metu:'/data/metiers.json',tout:'Tout chiffré',dujour:'Événement du jour',constate:'déjà constaté, poursuite estimée',estim:'estimation',
 issue:'Issue la plus probable : ',onsaura:'On saura :',conf:'Confiance :',sources:'Sources et limites →',garde:'★ Gardé',garder:'☆ Garder',hasard:'Un autre au hasard',
 explorer:t=>'Explorer « '+t+' » pas à pas',pro:'Estimation de Claude, modèle d’IA, non calibrée.',virg:n=>String(n).replace('.',','),
 niv:['non exposé','exposition minimale','exposé, niveau 1 sur 4','exposé, niveau 2 sur 4','exposé, niveau 3 sur 4','exposé, niveau 4 sur 4'],
