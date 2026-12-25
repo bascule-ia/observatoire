@@ -26,7 +26,7 @@ const serveur = http.createServer((q, r) => {
     const o = await nav.newPage({ viewport: { width: w, height: h } });
     const soucis = [];
     o.on('pageerror', e => soucis.push('erreur JS : ' + e.message));
-    o.on('response', x => { if (x.status() >= 400 && x.url().startsWith(base) && !/\/(api\/|general\/|session|favicon)/.test(x.url())) soucis.push(x.status() + ' ' + x.url().slice(base.length)); });
+    o.on('response', x => { if (x.status() >= 400 && x.url().startsWith(base) && !/^\/(api\/|general\/|session$|favicon)/.test(new URL(x.url()).pathname)) soucis.push(x.status() + ' ' + x.url().slice(base.length)); });
     const rep = await o.goto(base + page, { waitUntil: 'load' });
     if (rep && rep.status() >= 400) soucis.push('page ' + rep.status());
     await o.waitForTimeout(1500);
