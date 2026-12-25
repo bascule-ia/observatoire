@@ -1,0 +1,117 @@
+<!doctype html><html lang="[[fr||en]]" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="Clément RICHIN"><meta name="robots" content="noindex"><meta name="description" content="[[Choisissez votre histoire avec l'IA : ses chances et les leviers pour y arriver.||Choose your story with AI: its chances and the levers to get there.]]"><title>[[Votre histoire · Bascule IA||Your story · Bascule IA]]</title><link data-bascule-charte rel="stylesheet" href="/bascule-charte.css?v=20261213a">
+<style>
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.15;margin:8px 0}
+h2{font-size:clamp(22px,4.5vw,30px);line-height:1.2;margin:28px 0 4px}
+h2:focus{outline:none}
+.muted{color:var(--muted)}
+.ligne{display:flex;margin:24px 0 0;padding:0;list-style:none}
+.ligne li{flex:1;position:relative;text-align:center}
+.ligne li::before{content:"";position:absolute;top:21px;left:0;right:0;height:2px;background:var(--line)}
+.ligne li:first-child::before{left:50%}.ligne li:last-child::before{right:50%}
+.ligne button{position:relative;width:28px;height:28px;margin:8px 0;border-radius:50%;border:2px solid var(--line);background:var(--sheet);color:var(--muted);font:700 13px var(--f-body);cursor:pointer;padding:0}
+.ligne button.fait{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.ligne button[aria-current=step]{background:var(--accent);border-color:var(--accent);color:#fff}
+.option{border-top:1px solid var(--line);padding:18px 0}
+.option h3{margin:0;font-size:20px;line-height:1.3}
+.option p{margin:4px 0 10px}
+.chance{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:0 0 12px}
+.points{display:inline-flex;gap:3px}
+.points i{width:12px;height:12px;border-radius:50%;background:linear-gradient(90deg,var(--accent) var(--r),var(--soft) var(--r));box-shadow:inset 0 0 0 1px var(--accent)}
+.choix{display:flex;flex-wrap:wrap;gap:8px}
+.b{font:700 15px var(--f-body);border:1.5px solid var(--accent);border-radius:99px;background:var(--sheet);color:var(--accent);padding:9px 18px;cursor:pointer;text-decoration:none;display:inline-block}
+.b[aria-pressed=true],.b.plein{background:var(--accent);color:#fff}
+.b.gris{border-color:var(--line);color:var(--ink)}
+details{margin-top:10px}summary{cursor:pointer;color:var(--accent)}
+details h4{margin:14px 0 2px;font-size:15px}
+details p,details ul{margin:2px 0}ul{padding-left:20px}
+.suite{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:18px;margin-top:4px}
+.recit{list-style:none;padding:0;margin:20px 0 0;border-left:3px solid var(--accent)}
+.recit>li{padding:0 0 22px 18px}
+.recit b.q{display:block;font-size:14px;color:var(--muted);font-weight:400}
+.recit .phrase{font-size:19px;line-height:1.45;margin:2px 0 6px}
+</style></head><body data-bascule-page="document">
+<header class="bascule-header"><nav class="bascule-nav" aria-label="[[Navigation principale||Main navigation]]"><a class="bascule-logo" href="[[/||/en]]">Bascule<b>IA</b></a><a class="bascule-auteur" href="[[/qui-je-suis||/en/about]]">[[par||by]] Clément RICHIN</a><ul><li><a href="[[/||/en]]">[[Explorer||Explore]]</a></li><li><a href="[[/histoire||/en/histoire]]" aria-current="page">[[Votre histoire||Your story]]</a></li><li><a href="[[/demarche||/en/demarche]]">[[La démarche||The approach]]</a></li><li><a href="[[/bibliotheque||/en/bibliotheque]]">[[Bibliothèque||Library]]</a></li></ul><div>[[<b>FR</b> / <a href="/en/histoire" lang="en" id="autre">EN</a>||<a href="/histoire" lang="fr" id="autre">FR</a> / <b>EN</b>]]</div></nav></header>
+<main id="vue"></main>
+<noscript><main><p>[[Cette page a besoin de JavaScript. Tous les futurs sont dans la <a href="/bibliotheque">bibliothèque</a>.||This page needs JavaScript. All futures are in the <a href="/en/bibliotheque">library</a>.]]</p></main></noscript>
+<footer class="bascule-pied"><p>[[Textes et données||Texts and data]] : <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> · Code : MIT · Clément RICHIN</p></footer>
+<script type="application/json" id="d">__DONNEES__</script>
+<script>
+(()=>{
+const D=JSON.parse(document.getElementById('d').textContent), N=D.length, vue=document.getElementById('vue');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let pas=-1, crois=Array(N).fill(null), veux=Array(N).fill(null), auto=false;
+const opt=(i,id)=>D[i].o.find(o=>o.id===id);
+const pc=p=>Math.round(p*100)+'[[ %||%]]';
+const sur10=p=>{if(p<0.1)return '[[moins de 1 chance sur 10||less than 1 chance in 10]]';const x=Math.round(p*100)/10, n=x%1===0.5?Math.floor(x)+'[[ à || to ]]'+Math.ceil(x):String(Math.round(x));return '[[environ ||about ]]'+n+'[[ chance'+(x>=1.5?'s':'')+' sur 10|| in 10]]'};
+const points=p=>'<span class="points" aria-hidden="true">'+Array.from({length:10},(_,i)=>'<i style="--r:'+Math.round(Math.max(0,Math.min(1,p*10-i))*100)+'%"></i>').join('')+'</span>';
+const chance=(o,y)=>'<div class="chance">'+points(o.p)+'<span><strong>'+sur10(o.p)+'</strong> <span class="muted">('+pc(o.p)+') [[d’ici fin||by the end of]] '+y+'</span></span></div>';
+const liste=a=>'<ul>'+a.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
+
+function fiche(o){
+  const annees=Object.entries(o.h).map(([a,p])=>a+' : '+pc(p)).join(' · ');
+  return '<h4>[[Ce qui doit se passer précisément||Exactly what has to happen]]</h4><p>'+esc(o.ev)+'</p><h4>[[Les chances dans le temps||The chances over time]]</h4><p>'+annees+'</p><h4>[[Pourquoi ce chiffre||Why this figure]]</h4><p>'+esc(o.why)+'</p><h4>[[Ce qui la rapprocherait||What would bring it closer]]</h4><p>'+esc(o.up)+'</p><h4>[[Ce qui l’éloignerait||What would push it away]]</h4><p>'+esc(o.down)+'</p><h4>[[Qui peut agir||Who can act]]</h4>'+liste(o.who)+'<p><a href="'+o.url+'">[[La fiche complète et ses sources||Full file and sources]]</a></p>';
+}
+const ligne=()=>'<ol class="ligne" aria-label="[[Les chapitres||Chapters]]">'+D.map((c,i)=>'<li><button data-va="'+i+'" class="'+(crois[i]||veux[i]?'fait':'')+'"'+(i===pas?' aria-current="step"':'')+' aria-label="'+esc(c.q)+'">'+(i+1)+'</button></li>').join('')+'<li><button data-va="'+N+'"'+(pas===N?' aria-current="step"':'')+' aria-label="[[Votre histoire||Your story]]">★</button></li></ol>';
+
+function accueil(){
+  return '<p class="muted">[[Votre histoire avec l’IA||Your story with AI]]</p><h1>[[Plusieurs futurs sont possibles. Lequel est le vôtre ?||Several futures are possible. Which one is yours?]]</h1><p>[['+N+' questions. À chacune, dites le chemin auquel <strong>vous croyez</strong> et celui que <strong>vous voulez</strong>. Vous voyez ses chances, puis les leviers pour y arriver.||'+N+' questions. For each one, say which path <strong>you believe in</strong> and which one <strong>you want</strong>. You see its chances, then the levers to get there.]]</p><p class="muted">[[Les chances sont des jugements de Claude, une IA, argumentés et révisables. Ce ne sont pas des mesures. Vos réponses restent sur votre appareil.||The chances are reasoned, revisable judgments by Claude, an AI. They are not measurements. Your answers stay on your device.]]</p><p><button class="b plein" data-va="0">[[Commencer mon histoire||Start my story]]</button> <button class="b gris" data-probable>[[Voir l’histoire la plus probable||See the most likely story]]</button></p>';
+}
+function chapitre(i){
+  const c=D[i];
+  return ligne()+'<h2 tabindex="-1">'+esc(c.q)+'</h2><p class="muted">[[Chances d’ici fin||Chances by the end of]] '+c.y+'[[. Ces chemins ne s’excluent pas tous : choisissez celui qui compte dans votre histoire.||. These paths do not all exclude each other: pick the one that matters in your story.]]</p>'+c.o.map(o=>'<section class="option"><h3>'+esc(o.t)+'</h3><p>'+esc(o.s)+'</p>'+chance(o,c.y)+'<div class="choix"><button class="b" data-c="'+o.id+'" aria-pressed="'+(crois[i]===o.id)+'">[[J’y crois||I believe it]]</button><button class="b" data-v="'+o.id+'" aria-pressed="'+(veux[i]===o.id)+'">[[Je la veux||I want it]]</button></div><details><summary>[[Chances et leviers||Chances and levers]]</summary>'+fiche(o)+'</details></section>').join('')+'<div class="suite"><button class="b gris" data-va="'+(i-1)+'">[[Retour||Back]]</button><button class="b plein" data-va="'+(i+1)+'">'+(i===N-1?'[[Voir mon histoire||See my story]]':'[[Suite||Next]]')+'</button></div>';
+}
+function recit(choix){
+  return '<ol class="recit">'+D.map((c,i)=>{const o=choix[i]&&opt(i,choix[i]);return o?'<li><b class="q">'+esc(c.q)+' · '+c.y+'</b><p class="phrase">'+esc(o.s)+'</p>'+chance(o,c.y)+'</li>':''}).join('')+'</ol>';
+}
+function fin(){
+  const a=crois.some(Boolean), b=veux.some(Boolean);
+  let h=ligne()+'<h2 tabindex="-1">[[Votre histoire||Your story]]</h2>';
+  if(!a&&!b) return h+'<p>[[Vous n’avez encore rien choisi.||You have not picked anything yet.]]</p><p><button class="b plein" data-va="0">[[Commencer||Start]]</button></p>';
+  h+='<p class="muted">[[Chaque chapitre garde sa propre chance. On ne les multiplie pas : personne ne sait encore comment ces événements dépendent les uns des autres.||Each chapter keeps its own chance. We do not multiply them: nobody yet knows how these events depend on one another.]]</p>';
+  if(a){
+    const rares=D.filter((c,i)=>crois[i]&&opt(i,crois[i]).p<0.2).length;
+    h+='<h2>'+(auto?'[[La plus probable parmi ces chemins||The most likely among these paths]]':'[[Ce que vous croyez||What you believe]]')+'</h2>'+(rares&&!auto?'<p>[[Dont '+rares+' chemin'+(rares>1?'s':'')+' que l’observatoire juge peu probable'+(rares>1?'s':'')+' (moins de 2 chances sur 10).||Including '+rares+' path'+(rares>1?'s':'')+' the observatory rates as unlikely (under 2 in 10).]]</p>':'')+recit(crois);
+  }
+  if(b){
+    h+='<h2>[[Ce que vous voulez, et comment y arriver||What you want, and how to get there]]</h2>';
+    D.forEach((c,i)=>{const o=veux[i]&&opt(i,veux[i]); if(!o) return;
+      const autre=crois[i]&&crois[i]!==o.id&&opt(i,crois[i]);
+      h+='<section class="option"><h3>'+esc(o.t)+'</h3>'+chance(o,c.y)+(autre?'<p>[[Vous croyez plutôt à||You rather expect]] « '+esc(autre.t)+' » ('+pc(autre.p)+').</p>':crois[i]===o.id?'<p>[[C’est aussi ce que vous croyez.||It is also what you believe.]]</p>':'')+'<details open><summary>[[Les leviers||The levers]]</summary><h4>[[Qui peut agir||Who can act]]</h4>'+liste(o.who)+'<h4>[[Les signes qu’on s’en rapproche||Signs it is getting closer]]</h4><p>'+esc(o.up)+'</p>'+(autre?'<h4>[[Ce qui éloignerait « ||What would push away “]]'+esc(autre.t)+'[[ »||”]]</h4><p>'+esc(autre.down)+'</p>':'')+'<p><a href="'+o.url+'">[[La fiche complète et ses sources||Full file and sources]]</a></p></details></section>';
+    });
+  } else h+='<p>[[Revenez sur un chapitre et touchez « Je la veux » pour voir les leviers.||Go back to a chapter and tap “I want it” to see the levers.]]</p>';
+  return h+'<p class="choix" style="margin-top:24px"><button class="b plein" data-lien>[[Copier le lien de mon histoire||Copy the link to my story]]</button><button class="b gris" data-zero>[[Recommencer||Start again]]</button></p>';
+}
+const code=a=>a.map(x=>x?x.slice(3):'').join('.');
+function etat(){return pas<0?'':'#p='+pas+'&c='+code(crois)+'&v='+code(veux)+(auto?'&a=1':'')}
+function lire(){
+  const q=new URLSearchParams(location.hash.slice(1));
+  const dec=s=>D.map((c,i)=>{const x='SC-'+((s||'').split('.')[i]||'');return opt(i,x)?x:null});
+  auto=q.has('a');crois=dec(q.get('c'));veux=dec(q.get('v'));
+  const p=parseInt(q.get('p'),10);pas=p>=0&&p<=N?p:-1;
+}
+function rendre(monter){
+  vue.innerHTML=pas<0?accueil():pas===N?fin():chapitre(pas);
+  history.replaceState(null,'',etat()||location.pathname);
+  const l=document.getElementById('autre'); l.href=l.getAttribute('href').split('#')[0]+etat();
+  if(monter){scrollTo(0,0);vue.querySelector('h2')?.focus({preventScroll:true})}
+}
+vue.addEventListener('click',e=>{
+  const t=e.target.closest('button'); if(!t) return;
+  const d=t.dataset;
+  if(d.va!==undefined){pas=Number(d.va);return rendre(true)}
+  if(d.c||d.v){
+    const liste=d.c?crois:veux, id=d.c||d.v;
+    liste[pas]=liste[pas]===id?null:id;if(d.c)auto=false;
+    vue.querySelectorAll(d.c?'[data-c]':'[data-v]').forEach(b=>b.setAttribute('aria-pressed',(d.c?b.dataset.c:b.dataset.v)===liste[pas]));
+    vue.querySelector('.ligne [data-va="'+pas+'"]').classList.toggle('fait',!!(crois[pas]||veux[pas]));
+    return history.replaceState(null,'',etat());
+  }
+  if(d.probable!==undefined){crois=D.map(c=>c.o.reduce((a,b)=>b.p>a.p?b:a).id);auto=true;pas=N;return rendre(true)}
+  if(d.zero!==undefined){crois=crois.map(()=>null);veux=veux.map(()=>null);auto=false;pas=-1;return rendre(true)}
+  if(d.lien!==undefined) navigator.clipboard.writeText(location.href).then(()=>t.textContent='[[Lien copié||Link copied]]',()=>t.textContent='[[Copiez l’adresse de la page||Copy the page address]]');
+});
+addEventListener('hashchange',()=>{lire();rendre(true)});
+lire();rendre();
+})();
+</script></body></html>
