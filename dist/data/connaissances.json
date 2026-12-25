@@ -65,7 +65,8 @@
    "MONDE-2026-12-25-H",
    "MONDE-2026-12-25-I",
    "MONDE-2026-12-25-J",
-   "MONDE-2026-12-25-K"
+   "MONDE-2026-12-25-K",
+   "MONDE-2026-12-25-L"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -601,6 +602,14 @@
     "objet": "Passe du 25/12/2026, lot j : Thaïlande, santé, éducation, valeurs actualisées et fiches corrigées.",
     "controle_des_passages": {
      "passage retrouvé": 18
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "famille": "MONDE-2026-12-25-L",
+    "objet": "Passe du 25/12/2026, lot k : électricité des services de données en Chine.",
+    "controle_des_passages": {
+     "passage retrouvé": 6
     }
    }
   ]
@@ -21873,6 +21882,32 @@
    "date_derniere_verification": "2026-12-25",
    "familles_de_veille": "MONDE-2026-12-25-K",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0833",
+   "titre": "2026年1-10月份全社会用电量同比增长3.7%",
+   "auteurs": "国家能源局",
+   "institutions": "国家能源局 (Administration nationale de l'énergie)",
+   "date_publication": "2026-11-23",
+   "url": "https://www.nea.gov.cn/20261123/c7b24ed8e9f84139bfdb5dc4a37325e2/c.html",
+   "doi": "",
+   "type": "statistique officielle",
+   "langue": "chinois",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Consommation électrique par secteur, cumul janvier-octobre et mois d'octobre 2026 ; méthode de relevé non décrite dans le communiqué.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Janvier-octobre 2026 : services de données Internet 89,2 TWh (+40,8 % sur un an) ; consommation totale 8 944,2 TWh (+3,7 %). Octobre : 9,9 TWh (+34,7 %).",
+   "limites_methodologiques": "La catégorie « services de données Internet » n'isole pas l'IA, et le communiqué ne dit pas si elle couvre toute l'électricité des centres de calcul. Novembre est déjà en base (dépêche Xinhua du 19/12) : ce document apporte le cumul et la page primaire d'octobre.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055",
+   "statut_acces": "acquis (page primaire lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-25",
+   "familles_de_veille": "MONDE-2026-12-25-L",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -36879,6 +36914,39 @@
    "nature": "mesuré",
    "passage": "In the third quarter of 2026, the employment rate of people aged 20-64 in the EU stood at 76.4%, stable compared with the previous quarter.",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0833",
+   "grandeur": "électricité des services de données Internet",
+   "valeur": 89.2,
+   "unite": "TWh",
+   "territoire": "Chine",
+   "periode": "janvier-octobre 2026",
+   "nature": "mesuré",
+   "passage": "充换电服务业、互联网数据服务用电量分别为1500亿、892亿千瓦时，增速分别达到55.9%、40.8%。",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0833",
+   "grandeur": "croissance sur un an de cette consommation",
+   "valeur": 40.8,
+   "unite": "%",
+   "territoire": "Chine",
+   "periode": "janvier-octobre 2026",
+   "nature": "mesuré",
+   "passage": "充换电服务业、互联网数据服务用电量分别为1500亿、892亿千瓦时，增速分别达到55.9%、40.8%。",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0833",
+   "grandeur": "consommation électrique totale",
+   "valeur": 8944.2,
+   "unite": "TWh",
+   "territoire": "Chine",
+   "periode": "janvier-octobre 2026",
+   "nature": "mesuré",
+   "passage": "1-10月，全社会用电量累计89442亿千瓦时，同比增长3.7%。",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -45587,6 +45655,12 @@
    "scenario": "SC-080",
    "lien": "renforce",
    "explication": "Petit essai : un tuteur structuré fait mieux que l'IA grand public seule."
+  },
+  {
+   "document": "DOC-VEI-0833",
+   "scenario": "SC-055",
+   "lien": "nuance",
+   "explication": "Les services de données croissent vite mais restent environ 1 % du total ; la part de l'IA n'est pas isolée."
   }
  ],
  "acteurs_connaissances": [
