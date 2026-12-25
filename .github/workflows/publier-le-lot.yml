@@ -35,6 +35,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TOUT: ${{ inputs.tout }}
+          REPERES_PRIVES: ${{ secrets.REPERES_PRIVES }}
         run: |
           set -euo pipefail
           jour=$(TZ=Europe/Paris date +%F)
@@ -57,7 +58,9 @@ jobs:
             # Contrôles pris sur main : un lot ne peut pas les assouplir lui-même.
             git checkout -q -B essai origin/main
             cp echanges/outils/verifier_lot.py "$RUNNER_TEMP/verifier_lot.py"
+            cp echanges/outils/controle_donnees.py "$RUNNER_TEMP/controle_donnees.py"
             if python3 -B "$RUNNER_TEMP/verifier_lot.py" origin/main "origin/$branche" \
+               && python3 -B "$RUNNER_TEMP/controle_donnees.py" origin/main "origin/$branche" \
                && git merge -q --no-ff "origin/$branche" -m "Lot de veille du $date_lot" \
                && node check-v13.cjs && node check-horizontal.cjs \
                && git push -q origin HEAD:main; then

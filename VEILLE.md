@@ -32,12 +32,22 @@ La veille **sourcée et vérifiée**, en **français et en anglais**, **quand el
 
 Attend le oui de Clément, **hors du lot**, sur une branche qui ne commence pas par `veille/` : tout changement de probabilité, toute nouvelle hypothèse, tout nouveau scénario. `echanges/outils/verifier_lot.py` refuse un lot qui en contient ; c'est un filet, la règle prime.
 
+## Aucune donnée personnelle ni de client : avant chaque envoi
+
+Ce dépôt est public : **une branche poussée est déjà publiée**, le contrôle se fait donc avant `git push`.
+
+- Une fois par clone : `git config core.hooksPath .githooks`. L'envoi est alors refusé si le contrôle échoue.
+- À la main : `python3 -B echanges/outils/controle_donnees.py` (ajouter `--reperes <liste privée>` ; la liste est dans le dépôt privé CAP, jamais ici).
+- Chaque commit de la branche est relu : retirer une donnée par un commit suivant ne suffit pas, elle reste publique dans l'historique. Il faut repartir d'une branche propre.
+- La machine ne voit que des formes (adresses, numéros, clés, chemins, liste de noms). Relire aussi ce qui est ajouté : aucun nom de client ou de proche, aucune situation reconnaissable, aucun extrait d'échange privé.
+- Un refus se corrige dans le contenu, jamais en assouplissant le contrôle. Une adresse institutionnelle légitime s'ajoute à `PUBLIQUES`, dans une demande à part.
+
 ## 4. Verser une information
 
 1. Vérifier la source primaire, et que ce n'est pas déjà là (`dist/data/scenarios-actifs.json`, `referentiel/scenarios-top100.json`, `dist/exports-v13/documents.csv`). Enrichir, ne jamais doubler.
 2. Chercher à l'échelle mondiale. Montrer le positif et le négatif ; « non mesuré » si non mesuré. Ne jamais afficher de bloc vide. L'ancienne valeur reste à l'historique.
 3. Page FR, puis les mêmes textes en EN. Modèle : un dossier récent de `echanges/entrants/veille-*/` (scripts d'intégration et `pages_en.py`). Ne pas lancer `echanges/outils/langues_en.py` sur tout le dépôt : il supprime des pages EN à la moindre phrase manquante.
 4. Si `dist/data/scenarios.json` change, recalculer `canonical_sha256` (fins de ligne CRLF → LF) dans `dist/data/evaluations.json`.
-5. Contrôler : `node check-v13.cjs && node check-horizontal.cjs`, puis `python3 -B echanges/outils/verifier_lot.py`.
+5. Contrôler : `node check-v13.cjs && node check-horizontal.cjs`, puis `python3 -B echanges/outils/verifier_lot.py` et `python3 -B echanges/outils/controle_donnees.py`.
 
 Toute hypothèse ou tout scénario validé porte le chemin complet, FR et EN : probabilités par horizon (jugement révisable, avec ce qui les ferait bouger), liens avec les autres sujets et retour depuis leurs fiches, « qui peut agir », signaux et sources vérifiées.
