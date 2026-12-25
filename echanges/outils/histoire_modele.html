@@ -23,8 +23,8 @@ input{box-sizing:border-box;width:100%;font:17px var(--f-body);padding:13px;bord
 .fourche{scroll-margin-top:8px}
 svg{display:block;width:100%;height:74px;overflow:visible;margin-top:8px}
 path{fill:none;stroke:var(--accent);stroke-opacity:.28;stroke-linecap:round;vector-effect:non-scaling-stroke}
-path.pris{stroke-opacity:1}path.oui{stroke:var(--oui)}path.non{stroke:var(--non);stroke-dasharray:5 7;stroke-opacity:.8}
-.noeuds{display:flex;align-items:flex-start;margin-top:-2px}
+path.oui{stroke:var(--oui);stroke-opacity:1}path.subi{stroke:var(--non);stroke-opacity:1}path.non{stroke:var(--non);stroke-linecap:butt;stroke-dasharray:4 7;stroke-opacity:.55}
+.noeuds{position:relative;display:flex;align-items:flex-start;margin-top:-2px}
 .noeud{flex:1;min-width:0;border:0;background:none;padding:0 2px;text-align:center}
 .rond{position:relative;display:grid;place-items:center;width:62px;height:62px;margin:0 auto;border-radius:50%;background:conic-gradient(var(--accent) var(--p),var(--soft) 0)}
 .rond::before{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--sheet)}
@@ -32,8 +32,16 @@ path.pris{stroke-opacity:1}path.oui{stroke:var(--oui)}path.non{stroke:var(--non)
 .marque{position:absolute;right:-5px;top:-5px;width:23px;height:23px;border-radius:50%;color:#fff;font:700 14px/23px var(--f-body)}
 .noeud strong{display:block;font-size:19px;margin-top:4px}
 .noeud span.nom{display:block;font-size:12.5px;line-height:1.25;hyphens:auto}
-.noeud.pris .rond{box-shadow:0 0 0 4px var(--accent)}.noeud.pris span.nom{font-weight:700}
-.noeud.non .rond{filter:grayscale(1);opacity:.65}
+.noeud.vu .rond{box-shadow:0 0 0 4px var(--ink)}.noeud.vu span.nom{font-weight:700}
+.noeud.oui .rond{box-shadow:0 0 0 4px var(--oui)}.noeud.oui span.nom{font-weight:700}
+.noeud.non{color:var(--muted)}.noeud.non .rond{background:conic-gradient(var(--muted) var(--p),var(--soft) 0)}.noeud.non em{filter:grayscale(1);opacity:.45}.noeud.non span.nom{text-decoration:line-through}
+.panneau.oui{border-color:var(--oui)}.panneau.oui::before{border-color:var(--oui)}
+.panneau.non{border-color:var(--non)}.panneau.non::before{border-color:var(--non)}
+.verdict{font-size:18px;line-height:1.35;margin:0 0 12px}
+.autre{display:flex;width:100%;align-items:center;gap:10px;text-align:left;border:1.5px solid var(--accent);background:var(--sheet);border-radius:14px;padding:11px 12px;margin:7px 0;font-size:16px;font-weight:700}
+.autre em{font-style:normal;font-size:24px}.autre span{flex:1}
+.lien{border:0;background:none;color:var(--accent);text-decoration:underline;padding:8px 0;font-size:15px}
+.pas{padding:12px 0;border-top:1px solid var(--line)}.pas:first-of-type{border-top:0}.pas p{margin:2px 0}
 .consigne{text-align:center;margin:6px 0 0}
 .panneau{position:relative;background:var(--sheet);border:2px solid var(--accent);border-radius:20px;padding:14px;margin:16px 0 4px}
 .panneau::before{content:"";position:absolute;top:-9px;left:var(--x);width:14px;height:14px;margin-left:-7px;background:var(--sheet);border:solid var(--accent);border-width:2px 0 0 2px;transform:rotate(45deg)}
@@ -44,8 +52,7 @@ path.pris{stroke-opacity:1}path.oui{stroke:var(--oui)}path.non{stroke:var(--non)
 .deux{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:14px 0}
 .deux button{border:1.5px solid var(--line);border-radius:14px;background:var(--sheet);padding:10px 2px;font-weight:700;font-size:13px}
 .deux button span{margin-right:6px}
-.deux [data-oui][aria-pressed=true]{background:var(--oui);border-color:var(--oui);color:#fff}
-.deux [data-non][aria-pressed=true]{background:var(--non);border-color:var(--non);color:#fff}
+.deux [data-oui]{color:var(--oui);border-color:var(--oui)}.deux [data-non]{color:var(--non);border-color:var(--non)}
 .option{display:flex;gap:10px;background:var(--soft);border-radius:14px;padding:11px 12px;margin:7px 0;font-size:15px;line-height:1.4}
 .option b{color:var(--accent)}
 details{margin:12px 0}summary{color:var(--accent);padding:4px 0}details h4{margin:12px 0 2px;font-size:14px}details p,details ul{margin:2px 0;font-size:14px}
@@ -64,16 +71,18 @@ const $=s=>vue.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 let S, metiers=null;
-const neuf=()=>({ecran:0,role:'',enfants:false,metier:'',croit:{},voeu:{},ouvert:''});
+const neuf=()=>({ecran:0,role:'',enfants:false,metier:'',suit:{},non:{},ouvert:'',vu:''});
 const C=()=>{ // ordre des chapitres selon la personne
   const ordre=(S.enfants||S.role==='etudiant')?['travail','ecole','partage','machines','societe','pouvoir','planete']:['travail','partage','machines','societe','pouvoir','planete','ecole'];
   if(S.role==='retraite') ordre.splice(0,2,ordre[1],ordre[0]);
   return ordre.map(k=>D.c.find(c=>c.k===k));
 };
 const role=()=>D.r.find(r=>r.k===S.role)||D.r[0];
-const sur=p=>{if(p<0.1)return '<1/10';const x=Math.round(p*100)/10;return (x%1===0.5?Math.floor(x)+'-'+Math.ceil(x):Math.round(x))+'/10'};
+const sur=p=>{if(p<0.1)return '&lt;\u20601/10';const x=Math.round(p*100)/10;return (x%1===0.5?Math.floor(x)+'\u2011'+Math.ceil(x):Math.round(x))+'/10'};
 const points=p=>'<div class="points" aria-hidden="true">'+Array.from({length:10},(_,i)=>'<i style="--r:'+Math.round(Math.max(0,Math.min(1,p*10-i))*100)+'%"></i>').join('')+'</div>';
-const actions=o=>o.act[S.role]||o.act.tous;
+const actions=(o,v)=>o.act[v+'.'+S.role]||o.act[v];
+const probable=c=>c.o.reduce((a,b)=>b.p>a.p?b:a);
+const idees=(o,v)=>'<strong>'+(v==='non'?'[[Pour l’éloigner||To push it away]]':o.prep?'[[Pour vous y préparer||To prepare for it]]':'[[Pour y arriver||To get there]]')+'</strong> <span class="muted">[[(idées)||(ideas)]]</span>'+actions(o,v).map(a=>'<div class="option"><b>→</b><span>'+a+'</span></div>').join('');
 const poste=()=>{const m=metiers&&metiers.m.find(x=>x[0]===S.metier);return m?{nom:m[0],g:metiers.g[m[1]]}:null};
 
 function entree(){
@@ -98,51 +107,62 @@ function moi(){
 // position horizontale (en %) du centre du nœud i parmi n
 const x=(i,n)=>(i+.5)*100/n;
 function fourche(c,depuis){
-  const n=c.o.length, pris=S.croit[c.k];
-  const svg='<svg viewBox="0 0 100 74" preserveAspectRatio="none" aria-hidden="true">'+c.o.map((o,i)=>{const v=S.voeu[o.id];return '<path class="'+(pris===o.id?'pris ':'')+(v===1?'oui':v===-1?'non':'')+'" style="stroke-width:'+(3+o.p*16).toFixed(1)+'px" d="M'+depuis+' 0C'+depuis+' 40 '+x(i,n)+' 34 '+x(i,n)+' 74"/>'}).join('')+'</svg>';
-  return '<section class="fourche" data-k="'+c.k+'"><h2>'+c.i+' '+c.q+' <span class="muted">'+c.y+'</span></h2>'+svg+'<div class="noeuds">'+c.o.map(o=>{const v=S.voeu[o.id];return '<button class="noeud'+(pris===o.id?' pris':'')+(v===-1?' non':'')+'" data-voir="'+o.id+'" aria-pressed="'+(pris===o.id)+'"><span class="rond" style="--p:'+Math.round(o.p*100)+'%"><em>'+o.i+'</em>'+(v?'<span class="marque" style="background:var(--'+(v===1?'oui':'non')+')">'+(v===1?'♥':'✕')+'</span>':'')+'</span><strong>'+sur(o.p)+'</strong><span class="nom">'+o.t+'</span></button>'}).join('')+'</div>'+(S.ouvert===c.k&&pris?panneau(c):'')+'</section>';
+  const n=c.o.length, suit=S.suit[c.k], ouvert=S.ouvert===c.k;
+  const cl=o=>suit===o.id?(S.non[o.id]?'subi':'oui'):S.non[o.id]?'non':'';
+  const svg='<svg viewBox="0 0 100 74" preserveAspectRatio="none" aria-hidden="true">'+c.o.map((o,i)=>'<path class="'+cl(o)+'" style="stroke-width:'+(3+o.p*16).toFixed(1)+'px" d="M'+depuis+' 0C'+depuis+' 40 '+x(i,n)+' 34 '+x(i,n)+' 74"/>').join('')+'</svg>';
+  return '<section class="fourche" data-k="'+c.k+'"><h2>'+c.i+' '+c.q+' <span class="muted">'+c.y+'</span></h2>'+svg+'<div class="noeuds">'+c.o.map(o=>{const k=cl(o), non=S.non[o.id];return '<button class="noeud '+(k==='subi'?'non':k)+(ouvert&&S.vu===o.id?' vu':'')+'" data-voir="'+o.id+'"><span class="rond" style="--p:'+Math.round(o.p*100)+'%"><em>'+o.i+'</em>'+(k?'<span class="marque" style="background:var(--'+(non?'non':'oui')+')" role="img" aria-label="'+(non?'[[écarté||refused]]':'[[voulu||wanted]]')+'">'+(non?'✕':'♥')+'</span>':'')+'</span><strong>'+sur(o.p)+'</strong><span class="nom">'+o.t+'</span></button>'}).join('')+'</div>'+(ouvert&&S.vu?panneau(c):'')+'</section>';
+}
+function panneau(c){
+  const i=c.o.findIndex(o=>o.id===S.vu), o=c.o[i], non=S.non[o.id], oui=S.suit[c.k]===o.id&&!non;
+  const chances='<strong>'+sur(o.p)+'</strong> <span class="muted">('+Math.round(o.p*100)+'[[ %||%]]) [[d’ici fin||by the end of]] '+c.y+'</span>';
+  let h='<div class="panneau '+(non?'non':oui?'oui':'')+'" style="--x:'+x(i,c.o.length)+'%">';
+  if(non){
+    const reste=c.o.filter(q=>!S.non[q.id]), p=probable(c);
+    h+='<p class="verdict"><strong>✕ [[Vous écartez « ||You refuse “]]'+o.t+'[[ ».||”.]]</strong><br>[[Chances qu’il arrive quand même :||Chances it happens anyway:]] <strong>'+sur(o.p)+'</strong></p>'+idees(o,'non');
+    if(S.suit[c.k]) h+='<p class="muted">'+(S.non[S.suit[c.k]]?'[[Aucun chemin ne vous va : l’histoire suit le plus probable, sans votre accord.||No path suits you: the story follows the most likely one, without your consent.]]':'[[Votre histoire passe par un autre chemin.||Your story takes another path.]]')+'</p>';
+    if(reste.length&&!(S.suit[c.k]&&!S.non[S.suit[c.k]])) h+='<p style="margin:16px 0 4px"><strong>[[Et à la place, que voulez-vous ?||What do you want instead?]]</strong></p>'+reste.map(q=>'<button class="autre" data-voir="'+q.id+'"><em>'+q.i+'</em><span>'+q.t+'</span>'+sur(q.p)+' ›</button>').join('')+'<button class="autre" data-subir="'+c.k+'"><em>✕</em><span>'+(reste.length>1?'[[Aucun des autres||None of the others]]':'[[Celui-là non plus||Not that one either]]')+'</span>›</button>';
+    else if(!reste.length&&!S.suit[c.k]) h+='<p style="margin:16px 0 4px"><strong>[[Vous n’en voulez aucun.||You want none of them.]]</strong> [[Si rien ne change, le plus probable est « ||If nothing changes, the most likely is “]]'+p.t+'[[ »||”]] ('+sur(p.p)+').</p><button class="b plein large" data-subir="'+c.k+'">[[Continuer l’histoire||Continue the story]]</button>';
+    h+='<button class="lien" data-annule="'+o.id+'">[[Annuler ce refus||Undo this refusal]]</button>';
+  } else if(oui){
+    h+='<p class="verdict"><strong>♥ [[Votre histoire passe par « ||Your story goes through “]]'+o.t+'[[ ».||”.]]</strong><br>'+chances+'</p>'+idees(o,'oui')+'<button class="lien" data-non="'+o.id+'">[[Finalement, je n’en veux pas||Actually, I don’t want it]]</button>';
+  } else {
+    h+='<h3>'+o.i+' '+o.t+'</h3><p style="margin:0">'+o.vous+'</p>'+points(o.p)+'<div>'+chances+'</div><div class="deux"><button data-oui="'+o.id+'"><span>♥</span>[[J’en veux||I want it]]</button><button data-non="'+o.id+'"><span>✕</span>[[Je n’en veux pas||I don’t want it]]</button></div>';
+  }
+  return h+'<details><summary>[[En savoir plus sur ce chiffre||More about this figure]]</summary><h4>[[Ce qui doit se passer exactement||Exactly what has to happen]]</h4><p>'+esc(o.ev)+'</p><h4>[[Pourquoi||Why]]</h4><p>'+esc(o.why)+'</p><h4>▲ [[Plus probable si||More likely if]]</h4><p>'+esc(o.up)+'</p><h4>▼ [[Moins probable si||Less likely if]]</h4><p>'+esc(o.down)+'</p><h4>[[Qui d’autre peut agir||Who else can act]]</h4><ul>'+o.who.map(w=>'<li>'+esc(w)+'</li>').join('')+'</ul><p>'+Object.entries(o.h).map(([a,p])=>a+' : '+Math.round(p*100)+'[[ %||%]]').join(' · ')+'</p><p><a href="'+o.url+'">[[La fiche et ses sources||Full file and sources]]</a></p></details></div>';
 }
 function carte(){
   let h=moi(), depuis=50, fini=true;
   for(const [rang,c] of C().entries()){
     h+=fourche(c,depuis);
-    const i=c.o.findIndex(o=>o.id===S.croit[c.k]);
-    if(i<0){fini=false;h+='<p class="consigne muted">[[Touchez le chemin auquel vous croyez : la suite s’ouvre dessous.||Tap the path you expect: the next one opens below.]]<br>'+(rang+1)+' / '+D.c.length+'</p>';break}
+    const i=c.o.findIndex(o=>o.id===S.suit[c.k]);
+    if(i<0){fini=false;h+='<p class="consigne muted">'+(S.ouvert===c.k?S.non[S.vu]?'':'[[« J’en veux » ouvre la suite de l’histoire.||“I want it” opens the rest of the story.]]':'[[Touchez un chemin. Le voulez-vous, ou pas ?||Tap a path. Do you want it, or not?]]')+'<br>'+(rang+1)+' / '+D.c.length+'</p>';break}
     depuis=x(i,c.o.length);
   }
   if(fini) h+=bilan(depuis);
-  return h+'<p class="muted" style="text-align:center;margin-top:24px">[[Épaisseur et chiffre : les chances. Ce sont des estimations révisables, pas des mesures.||Width and number: the chances. They are revisable estimates, not measurements.]]</p><p style="text-align:center"><button class="b" data-zero>[[Recommencer||Start again]]</button></p>';
+  return h+'<p class="muted" style="text-align:center;margin-top:24px">[[Épaisseur et chiffre : les chances. Ce sont des estimations révisables, pas des mesures. Vos choix ne les changent pas.||Width and number: the chances. They are revisable estimates, not measurements. Your choices do not change them.]]</p><p style="text-align:center"><button class="b" data-zero>[[Recommencer||Start again]]</button></p>';
 }
 function bilan(depuis){
-  const tous=C().flatMap(c=>c.o.map(o=>({c,o})));
-  const bloc=(v,cls,titre,vide)=>{
-    const l=tous.filter(t=>S.voeu[t.o.id]===v);
-    return '<div class="bilan '+cls+'"><h3>'+titre+'</h3>'+(l.length?l.map(({c,o})=>'<p style="margin:12px 0 4px"><button class="b" style="width:100%;text-align:left;font-size:14px;color:inherit;border-color:var(--line)" data-voir="'+o.id+'">'+o.i+' '+o.t+' · '+sur(o.p)+(S.croit[c.k]===o.id?'[[ · vous y croyez|| · you expect it]]':'')+' ›</button></p><div class="option"><b>→</b><span>'+actions(o)[0]+'</span></div>').join(''):'<p class="muted">'+vide+'</p>')+'</div>';
-  };
-  return '<svg viewBox="0 0 100 74" preserveAspectRatio="none" aria-hidden="true"><path class="pris" style="stroke-width:7px" d="M'+depuis+' 0C'+depuis+' 40 50 34 50 74"/></svg><h2 tabindex="-1" id="fin">⭐ [[Votre histoire est dessinée||Your story is drawn]]</h2>'
-   +bloc(-1,'non','✕ [[Ce que vous refusez||What you refuse]]','[[Touchez un chemin puis « Je n’en veux pas ».||Tap a path, then “I don’t want it”.]]')
-   +bloc(1,'oui','♥ [[Ce que vous voulez||What you want]]','[[Touchez un chemin puis « J’en veux ».||Tap a path, then “I want it”.]]')
+  const l=C().map(c=>({c,o:c.o.find(o=>o.id===S.suit[c.k]),p:probable(c)}));
+  const voulus=l.filter(z=>!S.non[z.o.id]), contre=voulus.filter(z=>z.o!==z.p).length, non=D.c.flatMap(c=>c.o).filter(o=>S.non[o.id]).sort((a,b)=>b.p-a.p);
+  return '<svg viewBox="0 0 100 74" preserveAspectRatio="none" aria-hidden="true"><path class="oui" style="stroke-width:7px" d="M'+depuis+' 0C'+depuis+' 40 50 34 50 74"/></svg><h2 id="fin">⭐ [[Votre histoire||Your story]]</h2>'
+   +(voulus.length?'<p style="text-align:center;font-size:18px">'+(contre?'[[Sur||On]] <strong>'+contre+'</strong> [[sujet'+(contre>1?'s':'')+', ce que vous voulez n’est pas le plus probable. C’est là qu’il faut agir.||topic'+(contre>1?'s':'')+', what you want is not the most likely. That is where to act.]]':'[[Partout, vous voulez le chemin le plus probable.||Everywhere, you want the most likely path.]]')+'</p>':'')
+   +'<div class="bilan oui">'+l.map(({c,o,p})=>{const subi=S.non[o.id];return '<div class="pas"><p class="muted">'+c.i+' '+c.q+'</p><p><strong style="color:var(--'+(subi?'non':'oui')+')">'+(subi?'✕ [[Aucun chemin voulu||No path wanted]]':'♥ '+o.t+' · '+sur(o.p))+'</strong></p>'+(subi||o!==p?'<p>[[Le plus probable||Most likely]] : '+p.i+' '+p.t+' · '+sur(p.p)+'</p>':'')+(subi||o!==p?'<div class="option"><b>→</b><span>'+actions(o,subi?'non':'oui')[0]+'</span></div>':'')+'</div>'}).join('')+'</div>'
+   +(non.length?'<div class="bilan non"><h3>✕ [[Ce que vous ne voulez pas||What you don’t want]]</h3>'+non.map(o=>'<div class="pas"><p><strong>'+o.i+' '+o.t+' · '+sur(o.p)+'</strong></p><div class="option"><b>→</b><span>'+actions(o,'non')[0]+'</span></div></div>').join('')+'</div>':'')
    +'<button class="b plein large" data-partage>[[Partager ma carte||Share my map]]</button>';
 }
-function panneau(c){
-  const i=c.o.findIndex(o=>o.id===S.croit[c.k]), o=c.o[i], v=S.voeu[o.id];
-  const b=(attr,on,ic,t)=>'<button '+attr+'="'+o.id+'" aria-pressed="'+on+'"><span>'+ic+'</span>'+t+'</button>';
-  return '<div class="panneau" style="--x:'+x(i,c.o.length)+'%"><h3>'+o.i+' '+o.t+'</h3><p style="margin:0">'+o.vous+'</p>'+points(o.p)+'<div><strong>'+sur(o.p)+'</strong> <span class="muted">('+Math.round(o.p*100)+'[[ %||%]]) [[d’ici fin||by the end of]] '+c.y+'</span></div><div class="deux">'+b('data-oui',v===1,'♥','[[J’en veux||I want it]]')+b('data-non',v===-1,'✕','[[Je n’en veux pas||I don’t want it]]')+'</div><strong>[[Pour peser sur « ||To weigh on “]]'+o.t+'[[ »||”]]</strong> <span class="muted">[[(idées)||(ideas)]]</span>'+actions(o).map(a=>'<div class="option"><b>→</b><span>'+a+'</span></div>').join('')
-   +'<details><summary>[[En savoir plus sur ce chiffre||More about this figure]]</summary><h4>[[Ce qui doit se passer exactement||Exactly what has to happen]]</h4><p>'+esc(o.ev)+'</p><h4>[[Pourquoi||Why]]</h4><p>'+esc(o.why)+'</p><h4>▲ [[Plus probable si||More likely if]]</h4><p>'+esc(o.up)+'</p><h4>▼ [[Moins probable si||Less likely if]]</h4><p>'+esc(o.down)+'</p><h4>[[Qui d’autre peut agir||Who else can act]]</h4><ul>'+o.who.map(w=>'<li>'+esc(w)+'</li>').join('')+'</ul><p>'+Object.entries(o.h).map(([a,p])=>a+' : '+Math.round(p*100)+'[[ %||%]]').join(' · ')+'</p><p><a href="'+o.url+'">[[La fiche et ses sources||Full file and sources]]</a></p></details></div>';
-}
-// redessine sans faire bouger à l'écran le chapitre touché
-function surPlace(k){const q='[data-k="'+k+'"]', y=$(q).getBoundingClientRect().top;rendre();scrollBy(0,$(q).getBoundingClientRect().top-y)}
+// redessine sans faire bouger la page, puis glisse vers la cible
+function surPlace(k,cible){const q='[data-k="'+k+'"]', y=$(q).getBoundingClientRect().top;rendre();scrollBy({top:$(q).getBoundingClientRect().top-y,behavior:'instant'});const e=$(q+(cible||''));if(e)e.scrollIntoView({behavior:'smooth',block:'start'})}
 function etat(){
   if(!S.ecran) return '';
-  return '#'+new URLSearchParams({e:S.ecran,r:S.role,k:S.enfants?1:0,m:S.metier,c:Object.values(S.croit).map(i=>i.slice(3)).join('.'),v:Object.entries(S.voeu).map(([i,v])=>(v>0?'o':'n')+i.slice(3)).join('.')});
+  return '#'+new URLSearchParams({e:S.ecran,r:S.role,k:S.enfants?1:0,m:S.metier,c:Object.values(S.suit).map(i=>i.slice(3)).join('.'),n:Object.keys(S.non).map(i=>i.slice(3)).join('.')});
 }
 function lire(){
   const q=new URLSearchParams(location.hash.slice(1)); S=neuf();
   const r=q.get('r'); if(D.r.some(x=>x.k===r)) S.role=r;
   S.enfants=q.get('k')==='1'; S.metier=q.get('m')||'';
   const trouve=n=>{for(const c of D.c){const o=c.o.find(o=>o.id==='SC-'+n);if(o)return [c,o]}};
-  (q.get('c')||'').split('.').forEach(n=>{const t=trouve(n);if(t)S.croit[t[0].k]=t[1].id});
-  (q.get('v')||'').split('.').forEach(s=>{const t=trouve(s.slice(1));if(t)S.voeu[t[1].id]=s[0]==='o'?1:-1});
+  (q.get('n')||'').split('.').forEach(n=>{const t=trouve(n);if(t)S.non[t[1].id]=1});
+  (q.get('c')||'').split('.').forEach(n=>{const t=trouve(n);if(t)S.suit[t[0].k]=t[1].id});
   S.ecran=S.role?Math.min(2,parseInt(q.get('e'),10)||0):0;
 }
 function rendre(){
@@ -160,18 +180,20 @@ document.addEventListener('click',e=>{
   if(a('ecran')) return aller(1);
   if(a('metier')){S.metier=d.metier;return aller(2)}
   if(a('sans')){S.metier='';return aller(2)}
-  if(a('voir')){
-    const c=C().find(c=>c.o.some(o=>o.id===d.voir)), depuisBilan=!t.closest('.fourche');
-    S.croit[c.k]=d.voir; S.ouvert=c.k;
-    if(depuisBilan){rendre();$('[data-k="'+c.k+'"]').scrollIntoView({behavior:'smooth'})}
-    else{surPlace(c.k);$('[data-k="'+c.k+'"]').scrollIntoView({behavior:'smooth'})}
-    return;
+  const chap=id=>D.c.find(c=>c.o.some(o=>o.id===id));
+  if(a('voir')){const c=chap(d.voir);S.ouvert=c.k;S.vu=d.voir;return surPlace(c.k)}
+  if(a('oui')){const c=chap(d.oui);S.suit[c.k]=d.oui;delete S.non[d.oui];return surPlace(c.k,' .panneau')}
+  if(a('non')){
+    const c=chap(d.non); S.non[d.non]=1;
+    if(S.suit[c.k]===d.non) delete S.suit[c.k];
+    return surPlace(c.k);
   }
-  if(a('oui')||a('non')){
-    const id=d.oui||d.non, v=a('oui')?1:-1;
-    if(S.voeu[id]===v) delete S.voeu[id]; else S.voeu[id]=v;
-    return surPlace(t.closest('.fourche').dataset.k);
+  if(a('annule')){
+    const c=chap(d.annule); delete S.non[d.annule];
+    if(S.non[S.suit[c.k]]||S.suit[c.k]===d.annule) delete S.suit[c.k];
+    return surPlace(c.k);
   }
+  if(a('subir')){const c=D.c.find(c=>c.k===d.subir), o=probable(c);c.o.forEach(q=>S.non[q.id]=1);S.suit[c.k]=o.id;S.vu=o.id;return surPlace(c.k,' .panneau')}
   if(a('zero')){S=neuf();return aller(0)}
   if(a('partage')){
     const url=location.href;
