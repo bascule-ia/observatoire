@@ -1,4 +1,4 @@
-import pathlib, re, sys, unittest
+import pathlib, re, subprocess, sys, tempfile, unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'echanges' / 'outils'))
 import controle_donnees as c
@@ -22,6 +22,26 @@ class Controle(unittest.TestCase):
     def test_seul_le_neuf_compte(self):
         avant = ('a ' + 'x.y' + '@orange.fr').encode()
         self.assertEqual(c.examiner('f.md', avant + b' suite', [], {1}, deja=c.valeurs(avant, [])), [])
+
+    def test_retire_mais_reste_dans_l_historique(self):
+        script = str(pathlib.Path(c.__file__).resolve())
+        with tempfile.TemporaryDirectory() as d:
+            def git(*a):
+                subprocess.run(['git', '-c', 'user.name=t', '-c', 'user.email=t@example.com', *a], cwd=d, check=True, capture_output=True)
+
+            def commit(texte):
+                pathlib.Path(d, 'f.md').write_text(texte, encoding='utf-8')
+                git('add', '-A')
+                git('commit', '-qm', 'x')
+
+            git('init', '-q')
+            commit('vide')
+            git('tag', 'base')
+            commit('jean.dupont' + '@orange.fr')
+            commit('retiré')
+            r = subprocess.run([sys.executable, '-B', script, 'base', 'HEAD'], cwd=d, capture_output=True, text=True, encoding='utf-8')
+            self.assertEqual(r.returncode, 1, r.stdout)
+            self.assertIn('historique', r.stdout)
 
 
 if __name__ == '__main__':
