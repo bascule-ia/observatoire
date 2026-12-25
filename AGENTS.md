@@ -2,6 +2,8 @@
 
 **Pour ajouter une information ou publier : lire d'abord [VEILLE.md](VEILLE.md)** (source unique, un lot par jour, ce qui se publie sans demander).
 
+Après un changement visible : regarder l'écran avant de publier ([.claude/skills/verify/SKILL.md](.claude/skills/verify/SKILL.md)).
+
 Cette page suffit pour trouver les données, leur provenance et la façon de reconstruire le site, sans historique de conversation. Elle décrit le dépôt tel qu'il est publié. Auditer ces fichiers ne revient pas à valider le fond : les contrôles automatiques vérifient la cohérence, pas le sens des sources.
 
 Citer : « Bascule IA, par Clément RICHIN », avec l'adresse de la page ou du fichier utilisé. Textes et données : CC BY 4.0. Code : MIT.
