@@ -53,28 +53,34 @@ ROLES = [("salarie", "🧑‍💻", "Salarié", "Employee"), ("independant", "�
          ("public", "🏛️", "Élu ou agent public", "Public sector"), ("etudiant", "🎒", "Étudiant", "Student"), ("recherche", "🔎", "En recherche", "Job seeker"),
          ("retraite", "🌿", "Retraité", "Retired")]
 
-# Options proposées (idées, pas des faits) : chapitre -> profil -> (FR, EN) ; « tous » sert de repli.
+# Ce que la personne peut faire, chemin par chemin (idées, pas des faits) : (FR, EN) ; un profil peut avoir les siennes.
 OPTIONS = {
- "travail": {
-  "tous": (["Notez vos tâches d'une semaine et essayez l'IA sur une seule.", "Demandez quels usages sont prévus là où vous travaillez, et quelle formation."], ["Write down a week of your tasks and try AI on just one.", "Ask which uses are planned where you work, and what training."]),
-  "independant": (["Repérez ce qu'un client pourrait bientôt faire sans vous.", "Vendez le résultat et la relecture, pas seulement les heures."], ["Spot what a client could soon do without you.", "Sell outcomes and checking, not only hours."]),
-  "dirigeant": (["Décidez avec les équipes ce qu'on fait du temps gagné.", "Gardez des postes de débutants et formez-les."], ["Decide with your teams what to do with the time saved.", "Keep entry-level posts and train the people in them."]),
-  "public": (["Demandez des chiffres d'embauche des jeunes sur votre territoire.", "Financez la formation avant les suppressions de postes."], ["Ask for youth hiring figures in your area.", "Fund training before posts are cut."]),
-  "etudiant": (["Choisissez des stages où l'on apprend à décider, pas seulement à produire.", "Montrez un projet réel fait avec l'IA et vérifié par vous."], ["Pick internships where you learn to decide, not only to produce.", "Show a real project built with AI and checked by you."]),
-  "retraite": (["Transmettez à un jeune un savoir-faire qui ne s'écrit pas.", "Interrogez vos élus sur l'emploi des débutants."], ["Pass on to a young person a skill that is not written down.", "Ask your representatives about entry-level jobs."]),
- },
- "ecole": {"tous": (["Demandez à l'école sa règle sur l'IA pour les devoirs.", "À la maison : d'abord chercher seul, ensuite demander à l'IA."], ["Ask the school for its rule on AI and homework.", "At home: try alone first, then ask the AI."]),
-  "public": (["Testez un tuteur fait pour apprendre, avec une évaluation publique.", "Formez les enseignants avant d'équiper les élèves."], ["Trial a tutor built for learning, with a public evaluation.", "Train teachers before equipping pupils."])},
- "partage": {"tous": (["Suivez qui propose quoi sur le partage des gains, et votez en le sachant.", "Au travail, mettez le temps et la valeur gagnés dans la négociation."], ["Follow who proposes what on sharing the gains, and vote knowing it.", "At work, put the time and value gained on the bargaining table."]),
-  "dirigeant": (["Annoncez la part des gains qui revient aux équipes.", "Testez une semaine raccourcie sur une équipe."], ["State what share of the gains goes to your teams.", "Trial a shorter week in one team."])},
- "machines": {"tous": (["Réservez une heure par mois pour essayer le meilleur outil du moment.", "Gardez la main sur ce que vous ne voulez pas déléguer."], ["Set aside an hour a month to try the best current tool.", "Keep hold of what you do not want to delegate."]),
-  "public": (["Exigez des évaluations indépendantes avant déploiement.", "Prévoyez un plan si les capacités avancent plus vite qu'attendu."], ["Require independent evaluations before deployment.", "Plan for capabilities moving faster than expected."])},
- "societe": {"tous": (["Avant de partager, remontez à la source.", "Allez à un débat local ou répondez à une consultation sur l'IA."], ["Before sharing, go back to the source.", "Attend a local debate or answer a consultation on AI."]),
-  "dirigeant": (["Dites clairement quand une IA parle à vos clients.", "Écrivez avec les équipes les usages autorisés et interdits."], ["Say clearly when an AI is talking to your customers.", "Write with your teams which uses are allowed and which are not."])},
- "pouvoir": {"tous": (["Demandez à votre employeur ou à un service ce qu'il déduit de vous (droit d'accès RGPD).", "Interrogez vos élus sur les armes autonomes et la surveillance."], ["Ask your employer or a service what it infers about you (GDPR access right).", "Ask your representatives about autonomous weapons and surveillance."]),
-  "dirigeant": (["Inventoriez les outils qui notent ou surveillent des personnes.", "Gardez un arrêt manuel et un responsable nommé pour chaque agent."], ["List the tools that score or watch people.", "Keep a manual stop and a named owner for every agent."])},
- "planete": {"tous": (["Utilisez le plus petit outil qui suffit.", "Informez-vous sur les projets de centres de données près de chez vous et donnez votre avis."], ["Use the smallest tool that does the job.", "Find out about data centre projects near you and have your say."]),
-  "public": (["Conditionnez les raccordements à l'énergie et à l'eau réellement disponibles.", "Publiez la consommation des centres de données du territoire."], ["Make grid connections depend on the energy and water actually available.", "Publish the consumption of data centres in your area."])},
+ "SC-117": {"tous": (["Notez vos tâches d'une semaine et voyez lesquelles l'IA change déjà.", "Demandez une formation sur ces tâches-là, avant qu'elles changent."], ["Write down a week of your tasks and see which ones AI already changes.", "Ask for training on those tasks before they change."]),
+   "dirigeant": (["Décrivez avec vos équipes ce que chaque poste devient.", "Payez la formation avant de changer les outils."], ["Work out with your teams what each job becomes.", "Fund training before changing the tools."]),
+   "etudiant": (["Apprenez à vérifier et à décider, pas seulement à produire.", "Montrez un projet fait avec l'IA et relu par vous."], ["Learn to check and decide, not only to produce.", "Show a project built with AI and checked by you."])},
+ "SC-112": {"tous": (["Aidez un jeune à obtenir un stage ou un premier projet réel : c'est là que l'entrée se joue.", "Demandez à votre employeur ou à vos élus combien de débutants sont encore recrutés."], ["Help a young person get an internship or a first real project: that is where entry is decided.", "Ask your employer or representatives how many beginners are still hired."]),
+   "dirigeant": (["Gardez des postes de débutants, même si l'IA fait une partie de leur travail.", "Prévoyez qui les forme, et sur quoi."], ["Keep entry-level posts, even if AI does part of their work.", "Decide who trains them, and on what."]),
+   "etudiant": (["Cherchez l'alternance ou le stage tôt : l'expérience réelle fera la différence.", "Présentez une réalisation concrète faite avec l'IA et vérifiée par vous."], ["Look for work-study or internships early: real experience will make the difference.", "Show something concrete you built with AI and checked yourself."]),
+   "recherche": (["Visez aussi des métiers voisins moins exposés.", "Présentez une réalisation concrète plutôt qu'un diplôme seul."], ["Also aim at neighbouring jobs that are less exposed.", "Show concrete work, not only a diploma."])},
+ "SC-011": {"tous": (["Listez ce que vous savez faire qui se vend hors de votre poste actuel.", "Demandez aux candidats ce qu'ils prévoient pour les revenus si l'emploi recule."], ["List what you can do that is worth paying for outside your current job.", "Ask candidates what they plan for incomes if jobs shrink."])},
+ "SC-080": {"tous": (["Demandez à l'école si un tuteur IA est prévu, et comment ses effets seront mesurés.", "Essayez un tuteur avec l'enfant et regardez ce qu'il retient sans lui."], ["Ask the school whether an AI tutor is planned and how its effects will be measured.", "Try a tutor with the child and see what stays without it."])},
+ "SC-128": {"tous": (["À la maison : d'abord chercher seul, ensuite demander à l'IA.", "Demandez à l'école sa règle sur l'IA pour les devoirs."], ["At home: try alone first, then ask the AI.", "Ask the school for its rule on AI and homework."])},
+ "SC-149": {"tous": (["Regardez qui propose de partager les gains de l'IA, et comment, avant de voter.", "Au travail, mettez les gains de productivité dans la négociation."], ["Check who proposes to share AI gains, and how, before voting.", "At work, put productivity gains on the bargaining table."])},
+ "SC-014": {"tous": (["Mesurez le temps que l'IA vous fait gagner et dites à quoi il devrait servir.", "Proposez l'essai d'une semaine plus courte dans votre équipe."], ["Measure the time AI saves you and say what it should be used for.", "Suggest a shorter-week trial in your team."])},
+ "SC-147": {"tous": (["Faites le point sur ce qui, dans vos revenus, dépend d'un travail que l'IA peut faire.", "Demandez aux élus comment les gains seront répartis."], ["Check how much of your income depends on work AI can do.", "Ask representatives how the gains will be shared."])},
+ "SC-150": {"tous": (["Protégez d'abord ce qui vous rend employable : un savoir-faire et un réseau.", "Soutenez les règles de partage et de concurrence que vous jugez justes."], ["Protect what keeps you employable first: a skill and a network.", "Back the sharing and competition rules you find fair."])},
+ "SC-010": {"tous": (["Profitez du délai pour apprendre un outil à fond.", "Ne décidez pas d'une reconversion sur une seule annonce."], ["Use the time to learn one tool thoroughly.", "Do not change careers on the strength of a single announcement."])},
+ "SC-008": {"tous": (["Essayez de confier à un agent une tâche longue, puis relisez tout.", "Décidez ce que vous ne voulez pas déléguer."], ["Try handing an agent a long task, then check all of it.", "Decide what you do not want to delegate."])},
+ "SC-005": {"tous": (["Réservez une heure par mois pour suivre ce qui change vraiment.", "Demandez à vos élus des évaluations indépendantes des modèles les plus puissants."], ["Set aside an hour a month to follow what really changes.", "Ask representatives for independent evaluations of the most powerful models."])},
+ "SC-130": {"tous": (["Répondez à une consultation ou allez à un débat local sur l'IA.", "Dites à vos élus quel usage vous voulez voir encadré."], ["Answer a consultation or attend a local debate on AI.", "Tell representatives which use you want regulated."])},
+ "SC-078": {"tous": (["Avant de partager, remontez à la source.", "Convenez avec vos proches d'un mot de passe familial contre les fausses voix."], ["Before sharing, go back to the source.", "Agree a family password against fake voices."])},
+ "SC-138": {"tous": (["Parlez de vos inquiétudes précises plutôt que de l'IA en général.", "Au travail, demandez à être associé avant l'arrivée d'un outil."], ["Talk about your specific worries rather than AI in general.", "At work, ask to be involved before a tool arrives."])},
+ "SC-067": {"tous": (["Demandez ce qu'un outil déduit de vous (droit d'accès RGPD).", "En cas de doute, saisissez les élus du personnel ou la CNIL."], ["Ask what a tool infers about you (GDPR access right).", "If in doubt, contact staff representatives or the data protection authority."])},
+ "SC-098": {"tous": (["Gardez une solution sans IA pour ce qui est vital chez vous.", "Demandez qui peut arrêter les agents utilisés au travail ou en mairie."], ["Keep a non-AI fallback for what is vital at home.", "Ask who can stop the agents used at work or at the town hall."])},
+ "SC-069": {"tous": (["Demandez à vos parlementaires leur position sur les armes autonomes.", "Suivez les négociations à l'ONU sur ce sujet."], ["Ask your MPs where they stand on autonomous weapons.", "Follow the UN talks on the subject."])},
+ "SC-051": {"tous": (["Regardez ce que vous pouvez faire tourner aux heures de soleil.", "Donnez votre avis sur les projets solaires et éoliens près de chez vous."], ["See what you can run during sunny hours.", "Have your say on solar and wind projects near you."])},
+ "SC-055": {"tous": (["Utilisez le plus petit outil qui suffit.", "Informez-vous sur les projets de centres de données près de chez vous."], ["Use the smallest tool that does the job.", "Find out about data centre projects near you."])},
+ "SC-086": {"tous": (["Vérifiez l'exposition de votre logement aux chaleurs et aux inondations.", "Demandez le plan d'adaptation de votre commune."], ["Check your home's exposure to heat and floods.", "Ask for your town's adaptation plan."])},
 }
 
 
@@ -110,9 +116,9 @@ def donnees(lang):
             options.append({"id": sid, "i": ic, "t": ten if en else tfr, "vous": pen if en else pfr,
                             "p": h[str(an)], "h": h, "ev": o["event" + suf], "why": sans_amorce(o["why" + suf]),
                             "up": sans_amorce(o["raise_if" + suf]), "down": sans_amorce(o["lower_if" + suf]),
-                            "who": liste(o["actors" + suf]), "url": ("/en" if en else "") + "/scenarios/" + sid.lower()})
-        chapitres.append({"k": cle, "i": picto, "q": qen if en else qfr, "y": an, "o": options,
-                          "act": {r: v[k] for r, v in OPTIONS[cle].items()}})
+                            "who": liste(o["actors" + suf]), "url": ("/en" if en else "") + "/scenarios/" + sid.lower(),
+                            "act": {r: v[k] for r, v in OPTIONS[sid].items()}})
+        chapitres.append({"k": cle, "i": picto, "q": qen if en else qfr, "y": an, "o": options})
     roles = [{"k": r, "i": i, "t": e if en else f} for r, i, f, e in ROLES]
     return {"c": chapitres, "r": roles, "m": "/data/metiers-en.json" if en else "/data/metiers.json"}
 
