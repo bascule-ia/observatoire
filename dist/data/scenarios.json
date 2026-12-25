@@ -4280,6 +4280,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe du 25/12, lot r, source relue",
           "what": "Texte corrigé. Ancienne formulation : « Pourquoi ces chiffres : les rendements de l'IA restent concentrés sur quelques entreprises (environ 5 % de la richesse financière des ménages y est exposée) et la part du travail baisse depuis des décennies ; mais la série est lente et sensible au cycle. » / « et environ 5 % de la richesse financière des ménages y est exposée. »"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), lot de veille w",
+          "what": "part du travail et rapport DREES corrigés à la source (corrections.json)"
         }
       ],
       "audit": {
@@ -4310,8 +4315,8 @@
           "SC-070",
           "SC-019"
         ],
-        "event": "D'ici la date indiquée, l'indice de la part du travail dans le secteur marchand non agricole américain (BLS, série PRS85006173, base 100 en 2017) passe sous 90 pendant au moins un trimestre ; il était à 93,7 au troisième trimestre 2026.",
-        "event_en": "By the date shown, the labour share index of the US nonfarm business sector (BLS, series PRS85006173, 2017 = 100) falls below 90 for at least one quarter; it stood at 93.7 in the third quarter of 2026.",
+        "event": "D'ici la date indiquée, l'indice de la part du travail dans le secteur marchand non agricole américain (BLS, série PRS85006173, base 100 en 2017) passe sous 90 pendant au moins un trimestre ; il était à 93,3 au troisième trimestre 2026.",
+        "event_en": "By the date shown, the labour share index of the US nonfarm business sector (BLS, series PRS85006173, 2017 = 100) falls below 90 for at least one quarter; it stood at 93.3 in the third quarter of 2026.",
         "why": "Pourquoi ces chiffres : les rendements de l'IA restent concentrés sur quelques entreprises (en Australie, environ 5 % de la richesse financière des ménages est investie en actions d'entreprises liées à l'IA, estimation de la banque centrale) et la part du travail baisse depuis des décennies ; mais la série est lente et sensible au cycle.",
         "why_en": "Why these figures: AI returns remain concentrated on a few companies (in Australia, about 5% of household financial wealth is invested in shares of AI-related companies, a central bank estimate) and the labour share has been falling for decades; but the series is slow and sensitive to the cycle.",
         "raise_if": "Ce qui ferait monter : des agents qui remplacent des tâches qualifiées sans hausse de salaires ; un marché des modèles concentré (SC-068).",
@@ -22363,7 +22368,9 @@
         "2026-07 · Turquie, déclaré (entretiens d'entreprises, note de la Banque mondiale) : l'IA a absorbé certaines tâches de base confiées jusqu'ici aux débutants. Qualitatif ; aucune disparition du premier emploi mesurée.",
         "2026-09-22 · Hong Kong, observé : les postes vacants pour débutants tombent d'environ 80 000 (2022) à 31 000 (2025) ; la part due à l'IA n'est pas chiffrée. — Gouvernement de Hong Kong",
         "2026-12-17 · Chine, novembre 2026 : chômage des 16-24 ans hors étudiants à 16,7 %, en baisse de 0,5 point sur un mois. Aucun lien avec l'IA mesuré. — Bureau national des statistiques de Chine (presse)",
-        "2026-12-16 · Suède : la part des jeunes diplômés travaillant dans les entreprises exposées à l'IA a reculé de 8 points de janvier 2023 à juin 2026. Causalité non établie. — Banque de Suède (Riksbank)"
+        "2026-12-16 · Suède : la part des jeunes diplômés travaillant dans les entreprises exposées à l'IA a reculé de 8 points de janvier 2023 à juin 2026. Causalité non établie. — Banque de Suède (Riksbank)",
+        "2026-10-26 · Corée du Sud : l’IA accélère la préférence pour les recrues expérimentées dans les secteurs exposés ; la cause principale avancée reste une croissance peu créatrice d’emplois réguliers. Part de l’IA non chiffrée. — Banque de Corée (vues des auteurs)",
+        "2026-04-13 · Israël : selon les auteurs, l’IA explique 12 à 20 % de la hausse du chômage des programmeurs, avec une demande déplacée des débutants vers les expérimentés. Estimation, pas une preuve causale établie. — Taub Center"
       ],
       "counterevidence": [
         "2026-12-01 · Pas de hausse mesurable du chômage des jeunes diplômés américains à l'été 2026. — The Early Impacts of AI on Employment Among Recent College Graduates (CESifo WP 12994) (Robert Fairlie | Jane Wu, 2026-09 (version datée du 15 septembre 2026) ; DOC-VEI-0019)",
@@ -23117,6 +23124,24 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (primaire lu). Limites : Les chiffres viennent d'études tierces (non relues ici) ; les auteurs disent que la causalité n'est pas établie. Note de service : n'engage pas la Riksbank."
+        },
+        {
+          "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11065913&menuNo=200433&programType=newsData&depth=201156",
+          "author": "Banque de Corée (vues des auteurs)",
+          "title": "청년고용 부진 및 정책 과제 (BOK Issue Note 2026-27)",
+          "date": "2026-10-26",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (primaire lu). Limites : Causes multiples ; part propre de l’IA non chiffrée ; vues des auteurs, non position officielle."
+        },
+        {
+          "url": "https://www.taubcenter.org.il/en/pr/ai-and-unemployment/",
+          "author": "Taub Center",
+          "title": "AI and Unemployment (Policy Paper 05.2026, communiqué et étude)",
+          "date": "2026-04-13",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (primaire lu). Limites : Les auteurs précisent que ce n’est pas une différence-de-différences valide ; effet très faible à l’échelle de l’économie."
         }
       ],
       "tracking": [
@@ -23241,6 +23266,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot t)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot w)"
         }
       ],
       "note": "Manque relevé dans la base initiale.",
@@ -28372,7 +28402,8 @@
         "2026-12-21 · Limites données par les auteurs : document de travail provisoire ; l'estimation en niveau suppose aucun effet dans les secteurs qui n'adoptent pas l'IA ; la Suisse, où l'usage de l'IA au travail est parmi les plus élevés d'Europe et la protection de l'emploi faible, n'est pas transposable telle quelle. — Dorn, Etingin-Frati, Klaeui, Mueller, Siegenthaler, Université de Zurich et KOF-EPFZ, document de travail (11/12/2026)",
         "2026-12-23 · Singapour : la part des entreprises utilisant l'IA qui déclarent réduire leurs effectifs passe de 6,2 % à 16,1 % en six mois (déclaratif ; l'emploi total croît encore). — Ministry of Manpower (Singapour), Labour Market Report, Third Quarter 2026 (21/12/2026)",
         "2026-12-21 · Singapour (MOM, mesuré) : chez les salariés résidents titulaires d'un diplôme universitaire, l'incidence des licenciements atteint 3,4 pour 1 000 au 3e trimestre 2026 (3,1 aux 1er et 2e). Chez les cadres et techniciens résidents, elle atteint aussi 3,4 (3,2 au 2e, 2,6 au 1er). Sans attribution à l'IA.",
-        "2026-12-16 · Suède : pas de signe d'effet étendu sur l'emploi total, mais un recul chez les jeunes diplômés des entreprises exposées. — Banque de Suède (Riksbank)"
+        "2026-12-16 · Suède : pas de signe d'effet étendu sur l'emploi total, mais un recul chez les jeunes diplômés des entreprises exposées. — Banque de Suède (Riksbank)",
+        "2026-04-13 · Israël : pas de hausse du chômage total attribuée à l’IA ; elle expliquerait 2 à 6 % du changement de composition des chômeurs (extrapolation à partir de deux métiers). — Taub Center"
       ],
       "impacts": {
         "individual": null,
@@ -29102,6 +29133,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (primaire lu). Limites : Parts non chiffrées dans le texte. Même échéance de publication que le rapport 4/2026 de la Norges Bank : ne pas compter comme deux constats indépendants. « Cette année » = 2026."
+        },
+        {
+          "url": "https://www.taubcenter.org.il/en/pr/ai-and-unemployment/",
+          "author": "Taub Center",
+          "title": "AI and Unemployment (Policy Paper 05.2026, communiqué et étude)",
+          "date": "2026-04-13",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (primaire lu). Limites : Les auteurs précisent que ce n’est pas une différence-de-différences valide ; effet très faible à l’échelle de l’économie."
         }
       ],
       "tracking": [
@@ -29197,6 +29237,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot t)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot w)"
         }
       ],
       "note": null,
@@ -34549,10 +34594,11 @@
       "horizon": null,
       "signals": [
         "2026-12-07 · Les économistes interrogés prévoient une concentration croissante : part du patrimoine des 10 % les plus riches aux États-Unis à 73,2 % en 2030 et 75 % en 2050 (71,2 % en 2023), et part du travail de 55,5 % (2025) à 54,3 % en 2030 et 50 % en 2050. Revenu médian des ménages en hausse dans les mêmes prévisions. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
-        "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,7 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)",
+        "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,3 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)",
         "2026-12-07 · Préférence pour les mesures ciblées : 71,8 % des économistes soutiennent la reconversion des salariés face à l'IA, 37,4 % un revenu universel, 13,7 % une garantie d'emploi ; probabilité de mise en œuvre d'un revenu universel jugée à 0,4 % par les économistes (5 % par le public). — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
         "2026-08-06 · États-Unis, proposition de loi (H.R. 10044, renvoyée en commission, pas adoptée à notre connaissance) : taxe sur les jetons et les transactions d'IA, relevée quand le chômage dépasse 5 %, pour financer des emplois.",
-        "2026-12-18 · États-Unis, estimation (Réserve fédérale, 3e trimestre 2026) : les 1 % les plus riches détiennent 29,0 % du patrimoine net (28,3 % un an avant), la moitié la moins riche 2,5 %. Rien n'est attribué à l'IA."
+        "2026-12-18 · États-Unis, estimation (Réserve fédérale, 3e trimestre 2026) : les 1 % les plus riches détiennent 29,0 % du patrimoine net (28,3 % un an avant), la moitié la moins riche 2,5 %. Rien n'est attribué à l'IA.",
+        "2026-07-01 · États-Unis, secteur marchand non agricole : productivité du travail +4,9 % en rythme annualisé au 3e trimestre 2026. Aucune part attribuée à l’IA ; chiffres révisables. — BLS via FRED"
       ],
       "counterevidence": [
         "2026-12-07 · Le statu quo n'est pas stable si l'IA progresse vite : dans le scénario rapide, les mêmes économistes voient la part du patrimoine des 10 % les plus riches à 80 % en 2050, plus haut niveau depuis la fin des années 1930, et la part du travail à 45 %. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
@@ -34582,7 +34628,7 @@
           "date": "2026-07-01",
           "reading": "primaire",
           "consulted": "2026-12-07",
-          "note": "Série lue le 07/12/2026 : 93,729 au 3e trimestre 2026, plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
+          "note": "Série relue le 25/12/2026 : 93,279 au 3e trimestre 2026 (93,729 à la lecture du 07/12), plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
         },
         {
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10044ih/html/BILLS-119hr10044ih.htm",
@@ -34601,6 +34647,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (source primaire lue). Limites : Valeurs des 90e-99e centiles et des 50 % les moins riches lues dans les CSV FRED (WFRBSN09161, WFRBSB50215). Part des 1 % : 29,1 % au T2, 29,0 % au T3. Estimation révisable ; rien sur l'IA."
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/PRS85006092",
+          "author": "BLS via FRED",
+          "title": "Nonfarm Business Sector: Labor Productivity (PRS85006092)",
+          "date": "2026-07-01",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (primaire lu). Limites : Aucune part attribuée à l’IA ; chiffres révisables. Page du BLS illisible (refus d’accès), non contournée."
         }
       ],
       "tracking": [
@@ -34639,6 +34694,16 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe du 25/12, lot r, source relue",
           "what": "Texte corrigé. Ancienne formulation : « Pourquoi ces chiffres : c'est la trajectoire centrale des économistes interrogés (73,2 % en 2030, 75 % en 2050) et l'inertie politique la favorise. Mais elle n'est pas stable si l'IA progresse vite (80 % en 2050 dans le scénario rapide). Les quatre fiches SC-147 à SC-150 forment un spectre ; en 2040, ordres de grandeur : statu quo concentré 40 %, issue A 20 %, issue B 12 %, et 28 % pour une situation qu'aucune ne décrit nettement. »"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot w)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), lot de veille w",
+          "what": "part du travail et rapport DREES corrigés à la source (corrections.json)"
         }
       ],
       "note": "Issue intermédiaire : des ajustements modestes (taxe sur l'IA, dividende numérique, aides ciblées) freinent la concentration des gains de l'IA sans la renverser ; les inégalités montent doucement, le revenu médian progresse encore, sans rupture. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
@@ -34705,10 +34770,12 @@
       "historical_audit": null,
       "horizon": null,
       "signals": [
-        "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,7 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)",
+        "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,3 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)",
         "2026-12-07 · Soupape « prix des actifs » et consommation en K : Moody's estime que les 10 % aux plus hauts revenus font 45,8 % de la consommation américaine (43 % en 2020) ; estimation par modèle, contestée. — Moody's Analytics, cité par la Fed de Minneapolis (2026)",
         "2026-12-07 · Soupape « dette » : dette mondiale record au-delà de 365 000 Md$ au 1er semestre 2026, portée par les États et les entreprises (dont l'IA). — IIF, Global Debt Monitor (2026, via presse)",
-        "2026-11-10 · États-Unis (Réserve fédérale de New York, 3e trimestre 2026) : dette des ménages de 19 100 milliards de dollars (+1,8 % sur le trimestre), 5,0 % de l'encours en retard (+0,3 point), passages en retard grave à 2,64 % contre 3,03 % un an avant. Rien sur l'IA."
+        "2026-11-10 · États-Unis (Réserve fédérale de New York, 3e trimestre 2026) : dette des ménages de 19 100 milliards de dollars (+1,8 % sur le trimestre), 5,0 % de l'encours en retard (+0,3 point), passages en retard grave à 2,64 % contre 3,03 % un an avant. Rien sur l'IA.",
+        "2026-07-01 · États-Unis : l’indice de la part du travail du secteur marchand non agricole (base 100 en 2017) est à 93,3 au 3e trimestre 2026, plus bas depuis 1947. Aucune part attribuée à l’IA. — BLS via FRED",
+        "2025-01-01 · États-Unis, 2025 : la dépense du cinquième le plus modeste monte de 8,2 %, celle du plus aisé de 6,1 % (dollars courants). Une année ne tranche pas la « consommation en K ». — BLS via FRED"
       ],
       "counterevidence": [
         "2026-12-07 · L'enquête officielle américaine ne voit pas de consommation en K : les 10 % aux plus hauts revenus pèsent 22,9 % des dépenses en 2024, contre 23,5 % en 2014. — BLS, Consumer Expenditure Survey (via presse)",
@@ -34730,7 +34797,7 @@
           "date": "2026-07-01",
           "reading": "primaire",
           "consulted": "2026-12-07",
-          "note": "Série lue le 07/12/2026 : 93,729 au 3e trimestre 2026, plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
+          "note": "Série relue le 25/12/2026 : 93,279 au 3e trimestre 2026 (93,729 à la lecture du 07/12), plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
         },
         {
           "url": "https://www.minneapolisfed.org/article/2026/have-us-consumers-gone-k-shaped-a-review-of-the-data",
@@ -34758,6 +34825,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (source primaire lue). Limites : Montants nominaux ; rien sur l'IA ni sur le « milieu » de la distribution."
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/CXUTOTALEXPLB0101M",
+          "author": "BLS via FRED",
+          "title": "Consumer Expenditure Survey 2025 : dépense totale moyenne (CXUTOTALEXPLB0101M)",
+          "date": "2025-01-01",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (primaire lu). Limites : Déclaratif, non corrigé de l’inflation ; une seule année. Autres séries : CXUINCBEFTXLB0101M, CXUTOTALEXPLB0102M, CXUTOTALEXPLB0106M."
         }
       ],
       "tracking": [
@@ -34796,6 +34872,16 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe du 25/12, lot r, source relue",
           "what": "Texte corrigé. Ancienne formulation : « Pourquoi ces chiffres : la part du travail est déjà à 93,7, son plus bas depuis 1947, et les soupapes (dette record, prix des actifs) amortissent le choc. Mais l'enquête officielle ne voit pas encore de consommation en K et la dette des ménages est stable ; une récession pour d'autres causes brouillerait la mesure. Les quatre fiches SC-147 à SC-150 forment un spectre ; en 2040, ordres de grandeur : statu quo concentré 40 %, issue A 20 %, issue B 12 %, et 28 % pour une situation qu'aucune ne décrit nettement. »"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot w)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), lot de veille w",
+          "what": "part du travail et rapport DREES corrigés à la source (corrections.json)"
         }
       ],
       "note": "Ni krach ni prospérité partagée : le milieu (le col blanc médian, l'expertise codifiable) s'érode sans événement assez spectaculaire pour déclencher une réaction. Quatre soupapes retardent le choc de demande : la dette, la hausse du prix des actifs, une redistribution forcée mais tardive, l'apparition de nouveaux besoins. Chemin qui mène vers l'issue A (SC-149) ou B (SC-150). Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
@@ -34866,7 +34952,8 @@
         "2026-08-06 · États-Unis, proposition de loi (H.R. 10044, renvoyée en commission, pas adoptée à notre connaissance) : taxe sur les jetons et les transactions d'IA, relevée quand le chômage dépasse 5 %, pour financer des emplois."
       ],
       "counterevidence": [
-        "2026-12-07 · Peu probable à court terme selon les experts : probabilité de mise en œuvre d'un revenu universel jugée à 0,4 % par les économistes, 5 % par le public ; aucune taxe dédiée à l'automatisation adoptée par un pays trouvée en décembre 2026. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
+        "2026-12-07 · Peu probable à court terme selon les experts : probabilité de mise en œuvre d'un revenu universel jugée à 0,4 % par les économistes, 5 % par le public ; aucune taxe dédiée à l'automatisation adoptée par un pays trouvée en décembre 2026. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
+        "2026-07-01 · États-Unis, 3e trimestre 2026 : la productivité monte (+4,9 % annualisés) alors que l’indice de la part du travail est à 93,3, plus bas depuis 1947. Aucune part attribuée à l’IA. — BLS via FRED"
       ],
       "impacts": {
         "individual": null,
@@ -34912,6 +34999,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (source primaire lue). Limites : Simple dépôt ; avancement ultérieur non vérifié ; antérieur à septembre 2026. Le second passage est repris du titre."
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/PRS85006092",
+          "author": "BLS via FRED",
+          "title": "Nonfarm Business Sector: Labor Productivity (PRS85006092)",
+          "date": "2026-07-01",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (primaire lu). Limites : Aucune part attribuée à l’IA ; chiffres révisables. Page du BLS illisible (refus d’accès), non contournée."
         }
       ],
       "tracking": [
@@ -34950,6 +35046,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe du 25/12, lot r, source relue",
           "what": "Texte corrigé. Ancienne formulation : « Pourquoi ces chiffres : l'idée circule (fonds public proposé par OpenAI, parts de calcul évoquées par Altman, public américain favorable au revenu universel à 47,9 %), mais les économistes jugent sa mise en œuvre très improbable (0,4 %) et aucune taxe dédiée n'existe. Possible par choix politique, souvent après une crise. Les quatre fiches SC-147 à SC-150 forment un spectre ; en 2040, ordres de grandeur : statu quo concentré 40 %, issue A 20 %, issue B 12 %, et 28 % pour une situation qu'aucune ne décrit nettement. »"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot w)"
         }
       ],
       "note": "Issue A : redistribution qui rend à la masse un vrai pouvoir d'achat et un statut (taxation des capteurs de valeur, transferts, emplois, parts de capital). La logique de Ford se reconstitue : payer assez pour que l'on achète. Possible, mais par choix politique, pas mécaniquement. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
@@ -35016,7 +35117,7 @@
       "horizon": null,
       "signals": [
         "2026-12-07 · Si l'IA progresse vite, les économistes prévoient 80 % du patrimoine américain aux 10 % les plus riches en 2050, plus haut niveau depuis la fin des années 1930, et une part du travail à 45 % ; les experts de l'IA la voient à 40 %. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
-        "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,7 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)",
+        "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,3 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)",
         "2026-12-25 · Kenya, essai randomisé auprès d'entrepreneurs : un conseiller à IA fait reculer de près de 10 % les résultats des plus fragiles, tandis que les plus solides auraient gagné plus de 15 % ; aucun effet moyen détecté. Limites : prépublication ; résultats par sous-groupes. — Otis et al. (2023, révisé en 2025)"
       ],
       "counterevidence": [
@@ -35051,7 +35152,7 @@
           "date": "2026-07-01",
           "reading": "primaire",
           "consulted": "2026-12-07",
-          "note": "Série lue le 07/12/2026 : 93,729 au 3e trimestre 2026, plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
+          "note": "Série relue le 25/12/2026 : 93,279 au 3e trimestre 2026 (93,729 à la lecture du 07/12), plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
         },
         {
           "url": "https://arxiv.org/abs/2603.20617",
@@ -35145,6 +35246,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe du 25/12, lot r, source relue",
           "what": "Texte corrigé. Ancienne formulation : « Pourquoi ces chiffres : c'est ce que prévoient les économistes dans le scénario rapide (80 % en 2050), mais ils jugent ce scénario le moins probable (14 %). Et l'objection de Clément tient : des rentiers qui se vendent entre eux ne font pas une économie de croissance, l'issue serait stagnante ou transitoire. Les quatre fiches SC-147 à SC-150 forment un spectre ; en 2040, ordres de grandeur : statu quo concentré 40 %, issue A 20 %, issue B 12 %, et 28 % pour une situation qu'aucune ne décrit nettement. »"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), lot de veille w",
+          "what": "part du travail et rapport DREES corrigés à la source (corrections.json)"
         }
       ],
       "note": "Issue B : l'élite possède l'infrastructure productive (calcul, énergie, foncier, données) et vit de rentes ; une mince couche d'intendants fait tourner les systèmes ; la masse, plus nécessaire ni pour produire ni pour acheter, est maintenue à un plancher. Deux économies qui ne communiquent plus : le bas n'alimente plus le haut, le haut n'a plus besoin du bas. Images : Zalem au-dessus de la Décharge (Gunnm, Yukito Kishiro, 1990) ; la station Elysium au-dessus de la Terre (Elysium, Neill Blomkamp, 2013). Le « néo-féodalisme numérique » est cette issue. Objection de Clément : des rentiers qui se vendent entre eux ne font pas une économie de croissance ; B serait stagnante ou transitoire. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
@@ -35981,6 +36087,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
       "summary": "52 sources : signaux et éléments contradictoires ajoutés à 14 scénarios. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-25",
+      "version": "0.5",
+      "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+      "summary": "14 documents : signaux et éléments contradictoires ajoutés à 5 scénarios. Aucune probabilité changée."
     }
   ],
   "ranking": {
