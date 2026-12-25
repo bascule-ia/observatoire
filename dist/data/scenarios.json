@@ -1756,7 +1756,8 @@
         "2026-12-22 · Les humains décident encore si la plupart du travail des agents passe en production, et le travail aux objectifs flous reste peu automatisé (14 % à AL4 ou plus, contre 78 % pour le travail le mieux défini). — Anthropic, How AI is changing AI research (21/12/2026)",
         "2026-12-23 · En simulation d'une épicerie sur 30 jours, des agents à modèles ouverts restent loin d'une règle fixe : le meilleur gagne un huitième de son bénéfice. — Arora et al., KiranaBench (16/10/2026)",
         "2026-12-24 · Limite : durée sans message humain ne veut pas dire tâche longue réussie. METR a trouvé que ses propres agents manquaient souvent de jugement et expliquaient mal leur travail. Un seul laboratoire, avec des passages supprimés à sa demande. — METR, évaluation indépendante des modèles d'Anthropic (22/12/2026)",
-        "2026-11 · Finance à Hong Kong, déclaré (39 institutions) : l'IA agentique est intégrée, au moins en partie, chez 13 %, prévue chez 56 % ; l'explicabilité freine. — Hong Kong Institute for Monetary and Financial Research"
+        "2026-11 · Finance à Hong Kong, déclaré (39 institutions) : l'IA agentique est intégrée, au moins en partie, chez 13 %, prévue chez 56 % ; l'explicabilité freine. — Hong Kong Institute for Monetary and Financial Research",
+        "Accessibilité (prépublication de décembre 2026, non relue) : huit personnes aveugles ont donné 1 258 commandes à un agent pilotant l'ordinateur pendant trois semaines. Sur ces commandes, le meilleur des cinq modèles évalués (GPT-5) en a mené 52,5 % à terme ; les autres ont été testés en les rejouant. Aucune comparaison avec le lecteur d'écran seul : ni gain ni perte d'autonomie n'est mesuré."
       ],
       "impacts": {
         "individual": null,
@@ -2054,6 +2055,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (primaire lu). Limites : Petit échantillon (39 institutions) ; « adopté ou prévu » confondus ; déclaratif."
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.07780",
+          "author": "arXiv (prépublication)",
+          "title": "arXiv 2612.07780 : évaluation d'agents pilotant l'ordinateur avec 8 utilisateurs aveugles de lecteur d'écran",
+          "date": "2026-12-04",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "acquis (primaire lu). Limites : Non relu par les pairs ; aucune comparaison avec le lecteur d’écran seul."
         }
       ],
       "tracking": [
@@ -2130,6 +2140,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), lot de veille u",
           "what": "citations et formulations corrigées à la source (corrections.json)"
+        },
+        {
+          "date": "2026-12-26",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille ah, textes contre-relus",
+          "what": "signals, counterevidence, secondary_sources (passe l, lot ah)"
         }
       ],
       "audit": {
@@ -8803,11 +8818,13 @@
         "2026-12-24 · Déclaré par l'entreprise : dans une usine Siemens en activité, un humanoïde à roues a déplacé 60 bacs par heure pendant plus de 8 heures, avec plus de 90 % de réussite. Une seule tâche, un seul site, sans comparaison avec un opérateur. — Siemens, Siemens and Humanoid bring Physical AI to the factory floor (16/04/2026)",
         "2026-12-22 · En Allemagne, 64 % de 101 start-up technologiques attendent des robots humanoïdes un bouleversement comparable à celui de l'IA ; 57 % jugent le capital insuffisant. Enquête non représentative. — Bitkom (22/12/2026)",
         "2026-09-24 · La fédération des fabricants juge les humanoïdes encore au seuil du passage du laboratoire aux pilotes, sans parler de vrais déploiements ; 174 fabricants recensés. — Fédération internationale de robotique",
-        "2026-06-26 · Renault déclare le robot Calvin « en test » à Douai et vise une dizaine de robots fin 2026, 350 fin 2027 en France et en Espagne : objectifs, pas des robots constatés en service. — Renault Group (actionnaire de Wandercraft)"
+        "2026-06-26 · Renault déclare le robot Calvin « en test » à Douai et vise une dizaine de robots fin 2026, 350 fin 2027 en France et en Espagne : objectifs, pas des robots constatés en service. — Renault Group (actionnaire de Wandercraft)",
+        "IDC estime qu'environ 25 000 humanoïdes ont été livrés au premier semestre 2026, plus que sur toute l'année 2025 (18 500). Environ 70 % servent encore à la recherche, à l'enseignement, aux spectacles ou à la collecte publique de données (84 % en 2025). Estimation d'un cabinet : des livraisons, pas des robots au travail. — IDC (22/10/2026)"
       ],
       "counterevidence": [
         "2026-12-24 · Mesuré : environ 7 000 humanoïdes de grande taille (plus de 140 cm) ont été vendus dans le monde en 2025. La plupart des usages restent spécialisés et demandent souvent un pilotage humain à distance. — IFR, Global Sales of Professional Service Robots Surge 24% (30/09/2026)",
-        "2026-12-24 · Avis d'un roboticien : sans mécanique nouvelle, les humanoïdes qui marchent resteront trop dangereux pour travailler tout près des personnes. — Rodney Brooks, Predictions Scorecard, 2026 January 01 (01/01/2026)"
+        "2026-12-24 · Avis d'un roboticien : sans mécanique nouvelle, les humanoïdes qui marchent resteront trop dangereux pour travailler tout près des personnes. — Rodney Brooks, Predictions Scorecard, 2026 January 01 (01/01/2026)",
+        "Selon Interact Analysis, environ 10 % seulement des humanoïdes produits étaient, en 2025, affectés à des opérations réelles ; la recherche et le divertissement dominaient. Estimation de cabinet, méthode non publiée, à ne pas comparer aux 30 % d'IDC. — Interact Analysis (21/05/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -8880,6 +8897,24 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (primaire lu). Limites : Déclaration de l'entreprise, actionnaire de Wandercraft. Objectifs, pas des robots constatés en service ; état au 26 juin, pas au 25 décembre. Feuille de route déjà reprise dans EVT-IND-B4. Effets sur les postes non mesurés."
+        },
+        {
+          "url": "https://www.idc.com/resource-center/blog/us-robotics-ban-humanoids-europe/",
+          "author": "IDC",
+          "title": "IDC — The US Robotics Ban Hits Humanoids Hardest and Sends Volume to Europe (billet)",
+          "date": "2026-10-22",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "acquis (primaire lu). Limites : Estimation d’un cabinet, méthode non publiée ; des livraisons, pas des robots au travail."
+        },
+        {
+          "url": "https://interact-analysis.prezly.com/humanoid-robot-revenue-to-reach-15bn-by-2035",
+          "author": "Interact Analysis",
+          "title": "Interact Analysis — Humanoid robot revenue to reach $15bn by 2035 (communiqué)",
+          "date": "2026-05-21",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "acquis (primaire lu). Limites : Méthode non publiée, rapport payant non lu."
         }
       ],
       "tracking": [
@@ -8931,6 +8966,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot s)"
+        },
+        {
+          "date": "2026-12-26",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille ah, textes contre-relus",
+          "what": "signals, counterevidence, secondary_sources (passe l, lot ah)"
         }
       ],
       "audit": {
@@ -10299,7 +10339,8 @@
       "counterevidence": [
         "2026-12-21 · Simulation seulement, avec le protocole du laboratoire : scores non comparables aux autres résultats publiés, et rien n'est mesuré sur un robot réel. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)",
         "2026-12-24 · Mesuré sur robot réel : entraîné seulement en simulation, un robot à deux bras réussit 9 essais sur 20 dans un logement qu'il n'a jamais vu ; un modèle de comparaison n'en réussit aucun. Un seul logement, deux tâches, étude non relue. — Baik et Lee, SimVLA (08/10/2026)",
-        "2026-12-24 · Déclaré par le fabricant, lu dans la presse : 1X dit avoir vendu en cinq jours les 10 000 humanoïdes ménagers prévus la première année et vise 100 000 unités d'ici 2027. Nous n'avons trouvé aucune confirmation de livraison à un foyer. — heise online, 1X to deliver humanoid household robot Neo (08/05/2026)"
+        "2026-12-24 · Déclaré par le fabricant, lu dans la presse : 1X dit avoir vendu en cinq jours les 10 000 humanoïdes ménagers prévus la première année et vise 100 000 unités d'ici 2027. Nous n'avons trouvé aucune confirmation de livraison à un foyer. — heise online, 1X to deliver humanoid household robot Neo (08/05/2026)",
+        "IDC estime qu'environ 25 000 humanoïdes ont été livrés au premier semestre 2026, plus que sur toute l'année 2025 (18 500). Environ 70 % servent encore à la recherche, à l'enseignement, aux spectacles ou à la collecte publique de données (84 % en 2025). Estimation d'un cabinet : des livraisons, pas des robots au travail. — IDC (22/10/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -10381,6 +10422,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (primaire lu). Limites : Le chiffre d'environ 7 000 figure aussi dans le communiqué de la même fédération sur les robots de service : ne pas le compter deux fois. Ventes, pas robots en service. Source intéressée."
+        },
+        {
+          "url": "https://www.idc.com/resource-center/blog/us-robotics-ban-humanoids-europe/",
+          "author": "IDC",
+          "title": "IDC — The US Robotics Ban Hits Humanoids Hardest and Sends Volume to Europe (billet)",
+          "date": "2026-10-22",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "acquis (primaire lu). Limites : Estimation d’un cabinet, méthode non publiée ; des livraisons, pas des robots au travail."
         }
       ],
       "tracking": [
@@ -10427,6 +10477,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot s)"
+        },
+        {
+          "date": "2026-12-26",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille ah, textes contre-relus",
+          "what": "signals, counterevidence, secondary_sources (passe l, lot ah)"
         }
       ],
       "audit": {
@@ -15176,7 +15231,8 @@
       ],
       "counterevidence": [
         "2026-12-25 · Essai randomisé sur 210 adultes : avec un agent conversationnel à IA mis au point par des experts pour la thérapie, chez les participants ayant des symptômes dépressifs, le score de dépression baisse de 6,1 points en 4 semaines, contre 2,6 en liste d'attente. Limites : comparé à l'absence de soin et non à un thérapeute, sur 8 semaines au plus ; ce n'est pas un assistant grand public. — Heinz et al., NEJM AI (27/03/2025)",
-        "2026-12-25 · Essai sur 486 étudiants : comparée au suivi habituel, une application d'IA pensée pour le bien-être améliore la résilience et réduit la solitude, sans effet mesuré sur la dépression, l'anxiété ou le stress. Limite : des auteurs travaillent chez l'éditeur de l'application. — Cachia et al., NEJM AI (22/07/2026)"
+        "2026-12-25 · Essai sur 486 étudiants : comparée au suivi habituel, une application d'IA pensée pour le bien-être améliore la résilience et réduit la solitude, sans effet mesuré sur la dépression, l'anxiété ou le stress. Limite : des auteurs travaillent chez l'éditeur de l'application. — Cachia et al., NEJM AI (22/07/2026)",
+        "États-Unis : parmi 1 126 jeunes de 13 à 24 ans ayant cherché du soutien émotionnel auprès d'un chatbot, 38,5 % rapportent une expérience négative, le plus souvent un conseil inutile ou confus (59,8 % d'entre eux). Ces expériences vont avec plus de symptômes d'anxiété et de dépression, sans que la cause soit établie. Prépublication. — medRxiv (21/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -15303,6 +15359,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (résumé seul). Limites : Résumé seul lu ; attrition forte (439/1 182) ; une seule plateforme ; association et non causalité ; non évaluée par les pairs."
+        },
+        {
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370895v1",
+          "author": "medRxiv (prépublication)",
+          "title": "Adverse Experiences with Artificial Intelligence Chatbots among Youth Seeking Emotional Support",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "résumé seul lu. Limites : Association, cause non établie ; non relu par les pairs ; résumé seul."
         }
       ],
       "tracking": [
@@ -15354,6 +15419,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot s)"
+        },
+        {
+          "date": "2026-12-26",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille ah, textes contre-relus",
+          "what": "signals, counterevidence, secondary_sources (passe l, lot ah)"
         }
       ],
       "audit": {
@@ -15588,7 +15658,8 @@
         "2026-12-23 · À l'ONU, deux détecteurs repèrent au moins en partie du texte produit par IA dans 43 à 53 % des déclarations nationales en 2026 (aucune avant ChatGPT), plus souvent dans les pays à petite diplomatie et à faible revenu, sans preuve solide que les contenus s'uniformisent. Limite : les détecteurs peuvent se tromper. — Lundgren et Walterskirchen, prépublication (23/12/2026), résumé",
         "2026-09-30 · Pakistan (373 étudiants en médecine et médecins engagés dans la recherche, enquête en ligne de mai 2026, résumé lu) : 59,2 % disent ne généralement pas vérifier les réponses de l'IA avant de les utiliser ; 40,2 % n'avaient jamais entendu qu'elle peut inventer des références. Échantillon de volontaires, non représentatif.",
         "2026-09-16 · Kazakhstan (Parquet général) : 119 faits d'escroquerie au faux investissement enregistrés en un mois et demi. Le schéma décrit utilise des vidéos hypertruquées de personnalités et de fausses plateformes « IA » ; le communiqué ne dit pas combien de cas y recourent et ne donne pas de comparaison.",
-        "2026-12-02 · Rumor Scanner (Bangladesh) : en novembre, 39 contenus fabriqués avec l'IA relevés, dans un bilan de 342 fausses informations (mois précédents : août 67, septembre 66, octobre 38 images ou vidéos ; formulations différentes, tendance non établie). Décompte d'un seul vérificateur, non exhaustif ; effet sur les opinions non mesuré."
+        "2026-12-02 · Rumor Scanner (Bangladesh) : en novembre, 39 contenus fabriqués avec l'IA relevés, dans un bilan de 342 fausses informations (mois précédents : août 67, septembre 66, octobre 38 images ou vidéos ; formulations différentes, tendance non établie). Décompte d'un seul vérificateur, non exhaustif ; effet sur les opinions non mesuré.",
+        "Brésil, élections de 2026 (VigIA, agence de vérification Lupa et partenaires, 16 août – 26 octobre) : sur 2 683 publications repérées comme suspectes sur sept plateformes, l'usage de l'IA a été confirmé dans 2 563 ; 1 145 d'entre elles étaient des deepfakes et 1 469 ne portaient aucun avertissement. Les comptes officiels de candidats ont publié 232 de ces deepfakes, alors que la propagande électorale les interdisait. Ce recensement de cas suspects ne donne ni la part de l'IA dans l'ensemble des contenus, ni leur audience, ni un effet sur le vote ; l'audio seul n'a pas été analysé."
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Un scénario favorable est aussi évoqué : une information mieux adaptée pour des communautés négligées. — Are AI agents about to take over the internet? What newsrooms can do now (Marina Adami, 2026-11-25 ; DOC-VEI-0290)",
@@ -15786,6 +15857,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis. Limites : Cas repérés et vérifiés par une seule organisation, pas un recensement ; sélection des cas et critère « généré par IA » non décrits dans ces bilans ; effet sur les opinions non mesuré ; la formulation varie d'un mois à l'autre."
+        },
+        {
+          "url": "https://uploads.agencialupa.org/2026/11/Relatorio-VigIA_IA-Nas-Eleicoes_.pdf",
+          "author": "Lupa, FAAP, Recod.ai/Unicamp, Meedan",
+          "title": "VigIA : un retrato inédito do uso de inteligência artificial nas eleições brasileiras de 2026 (Lupa, FAAP, Recod.ai/Unicamp, Meedan)",
+          "date": "2026-11",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "acquis (primaire lu). Limites : Cas suspects, ni totalité des contenus, ni audience, ni effet sur le vote ; audio seul exclu."
         }
       ],
       "tracking": [
@@ -15862,6 +15942,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot h)"
+        },
+        {
+          "date": "2026-12-26",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille ah, textes contre-relus",
+          "what": "signals, counterevidence, secondary_sources (passe l, lot ah)"
         }
       ],
       "audit": {
@@ -16100,7 +16185,8 @@
         "2026-12-05 · Nuance : Insee (1/12/2026) : 49 % de la population utilise l'IA, 83 % des 15-29 ans, mais 67 % contre 21 % chez les 45-59 ans selon le diplôme : la diffusion reste inégale selon la formation. — L'usage d'internet et de l'IA entre 2009 et 2026 (Valentin Guilloton, 2026-12-01 ; DOC-VEI-0229)",
         "2026-12-05 · Nuance : Les étudiants apprennent l'IA surtout seuls et demandent qu'elle soit intégrée au cursus ; usages utiles et nuisibles coexistent selon la discipline. — Impacts of AI in Higher Education: A Panel Survey of Undergraduates (Bruce Sacerdote | Mason Parris-Bacon, 2026-11-16 ; DOC-VEI-0240)",
         "2026-10 · Université du Maryland (document de travail IZA, essai randomisé par enseignant, 2 379 étudiants) : dans les cours appariés (1 353 étudiants), l'accès à un tuteur d'IA, utilisé par environ 15 % des étudiants, a abaissé la note finale de 0,37 écart-type ; pas d'effet défavorable significatif sur l'échantillon complet.",
-        "2026-11-19 · Mathématiques scolaires, examens sans ressources : le résultat dépend de la conception du tutorat (réponses directes sans garde-fou g = -0,205 ; dispositifs obligeant l'élève à produire g = +0,100). Prépublication non évaluée. — 5 Steps Academy (Singapour)"
+        "2026-11-19 · Mathématiques scolaires, examens sans ressources : le résultat dépend de la conception du tutorat (réponses directes sans garde-fou g = -0,205 ; dispositifs obligeant l'élève à produire g = +0,100). Prépublication non évaluée. — 5 Steps Academy (Singapour)",
+        "121 internes de première année en pathologie, étude quasi randomisée : avec un entraînement visuel guidé par IA, +5,4 points au test immédiat sur la prostate (rien de net sur le sein) et, 2 à 3 semaines plus tard, +5,6 points sur le sein (rien de net sur la prostate). Pas de mesure sur des patients. — NEJM AI (23/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -16245,6 +16331,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (primaire lu). Limites : Prépublication non évaluée ; un seul auteur, tri et codage faits par une seule personne ; l'auteur est rattaché à une société privée (5 Steps Academy), aucun conflit déclaré ; peu d'essais sans ressources (cinq contrastes principaux et une expérience naturelle) ; non propre aux pays du Sud. Résumé, affiliation et limites lus (PDF Research Square)."
+        },
+        {
+          "url": "https://doi.org/10.1056/aioa2600421",
+          "author": "NEJM AI (revue)",
+          "title": "Visual AI Models Guide Human Learning in Medical Image Interpretation: A Prospective Controlled Study",
+          "date": "2026-12-23",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "résumé seul lu. Limites : Aucune mesure sur des patients ; effets non constants selon l’organe ; résumé seul."
         }
       ],
       "tracking": [
@@ -16311,6 +16406,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), lot de veille v",
           "what": "citations et formulations corrigées à la source (corrections.json)"
+        },
+        {
+          "date": "2026-12-26",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille ah, textes contre-relus",
+          "what": "signals, counterevidence, secondary_sources (passe l, lot ah)"
         }
       ],
       "audit": {
@@ -22418,7 +22518,9 @@
         "2026-10-13 · Nuance : Allemagne (IAB, emploi à temps plein observé) : chez les 20-29 ans, l'emploi des métiers très exposés à l'IA a baissé de 3,8 % entre 2022 et 2025, contre 2,6 % dans les métiers moins exposés. Après prise en compte du télétravail et de la conjoncture, le lien négatif grandit mais reste non significatif dans l'ensemble des jeunes, et la conjoncture pèse plus de deux fois plus ; il est significatif dans l'industrie manufacturière et les métiers non académiques. Analyse descriptive, apprentis exclus.",
         "2026-12-16 · Nuance : Québec (ISQ, observé) : sur un an au 3e trimestre 2026, les postes vacants demandant moins d'un an d'expérience ont augmenté de plus de 20 %, mais ceux demandant d'un à trois ans ont baissé de 9,8 % (tous métiers confondus, sans lien établi avec l'IA).",
         "2026-12-09 · Irlande (note du secrétariat de l'EGFSN, groupe d'experts public) : la croissance de l'emploi des jeunes a faibli, surtout chez les 15-19 ans ; les 20-24 ans, diplômés récents compris, sont plus stables. Les débouchés des jeunes dans l'informatique et la finance se sont affaiblis, sans que l'on sache si cela tient à l'IA ou à d'autres facteurs.",
-        "2026-12-16 · Inde, indice Naukri 2026 : débutants (0-3 ans) +8 %, contre +6 % en 2025. Activité d'un site d'emploi seulement. — Naukri (dépêche ANI)"
+        "2026-12-16 · Inde, indice Naukri 2026 : débutants (0-3 ans) +8 %, contre +6 % en 2025. Activité d'un site d'emploi seulement. — Naukri (dépêche ANI)",
+        "Inde : interrogé sur les emplois menacés par l'IA, le ministère du Travail cite NITI Aayog (les postes d'entrée en test qualité et en support client de niveau 1 risquent de diminuer, d'autres métiers apparaissent) et la fédération Nasscom (environ 6 millions de salariés dans l'informatique en 2025-26, +135 000). Il ne chiffre aucune perte et ne dit pas s'il suit les licenciements dus à l'IA. — Rajya Sabha, question n° 596 (24/12/2026)",
+        "Travail en ligne au Moyen-Orient, en Afrique du Nord et au Pakistan (données 2022-2024, publiées par la Banque mondiale en octobre 2026) : après l'arrivée de ChatGPT, le nombre de missions dans les compétences les plus substituables a reculé de 5,6 % par rapport aux moins substituables ; les travailleurs les plus exposés ont ajouté de nouvelles compétences à un rythme supérieur de 6 %. Ni le revenu total ni l'emploi hors plateformes ne sont mesurés."
       ],
       "impacts": {
         "individual": null,
@@ -23157,6 +23259,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (primaire lu). Limites : Les auteurs précisent que ce n’est pas une différence-de-différences valide ; effet très faible à l’échelle de l’économie."
+        },
+        {
+          "url": "https://sansad.in/getFile/annex/272/AU596_Ydhfmu.pdf?source=pqars",
+          "author": "Ministry of Labour and Employment (Inde)",
+          "title": "Rajya Sabha, question n° 596 : réponse écrite sur les emplois menacés par l’IA",
+          "date": "2026-12-24",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "acquis (primaire lu). Limites : Aucune perte chiffrée ; position officielle et estimation sectorielle citée."
         }
       ],
       "tracking": [
@@ -23286,6 +23397,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot w)"
+        },
+        {
+          "date": "2026-12-26",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille ah, textes contre-relus",
+          "what": "signals, counterevidence, secondary_sources (passe l, lot ah)"
         }
       ],
       "note": "Manque relevé dans la base initiale.",
@@ -24597,7 +24713,8 @@
         "2026-10 · Turquie, classement potentiel (ni prévision ni effet mesuré ; Banque mondiale et IZA) : dans l'emploi privé, 21,3 % relèvent d'une réorganisation, 12,3 % d'un risque d'automatisation, 7,7 % d'une croissance avec l'IA et 58,7 % de peu de changement.",
         "2026-09-22 · Hong Kong, projection à 2028 : la plupart des métiers restent en pénurie ; l'excédent se concentre sur les employés de bureau (25 000 à 30 000). — Gouvernement de Hong Kong",
         "2026-12-16 · Chine, plateforme Maimai, janvier-octobre 2026 : offres liées à l'IA +173,1 % sur un an, mais offres des entreprises purement internet -4,9 %. Offres, pas embauches ; source intéressée. — Maimai (plateforme)",
-        "2026-10 · Membres LinkedIn, août 2026, sept pays : 30,5 % des personnes déclarant un handicap sont dans des métiers que l'IA peut augmenter, contre 33,4 % ; 36,3 % contre 34,1 % dans ceux qu'elle peut perturber. — LinkedIn Economic Graph"
+        "2026-10 · Membres LinkedIn, août 2026, sept pays : 30,5 % des personnes déclarant un handicap sont dans des métiers que l'IA peut augmenter, contre 33,4 % ; 36,3 % contre 34,1 % dans ceux qu'elle peut perturber. — LinkedIn Economic Graph",
+        "Sur la plateforme Upwork (rapport d'OpenAI et d'Upwork, novembre 2026, données jusqu'à avril 2026), à sous-catégorie et mois comparables, les annonces au forfait liées à l'IA affichent un budget supérieur d'environ 52 %, mais un taux horaire affiché presque identique (environ 1,5 % d'écart) ; les contrats horaires pourvus totalisent environ 41 % d'heures en plus sur 90 jours. Comparaison descriptive : elle ne mesure ni les revenus perçus, ni les emplois créés, ni un effet causal. Les deux auteurs sont parties intéressées."
       ],
       "counterevidence": [
         "2026-12-04 · Pour ces indépendants, l'effet observé est une perte de missions et de revenus, pas une transformation. — The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market (Xiang Hui | Oren Reshef | Luofeng Zhou, 2023 (CESifo WP 10601) ; Organization Science, 2024 ; DOC-VEI-0193)",
@@ -25208,6 +25325,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (primaire lu). Limites : Membres LinkedIn auto-déclarés, non représentatifs de la population ; compétences déclarées sur le profil ; éditeur intéressé."
+        },
+        {
+          "url": "https://cdn.openai.com/pdf/openai-upwork-full-report.pdf",
+          "author": "OpenAI et Upwork",
+          "title": "The Rebundling of Freelance Work in the AI Age (OpenAI et Upwork)",
+          "date": "2026-11",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "acquis (primaire lu). Limites : Auteurs intéressés ; ni revenus, ni emplois créés, ni causalité."
         }
       ],
       "tracking": [
@@ -25301,6 +25427,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot t)"
+        },
+        {
+          "date": "2026-12-26",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille ah, textes contre-relus",
+          "what": "signals, counterevidence, secondary_sources (passe l, lot ah)"
         }
       ],
       "note": null,
@@ -25408,7 +25539,9 @@
         "2026-12-15 · Bureau national des statistiques de Chine : En Chine, le taux de chômage urbain enquêté reste à 5,1 % en novembre 2026 (5,2 % en moyenne de janvier à novembre). Réserve : Statistique officielle urbaine, agrégée : ne mesure pas l'effet de l'IA.",
         "2026-04-29 · Argentine, déclaré (PME utilisatrices de l'IA, fin 2025, reprise de presse) : 7 % disent avoir réduit leurs effectifs, 23,6 % rapportent des résultats positifs mesurés et 57,4 % ne mesurent pas formellement l'impact.",
         "2026-11-18 · Amérique latine, déclaré (Banque interaméricaine de développement, reprise de presse) : 63 % des entreprises enquêtées ayant une présence numérique utilisent l'IA générative, mais 82 % recourent à des outils prêts à l'emploi ou peu adaptés.",
-        "2026-12-17 · Banque de Norvège : ses projections ne supposent aucun effet particulier de l'IA sur l'emploi ni sur la productivité (hypothèse, pas un constat) ; risques signalés dans les deux sens. — Banque de Norvège"
+        "2026-12-17 · Banque de Norvège : ses projections ne supposent aucun effet particulier de l'IA sur l'emploi ni sur la productivité (hypothèse, pas un constat) ; risques signalés dans les deux sens. — Banque de Norvège",
+        "Enquête en ligne de la Banque mondiale auprès de 196 entreprises du Moyen-Orient, d'Afrique du Nord et du Pakistan (juin-août 2026, 154 utilisatrices d'IA) : parmi ces utilisatrices, environ 30 % ont redistribué des tâches ; moins de 20 % ont licencié ou gelé ou ralenti des embauches à cause de l'IA, et une part voisine dit avoir embauché. L'effet net sur l'emploi reste ambigu. Échantillon non représentatif, penché vers les entreprises avancées en IA ; pas de résultat par pays.",
+        "Petites entreprises employeuses des États-Unis (enquête de la Réserve fédérale menée de septembre à novembre 2025, analysée par la Fed de New York en octobre 2026) : celles qui utilisent l'IA sont plus nombreuses à prévoir d'embaucher dans l'année. Le solde d'attentes est de 33 points contre 15 ; à caractéristiques comparables et en tenant compte de l'évolution passée de l'emploi, l'écart n'est plus que de 10 points. Ce sont des prévisions des dirigeants, ni des embauches réalisées ni un effet de l'IA."
       ],
       "counterevidence": [
         "2026-12-01 · Signal d'ajustement de la demande de travail en France malgré l'absence d'effet agrégé. — AI-LERT: Tracking the Jobs that Never Were (Focus Coface) (Axelle Arquié | Aurélien Duthoit | Alexandre Maffre, 2026-11 ; DOC-VEI-0005)",
@@ -25968,6 +26101,24 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (primaire lu). Limites : Effet de l'IA non quantifié. L'absence d'effet IA dans les projections est une hypothèse, pas un constat : ne pas la compter pour SC-129."
+        },
+        {
+          "url": "https://documents.worldbank.org/curated/en/099116410062615883/pdf/IDU-1192f318-f4e0-41f9-a790-73814bbab465.pdf",
+          "author": "Banque mondiale",
+          "title": "Banque mondiale, MENAAP Economic Update, octobre 2026, Box 2.4 Constraints and employment consequences of AI adoption (p. 82-84)",
+          "date": "2026-10",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "acquis (primaire lu). Limites : Échantillon non représentatif ; pas de résultat par pays."
+        },
+        {
+          "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/ai-adoption-and-employment-expectations-evidence-from-a-survey-of-small-business-owners/",
+          "author": "Fed de New York (Aarons, Sarkar)",
+          "title": "AI Adoption and Employment Expectations: Evidence from a Survey of Small Business Owners (Aarons, Sarkar ; New York Fed)",
+          "date": "2026-10-08",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "acquis (primaire lu). Limites : Attentes, non des réalisations ; pas de causalité."
         }
       ],
       "tracking": [
@@ -26070,6 +26221,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot t)"
+        },
+        {
+          "date": "2026-12-26",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille ah, textes contre-relus",
+          "what": "signals, counterevidence, secondary_sources (passe l, lot ah)"
         }
       ],
       "note": null,
@@ -28102,7 +28258,8 @@
       "counterevidence": [
         "2026-12-04 · Nuance : Anthropic (2/12/2026) : le sentiment de capacité baisse de 4,21 à 4,12 en six mois (-0,27 chez les 18-24 ans), mais la variation d'usage de Claude n'explique pas cette baisse ; déclaratif, non causal. — Wellbeing and AI use: a study of 2,000 Claude users (Anthropic (auteur collectif), 2026-12-02 ; DOC-VEI-0214)",
         "2026-12-25 · Encadrée par des enseignants, l'IA peut faire apprendre : au Nigeria, +0,23 écart-type en anglais après six semaines. Limite : durée des acquis non mesurée. — Banque mondiale (19/05/2025)",
-        "2026-10-20 · Indonésie, PISA 2025, élèves de 15 ans (prépublication) : à milieu contrôlé, les utilisateurs intensifs de chatbots pour le travail scolaire n'ont pas de résultats significativement différents, en sciences et en lecture, de ceux qui s'en servent de façon sélective, surtout pour apprendre. Corrélation sur usage déclaré, pas un effet mesuré."
+        "2026-10-20 · Indonésie, PISA 2025, élèves de 15 ans (prépublication) : à milieu contrôlé, les utilisateurs intensifs de chatbots pour le travail scolaire n'ont pas de résultats significativement différents, en sciences et en lecture, de ceux qui s'en servent de façon sélective, surtout pour apprendre. Corrélation sur usage déclaré, pas un effet mesuré.",
+        "Essai randomisé, 103 salariés d'une même entreprise de commerce en ligne, 3 tâches types : avec l'IA, productions mieux notées (4,7 à 5,1 sur 7 contre 2,8 sans), mais la note est donnée par une autre IA, vérifiée par des humains sur 10 % ; avec l'IA en continu, engagement et sentiment d'être l'auteur déclarés en baisse. Pas de gain de temps fiable ni d'écart de compréhension immédiate. Prépublication. — arXiv (23/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -28220,6 +28377,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (primaire lu). Limites : Prépublication non évaluée ; un seul auteur, tri et codage faits par une seule personne ; l'auteur est rattaché à une société privée (5 Steps Academy), aucun conflit déclaré ; peu d'essais sans ressources (cinq contrastes principaux et une expérience naturelle) ; non propre aux pays du Sud. Résumé, affiliation et limites lus (PDF Research Square)."
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.39877",
+          "author": "arXiv (prépublication)",
+          "title": "No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks",
+          "date": "2026-12-23",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "acquis (primaire lu). Limites : Qualité notée par une IA (vérification humaine sur 10 %) ; une seule entreprise ; non relu par les pairs."
         }
       ],
       "tracking": [
@@ -28276,6 +28442,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot s)"
+        },
+        {
+          "date": "2026-12-26",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille ah, textes contre-relus",
+          "what": "signals, counterevidence, secondary_sources (passe l, lot ah)"
         }
       ],
       "note": null,
@@ -34128,7 +34299,8 @@
         "2026-12-15 · Témoignage, non mesuré : un chercheur en systèmes multi-agents, enseignant à l'université, voit « des équipes entières d'ingénieurs logiciels remplacées peu à peu par l'IA agentique » et s'interroge sur l'avenir du métier si 90 % du travail passe aux agents. — IGF 2026, OF #40 (15/12/2026)",
         "2026-12-20 · Avis, pas une mesure : pour 2027, le créateur de Bun, employé d'Anthropic, prédit que les preuves formelles commencent à remplacer les tests unitaires, que des équipes de 1 à 2 personnes livrent ce qui demandait 1 000 ingénieurs et qu'une grande partie des logiciels est réécrite, plusieurs fois. — Jarred Sumner (Anthropic, créateur de Bun), message X du 19/12/2026",
         "2026-12-20 · Fait publié : le portage de Bun vers Rust (535 496 lignes) a pris 11 jours d'agents et environ 165 000 $ de calcul, contre environ trois ingénieurs pendant un an à la main. — Sulat (20/12/2026), d'après le compte rendu de Jarred Sumner",
-        "2026-12-25 · Vietnam, enquête de presse auprès de 4 334 informaticiens (non représentative) : 52 % disent devoir apprendre de nouvelles compétences pour ne pas perdre leur emploi ; 12 % seulement disent que l'IA n'a pas encore touché leur travail. — VnExpress (21/12/2026)"
+        "2026-12-25 · Vietnam, enquête de presse auprès de 4 334 informaticiens (non représentative) : 52 % disent devoir apprendre de nouvelles compétences pour ne pas perdre leur emploi ; 12 % seulement disent que l'IA n'a pas encore touché leur travail. — VnExpress (21/12/2026)",
+        "Royaume-Uni, pilotes publiés en octobre 2026 par le service numérique du gouvernement : à la Student Loans Company, l'analyse de 33 applications, estimée à environ cinq semaines, a pris moins d'un jour ; au service hydrographique, sur une application ancienne, des tests écrits avec l'IA ont ramené une vérification d'environ 15 jours de travail manuel à environ 30 minutes. Sans groupe témoin, avec une référence estimée pour le premier cas ; aucun gain pour les usagers n'est mesuré."
       ],
       "counterevidence": [
         "2026-12-05 · Pas le saut d'un seul modèle : METR juge Opus 5.5 « une amélioration progressive » par rapport à Fable 5.1, « plutôt qu'un saut discontinu » ; la bascule mesurée s'étale sur 2026 (17 % en mars, plus de 40 % en septembre). — METR (22/09/2026) ; GitHub (2026)",
@@ -34464,6 +34636,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (primaire lu). Limites : Une seule plateforme ; page d'accueil seulement ; détection automatique donc plancher ; témoins plus anciens ; confusion résiduelle ; non relu par les pairs."
+        },
+        {
+          "url": "https://technology.blog.gov.uk/2026/10/14/using-ai-to-analyse-legacy-systems-faster-what-our-pilots-revealed/",
+          "author": "Government Digital Service (Royaume-Uni)",
+          "title": "Using AI to analyse legacy systems faster: what our pilots revealed (GDS, Royaume-Uni)",
+          "date": "2026-10-14",
+          "reading": "primaire",
+          "consulted": "2026-12-26",
+          "note": "acquis (primaire lu). Limites : Référence estimée ou antérieure ; aucun gain pour les usagers mesuré."
         }
       ],
       "tracking": [
@@ -34543,6 +34724,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot t)"
+        },
+        {
+          "date": "2026-12-26",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille ah, textes contre-relus",
+          "what": "signals, counterevidence, secondary_sources (passe l, lot ah)"
         }
       ],
       "note": "En 2026, l'écriture de logiciels change d'échelle : on confie le premier jet à des agents et on relit. Les mesures de productivité faites avant (essais de 2025, enquêtes de fin 2025 et de juin 2026) décrivent un monde dépassé et doivent être datées. Selon METR, la bascule est continue sur 2026 plutôt que due à un seul modèle.",
@@ -36114,6 +36300,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille x, passages repris de la relecture",
       "summary": "1 documents : signaux et éléments contradictoires ajoutés à 1 scénarios. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-26",
+      "version": "0.5",
+      "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, lot de veille ah, textes contre-relus",
+      "summary": "26 documents : signaux et éléments contradictoires ajoutés à 11 scénarios. Aucune probabilité changée."
     }
   ],
   "ranking": {
