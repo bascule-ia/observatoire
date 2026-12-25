@@ -63,7 +63,8 @@
    "MONDE-2026-12-25-F",
    "MONDE-2026-12-25-G",
    "MONDE-2026-12-25-H",
-   "MONDE-2026-12-25-I"
+   "MONDE-2026-12-25-I",
+   "MONDE-2026-12-25-J"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -583,6 +584,14 @@
     "objet": "Passe du 25/12/2026, lot h : Japon, Bangladesh, semaine de 32 heures, bulle de l'IA.",
     "controle_des_passages": {
      "passage retrouvé": 22
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "famille": "MONDE-2026-12-25-J",
+    "objet": "Passe du 25/12/2026, lot i : travail et IA, DAO, Finlande, Norvège, prévision IDC, valeurs actualisées.",
+    "controle_des_passages": {
+     "passage retrouvé": 18
     }
    }
   ]
@@ -12067,7 +12076,7 @@
    "perimetre_geographique": "France (administrations publiques)",
    "methodologie": "Mission conjointe des trois inspections ; comparaison internationale et entretiens.",
    "population_etudiee": "",
-   "conclusions_principales": "[cité par le rapport] Le « shadow IA » pourrait concerner jusqu'à 40 % des agents publics, d'après une étude du SNDGCT (septembre 2025) sur les collectivités ; taux d'échec des expérimentations de 70 à 95 %.",
+   "conclusions_principales": "[cité par le rapport] Le « shadow IA » pourrait concerner jusqu'à 40 % des agents publics, d'après une étude du SNDGCT (septembre 2025) sur les collectivités ; 70 à 95 % des expérimentations (POC) ne passeraient jamais en production selon le rapport (80 à 95 % selon le résumé en ligne de l'IGF et l'annexe VII), chiffres repris d'études externes.",
    "limites_methodologiques": "Le chiffre de 40 % vient d'une étude syndicale sur les collectivités, pas d'une mesure de la mission.",
    "incertitudes": "",
    "sources_contradictoires": "",
@@ -12076,7 +12085,7 @@
    "statut_acces": "acquis (PDF lu, synthèse et notes)",
    "transcription": "",
    "conditions_reutilisation": "",
-   "date_derniere_verification": "2026-12-21",
+   "date_derniere_verification": "2026-12-25",
    "familles_de_veille": "EMPLOI-USAGE-CONFIANCE-2026-12-21",
    "sha256_piece": ""
   },
@@ -16652,7 +16661,7 @@
    "statut_acces": "acquis (page entière lue)",
    "transcription": "",
    "conditions_reutilisation": "",
-   "date_derniere_verification": "2026-12-24",
+   "date_derniere_verification": "2026-12-25",
    "familles_de_veille": "FICHES-2026-12-24",
    "sha256_piece": ""
   },
@@ -21594,6 +21603,162 @@
    "conditions_reutilisation": "",
    "date_derniere_verification": "2026-12-25",
    "familles_de_veille": "MONDE-2026-12-25-I",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0823",
+   "titre": "Scale Labs Leaderboard: Remote Labor Index (RLI)",
+   "auteurs": "Scale AI",
+   "institutions": "Scale AI",
+   "date_publication": "2026-12-23",
+   "url": "https://labs.scale.com/leaderboard/rli",
+   "doi": "",
+   "type": "classement d'un banc d'essai",
+   "langue": "anglais",
+   "perimetre_geographique": "projets en ligne (plateforme Upwork), sans périmètre national",
+   "methodologie": "240 projets réels de freelances dans 23 domaines Upwork (la page dit que 230, privés, servent au classement) ; des experts jugent à la main si le livrable de l'IA serait accepté par un client raisonnable.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré sur banc d'essai] Taux d'automatisation le plus haut affiché : 52,92 % des projets (Claude Opus 5.6), puis 41,25 % (Claude Fable 5.2).",
+   "limites_methodologiques": "Banc d'essai, pas un usage en entreprise ; part de projets et non d'heures ; projets avec travail physique, évaluation longue ou contact client exclus. Scale AI a un intérêt dans le secteur. Page sans date de mise à jour : la date retenue est celle de l'entrée Claude Opus 5.6 dans les données de la page. Modèle en tête édité par Anthropic, éditeur aussi de l'assistant qui a fait la collecte. Incohérence sur la page : elle annonce un classement sur 230 projets, mais 52,92 % et 41,25 % correspondent à 127/240 et 99/240 (calcul du relecteur) ; l'effectif exact n'est donc pas cité dans les phrases.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-122",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-25",
+   "familles_de_veille": "MONDE-2026-12-25-J",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0824",
+   "titre": "Generative Artificial Intelligence, Work Hours Assisted: Employed Adults (RPSGENAIASSISTWRKHRSALL)",
+   "auteurs": "Alexander Bick | Adam Blandin | David Deming",
+   "institutions": "Real-Time Population Survey ; Federal Reserve Bank of St. Louis (FRED)",
+   "date_publication": "2026-12-22",
+   "url": "https://fred.stlouisfed.org/series/RPSGENAIASSISTWRKHRSALL",
+   "doi": "",
+   "type": "série statistique d'enquête",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Enquête en ligne représentative au niveau national (Real-Time Population Survey) ; adultes occupés de 18 à 64 ans ; jours d'usage et durée d'usage déclarés par tranches ; la série donne le milieu entre borne basse et borne haute ; non-utilisateurs comptés à zéro.",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimé à partir de réponses déclarées] Part des heures de travail assistées par l'IA générative : 4,70708 % au T4 2026, 5,31252 % au T3, 6,27165 % au T2, 5,96819 % au T1.",
+   "limites_methodologiques": "Déclaratif, estimé à partir de tranches ; heures assistées, pas automatisées ni faites par des agents ; non corrigé des variations saisonnières ; la baisse sur deux trimestres n'est pas expliquée par la page. Même enquête que DOC-VEI-0189 (données d'août 2026, 5,3 % des heures) : ne pas compter deux fois.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-122",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-25",
+   "familles_de_veille": "MONDE-2026-12-25-J",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0825",
+   "titre": "On the Centralization of Governance Power in Decentralized Autonomous Organizations",
+   "auteurs": "Vabuk Pahari | Balakrishnan Chandrasekaran | Johnnatan Messias | Krishna P. Gummadi | Abhisek Dash",
+   "institutions": "non relevées",
+   "date_publication": "2026-04-27",
+   "url": "https://arxiv.org/abs/2604.25959",
+   "doi": "",
+   "type": "prépublication (annoncée à la conférence IEEE ICBC 2026)",
+   "langue": "anglais",
+   "perimetre_geographique": "DAO déployées sur Ethereum",
+   "methodologie": "Étude de la conception et de la mise en œuvre de 48 DAO publiques, actives et fortement capitalisées sur Ethereum.",
+   "population_etudiee": "",
+   "conclusions_principales": "[observé] Trois mécanismes (enregistrement des jetons, staking, délégation) contribuent à concentrer le pouvoir de vote.",
+   "limites_methodologiques": "Résumé de la page arXiv lu, pas l'article ; échantillon choisi (DAO publiques, actives, à capital important, sur Ethereum), non généralisable aux entreprises ; antérieure à septembre 2026.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-025",
+   "statut_acces": "acquis (résumé)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-25",
+   "familles_de_veille": "MONDE-2026-12-25-J",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0826",
+   "titre": "Tekoäly ei tuhoa työtä, vaan muuttaa sitä – ”Hidastelu on todellinen uhka” (communiqué sur Etla Muistio 187)",
+   "auteurs": "Antti Kauhanen | Petri Rouvinen",
+   "institutions": "Etla (institut de recherche économique finlandais)",
+   "date_publication": "2026-09-23",
+   "url": "https://www.etla.fi/ajankohtaista/uutiset-ja-tiedotteet/tekoaly-ei-tuhoa-tyota-vaan-muuttaa-sita-hidastelu-on-todellinen-uhka/",
+   "doi": "",
+   "type": "communiqué d'étude d'institut",
+   "langue": "finnois",
+   "perimetre_geographique": "Finlande",
+   "methodologie": "Résultats mis à jour sur des données mensuelles couvrant le marché du travail finlandais ; projet financé par Business Finland.",
+   "population_etudiee": "",
+   "conclusions_principales": "[observé] Pas de preuve que l'adoption de l'IA générative ait déjà affecté les salaires ou l'emploi en Finlande ; selon les données, le changement n'a pas vraiment commencé. | [projection des auteurs] L'IA ne fera pas disparaître le travail humain ni s'effondrer le niveau général des salaires ; le contenu des métiers et des tâches changera beaucoup.",
+   "limites_methodologiques": "Communiqué et page de présentation lus, pas la note complète. L'absence de preuve d'effet n'est pas la preuve d'une absence d'effet. L'effet positif attendu sur la quantité de travail est une projection.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-129",
+   "statut_acces": "acquis (communiqué)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-25",
+   "familles_de_veille": "MONDE-2026-12-25-J",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0827",
+   "titre": "Bruken av KI i næringslivet akselererer",
+   "auteurs": "Marina Rybalka",
+   "institutions": "Statistisk sentralbyrå (Norvège)",
+   "date_publication": "2026-09-25",
+   "url": "https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/bruk-av-ikt-i-naeringslivet/artikler/bruken-av-ki-i-naeringslivet-akselererer",
+   "doi": "",
+   "type": "statistique officielle",
+   "langue": "norvégien",
+   "perimetre_geographique": "Norvège",
+   "methodologie": "Enquête sur l'usage des TIC dans les entreprises (au moins 10 salariés) ; comparaisons avec les années précédentes ; nomenclature SN2025.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] En 2026, près de cinq entreprises sur dix d'au moins dix salariés disent utiliser au moins un type d'IA, contre trois sur dix en 2025. Les entreprises de 100 salariés et plus passent de 6 sur 10 à 8 sur 10, et l'écart avec les petites s'est creusé.",
+   "limites_methodologiques": "Usage déclaré ; aucun effet sur l'emploi ou la productivité mesuré. Parts données en « près de » / fractions sur dix dans l'article.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-25",
+   "familles_de_veille": "MONDE-2026-12-25-J",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0828",
+   "titre": "Smartphones and PCs Forecast to Drop by Double Digits in 2027 as Memory Crisis Deepens",
+   "auteurs": "IDC",
+   "institutions": "IDC",
+   "date_publication": "2026-12-02",
+   "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+   "doi": "",
+   "type": "billet de cabinet (prévision)",
+   "langue": "anglais",
+   "perimetre_geographique": "monde",
+   "methodologie": "Prévision tirée du Worldwide Quarterly Personal Computing Device Tracker d'IDC, novembre 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[projection] Livraisons mondiales de PC (bureau, portables, stations de travail) : -13,9 % en 2026, à 255 millions d'unités, puis -11,2 % en 2027, à 227 millions. Pas de détente sur la mémoire attendue avant le second semestre 2028.",
+   "limites_methodologiques": "Prévision d'un cabinet, non observée ; ne mesure pas l'usage local de l'IA. S'ajoute à la prévision de janvier 2026 (DOC-VEI-0632, environ -9 % en 2026) sans l'effacer.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-026",
+   "statut_acces": "acquis (billet lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-25",
+   "familles_de_veille": "MONDE-2026-12-25-J",
    "sha256_piece": ""
   }
  ],
@@ -36535,6 +36700,28 @@
    "nature": "anticipation déclarée",
    "passage": "「完全に代替される（仕事がなくなる）」は 2.0％とわずかであり、「大部分が代替される」が 17.2％、「タスクの一部が代替される」が 58.5％となっており、「ほとんど代替されない」は 22.3％である。「大部分以上代替される・計」（「完全に代替される（仕事がなくなる）」と「大部分が代替される」の合計）は 19.2％である",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0828",
+   "grandeur": "livraisons mondiales de PC, prévision",
+   "valeur": -13.9,
+   "unite": "% sur un an",
+   "territoire": "monde",
+   "periode": "2026",
+   "nature": "projection",
+   "passage": "PC shipments are forecast to fall 13.9% in 2026 to 255 million units and another 11.2% in 2027 to 227 million, the lowest total since 2005.",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-0828",
+   "grandeur": "livraisons mondiales de PC, prévision",
+   "valeur": -11.2,
+   "unite": "% sur un an",
+   "territoire": "monde",
+   "periode": "2027",
+   "nature": "projection",
+   "passage": "PC shipments are forecast to fall 13.9% in 2026 to 255 million units and another 11.2% in 2027 to 227 million, the lowest total since 2005.",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -45189,6 +45376,36 @@
    "scenario": "SC-093",
    "lien": "nuance",
    "explication": "Valorisations jugées bien moins excessives qu'en 2000."
+  },
+  {
+   "document": "DOC-VEI-0823",
+   "scenario": "SC-122",
+   "lien": "nuance",
+   "explication": "Capacité technique mesurée sur des projets en ligne ; ne mesure ni les heures ni l'adoption."
+  },
+  {
+   "document": "DOC-VEI-0824",
+   "scenario": "SC-122",
+   "lien": "nuance",
+   "explication": "Heures assistées par l'IA générative : grandeur différente du potentiel technique d'automatisation (57 %) et très inférieure."
+  },
+  {
+   "document": "DOC-VEI-0825",
+   "scenario": "SC-025",
+   "lien": "nuance",
+   "explication": "Les mécanismes de gouvernance des DAO renforcent la centralisation."
+  },
+  {
+   "document": "DOC-VEI-0826",
+   "scenario": "SC-129",
+   "lien": "renforce",
+   "explication": "Pas de preuve à ce stade d'un effet sur les salaires ni l'emploi en Finlande (hors des États-Unis, que vise le critère du scénario)."
+  },
+  {
+   "document": "DOC-VEI-0828",
+   "scenario": "SC-026",
+   "lien": "fragilise",
+   "explication": "La mémoire, nécessaire à l'IA locale, resterait rare jusqu'au second semestre 2028 au moins, selon la prévision."
   }
  ],
  "acteurs_connaissances": [

@@ -6003,7 +6003,8 @@
       "signals": [],
       "counterevidence": [
         "2026-12-05 · Nuance : Barwick et al. (NBER, nov. 2026) : une IA fournie comme infrastructure commune par une plateforme augmente les ventes des petites entreprises de 51,6 %, avec les plus forts gains relatifs pour les plus petites ; mais la diffusion passe par une plateforme centrale. — AI as Shared Business Infrastructure: Firm Growth and the Distribution of Gains (Panle Jia Barwick | Lu Fang | Jinhan Liu | Huilan Xu | Zhe Yuan, 2026-11-09 ; DOC-VEI-0239)",
-        "2026-11-30 · Madhwal et al. (prépublication, observé) : dans 52 organisations gouvernées par jetons (DAO), le premier délégué détient en médiane environ 42 % des voix déléguées et les dix premiers environ 98 %. Échantillon non représentatif de toutes les DAO."
+        "2026-11-30 · Madhwal et al. (prépublication, observé) : dans 52 organisations gouvernées par jetons (DAO), le premier délégué détient en médiane environ 42 % des voix déléguées et les dix premiers environ 98 %. Échantillon non représentatif de toutes les DAO.",
+        "2026-04-27 · Pahari et al. (prépublication) : dans 48 DAO publiques, actives et à capital important sur Ethereum, l'enregistrement des jetons, le staking et la délégation contribuent à concentrer le pouvoir de vote. Ne porte pas sur les entreprises en général ; résumé seul lu."
       ],
       "impacts": {
         "individual": null,
@@ -6031,6 +6032,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (prépublication). Limites : Prépublication non relue ; échantillon Tally, pas toutes les DAO ; instantané ; la concentration des voix déléguées ne prouve ni entente ni capture."
+        },
+        {
+          "url": "https://arxiv.org/abs/2604.25959",
+          "author": "non relevées",
+          "title": "On the Centralization of Governance Power in Decentralized Autonomous Organizations",
+          "date": "2026-04-27",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (résumé). Limites : Résumé de la page arXiv lu, pas l'article ; échantillon choisi (DAO publiques, actives, à capital important, sur Ethereum), non généralisable aux entreprises ; antérieure à septembre 2026."
         }
       ],
       "tracking": [
@@ -6067,6 +6077,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe des trous géographiques du 25/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot i)"
         }
       ],
       "audit": {
@@ -6143,7 +6158,8 @@
       ],
       "counterevidence": [
         "2026-12-24 · Même mesure : l'écart est un peu plus grand que dans l'analyse précédente (trois mois), et Epoch AI juge qu'il est sans doute sous-estimé. — Epoch AI, Open models lag closed models by 4 months (29/05/2026)",
-        "2026-12-24 · Prévision du cabinet IDC : la pénurie de mémoire renchérit les ordinateurs jusqu'à fin 2027, et des « PC IA » pourraient avoir moins de 16 Go. Or un modèle local a besoin de mémoire. Lu par la presse. — The Register, d'après IDC (13/01/2026)"
+        "2026-12-24 · Prévision du cabinet IDC de janvier 2026, revue depuis (billet du 02/12/2026) : la pénurie de mémoire, alors attendue jusqu'à fin 2027, renchérit les ordinateurs, les ventes pouvant reculer d'environ 9 % en 2026, et des « PC IA » pourraient avoir moins de 16 Go. Or un modèle local a besoin de mémoire. Lu par la presse. — The Register, d'après IDC (13/01/2026)",
+        "2026-12-02 · Projection d'IDC : les livraisons mondiales de PC (ordinateurs de bureau, portables et stations de travail) reculeraient de 13,9 % en 2026, à 255 millions d'unités, puis de 11,2 % en 2027, à 227 millions, et IDC n'attend pas de détente sur la mémoire avant le second semestre 2028. Or un modèle local a besoin de mémoire."
       ],
       "impacts": {
         "individual": null,
@@ -6198,6 +6214,15 @@
           "reading": "secondaire",
           "consulted": "2026-12-24",
           "note": "acquis (page entière lue). Limites : Presse et prévision de cabinet, datant de janvier 2026 ; ne mesure pas l'usage local de l'IA."
+        },
+        {
+          "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+          "author": "IDC",
+          "title": "Smartphones and PCs Forecast to Drop by Double Digits in 2027 as Memory Crisis Deepens",
+          "date": "2026-12-02",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (billet lu). Limites : Prévision d'un cabinet, non observée ; ne mesure pas l'usage local de l'IA. S'ajoute à la prévision de janvier 2026 (DOC-VEI-0632, environ -9 % en 2026) sans l'effacer."
         }
       ],
       "tracking": [
@@ -6247,6 +6272,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot i)"
         }
       ],
       "reference_lead_original": "Edge AI",
@@ -16253,7 +16283,8 @@
       ],
       "counterevidence": [
         "2026-12-24 · Les fonds levés par les entreprises de fermentation ont presque été divisés par deux : 357 millions de dollars en 2025, contre 651 millions en 2024, avec des fermetures et des restructurations. — Good Food Institute, 2026 State of the Industry: Fermentation (04/2026)",
-        "2026-12-24 · Mesuré : le cheptel laitier américain augmente. Il compte 9,75 millions de vaches en octobre 2026, soit 179 000 de plus qu'un an avant, et la production de lait monte de 2,4 %. — USDA (NASS), Milk Production (20/11/2026)"
+        "2026-12-24 · Mesuré : le cheptel laitier américain augmente. Il compte 9,75 millions de vaches en octobre 2026, soit 179 000 de plus qu'un an avant, et la production de lait monte de 2,4 %. — USDA (NASS), Milk Production (20/11/2026)",
+        "2026-12-22 · États-Unis (USDA, mesuré) : 9,76 millions de vaches laitières en novembre 2026, soit 196 000 de plus sur un an, et une production de lait de 19,3 milliards de livres, en hausse de 2,5 % sur un an."
       ],
       "impacts": {
         "individual": null,
@@ -16281,6 +16312,15 @@
           "reading": "primaire",
           "consulted": "2026-12-24",
           "note": "acquis (tableaux et texte principal lus). Limites : Estimations officielles révisables ; la statistique ne dit rien des causes ni des protéines de fermentation."
+        },
+        {
+          "url": "https://esmis.nal.usda.gov/sites/default/release-files/796202/mkpr1226.txt",
+          "author": "USDA, National Agricultural Statistics Service",
+          "title": "Milk Production (December 2026)",
+          "date": "2026-12-22",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "Valeur actualisée (DOC-VEI-0581). Passage vérifié à la source."
         }
       ],
       "tracking": [
@@ -16317,6 +16357,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
         }
       ],
       "audit": {
@@ -24592,7 +24637,8 @@
         "2026-12-21 · En Suisse, d'après les registres complets de l'assurance chômage : depuis ChatGPT, le chômage des métiers les plus exposés à l'IA générative a progressé d'environ 44 % de plus que celui des moins exposés ; en supposant aucun effet dans les secteurs qui n'adoptent pas l'IA, elle aurait ajouté 0,8 point au taux de chômage, plus de la moitié de la hausse du chômage privé, sans signe de plafonnement. — Dorn, Etingin-Frati, Klaeui, Mueller, Siegenthaler, Université de Zurich et KOF-EPFZ, document de travail (11/12/2026)",
         "2026-12-21 · Limites données par les auteurs : document de travail provisoire ; l'estimation en niveau suppose aucun effet dans les secteurs qui n'adoptent pas l'IA ; la Suisse, où l'usage de l'IA au travail est parmi les plus élevés d'Europe et la protection de l'emploi faible, n'est pas transposable telle quelle. — Dorn, Etingin-Frati, Klaeui, Mueller, Siegenthaler, Université de Zurich et KOF-EPFZ, document de travail (11/12/2026)",
         "2026-12-23 · Singapour : l'emploi total progresse de 25 100 au trimestre, mais 16,1 % des entreprises utilisant l'IA déclarent avoir réduit leurs effectifs. — Ministry of Manpower (Singapour), Labour Market Report, Third Quarter 2026 (21/12/2026)",
-        "2026-10 · Banco de España : 44 % des grandes entreprises interrogées anticipent moins de postes à tâches répétitives, et environ 20 % davantage de postes à contenu analytique (anticipations déclarées, pas une mesure)."
+        "2026-10 · Banco de España : 44 % des grandes entreprises interrogées anticipent moins de postes à tâches répétitives, et environ 20 % davantage de postes à contenu analytique (anticipations déclarées, pas une mesure).",
+        "2026-12-21 · Singapour (MOM, mesuré) : les licenciements passent de 4 620 au 2e trimestre à 4 890 au 3e trimestre 2026, soit 2,0 puis 2,1 pour 1 000 salariés. Tous motifs confondus, sans attribution à l'IA."
       ],
       "impacts": {
         "individual": null,
@@ -25169,6 +25215,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe des trous géographiques du 25/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
         },
         {
           "date": "2026-12-25",
@@ -25752,9 +25803,12 @@
         "as_stated": "potentiel technique : 44 % des heures par des agents, 13 % par des robots ; environ 2 900 milliards de dollars de valeur par an en 2030 si le travail est réorganisé",
         "stated_by": "auteur, via résumé ou presse"
       },
-      "signals": [],
+      "signals": [
+        "2026-12-23 · Remote Labor Index (Scale AI, banc d'essai) : sur des projets réels de freelances (Upwork), le modèle en tête livre un travail jugé par des experts au moins équivalent au livrable humain de référence sur 52,92 % des projets. Part de projets, pas d'heures ; travail physique, évaluation de long terme et contact direct avec le client exclus ; pas une mesure d'adoption."
+      ],
       "counterevidence": [
-        "2026-12-23 · Nuance : les usages les plus courants couvrent la moitié des activités dans seulement 11 % des métiers. Limite : agents et comptes d'entreprise exclus. — Abi-Rafeh et al. (Google), Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0 (15/12/2026)"
+        "2026-12-23 · Nuance : les usages les plus courants couvrent la moitié des activités dans seulement 11 % des métiers. Limite : agents et comptes d'entreprise exclus. — Abi-Rafeh et al. (Google), Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0 (15/12/2026)",
+        "2026-12-22 · Nuance : aux États-Unis, chez les adultes occupés de 18 à 64 ans, la part des heures de travail assistées par l'IA générative, estimée à partir de réponses déclarées, est de 4,70708 % au T4 2026, après 5,31252 % au T3 et 6,27165 % au T2 (Real-Time Population Survey, Bick, Blandin et Deming, FRED ; non corrigé des variations saisonnières). Heures assistées et non automatisées ; grandeur différente du potentiel technique."
       ],
       "impacts": {
         "individual": null,
@@ -25791,6 +25845,24 @@
           "reading": "primaire",
           "consulted": "2026-12-23",
           "note": "prépublication. Limites : Journaux d'usage d'un seul fournisseur, intéressé ; ils ne mesurent ni résultats ni productivité ; comptes d'entreprise et agents de programmation exclus."
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/rli",
+          "author": "Scale AI",
+          "title": "Scale Labs Leaderboard: Remote Labor Index (RLI)",
+          "date": "2026-12-23",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis. Limites : Banc d'essai, pas un usage en entreprise ; part de projets et non d'heures ; projets avec travail physique, évaluation longue ou contact client exclus. Scale AI a un intérêt dans le secteur. Page sans date de mise à jour : la date retenue est celle de l'entrée Claude Opus 5.6 dans les données de la page. Modèle en tête édité par Anthropic, éditeur aussi de l'assistant qui a fait la collecte. Incohérence sur la page : elle annonce un classement sur 230 projets, mais 52,92 % et 41,25 % correspondent à 127/240 et 99/240 (calcul du relecteur) ; l'effectif exact n'est donc pas cité dans les phrases."
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/RPSGENAIASSISTWRKHRSALL",
+          "author": "Real-Time Population Survey ; Federal Reserve Bank of St. Louis (FRED)",
+          "title": "Generative Artificial Intelligence, Work Hours Assisted: Employed Adults (RPSGENAIASSISTWRKHRSALL)",
+          "date": "2026-12-22",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis. Limites : Déclaratif, estimé à partir de tranches ; heures assistées, pas automatisées ni faites par des agents ; non corrigé des variations saisonnières ; la baisse sur deux trimestres n'est pas expliquée par la page. Même enquête que DOC-VEI-0189 (données d'août 2026, 5,3 % des heures) : ne pas compter deux fois."
         }
       ],
       "tracking": [
@@ -25825,6 +25897,11 @@
           "date": "2026-12-23",
           "by": "Claude (Anthropic), passe mondiale demandée par Clément le 23/12/2026, source lue à la page d'origine, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe mondiale du 23/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot i)"
         }
       ],
       "note": null,
@@ -27410,7 +27487,8 @@
         "2026-11 · GenAI Adoption Tracker (enquête) : La part des actifs occupés américains utilisant l'IA générative au travail est de 38,2 % en novembre 2026, contre 40,5 % en août. Réserve : Enquête déclarative ; erreur type d'environ 1 point par vague.",
         "2026-11 · GenAI Adoption Tracker (enquête) : La part des heures de travail passées avec l'IA générative est estimée à 4,7 % en novembre 2026, contre 5,3 % en août (États-Unis). Réserve : Enquête déclarative.",
         "2026-12-15 · Bureau national des statistiques de Chine : En Chine, le taux de chômage urbain enquêté reste à 5,1 % en novembre 2026 (5,2 % en moyenne de janvier à novembre). Réserve : Statistique officielle urbaine, agrégée : ne mesure pas l'effet de l'IA.",
-        "2026-07 · Japon (livre blanc, déclaré) : la crainte de perdre son emploi à cause de l'IA est relativement faible, comme dans les trois autres pays enquêtés, mais au Japon les réponses d'inquiétude ont monté sur chaque item depuis l'enquête 2024 (champ élargi aux 15-19 ans en 2025)."
+        "2026-07 · Japon (livre blanc, déclaré) : la crainte de perdre son emploi à cause de l'IA est relativement faible, comme dans les trois autres pays enquêtés, mais au Japon les réponses d'inquiétude ont monté sur chaque item depuis l'enquête 2024 (champ élargi aux 15-19 ans en 2025).",
+        "2026-09-23 · Etla (institut finlandais, communiqué ; données mensuelles du marché du travail finlandais) : les résultats n'apportent pas de preuve que l'adoption de l'IA générative ait déjà affecté les salaires ou l'emploi en Finlande."
       ],
       "counterevidence": [
         "2026-12-01 · Décrochage mesurable des recrutements dans les métiers exposés. — AI-LERT: Tracking the Jobs that Never Were (Focus Coface) (Axelle Arquié | Aurélien Duthoit | Alexandre Maffre, 2026-11 ; DOC-VEI-0005)",
@@ -27426,7 +27504,8 @@
         "2026-12-05 · En Malaisie, les pertes d'emploi des professions les plus exposées dépassent de 69 % la moyenne (non pondéré), un signal de rupture localisée. — Automation anxiety: New AI technologies and employment outcomes in Malaysia (Calvin Cheng, 2026-06-10 ; DOC-VEI-0352)",
         "2026-12-21 · En Suisse, d'après les registres complets de l'assurance chômage : depuis ChatGPT, le chômage des métiers les plus exposés à l'IA générative a progressé d'environ 44 % de plus que celui des moins exposés ; en supposant aucun effet dans les secteurs qui n'adoptent pas l'IA, elle aurait ajouté 0,8 point au taux de chômage, plus de la moitié de la hausse du chômage privé, sans signe de plafonnement. — Dorn, Etingin-Frati, Klaeui, Mueller, Siegenthaler, Université de Zurich et KOF-EPFZ, document de travail (11/12/2026)",
         "2026-12-21 · Limites données par les auteurs : document de travail provisoire ; l'estimation en niveau suppose aucun effet dans les secteurs qui n'adoptent pas l'IA ; la Suisse, où l'usage de l'IA au travail est parmi les plus élevés d'Europe et la protection de l'emploi faible, n'est pas transposable telle quelle. — Dorn, Etingin-Frati, Klaeui, Mueller, Siegenthaler, Université de Zurich et KOF-EPFZ, document de travail (11/12/2026)",
-        "2026-12-23 · Singapour : la part des entreprises utilisant l'IA qui déclarent réduire leurs effectifs passe de 6,2 % à 16,1 % en six mois (déclaratif ; l'emploi total croît encore). — Ministry of Manpower (Singapour), Labour Market Report, Third Quarter 2026 (21/12/2026)"
+        "2026-12-23 · Singapour : la part des entreprises utilisant l'IA qui déclarent réduire leurs effectifs passe de 6,2 % à 16,1 % en six mois (déclaratif ; l'emploi total croît encore). — Ministry of Manpower (Singapour), Labour Market Report, Third Quarter 2026 (21/12/2026)",
+        "2026-12-21 · Singapour (MOM, mesuré) : chez les salariés résidents titulaires d'un diplôme universitaire, l'incidence des licenciements atteint 3,4 pour 1 000 au 3e trimestre 2026 (3,1 aux 1er et 2e). Chez les cadres et techniciens résidents, elle atteint aussi 3,4 (3,2 au 2e, 2,6 au 1er). Sans attribution à l'IA."
       ],
       "impacts": {
         "individual": null,
@@ -28075,6 +28154,24 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "Valeur actualisée (DOC-VEI-0323). Passage vérifié à la source."
+        },
+        {
+          "url": "https://www.etla.fi/ajankohtaista/uutiset-ja-tiedotteet/tekoaly-ei-tuhoa-tyota-vaan-muuttaa-sita-hidastelu-on-todellinen-uhka/",
+          "author": "Etla (institut de recherche économique finlandais)",
+          "title": "Tekoäly ei tuhoa työtä, vaan muuttaa sitä – ”Hidastelu on todellinen uhka” (communiqué sur Etla Muistio 187)",
+          "date": "2026-09-23",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (communiqué). Limites : Communiqué et page de présentation lus, pas la note complète. L'absence de preuve d'effet n'est pas la preuve d'une absence d'effet. L'effet positif attendu sur la quantité de travail est une projection."
+        },
+        {
+          "url": "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/labour-market-report-third-quarter-2026.pdf",
+          "author": "Ministry of Manpower (Singapour)",
+          "title": "Labour Market Report Third Quarter 2026 (PDF)",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "Valeur actualisée (DOC-VEI-0318). Passage vérifié à la source."
         }
       ],
       "tracking": [
@@ -28145,6 +28242,16 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot i)"
         },
         {
           "date": "2026-12-25",
@@ -29339,7 +29446,8 @@
         "2026-12-21 · En Suisse, l'effet de l'IA générative sur le chômage touche presque tous les âges, surtout les diplômés de l'université (+129 % de chômeurs inscrits entre 2022 et 2026) ; les deux tiers de la hausse viennent de plus d'entrées au chômage, un tiers de moins de retours à l'emploi. — Dorn, Etingin-Frati, Klaeui, Mueller, Siegenthaler, Université de Zurich et KOF-EPFZ, document de travail (11/12/2026)",
         "2026-12-16 · Nuance : Québec (ISQ, observé) : sur un an au 3e trimestre 2026, les postes vacants des professions très exposées à l'IA et peu complémentaires ont augmenté d'un peu plus de 15 %, mais ceux des professions très exposées et fortement complémentaires ont baissé de 9,8 %. Des postes vacants ne sont pas des embauches ; la part de l'IA n'est pas isolée.",
         "2026-10 · FMI (Asie-Pacifique) : ce recul semble s'être stabilisé alors que les capacités de l'IA ont progressé, et la demande de compétences en IA monte.",
-        "2026-10 · Banque mondiale (offres en ligne jusqu'au 2e trimestre 2025) : pas de recul discernable des offres pour les emplois automatisables par l'IA au Cambodge, en Malaisie, en Mongolie, aux Philippines et en Thaïlande, ce qui concorde avec une adoption plus faible ; dans les économies avancées, le recul relatif est de 5,8 % en moyenne. Analyse non causale."
+        "2026-10 · Banque mondiale (offres en ligne jusqu'au 2e trimestre 2025) : pas de recul discernable des offres pour les emplois automatisables par l'IA au Cambodge, en Malaisie, en Mongolie, aux Philippines et en Thaïlande, ce qui concorde avec une adoption plus faible ; dans les économies avancées, le recul relatif est de 5,8 % en moyenne. Analyse non causale.",
+        "2026-12-21 · Singapour (MOM, mesuré) : la part des résidents licenciés ayant retrouvé un emploi dans les six mois remonte de 54,9 % à 58,1 % au 3e trimestre 2026, après 60,7 % au 1er."
       ],
       "impacts": {
         "individual": null,
@@ -29739,6 +29847,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe mondiale du 25/12, suite)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
         }
       ],
       "note": "Dans les métiers exposés, l'ajustement passe par moins d'embauches de jeunes en CDI et moins de départs, sans baisse nette des effectifs : un marché qui se fige, favorisé par la protection de l'emploi. Hypothèse des auteurs : la raréfaction des premiers postes pourrait tarir à terme la formation pratique des futurs experts. Résultats descriptifs, pas causaux. Fusion de trois scénarios émergents de la veille du 01/12/2026 (HEC, France, Bercy).",
@@ -34389,6 +34502,18 @@
       "version": "0.5",
       "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
       "summary": "4 sources : signaux et éléments contradictoires ajoutés à 5 scénarios. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-25",
+      "version": "0.5",
+      "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+      "summary": "6 sources : signaux et éléments contradictoires ajoutés à 4 scénarios. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-25",
+      "version": "0.5",
+      "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+      "summary": "Valeurs datées actualisées sur 4 scénarios, anciennes valeurs conservées. Aucune probabilité changée."
     }
   ],
   "ranking": {
