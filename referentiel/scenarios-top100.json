@@ -7620,7 +7620,8 @@
       "signals": [
         "2026-12-07 · Mesuré (essai randomisé, Suède, 59 810 femmes) : un score d'IA lu sur des mammographies négatives repère 7,6 % de femmes à haut risque ; chez celles tirées au sort pour une IRM complémentaire, les cancers découverts trop tard tombent de 26,1 à 4,8 pour 1 000 en 27 mois. — ScreenTrustMRI, The Lancet (30/11/2026)",
         "2026-12-21 · Mesuré par Artificial Analysis : sur 525 conversations cliniques écrites par des médecins (consultations, comptes rendus, recherche), Opus 5.6 obtient 76,7 % (73,9 % ajusté à la longueur des réponses) et arrive premier des neuf modèles comparés. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)",
-        "2026-12-25 · Cinq hôpitaux américains : chez les malades atteints de sepsis (infection grave) signalés par une IA, la mortalité est plus basse de 3,3 points (18,7 % en relatif) quand un soignant confirme l'alerte en moins de 3 heures que lorsqu'il ne le fait pas. Limite : association, pas un essai randomisé. — Adams et al., Nature Medicine (2022)"
+        "2026-12-25 · Cinq hôpitaux américains : chez les malades atteints de sepsis (infection grave) signalés par une IA, la mortalité est plus basse de 3,3 points (18,7 % en relatif) quand un soignant confirme l'alerte en moins de 3 heures que lorsqu'il ne le fait pas. Limite : association, pas un essai randomisé. — Adams et al., Nature Medicine (2022)",
+        "2026-12-09 · Essai randomisé auprès de médecins sur le diagnostic de maladies rares : avec un modèle ouvert spécialisé en plus d'internet, leur exactitude est plus haute de 21,4 points qu'avec internet seul (résumé de l'éditeur). Selon la prépublication des auteurs, l'essai porte sur des cas, hors pratique courante ; aucun effet sur des patients n'est mesuré."
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : L'adoption rapide par les médecins ne garantit pas une médecine mieux ajustée à tous : biais, données peu représentatives et fracture d'accès au haut débit. — Can AI build more shared power and trust in health for Black communities? (Josie Stewart | Nicol Turner Lee | Chris Pernell | Tiffany Walker | Breauna Spencer | Jasmine Uddin, 2026-12-02 ; DOC-VEI-0248)",
@@ -7701,6 +7702,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "résumé lu (Europe PMC). Limites : Un seul système hospitalier ; version du modèle de 2018-2019, modifiée depuis."
+        },
+        {
+          "url": "https://doi.org/10.1038/s41591-026-04765-0",
+          "author": "voir auteurs",
+          "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
+          "date": "2026-12-09",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (résumé ; détails en prépublication). Limites : Cas sur dossier, pas la pratique réelle ; aucun effet sur les patients mesuré. Selon la prépublication, les réponses fausses étaient plus souvent données avec une forte confiance avec le modèle (65,9 % contre 27,1 %, analyse descriptive). Détails lus dans la prépublication, qui peut différer de la version publiée."
         }
       ],
       "tracking": [
@@ -7752,6 +7762,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe mondiale du 25/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, résultats favorables)"
         }
       ],
       "audit": {
@@ -23473,7 +23488,8 @@
         "2026-12-07 · Amérique latine, modélisé : avec une adoption large, l'IA ajouterait jusqu'à 5,1 % au PIB régional en dix ans (scénario le plus favorable), avec +2,3 % de productivité et +4,2 % de salaires en moyenne. — BID, rapport phare From Digitalization to AI (16/11/2026)",
         "2026-12-07 · Inde, déployé : pour la mousson 2026, des prévisions locales de début de mousson issues d'un modèle hybride IA-physique ont été envoyées par SMS à environ 52,8 millions d'agriculteurs dans 15 États et un territoire. — Ministère indien des Sciences de la Terre, réponse au Lok Sabha (12/08/2026)",
         "2026-12-15 · Kenya et Gabon, usages en service : à Makueni, des conducteurs de moto-taxi (250 000 au Kenya) assistés d'un agent sur WhatsApp en langue locale font le tri des urgences de femmes enceintes ; au Gabon, des boutiquiers tiennent leurs comptes à la voix et accèdent à des microcrédits de 50 à 100 dollars. — IGF 2026, OF #40 (15/12/2026)",
-        "2026-11-12 · Pakistan (essai randomisé, Lancet Global Health, 2023–2024, résumé lu) : choisir les lieux de dépistage de la tuberculose avec un logiciel d'IA ne donne pas de gain significatif sur l'analyse principale (+7 % de cas par camp, en intention de traiter) ; +32 % dans l'analyse per protocole, limitée côté IA aux camps tenus à moins de 5 km d'un lieu recommandé."
+        "2026-11-12 · Pakistan (essai randomisé, Lancet Global Health, 2023–2024, résumé lu) : choisir les lieux de dépistage de la tuberculose avec un logiciel d'IA ne donne pas de gain significatif sur l'analyse principale (+7 % de cas par camp, en intention de traiter) ; +32 % dans l'analyse per protocole, limitée côté IA aux camps tenus à moins de 5 km d'un lieu recommandé.",
+        "2026-10-12 · Essai randomisé en Tanzanie (2 378 personnes diabétiques, 2023-2024 ; résumé de l'éditeur seul lu) : parmi celles à adresser à un spécialiste, 35,9 % sont venues en consultation sous 8 semaines avec dépistage par IA et conseil immédiat en face à face, contre 18,2 % avec lecture humaine différée et conseil par téléphone. C'est le parcours entier qui est testé ; rien sur l'économie."
       ],
       "counterevidence": [
         "2026-12-01 · Suggère que, dans certains pays pauvres, la perturbation peut précéder le dividende, ce qui nuance la promesse d'un rattrapage rapide. — Disruption without dividend? How the digital divide and task differences split GenAI's global impact (ILO Working Paper 166) (Paweł Gmyrek | Mariana Viollaz | Hernán Winkler, 2026-03-17 ; DOC-VEI-0096)",
@@ -23613,6 +23629,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (résumé de l'article). Limites : Résumé lu (Europe PMC), pas l'article ; le gain significatif vient de l'analyse per protocole ; financement Gates Foundation et Fonds mondial."
+        },
+        {
+          "url": "https://doi.org/10.1016/j.langlo.2026.104062",
+          "author": "voir auteurs (financement : British Council for the Prevention of Blindness, Christian Blind Mission, Sir Halley Stewart Trust)",
+          "title": "Artificial intelligence-supported diabetic retinopathy screening in Tanzania: a randomised controlled trial",
+          "date": "2026-10-12",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (résumé). Limites : Le bras IA change aussi le délai et la forme du conseil : l'effet est celui du parcours entier, pas du logiciel seul. Près des deux tiers ne sont pas venus. Vision non mesurée dans le résumé. Résumé de l'éditeur seul lu, pas l'article."
         }
       ],
       "tracking": [
@@ -23654,6 +23679,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe des trous géographiques du 25/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, résultats favorables)"
         }
       ],
       "note": null,
@@ -34271,6 +34301,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
       "summary": "9 sources : signaux et éléments contradictoires ajoutés à 8 scénarios. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-25",
+      "version": "0.5",
+      "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+      "summary": "12 sources : signaux et éléments contradictoires ajoutés à 2 scénarios. Aucune probabilité changée."
     }
   ],
   "ranking": {
