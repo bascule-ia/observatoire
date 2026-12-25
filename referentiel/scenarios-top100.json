@@ -7302,6 +7302,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (réexamen : 2030 2 %, 2035 8 %)"
         }
       ],
       "audit": {
@@ -7320,10 +7325,10 @@
       },
       "observatory_estimate": {
         "type": "jugement_claude_revisable",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "event_by_horizon": {
-          "2030-12-31": 0.1,
-          "2035-12-31": 0.3
+          "2030-12-31": 0.02,
+          "2035-12-31": 0.08
         },
         "related": [
           "SC-033",
@@ -7331,17 +7336,41 @@
           "SC-035",
           "SC-166"
         ],
-        "event": "D'ici la date indiquée, un organe ou tissu complexe fabriqué à partir de cellules reprogrammées (cellules iPS) obtient une autorisation de mise sur le marché dans un grand pays (Japon, États-Unis ou Union européenne).",
-        "event_en": "By the date shown, a complex organ or tissue made from reprogrammed cells (iPS cells) obtains marketing authorisation in a major country (Japan, United States or European Union).",
-        "why": "Pourquoi ces chiffres : le Japon a déjà autorisé de façon conditionnelle des traitements à base de cellules iPS (cœur, Parkinson en cours d'examen) ; un organe entier reste loin, mais des tissus plus simples avancent.",
-        "why_en": "Why these figures: Japan has already conditionally approved iPS-based treatments (heart, Parkinson's under review); a whole organ remains far off, but simpler tissues are progressing.",
-        "raise_if": "Ce qui ferait monter : une autorisation complète au Japon ; une baisse du coût de fabrication.",
-        "raise_if_en": "What would raise them: full approval in Japan; lower manufacturing cost.",
-        "lower_if": "Ce qui ferait baisser : des rejets ou tumeurs ; un coût prohibitif.",
-        "lower_if_en": "What would lower them: rejection or tumours; prohibitive cost.",
+        "event": "D'ici la date indiquée, un organe ou tissu complexe fabriqué à partir de cellules reprogrammées (cellules iPS) obtient une autorisation de mise sur le marché dans un grand pays (Japon, États-Unis ou Union européenne). Un feuillet de cellules ou des cellules injectées ne comptent pas.",
+        "event_en": "By the date shown, a complex organ or tissue made from reprogrammed cells (iPS cells) obtains marketing authorisation in a major country (Japan, United States or European Union). A cell sheet or injected cells do not count.",
+        "why": "Pourquoi ces chiffres : en mars 2026 le Japon a autorisé sous conditions des traitements issus de cellules iPS, des cellules pour la maladie de Parkinson et un feuillet de cellules cardiaques ; ce n'est ni un organe ni un tissu complexe.",
+        "why_en": "Why these figures: in March 2026 Japan conditionally approved treatments made from iPS cells, cells for Parkinson's disease and a sheet of heart cells; neither is an organ or a complex tissue.",
+        "raise_if": "Ce qui ferait monter : un premier essai chez l'humain d'un tissu complexe irrigué issu de cellules iPS.",
+        "raise_if_en": "What would raise them: a first human trial of a complex, blood-supplied tissue made from iPS cells.",
+        "lower_if": "Ce qui ferait baisser : des tumeurs ou un rejet ; le retrait d'un des deux produits japonais.",
+        "lower_if_en": "What would lower them: tumours or rejection; withdrawal of one of the two Japanese products.",
         "actors": "Qui peut agir : les agences du médicament, les hôpitaux universitaires, les financeurs publics, les patients.",
         "actors_en": "Who can act: medicines agencies, university hospitals, public funders, patients.",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Estimation du 2026-12-21 : 2030 10 %, 2035 30 %.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, un organe ou tissu complexe fabriqué à partir de cellules reprogrammées (cellules iPS) obtient une autorisation de mise sur le marché dans un grand pays (Japon, États-Unis ou Union européenne).",
+            "event_en": "By the date shown, a complex organ or tissue made from reprogrammed cells (iPS cells) obtains marketing authorisation in a major country (Japan, United States or European Union).",
+            "event_by_horizon": {
+              "2030-12-31": 0.1,
+              "2035-12-31": 0.3
+            },
+            "why": "Pourquoi ces chiffres : le Japon a déjà autorisé de façon conditionnelle des traitements à base de cellules iPS (cœur, Parkinson en cours d'examen) ; un organe entier reste loin, mais des tissus plus simples avancent.",
+            "why_en": "Why these figures: Japan has already conditionally approved iPS-based treatments (heart, Parkinson's under review); a whole organ remains far off, but simpler tissues are progressing.",
+            "raise_if": "Ce qui ferait monter : une autorisation complète au Japon ; une baisse du coût de fabrication.",
+            "raise_if_en": "What would raise them: full approval in Japan; lower manufacturing cost.",
+            "lower_if": "Ce qui ferait baisser : des rejets ou tumeurs ; un coût prohibitif.",
+            "lower_if_en": "What would lower them: rejection or tumours; prohibitive cost."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "review_sources": [
+          {
+            "url": "https://www.pmda.go.jp/files/000280854.pdf",
+            "passage": "ヒト（同種）iPS 細胞由来心筋細胞シート"
+          }
+        ]
       }
     },
     {
@@ -8354,6 +8383,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (réexamen : 2028 65 %, 2030 85 %)"
         }
       ],
       "audit": {
@@ -8372,10 +8406,10 @@
       },
       "observatory_estimate": {
         "type": "jugement_claude_revisable",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "event_by_horizon": {
-          "2028-12-31": 0.25,
-          "2030-12-31": 0.45
+          "2028-12-31": 0.65,
+          "2030-12-31": 0.85
         },
         "related": [
           "SC-009",
@@ -8383,17 +8417,41 @@
           "SC-043",
           "SC-152"
         ],
-        "event": "D'ici la date indiquée, les livraisons annuelles mondiales de robots humanoïdes dépassent 100 000 unités, selon la Fédération internationale de robotique ou un cabinet indépendant.",
-        "event_en": "By the date shown, global annual deliveries of humanoid robots exceed 100,000 units, according to the International Federation of Robotics or an independent firm.",
-        "why": "Pourquoi ces chiffres : les promesses de Musk (des milliers d'Optimus dès 2025) n'ont pas été tenues, mais la Chine industrialise vite (Unitree, UBTech) et les prix baissent ; 100 000 unités par an reste plus de dix fois les volumes de 2025.",
-        "why_en": "Why these figures: Musk's promises (thousands of Optimus by 2025) were not kept, but China is industrialising fast (Unitree, UBTech) and prices are falling; 100,000 units a year is still more than ten times 2025 volumes.",
-        "raise_if": "Ce qui ferait monter : un modèle généraliste fiable (SC-009, SC-152) ; des subventions chinoises massives.",
-        "raise_if_en": "What would raise them: a reliable general model (SC-009, SC-152); massive Chinese subsidies.",
-        "lower_if": "Ce qui ferait baisser : des usages réels décevants (SC-050) ; des accidents.",
-        "lower_if_en": "What would lower them: disappointing real uses (SC-050); accidents.",
+        "event": "D'ici la date indiquée, les livraisons annuelles mondiales de robots humanoïdes dépassent 100 000 unités, selon la Fédération internationale de robotique ou un cabinet indépendant. Tous les modèles comptent, petits compris.",
+        "event_en": "By the date shown, global annual deliveries of humanoid robots exceed 100,000 units, according to the International Federation of Robotics or an independent firm. All models count, small ones included.",
+        "why": "Pourquoi ces chiffres : environ 19 100 robots humanoïdes livrés au premier semestre 2026 et 60 000 attendus sur l'année (projection) : 100 000 par an est proche, à condition de compter tous les modèles.",
+        "why_en": "Why these figures: about 19,100 humanoid robots shipped in the first half of 2026 and 60,000 expected for the year (projection): 100,000 a year is close, provided all models count.",
+        "raise_if": "Ce qui ferait monter : une année 2026 confirmée par un second cabinet.",
+        "raise_if_en": "What would raise them: a second firm confirming the 2026 figure.",
+        "lower_if": "Ce qui ferait baisser : des commandes qui s'arrêtent, des stocks invendus, un accident grave.",
+        "lower_if_en": "What would lower them: orders drying up, unsold stock, a serious accident.",
         "actors": "Qui peut agir : les fabricants, les industriels clients, les normalisateurs (sécurité), les États (politique industrielle, Chine en tête).",
         "actors_en": "Who can act: manufacturers, industrial customers, standards bodies (safety), governments (industrial policy, China first).",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Estimation du 2026-12-21 : 2028 25 %, 2030 45 %.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, les livraisons annuelles mondiales de robots humanoïdes dépassent 100 000 unités, selon la Fédération internationale de robotique ou un cabinet indépendant.",
+            "event_en": "By the date shown, global annual deliveries of humanoid robots exceed 100,000 units, according to the International Federation of Robotics or an independent firm.",
+            "event_by_horizon": {
+              "2028-12-31": 0.25,
+              "2030-12-31": 0.45
+            },
+            "why": "Pourquoi ces chiffres : les promesses de Musk (des milliers d'Optimus dès 2025) n'ont pas été tenues, mais la Chine industrialise vite (Unitree, UBTech) et les prix baissent ; 100 000 unités par an reste plus de dix fois les volumes de 2025.",
+            "why_en": "Why these figures: Musk's promises (thousands of Optimus by 2025) were not kept, but China is industrialising fast (Unitree, UBTech) and prices are falling; 100,000 units a year is still more than ten times 2025 volumes.",
+            "raise_if": "Ce qui ferait monter : un modèle généraliste fiable (SC-009, SC-152) ; des subventions chinoises massives.",
+            "raise_if_en": "What would raise them: a reliable general model (SC-009, SC-152); massive Chinese subsidies.",
+            "lower_if": "Ce qui ferait baisser : des usages réels décevants (SC-050) ; des accidents.",
+            "lower_if_en": "What would lower them: disappointing real uses (SC-050); accidents."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "review_sources": [
+          {
+            "url": "https://technode.com/2026/08/11/chinese-makers-accounted-for-more-than-97-of-global-humanoid-robot-shipments-in-h1-2026/",
+            "passage": "total global shipments reaching about 19,100 units, up from roughly 5,100 units in the same period last year"
+          }
+        ]
       }
     },
     {
@@ -8588,6 +8646,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (réexamen : 2030 3 %, 2035 25 %)"
         }
       ],
       "reference_lead_original": "Industrie 4.0",
@@ -8607,10 +8670,10 @@
       },
       "observatory_estimate": {
         "type": "jugement_claude_revisable",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "event_by_horizon": {
-          "2030-12-31": 0.25,
-          "2035-12-31": 0.45
+          "2030-12-31": 0.03,
+          "2035-12-31": 0.25
         },
         "related": [
           "SC-041",
@@ -8620,15 +8683,39 @@
         ],
         "event": "D'ici la date indiquée, la Fédération internationale de robotique mesure une densité moyenne mondiale d'au moins 300 robots industriels pour 10 000 salariés de l'industrie manufacturière.",
         "event_en": "By the date shown, the International Federation of Robotics measures a global average density of at least 300 industrial robots per 10,000 manufacturing employees.",
-        "why": "Pourquoi ces chiffres : la densité mondiale a doublé en sept ans (environ 160 en 2023) et 5 millions de robots tournent (IFR 2026, +9 %) ; les usines « sans lumière » existent en Chine, mais atteindre 300 demande un rythme soutenu hors Chine et Corée.",
-        "why_en": "Why these figures: global density doubled in seven years (about 160 in 2023) and 5 million robots are running (IFR 2026, +9%); 'lights-out' factories exist in China, but reaching 300 requires a sustained pace outside China and Korea.",
-        "raise_if": "Ce qui ferait monter : des robots pilotés par des modèles généralistes ; une pénurie de main-d'œuvre (SC-072).",
-        "raise_if_en": "What would raise them: robots driven by general models; labour shortages (SC-072).",
-        "lower_if": "Ce qui ferait baisser : un ralentissement industriel mondial ; des droits de douane qui freinent les échanges de robots.",
-        "lower_if_en": "What would lower them: a global industrial slowdown; tariffs slowing trade in robots.",
+        "why": "Pourquoi ces chiffres : la moyenne mondiale est de 152 robots pour 10 000 salariés (Fédération internationale de robotique, 12 novembre 2026) : il faudrait presque doubler, ce qui est presque impossible pour 2030 et envisageable pour 2035 au rythme récent.",
+        "why_en": "Why these figures: the world average is 152 robots per 10,000 employees (International Federation of Robotics, 12 November 2026): it would have to almost double, which is nearly impossible by 2030 and conceivable by 2035 at the recent pace.",
+        "raise_if": "Ce qui ferait monter : une forte hausse annuelle publiée par la fédération.",
+        "raise_if_en": "What would raise them: a sharp yearly rise published by the federation.",
+        "lower_if": "Ce qui ferait baisser : une année de recul des installations de robots.",
+        "lower_if_en": "What would lower them: a year of falling robot installations.",
         "actors": "Qui peut agir : les industriels, les États (aides à la modernisation des PME industrielles), les syndicats (conditions de transition), les écoles techniques.",
         "actors_en": "Who can act: manufacturers, governments (support for SME modernisation), unions (transition conditions), technical schools.",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Estimation du 2026-12-21 : 2030 25 %, 2035 45 %.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, la Fédération internationale de robotique mesure une densité moyenne mondiale d'au moins 300 robots industriels pour 10 000 salariés de l'industrie manufacturière.",
+            "event_en": "By the date shown, the International Federation of Robotics measures a global average density of at least 300 industrial robots per 10,000 manufacturing employees.",
+            "event_by_horizon": {
+              "2030-12-31": 0.25,
+              "2035-12-31": 0.45
+            },
+            "why": "Pourquoi ces chiffres : la densité mondiale a doublé en sept ans (environ 160 en 2023) et 5 millions de robots tournent (IFR 2026, +9 %) ; les usines « sans lumière » existent en Chine, mais atteindre 300 demande un rythme soutenu hors Chine et Corée.",
+            "why_en": "Why these figures: global density doubled in seven years (about 160 in 2023) and 5 million robots are running (IFR 2026, +9%); 'lights-out' factories exist in China, but reaching 300 requires a sustained pace outside China and Korea.",
+            "raise_if": "Ce qui ferait monter : des robots pilotés par des modèles généralistes ; une pénurie de main-d'œuvre (SC-072).",
+            "raise_if_en": "What would raise them: robots driven by general models; labour shortages (SC-072).",
+            "lower_if": "Ce qui ferait baisser : un ralentissement industriel mondial ; des droits de douane qui freinent les échanges de robots.",
+            "lower_if_en": "What would lower them: a global industrial slowdown; tariffs slowing trade in robots."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "review_sources": [
+          {
+            "url": "https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany",
+            "passage": "All three nations vastly outperformed the new global average baseline, which has risen to 152 units per 10,000 employees."
+          }
+        ]
       }
     },
     {
@@ -9328,6 +9415,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (réexamen : 2030 10 %, 2035 30 %)"
         }
       ],
       "reference_lead_original": "McKinsey",
@@ -9347,10 +9439,10 @@
       },
       "observatory_estimate": {
         "type": "jugement_claude_revisable",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "event_by_horizon": {
           "2030-12-31": 0.1,
-          "2035-12-31": 0.25
+          "2035-12-31": 0.3
         },
         "related": [
           "SC-043",
@@ -9358,17 +9450,41 @@
           "SC-041",
           "SC-169"
         ],
-        "event": "D'ici la date indiquée, la productivité du travail dans la construction progresse d'au moins 2 % par an en moyenne sur cinq ans dans un grand pays de l'OCDE, après des décennies de stagnation.",
-        "event_en": "By the date shown, labour productivity in construction grows by at least 2% a year on average over five years in a large OECD country, after decades of stagnation.",
-        "why": "Pourquoi ces chiffres : la productivité de la construction stagne depuis des décennies (McKinsey) ; robots de chantier, préfabrication et maquettes numériques progressent, mais la fragmentation du secteur et les normes freinent.",
-        "why_en": "Why these figures: construction productivity has stagnated for decades (McKinsey); site robots, prefabrication and digital models are progressing, but sector fragmentation and standards are brakes.",
+        "event": "D'ici la date indiquée, la productivité du travail dans la construction progresse d'au moins 2 % par an en moyenne sur cinq ans dans un grand pays de l'OCDE, après des décennies de stagnation. Comptent cinq années après 2025, quelle qu'en soit la cause.",
+        "event_en": "By the date shown, labour productivity in construction grows by at least 2% a year on average over five years in a large OECD country, after decades of stagnation. Five years after 2025 count, whatever the cause.",
+        "why": "Pourquoi ces chiffres : comptent cinq années après 2025, quelle qu'en soit la cause. Plusieurs pays ont déjà connu de telles séries par le passé (Italie : environ +2,1 % par an de 2020 à 2025, Eurostat).",
+        "why_en": "Why these figures: five years after 2025 count, whatever the cause. Several countries have had such runs before (Italy: about +2.1% a year from 2020 to 2025, Eurostat).",
         "raise_if": "Ce qui ferait monter : une industrialisation par préfabrication ; une pénurie de main-d'œuvre qui force l'automatisation.",
         "raise_if_en": "What would raise them: industrialisation through prefabrication; a labour shortage forcing automation.",
-        "lower_if": "Ce qui ferait baisser : une crise du logement qui réduit l'investissement.",
-        "lower_if_en": "What would lower them: a housing crisis reducing investment.",
+        "lower_if": "Ce qui ferait baisser : une crise du bâtiment.",
+        "lower_if_en": "What would lower them: a building slump.",
         "actors": "Qui peut agir : les maîtres d'ouvrage publics (commande), les entreprises du bâtiment, les normalisateurs, les écoles.",
         "actors_en": "Who can act: public clients (procurement), building companies, standards bodies, schools.",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Estimation du 2026-12-21 : 2030 10 %, 2035 25 %.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, la productivité du travail dans la construction progresse d'au moins 2 % par an en moyenne sur cinq ans dans un grand pays de l'OCDE, après des décennies de stagnation.",
+            "event_en": "By the date shown, labour productivity in construction grows by at least 2% a year on average over five years in a large OECD country, after decades of stagnation.",
+            "event_by_horizon": {
+              "2030-12-31": 0.1,
+              "2035-12-31": 0.25
+            },
+            "why": "Pourquoi ces chiffres : la productivité de la construction stagne depuis des décennies (McKinsey) ; robots de chantier, préfabrication et maquettes numériques progressent, mais la fragmentation du secteur et les normes freinent.",
+            "why_en": "Why these figures: construction productivity has stagnated for decades (McKinsey); site robots, prefabrication and digital models are progressing, but sector fragmentation and standards are brakes.",
+            "raise_if": "Ce qui ferait monter : une industrialisation par préfabrication ; une pénurie de main-d'œuvre qui force l'automatisation.",
+            "raise_if_en": "What would raise them: industrialisation through prefabrication; a labour shortage forcing automation.",
+            "lower_if": "Ce qui ferait baisser : une crise du logement qui réduit l'investissement.",
+            "lower_if_en": "What would lower them: a housing crisis reducing investment."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "review_sources": [
+          {
+            "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_a21?format=JSON&geo=IT&nace_r2=F&na_item=RLPR_HW&unit=I20",
+            "passage": "nama_10_lp_a21, Italie, construction, RLPR_HW (2020 = 100) : 2025 = 110,767"
+          }
+        ]
       }
     },
     {
@@ -9481,6 +9597,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (réexamen : 2030 5 %, 2035 20 %)"
         }
       ],
       "audit": {
@@ -9499,10 +9620,10 @@
       },
       "observatory_estimate": {
         "type": "jugement_claude_revisable",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "event_by_horizon": {
-          "2030-12-31": 0.15,
-          "2035-12-31": 0.35
+          "2030-12-31": 0.05,
+          "2035-12-31": 0.2
         },
         "related": [
           "SC-085",
@@ -9510,17 +9631,41 @@
           "SC-041",
           "SC-087"
         ],
-        "event": "D'ici la date indiquée, au moins 10 % de la surface cultivée d'un grand pays agricole (États-Unis, Brésil, France, Chine) est travaillée par des engins autonomes sans conducteur à bord.",
-        "event_en": "By the date shown, at least 10% of the cultivated area of a large farming country (United States, Brazil, France, China) is worked by autonomous machines with no driver on board.",
-        "why": "Pourquoi ces chiffres : les tracteurs autonomes sont commercialisés (John Deere) et la Chine soutient fortement l'agriculture intelligente ; l'adoption à grande échelle dépend du prix, de la connexion des zones rurales et de la réglementation.",
-        "why_en": "Why these figures: autonomous tractors are on sale (John Deere) and China strongly supports smart farming; large-scale adoption depends on price, rural connectivity and regulation.",
-        "raise_if": "Ce qui ferait monter : une pénurie de main-d'œuvre agricole ; des engins plus petits et moins chers.",
-        "raise_if_en": "What would raise them: farm labour shortages; smaller and cheaper machines.",
-        "lower_if": "Ce qui ferait baisser : des coûts trop élevés pour les petites exploitations ; des problèmes de responsabilité.",
-        "lower_if_en": "What would lower them: costs too high for small farms; liability issues.",
+        "event": "D'ici la date indiquée, au moins 10 % de la surface cultivée d'un grand pays agricole (États-Unis, Brésil, France, Chine) est travaillée par des engins autonomes sans conducteur à bord. Les drones ne comptent pas.",
+        "event_en": "By the date shown, at least 10% of the cultivated area of a large farming country (United States, Brazil, France, China) is worked by autonomous machines with no driver on board. Drones do not count.",
+        "why": "Pourquoi ces chiffres : aucune surface travaillée par des tracteurs sans conducteur n'est mesurée. Les surfaces traitées par drones annoncées en Chine ne comptent pas.",
+        "why_en": "Why these figures: no area worked by driverless tractors is measured. The drone-treated areas reported in China do not count.",
+        "raise_if": "Ce qui ferait monter : une statistique officielle de surfaces travaillées sans conducteur ; des engins bien moins chers.",
+        "raise_if_en": "What would raise them: official statistics on driverless-worked area; far cheaper machines.",
+        "lower_if": "Ce qui ferait baisser : aucune mesure publiée d'ici 2028.",
+        "lower_if_en": "What would lower them: no measurement published by 2028.",
         "actors": "Qui peut agir : les agriculteurs et coopératives, les fabricants, les États (connexion rurale, aides), les chambres d'agriculture.",
         "actors_en": "Who can act: farmers and cooperatives, manufacturers, governments (rural connectivity, subsidies), agricultural chambers.",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Estimation du 2026-12-21 : 2030 15 %, 2035 35 %.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, au moins 10 % de la surface cultivée d'un grand pays agricole (États-Unis, Brésil, France, Chine) est travaillée par des engins autonomes sans conducteur à bord.",
+            "event_en": "By the date shown, at least 10% of the cultivated area of a large farming country (United States, Brazil, France, China) is worked by autonomous machines with no driver on board.",
+            "event_by_horizon": {
+              "2030-12-31": 0.15,
+              "2035-12-31": 0.35
+            },
+            "why": "Pourquoi ces chiffres : les tracteurs autonomes sont commercialisés (John Deere) et la Chine soutient fortement l'agriculture intelligente ; l'adoption à grande échelle dépend du prix, de la connexion des zones rurales et de la réglementation.",
+            "why_en": "Why these figures: autonomous tractors are on sale (John Deere) and China strongly supports smart farming; large-scale adoption depends on price, rural connectivity and regulation.",
+            "raise_if": "Ce qui ferait monter : une pénurie de main-d'œuvre agricole ; des engins plus petits et moins chers.",
+            "raise_if_en": "What would raise them: farm labour shortages; smaller and cheaper machines.",
+            "lower_if": "Ce qui ferait baisser : des coûts trop élevés pour les petites exploitations ; des problèmes de responsabilité.",
+            "lower_if_en": "What would lower them: costs too high for small farms; liability issues."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "review_sources": [
+          {
+            "url": "https://www.ecns.cn/cns-wire/2026-10-28/detail-ihfmqavp9413657.shtml",
+            "passage": "China has more than 300,000 agricultural drones, ranking first globally, with an annual operating area exceeding 30 million hectares"
+          }
+        ]
       }
     },
     {
@@ -10512,6 +10657,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (réexamen : 2028 100 %, 2030 100 %)"
         }
       ],
       "audit": {
@@ -10530,10 +10680,10 @@
       },
       "observatory_estimate": {
         "type": "jugement_claude_revisable",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "event_by_horizon": {
-          "2028-12-31": 0.45,
-          "2030-12-31": 0.55
+          "2028-12-31": 1.0,
+          "2030-12-31": 1.0
         },
         "related": [
           "SC-003",
@@ -10543,15 +10693,43 @@
         ],
         "event": "D'ici la date indiquée, dans au moins deux grands pays (États-Unis, Irlande, Pays-Bas, Japon…), le gestionnaire de réseau ou le gouvernement suspend ou plafonne officiellement les nouveaux raccordements de centres de données faute de capacité électrique.",
         "event_en": "By the date shown, in at least two large countries (United States, Ireland, Netherlands, Japan…), the grid operator or government officially suspends or caps new data centre connections for lack of electrical capacity.",
-        "why": "Pourquoi ces chiffres : l'AIE prévoit un doublement de la consommation des centres de données d'ici 2030, et des moratoires locaux existent déjà (Dublin, Amsterdam) ; en France, 21 GW sont réservés pour 0,8 GW raccordés (RTE, décembre 2026 ; 14 pour 0,77 fin 2025).",
-        "why_en": "Why these figures: the IEA expects data centre consumption to double by 2030, and local moratoria already exist (Dublin, Amsterdam); in France, 21 GW are reserved against 0.8 GW connected (RTE, December 2026; 14 against 0.77 at the end of 2025).",
-        "raise_if": "Ce qui ferait monter : une demande d'IA qui continue d'accélérer (SC-008).",
-        "raise_if_en": "What would raise them: AI demand continuing to accelerate (SC-008).",
-        "lower_if": "Ce qui ferait baisser : des gains d'efficacité (SC-007, SC-168) ; un retournement de l'investissement (SC-115).",
-        "lower_if_en": "What would lower them: efficiency gains (SC-007, SC-168); an investment reversal (SC-115).",
+        "why": "Pourquoi ces chiffres : le seuil est atteint. La Suède (Svenska kraftnät, 3 décembre 2026 : aucune réponse aux grands consommateurs jusqu'au 30 juin 2027, sauf s'ils apportent de la production, face à la demande notamment des centres de données) et le Danemark (Energinet : pause temporaire des nouveaux raccordements) ont suspendu de nouveaux raccordements. Pour le Danemark, le lien avec les centres de données n'est connu que par la presse.",
+        "why_en": "Why these figures: the threshold is met. Sweden (Svenska kraftnät, 3 December 2026: no answers to large consumers until 30 June 2027, unless they bring new generation, because of demand from data centres among others) and Denmark (Energinet: temporary pause on new grid connections) have suspended new connections. For Denmark, the link with data centres is known only from the press.",
+        "raise_if": "Ce qui ferait monter : rien, le seuil est atteint.",
+        "raise_if_en": "What would raise them: nothing, the threshold is met.",
+        "lower_if": "Ce qui ferait revoir ce constat : la preuve que la pause danoise ne vise pas les centres de données.",
+        "lower_if_en": "What would reopen this finding: evidence that the Danish pause does not concern data centres.",
         "actors": "Qui peut agir : les gestionnaires de réseau, les régulateurs de l'énergie, les collectivités, les opérateurs de centres de données (flexibilité, production sur site).",
         "actors_en": "Who can act: grid operators, energy regulators, local authorities, data centre operators (flexibility, on-site generation).",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Estimation du 2026-12-21 : 2028 45 %, 2030 55 %.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, dans au moins deux grands pays (États-Unis, Irlande, Pays-Bas, Japon…), le gestionnaire de réseau ou le gouvernement suspend ou plafonne officiellement les nouveaux raccordements de centres de données faute de capacité électrique.",
+            "event_en": "By the date shown, in at least two large countries (United States, Ireland, Netherlands, Japan…), the grid operator or government officially suspends or caps new data centre connections for lack of electrical capacity.",
+            "event_by_horizon": {
+              "2028-12-31": 0.45,
+              "2030-12-31": 0.55
+            },
+            "why": "Pourquoi ces chiffres : l'AIE prévoit un doublement de la consommation des centres de données d'ici 2030, et des moratoires locaux existent déjà (Dublin, Amsterdam) ; en France, 21 GW sont réservés pour 0,8 GW raccordés (RTE, décembre 2026 ; 14 pour 0,77 fin 2025).",
+            "why_en": "Why these figures: the IEA expects data centre consumption to double by 2030, and local moratoria already exist (Dublin, Amsterdam); in France, 21 GW are reserved against 0.8 GW connected (RTE, December 2026; 14 against 0.77 at the end of 2025).",
+            "raise_if": "Ce qui ferait monter : une demande d'IA qui continue d'accélérer (SC-008).",
+            "raise_if_en": "What would raise them: AI demand continuing to accelerate (SC-008).",
+            "lower_if": "Ce qui ferait baisser : des gains d'efficacité (SC-007, SC-168) ; un retournement de l'investissement (SC-115).",
+            "lower_if_en": "What would lower them: efficiency gains (SC-007, SC-168); an investment reversal (SC-115)."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "review_sources": [
+          {
+            "url": "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/",
+            "passage": "Under tiden lämnas inga anslutningsbesked till stora elförbrukare."
+          },
+          {
+            "url": "https://en.energinet.dk/about-our-news/news/2026/temporary-pause/",
+            "passage": "Currently, around 60 gigawatts of new electricity consumption projects are waiting for connection across the transmission and distribution networks."
+          }
+        ]
       }
     },
     {
@@ -10800,6 +10978,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (réexamen : 2030 2 %, 2035 8 %)"
         }
       ],
       "audit": {
@@ -10818,10 +11001,10 @@
       },
       "observatory_estimate": {
         "type": "jugement_claude_revisable",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "event_by_horizon": {
-          "2030-12-31": 0.15,
-          "2035-12-31": 0.3
+          "2030-12-31": 0.02,
+          "2035-12-31": 0.08
         },
         "related": [
           "SC-058",
@@ -10831,15 +11014,39 @@
         ],
         "event": "D'ici la date indiquée, le Circularity Gap Report mesure un taux de circularité de l'économie mondiale d'au moins 12 % (contre environ 7 % ces dernières années).",
         "event_en": "By the date shown, the Circularity Gap Report measures a circularity rate of the world economy of at least 12% (against about 7% in recent years).",
-        "why": "Pourquoi ces chiffres : le taux de circularité mondial baisse depuis 2018 car l'extraction croît plus vite que le recyclage ; l'IA aide au tri et au démontage, mais l'économie circulaire rentable à grande échelle reste lointaine.",
-        "why_en": "Why these figures: the global circularity rate has been falling since 2018 because extraction grows faster than recycling; AI helps with sorting and dismantling, but profitable large-scale circularity remains distant.",
-        "raise_if": "Ce qui ferait monter : des obligations de contenu recyclé (batteries, Union européenne) ; un tri automatisé par IA très bon marché.",
-        "raise_if_en": "What would raise them: recycled content obligations (batteries, EU); very cheap AI-driven sorting.",
-        "lower_if": "Ce qui ferait baisser : des matières vierges bon marché ; une croissance rapide de l'extraction.",
-        "lower_if_en": "What would lower them: cheap virgin materials; fast growth in extraction.",
+        "why": "Pourquoi ces chiffres : la dernière mesure du taux de circularité reste 6,9 % (le rapport 2026 ne fait que la reprendre), très loin de 12 %.",
+        "why_en": "Why these figures: the latest measured circularity rate is still 6.9% (the 2026 report only repeats it), far from 12%.",
+        "raise_if": "Ce qui ferait monter : un changement de méthode, ou deux éditions de suite en nette hausse.",
+        "raise_if_en": "What would raise them: a change of method, or two editions in a row showing a clear rise.",
+        "lower_if": "Ce qui ferait baisser : une nouvelle mesure sous 6,9 %.",
+        "lower_if_en": "What would lower them: a new measure below 6.9%.",
         "actors": "Qui peut agir : l'Union européenne et les États (contenu recyclé, responsabilité élargie des producteurs), les industriels, les collectivités (collecte), les consommateurs.",
         "actors_en": "Who can act: the EU and governments (recycled content, extended producer responsibility), manufacturers, local authorities (collection), consumers.",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Estimation du 2026-12-21 : 2030 15 %, 2035 30 %.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, le Circularity Gap Report mesure un taux de circularité de l'économie mondiale d'au moins 12 % (contre environ 7 % ces dernières années).",
+            "event_en": "By the date shown, the Circularity Gap Report measures a circularity rate of the world economy of at least 12% (against about 7% in recent years).",
+            "event_by_horizon": {
+              "2030-12-31": 0.15,
+              "2035-12-31": 0.3
+            },
+            "why": "Pourquoi ces chiffres : le taux de circularité mondial baisse depuis 2018 car l'extraction croît plus vite que le recyclage ; l'IA aide au tri et au démontage, mais l'économie circulaire rentable à grande échelle reste lointaine.",
+            "why_en": "Why these figures: the global circularity rate has been falling since 2018 because extraction grows faster than recycling; AI helps with sorting and dismantling, but profitable large-scale circularity remains distant.",
+            "raise_if": "Ce qui ferait monter : des obligations de contenu recyclé (batteries, Union européenne) ; un tri automatisé par IA très bon marché.",
+            "raise_if_en": "What would raise them: recycled content obligations (batteries, EU); very cheap AI-driven sorting.",
+            "lower_if": "Ce qui ferait baisser : des matières vierges bon marché ; une croissance rapide de l'extraction.",
+            "lower_if_en": "What would lower them: cheap virgin materials; fast growth in extraction."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "review_sources": [
+          {
+            "url": "https://ce-assets.prod.circularity-gap.world/CGR_Global_2026_Report_e8319a1f32.pdf",
+            "passage": "The last edition of the global CGR® reported a Circularity Metric of 6.9%, meaning that 93.1% of materials entering the economy come from virgin sources."
+          }
+        ]
       }
     },
     {
@@ -11290,6 +11497,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (réexamen : 2028 90 %, 2030 95 %)"
         }
       ],
       "audit": {
@@ -11308,10 +11520,10 @@
       },
       "observatory_estimate": {
         "type": "jugement_claude_revisable",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "event_by_horizon": {
-          "2028-12-31": 0.4,
-          "2030-12-31": 0.5
+          "2028-12-31": 0.9,
+          "2030-12-31": 0.95
         },
         "related": [
           "SC-055",
@@ -11319,17 +11531,41 @@
           "SC-059",
           "SC-003"
         ],
-        "event": "D'ici la date indiquée, un grand projet d'IA ou d'infrastructure (centre de données, usine de puces, réseau) est officiellement retardé d'au moins un an faute de transformateurs, de turbines, de cuivre ou d'autres équipements physiques, selon l'entreprise ou le régulateur.",
-        "event_en": "By the date shown, a major AI or infrastructure project (data centre, chip plant, grid) is officially delayed by at least a year for lack of transformers, turbines, copper or other physical equipment, according to the company or regulator.",
-        "why": "Pourquoi ces chiffres : les délais de livraison des transformateurs et des turbines à gaz atteignent plusieurs années, et Smil rappelle que le monde matériel change lentement ; ces retards sont souvent invisibles car non annoncés.",
-        "why_en": "Why these figures: delivery times for transformers and gas turbines reach several years, and Smil reminds us that the material world changes slowly; such delays are often invisible because they are not announced.",
-        "raise_if": "Ce qui ferait monter : une demande d'électricité qui accélère (SC-055).",
-        "raise_if_en": "What would raise them: accelerating electricity demand (SC-055).",
-        "lower_if": "Ce qui ferait baisser : des capacités de production d'équipements en hausse ; un retournement de l'investissement (SC-115).",
-        "lower_if_en": "What would lower them: rising equipment production capacity; an investment reversal (SC-115).",
+        "event": "D'ici la date indiquée, un grand projet d'IA ou d'infrastructure (centre de données, usine de puces, réseau) est officiellement retardé d'au moins un an faute de transformateurs, de turbines, de cuivre ou d'autres équipements physiques, selon l'entreprise ou le régulateur. Un écrit officiel est exigé : une déclaration à la presse ne suffit pas.",
+        "event_en": "By the date shown, a major AI or infrastructure project (data centre, chip plant, grid) is officially delayed by at least a year for lack of transformers, turbines, copper or other physical equipment, according to the company or regulator. An official written statement is required: a statement to the press is not enough.",
+        "why": "Pourquoi ces chiffres : aux Pays-Bas, des renforcements du réseau sont retardés de deux à quatre ans, que le gestionnaire TenneT attribue dans la presse aux délais des transformateurs (et aussi à l'opposition des riverains). Aucun écrit officiel n'a encore été lu : le seuil n'est pas déclaré atteint.",
+        "why_en": "Why these figures: in the Netherlands, grid upgrades are delayed by two to four years, which the operator TenneT attributes in the press to transformer lead times (and also to local opposition). No official written statement has been read yet: the threshold is not declared met.",
+        "raise_if": "Ce qui ferait monter : une confirmation officielle écrite.",
+        "raise_if_en": "What would raise them: written official confirmation.",
+        "lower_if": "Ce qui ferait baisser : des retards attribués surtout aux permis et aux riverains.",
+        "lower_if_en": "What would lower them: delays attributed mainly to permits and local opposition.",
         "actors": "Qui peut agir : les industriels des équipements, les États (politique industrielle), les gestionnaires de réseau, les régulateurs.",
         "actors_en": "Who can act: equipment manufacturers, governments (industrial policy), grid operators, regulators.",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Estimation du 2026-12-21 : 2028 40 %, 2030 50 %.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, un grand projet d'IA ou d'infrastructure (centre de données, usine de puces, réseau) est officiellement retardé d'au moins un an faute de transformateurs, de turbines, de cuivre ou d'autres équipements physiques, selon l'entreprise ou le régulateur.",
+            "event_en": "By the date shown, a major AI or infrastructure project (data centre, chip plant, grid) is officially delayed by at least a year for lack of transformers, turbines, copper or other physical equipment, according to the company or regulator.",
+            "event_by_horizon": {
+              "2028-12-31": 0.4,
+              "2030-12-31": 0.5
+            },
+            "why": "Pourquoi ces chiffres : les délais de livraison des transformateurs et des turbines à gaz atteignent plusieurs années, et Smil rappelle que le monde matériel change lentement ; ces retards sont souvent invisibles car non annoncés.",
+            "why_en": "Why these figures: delivery times for transformers and gas turbines reach several years, and Smil reminds us that the material world changes slowly; such delays are often invisible because they are not announced.",
+            "raise_if": "Ce qui ferait monter : une demande d'électricité qui accélère (SC-055).",
+            "raise_if_en": "What would raise them: accelerating electricity demand (SC-055).",
+            "lower_if": "Ce qui ferait baisser : des capacités de production d'équipements en hausse ; un retournement de l'investissement (SC-115).",
+            "lower_if_en": "What would lower them: rising equipment production capacity; an investment reversal (SC-115)."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "review_sources": [
+          {
+            "url": "https://www.omroepbrabant.nl/nieuws/4676647/Verzwaring-van-het-stroomnet-in-Brabant-loopt-ernstige-vertraging-op",
+            "passage": "De vertraging van meerdere jaren wordt veroorzaakt door veel langere levertijden van onderdelen zoals transformatoren."
+          }
+        ]
       }
     },
     {
@@ -11804,6 +12040,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2030 35 %)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (réexamen : 2030 90 %)"
         }
       ],
       "audit": {
@@ -11822,9 +12063,9 @@
       },
       "observatory_estimate": {
         "type": "jugement_claude_revisable",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "event_by_horizon": {
-          "2030-12-31": 0.35
+          "2030-12-31": 0.9
         },
         "related": [
           "SC-065",
@@ -11834,15 +12075,38 @@
         ],
         "event": "D'ici la date indiquée, le commerce mondial de marchandises rapporté au PIB mondial (OMC, Banque mondiale) descend sous son niveau de 2005.",
         "event_en": "By the date shown, world merchandise trade relative to world GDP (WTO, World Bank) falls below its 2005 level.",
-        "why": "Pourquoi ces chiffres : les droits de douane et les relocalisations progressent, mais le commerce se réoriente plus qu'il ne recule (Vietnam, Mexique) ; l'effondrement de la Chine annoncé par Zeihan ne se voit pas dans les données.",
-        "why_en": "Why these figures: tariffs and relocation are progressing, but trade is rerouting more than declining (Vietnam, Mexico); the collapse of China predicted by Zeihan does not show in the data.",
-        "raise_if": "Ce qui ferait monter : des usines autonomes qui rendent la production locale rentable (SC-043, SC-044) ; une guerre commerciale durable.",
-        "raise_if_en": "What would raise them: autonomous factories making local production profitable (SC-043, SC-044); a lasting trade war.",
-        "lower_if": "Ce qui ferait baisser : des accords commerciaux régionaux ; la baisse des coûts de transport.",
-        "lower_if_en": "What would lower them: regional trade agreements; falling transport costs.",
+        "why": "Pourquoi ce chiffre : le commerce de marchandises rapporté au PIB mondial a été sous son niveau de 2005 six années sur les onze dernières, dont 2024 (44,2 % contre 44,6 %) ; en 2025 il n'est qu'environ 0,1 point au-dessus (Banque mondiale).",
+        "why_en": "Why this figure: merchandise trade relative to world GDP has been below its 2005 level in six of the last eleven years, including 2024 (44.2% against 44.6%); in 2025 it is only about 0.1 point above (World Bank).",
+        "raise_if": "Ce qui ferait monter : une guerre commerciale, une récession, une baisse du prix des matières premières.",
+        "raise_if_en": "What would raise it: a trade war, a recession, falling commodity prices.",
+        "lower_if": "Ce qui ferait baisser : un commerce tiré par les équipements de l'IA ; une révision des chiffres de 2005.",
+        "lower_if_en": "What would lower it: trade driven by AI hardware; a revision of the 2005 figures.",
         "actors": "Qui peut agir : les gouvernements (politique commerciale), l'OMC, les entreprises (chaînes d'approvisionnement), les ports et transporteurs.",
         "actors_en": "Who can act: governments (trade policy), the WTO, companies (supply chains), ports and carriers.",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Estimation du 2026-12-21 : 2030 35 %.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, le commerce mondial de marchandises rapporté au PIB mondial (OMC, Banque mondiale) descend sous son niveau de 2005.",
+            "event_en": "By the date shown, world merchandise trade relative to world GDP (WTO, World Bank) falls below its 2005 level.",
+            "event_by_horizon": {
+              "2030-12-31": 0.35
+            },
+            "why": "Pourquoi ces chiffres : les droits de douane et les relocalisations progressent, mais le commerce se réoriente plus qu'il ne recule (Vietnam, Mexique) ; l'effondrement de la Chine annoncé par Zeihan ne se voit pas dans les données.",
+            "why_en": "Why these figures: tariffs and relocation are progressing, but trade is rerouting more than declining (Vietnam, Mexico); the collapse of China predicted by Zeihan does not show in the data.",
+            "raise_if": "Ce qui ferait monter : des usines autonomes qui rendent la production locale rentable (SC-043, SC-044) ; une guerre commerciale durable.",
+            "raise_if_en": "What would raise them: autonomous factories making local production profitable (SC-043, SC-044); a lasting trade war.",
+            "lower_if": "Ce qui ferait baisser : des accords commerciaux régionaux ; la baisse des coûts de transport.",
+            "lower_if_en": "What would lower them: regional trade agreements; falling transport costs."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "review_sources": [
+          {
+            "url": "https://api.worldbank.org/v2/country/WLD/indicator/TG.VAL.TOTL.GD.ZS",
+            "passage": "TG.VAL.TOTL.GD.ZS, monde : 2005 = 44,62 ; 2024 = 44,21 ; 2025 = 44,74"
+          }
+        ]
       }
     },
     {
@@ -11958,6 +12222,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2035 45 %)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (réexamen : 2035 100 %)"
         }
       ],
       "audit": {
@@ -11976,9 +12245,9 @@
       },
       "observatory_estimate": {
         "type": "jugement_claude_revisable",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "event_by_horizon": {
-          "2035-12-31": 0.45
+          "2035-12-31": 1.0
         },
         "related": [
           "SC-124",
@@ -11988,15 +12257,38 @@
         ],
         "event": "D'ici la date indiquée, la part des pays hors États-Unis, Chine et Union européenne dans le PIB mondial en parité de pouvoir d'achat (FMI) dépasse 50 %.",
         "event_en": "By the date shown, the share of countries outside the United States, China and the EU in world GDP at purchasing power parity (IMF) exceeds 50%.",
-        "why": "Pourquoi ces chiffres : l'Inde, l'Indonésie, les pays du Golfe et l'Afrique progressent, et Khanna décrit un monde multipolaire ; mais l'IA concentre les gains dans quelques pays (SC-124), ce qui freine ce rééquilibrage.",
-        "why_en": "Why these figures: India, Indonesia, the Gulf countries and Africa are rising, and Khanna describes a multipolar world; but AI concentrates gains in a few countries (SC-124), which slows this rebalancing.",
-        "raise_if": "Ce qui ferait monter : une diffusion large de l'IA dans les pays émergents (SC-116) ; une croissance indienne forte.",
-        "raise_if_en": "What would raise them: broad AI diffusion in emerging countries (SC-116); strong Indian growth.",
-        "lower_if": "Ce qui ferait baisser : une fracture du calcul (SC-124) ; une croissance américaine dopée par l'IA.",
-        "lower_if_en": "What would lower them: a compute divide (SC-124); US growth boosted by AI.",
+        "why": "Pourquoi ce chiffre : le seuil est atteint. Selon le FMI, les États-Unis, la Chine et l'Union européenne pèsent ensemble environ 48,2 % du PIB mondial en 2026 (parité de pouvoir d'achat) : le reste du monde fait environ 51,8 %.",
+        "why_en": "Why this figure: the threshold is met. According to the IMF, the United States, China and the European Union together account for about 48.2% of world GDP in 2026 (purchasing power parity): the rest of the world makes up about 51.8%.",
+        "raise_if": "Ce qui ferait monter : rien, le seuil est atteint.",
+        "raise_if_en": "What would raise it: nothing, the threshold is met.",
+        "lower_if": "Ce qui ferait revoir ce constat : une révision des parités de pouvoir d'achat par le FMI.",
+        "lower_if_en": "What would reopen this finding: an IMF revision of purchasing power parities.",
         "actors": "Qui peut agir : les gouvernements des pays émergents, les banques de développement, les BRICS, les organisations régionales.",
         "actors_en": "Who can act: emerging country governments, development banks, the BRICS, regional organisations.",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Estimation du 2026-12-21 : 2035 45 %.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, la part des pays hors États-Unis, Chine et Union européenne dans le PIB mondial en parité de pouvoir d'achat (FMI) dépasse 50 %.",
+            "event_en": "By the date shown, the share of countries outside the United States, China and the EU in world GDP at purchasing power parity (IMF) exceeds 50%.",
+            "event_by_horizon": {
+              "2035-12-31": 0.45
+            },
+            "why": "Pourquoi ces chiffres : l'Inde, l'Indonésie, les pays du Golfe et l'Afrique progressent, et Khanna décrit un monde multipolaire ; mais l'IA concentre les gains dans quelques pays (SC-124), ce qui freine ce rééquilibrage.",
+            "why_en": "Why these figures: India, Indonesia, the Gulf countries and Africa are rising, and Khanna describes a multipolar world; but AI concentrates gains in a few countries (SC-124), which slows this rebalancing.",
+            "raise_if": "Ce qui ferait monter : une diffusion large de l'IA dans les pays émergents (SC-116) ; une croissance indienne forte.",
+            "raise_if_en": "What would raise them: broad AI diffusion in emerging countries (SC-116); strong Indian growth.",
+            "lower_if": "Ce qui ferait baisser : une fracture du calcul (SC-124) ; une croissance américaine dopée par l'IA.",
+            "lower_if_en": "What would lower them: a compute divide (SC-124); US growth boosted by AI."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "review_sources": [
+          {
+            "url": "https://www.imf.org/external/datamapper/api/v1/PPPSH",
+            "passage": "PPPSH 2026 : USA 14.555 ; CHN 19.867 ; EU 13.791"
+          }
+        ]
       }
     },
     {
@@ -14563,6 +14855,11 @@
           "date": "2026-12-23",
           "by": "Claude (Anthropic), passe mondiale demandée par Clément le 23/12/2026, source lue à la page d'origine, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe mondiale du 23/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (réexamen : 2028 100 %, 2030 100 %)"
         }
       ],
       "audit": {
@@ -14581,10 +14878,10 @@
       },
       "observatory_estimate": {
         "type": "jugement_claude_revisable",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "event_by_horizon": {
-          "2028-12-31": 0.55,
-          "2030-12-31": 0.65
+          "2028-12-31": 1.0,
+          "2030-12-31": 1.0
         },
         "related": [
           "SC-113",
@@ -14594,15 +14891,39 @@
         ],
         "event": "D'ici la date indiquée, le Digital News Report du Reuters Institute mesure, dans au moins la moitié des pays suivis, une confiance dans la plupart des informations inférieure à 40 %.",
         "event_en": "By the date shown, the Reuters Institute Digital News Report measures, in at least half of the countries tracked, trust in most news below 40%.",
-        "why": "Pourquoi ces chiffres : la confiance est déjà basse et baisse (Allemagne : 43 %, le plus bas mesuré) ; les images générées non signalées se banalisent (mannequins d'Asos) ; la moyenne des pays suivis tourne autour de 40 %, donc le seuil est proche.",
-        "why_en": "Why these figures: trust is already low and falling (Germany: 43%, the lowest measured); unlabelled generated images are becoming common (Asos models); the average across tracked countries is around 40%, so the threshold is close.",
-        "raise_if": "Ce qui ferait monter : une élection marquée par des hypertrucages ; la baisse du financement de l'information (SC-113).",
-        "raise_if_en": "What would raise them: an election marked by deepfakes; falling news funding (SC-113).",
-        "lower_if": "Ce qui ferait baisser : un étiquetage obligatoire des contenus générés (AI Act, art. 50, août 2026) effectivement appliqué ; des outils de vérification fiables (SC-175).",
-        "lower_if_en": "What would lower them: mandatory labelling of generated content (AI Act, art. 50, August 2026) actually enforced; reliable verification tools (SC-175).",
+        "why": "Pourquoi ces chiffres : le seuil est atteint. Selon le Digital News Report 2026 du Reuters Institute, la confiance dans l'information est sous 40 % dans 31 des 48 pays suivis (moyenne : 37 %).",
+        "why_en": "Why these figures: the threshold is met. According to the Reuters Institute Digital News Report 2026, trust in news is below 40% in 31 of the 48 markets covered (average: 37%).",
+        "raise_if": "Ce qui ferait monter : rien, le seuil est atteint.",
+        "raise_if_en": "What would raise them: nothing, the threshold is met.",
+        "lower_if": "Ce qui ferait revoir ce constat : une correction des chiffres par le Reuters Institute.",
+        "lower_if_en": "What would reopen this finding: the Reuters Institute correcting its figures.",
         "actors": "Qui peut agir : les régulateurs (étiquetage, Arcom), les plateformes, les médias (vérification, transparence), l'école (éducation aux médias), les citoyens.",
         "actors_en": "Who can act: regulators (labelling, media authorities), platforms, news media (verification, transparency), schools (media literacy), citizens.",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Estimation du 2026-12-21 : 2028 55 %, 2030 65 %.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, le Digital News Report du Reuters Institute mesure, dans au moins la moitié des pays suivis, une confiance dans la plupart des informations inférieure à 40 %.",
+            "event_en": "By the date shown, the Reuters Institute Digital News Report measures, in at least half of the countries tracked, trust in most news below 40%.",
+            "event_by_horizon": {
+              "2028-12-31": 0.55,
+              "2030-12-31": 0.65
+            },
+            "why": "Pourquoi ces chiffres : la confiance est déjà basse et baisse (Allemagne : 43 %, le plus bas mesuré) ; les images générées non signalées se banalisent (mannequins d'Asos) ; la moyenne des pays suivis tourne autour de 40 %, donc le seuil est proche.",
+            "why_en": "Why these figures: trust is already low and falling (Germany: 43%, the lowest measured); unlabelled generated images are becoming common (Asos models); the average across tracked countries is around 40%, so the threshold is close.",
+            "raise_if": "Ce qui ferait monter : une élection marquée par des hypertrucages ; la baisse du financement de l'information (SC-113).",
+            "raise_if_en": "What would raise them: an election marked by deepfakes; falling news funding (SC-113).",
+            "lower_if": "Ce qui ferait baisser : un étiquetage obligatoire des contenus générés (AI Act, art. 50, août 2026) effectivement appliqué ; des outils de vérification fiables (SC-175).",
+            "lower_if_en": "What would lower them: mandatory labelling of generated content (AI Act, art. 50, August 2026) actually enforced; reliable verification tools (SC-175)."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "review_sources": [
+          {
+            "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary",
+            "passage": "Trust in news has fallen in 29 of our 48 markets this year, resulting in a drop overall to the lowest level we have recorded since we started to measure trust in 2015 (37%)."
+          }
+        ]
       }
     },
     {
@@ -15658,6 +15979,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (réexamen : 2030 100 %, 2040 100 %)"
         }
       ],
       "audit": {
@@ -15676,10 +16002,10 @@
       },
       "observatory_estimate": {
         "type": "jugement_claude_revisable",
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "event_by_horizon": {
-          "2030-12-31": 0.25,
-          "2040-12-31": 0.45
+          "2030-12-31": 1.0,
+          "2040-12-31": 1.0
         },
         "related": [
           "SC-087",
@@ -15689,15 +16015,39 @@
         ],
         "event": "D'ici la date indiquée, le GIEC ou un rapport scientifique de référence (Global Tipping Points) conclut qu'au moins un point de basculement climatique (récifs coralliens, calotte du Groenland, Amazonie…) a été franchi.",
         "event_en": "By the date shown, the IPCC or a reference scientific report (Global Tipping Points) concludes that at least one climate tipping point (coral reefs, Greenland ice sheet, Amazon…) has been crossed.",
-        "why": "Pourquoi ces chiffres : le réchauffement atteint 1,5 °C en moyenne annuelle et le rapport Global Tipping Points 2025 juge que les récifs coralliens d'eau chaude ont probablement franchi le leur ; une conclusion officielle du GIEC (cycle suivant vers 2028-2029) reste prudente.",
-        "why_en": "Why these figures: warming reaches 1.5°C on an annual average and the 2025 Global Tipping Points report judges that warm-water coral reefs have probably crossed theirs; an official IPCC conclusion (next cycle around 2028-2029) remains cautious.",
-        "raise_if": "Ce qui ferait monter : des émissions qui ne baissent pas ; la consommation électrique de l'IA couverte par du fossile (SC-055).",
-        "raise_if_en": "What would raise them: emissions not falling; AI's electricity consumption covered by fossil fuels (SC-055).",
-        "lower_if": "Ce qui ferait baisser : une baisse rapide des émissions ; une meilleure compréhension des seuils.",
-        "lower_if_en": "What would lower them: a fast fall in emissions; better understanding of thresholds.",
+        "why": "Pourquoi ces chiffres : le seuil est atteint. Le rapport Global Tipping Points 2025, nommé dans le seuil, écrit que l'estimation centrale du point de basculement des récifs coralliens d'eau chaude (1,2 °C) est franchie. Ce n'est pas le GIEC, et des spécialistes des récifs contestent cette conclusion.",
+        "why_en": "Why these figures: the threshold is met. The 2025 Global Tipping Points report, named in the threshold, states that the central estimate of the tipping point of warm-water coral reefs (1.2°C) has been crossed. This is not the IPCC, and some reef specialists dispute the conclusion.",
+        "raise_if": "Ce qui ferait monter : rien, le seuil est atteint.",
+        "raise_if_en": "What would raise them: nothing, the threshold is met.",
+        "lower_if": "Ce qui ferait revoir ce constat : le retrait de cette conclusion par ses auteurs.",
+        "lower_if_en": "What would reopen this finding: the authors withdrawing that conclusion.",
         "actors": "Qui peut agir : les États (accords climatiques), les entreprises (émissions, y compris celles des centres de données), les scientifiques (prévisions accélérées, SC-174), les citoyens.",
         "actors_en": "Who can act: governments (climate agreements), companies (emissions, including data centres'), scientists (accelerated forecasts, SC-174), citizens.",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Estimation du 2026-12-21 : 2030 25 %, 2040 45 %.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, le GIEC ou un rapport scientifique de référence (Global Tipping Points) conclut qu'au moins un point de basculement climatique (récifs coralliens, calotte du Groenland, Amazonie…) a été franchi.",
+            "event_en": "By the date shown, the IPCC or a reference scientific report (Global Tipping Points) concludes that at least one climate tipping point (coral reefs, Greenland ice sheet, Amazon…) has been crossed.",
+            "event_by_horizon": {
+              "2030-12-31": 0.25,
+              "2040-12-31": 0.45
+            },
+            "why": "Pourquoi ces chiffres : le réchauffement atteint 1,5 °C en moyenne annuelle et le rapport Global Tipping Points 2025 juge que les récifs coralliens d'eau chaude ont probablement franchi le leur ; une conclusion officielle du GIEC (cycle suivant vers 2028-2029) reste prudente.",
+            "why_en": "Why these figures: warming reaches 1.5°C on an annual average and the 2025 Global Tipping Points report judges that warm-water coral reefs have probably crossed theirs; an official IPCC conclusion (next cycle around 2028-2029) remains cautious.",
+            "raise_if": "Ce qui ferait monter : des émissions qui ne baissent pas ; la consommation électrique de l'IA couverte par du fossile (SC-055).",
+            "raise_if_en": "What would raise them: emissions not falling; AI's electricity consumption covered by fossil fuels (SC-055).",
+            "lower_if": "Ce qui ferait baisser : une baisse rapide des émissions ; une meilleure compréhension des seuils.",
+            "lower_if_en": "What would lower them: a fast fall in emissions; better understanding of thresholds."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "review_sources": [
+          {
+            "url": "https://global-tipping-points.org/earth-system-tipping-points/",
+            "passage": "Warm-water coral reefs have experienced the worst bleaching event on record over 2023-25 and the central estimate of their thermal tipping point of 1.2°C global warming has been crossed."
+          }
+        ]
       }
     },
     {
@@ -15797,6 +16147,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (seuil précisé, chiffres inchangés)"
         }
       ],
       "audit": {
@@ -15826,8 +16181,8 @@
           "SC-174",
           "SC-073"
         ],
-        "event": "D'ici la date indiquée, l'IDMC (Observatoire des situations de déplacement interne) recense au moins 40 millions de nouveaux déplacements liés à des catastrophes climatiques en une année.",
-        "event_en": "By the date shown, the IDMC (Internal Displacement Monitoring Centre) records at least 40 million new displacements linked to climate disasters in a single year.",
+        "event": "D'ici la date indiquée, l'IDMC (Observatoire des situations de déplacement interne) recense au moins 40 millions de nouveaux déplacements liés à des catastrophes climatiques en une année. Seules les années à partir de 2027 comptent.",
+        "event_en": "By the date shown, the IDMC (Internal Displacement Monitoring Centre) records at least 40 million new displacements linked to climate disasters in a single year. Only years from 2027 onwards count.",
         "why": "Pourquoi ces chiffres : le record est d'environ 45 millions en 2024 selon l'IDMC, et la tendance monte avec le réchauffement ; mais les chiffres varient fortement d'une année à l'autre selon les grands événements (inondations, cyclones).",
         "why_en": "Why these figures: the record is about 45 million in 2024 according to the IDMC, and the trend is rising with warming; but figures vary strongly from year to year depending on major events (floods, cyclones).",
         "raise_if": "Ce qui ferait monter : des événements extrêmes plus fréquents (SC-086).",
@@ -15836,7 +16191,26 @@
         "lower_if_en": "What would lower them: more precise early warnings allowing evacuation without long displacement (AI forecasts, SC-174).",
         "actors": "Qui peut agir : les États (adaptation, urbanisme), les agences humanitaires, les services météorologiques, les collectivités.",
         "actors_en": "Who can act: governments (adaptation, planning), humanitarian agencies, weather services, local authorities.",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, l'IDMC (Observatoire des situations de déplacement interne) recense au moins 40 millions de nouveaux déplacements liés à des catastrophes climatiques en une année.",
+            "event_en": "By the date shown, the IDMC (Internal Displacement Monitoring Centre) records at least 40 million new displacements linked to climate disasters in a single year.",
+            "event_by_horizon": {
+              "2030-12-31": 0.35,
+              "2040-12-31": 0.6
+            },
+            "why": "Pourquoi ces chiffres : le record est d'environ 45 millions en 2024 selon l'IDMC, et la tendance monte avec le réchauffement ; mais les chiffres varient fortement d'une année à l'autre selon les grands événements (inondations, cyclones).",
+            "why_en": "Why these figures: the record is about 45 million in 2024 according to the IDMC, and the trend is rising with warming; but figures vary strongly from year to year depending on major events (floods, cyclones).",
+            "raise_if": "Ce qui ferait monter : des événements extrêmes plus fréquents (SC-086).",
+            "raise_if_en": "What would raise them: more frequent extreme events (SC-086).",
+            "lower_if": "Ce qui ferait baisser : des alertes précoces plus précises qui permettent d'évacuer sans déplacer longtemps (prévisions par IA, SC-174).",
+            "lower_if_en": "What would lower them: more precise early warnings allowing evacuation without long displacement (AI forecasts, SC-174)."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "threshold_clarified": "2026-12-25"
       }
     },
     {
@@ -15969,6 +16343,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+          "what": "observatory_estimate (seuil précisé, chiffres inchangés)"
         }
       ],
       "audit": {
@@ -15997,8 +16376,8 @@
           "SC-055",
           "SC-085"
         ],
-        "event": "D'ici la date indiquée, une grande ville d'au moins 5 millions d'habitants instaure un rationnement de l'eau potable (coupures programmées pour toute la population) pendant au moins un mois.",
-        "event_en": "By the date shown, a large city of at least 5 million inhabitants introduces drinking water rationing (scheduled cuts for the whole population) for at least one month.",
+        "event": "D'ici la date indiquée, une grande ville d'au moins 5 millions d'habitants instaure un rationnement de l'eau potable (coupures programmées pour toute la population) pendant au moins un mois. Seuls les rationnements commencés après 2026 comptent.",
+        "event_en": "By the date shown, a large city of at least 5 million inhabitants introduces drinking water rationing (scheduled cuts for the whole population) for at least one month. Only rationing that starts after 2026 counts.",
         "why": "Pourquoi ces chiffres : le stress hydrique touche 25 pays à un niveau extrême (WRI) et plusieurs métropoles ont frôlé le « jour zéro » (Le Cap, Chennai, Mexico, Bogotá a rationné en 2024) ; les centres de données ajoutent une pression locale.",
         "why_en": "Why these figures: water stress affects 25 countries at an extreme level (WRI) and several metropolises have come close to 'day zero' (Cape Town, Chennai, Mexico City; Bogotá rationed in 2024); data centres add local pressure.",
         "raise_if": "Ce qui ferait monter : des sécheresses prolongées ; des usages industriels en hausse.",
@@ -16007,7 +16386,25 @@
         "lower_if_en": "What would lower them: desalination, wastewater reuse, leak reduction.",
         "actors": "Qui peut agir : les villes et services de l'eau, les États, les industriels (y compris les centres de données), les agriculteurs.",
         "actors_en": "Who can act: cities and water utilities, governments, industry (including data centres), farmers.",
-        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026."
+        "previous": "Aucune estimation de l'observatoire avant le 21/12/2026.",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "event": "D'ici la date indiquée, une grande ville d'au moins 5 millions d'habitants instaure un rationnement de l'eau potable (coupures programmées pour toute la population) pendant au moins un mois.",
+            "event_en": "By the date shown, a large city of at least 5 million inhabitants introduces drinking water rationing (scheduled cuts for the whole population) for at least one month.",
+            "event_by_horizon": {
+              "2030-12-31": 0.45
+            },
+            "why": "Pourquoi ces chiffres : le stress hydrique touche 25 pays à un niveau extrême (WRI) et plusieurs métropoles ont frôlé le « jour zéro » (Le Cap, Chennai, Mexico, Bogotá a rationné en 2024) ; les centres de données ajoutent une pression locale.",
+            "why_en": "Why these figures: water stress affects 25 countries at an extreme level (WRI) and several metropolises have come close to 'day zero' (Cape Town, Chennai, Mexico City; Bogotá rationed in 2024); data centres add local pressure.",
+            "raise_if": "Ce qui ferait monter : des sécheresses prolongées ; des usages industriels en hausse.",
+            "raise_if_en": "What would raise them: prolonged droughts; rising industrial use.",
+            "lower_if": "Ce qui ferait baisser : le dessalement, la réutilisation des eaux usées, la réduction des fuites.",
+            "lower_if_en": "What would lower them: desalination, wastewater reuse, leak reduction."
+          }
+        ],
+        "validated_by": "Clément RICHIN",
+        "threshold_clarified": "2026-12-25"
       }
     },
     {
@@ -31922,6 +32319,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), capture envoyée par Clément le 24/12/2026, rapport METR lu à la source, lot de veille du jour",
       "summary": "1 source ajoutée au lot (METR, évaluation des modèles d'Anthropic) reliée à SC-008 et SC-098. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-25",
+      "version": "0.5",
+      "by": "Claude (Anthropic), réexamen du 2026-12-25, probabilités estimées par Claude et validées par Clément RICHIN",
+      "summary": "Réexamen du 2026-12-25 : 12 probabilités changées et seuils précisés (SC-034, SC-041, SC-043, SC-048, SC-049, SC-055, SC-057, SC-060, SC-063, SC-064, SC-078, SC-086, SC-087, SC-088), validé par Clément RICHIN."
     }
   ],
   "ranking": {
