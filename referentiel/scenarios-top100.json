@@ -3435,7 +3435,9 @@
         "stated_by": "auteur, à relire"
       },
       "signals": [
-        "2026-09-08 · États-Unis : le sénateur Sanders et le représentant Takano annoncent le redépôt d'une proposition de loi pour une semaine normale de 32 heures sans perte de salaire ni d'avantages, en invoquant les gains de l'IA et de l'automatisation. Proposition non adoptée."
+        "2026-09-08 · États-Unis : le sénateur Sanders et le représentant Takano annoncent le redépôt d'une proposition de loi pour une semaine normale de 32 heures sans perte de salaire ni d'avantages, en invoquant les gains de l'IA et de l'automatisation. Proposition non adoptée.",
+        "2026-10-16 · Brésil, loi promulguée : durée maximale de 44 à 40 heures par semaine par étapes, deux jours de repos, sans baisse de salaire. Non présentée comme liée à l'IA.",
+        "2026-03-03 · Mexique, réforme publiée : semaine de 40 heures atteinte par étapes, de 48 heures en 2026 à 40 en 2030, sans baisse de salaire. Aucun lien avec l'IA dans le texte lu."
       ],
       "counterevidence": [
         "2026-12-23 · 31 % des utilisateurs disent qu'on leur demande davantage de responsabilités : le temps gagné ne devient pas forcément du temps libre. Limite : déclaratif, heures non mesurées. — Jones (Gallup), AI Benefits at Work Unevenly Distributed (06/10/2026)",
@@ -3496,6 +3498,24 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (communiqué entier lu). Limites : Proposition de loi, non adoptée ; portée par l'opposition ; texte de loi non lu. Le lien avec l'IA est l'argument des auteurs, pas un effet mesuré."
+        },
+        {
+          "url": "https://www.camara.leg.br/noticias/1311797-congresso-promulga-emenda-que-acaba-com-escala-6x1-e-estabelece-jornada-maxima-de-40-horas-semanais",
+          "author": "Agência Câmara (Câmara dos Deputados)",
+          "title": "Congresso promulga emenda que acaba com escala 6x1 e estabelece jornada máxima de 40 horas semanais (Emenda Constitucional 141)",
+          "date": "2026-10-16",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Communiqué de la Chambre, pas le texte de l'amendement ; aucune causalité IA."
+        },
+        {
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5781417&fecha=03/03/2026",
+          "author": "Diario Oficial de la Federación (Mexique)",
+          "title": "Decreto por el que se reforman las fracciones IV y XI del Apartado A del artículo 123 (jornada laboral de 40 horas)",
+          "date": "2026-03-03",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Antérieur à septembre 2026 ; aucune causalité IA."
         }
       ],
       "tracking": [
@@ -3547,6 +3567,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot h)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "audit": {
@@ -19577,7 +19602,8 @@
         "2026-06 · Russie (Banque de Russie, déclaratif) : parmi les entreprises utilisant l'IA générative, environ une sur trois signale une hausse de la productivité du travail et 44 % aucun effet ; une sur dix signale une hausse de la rentabilité. L'ampleur des gains n'est pas mesurée.",
         "2026-12-15 · Home Office britannique (pilote Copilot, données de 2025) : dans la dernière enquête, les utilisateurs déclarent 1 h 42 gagnée par semaine en moyenne ; dans des tests courts (22 utilisateurs, 22 témoins), leurs productions ont été mieux notées. Seul un quart des détenteurs de licence ont répondu à au moins une enquête ; licences non tirées au sort ; la productivité globale n'est pas mesurée.",
         "2026-11-05 · Banque d'Angleterre : les entreprises interrogées estiment que l'IA a relevé la productivité d'environ 0,5 % en trois ans et attendent environ 0,9 point par an sur les trois prochaines années (anticipation, pas une mesure).",
-        "2026-10 · IFS Green Budget, scénario modélisé par Barclays (ni mesure ni prévision centrale) : en supposant que l'IA ajoute 0,1 à 0,5 point par an à la productivité globale, en plus d'un essor de l'investissement, le PIB britannique serait 2,5 % au-dessus de la prévision centrale fin 2031, avec un chômage plus haut que sans ce gain de productivité."
+        "2026-10 · IFS Green Budget, scénario modélisé par Barclays (ni mesure ni prévision centrale) : en supposant que l'IA ajoute 0,1 à 0,5 point par an à la productivité globale, en plus d'un essor de l'investissement, le PIB britannique serait 2,5 % au-dessus de la prévision centrale fin 2031, avec un chômage plus haut que sans ce gain de productivité.",
+        "2026-11-18 · Amérique latine, projection (Banque interaméricaine de développement, reprise de presse) : avec une adoption large et des effets forts, productivité +2,3 % et PIB régional +5,1 % sur dix ans, sous condition de réformes. Rapport final non lu."
       ],
       "counterevidence": [
         "2026-12-01 · Pas encore de gain observé en France. — Pourquoi l’IA ne rend pas (encore) la France plus productive (LIFT Policy Paper 2026-01) (Antonin Bergeaud | Simon Bunel, 2026-09 ; DOC-VEI-0080)",
@@ -19839,6 +19865,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "Valeur actualisée (DOC-VEI-0309). Passage vérifié à la source."
+        },
+        {
+          "url": "https://www.bloomberglinea.com/latinoamerica/ia-podria-sumar-51-al-pib-de-america-latina-en-10-anos-el-bid-identifica-que-falta-para-lograrlo/",
+          "author": "Banque interaméricaine de développement (BID)",
+          "title": "IA podría sumar 5,1% al PIB de América Latina en 10 años: el BID identifica qué falta para lograrlo (rapport « De la digitalización a la inteligencia artificial », Desarrollo en las Américas 2026)",
+          "date": "2026-11-18 (rapport lancé le 16/11/2026)",
+          "reading": "secondaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (reprise de presse). Limites : Primaire non lu (publications.iadb.org et iadb.org : 403). Projection conditionnelle, non observée ; « empresas con participación digital » : échantillon non représentatif de toutes les entreprises (base exacte non lue). Les effets sur les salaires ne sont pas repris ici : le gain annoncé a une contrepartie (baisses sans mobilité) rapportée avant le rapport final et non vérifiée dans celui-ci."
         }
       ],
       "tracking": [
@@ -19911,6 +19946,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "note": "Proche de SC-013 ; à comparer, pas à fusionner sans audit.",
@@ -19983,7 +20023,8 @@
       "signals": [
         "2026-12-05 · Estimation d'exposition très élevée, mais fondée sur des données de 2018-2021. — Managing the AI Transition: Upskilling and Reskilling Asia's Workforce in the Age of Automation (ADBI Policy Brief No. 2026-15) (Subhasis Bera | Ishita Bera | Dil B. Rahut, 2026-10-05 (en ligne ; numérotée « No. 2026-15 (September) ») ; DOC-VEI-0324)",
         "2026-12-21 · En Suisse, d'après les registres complets de l'assurance chômage : depuis ChatGPT, le chômage des métiers les plus exposés à l'IA générative a progressé d'environ 44 % de plus que celui des moins exposés ; en supposant aucun effet dans les secteurs qui n'adoptent pas l'IA, elle aurait ajouté 0,8 point au taux de chômage, plus de la moitié de la hausse du chômage privé, sans signe de plafonnement. — Dorn, Etingin-Frati, Klaeui, Mueller, Siegenthaler, Université de Zurich et KOF-EPFZ, document de travail (11/12/2026)",
-        "2026-12-24 · Mesuré sur 200 000 conversations avec Copilot aux États-Unis en 2024 : l'IA sert à une part des tâches de la plupart des métiers. Le score, de 0 à 1, va de 0,49 pour les traducteurs à 0,01 pour les couvreurs. — Tomlinson et al. (Microsoft Research), Working with AI (version du 23/10/2026)"
+        "2026-12-24 · Mesuré sur 200 000 conversations avec Copilot aux États-Unis en 2024 : l'IA sert à une part des tâches de la plupart des métiers. Le score, de 0 à 1, va de 0,49 pour les traducteurs à 0,01 pour les couvreurs. — Tomlinson et al. (Microsoft Research), Working with AI (version du 23/10/2026)",
+        "2026-07-24 · Turquie, exposition calculée (document de travail de la Banque mondiale) : environ 41 % de l'emploi dans des métiers très exposés à l'IA (femmes 47 %, hommes 38 %). Ce n'est pas un effet observé."
       ],
       "counterevidence": [
         "2026-12-01 · Montre la dispersion des estimations d'exposition (5,1 % à 33 %) et la critique des approches par tâches. — L’emploi à l’épreuve de l’IA générative et de la transition écologique : quelques leçons tirées d’exercices de prospective récents (Arnaud Mias, 2026-04-02 ; DOC-VEI-0037)",
@@ -20167,6 +20208,15 @@
           "reading": "primaire",
           "consulted": "2026-12-24",
           "note": "acquis (version 7 : résumé, résultats, discussion et tableau des scores lus). Limites : Données de 2024, avant les progrès récents des modèles ; un seul outil, américain ; découpage des métiers centré sur les États-Unis ; les auteurs travaillent chez Microsoft, qui vend l'outil étudié. Le score ne mesure ni emplois perdus ni gain de productivité."
+        },
+        {
+          "url": "https://documents.worldbank.org/curated/en/099704407242668121/pdf/IDU-99871a38-9f7d-44fc-bc04-936ea45d60f5.pdf",
+          "author": "Banque mondiale (Social Policy and Labor Discussion Paper n° 2704) ; Middle East Technical University",
+          "title": "Artificial Intelligence and Labor Market Adjustment in Türkiye: Exposure and Complementarity",
+          "date": "2026-07-24",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Exposition théorique, ni adoption ni effet causal ; données d'entreprises sans secteur informel ni agriculture ; 13 entreprises interrogées, grandes et déjà engagées dans l'IA ; séries d'offres arrêtées en 2023."
         }
       ],
       "tracking": [
@@ -20218,6 +20268,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "audit": {
@@ -21899,7 +21954,8 @@
         "2026-12-22 · TopCV (Viêt Nam, enquête de juillet-août 2026, compte rendu de presse) : 57,9 % des entreprises informatiques disent vouloir moins recruter de personnes ayant au plus 2 ans d'expérience ; parmi elles, 20,8 % parce que l'IA fait déjà une partie des tâches de base. Intentions déclarées.",
         "2026-10-22 · TDRI (Thaïlande, compte rendu de sa conférence) : la part des offres en ligne citant des compétences d'IA a été multipliée par 3,9 entre les 2es trimestres 2024 et 2026 ; selon un chercheur de l'institut, les jeunes diplômés commencent à trouver plus difficilement, beaucoup de tâches d'entrée étant remplacées par l'IA (ni la difficulté ni ce lien ne sont chiffrés).",
         "2026-12-16 · Corée du Sud (service de recherche de l'Assemblée nationale) : d'après des travaux que la note rapporte, sans préciser ici pays ni ampleur, l'emploi des jeunes a reculé dans les métiers très exposés à l'IA, tandis que celui des plus âgés des mêmes métiers est resté relativement stable ; une forte exposition ne signifie pas adoption ni suppressions de postes. Le gouvernement prévoit en 2027 un tableau de bord d'alerte précoce.",
-        "2026-12-17 · Stanford Digital Economy Lab (ADP) : En novembre 2026, l'emploi des 22-25 ans dans les métiers les plus exposés à l'IA recule de 4,2 % sur un an dans l'échantillon ADP ; octobre est révisé à −4,0 %. Réserve : Entreprises clientes d'ADP ; historique révisé à chaque édition ; ne prouve pas l'effet de l'IA."
+        "2026-12-17 · Stanford Digital Economy Lab (ADP) : En novembre 2026, l'emploi des 22-25 ans dans les métiers les plus exposés à l'IA recule de 4,2 % sur un an dans l'échantillon ADP ; octobre est révisé à −4,0 %. Réserve : Entreprises clientes d'ADP ; historique révisé à chaque édition ; ne prouve pas l'effet de l'IA.",
+        "2026-07 · Turquie, déclaré (entretiens d'entreprises, note de la Banque mondiale) : l'IA a absorbé certaines tâches de base confiées jusqu'ici aux débutants. Qualitatif ; aucune disparition du premier emploi mesurée."
       ],
       "counterevidence": [
         "2026-12-01 · Pas de hausse mesurable du chômage des jeunes diplômés américains à l'été 2026. — The Early Impacts of AI on Employment Among Recent College Graduates (CESifo WP 12994) (Robert Fairlie | Jane Wu, 2026-09 (version datée du 15 septembre 2026) ; DOC-VEI-0019)",
@@ -22607,6 +22663,15 @@
           "reading": "secondaire",
           "consulted": "2026-12-25",
           "note": "Valeur actualisée (DOC-VEI-0067). Passage vérifié à la source."
+        },
+        {
+          "url": "https://documents.worldbank.org/curated/en/099817107212614240/pdf/IDU-fac111cc-83f4-4410-b56f-29b98e0a848e.pdf",
+          "author": "Banque mondiale",
+          "title": "Artificial Intelligence and Türkiye's Labor Market: Managing Exposure, Expanding Opportunity",
+          "date": "2026-07",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Gains déclarés par les entreprises, non vérifiés ; échantillon non représentatif ; l'encadré est qualitatif."
         }
       ],
       "tracking": [
@@ -22711,6 +22776,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "note": "Manque relevé dans la base initiale.",
@@ -23972,7 +24042,9 @@
         "2026-12-25 · OIT : en Amérique latine et Caraïbes, 2 à 5 % des emplois sont dans les métiers les plus automatisables par l'IA générative ; une part bien plus grande pourrait être complétée plutôt que remplacée. C'est une exposition estimée, pas des pertes mesurées. — OIT, Panorama Laboral 2026 (09/12/2026)",
         "2026-12-25 · Argentine, simulation à 2036 : l'IA pourrait toucher des tâches représentant 44 % du temps de travail ; la plus grande partie se réorganiserait dans le même métier, avec un excédent possible dans l'appui administratif. Projection, pas une mesure. — CIPPEC et Accenture (entreprise qui vend des services d'IA), El Eslabón Humano (12/2026)",
         "2026-12-25 · Australie, prévision à cinq ans : à cause de l'IA, l'emploi croîtrait moins vite dans les métiers bousculés (0,6 % par an au lieu de 1,3 %, soit 147 000 emplois d'écart) et plus vite dans les métiers complétés (2,3 % au lieu de 1,4 %, soit 88 300 de plus). Projection, pas des licenciements. — Deloitte Access Economics (14/12/2026)",
-        "2026-09-18 · Japon, attentes déclarées (JILPT, mars-avril 2026) : 58,5 % des salariés réguliers répondants pensent qu'une partie des tâches de leur travail sera remplacée par l'IA ou d'autres techniques, 17,2 % la plus grande partie, 2,0 % la totalité ; pour les emplois de bureau, 29,2 % des entreprises concernées attendent une baisse d'effectifs avec l'IA générative (maintenant ou d'ici 1 à 2 ans), 4,9 % une hausse, 66,0 % aucun changement. Pas une mesure d'effet ; taux de réponse faibles."
+        "2026-09-18 · Japon, attentes déclarées (JILPT, mars-avril 2026) : 58,5 % des salariés réguliers répondants pensent qu'une partie des tâches de leur travail sera remplacée par l'IA ou d'autres techniques, 17,2 % la plus grande partie, 2,0 % la totalité ; pour les emplois de bureau, 29,2 % des entreprises concernées attendent une baisse d'effectifs avec l'IA générative (maintenant ou d'ici 1 à 2 ans), 4,9 % une hausse, 66,0 % aucun changement. Pas une mesure d'effet ; taux de réponse faibles.",
+        "2026-10-06 · Europe et Asie centrale (Banque mondiale) : environ un travailleur sur cinq occupe un emploi sensiblement exposé à l'IA et moins d'une entreprise sur dix l'utilise. Exposition, pas destruction d'emplois.",
+        "2026-10 · Turquie, classement potentiel (ni prévision ni effet mesuré ; Banque mondiale et IZA) : dans l'emploi privé, 21,3 % relèvent d'une réorganisation, 12,3 % d'un risque d'automatisation, 7,7 % d'une croissance avec l'IA et 58,7 % de peu de changement."
       ],
       "counterevidence": [
         "2026-12-04 · Pour ces indépendants, l'effet observé est une perte de missions et de revenus, pas une transformation. — The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market (Xiang Hui | Oren Reshef | Luofeng Zhou, 2023 (CESifo WP 10601) ; Organization Science, 2024 ; DOC-VEI-0193)",
@@ -23987,7 +24059,8 @@
         "2026-12-15 · Limites : estimation britannique citée oralement, sans le rapport source ; aucun nombre d'emplois donné. — IGF 2026, OF #60 (15/12/2026)",
         "2026-12-21 · Les marques présentent l'IA comme un complément : Asos dit associer photos réelles et générées et vérifier chaque image, Zalando et H&M parlent de complément plutôt que de remplacement ; aucun chiffre d'emplois perdus n'est publié. — BFM Tech, François Boyer (21/12/2026), d'après une enquête du Guardian (19/12/2026)",
         "2026-12-23 · Singapour : la refonte des postes reste le changement le plus cité (23,5 %), mais la réduction des effectifs monte plus vite (de 6,2 % à 16,1 %). — Ministry of Manpower (Singapour), Labour Market Report, Third Quarter 2026 (21/12/2026)",
-        "2026-11-25 · Israël (rapport du Service de l'emploi, lu via la presse) : en octobre 2026, environ 38 000 demandeurs d'emploi (23 % des inscrits) viennent de métiers très exposés à l'IA, +52 % depuis janvier 2022, contre -23 % dans les métiers non exposés. Dans la plupart des métiers examinés, l'usage observé (conversations avec Claude) sert surtout à aider, sauf en développement logiciel (56 % d'automatisation). Les auteurs précisent que l'exposition ne signifie pas forcément adoption ni remplacement."
+        "2026-11-25 · Israël (rapport du Service de l'emploi, lu via la presse) : en octobre 2026, environ 38 000 demandeurs d'emploi (23 % des inscrits) viennent de métiers très exposés à l'IA, +52 % depuis janvier 2022, contre -23 % dans les métiers non exposés. Dans la plupart des métiers examinés, l'usage observé (conversations avec Claude) sert surtout à aider, sauf en développement logiciel (56 % d'automatisation). Les auteurs précisent que l'exposition ne signifie pas forcément adoption ni remplacement.",
+        "2026-04-23 · Maroc, projection non observée (CAESD, reprise de presse) : d'ici 2030, 3,1 millions d'emplois évoluant dans leur contenu, mais aussi près de 1,5 million sous pression directe et un solde net estimé à -1,32 million. Méthode non lue."
       ],
       "impacts": {
         "individual": null,
@@ -24528,6 +24601,33 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (rapport de résultats, parties IA). Limites : Attentes déclarées, aucun effet observé ; faibles taux de réponse ; salariés réguliers seulement, choisis via l'employeur. Les pourcentages d'effectifs excluent les non-réponses et les métiers jugés presque sans IA. Seules les parties sur l'IA ont été lues."
+        },
+        {
+          "url": "https://www.worldbank.org/en/news/press-release/2026/10/06/europe-and-central-asia-slower-growth-with-global-headwinds",
+          "author": "Banque mondiale",
+          "title": "Europe and Central Asia: Slower Growth with Global Headwinds (communiqué du rapport Making AI Work: Jobs, Firms, and Productivity)",
+          "date": "2026-10-06",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Exposition n'est pas destruction d'emploi ; rapport complet illisible ; champ plus large que la zone."
+        },
+        {
+          "url": "https://lematin.ma/economie/lia-menace-plus-de-15-million-demplois-au-maroc-a-lhorizon-2030-etude/342003",
+          "author": "Centre africain des études stratégiques et de la digitalisation (CAESD)",
+          "title": "IA et emploi au Maroc : projections 2030-2035 du CAESD (reprises Hespress et Le Matin)",
+          "date": "2026-04-23 (Le Matin) ; 2026-04-26 (Hespress)",
+          "reading": "secondaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (reprise de presse). Limites : Rapport primaire et méthode non lus ; deux reprises concordantes du même rapport, pas deux sources indépendantes. Le titre et le chapeau du Matin présentent à tort 1,5 million comme des emplois « menacés » ou un solde net, alors que son corps donne un solde de 1,32 million. Antérieur à septembre."
+        },
+        {
+          "url": "https://docs.iza.org/dp19026.pdf",
+          "author": "Banque mondiale ; IZA@LISER",
+          "title": "Beyond Exposure: AI and Labor Market Reorganization in Türkiye (IZA DP 19026)",
+          "date": "2026-10",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Ne mesure ni l'adoption ni les effets causaux ; paramètres issus d'un cadre construit pour les États-Unis ; équilibre partiel (ni salaires ni création de tâches)."
         }
       ],
       "tracking": [
@@ -24601,6 +24701,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot h)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "note": null,
@@ -24705,7 +24810,9 @@
         "2026-12-25 · Australie : 32 % des employeurs interrogés disent que l'IA a fait croître leurs effectifs, 7 % qu'elle les a réduits ; dans le privé, la hausse n'est citée que par 25 %, contre 65 % dans le public. Avis d'employeurs, pas une mesure. — Australian HR Institute, 609 répondants (12/2026)",
         "2026-10 · Banco de España (enquête auprès d'entreprises espagnoles, T1 2026, réponses déclarées) : environ 89 % des entreprises interrogées ne signalent pas d'effet significatif de l'IA sur leur emploi en trois ans ; environ 6 % déclarent une baisse et 6 % une hausse. Plus de 25 % déclarent des gains de productivité.",
         "2026-10-05 · Singapour (communiqué de l'IMDA, déclaré) : l'adoption de l'IA passe chez les PME de 14,5 % (2024) à 23,4 % (2025) ; 87,6 % des entreprises qui l'ont adoptée citent la productivité et l'amélioration des processus parmi les principaux bénéfices. Effet sur la productivité et l'emploi non mesuré.",
-        "2026-12-15 · Bureau national des statistiques de Chine : En Chine, le taux de chômage urbain enquêté reste à 5,1 % en novembre 2026 (5,2 % en moyenne de janvier à novembre). Réserve : Statistique officielle urbaine, agrégée : ne mesure pas l'effet de l'IA."
+        "2026-12-15 · Bureau national des statistiques de Chine : En Chine, le taux de chômage urbain enquêté reste à 5,1 % en novembre 2026 (5,2 % en moyenne de janvier à novembre). Réserve : Statistique officielle urbaine, agrégée : ne mesure pas l'effet de l'IA.",
+        "2026-04-29 · Argentine, déclaré (PME utilisatrices de l'IA, fin 2025, reprise de presse) : 7 % disent avoir réduit leurs effectifs, 23,6 % rapportent des résultats positifs mesurés et 57,4 % ne mesurent pas formellement l'impact.",
+        "2026-11-18 · Amérique latine, déclaré (Banque interaméricaine de développement, reprise de presse) : 63 % des entreprises enquêtées ayant une présence numérique utilisent l'IA générative, mais 82 % recourent à des outils prêts à l'emploi ou peu adaptés."
       ],
       "counterevidence": [
         "2026-12-01 · Signal d'ajustement de la demande de travail en France malgré l'absence d'effet agrégé. — AI-LERT: Tracking the Jobs that Never Were (Focus Coface) (Axelle Arquié | Aurélien Duthoit | Alexandre Maffre, 2026-11 ; DOC-VEI-0005)",
@@ -25228,6 +25335,24 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "Valeur actualisée (DOC-VEI-0309). Passage vérifié à la source."
+        },
+        {
+          "url": "https://www.perfil.com/noticias/economia/cuatro-de-cada-diez-pymes-argentinas-ya-usan-ia-pero-pocas-miden-su-impacto-a40.phtml",
+          "author": "CEPE Universidad Torcuato Di Tella ; Fundar ; Fundación Observatorio PyME ; appui BID",
+          "title": "Cuatro de cada diez pymes argentinas ya usan IA, pero pocas miden su impacto (Encuesta nacional sobre adopción de IA en PyMEs, nadIA)",
+          "date": "2026-04-29",
+          "reading": "secondaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (reprise de presse). Limites : Lu dans la presse (dépôt de l'université : 403, non contourné). Deux secteurs seulement ; pas de mesure indépendante de la productivité. Rapport original non trouvé sur fund.ar (l'adresse essayée renvoie une page de connexion)."
+        },
+        {
+          "url": "https://www.bloomberglinea.com/latinoamerica/ia-podria-sumar-51-al-pib-de-america-latina-en-10-anos-el-bid-identifica-que-falta-para-lograrlo/",
+          "author": "Banque interaméricaine de développement (BID)",
+          "title": "IA podría sumar 5,1% al PIB de América Latina en 10 años: el BID identifica qué falta para lograrlo (rapport « De la digitalización a la inteligencia artificial », Desarrollo en las Américas 2026)",
+          "date": "2026-11-18 (rapport lancé le 16/11/2026)",
+          "reading": "secondaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (reprise de presse). Limites : Primaire non lu (publications.iadb.org et iadb.org : 403). Projection conditionnelle, non observée ; « empresas con participación digital » : échantillon non représentatif de toutes les entreprises (base exacte non lue). Les effets sur les salaires ne sont pas repris ici : le gain annoncé a une contrepartie (baisses sans mobilité) rapportée avant le rapport final et non vérifiée dans celui-ci."
         }
       ],
       "tracking": [
@@ -25310,6 +25435,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "note": null,
@@ -27573,7 +27703,11 @@
         "2026-11 · GenAI Adoption Tracker (enquête) : La part des heures de travail passées avec l'IA générative est estimée à 4,7 % en novembre 2026, contre 5,3 % en août (États-Unis). Réserve : Enquête déclarative.",
         "2026-12-15 · Bureau national des statistiques de Chine : En Chine, le taux de chômage urbain enquêté reste à 5,1 % en novembre 2026 (5,2 % en moyenne de janvier à novembre). Réserve : Statistique officielle urbaine, agrégée : ne mesure pas l'effet de l'IA.",
         "2026-07 · Japon (livre blanc, déclaré) : la crainte de perdre son emploi à cause de l'IA est relativement faible, comme dans les trois autres pays enquêtés, mais au Japon les réponses d'inquiétude ont monté sur chaque item depuis l'enquête 2024 (champ élargi aux 15-19 ans en 2025).",
-        "2026-09-23 · Etla (institut finlandais, communiqué ; données mensuelles du marché du travail finlandais) : les résultats n'apportent pas de preuve que l'adoption de l'IA générative ait déjà affecté les salaires ou l'emploi en Finlande."
+        "2026-09-23 · Etla (institut finlandais, communiqué ; données mensuelles du marché du travail finlandais) : les résultats n'apportent pas de preuve que l'adoption de l'IA générative ait déjà affecté les salaires ou l'emploi en Finlande.",
+        "2026-05 · Uruguay, déclaré (enquête universitaire, décembre 2025) : 20 % des personnes occupées utilisent l'IA générative au travail chaque jour ou chaque semaine (41 % des diplômés du supérieur, 4 % des moins diplômés). Aucune mesure d'emploi ni de productivité.",
+        "2026-04-29 · Argentine, déclaré (PME de l'industrie et de l'informatique, fin 2025, reprise de presse) : parmi les utilisatrices de l'IA, 91,2 % n'ont pas réduit leurs effectifs pour cette raison, 7 % ont enregistré une réduction et 1,8 % en prévoient une.",
+        "2026-07-24 · Turquie (document de travail de la Banque mondiale) : parts d'emploi (2016-2024) et d'offres (2014-2023) largement stables selon l'exposition à l'IA. Ces séries précèdent pour l'essentiel l'IA générative.",
+        "2026-04-01 · Turquie, observé chez les membres de LinkedIn (Banque mondiale, 2018-2025) : aucune divergence positive durable entre les embauches en IA et l'ensemble des embauches. Échantillon non représentatif."
       ],
       "counterevidence": [
         "2026-12-01 · Décrochage mesurable des recrutements dans les métiers exposés. — AI-LERT: Tracking the Jobs that Never Were (Focus Coface) (Axelle Arquié | Aurélien Duthoit | Alexandre Maffre, 2026-11 ; DOC-VEI-0005)",
@@ -28257,6 +28391,42 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "Valeur actualisée (DOC-VEI-0318). Passage vérifié à la source."
+        },
+        {
+          "url": "https://cienciassociales.edu.uy/wp-content/uploads/2026/05/Reporte_Encuesta_SDA_Trabajo_Acosta_VF.pdf",
+          "author": "Facultad de Ciencias Sociales, Universidad de la República ; financement ANII",
+          "title": "Incorporación de sistemas digitales avanzados en el trabajo en Uruguay: resultados de la Encuesta Nacional sobre Sistemas Digitales Avanzados y Trabajo",
+          "date": "2026 (fichier mis en ligne en mai 2026)",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Échantillon modeste ; diplômés du supérieur et 50 ans et plus surreprésentés avant pondération ; effets perçus, aucune mesure de productivité ni d'emploi."
+        },
+        {
+          "url": "https://www.perfil.com/noticias/economia/cuatro-de-cada-diez-pymes-argentinas-ya-usan-ia-pero-pocas-miden-su-impacto-a40.phtml",
+          "author": "CEPE Universidad Torcuato Di Tella ; Fundar ; Fundación Observatorio PyME ; appui BID",
+          "title": "Cuatro de cada diez pymes argentinas ya usan IA, pero pocas miden su impacto (Encuesta nacional sobre adopción de IA en PyMEs, nadIA)",
+          "date": "2026-04-29",
+          "reading": "secondaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (reprise de presse). Limites : Lu dans la presse (dépôt de l'université : 403, non contourné). Deux secteurs seulement ; pas de mesure indépendante de la productivité. Rapport original non trouvé sur fund.ar (l'adresse essayée renvoie une page de connexion)."
+        },
+        {
+          "url": "https://documents.worldbank.org/curated/en/099704407242668121/pdf/IDU-99871a38-9f7d-44fc-bc04-936ea45d60f5.pdf",
+          "author": "Banque mondiale (Social Policy and Labor Discussion Paper n° 2704) ; Middle East Technical University",
+          "title": "Artificial Intelligence and Labor Market Adjustment in Türkiye: Exposure and Complementarity",
+          "date": "2026-07-24",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Exposition théorique, ni adoption ni effet causal ; données d'entreprises sans secteur informel ni agriculture ; 13 entreprises interrogées, grandes et déjà engagées dans l'IA ; séries d'offres arrêtées en 2023."
+        },
+        {
+          "url": "https://documents.worldbank.org/curated/en/099432404282619243/pdf/IDU-cf1d11d6-20ed-4762-9f45-d2207b26e96b.pdf",
+          "author": "Banque mondiale (Social Policy and Labor Discussion Paper n° 2624)",
+          "title": "Artificial Intelligence and Labor Market Adjustment in Türkiye: Evidence from LinkedIn Data",
+          "date": "2026-04-01",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : LinkedIn n'est pas représentatif : surreprésente l'urbain, l'emploi formel et les métiers intensifs en connaissance ; l'informel, l'agriculture et beaucoup de métiers manuels sont sous-représentés. Descriptif, non causal."
         }
       ],
       "tracking": [
@@ -28342,6 +28512,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "note": null,
@@ -29518,7 +29693,9 @@
         "2026-12-04 · Banque nationale de Belgique (entretiens ciblés avec des dirigeants) : selon les personnes interrogées, l'IA et l'automatisation commencent peut-être à peser sur la demande de travail ; l'IA toucherait la composition de l'emploi et des recrutements plutôt que l'effectif total. Non chiffré.",
         "2026-11-05 · Banque d'Angleterre : ses contacts d'entreprises disent que l'adoption de l'IA rend l'embauche ou le remplacement moins probables, sans accroître sensiblement les licenciements à ce stade. Constat qualitatif, non chiffré.",
         "2026-10 · FMI (40 millions d'offres en ligne, 19 économies d'Asie-Pacifique, jusqu'en avril 2026) : depuis ChatGPT, la demande des employeurs a reculé de près de 10 % dans les professions les plus exposées à l'IA par rapport aux moins exposées. Écart relatif estimé sur des offres, pas une perte d'emplois mesurée.",
-        "2026-10-06 · Revelio Labs (centres d'appels, 12 pays à revenu intermédiaire, depuis novembre 2022) : les entrées dans le métier passent de 25,1 à 17,2 pour 100 salariés et les départs de 22,3 à 18,5 ; le secteur rétrécit parce que les embauches ralentissent, pas parce que les départs augmentent. L'auteur juge le rôle possible de l'IA difficile à écarter, sans pouvoir observer le remplacement."
+        "2026-10-06 · Revelio Labs (centres d'appels, 12 pays à revenu intermédiaire, depuis novembre 2022) : les entrées dans le métier passent de 25,1 à 17,2 pour 100 salariés et les départs de 22,3 à 18,5 ; le secteur rétrécit parce que les embauches ralentissent, pas parce que les départs augmentent. L'auteur juge le rôle possible de l'IA difficile à écarter, sans pouvoir observer le remplacement.",
+        "2026-09-09 · Chili (banque centrale, reprise de presse) : enquêtes et entretiens suggèrent que les nouvelles technologies freinent les embauches ; les travailleurs de métiers très exposés à l'automatisation en 2022 étaient moins souvent dans l'emploi formel trois ans après. Automatisation en général, pas l'IA seule ; causalité non établie.",
+        "2026-07 · Turquie, déclaré (entretiens d'entreprises, note de la Banque mondiale) : pas de réduction d'effectifs à ce stade, mais certaines entreprises signalent un possible ralentissement des embauches de juniors. Échantillon non représentatif."
       ],
       "counterevidence": [
         "2026-12-01 · Voir aussi SC-112 (disparition du premier emploi, présentée comme destruction) et les contre-preuves américaines et norvégiennes qui y sont rattachées.",
@@ -29866,6 +30043,24 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (article lu). Limites : Fournisseur de données ; causalité non établie ; aucun chiffre pour le Nigeria ; Kenya non mentionné. L'article dit aussi que tous les groupes de revenu reculaient au 4e trimestre 2025. La croissance au Nigeria n'est pas chiffrée."
+        },
+        {
+          "url": "https://www.latercera.com/pulso/noticia/bc-afirma-que-fuerza-de-trabajo-de-chile-es-una-de-las-mas-expuestas-al-riesgo-de-automatizacion-entre-paises-de-la-ocde/",
+          "author": "Banco Central de Chile",
+          "title": "BC afirma que fuerza de trabajo de Chile es una de las más expuestas al riesgo de automatización entre países de la Ocde (IPoM septembre 2026)",
+          "date": "2026-09-09",
+          "reading": "secondaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (reprise de presse). Limites : Primaire non lu (bcentral.cl : page anti-robot, non contournée). Ne pas attribuer ces effets à l'IA seule ; pas de causalité établie ; aucune taille d'effet dans l'article."
+        },
+        {
+          "url": "https://documents.worldbank.org/curated/en/099817107212614240/pdf/IDU-fac111cc-83f4-4410-b56f-29b98e0a848e.pdf",
+          "author": "Banque mondiale",
+          "title": "Artificial Intelligence and Türkiye's Labor Market: Managing Exposure, Expanding Opportunity",
+          "date": "2026-07",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Gains déclarés par les entreprises, non vérifiés ; échantillon non représentatif ; l'encadré est qualitatif."
         }
       ],
       "tracking": [
@@ -29937,6 +30132,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "note": "Dans les métiers exposés, l'ajustement passe par moins d'embauches de jeunes en CDI et moins de départs, sans baisse nette des effectifs : un marché qui se fige, favorisé par la protection de l'emploi. Hypothèse des auteurs : la raréfaction des premiers postes pourrait tarir à terme la formation pratique des futurs experts. Résultats descriptifs, pas causaux. Fusion de trois scénarios émergents de la veille du 01/12/2026 (HEC, France, Bercy).",
@@ -30018,7 +30218,8 @@
         "2026-12-05 · Externalisation menacée : plus de 40 % des tâches des centres d'appels et services informatiques africains seraient automatisables, surtout des postes juniors de jeunes et de femmes (Harambee, 18/02/2026 ; prévision) ; l'agence égyptienne ITIDA qualifie elle-même la concentration sur les centres d'appels de « strategic risk » face à l'automatisation par l'IA (appel d'offres, 06/2026). — DOC-VEI-0380, DOC-VEI-0374",
         "2026-12-15 · Réponse proposée à la fracture : un Fonds mondial pour l'IA, 3 milliards de dollars visés sur deux à quatre ans, pour les compétences, les données et le calcul des pays les moins avancés ; 1,5 million d'heures de GPU déjà offertes à des innovateurs africains par des partenariats (Microsoft, AWS, Cineca). — ONU, IGF 2026, cérémonie d'ouverture et session de coordination (15/12/2026)",
         "2026-12-23 · L'usage de l'IA suit de près le revenu des pays et dépend de l'accès à Internet. Limite : ne mesure pas les pertes d'emploi dans les pays en développement. — Abi-Rafeh et al. (Google), Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0 (15/12/2026)",
-        "2026-12-25 · Réponse collective : les gouvernements, employeurs et travailleurs africains ont adopté 18 engagements pour que l'IA, l'investissement et la transformation économique servent le travail décent, avec compétences et contrôle humain. Aucun effet mesuré à ce stade. — OIT, Déclaration de Windhoek (04/12/2026)"
+        "2026-12-25 · Réponse collective : les gouvernements, employeurs et travailleurs africains ont adopté 18 engagements pour que l'IA, l'investissement et la transformation économique servent le travail décent, avec compétences et contrôle humain. Aucun effet mesuré à ce stade. — OIT, Déclaration de Windhoek (04/12/2026)",
+        "2026-08 · Sénégal, déclaré (enseignement supérieur) : parmi les utilisateurs d'IA générative, 52,4 % des étudiants et 56,3 % des enseignants signalent fréquemment un obstacle financier, 33,9 % et 52,1 % des réponses mal adaptées aux réalités locales. Rien sur l'emploi."
       ],
       "counterevidence": [
         "2026-12-01 · SC-116 (Banque mondiale) porte le chemin favorable : un siècle de développement en une décennie si électricité, connexion, compétences et institutions suivent.",
@@ -30262,6 +30463,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (communiqué lu). Limites : Engagements politiques, sans effet mesuré ; texte de la déclaration non lu, communiqué seul."
+        },
+        {
+          "url": "https://www.unchk.sn/wp-content/uploads/2026/10/ALIVE-UNCHK-RAPPORT-IA-GENERATIVE-ENS-SUP-SENEGAL-Synthese.pdf",
+          "author": "ALIVE, Université numérique Cheikh Hamidou Kane (UN-CHK) ; programme AI4D (Royaume-Uni, CRDI)",
+          "title": "Entre adoption et inquiétude : l'IA générative dans l'enseignement supérieur sénégalais (rapport de synthèse)",
+          "date": "2026-08 (lancement le 16/10/2026)",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Échantillon concentré sur deux établissements ; la synthèse ne donne ni mode de tirage, ni pondération, ni dates de collecte ; rapport complet (324 p.) non lu."
         }
       ],
       "tracking": [
@@ -30308,6 +30518,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe mondiale du 25/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "note": "Dans les pays à revenu faible et intermédiaire, l'IA toucherait d'abord les emplois de bureau formels déjà connectés, souvent occupés par des femmes et des jeunes, tandis que les emplois qui pourraient être augmentés manquent de connexion : les pertes précéderaient les gains. Chemin inverse de SC-116, à lire avec lui.",
@@ -33355,7 +33570,9 @@
       "signals": [
         "2026-12-07 · Les économistes interrogés prévoient une concentration croissante : part du patrimoine des 10 % les plus riches aux États-Unis à 73,2 % en 2030 et 75 % en 2050 (71,2 % en 2023), et part du travail de 55,5 % (2025) à 54,3 % en 2030 et 50 % en 2050. Revenu médian des ménages en hausse dans les mêmes prévisions. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
         "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,7 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)",
-        "2026-12-07 · Préférence pour les mesures ciblées : 71,8 % des économistes soutiennent la reconversion des salariés face à l'IA, 37,4 % un revenu universel, 13,7 % une garantie d'emploi ; probabilité de mise en œuvre d'un revenu universel jugée à 0,4 % par les économistes (5 % par le public). — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
+        "2026-12-07 · Préférence pour les mesures ciblées : 71,8 % des économistes soutiennent la reconversion des salariés face à l'IA, 37,4 % un revenu universel, 13,7 % une garantie d'emploi ; probabilité de mise en œuvre d'un revenu universel jugée à 0,4 % par les économistes (5 % par le public). — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
+        "2026-08-06 · États-Unis, proposition de loi (H.R. 10044, renvoyée en commission, pas adoptée à notre connaissance) : taxe sur les jetons et les transactions d'IA, relevée quand le chômage dépasse 5 %, pour financer des emplois.",
+        "2026-12-18 · États-Unis, estimation (Réserve fédérale, 3e trimestre 2026) : les 1 % les plus riches détiennent 29,0 % du patrimoine net (28,3 % un an avant), la moitié la moins riche 2,5 %. Rien n'est attribué à l'IA."
       ],
       "counterevidence": [
         "2026-12-07 · Le statu quo n'est pas stable si l'IA progresse vite : dans le scénario rapide, les mêmes économistes voient la part du patrimoine des 10 % les plus riches à 80 % en 2050, plus haut niveau depuis la fin des années 1930, et la part du travail à 45 %. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
@@ -33386,6 +33603,24 @@
           "reading": "primaire",
           "consulted": "2026-12-07",
           "note": "Série lue le 07/12/2026 : 93,729 au 3e trimestre 2026, plus bas de la série depuis 1947 ; 95,643 au 4e trimestre 2025."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10044ih/html/BILLS-119hr10044ih.htm",
+          "author": "Chambre des représentants des États-Unis",
+          "title": "H.R. 10044 — AI Tax and Work Protection Act",
+          "date": "2026-08-06",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Simple dépôt ; avancement ultérieur non vérifié ; antérieur à septembre 2026. Le second passage est repris du titre."
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/WFRBST01134",
+          "author": "Board of Governors of the Federal Reserve System ; diffusion FRED",
+          "title": "Distributional Financial Accounts, Q3 2026 — parts du patrimoine net par groupe (séries FRED WFRBST01134, WFRBSN09161, WFRBSB50215)",
+          "date": "2026-12-18",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Valeurs des 90e-99e centiles et des 50 % les moins riches lues dans les CSV FRED (WFRBSN09161, WFRBSB50215). Part des 1 % : 29,1 % au T2, 29,0 % au T3. Estimation révisable ; rien sur l'IA."
         }
       ],
       "tracking": [
@@ -33414,6 +33649,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2035 45 %, 2040 40 %)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "note": "Issue intermédiaire : des ajustements modestes (taxe sur l'IA, dividende numérique, aides ciblées) freinent la concentration des gains de l'IA sans la renverser ; les inégalités montent doucement, le revenu médian progresse encore, sans rupture. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
@@ -33482,7 +33722,8 @@
       "signals": [
         "2026-12-07 · Part du travail au plus bas : aux États-Unis, l'indice de la part du travail du secteur marchand non agricole tombe à 93,7 (base 100 en 2017) au 3e trimestre 2026, son plus bas depuis 1947 (95,6 fin 2025). Mesure ; la part de l'IA dans ce recul n'est pas établie. — BLS, série PRS85006173 (FRED)",
         "2026-12-07 · Soupape « prix des actifs » et consommation en K : Moody's estime que les 10 % aux plus hauts revenus font 45,8 % de la consommation américaine (43 % en 2020) ; estimation par modèle, contestée. — Moody's Analytics, cité par la Fed de Minneapolis (2026)",
-        "2026-12-07 · Soupape « dette » : dette mondiale record au-delà de 365 000 Md$ au 1er semestre 2026, portée par les États et les entreprises (dont l'IA). — IIF, Global Debt Monitor (2026, via presse)"
+        "2026-12-07 · Soupape « dette » : dette mondiale record au-delà de 365 000 Md$ au 1er semestre 2026, portée par les États et les entreprises (dont l'IA). — IIF, Global Debt Monitor (2026, via presse)",
+        "2026-11-10 · États-Unis (Réserve fédérale de New York, 3e trimestre 2026) : dette des ménages de 19 100 milliards de dollars (+1,8 % sur le trimestre), 5,0 % de l'encours en retard (+0,3 point), passages en retard grave à 2,64 % contre 3,03 % un an avant. Rien sur l'IA."
       ],
       "counterevidence": [
         "2026-12-07 · L'enquête officielle américaine ne voit pas de consommation en K : les 10 % aux plus hauts revenus pèsent 22,9 % des dépenses en 2024, contre 23,5 % en 2014. — BLS, Consumer Expenditure Survey (via presse)",
@@ -33523,6 +33764,15 @@
           "reading": "a_relire",
           "consulted": "2026-12-07",
           "note": "Lu par recherche le 07/12/2026, rapport non relu : dette mondiale au-delà de 365 000 Md$ au 1er semestre 2026, hausse portée par les États et les entreprises (IA, défense) ; dette des ménages stable vers 72 % du PIB fin 2025."
+        },
+        {
+          "url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+          "author": "Federal Reserve Bank of New York",
+          "title": "Household Debt Increased Moderately; Delinquency Transition Rates Remain Flat (T3 2026)",
+          "date": "2026-11-10",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Montants nominaux ; rien sur l'IA ni sur le « milieu » de la distribution."
         }
       ],
       "tracking": [
@@ -33551,6 +33801,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2030 45 %)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "note": "Ni krach ni prospérité partagée : le milieu (le col blanc médian, l'expertise codifiable) s'érode sans événement assez spectaculaire pour déclencher une réaction. Quatre soupapes retardent le choc de demande : la dette, la hausse du prix des actifs, une redistribution forcée mais tardive, l'apparition de nouveaux besoins. Chemin qui mène vers l'issue A (SC-149) ou B (SC-150). Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
@@ -33617,7 +33872,8 @@
       "signals": [
         "2026-12-07 · Correctif proposé par la théorie : selon un modèle (prépublication, non mesuré), seule une taxe sur l'automatisation arrête la course qui érode la demande ; transferts et actionnariat salarié n'y suffisent pas forcément. — Falk et Tsoukalas, « The AI Layoff Trap » (arXiv, 21/03/2026)",
         "2026-12-07 · Une entreprise d'IA propose un fonds public de richesse versant des dividendes aux citoyens et des taxes liées au travail automatisé ; idées de discussion, pas décisions. — OpenAI, « Industrial Policy for the Intelligence Age » (06/04/2026, via presse)",
-        "2026-12-07 · Le public américain soutient le revenu universel (47,9 % pour, 30,3 % contre), à l'inverse des économistes. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
+        "2026-12-07 · Le public américain soutient le revenu universel (47,9 % pour, 30,3 % contre), à l'inverse des économistes. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
+        "2026-08-06 · États-Unis, proposition de loi (H.R. 10044, renvoyée en commission, pas adoptée à notre connaissance) : taxe sur les jetons et les transactions d'IA, relevée quand le chômage dépasse 5 %, pour financer des emplois."
       ],
       "counterevidence": [
         "2026-12-07 · Peu probable à court terme selon les experts : probabilité de mise en œuvre d'un revenu universel jugée à 0,4 % par les économistes, 5 % par le public ; aucune taxe dédiée à l'automatisation adoptée par un pays trouvée en décembre 2026. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)"
@@ -33657,6 +33913,15 @@
           "reading": "primaire",
           "consulted": "2026-12-07",
           "note": "Rapport lu le 07/12/2026 : 69 économistes, 52 experts de l'IA, 38 superprévisionnistes et un échantillon du public ; prévisions pour les États-Unis, 2030 et 2050, sans condition et selon trois scénarios de progrès de l'IA."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10044ih/html/BILLS-119hr10044ih.htm",
+          "author": "Chambre des représentants des États-Unis",
+          "title": "H.R. 10044 — AI Tax and Work Protection Act",
+          "date": "2026-08-06",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Simple dépôt ; avancement ultérieur non vérifié ; antérieur à septembre 2026. Le second passage est repris du titre."
         }
       ],
       "tracking": [
@@ -33685,6 +33950,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2035 10 %, 2040 20 %)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "note": "Issue A : redistribution qui rend à la masse un vrai pouvoir d'achat et un statut (taxation des capteurs de valeur, transferts, emplois, parts de capital). La logique de Ford se reconstitue : payer assez pour que l'on achète. Possible, mais par choix politique, pas mécaniquement. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
@@ -33758,7 +34028,8 @@
         "2026-12-07 · Scénario rapide jugé le moins probable : 14 % pour les économistes, 12,6 % pour les superprévisionnistes, 18,1 % pour le public (capacités atteintes d'ici 2030). Même dans ce cas, le revenu médian des ménages continue de monter dans leurs prévisions et les niveaux d'inégalité ont des précédents historiques. — Forecasting Research Institute, « Forecasting the Economic Effects of AI » (mai 2026)",
         "2026-12-07 · Objection de Clément (24/06/2026) : sans consommation de masse, pas de croissance ; l'accumulation durable exige une demande finale large (logique de Ford). Selon un modèle, la course à l'automatisation nuit aussi aux propriétaires. — Falk et Tsoukalas (arXiv, 2026)",
         "2026-12-23 · Nuance : des gains concentrés ne sont qu'une des issues possibles, à côté d'une prospérité partagée. Limite : deux scénarios illustratifs, sans probabilité. — Lichtinger et al., AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality (17/12/2026)",
-        "2026-12-25 · L'IA peut resserrer les écarts au travail : chez 5 179 agents de service client, la productivité monte de 14 % en moyenne et de 34 % chez les débutants, presque pas chez les plus expérimentés (version de travail ; la version publiée en 2025 donne +15 % sur 5 172 agents). Limite : une seule entreprise ; porte sur la productivité, pas sur les revenus. — Brynjolfsson, Li et Raymond (NBER, puis QJE 2025)"
+        "2026-12-25 · L'IA peut resserrer les écarts au travail : chez 5 179 agents de service client, la productivité monte de 14 % en moyenne et de 34 % chez les débutants, presque pas chez les plus expérimentés (version de travail ; la version publiée en 2025 donne +15 % sur 5 172 agents). Limite : une seule entreprise ; porte sur la productivité, pas sur les revenus. — Brynjolfsson, Li et Raymond (NBER, puis QJE 2025)",
+        "2026-12-18 · États-Unis, estimation (Réserve fédérale) : la concentration du patrimoine évolue lentement (1 % les plus riches : 28,3 % au 3e trimestre 2025, 29,0 % un an après ; moitié la moins riche : 2,5 % aux deux dates). Forte, mais pas de rupture."
       ],
       "impacts": {
         "individual": null,
@@ -33822,6 +34093,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "résumé de la prépublication lu. Limites : Prépublication ; résultats par sous-groupes ; version publiée en 2026 non lue."
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/WFRBST01134",
+          "author": "Board of Governors of the Federal Reserve System ; diffusion FRED",
+          "title": "Distributional Financial Accounts, Q3 2026 — parts du patrimoine net par groupe (séries FRED WFRBST01134, WFRBSN09161, WFRBSB50215)",
+          "date": "2026-12-18",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Valeurs des 90e-99e centiles et des 50 % les moins riches lues dans les CSV FRED (WFRBSN09161, WFRBSB50215). Part des 1 % : 29,1 % au T2, 29,0 % au T3. Estimation révisable ; rien sur l'IA."
         }
       ],
       "tracking": [
@@ -33860,6 +34140,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe mondiale du 25/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "note": "Issue B : l'élite possède l'infrastructure productive (calcul, énergie, foncier, données) et vit de rentes ; une mince couche d'intendants fait tourner les systèmes ; la masse, plus nécessaire ni pour produire ni pour acheter, est maintenue à un plancher. Deux économies qui ne communiquent plus : le bas n'alimente plus le haut, le haut n'a plus besoin du bas. Images : Zalem au-dessus de la Décharge (Gunnm, Yukito Kishiro, 1990) ; la station Elysium au-dessus de la Terre (Elysium, Neill Blomkamp, 2013). Le « néo-féodalisme numérique » est cette issue. Objection de Clément : des rentiers qui se vendent entre eux ne font pas une économie de croissance ; B serait stagnante ou transitoire. Une des quatre issues du spectre « monde d'en haut, monde d'en bas » (SC-147 à SC-150), tiré des échanges de Clément avec Claude d'avril et juin 2026. Mécanismes voisins déjà au référentiel : SC-016 (concentration du capital), SC-017 (revenu universel, instrument présent dans A comme dans B), SC-019 (érosion de la demande).",
@@ -33946,11 +34231,14 @@
       "signals": [
         "2026-12-07 · Déclaré par les laboratoires : en testant des modèles non publiés, Anthropic et OpenAI ont chacun trouvé des faiblesses « dans les mathématiques » d'une partie de la cryptographie qui protège Internet. Algorithme, méthode et date ne sont pas publiés ; les deux migrent leurs propres systèmes au post-quantique d'ici le premier semestre 2027. — Anthropic et OpenAI (05/12/2026)",
         "2026-12-07 · Réaction des États-Unis : la NSA demande un passage « immédiat » à la cryptographie post-quantique, rappelle que des adversaires collectent déjà des données chiffrées pour les lire plus tard, et que les signatures de micrologiciels et racines de confiance matérielles peuvent imposer de remplacer du matériel. — NSA (02/12/2026) ; ONCD-NSA-CISA (02/12/2026)",
-        "2026-12-07 · Le web se réorganise : Chrome cessera le 15/03/2027 de faire confiance aux autorités de certification signant en ECDSA P-256 (page d'alerte sur les sites concernés) ; Mozilla place P-384 avant P-256 et suppose qu'au moins un chiffrement à clé publique très répandu est « à portée d'États bien dotés », soit une menace « immédiate mais étroite » pour des cibles de grande valeur. — Chrome (03/12/2026) ; Mozilla (03/12/2026)"
+        "2026-12-07 · Le web se réorganise : Chrome cessera le 15/03/2027 de faire confiance aux autorités de certification signant en ECDSA P-256 (page d'alerte sur les sites concernés) ; Mozilla place P-384 avant P-256 et suppose qu'au moins un chiffrement à clé publique très répandu est « à portée d'États bien dotés », soit une menace « immédiate mais étroite » pour des cibles de grande valeur. — Chrome (03/12/2026) ; Mozilla (03/12/2026)",
+        "2026-12-03 · États-Unis (NIST), après les résultats rapportés par Anthropic : demande d'accélérer fortement la migration post-quantique et annonce d'un calendrier de retrait plus strict."
       ],
       "counterevidence": [
         "2026-12-07 · Pas de menace immédiate et généralisée selon le gouvernement américain ; les standards post-quantiques du NIST ne sont pas touchés selon les laboratoires ; Mozilla juge P-384 et RSA-4096 hors de risque immédiat. — ONCD-NSA-CISA (02/12/2026) ; Anthropic-OpenAI (05/12/2026) ; Mozilla (03/12/2026)",
-        "2026-12-07 · La parade existe et se déploie : 52 % des connexions chiffrées de Firefox sont déjà protégées en post-quantique, et les défenseurs ont été prévenus avant toute publication. Non confirmé : que P-256 soit l'algorithme touché (aucune source ne le nomme ; Chrome ne donne pas de raison). — Mozilla (03/12/2026) ; Chrome (03/12/2026)"
+        "2026-12-07 · La parade existe et se déploie : 52 % des connexions chiffrées de Firefox sont déjà protégées en post-quantique, et les défenseurs ont été prévenus avant toute publication. Non confirmé : que P-256 soit l'algorithme touché (aucune source ne le nomme ; Chrome ne donne pas de raison). — Mozilla (03/12/2026) ; Chrome (03/12/2026)",
+        "2026-12-03 · États-Unis (NIST) : dit avoir évalué les résultats rapportés par Anthropic et garder confiance dans ses normes post-quantiques.",
+        "2026-12-01 · Royaume-Uni (NCSC) : l'avancée théorique attribuée à une IA ne menace pas ML-KEM et ML-DSA tels que déployés ; conseils inchangés. Ne porte que sur le volet post-quantique."
       ],
       "impacts": {
         "individual": null,
@@ -33978,6 +34266,24 @@
           "reading": "primaire",
           "consulted": "2026-12-07",
           "note": "Billet lu dans le navigateur. Mozilla dit ne pas connaître la nature des découvertes."
+        },
+        {
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+          "author": "NIST",
+          "title": "NIST Statement on Implications of Recent Research on Cryptographic Security",
+          "date": "2026-12-03",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Ne publie ni les faiblesses ni leur méthode ; nouveau calendrier non publié à la date de la fiche. Le NIST ne dit pas avoir vérifié publiquement les résultats ; le communiqué ne décrit pas leur contenu. Il ne porte pas sur la preuve d'une casse de la cryptographie actuelle."
+        },
+        {
+          "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+          "author": "National Cyber Security Centre (Royaume-Uni)",
+          "title": "NCSC statement on recent post-quantum cryptography research",
+          "date": "2026-12-01",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (source primaire lue). Limites : Porte sur l'avancée sur les réseaux, pas sur les faiblesses de la cryptographie actuelle annoncées le 05/12 (Anthropic les dit sans rapport avec ces articles)."
         }
       ],
       "tracking": [
@@ -34006,6 +34312,11 @@
           "date": "2026-12-21",
           "by": "Claude (Anthropic), rattrapage du chemin complet choisi par Clément le 21/12/2026, par PR",
           "what": "observatory_estimate (chemin complet : 2027 15 %, 2028 25 %, 2030 35 %)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot p)"
         }
       ],
       "note": "Ce que cela voudrait dire si la faille est réelle et s'étend : les secrets chiffrés aujourd'hui (santé, défense, affaires) deviennent lisibles demain ; les certificats qui authentifient banques, paiements et services publics doivent être remplacés ; une partie du matériel (cartes, objets connectés, équipements industriels) dont la cryptographie ne se met pas à jour devient à changer. À l'inverse, la migration post-quantique, déjà engagée, en sort accélérée. Probabilité : non mesurable tant que l'algorithme n'est pas nommé. Lié à SC-126 (capacités et risques), SC-094 (fragilité systémique), SC-067 (surveillance) et SC-143 (confiance bancaire).",
@@ -34632,6 +34943,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
       "summary": "1 sources : signaux et éléments contradictoires ajoutés à 1 scénarios. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-25",
+      "version": "0.5",
+      "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+      "summary": "45 sources : signaux et éléments contradictoires ajoutés à 14 scénarios. Aucune probabilité changée."
     }
   ],
   "ranking": {
