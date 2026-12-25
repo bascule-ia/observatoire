@@ -70,7 +70,8 @@
    "MONDE-2026-12-25-M",
    "MONDE-2026-12-25-S",
    "MONDE-2026-12-25-T",
-   "MONDE-2026-12-25-W"
+   "MONDE-2026-12-25-W",
+   "MONDE-2026-12-25-X"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -646,6 +647,14 @@
     "objet": "Passe du 25/12/2026, lot w : nodules pulmonaires, emploi des jeunes (Corée, Israël), productivité et dépenses américaines, mesures officielles d'événements ; corrections FRED et DREES.",
     "controle_des_passages": {
      "passage retrouvé": 19
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "famille": "MONDE-2026-12-25-X",
+    "objet": "Passe du 25/12/2026, lot x : liens document-événement relus et un élément contradictoire sur les matériaux (SC-083).",
+    "controle_des_passages": {
+     "passage repris de la relecture": 11
     }
    }
   ]
@@ -25922,6 +25931,32 @@
    "date_derniere_verification": "2026-12-25",
    "familles_de_veille": "MONDE-2026-12-25-W",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-0987",
+   "titre": "Challenges in High-Throughput Inorganic Materials Prediction and Autonomous Synthesis (PRX Energy)",
+   "auteurs": "Leeman et al.",
+   "institutions": "",
+   "date_publication": "2024-03-07",
+   "url": "https://doi.org/10.1103/PRXEnergy.3.011002",
+   "doi": "",
+   "type": "article scientifique",
+   "langue": "en",
+   "perimetre_geographique": "Un laboratoire autonome (A-Lab)",
+   "methodologie": "Réexamen des 43 produits de synthèse annoncés par A-Lab (résumé seul lu).",
+   "population_etudiee": "",
+   "conclusions_principales": "La relecture des 43 matériaux annoncés par un laboratoire autonome conclut qu'aucun n'est nouveau.",
+   "limites_methodologiques": "Ne vise qu'un travail (A-Lab, Szymanski et al., Nature 2023), pas GNoME dans son ensemble ni le seuil (produit vendu à grande échelle). L'article visé a été corrigé par Nature le 19/01/2026 (10.1038/s41586-025-09992-y ; 36 composés sur 57 cibles) : la critique porte sur la version initiale. La fiche signale déjà que la nouveauté est contestée (Cheetham et Seshadri).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-083",
+   "statut_acces": "résumé primaire lu (Crossref), texte intégral non lu",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-25",
+   "familles_de_veille": "MONDE-2026-12-25-X",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -50377,6 +50412,12 @@
    "scenario": "SC-148",
    "lien": "documente",
    "explication": "Une année de dépenses ne montre pas de décrochage du bas ; elle ne tranche pas la « consommation en K »."
+  },
+  {
+   "document": "DOC-VEI-0987",
+   "scenario": "SC-083",
+   "lien": "nuance",
+   "explication": "La relecture des 43 matériaux annoncés par un laboratoire autonome conclut qu'aucun n'est nouveau."
   }
  ],
  "acteurs_connaissances": [
@@ -64344,6 +64385,106 @@
    "valeur": "-42 %",
    "passage": "Chez les jeunes développeurs, les embauches en CDI baissent de 42 %, contre 11 % dans les métiers",
    "explication": "Le recul des embauches de jeunes développeurs est mesuré en France, mais il ne dit pas quelle part des sociétés de services déclare réduire ses embauches. Réserve : Population différente : tout le secteur privé, métiers de développeur et non sociétés de services interrogées. La source juge ce cas « le plus difficile à attribuer à l’IA » (réorganisation du numérique après les recrutements de 2021-2022). Étude déjà reliée ailleurs : ne pas compter deux fois. Âge 21-29 ans, et non « jeunes diplômés ».",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0908",
+   "evenement": "EVP-PMC3-D1",
+   "lien": "contexte",
+   "grandeur": "part des répondants sachant avoir perdu une commande au profit de l’IA générative",
+   "valeur": "46 % (32 % en 2025)",
+   "passage": "Almost half (46%) of illustrators responding to a new Association of Illustrators (AOI) survey say they know they have lost work because a client chose generative AI instead, up from 32% in 2025.",
+   "explication": "Chez des illustrateurs surtout britanniques, 46 % savent avoir perdu une commande au profit de l'IA ; autre population et autre question que l'événement. Réserve : Territoire et population différents : surtout Royaume-Uni, 549 illustrateurs volontaires, et non les artistes-auteurs français ; « commande perdue » n'est pas la même question que « baisse d'activité ». Les 32 % de 2025 viennent d'un autre échantillon (5 000 réponses) : pas une évolution mesurée.",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0516",
+   "evenement": "EVT-SCI-A1",
+   "lien": "contexte",
+   "grandeur": "Taux de réussite en phase 1 des programmes avec IA (petites biotechs, trois dernières années)",
+   "valeur": "75 %",
+   "passage": "For the most recent three-year window, the Phase I success rate for AI-enabled emerging biopharma programs was 75%.",
+   "explication": "Les programmes avec IA franchissent mieux la phase 1, ce qui ne dit rien encore d'une autorisation avant fin 2029. Réserve : Petites entreprises de biotechnologie seulement ; le résumé en base dit qu'il n'y a pas d'écart en phase 2 et trop peu de cas en phase 3 ; « avec IA » est plus large que « molécule conçue par IA ».",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0884",
+   "evenement": "EVP-PI2-B1",
+   "lien": "nuance",
+   "grandeur": "Variation des tickets résolus 12 mois après adoption des agents de code (655 entreprises)",
+   "valeur": "+13,7 % (effet à la limite de la significativité)",
+   "passage": "The effects from AI agents are slightly larger — 13.7% on issues and 18.0% on epics — with the effect of agents on issues resolved being borderline significant.",
+   "explication": "Étude universitaire à grande échelle où le gain de production finale est faible et incertain, alors que le code produit augmente nettement. Réserve : Pas un essai contrôlé, pas limité aux développeurs expérimentés ni à leurs propres projets, mesure une production et non un temps : ne vaut pas constat.",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0946",
+   "evenement": "EVT-EMP-B3",
+   "lien": "contexte",
+   "grandeur": "Accord d'entreprise sur l'IA (La Poste, signé le 19 novembre 2026)",
+   "valeur": "non mesuré (aucun engagement au sens de l'événement dans le communiqué)",
+   "passage": "L’accord prévoit de poursuivre cette montée en compétences avec des formations adaptées aux différents profils",
+   "explication": "La Poste signe un accord sur l'IA (formation, comité de dialogue social, reconversions internes) ; le communiqué ne montre aucun engagement chiffré sur l'emploi, le temps de travail ou les gains. Réserve : Communiqué seulement, texte de l'accord non lu : ne pas le compter parmi les 20 sans vérifier un engagement.",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0552",
+   "evenement": "EVT-IND-C2",
+   "lien": "contexte",
+   "grandeur": "Capacité de production annoncée pour le robot humanoïde Neo (1X) en 2027",
+   "valeur": "100 000 unités",
+   "passage": "According to 1X, the production batch of 10,000 units for the first year was sold out within five days. Production is to be increased to 100,000 units by 2027.",
+   "explication": "Une annonce d'entreprise vise en 2027 une production supérieure au seuil mondial, sans vente ni livraison constatée. Réserve : Déclaration du fabricant reprise par la presse (mai 2026) ; robot domestique de 1,65 m et moins de 30 kg ; capacité visée et réservations ne sont pas des ventes, et le critère de constat est le rapport de la fédération de robotique.",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0515",
+   "evenement": "EVT-SCI-A1",
+   "lien": "fragilise",
+   "grandeur": "Délai annoncé entre début de phase III et autorisation finale",
+   "valeur": "3 à 4 ans, conditions favorables",
+   "passage": "From initiating Phase III to obtaining final regulatory approval, it will take three to four years under favorable conditions.",
+   "explication": "Pour ce candidat, le promoteur situe l'autorisation au mieux vers fin 2029 à 2030, à la limite ou au-delà de l'échéance. Réserve : Essai en Chine ; l'événement exige une autorisation aux États-Unis ou dans l'UE. Ne dit rien des autres candidats.",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0579",
+   "evenement": "EVT-SCI-A1",
+   "lien": "contexte",
+   "grandeur": "Stade de GB-0895 (anticorps anti-TSLP)",
+   "valeur": "phase 3 (asthme sévère)",
+   "passage": "We are advancing GB-0895 in Phase 3 for severe asthma and Phase 1b for COPD.",
+   "explication": "Un autre candidat issu d'une plateforme de conception par calcul est en phase 3, dans des essais mondiaux. Réserve : Le communiqué parle d'une plateforme de « generative biology » mais ne dit pas que GB-0895 lui-même est conçu par IA : ne pas le compter sans cette déclaration du promoteur ; aucune date de résultat.",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0718",
+   "evenement": "EVP-PI2-B1",
+   "lien": "nuance",
+   "grandeur": "Tâches terminées avec l’assistant (trois essais, 4 867 développeurs)",
+   "valeur": "+26,08 % (erreur type 10,3)",
+   "passage": "our analysis reveals a 26.08% increase (standard error: 10.3%) in completed tasks among developers using the AI tool. Notably, less experienced developers had higher adoption rates and greater productivity gains.",
+   "explication": "Essais contrôlés avec gain significatif, mais sur des tâches terminées et non le temps, avec des gains plus forts chez les moins expérimentés. Réserve : Ne remplit pas le critère : développeurs d'entreprise, pas des expérimentés sur leurs propres projets ; indépendance vis-à-vis de l'éditeur à vérifier (Microsoft est un des terrains). Résumé lu via Crossref. Résumé seul (article non lu).",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0901",
+   "evenement": "EVT-EDU-A2",
+   "lien": "nuance",
+   "grandeur": "Effet aux examens de mathématiques sans ressources (méta-analyse)",
+   "valeur": "g = -0,010 (IC 95 % -0,137 à +0,117)",
+   "passage": "a tight null on explicit closed-resource exams (Category D: g = −0.010 [−0.137, +0.117]",
+   "explication": "Sans l'outil, l'effet moyen de l'IA générative en mathématiques est nul, ce qui est la mesure exigée par l'événement. Réserve : Monde, pas la France ; mathématiques seulement ; prépublication d'un seul auteur ; les dispositifs qui obligent l'élève à produire sont légèrement positifs (+0,100) selon la fiche.",
+   "date": "2026-12-25"
+  },
+  {
+   "document": "DOC-VEI-0461",
+   "evenement": "EVT-AUT-A1",
+   "lien": "contexte",
+   "grandeur": "Réussite estimée des agents, tâches de 4 à 8 heures (OpenAI), mars à octobre 2026",
+   "valeur": "de 13 % à 35 %",
+   "passage": "rose from 13% to 35% for tasks estimated to require four to eight hours",
+   "explication": "Sur des tâches de recherche internes de 4 à 8 heures, la réussite estimée des agents monte vite, mais cette mesure n'est pas comparable au critère. Réserve : Mesure interne d'un éditeur, tâches de recherche, méthode différente de METR : non comparable au critère.",
    "date": "2026-12-25"
   }
  ],
