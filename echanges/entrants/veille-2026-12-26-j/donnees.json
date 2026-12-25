@@ -1,0 +1,183 @@
+[
+ {
+  "texte": "asean2-01.txt",
+  "url": "https://www.nectec.or.th/news/news-pr-news/ai-readiness-2026.html",
+  "titre": "เนคเทค สวทช. เปิดผลสำรวจ AI Readiness 2026 ชี้ 53.7% องค์กรไทยใช้ AI แล้ว แต่ความพร้อมเฉลี่ยยังอยู่ระดับ “Aware” เสนอเร่งยกระดับธรรมาภิบาล–เทคโนโลยี เพื่อใช้ AI อย่างมีประสิทธิภาพ",
+  "auteurs": "NECTEC (NSTDA)",
+  "institutions": "NECTEC, National Science and Technology Development Agency (Thaïlande)",
+  "date_publication": "2026-09-03",
+  "type": "communiqué d'enquête d'un organisme public de recherche",
+  "langue": "thaï",
+  "perimetre_geographique": "Thaïlande",
+  "methodologie": "Enquête de préparation à l'IA auprès de 574 organisations publiques et privées couvrant 10 secteurs cibles ; cinq dimensions de préparation.",
+  "conclusions": "[déclaré] 53,7 % des organisations interrogées utilisent déjà l'IA (grandes 67,2 %, moyennes 48,5 %, petites 43,8 %). | [déclaré] Parmi les utilisatrices, 86,4 % ne peuvent pas encore dire quels résultats elles en ont tirés (49,4 % n'ont jamais mesuré, 37,0 % collectent des données) ; 13,6 % ont mesuré et constaté un résultat clairement positif. | [déclaré] La valeur n'est clairement démontrée que sur les coûts et le temps de travail, pas encore sur le revenu ou la part de marché.",
+  "limites": "Communiqué lu en entier, pas le rapport. Mode de tirage, taux de réponse et dates de collecte non donnés sur la page. Déclarations d'organisations publiques et privées ; les résultats positifs ne sont pas chiffrés en gain. Aucun effet sur l'emploi mesuré.",
+  "statut": "acquis (communiqué)",
+  "quanti": [],
+  "passages": [
+   "จากองค์กรภาครัฐและเอกชนรวม 574 แห่ง ครอบคลุม 10 กลุ่มอุตสาหกรรมเป้าหมาย",
+   "พบว่าองค์กรขนาดใหญ่มีสัดส่วนเริ่มใช้ AI แล้ว 67.2% สูงกว่าองค์กรขนาดกลาง 48.5% และขนาดเล็กที่ 43.8%",
+   "(49.4% ยังไม่เคยวัดผล และ 37.0% อยู่ระหว่างเก็บข้อมูล)",
+   "แต่ยังพิสูจน์ไม่ได้ว่าช่วยเพิ่มรายได้หรือส่วนแบ่งตลาด",
+   "องค์กรที่ใช้ AI แล้วถึง 86.4% ยังตอบไม่ได้ว่าได้ผลลัพธ์อะไรจากการใช้งาน",
+   "มีเพียง 13.6% ที่ วัดผลแล้วและพบผลลัพธ์เชิงบวกอย่างชัดเจน"
+  ],
+  "scenarios": [
+   [
+    "SC-140",
+    "nuance",
+    "Des organisations utilisatrices ne savent pas encore dire ce que l'IA leur apporte ; non mesuré n'est pas nul, et rien sur les investisseurs visés par le scénario."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-140",
+    "champ": "signals",
+    "fr": "2026-09-03 · NECTEC (enquête auprès de 574 organisations thaïlandaises, publiques et privées) : parmi celles qui utilisent l'IA, 86,4 % ne peuvent pas encore dire quels résultats elles en ont tirés ; 13,6 % ont mesuré un résultat clairement positif. Déclaratif.",
+    "en": "2026-09-03 · NECTEC (survey of 574 Thai public and private organisations): among those using AI, 86.4% cannot yet say what results they got; 13.6% have measured a clearly positive result. Self-reported."
+   }
+  ],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "positifs2-01.txt",
+  "url": "https://arxiv.org/abs/2610.41437",
+  "titre": "A prospective randomized study of patient-centered AI for clinical visit preparation",
+  "auteurs": "Tan X, Thompson M, Ji X, Willis A, et al. (dernières positions : Schaekermann M, Duong Q, Barr JM)",
+  "institutions": "Google Research (financement Alphabet)",
+  "date_publication": "2026-10-30",
+  "type": "essai randomisé en ligne (prépublication)",
+  "langue": "anglais",
+  "perimetre_geographique": "États-Unis (utilisateurs adultes de l'application Google Health)",
+  "methodologie": "Étude randomisée à trois bras (1:2:2) : agent structuré (deux variantes) contre un robot conversationnel peu instruit, sur le même modèle. 5 960 personnes randomisées ; 802 analysées. Relecture par des cliniciens en aveugle (272 conversations) et questionnaire aux patients (460).",
+  "conclusions": "[observé, déclaré pour la préparation] Avec l'agent structuré, 73,8 % des réponses font état d'une préparation à la visite, contre 57,0 % avec le robot témoin ; préparation jugée complète par les cliniciens dans 67,2 % des séances contre 50,6 %. Sécurité médicale sans écart significatif.",
+  "limites": "Prépublication non évaluée par les pairs, écrite, par l'entreprise qui fait le produit. Témoin = autre robot, pas l'absence d'IA. Forte sortie avant analyse ; 42,3 % des conversations incluses inachevées ; évaluation clinique sur les seules séances terminées. Aucun résultat de santé mesuré ; suivi à 14 jours trop peu répondu.",
+  "statut": "prépublication",
+  "quanti": [
+   {
+    "grandeur": "préparation à la visite déclarée par les patients, écart avec le robot témoin",
+    "valeur": 16.8,
+    "unite": "points de pourcentage",
+    "territoire": "États-Unis",
+    "periode": "prépublication du 30/10/2026",
+    "nature": "déclaré (essai randomisé)",
+    "passage": "16.8% higher visit preparedness (73.8% vs. 57.0%"
+   }
+  ],
+  "passages": [
+   "In a prospective consented randomized study in the Google",
+   "16.8% higher visit preparedness (73.8% vs. 57.0%",
+   "motivate future studies on in-visit communication and clinical outcomes"
+  ],
+  "scenarios": [
+   [
+    "SC-035",
+    "nuance",
+    "Aide à préparer une consultation mesurée ; aucun effet sur la santé mesuré."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-035",
+    "champ": "signals",
+    "fr": "2026-10-30 · Essai randomisé de Google (prépublication non évaluée par les pairs, adultes aux États-Unis) : parmi les personnes ayant répondu au questionnaire, 73,8 % de celles passées par un agent de préparation de consultation se disaient préparées, contre 57,0 % avec un robot conversationnel témoin. Déclaratif ; aucun effet sur la santé mesuré.",
+    "en": "2026-10-30 · Google randomised study (preprint, not peer-reviewed, US adults): among survey respondents, 73.8% of those using a visit-preparation agent reported feeling prepared, vs 57.0% with a control chatbot. Self-reported; no health outcome measured."
+   }
+  ],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "positifs2-02.txt",
+  "url": "https://arxiv.org/abs/2609.28470",
+  "titre": "StudentBench: AI and human tutoring yield equivalent GRE learning gains",
+  "auteurs": "Northcutt C, Hasmani I, Feng K, Khangi T, Plesner A, Mueller J",
+  "institutions": "Northcutt et al. (financement Handshake AI)",
+  "date_publication": "2026-09-23",
+  "type": "essai randomisé en ligne (prépublication, v2 du 30/09 lue)",
+  "langue": "anglais",
+  "perimetre_geographique": "adultes lisant et écrivant l'anglais, recrutés contre paiement via la plateforme Handshake (pays non précisé dans les passages lus)",
+  "methodologie": "2 383 adultes ; une heure de tutorat IA, de tutorat humain ou de vidéos sans rapport (témoin), tirés au sort ; questions du GRE avant et après, été 2026.",
+  "conclusions": "[observé] Tutorat IA contre témoin : +6,15 points de pourcentage de gain [4,08 ; 8,21]. Écart IA moins tuteur humain : -0,58 point, équivalence établie pour l'ensemble et le quantitatif, pas pour le verbal.",
+  "limites": "Prépublication non évaluée par les pairs, financée par Handshake AI, sur sa plateforme. Gain immédiat seulement, rétention non mesurée. Témoin passif (vidéos sans rapport) : l'apport face à des exercices seuls n'est pas mesuré. Participants payés ; séances de faible effort exclues.",
+  "statut": "prépublication",
+  "quanti": [
+   {
+    "grandeur": "progression sur des questions du GRE, tutorat IA moins témoin (vidéos sans rapport)",
+    "valeur": 6.15,
+    "unite": "points de pourcentage",
+    "territoire": "participants Handshake",
+    "periode": "été 2026, gain immédiat",
+    "nature": "mesure (essai randomisé)",
+    "passage": "Across both sections, the AI − control difference was 6.15"
+   }
+  ],
+  "passages": [
+   "Across both sections, the AI − control difference was 6.15",
+   "equivalence was also established for Quantitative, but not Verbal",
+   "measured immediate learning gains without evaluating whether they persist over months"
+  ],
+  "scenarios": [
+   [
+    "SC-080",
+    "renforce",
+    "Gain immédiat mesuré sur un test précis ; durée non mesurée."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-080",
+    "champ": "signals",
+    "fr": "2026-09-23 · Essai randomisé (prépublication non évaluée par les pairs, financée par Handshake AI, 2 383 adultes) : après une heure de tutorat IA, la progression sur des questions du GRE dépasse de 6,15 points de pourcentage celle du groupe regardant des vidéos sans rapport ; équivalence avec un tuteur humain sur l'ensemble (non établie en verbal). Rétention non mesurée.",
+    "en": "2026-09-23 · Randomised trial (preprint, not peer-reviewed, funded by Handshake AI, 2,383 adults): after one hour of AI tutoring, gains on GRE questions were 6.15 percentage points higher than in the group watching unrelated videos; equivalent to a human tutor overall (not established for verbal). Retention not measured."
+   }
+  ],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "positifs2-03.txt",
+  "url": "https://arxiv.org/abs/2609.23958",
+  "titre": "When AI Tutors Speak: Evidence from a Randomized Field Experiment",
+  "auteurs": "Yang S, Van Alstyne M, Dellarocas C",
+  "institutions": "Boston University (Questrom School of Business)",
+  "date_publication": "2026-09-21",
+  "type": "expérience de terrain randomisée préenregistrée (document de travail)",
+  "langue": "anglais",
+  "perimetre_geographique": "États-Unis (un cours de MBA en ligne)",
+  "methodologie": "86 étudiants d'un cours de finance tirés au sort entre un tuteur IA structuré et un groupe sans ce tuteur (IA grand public toujours accessible). Voix ou texte alternés dans le bras tuteur.",
+  "conclusions": "[observé] Le bras tuteur gagne 6,6 points de plus (sur 55) que des pairs appariés (p = .007) ; à l'examen de l'enseignant, sur les 86, +2,6 points sur 100. La voix n'apprend pas plus que le texte et coûte 2,8 fois plus.",
+  "limites": "Prépublication non évaluée par les pairs. Document de travail, un seul cours d'un MBA en ligne. 86 tirés au sort mais 46 seulement dans l'analyse principale (29 avec tuteur, 17 sans) ; participants volontaires ; rétention longue non mesurée dans les passages lus.",
+  "statut": "prépublication",
+  "quanti": [
+   {
+    "grandeur": "gain d'apprentissage, tuteur structuré moins pairs sans tuteur",
+    "valeur": 6.6,
+    "unite": "points sur 55",
+    "territoire": "États-Unis, un cours de MBA",
+    "periode": "2026",
+    "nature": "mesure (expérience randomisée)",
+    "passage": "6.6 more points (of 55)"
+   }
+  ],
+  "passages": [
+   "we randomized 86 students between a structured tutor",
+   "6.6 more points (of 55)",
+   "Modality did not matter for learning"
+  ],
+  "scenarios": [
+   [
+    "SC-080",
+    "renforce",
+    "Petit essai : un tuteur structuré fait mieux que l'IA grand public seule."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-080",
+    "champ": "signals",
+    "fr": "2026-09-21 · Expérience randomisée (prépublication non évaluée par les pairs, un cours de MBA en ligne, 86 étudiants tirés au sort, 46 dans l'analyse principale) : avec un tuteur IA structuré, 6,6 points de plus sur 55 que des pairs de niveau comparable sans ce tuteur, l'IA grand public restant accessible. Un seul cours, petit effectif.",
+    "en": "2026-09-21 · Randomised experiment (preprint, not peer-reviewed, one online MBA course, 86 students randomised, 46 in the main analysis): students with a structured AI tutor gained 6.6 points more (out of 55) than ability-matched peers without it, with consumer AI still freely available. One course, small sample."
+   }
+  ],
+  "lecture": "primaire"
+ }
+]

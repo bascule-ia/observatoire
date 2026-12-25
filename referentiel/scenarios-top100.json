@@ -3616,7 +3616,8 @@
       ],
       "counterevidence": [
         "2026-12-24 · Mesure officielle : dans l'Union européenne, 76,4 % des 20-64 ans ont un emploi au 2e trimestre 2026, un peu plus qu'au trimestre précédent. Aucun recul massif du travail n'est visible. — Eurostat, Employment rate up in Q2 2026 (11/09/2026)",
-        "2026-12-24 · Mesuré aux États-Unis : 122 essais de revenu garanti restent ciblés et temporaires. L'emploi bouge peu : +0,8 point en moyenne sur 30 essais randomisés, -3,2 points sur les quatre plus grands. Rien n'annonce une sortie du travail. Centre de réflexion conservateur. — Corinth et Mayhew, American Enterprise Institute (02/2026)"
+        "2026-12-24 · Mesuré aux États-Unis : 122 essais de revenu garanti restent ciblés et temporaires. L'emploi bouge peu : +0,8 point en moyenne sur 30 essais randomisés, -3,2 points sur les quatre plus grands. Rien n'annonce une sortie du travail. Centre de réflexion conservateur. — Corinth et Mayhew, American Enterprise Institute (02/2026)",
+        "2026-12-11 · Mesure officielle : dans l'Union européenne, 76,4 % des 20-64 ans ont un emploi au 3e trimestre 2026, stable par rapport au 2e. Les besoins d'emploi non satisfaits passent de 11,0 % à 11,2 %. — Eurostat, Employment rate stable in Q3 2026 (11/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -3653,6 +3654,15 @@
           "reading": "primaire",
           "consulted": "2026-12-24",
           "note": "acquis (résumé et introduction lus). Limites : Centre de réflexion classé conservateur ; versements ciblés et temporaires, pas un revenu universel ; ne porte pas sur l'IA."
+        },
+        {
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261211-4",
+          "author": "Commission européenne (Eurostat)",
+          "title": "Employment rate stable in Q3 2026",
+          "date": "2026-12-11",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "Valeur actualisée (DOC-VEI-0625). Passage vérifié à la source."
         }
       ],
       "tracking": [
@@ -3697,6 +3707,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
         }
       ],
       "reference_lead_original": "Bastani",
@@ -7667,7 +7682,8 @@
         "2026-12-07 · Mesuré (essai randomisé, Suède, 59 810 femmes) : un score d'IA lu sur des mammographies négatives repère 7,6 % de femmes à haut risque ; chez celles tirées au sort pour une IRM complémentaire, les cancers découverts trop tard tombent de 26,1 à 4,8 pour 1 000 en 27 mois. — ScreenTrustMRI, The Lancet (30/11/2026)",
         "2026-12-21 · Mesuré par Artificial Analysis : sur 525 conversations cliniques écrites par des médecins (consultations, comptes rendus, recherche), Opus 5.6 obtient 76,7 % (73,9 % ajusté à la longueur des réponses) et arrive premier des neuf modèles comparés. — Anthropic, fiche système de Claude Opus 5.6 et Sonnet 5.6 (21/12/2026)",
         "2026-12-25 · Cinq hôpitaux américains : chez les malades atteints de sepsis (infection grave) signalés par une IA, la mortalité est plus basse de 3,3 points (18,7 % en relatif) quand un soignant confirme l'alerte en moins de 3 heures que lorsqu'il ne le fait pas. Limite : association, pas un essai randomisé. — Adams et al., Nature Medicine (2022)",
-        "2026-12-09 · Essai randomisé auprès de médecins sur le diagnostic de maladies rares : avec un modèle ouvert spécialisé en plus d'internet, leur exactitude est plus haute de 21,4 points qu'avec internet seul (résumé de l'éditeur). Selon la prépublication des auteurs, l'essai porte sur des cas, hors pratique courante ; aucun effet sur des patients n'est mesuré."
+        "2026-12-09 · Essai randomisé auprès de médecins sur le diagnostic de maladies rares : avec un modèle ouvert spécialisé en plus d'internet, leur exactitude est plus haute de 21,4 points qu'avec internet seul (résumé de l'éditeur). Selon la prépublication des auteurs, l'essai porte sur des cas, hors pratique courante ; aucun effet sur des patients n'est mesuré.",
+        "2026-10-30 · Essai randomisé de Google (prépublication non évaluée par les pairs, adultes aux États-Unis) : parmi les personnes ayant répondu au questionnaire, 73,8 % de celles passées par un agent de préparation de consultation se disaient préparées, contre 57,0 % avec un robot conversationnel témoin. Déclaratif ; aucun effet sur la santé mesuré."
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : L'adoption rapide par les médecins ne garantit pas une médecine mieux ajustée à tous : biais, données peu représentatives et fracture d'accès au haut débit. — Can AI build more shared power and trust in health for Black communities? (Josie Stewart | Nicol Turner Lee | Chris Pernell | Tiffany Walker | Breauna Spencer | Jasmine Uddin, 2026-12-02 ; DOC-VEI-0248)",
@@ -7757,6 +7773,15 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis (résumé ; détails en prépublication). Limites : Cas sur dossier, pas la pratique réelle ; aucun effet sur les patients mesuré. Selon la prépublication, les réponses fausses étaient plus souvent données avec une forte confiance avec le modèle (65,9 % contre 27,1 %, analyse descriptive). Détails lus dans la prépublication, qui peut différer de la version publiée."
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.41437",
+          "author": "Google Research (financement Alphabet)",
+          "title": "A prospective randomized study of patient-centered AI for clinical visit preparation",
+          "date": "2026-10-30",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "prépublication. Limites : Prépublication non évaluée par les pairs, écrite, par l'entreprise qui fait le produit. Témoin = autre robot, pas l'absence d'IA. Forte sortie avant analyse ; 42,3 % des conversations incluses inachevées ; évaluation clinique sur les seules séances terminées. Aucun résultat de santé mesuré ; suivi à 14 jours trop peu répondu."
         }
       ],
       "tracking": [
@@ -7813,6 +7838,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe du 25/12, résultats favorables)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot j)"
         }
       ],
       "audit": {
@@ -14448,7 +14478,7 @@
           "date": "2026-10-28",
           "reading": "secondaire",
           "consulted": "2026-12-24",
-          "note": "acquis (article entier lu). Limites : Presse : le communiqué statistique d'origine n'a pas été lu ; un seul pays et un seul mois ; une partie de la hausse vient d'une génération de trentenaires plus nombreuse."
+          "note": "acquis (article entier lu). Limites : Presse : le communiqué statistique d'origine n'a pas été lu ; un seul pays et un seul mois ; l'article note que le rebond s'accompagne de plus de mariages, d'une population trentenaire plus nombreuse et d'attitudes plus favorables à la naissance d'enfants, sans mesurer la part de chaque facteur."
         }
       ],
       "tracking": [
@@ -15672,7 +15702,9 @@
         "2026-12-25 · Essai randomisé à Harvard (194 étudiants, un cours de physique) : avec un tuteur à IA conçu par les enseignants, les étudiants apprennent nettement plus, en moins de temps, qu'en cours avec participation active. Limite : une université, un cours, effets à long terme non mesurés. — Kestin et al., Scientific Reports (03/06/2025)",
         "2026-12-25 · Essai randomisé, 1 800 élèves, tutorat de maths en ligne : une IA qui conseille le tuteur humain pendant la séance augmente la maîtrise des notions de 4 points, et de 9 points avec les tuteurs les moins bien notés, pour 20 $ par tuteur et par an. Limite : prépublication. — Wang et al., Stanford (2024, version d'octobre 2026)",
         "2026-12 · NBER (États-Unis, document de travail) : dans les districts qui adoptent une IA destinée aux enseignants, les résultats en maths et en anglais sont estimés en hausse de 0,066 écart-type après deux ans (0,136 au collège), un gain modeste. Limites : non relu par les pairs, adoption non tirée au sort.",
-        "2026-05-15 · Sierra Leone (essai randomisé par classe de Google et Fab AI, 1 763 élèves, 8 semaines, rapport technique non relu par les pairs) : Gemini utilisé en binômes sous la conduite des enseignants, +0,258 écart-type en mathématiques face aux classes témoins ; les élèves les plus forts au départ ont davantage progressé."
+        "2026-05-15 · Sierra Leone (essai randomisé par classe de Google et Fab AI, 1 763 élèves, 8 semaines, rapport technique non relu par les pairs) : Gemini utilisé en binômes sous la conduite des enseignants, +0,258 écart-type en mathématiques face aux classes témoins ; les élèves les plus forts au départ ont davantage progressé.",
+        "2026-09-23 · Essai randomisé (prépublication non évaluée par les pairs, financée par Handshake AI, 2 383 adultes) : après une heure de tutorat IA, la progression sur des questions du GRE dépasse de 6,15 points de pourcentage celle du groupe regardant des vidéos sans rapport ; équivalence avec un tuteur humain sur l'ensemble (non établie en verbal). Rétention non mesurée.",
+        "2026-09-21 · Expérience randomisée (prépublication non évaluée par les pairs, un cours de MBA en ligne, 86 étudiants tirés au sort, 46 dans l'analyse principale) : avec un tuteur IA structuré, 6,6 points de plus sur 55 que des pairs de niveau comparable sans ce tuteur, l'IA grand public restant accessible. Un seul cours, petit effectif."
       ],
       "counterevidence": [
         "2026-12-05 · Nuance : Insee (1/12/2026) : 49 % de la population utilise l'IA, 83 % des 15-29 ans, mais 67 % contre 21 % chez les 45-59 ans selon le diplôme : la diffusion reste inégale selon la formation. — L'usage d'internet et de l'IA entre 2009 et 2026 (Valentin Guilloton, 2026-12-01 ; DOC-VEI-0229)",
@@ -15795,6 +15827,24 @@
           "reading": "primaire",
           "consulted": "2026-12-25",
           "note": "acquis. Limites : Rapport du fournisseur, non relu par les pairs ; huit semaines ; intervention combinant outil, appareils, formation et moniteurs ; écarts entre élèves accrus. Publié en mai 2026 (hors fenêtre septembre-décembre)."
+        },
+        {
+          "url": "https://arxiv.org/abs/2609.28470",
+          "author": "Northcutt et al. (financement Handshake AI)",
+          "title": "StudentBench: AI and human tutoring yield equivalent GRE learning gains",
+          "date": "2026-09-23",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "prépublication. Limites : Prépublication non évaluée par les pairs, financée par Handshake AI, sur sa plateforme. Gain immédiat seulement, rétention non mesurée. Témoin passif (vidéos sans rapport) : l'apport face à des exercices seuls n'est pas mesuré. Participants payés ; séances de faible effort exclues."
+        },
+        {
+          "url": "https://arxiv.org/abs/2609.23958",
+          "author": "Boston University (Questrom School of Business)",
+          "title": "When AI Tutors Speak: Evidence from a Randomized Field Experiment",
+          "date": "2026-09-21",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "prépublication. Limites : Prépublication non évaluée par les pairs. Document de travail, un seul cours d'un MBA en ligne. 86 tirés au sort mais 46 seulement dans l'analyse principale (29 avec tuteur, 17 sans) ; participants volontaires ; rétention longue non mesurée dans les passages lus."
         }
       ],
       "tracking": [
@@ -15846,6 +15896,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (passe des trous géographiques du 25/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot j)"
         }
       ],
       "audit": {
@@ -17398,7 +17453,8 @@
       },
       "signals": [
         "2026-12-24 · Mesuré : le Trésor américain a emprunté à dix ans à 5,020 % le 10 novembre 2026. C'est encore loin des 7 % retenus par ce scénario. — Trésor américain, résultats de l'adjudication à 10 ans (10/11/2026)",
-        "2026-12-24 · Avis : 23 contacts de marché interrogés par la Réserve fédérale de New York classent la soutenabilité de la dette parmi les risques aux conséquences les plus graves ; plusieurs craignent une hausse désordonnée des taux. — Réserve fédérale, Financial Stability Report (13/11/2026)"
+        "2026-12-24 · Avis : 23 contacts de marché interrogés par la Réserve fédérale de New York classent la soutenabilité de la dette parmi les risques aux conséquences les plus graves ; plusieurs craignent une hausse désordonnée des taux. — Réserve fédérale, Financial Stability Report (13/11/2026)",
+        "2026-12-08 · Mesuré : à la réouverture du même titre à dix ans, le Trésor américain a emprunté à 4,977 % (5,020 % le 10 novembre), avec une demande égale à 2,64 fois le montant offert. C'est encore loin des 7 % retenus par ce scénario. — Trésor américain, résultats de l'adjudication (08/12/2026)"
       ],
       "counterevidence": [
         "2026-12-24 · La même adjudication de 42 milliards de dollars a été largement couverte : 2,46 dollars demandés pour chaque dollar offert. — Trésor américain, résultats de l'adjudication à 10 ans (10/11/2026)",
@@ -17448,6 +17504,15 @@
           "reading": "primaire",
           "consulted": "2026-12-24",
           "note": "acquis (parties utiles lues). Limites : Enquête de 23 personnes, qui n'engage pas la Réserve fédérale ; la liquidité ne mesure pas la solvabilité."
+        },
+        {
+          "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261208_2.pdf",
+          "author": "U.S. Department of the Treasury",
+          "title": "Treasury Auction Results: 10-Year Note reopening, 8 December 2026",
+          "date": "2026-12-08",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "Valeur actualisée (DOC-VEI-0600). Passage vérifié à la source."
         }
       ],
       "tracking": [
@@ -17484,6 +17549,11 @@
           "date": "2026-12-24",
           "by": "Claude (Anthropic), fiches à compléter, demande de Clément du 23/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (fiches complétées le 24/12)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
         }
       ],
       "audit": {
@@ -31564,7 +31634,8 @@
         "2026-12-07 · Dans le secteur public aussi, beaucoup de projets d'IA restent au stade pilote, notamment parce qu'on ne sait pas en démontrer le retour sur investissement ; seuls 25 % des pays évaluent régulièrement leurs investissements numériques sur toute leur durée de vie, contre 89 % qui chiffrent le bénéfice attendu avant. Amortissement réel : non mesuré. — OCDE, The Case for Measuring… (30/11/2026)",
         "2026-12-14 · Chine, mesuré : en 2025, 3,8 milliards d'heures-cartes de calcul d'IA offertes pour 1,4 milliard utilisées, soit 36,8 % d'utilisation réelle (CAICT) ; « plus de six dixièmes » du calcul d'IA inactif. Les baies sont pourtant occupées à 71,4 % fin juin 2026 : les serveurs sont installés mais tournent peu. Les centres des plateformes d'investissement des villes et les petits centres sont les plus vides et en grande partie déficitaires ; plus de 500 centres de calcul d'IA en service et près de 400 en construction ou en projet. — Le Monde (14/12/2026) ; Economic Daily (09/11/2026) ; Securities Times (29/09/2026) ; conférence du Conseil des affaires de l'État (20/07/2026)",
         "2026-12-14 · Chine : le centre de calcul de Hubei Radio & TV près de Wuhan (2,5 milliards de yuans prévus) est abandonné en octobre 2026, l'investisseur privé n'ayant jamais versé les 300 millions de yuans qui conditionnaient l'accord ; selon Le Monde, une centaine de projets ont été abandonnés en 2025 faute de financement privé (chiffre non retrouvé à sa source). — National Business Daily (28/10/2026) ; Le Monde (14/12/2026)",
-        "2026-10-20 · Xinhua, déclaration du MIIT : Fin septembre 2026, la Chine déclare 2 592 EFLOPS de calcul intelligent (+146 % sur un an), contre 2 185 EFLOPS (FP16) fin juin. Réserve : Déclaration officielle non auditée ; précision de calcul non indiquée en septembre, comparaison probable mais non certaine."
+        "2026-10-20 · Xinhua, déclaration du MIIT : Fin septembre 2026, la Chine déclare 2 592 EFLOPS de calcul intelligent (+146 % sur un an), contre 2 185 EFLOPS (FP16) fin juin. Réserve : Déclaration officielle non auditée ; précision de calcul non indiquée en septembre, comparaison probable mais non certaine.",
+        "2026-09-03 · NECTEC (enquête auprès de 574 organisations thaïlandaises, publiques et privées) : parmi celles qui utilisent l'IA, 86,4 % ne peuvent pas encore dire quels résultats elles en ont tirés ; 13,6 % ont mesuré un résultat clairement positif. Déclaratif."
       ],
       "counterevidence": [
         "2026-12-04 · Les clubs disparaissent rarement : 85 des 88 clubs de la Football League anglaise de 1923 existent encore ; ils sont restructurés ou rachetés, actionnaires et créanciers perdent. Les acteurs de l'IA en difficulté sont eux aussi souvent absorbés plutôt que liquidés. — S. Szymanski",
@@ -31705,6 +31776,15 @@
           "reading": "secondaire",
           "consulted": "2026-12-25",
           "note": "Valeur actualisée (DOC-VEI-0417). Passage vérifié à la source."
+        },
+        {
+          "url": "https://www.nectec.or.th/news/news-pr-news/ai-readiness-2026.html",
+          "author": "NECTEC, National Science and Technology Development Agency (Thaïlande)",
+          "title": "เนคเทค สวทช. เปิดผลสำรวจ AI Readiness 2026 ชี้ 53.7% องค์กรไทยใช้ AI แล้ว แต่ความพร้อมเฉลี่ยยังอยู่ระดับ “Aware” เสนอเร่งยกระดับธรรมาภิบาล–เทคโนโลยี เพื่อใช้ AI อย่างมีประสิทธิภาพ",
+          "date": "2026-09-03",
+          "reading": "primaire",
+          "consulted": "2026-12-25",
+          "note": "acquis (communiqué). Limites : Communiqué lu en entier, pas le rapport. Mode de tirage, taux de réponse et dates de collecte non donnés sur la page. Déclarations d'organisations publiques et privées ; les résultats positifs ne sont pas chiffrés en gain. Aucun effet sur l'emploi mesuré."
         }
       ],
       "tracking": [
@@ -31764,6 +31844,11 @@
           "date": "2026-12-25",
           "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
           "what": "signals, counterevidence, secondary_sources (valeurs datées actualisées)"
+        },
+        {
+          "date": "2026-12-25",
+          "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (passe du 25/12, lot j)"
         }
       ],
       "note": "Comme les clubs de football qui s'endettent pour un titre qu'un seul gagnera, les acteurs de l'IA investissent pour être premiers alors que peu amortiront leurs dépenses ; ceux qui financent la course par la dette sans devenir premiers se fragilisent. Précision de Clément : une part de l'investissement est un consommable (puces amorties en quelques années), qui doit être rentabilisé avant la génération suivante.",
@@ -34514,6 +34599,18 @@
       "version": "0.5",
       "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
       "summary": "Valeurs datées actualisées sur 4 scénarios, anciennes valeurs conservées. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-25",
+      "version": "0.5",
+      "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+      "summary": "4 sources : signaux et éléments contradictoires ajoutés à 3 scénarios. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-25",
+      "version": "0.5",
+      "by": "Claude (Anthropic), passe mondiale, demande de Clément du 25/12/2026, source ouverte et relue, lot de veille du jour",
+      "summary": "Valeurs datées actualisées sur 2 scénarios, anciennes valeurs conservées. Aucune probabilité changée."
     }
   ],
   "ranking": {
