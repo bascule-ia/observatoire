@@ -65,7 +65,7 @@ EVT-VAL-T1;Hausse des prix à la consommation, 2021-2025;15.56;%;calcul Bascule;
 EVT-VAL-T1;Baisse en termes réels sur la période;6.62;%;calcul Bascule;(1-(ref('REF-VAL-PRIX-J62-2025')/100)/(ref('REF-VAL-PRIX-IPCH-2025')/ref('REF-VAL-PRIX-IPCH-2021')))*100;Prix des services rapporté aux prix à la consommation.
 EVT-VAL-A1;Écart mensuel entre le neuvième et le premier décile;2920.0;euros nets par mois;calcul Bascule;ref('REF-VAL-SAL-D9-2025')-ref('REF-VAL-SAL-D1-2025');Différence de deux données observées.
 EVT-VAL-A2;Écart au seuil;1.6;points;calcul Bascule;49.5-ref('REF-VAL-PATRI-P10-2024');
-EVT-VAL-A3;Importations de services informatiques en 2024;25.23;milliards d’euros;donnée observée;ref('REF-VAL-BDP-SI2-DEB-2024')/1000;
+EVT-VAL-A3;Importations de services informatiques en 2024;25.5;milliards d’euros;donnée observée;ref('REF-VAL-BDP-SI2-DEB-2024')/1000;
 EVT-VAL-A3;Pour comparaison : impôt sur les sociétés perçu en 2025;96.51;milliards d’euros;donnée observée;ref('REF-VAL-FISC-IS-2025')/1000;
 EVT-VAL-A4;Dividendes rapportés au résultat net du CAC 40;72.0;% du résultat net;calcul Bascule;ref('REF-VAL-CAC40-DIV-EX2025')/ref('REF-VAL-CAC40-RN-2025')*100;Aucun lien établi avec l’IA.
 EVT-VAL-B1;Gain mensuel après cinq ans à 0,6 % par an;84.92;euros nets constants par mois;calcul Bascule;ref('REF-VAL-SAL-MOY-NET-2025')*(1.006**5-1);Seuil appliqué au salaire moyen de 2025.
