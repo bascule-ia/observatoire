@@ -56,6 +56,7 @@ for k, de, a in [('EVT-EMP-A6', 75, 70), ('EVT-EMP-B3', 45, 35), ('EVT-EMP-T2', 
     mv.append({'id': k, 't': d['ev'][k]['t'], 'de': de, 'a': a, 'j': '2026-12-05'})
 for k, de, a in [('EVT-POP-A1', 40, 95), ('EVT-ORG-A1', 60, 90), ('EVT-EMP-T1', 60, 92), ('EVT-POU-A1', 55, 92), ('EVT-ORG-A2', 35, 45), ('EVT-RES-T1', 70, 80), ('EVT-RES-T2', 75, 85)]:
     mv.append({'id': k, 't': d['ev'][k]['t'], 'de': de, 'a': a, 'j': '2026-12-23'})
+mv.append({'id': 'EVT-VAL-A3', 't': d['ev']['EVT-VAL-A3']['t'], 'de': 30, 'a': 80, 'j': '2026-12-25'})
 cur = {x['id']: x['p'] for x in ev}
 for m in mv:  # garde-fou : l'arrivée doit être la valeur affichée aujourd'hui, sauf réestimation ultérieure
     m['ok'] = cur.get(m['id']) == m['a']
