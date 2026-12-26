@@ -1,0 +1,107 @@
+[
+ {
+  "url": "https://data.ameli.fr/api/explore/v2.1/catalog/datasets/risques-professionnels-sinistralite-par-secteur-dactivite-naf-1-et-naf-5-maj/records?where=code_naf5%3D%22TOUS%22%20and%20code_naf1%3D%22C%22%20and%20risque%3D%22Accidents%20du%20travail%22&order_by=annee%20desc&limit=2",
+  "titre": "Risques professionnels : sinistralité par secteur d’activité (NAF 1 et NAF 5), industrie manufacturière, 2024 et 2025",
+  "auteurs": "Assurance Maladie - Risques professionnels",
+  "institutions": "Caisse nationale de l’Assurance Maladie",
+  "auteur_fr": "Assurance Maladie - Risques professionnels",
+  "auteur_en": "French National Health Insurance, occupational risks",
+  "date_publication": "2026-11-30",
+  "type": "jeu de données officiel",
+  "langue": "fr",
+  "perimetre_geographique": "France, salariés du régime général",
+  "methodologie": "Données ouvertes : accidents, salariés et indice de fréquence par section NAF. Date indiquée : dernière modification du jeu.",
+  "conclusions": "Industrie manufacturière (section C), indice de fréquence des accidents du travail : 23,8 pour 1 000 salariés en 2025, contre 24,5 en 2024.",
+  "limites": "Industrie manufacturière seule, alors que l’événement vise l’industrie ; régime général seulement ; année 2025, avant l’année jugée (2027) ; aucun effet de l’IA ou de l’automatisation isolé.",
+  "statut": "acquis (primaire lu)",
+  "lecture": "primaire",
+  "passages": [
+   "\"nb_sinistres\": \"65278\", \"nb_salaries\": \"2740279\", \"indice_frequence\": \"23.8\""
+  ],
+  "mesure": [
+   "Indice de fréquence des accidents du travail, industrie manufacturière, 2025",
+   "23,8 pour 1 000 salariés (24,5 en 2024)"
+  ],
+  "scenarios": [],
+  "evenements": [
+   [
+    "EVT-IND-A3",
+    "contexte",
+    "En 2025, la seule industrie manufacturière est à 23,8 pour 1 000, encore au-dessus du seuil de 23. Réserve : périmètre plus étroit que l’industrie visée, année antérieure à 2027, aucun effet de l’IA isolé."
+   ]
+  ],
+  "ajouts": []
+ },
+ {
+  "url": "https://grenoble.tribunal-administratif.fr/content/download/240702/document/2605946_Datacenter.pdf",
+  "titre": "Tribunal administratif de Grenoble, référé n° 2605946 du 10 juillet 2026 : suspension du permis de construire d’un centre de données",
+  "auteurs": "Tribunal administratif de Grenoble",
+  "institutions": "Tribunal administratif de Grenoble",
+  "auteur_fr": "Tribunal administratif de Grenoble",
+  "auteur_en": "Grenoble administrative court",
+  "date_publication": "2026-07-10",
+  "type": "décision de justice (référé)",
+  "langue": "fr",
+  "perimetre_geographique": "France (Drôme)",
+  "methodologie": "Ordonnance du juge des référés, texte intégral lu.",
+  "conclusions": "Le juge des référés suspend l’exécution d’un permis de construire du 18 décembre 2025 pour un centre de données dont la puissance électrique nécessaire à terme dépasse 60 MW, faute d’étude d’impact.",
+  "limites": "Un seul cas, suspension provisoire en référé ; jugement au fond et suites d’un éventuel pourvoi non vérifiés ; ne dit rien du nombre de projets bloqués en France.",
+  "statut": "acquis (primaire lu)",
+  "lecture": "primaire",
+  "passages": [
+   "La puissance électrique nécessaire à terme au projet est de plus de 60 MW."
+  ],
+  "mesure": [
+   "Permis d’un centre de données de 20 MW ou plus suspendu",
+   "1 cas (plus de 60 MW à terme)"
+  ],
+  "scenarios": [
+   [
+    "SC-138",
+    "documente",
+    "Un permis de centre de données suspendu en référé faute d’étude d’impact."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-RES-A1",
+    "contexte",
+    "Un cas de permis suspendu pour un projet de plus de 20 MW. Réserve : antérieur à la période 2027-2030, donc hors du compte des cinq projets ; suspension provisoire."
+   ]
+  ],
+  "ajouts": []
+ },
+ {
+  "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE6174",
+  "titre": "Question écrite n° 6174 : impact de la baisse des crédits des conseillers numériques (réponse du Gouvernement)",
+  "auteurs": "Ministère de l’Aménagement du territoire et de la Décentralisation",
+  "institutions": "Assemblée nationale",
+  "auteur_fr": "Ministère de l’Aménagement du territoire et de la Décentralisation",
+  "auteur_en": "French Ministry for Regional Planning and Decentralisation",
+  "date_publication": "2026-01-20",
+  "type": "réponse ministérielle à une question écrite",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "methodologie": "Réponse publiée au Journal officiel du 20 janvier 2026 ; aucune méthode de comptage indiquée.",
+  "conclusions": "Selon le Gouvernement, 2 900 conseillers numériques formés étaient en poste fin 2025.",
+  "limites": "Déclaration du Gouvernement sans méthode de comptage ; ne distingue pas les financements ; ne dit rien des effectifs de 2026 ou 2027.",
+  "statut": "acquis (primaire lu)",
+  "lecture": "primaire",
+  "passages": [
+   "Fin 2025, 2900 professionnels formés étaient en poste sur le terrain."
+  ],
+  "mesure": [
+   "Conseillers numériques en poste, fin 2025",
+   "2 900"
+  ],
+  "scenarios": [],
+  "evenements": [
+   [
+    "EVT-POP-B1",
+    "contexte",
+    "Fin 2025, 2 900 conseillers numériques étaient en poste selon le Gouvernement, au-dessus du seuil de 1 000. Réserve : sans méthode publiée ; ne préjuge pas de l’effectif de fin 2027."
+   ]
+  ],
+  "ajouts": []
+ }
+]

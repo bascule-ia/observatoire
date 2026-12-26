@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-25",
-  "canonical_sha256": "9f71ae35413174366e899d38fe8417fb82e13bd8217e219fbd16fa4465d404d2",
+  "canonical_sha256": "e51953780887d2a82edaba9cab738ef46bd0e15444e1e53b2a5229678abc5e8d",
   "hash_normalization": "CRLF to LF",
   "scope": "Évaluation éditoriale individuelle des 151 dossiers, avec recoupements primaires ciblés. Ce n’est pas une relecture intégrale de chaque ouvrage ni un modèle de prévision calibré.",
   "selection_rule": "D : mécanisme documenté et usage décisionnel borné ; S : mécanisme conditionnel pertinent à suivre ; A : attribution, définition, unité ou documentation insuffisante. Aucun poids numérique, prestige d’auteur ou score de probabilité ne décide du statut.",
@@ -375,7 +375,7 @@
         "title": "Anthropic et OpenAI, déclaration commune (05/12/2026) ; ONCD, NSA et CISA, déclaration commune et communiqué NSA (02/12/2026) ; Chrome (03/12/2026) ; Mozilla (03/12/2026)",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
         "scope": "Textes lus en entier le 07/12/2026 (cisa.gov, nsa.gov et blog.mozilla.org dans le navigateur)",
-        "finding": "Faiblesses mathématiques trouvées par des modèles non publiés dans une partie de la cryptographie en usage, algorithme non nommé ; menace ni immédiate ni généralisée selon l'État américain ; passage immédiat au post-quantique demandé ; fin de confiance de Chrome dans les autorités P-256 au 15/03/2027."
+        "finding": "Faiblesses mathématiques trouvées par des modèles non publiés dans une partie de la cryptographie en usage, algorithme non nommé ; pas de menace à la fois immédiate et généralisée selon l'État américain ; passage immédiat au post-quantique demandé ; fin de confiance de Chrome dans les autorités P-256 au 15/03/2027."
       },
       "oenb-kerbl": {
         "title": "Stefan Kerbl, « Good AI – bad for banks? », Oesterreichische Nationalbank, Financial Stability Report 50 (2025)",
@@ -399,7 +399,7 @@
         "title": "BLS, Nonfarm Business Sector: Labor Share for All Workers (FRED PRS85006173)",
         "url": "https://fred.stlouisfed.org/series/PRS85006173",
         "scope": "Série lue le 07/12/2026",
-        "finding": "Indice 93,729 (2017 = 100) au 3e trimestre 2026, plus bas depuis 1947."
+        "finding": "Indice 93,279 (2017 = 100) au 3e trimestre 2026 (lecture du 25/12 ; 93,729 au 07/12), plus bas depuis 1947."
       },
       "layoff-trap": {
         "title": "Falk et Tsoukalas, The AI Layoff Trap (arXiv 2603.20617, 21/03/2026)",
@@ -5156,7 +5156,7 @@
       "nature_label": "Mécanisme de risque",
       "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
       "mechanism_and_conditions": "Des modèles d'IA trouvent des faiblesses mathématiques dans une partie de la cryptographie à clé publique en usage ; si elles deviennent exploitables, secrets passés, certificats et matériel non modifiable sont exposés.",
-      "objection_or_limit": "Déclaratif : ni l'algorithme, ni la méthode, ni le coût d'attaque ne sont publiés ; l'État américain juge la menace ni immédiate ni généralisée ; les standards post-quantiques ne sont pas touchés.",
+      "objection_or_limit": "Déclaratif : ni l'algorithme, ni la méthode, ni le coût d'attaque ne sont publiés ; l'État américain juge qu'il n'y a pas de menace à la fois immédiate et généralisée ; les standards post-quantiques ne sont pas touchés.",
       "proposed_signal": "Nom de l'algorithme touché, attaque démontrée publiquement, ou part des connexions et certificats passés au post-quantique.",
       "signal_status": "proposition_de_suivi_non_observation",
       "consequences_and_decision": "Inventorier ses dépendances cryptographiques et accélérer la migration post-quantique, sans annoncer la fin du chiffrement.",

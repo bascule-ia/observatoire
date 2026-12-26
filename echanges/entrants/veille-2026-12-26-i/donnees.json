@@ -1,0 +1,228 @@
+[
+ {
+  "texte": "sc025-122-01.txt",
+  "url": "https://labs.scale.com/leaderboard/rli",
+  "titre": "Scale Labs Leaderboard: Remote Labor Index (RLI)",
+  "auteurs": "Scale AI",
+  "institutions": "Scale AI",
+  "date_publication": "2026-12-23",
+  "type": "classement d'un banc d'essai",
+  "langue": "anglais",
+  "perimetre_geographique": "projets en ligne (plateforme Upwork), sans périmètre national",
+  "methodologie": "240 projets réels de freelances dans 23 domaines Upwork (la page dit que 230, privés, servent au classement) ; des experts jugent à la main si le livrable de l'IA serait accepté par un client raisonnable.",
+  "conclusions": "[mesuré sur banc d'essai] Taux d'automatisation le plus haut affiché : 52,92 % des projets (Claude Opus 5.6), puis 41,25 % (Claude Fable 5.2).",
+  "limites": "Banc d'essai, pas un usage en entreprise ; part de projets et non d'heures ; projets avec travail physique, évaluation longue ou contact client exclus. Scale AI a un intérêt dans le secteur. Page sans date de mise à jour : la date retenue est celle de l'entrée Claude Opus 5.6 dans les données de la page. Modèle en tête édité par Anthropic, éditeur aussi de l'assistant qui a fait la collecte. Incohérence sur la page : elle annonce un classement sur 230 projets, mais 52,92 % et 41,25 % correspondent à 127/240 et 99/240 (calcul du relecteur) ; l'effectif exact n'est donc pas cité dans les phrases.",
+  "statut": "acquis",
+  "quanti": [],
+  "passages": [
+   "The percentage of projects where an AI's deliverable is judged at least as good as the human standard.",
+   "230 projects are used for all quantitative leaderboard evaluation.",
+   "excluding projects requiring physical labor, long-term evaluation, or direct client interaction."
+  ],
+  "scenarios": [
+   [
+    "SC-122",
+    "nuance",
+    "Capacité technique mesurée sur des projets en ligne ; ne mesure ni les heures ni l'adoption."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-122",
+    "champ": "signals",
+    "fr": "2026-12-23 · Remote Labor Index (Scale AI, banc d'essai) : sur des projets réels de freelances (Upwork), le modèle en tête livre un travail jugé par des experts au moins équivalent au livrable humain de référence sur 52,92 % des projets. Part de projets, pas d'heures ; travail physique, évaluation de long terme et contact direct avec le client exclus ; pas une mesure d'adoption.",
+    "en": "2026-12-23 · Remote Labor Index (Scale AI, benchmark): on real freelance projects (Upwork), the top-ranked model delivers work that experts judge at least as good as the human reference deliverable on 52.92% of projects. A share of projects, not of hours; physical work, long-term evaluation and direct client interaction excluded; not a measure of adoption."
+   }
+  ],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "sc025-122-02.txt",
+  "url": "https://fred.stlouisfed.org/series/RPSGENAIASSISTWRKHRSALL",
+  "titre": "Generative Artificial Intelligence, Work Hours Assisted: Employed Adults (RPSGENAIASSISTWRKHRSALL)",
+  "auteurs": "Alexander Bick | Adam Blandin | David Deming",
+  "institutions": "Real-Time Population Survey ; Federal Reserve Bank of St. Louis (FRED)",
+  "date_publication": "2026-12-22",
+  "type": "série statistique d'enquête",
+  "langue": "anglais",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Enquête en ligne représentative au niveau national (Real-Time Population Survey) ; adultes occupés de 18 à 64 ans ; jours d'usage et durée d'usage déclarés par tranches ; la série donne le milieu entre borne basse et borne haute ; non-utilisateurs comptés à zéro.",
+  "conclusions": "[estimé à partir de réponses déclarées] Part des heures de travail assistées par l'IA générative : 4,70708 % au T4 2026, 5,31252 % au T3, 6,27165 % au T2, 5,96819 % au T1.",
+  "limites": "Déclaratif, estimé à partir de tranches ; heures assistées, pas automatisées ni faites par des agents ; non corrigé des variations saisonnières ; la baisse sur deux trimestres n'est pas expliquée par la page. Même enquête que DOC-VEI-0189 (données d'août 2026, 5,3 % des heures) : ne pas compter deux fois.",
+  "statut": "acquis",
+  "quanti": [],
+  "passages": [
+   "This series reports the share of total work hours assisted by generative artificial intelligence among employed adults aged 18-64.",
+   "Q4 2026: 4.70708",
+   "Q3 2026: 5.31252",
+   "Q2 2026: 6.27165"
+  ],
+  "scenarios": [
+   [
+    "SC-122",
+    "nuance",
+    "Heures assistées par l'IA générative : grandeur différente du potentiel technique d'automatisation (57 %) et très inférieure."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-122",
+    "champ": "counterevidence",
+    "fr": "2026-12-22 · Nuance : aux États-Unis, chez les adultes occupés de 18 à 64 ans, la part des heures de travail assistées par l'IA générative, estimée à partir de réponses déclarées, est de 4,70708 % au T4 2026, après 5,31252 % au T3 et 6,27165 % au T2 (Real-Time Population Survey, Bick, Blandin et Deming, FRED ; non corrigé des variations saisonnières). Heures assistées et non automatisées ; grandeur différente du potentiel technique.",
+    "en": "2026-12-22 · Nuance: in the United States, among employed adults aged 18-64, the share of work hours assisted by generative AI, estimated from self-reports, is 4.70708% in Q4 2026, after 5.31252% in Q3 and 6.27165% in Q2 (Real-Time Population Survey, Bick, Blandin and Deming, FRED; not seasonally adjusted). Hours assisted, not automated; a different quantity from technical potential."
+   }
+  ],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "sc025-122-03.txt",
+  "url": "https://arxiv.org/abs/2604.25959",
+  "titre": "On the Centralization of Governance Power in Decentralized Autonomous Organizations",
+  "auteurs": "Vabuk Pahari | Balakrishnan Chandrasekaran | Johnnatan Messias | Krishna P. Gummadi | Abhisek Dash",
+  "institutions": "non relevées",
+  "date_publication": "2026-04-27",
+  "type": "prépublication (annoncée à la conférence IEEE ICBC 2026)",
+  "langue": "anglais",
+  "perimetre_geographique": "DAO déployées sur Ethereum",
+  "methodologie": "Étude de la conception et de la mise en œuvre de 48 DAO publiques, actives et fortement capitalisées sur Ethereum.",
+  "conclusions": "[observé] Trois mécanismes (enregistrement des jetons, staking, délégation) contribuent à concentrer le pouvoir de vote.",
+  "limites": "Résumé de la page arXiv lu, pas l'article ; échantillon choisi (DAO publiques, actives, à capital important, sur Ethereum), non généralisable aux entreprises ; antérieure à septembre 2026.",
+  "statut": "acquis (résumé)",
+  "quanti": [],
+  "passages": [
+   "we study the designs and implementations of 48 public and actively used DAOs, with substantially large capital, deployed on Ethereum.",
+   "contribute to the concentration of voting power.",
+   "these governance mechanisms of DAOs themselves systematically reinforce centralization."
+  ],
+  "scenarios": [
+   [
+    "SC-025",
+    "nuance",
+    "Les mécanismes de gouvernance des DAO renforcent la centralisation."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-025",
+    "champ": "counterevidence",
+    "fr": "2026-04-27 · Pahari et al. (prépublication) : dans 48 DAO publiques, actives et à capital important sur Ethereum, l'enregistrement des jetons, le staking et la délégation contribuent à concentrer le pouvoir de vote. Ne porte pas sur les entreprises en général ; résumé seul lu.",
+    "en": "2026-04-27 · Pahari et al. (preprint): in 48 public, actively used DAOs with substantial capital on Ethereum, token registration, staking and delegation contribute to concentrating voting power. Not about companies in general; abstract only."
+   }
+  ],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "nordiques-taiwan-asean-01.txt",
+  "url": "https://www.etla.fi/ajankohtaista/uutiset-ja-tiedotteet/tekoaly-ei-tuhoa-tyota-vaan-muuttaa-sita-hidastelu-on-todellinen-uhka/",
+  "titre": "Tekoäly ei tuhoa työtä, vaan muuttaa sitä – ”Hidastelu on todellinen uhka” (communiqué sur Etla Muistio 187)",
+  "auteurs": "Antti Kauhanen | Petri Rouvinen",
+  "institutions": "Etla (institut de recherche économique finlandais)",
+  "date_publication": "2026-09-23",
+  "type": "communiqué d'étude d'institut",
+  "langue": "finnois",
+  "perimetre_geographique": "Finlande",
+  "methodologie": "Résultats mis à jour sur des données mensuelles couvrant le marché du travail finlandais ; projet financé par Business Finland.",
+  "conclusions": "[observé] Pas de preuve que l'adoption de l'IA générative ait déjà affecté les salaires ou l'emploi en Finlande ; selon les données, le changement n'a pas vraiment commencé. | [projection des auteurs] L'IA ne fera pas disparaître le travail humain ni s'effondrer le niveau général des salaires ; le contenu des métiers et des tâches changera beaucoup.",
+  "limites": "Communiqué et page de présentation lus, pas la note complète. L'absence de preuve d'effet n'est pas la preuve d'une absence d'effet. L'effet positif attendu sur la quantité de travail est une projection.",
+  "statut": "acquis (communiqué)",
+  "quanti": [],
+  "passages": [
+   "Tulokset eivät tarjoa myöskään näyttöä siitä, että generatiivisen tekoälyn käyttöönotto olisi vielä vaikuttanut palkkoihin tai työllisyyteen Suomessa. Pikemminkin aineistot osoittavat, ettei muutos ole kunnolla alkanut.",
+   "kokonaisten ammattien katoamista ei ole näköpiirissä"
+  ],
+  "scenarios": [
+   [
+    "SC-129",
+    "renforce",
+    "Pas de preuve à ce stade d'un effet sur les salaires ni l'emploi en Finlande (hors des États-Unis, que vise le critère du scénario)."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-129",
+    "champ": "signals",
+    "fr": "2026-09-23 · Etla (institut finlandais, communiqué ; données mensuelles du marché du travail finlandais) : les résultats n'apportent pas de preuve que l'adoption de l'IA générative ait déjà affecté les salaires ou l'emploi en Finlande.",
+    "en": "2026-09-23 · Etla (Finnish institute, press release; monthly Finnish labour market data): the results provide no evidence that generative AI adoption has yet affected wages or employment in Finland."
+   }
+  ],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "nordiques-taiwan-asean-02.txt",
+  "url": "https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/bruk-av-ikt-i-naeringslivet/artikler/bruken-av-ki-i-naeringslivet-akselererer",
+  "titre": "Bruken av KI i næringslivet akselererer",
+  "auteurs": "Marina Rybalka",
+  "institutions": "Statistisk sentralbyrå (Norvège)",
+  "date_publication": "2026-09-25",
+  "type": "statistique officielle",
+  "langue": "norvégien",
+  "perimetre_geographique": "Norvège",
+  "methodologie": "Enquête sur l'usage des TIC dans les entreprises (au moins 10 salariés) ; comparaisons avec les années précédentes ; nomenclature SN2025.",
+  "conclusions": "[déclaré] En 2026, près de cinq entreprises sur dix d'au moins dix salariés disent utiliser au moins un type d'IA, contre trois sur dix en 2025. Les entreprises de 100 salariés et plus passent de 6 sur 10 à 8 sur 10, et l'écart avec les petites s'est creusé.",
+  "limites": "Usage déclaré ; aucun effet sur l'emploi ou la productivité mesuré. Parts données en « près de » / fractions sur dix dans l'article.",
+  "statut": "acquis",
+  "quanti": [],
+  "passages": [
+   "I 2026 oppgir nesten fem av ti foretak med minst ti ansatte at de benytter én eller flere typer KI-teknologi mot tre av ti i 2025.",
+   "Samtidig har store foretak (med 100 eller flere ansatte) økt sin andel av KI-brukere fra 6 av 10 til 8 av 10 i samme periode, slik at avstanden mellom store og små foretak har blitt enda større."
+  ],
+  "scenarios": [],
+  "ajouts": [],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "idc-01.txt",
+  "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+  "titre": "Smartphones and PCs Forecast to Drop by Double Digits in 2027 as Memory Crisis Deepens",
+  "auteurs": "IDC",
+  "institutions": "IDC",
+  "date_publication": "2026-12-02",
+  "type": "billet de cabinet (prévision)",
+  "langue": "anglais",
+  "perimetre_geographique": "monde",
+  "methodologie": "Prévision tirée du Worldwide Quarterly Personal Computing Device Tracker d'IDC, novembre 2026.",
+  "conclusions": "[projection] Livraisons mondiales de PC (bureau, portables, stations de travail) : -13,9 % en 2026, à 255 millions d'unités, puis -11,2 % en 2027, à 227 millions. Pas de détente sur la mémoire attendue avant le second semestre 2028.",
+  "limites": "Prévision d'un cabinet, non observée ; ne mesure pas l'usage local de l'IA. S'ajoute à la prévision de janvier 2026 (DOC-VEI-0632, environ -9 % en 2026) sans l'effacer.",
+  "statut": "acquis (billet lu)",
+  "quanti": [
+   {
+    "grandeur": "livraisons mondiales de PC, prévision",
+    "valeur": -13.9,
+    "unite": "% sur un an",
+    "territoire": "monde",
+    "periode": "2026",
+    "nature": "projection",
+    "passage": "PC shipments are forecast to fall 13.9% in 2026 to 255 million units and another 11.2% in 2027 to 227 million, the lowest total since 2005."
+   },
+   {
+    "grandeur": "livraisons mondiales de PC, prévision",
+    "valeur": -11.2,
+    "unite": "% sur un an",
+    "territoire": "monde",
+    "periode": "2027",
+    "nature": "projection",
+    "passage": "PC shipments are forecast to fall 13.9% in 2026 to 255 million units and another 11.2% in 2027 to 227 million, the lowest total since 2005."
+   }
+  ],
+  "passages": [
+   "PC shipments are forecast to fall 13.9% in 2026 to 255 million units and another 11.2% in 2027 to 227 million, the lowest total since 2005.",
+   "We assume memory supply stays constrained through 2027, with relief now pushed into the second half of 2028."
+  ],
+  "scenarios": [
+   [
+    "SC-026",
+    "fragilise",
+    "La mémoire, nécessaire à l'IA locale, resterait rare jusqu'au second semestre 2028 au moins, selon la prévision."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-026",
+    "champ": "counterevidence",
+    "fr": "2026-12-02 · Projection d'IDC : les livraisons mondiales de PC (ordinateurs de bureau, portables et stations de travail) reculeraient de 13,9 % en 2026, à 255 millions d'unités, puis de 11,2 % en 2027, à 227 millions, et IDC n'attend pas de détente sur la mémoire avant le second semestre 2028. Or un modèle local a besoin de mémoire.",
+    "en": "2026-12-02 · IDC projection: worldwide PC shipments (desktops, notebooks and workstations) would fall 13.9% in 2026 to 255 million units and another 11.2% in 2027 to 227 million, and IDC does not expect memory relief before the second half of 2028. Yet a local model needs memory."
+   }
+  ],
+  "lecture": "primaire"
+ }
+]

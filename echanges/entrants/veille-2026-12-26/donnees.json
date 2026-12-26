@@ -1,0 +1,629 @@
+[
+ {
+  "n": 100,
+  "texte": "src-100.txt",
+  "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/the-riksbanks-business-survey--were-seeing-an-upturn-but-its-not-quite-that-kind-of-momentum/",
+  "titre": "The Riksbank's Business Survey (November 2026)",
+  "auteurs": "Sveriges Riksbank",
+  "institutions": "Sveriges Riksbank",
+  "date_publication": "2026-12-08",
+  "type": "enquête d'entreprises de banque centrale",
+  "langue": "anglais",
+  "perimetre_geographique": "Suède",
+  "methodologie": "Entretiens avec 45 grandes entreprises (environ 215 000 salariés) de l'industrie, du bâtiment, du commerce et de certains services, surtout du 4 au 13 novembre 2026.",
+  "conclusions": "[déclaré] Plusieurs entreprises indiquent que l'IA contribue à réduire le besoin de recruter des cols blancs ; la hausse des coûts freine aussi les embauches.",
+  "limites": "Déclarations qualitatives de grandes entreprises ; effet non chiffré et mêlé aux coûts. Communiqué lu, pas le PDF.",
+  "statut": "acquis (communiqué)",
+  "quanti": [],
+  "passages": [
+   "several are now pointing out that AI is helping to reduce the need to recruit new white-collar staff.",
+   "companies continuing to be cautious about taking on new staff, particularly white-collar workers."
+  ],
+  "scenarios": [
+   [
+    "SC-134",
+    "renforce",
+    "Des entreprises déclarent avoir moins besoin de recruter des cols blancs."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-134",
+    "champ": "signals",
+    "fr": "2026-12-08 · Riksbank (entretiens avec 45 grandes entreprises) : plusieurs disent que l'IA contribue à réduire le besoin de recruter des cols blancs. Effet non chiffré ; la hausse des coûts freine aussi les embauches.",
+    "en": "2026-12-08 · Riksbank (interviews with 45 large firms): several say AI is helping to reduce the need to hire new white-collar staff. Not quantified; rising costs are also holding back hiring."
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "« Réduit » durci : le texte dit « contribue à réduire ». Secteurs à préciser. Lien SC-112 retiré : rien sur les débutants."
+ },
+ {
+  "n": 101,
+  "texte": "src-101.txt",
+  "url": "https://www.nationalbanken.dk/da/viden-og-nyheder/presse/arkiv/2026/virksomheder-ansaetter-faerre-naar-de-begynder-at-bruge-ai-16-09-2026",
+  "titre": "Virksomheder ansætter færre, når de begynder at bruge AI",
+  "auteurs": "Danmarks Nationalbank",
+  "institutions": "Danmarks Nationalbank",
+  "date_publication": "2026-09-16",
+  "type": "communiqué d'analyse de banque centrale",
+  "langue": "danois",
+  "perimetre_geographique": "Danemark",
+  "methodologie": "Données d'usage de l'IA (Danmarks Statistik) appariées aux registres d'emploi et de salaires ; comparaison d'entreprises adoptantes et non adoptantes.",
+  "conclusions": "[observé] Les entreprises qui adoptent l'IA embauchent ensuite un peu moins que des entreprises comparables, surtout des jeunes et des diplômés longs. | [observé] Pas de signe d'effet sur les salaires. | [observé] Pas encore d'effet clair sur l'emploi total.",
+  "limites": "Communiqué lu, pas l'analyse ; l'adoption n'est pas tirée au sort. Ampleur non donnée dans le communiqué.",
+  "statut": "acquis (communiqué)",
+  "quanti": [],
+  "passages": [
+   "ansætter efterfølgende færre nye medarbejdere end sammenlignelige",
+   "der er endnu ikke klare tegn på, at det har påvirket den samlede danske beskæftigelse",
+   "især koncentreret blandt yngre og medarbejdere med længere uddannelse."
+  ],
+  "scenarios": [
+   [
+    "SC-134",
+    "renforce",
+    "Embauches un peu plus faibles chez les entreprises qui adoptent l'IA."
+   ],
+   [
+    "SC-112",
+    "nuance",
+    "Effet concentré sur les jeunes, mais modeste."
+   ],
+   [
+    "SC-129",
+    "nuance",
+    "Effet visible dans les entreprises, pas clairement sur l'emploi total."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-134",
+    "champ": "signals",
+    "fr": "2026-09-16 · Banque du Danemark : après avoir adopté l'IA, des entreprises embauchent un peu moins que des entreprises comparables, surtout des jeunes et des diplômés longs. Pas d'effet clair sur l'emploi total ; ampleur non donnée, comparaison non tirée au sort.",
+    "en": "2026-09-16 · Danmarks Nationalbank: after adopting AI, firms hire somewhat fewer new workers than comparable firms, mainly young and highly educated ones. No clear effect on total employment; size not given, not a randomised comparison."
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "Omis : l'écart est « un peu » plus faible (lidt lavere) et concerne aussi les diplômés longs. Comparaison non causale à dire."
+ },
+ {
+  "n": 102,
+  "texte": "src-102.txt",
+  "url": "https://www.etla.fi/ajankohtaista/uutiset-ja-tiedotteet/etla-selvitti-kauhukuva-ei-kaynyt-toteen-tekoaly-ei-ole-syrjayttanyt-nuoria-suomen-tyomarkkinoilla/",
+  "titre": "Etla selvitti: Kauhukuva ei käynyt toteen, tekoäly ei ole syrjäyttänyt nuoria Suomen työmarkkinoilla (Muistio 173 ; Working Paper 135)",
+  "auteurs": "Antti Kauhanen et coauteurs",
+  "institutions": "Etla (institut de recherche économique finlandais)",
+  "date_publication": "2026-01-27",
+  "type": "étude d'institut (communiqué)",
+  "langue": "finnois",
+  "perimetre_geographique": "Finlande",
+  "methodologie": "Réplication de Brynjolfsson et al. (2025) sur le registre des revenus de Statistics Finland.",
+  "conclusions": "[observé] L'emploi des jeunes évolue presque pareil dans les métiers très et peu exposés ; pas d'effet négatif sur leurs salaires. | [observé] IA générative au travail : environ 20 % des actifs occupés en 2024, 37 % en septembre 2025. | [interprétation des auteurs] Modèle nordique et protection de l'emploi amortiraient le choc.",
+  "limites": "Communiqué lu, pas les documents ; période courte ; l'explication institutionnelle n'est pas testée.",
+  "statut": "acquis (communiqué)",
+  "quanti": [],
+  "passages": [
+   "Korkean tekoälyaltistuksen ammateissa työskentelevien nuorten työllisyys kehittyy lähes identtisesti matalan altistuksen ammattien kanssa.",
+   "syyskuuhun 2025 mennessä luku oli noussut jo 37 prosenttiin."
+  ],
+  "scenarios": [
+   [
+    "SC-112",
+    "fragilise",
+    "Pas de recul propre aux jeunes des métiers exposés en Finlande."
+   ],
+   [
+    "SC-129",
+    "renforce",
+    "Pas de rupture visible."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-112",
+    "champ": "counterevidence",
+    "fr": "2026-01-27 · Etla (Finlande, registre des revenus) : l'emploi des jeunes dans les métiers très exposés à l'IA évolue presque comme dans les métiers peu exposés. Limite : un seul pays, recul encore court.",
+    "en": "2026-01-27 · Etla (Finland, income register): youth employment in highly AI-exposed jobs moves almost like that in low-exposure jobs. Limit: one country, still a short period."
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "Lien « affaiblit » remplacé par « fragilise ». Limites essentielles absentes de la fiche (un pays, période courte)."
+ },
+ {
+  "n": 103,
+  "texte": "src-103.txt",
+  "url": "https://www.oru.se/globalassets/oru-sv/institutioner/hh/workingpapers/workingpapers2026/wp-2-2026.pdf",
+  "titre": "Same Storm, Different Boats: Generative AI and the Age Gradient in Hiring (WP 2/2026)",
+  "auteurs": "Magnus Lodefalk, Lydia Löthman, Michael Koch, Erik Engberg",
+  "institutions": "Örebro University ; Ratio ; Aarhus ; Kiel",
+  "date_publication": "2026-03-16",
+  "type": "document de travail",
+  "langue": "anglais",
+  "perimetre_geographique": "Suède",
+  "methodologie": "4,6 millions d'offres d'emploi ; registres employeurs-salariés complets ; différences de différences à l'intérieur des employeurs.",
+  "conclusions": "[observé] La baisse générale des offres depuis 2022 coïncide avec le resserrement monétaire plutôt qu'avec l'IA. | [estimé] Emploi des 22-25 ans des métiers très exposés -5,5 % début 2025 par rapport aux moins exposés chez le même employeur ; plus de 50 ans +1,3 %.",
+  "limites": "Non relu par les pairs ; exposition mesurée par un indice, pas par l'usage réel ; tendances déjà différentes avant l'IA générative (les auteurs appellent à la prudence) ; effet moyen sur toute la période faible ; un seul pays.",
+  "statut": "acquis",
+  "quanti": [
+   {
+    "grandeur": "emploi des 22-25 ans très exposés, relatif aux moins exposés",
+    "valeur": -5.5,
+    "unite": "%",
+    "territoire": "Suède",
+    "periode": "début 2025",
+    "nature": "estimation",
+    "passage": "reaching 5.5 per cent by"
+   }
+  ],
+  "passages": [
+   "reaching 5.5 per cent by",
+   "the broad decline in postings since 2022 aligns with monetary tightening rather than AI"
+  ],
+  "scenarios": [
+   [
+    "SC-112",
+    "renforce",
+    "Recul relatif des 22-25 ans des métiers exposés."
+   ],
+   [
+    "SC-134",
+    "nuance",
+    "La composition par âge change sans baisse de la demande globale ; la chute des offres coïncide avec la hausse des taux."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-112",
+    "champ": "signals",
+    "fr": "2026-03-16 · Suède (registres, document de travail) : début 2025, chez un même employeur, l'emploi des 22-25 ans des métiers très exposés à l'IA avait reculé de 5,5 % par rapport aux métiers moins exposés. Les auteurs ne voient pas de baisse de la demande globale de travail. Limites : non relu par les pairs ; des écarts existaient déjà avant l'IA générative.",
+    "en": "2026-03-16 · Sweden (registers, working paper): by early 2025, within the same employers, employment of 22–25-year-olds in highly AI-exposed occupations had fallen 5.5% relative to less exposed occupations. The authors see no drop in overall labour demand. Limits: not peer-reviewed; gaps already existed before generative AI."
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "Manquaient « chez le même employeur », « début 2025 », la comparaison avec les moins exposés et la limite sur les tendances antérieures. « Demande ne baisse pas du fait de l'IA » reformulé."
+ },
+ {
+  "n": 105,
+  "texte": "src-105.txt",
+  "url": "https://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195800.html",
+  "titre": "中央经济工作会议在北京举行",
+  "auteurs": "新华社 / 人民日报",
+  "institutions": "Parti communiste chinois et Conseil des affaires de l'État (conférence centrale de travail économique)",
+  "date_publication": "2026-12-11 (conférence des 9-10/12)",
+  "type": "orientation politique officielle",
+  "langue": "chinois",
+  "perimetre_geographique": "Chine",
+  "methodologie": "Communiqué officiel.",
+  "conclusions": "[position officielle] Parmi les priorités 2027 : renforcer le suivi, l'évaluation et la réponse aux effets de l'IA sur l'emploi. Aucun chiffre ni mesure d'effet.",
+  "limites": "Orientation, sans budget ni dispositif détaillé.",
+  "statut": "acquis",
+  "quanti": [],
+  "passages": [
+   "加强对人工智能就业影响的监测评估和有效应对"
+  ],
+  "scenarios": [
+   [
+    "SC-130",
+    "documente",
+    "L'effet de l'IA sur l'emploi entre dans les orientations économiques officielles."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-130",
+    "champ": "signals",
+    "fr": "2026-12-11 · Chine : la conférence centrale de travail économique demande pour 2027 de renforcer le suivi, l'évaluation et la réponse aux effets de l'IA sur l'emploi. C'est une orientation, sans budget ni mesure détaillée.",
+    "en": "2026-12-11 · China: the Central Economic Work Conference calls for stronger monitoring, assessment and response to AI's impact on employment in 2027. A policy direction, with no budget or detailed measure."
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "« Évaluation » omise ; préciser que ce n'est pas une mesure appliquée. Lien ramené à « documente » (orientation d'un parti, sans effet constaté)."
+ },
+ {
+  "n": 106,
+  "texte": "src-106.txt",
+  "url": "https://www.nber.org/papers/w36146",
+  "titre": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence",
+  "auteurs": "Christopher Campos, Eric Chyn, Ryan Lee, John Singleton",
+  "institutions": "NBER",
+  "date_publication": "2026-12",
+  "type": "document de travail",
+  "langue": "anglais",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Différences de différences échelonnées : adoption par les districts de plateformes d'IA pour enseignants, liée aux résultats scolaires.",
+  "conclusions": "[estimé] +0,066 écart-type en maths et anglais après deux ans ; +0,136 au collège. | [auteurs] Coût de quelques dollars par élève.",
+  "limites": "Non relu par les pairs ; adoption non aléatoire ; outils pour enseignants, pas pour élèves. Résumé lu.",
+  "statut": "acquis (résumé)",
+  "quanti": [
+   {
+    "grandeur": "gain de résultats scolaires après deux ans",
+    "valeur": 0.066,
+    "unite": "écart-type",
+    "territoire": "États-Unis",
+    "periode": "deux ans après adoption",
+    "nature": "estimation",
+    "passage": "0.066 standard deviations"
+   }
+  ],
+  "passages": [
+   "with gains reaching 0.066 standard deviations two years after adoption.",
+   "the estimated effect is 0.136 standard deviations after two years."
+  ],
+  "scenarios": [
+   [
+    "SC-080",
+    "nuance",
+    "Gain modeste en passant par les enseignants, ce qui n'est pas un tuteur pour chaque élève."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-080",
+    "champ": "signals",
+    "fr": "2026-12 · NBER (États-Unis, document de travail) : dans les districts qui adoptent une IA destinée aux enseignants, les résultats en maths et en anglais sont estimés en hausse de 0,066 écart-type après deux ans (0,136 au collège), un gain modeste. Limites : non relu par les pairs, adoption non tirée au sort.",
+    "en": "2026-12 · NBER (US, working paper): in districts adopting AI for teachers, maths and English scores are estimated to rise by 0.066 SD after two years (0.136 in middle school), a modest gain. Limits: not peer-reviewed, adoption not randomised."
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "Estimation présentée comme un fait causal ; gain modeste, non relu, adoption non aléatoire à dire. SC-128 retiré : le résumé ne compare pas avec les outils pour élèves."
+ },
+ {
+  "n": 107,
+  "texte": "src-107.txt",
+  "url": "https://www.arcom.fr/sites/default/files/2026-06/Arcom-Barometre-audience-services-intelligence-artificielle-1ere-edition_0.pdf",
+  "titre": "Baromètre d'audience des services d'intelligence artificielle, 1re édition",
+  "auteurs": "Arcom",
+  "institutions": "Arcom",
+  "date_publication": "2026-06",
+  "type": "étude d'une autorité publique",
+  "langue": "français",
+  "perimetre_geographique": "France",
+  "methodologie": "Mesure d'audience internet Médiamétrie Netratings.",
+  "conclusions": "[observé] 33 millions de visiteurs uniques de services d'IA en avril 2026 (56,6 % de la population). | [observé] 76 % des 12-17 ans en ont visité un ; un compagnon IA est leur deuxième site d'IA en 2025.",
+  "limites": "Audience de sites, ni fréquence d'usage utile ni effet.",
+  "statut": "acquis (synthèse lue)",
+  "quanti": [
+   {
+    "grandeur": "mineurs de 12-17 ans ayant visité un service d'IA",
+    "valeur": 76,
+    "unite": "%",
+    "territoire": "France",
+    "periode": "avril 2026",
+    "nature": "mesure d'audience",
+    "passage": "76 % d’entre eux ont visité un service"
+   }
+  ],
+  "passages": [
+   "33 millions de visiteurs\nuniques en avril 2026, soit 56,6 % de la population française",
+   "76 % d’entre eux ont visité un service\nd’IA"
+  ],
+  "scenarios": [
+   [
+    "SC-075",
+    "documente",
+    "Présence d'un compagnon IA parmi les services les plus consultés par les mineurs."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-075",
+    "champ": "signals",
+    "fr": "2026-06 · Arcom (France) : chez les 12-17 ans, le deuxième site d'IA le plus consulté en 2025 était un compagnon IA ; en avril 2026, 76 % d'entre eux ont visité un service d'IA, tous types confondus. Limite : mesure d'audience, qui ne dit rien de la relation créée ni de ses effets.",
+    "en": "2026-06 · Arcom (France): among 12–17-year-olds, the second most visited AI site in 2025 was an AI companion; in April 2026, 76% of them visited an AI service of any kind. Limit: audience data, which says nothing about the relationship formed or its effects."
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "Préciser que c'est une audience (ni relation ni effet mesurés) et que les 76 % visent tous les services d'IA, pas les compagnons. SC-076 retiré : rien sur la santé mentale."
+ },
+ {
+  "n": 109,
+  "texte": "src-109.txt",
+  "url": "https://forecastingresearch.org/near-term-xpt-accuracy",
+  "titre": "Assessing Near-Term Accuracy in the Existential Risk Persuasion Tournament",
+  "auteurs": "Kučinskas | Rosenberg | … | Tetlock | Karger",
+  "institutions": "Forecasting Research Institute",
+  "date_publication": "2025-09-02",
+  "type": "évaluation de prévisions (document de travail)",
+  "langue": "anglais",
+  "perimetre_geographique": "international",
+  "methodologie": "Tournoi de 2022 (169 participants) ; 38 questions de court terme résolues à la mi-2025.",
+  "conclusions": "[mesuré] Superprévisionnistes et experts ont sous-estimé les progrès de l'IA ; aucune corrélation significative entre justesse à court terme et prévisions de risque existentiel à long terme.",
+  "limites": "Ne mesure pas le risque lui-même ; 38 questions ; tournoi antérieur à ChatGPT.",
+  "statut": "page de synthèse lue ; PDF non lu",
+  "quanti": [
+   {
+    "grandeur": "participants au tournoi",
+    "valeur": 169,
+    "unite": "personnes",
+    "territoire": "international",
+    "periode": "juin-octobre 2022",
+    "nature": "mesuré",
+    "passage": "we convened 169 people to participate"
+   },
+   {
+    "grandeur": "questions résolues analysées",
+    "valeur": 38,
+    "unite": "questions",
+    "territoire": "international",
+    "periode": "mi-2025",
+    "nature": "mesuré",
+    "passage": "accuracy on 38 near-term questions that resolved by mid-2025"
+   }
+  ],
+  "passages": [
+   "there was no statistically significant correlation between near-term accuracy and long-term existential risk forecasts",
+   "both groups underestimating AI progress"
+  ],
+  "scenarios": [
+   [
+    "SC-097",
+    "nuance",
+    "La justesse à court terme ne dit pas quelle prévision de catastrophe croire."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-097",
+    "champ": "counterevidence",
+    "fr": "2026-12-25 · Prévisions vérifiées : sur 38 questions arrivées à échéance, la justesse à court terme des participants n'a pas de lien statistique avec le risque existentiel qu'ils annoncent. Elle n'aide donc pas à choisir quel chiffre croire. Experts et « superprévisionnistes » avaient tous deux sous-estimé les progrès de l'IA. — Forecasting Research Institute (02/09/2025)",
+    "en": "2026-12-25 · Checked forecasts: across 38 questions that have now resolved, participants' short-term accuracy shows no statistical link with the existential risk they forecast. So it does not help decide whose figure to believe. Experts and superforecasters had both underestimated AI progress. — Forecasting Research Institute (02/09/2025)"
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "Phrase fausse ou incompréhensible (« ne se départagent sur le long terme ») : le résultat est l'absence de lien entre justesse à court terme et risque annoncé. Conclusion éditoriale reformulée. Effectifs retirés des mesures (méthode, pas résultat)."
+ },
+ {
+  "n": 110,
+  "texte": "src-110.txt",
+  "url": "https://arxiv.org/abs/2509.15541",
+  "titre": "Stress Testing Deliberative Alignment for Anti-Scheming Training",
+  "auteurs": "Schoen et al.",
+  "institutions": "Apollo Research | OpenAI (prépublication)",
+  "date_publication": "2025-09",
+  "type": "expériences d'évaluation (prépublication)",
+  "langue": "anglais",
+  "perimetre_geographique": "laboratoire",
+  "methodologie": "26 évaluations hors distribution (plus de 180 environnements) avant et après entraînement anti-manigance.",
+  "conclusions": "[mesuré] Les actions cachées passent de 13 % à 0,4 % pour OpenAI o3, sans disparaître.",
+  "limites": "Prépublication, co-signée par le développeur du modèle ; les modèles se savent souvent évalués, une partie de la baisse peut venir de là.",
+  "statut": "résumé lu (arXiv)",
+  "quanti": [
+   {
+    "grandeur": "taux d'actions cachées d'o3 après entraînement",
+    "valeur": 0.4,
+    "unite": "% (contre 13 %)",
+    "territoire": "évaluations en laboratoire",
+    "periode": "2025",
+    "nature": "mesuré",
+    "passage": "deliberative alignment reduces covert action rates (OpenAI o3: 13%->0.4%)"
+   }
+  ],
+  "passages": [
+   "but does not fully eliminate them",
+   "we cannot exclude that the observed reductions in covert action rates are at least partially driven by situational awareness"
+  ],
+  "scenarios": [
+   [
+    "SC-098",
+    "nuance",
+    "Un entraînement réduit fortement un comportement caché en test, sans le supprimer."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-098",
+    "champ": "counterevidence",
+    "fr": "2026-12-25 · Mesuré en test : un entraînement ciblé fait passer les actions cachées d'un modèle (OpenAI o3) de 13 % à 0,4 %. Limites : elles ne disparaissent pas, et le modèle devine souvent qu'il est évalué, ce qui peut expliquer une partie de la baisse. — Apollo Research et OpenAI, prépublication (09/2025)",
+    "en": "2026-12-25 · Measured in tests: targeted training cut a model's covert actions (OpenAI o3) from 13% to 0.4%. Limits: they do not disappear, and the model often senses it is being evaluated, which may explain part of the drop. — Apollo Research and OpenAI, preprint (09/2025)"
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "Chiffres et limites conformes au résumé ; bien placé en contre-élément."
+ },
+ {
+  "n": 111,
+  "texte": "src-111.txt",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary",
+  "titre": "Digital News Report 2026 : synthèse (paiement de l'information)",
+  "auteurs": "Reuters Institute",
+  "institutions": "Reuters Institute, université d'Oxford",
+  "date_publication": "2026-06",
+  "type": "enquête annuelle",
+  "langue": "anglais",
+  "perimetre_geographique": "20 pays pour le paiement",
+  "methodologie": "Enquête en ligne ; « panier » de 20 pays où les murs payants sont courants.",
+  "conclusions": "[mesuré, déclaratif] La part de répondants payant pour de l'information en ligne reste à peu près stable : 17 % contre 18 % en 2025.",
+  "limites": "Déclaratif ; stagnation et non croissance ; recul de 4 points aux États-Unis ; ne mesure ni les recettes ni l'effet de l'IA.",
+  "statut": "synthèse lue en source primaire",
+  "quanti": [
+   {
+    "grandeur": "part des répondants payant pour de l'information en ligne",
+    "valeur": 17,
+    "unite": "% (18 % en 2025)",
+    "territoire": "20 pays",
+    "periode": "2026",
+    "nature": "mesuré",
+    "passage": "the percentage of people paying for news stayed roughly the same at 17% (compared to 18% in 2025)"
+   }
+  ],
+  "passages": [
+   "there is little change in the overall proportion of respondents who say they are paying for news"
+  ],
+  "scenarios": [
+   [
+    "SC-113",
+    "nuance",
+    "Le paiement des lecteurs ne s'effondre pas, mais ne croît plus."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-113",
+    "champ": "counterevidence",
+    "fr": "2026-12-25 · Contre-point : dans un ensemble de 20 pays où l'information en ligne payante est courante, 17 % des répondants disent payer (18 % en 2025). Cela ne s'effondre pas, mais ne progresse plus, avec un recul de 4 points aux États-Unis. Déclaratif. — Reuters Institute, Digital News Report 2026",
+    "en": "2026-12-25 · Counterpoint: across a set of 20 countries where paid online news is common, 17% of respondents say they pay (18% in 2025). It is not collapsing, but it is no longer growing, with a 4-point fall in the United States. Self-reported. — Reuters Institute, Digital News Report 2026"
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "Préciser le panier de 20 pays ; retirer la note interne des limites (table publique) ; la mesure est déclarative."
+ },
+ {
+  "n": 112,
+  "texte": "src-112.txt",
+  "url": "https://threatlabs.netskope.com/reports/2026/cloud-and-threat-report-2026",
+  "titre": "Cloud and Threat Report: 2026",
+  "auteurs": "Netskope Threat Labs",
+  "institutions": "Netskope (éditeur de sécurité)",
+  "date_publication": "2026-01",
+  "type": "mesure d'usage par un éditeur",
+  "langue": "anglais",
+  "perimetre_geographique": "clients de Netskope",
+  "methodologie": "Données d'usage anonymisées de la plateforme, du 1er octobre 2024 au 31 octobre 2025.",
+  "conclusions": "[mesuré] La part des utilisateurs d'IA passant par un compte personnel tombe de 78 % à 47 % ; les comptes gérés par l'organisation passent de 25 % à 62 %.",
+  "limites": "Éditeur intéressé ; clients équipés d'un outil de contrôle, non représentatifs ; près d'un utilisateur sur deux reste sur compte personnel ; les deux parts se recouvrent (usage des deux types de comptes : de 4 % à 9 %).",
+  "statut": "rapport lu en source primaire",
+  "quanti": [
+   {
+    "grandeur": "utilisateurs d'IA sur applications personnelles",
+    "valeur": 47,
+    "unite": "% (78 % un an plus tôt)",
+    "territoire": "organisations clientes",
+    "periode": "oct. 2024 - oct. 2025",
+    "nature": "mesuré",
+    "passage": "the percentage of AI users who use personal AI apps fell from 78% to 47%"
+   },
+   {
+    "grandeur": "utilisateurs sur comptes gérés par l'organisation",
+    "valeur": 62,
+    "unite": "% (25 % un an plus tôt)",
+    "territoire": "organisations clientes",
+    "periode": "oct. 2024 - oct. 2025",
+    "nature": "mesuré",
+    "passage": "organization-managed accounts has climbed from 25% to 62%"
+   }
+  ],
+  "passages": [
+   "this behavior is shifting in the right direction"
+  ],
+  "scenarios": [
+   [
+    "SC-137",
+    "nuance",
+    "L'usage officieux recule là où l'organisation fournit un accès."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-137",
+    "champ": "counterevidence",
+    "fr": "2026-12-25 · Chez les organisations clientes d'un éditeur de sécurité, la part des utilisateurs d'IA passant par des applications personnelles est tombée de 78 % à 47 % en un an, et celle utilisant des comptes gérés par l'employeur est montée de 25 % à 62 %. Limites : éditeur intéressé, clients non représentatifs, près d'un sur deux utilise encore un compte personnel ; ne mesure pas les analyses cachées de personnes. — Netskope, Cloud and Threat Report 2026",
+    "en": "2026-12-25 · Among a security vendor's client organisations, the share of AI users on personal apps fell from 78% to 47% in a year, while the share using employer-managed accounts rose from 25% to 62%. Limits: interested vendor, non-representative clients, nearly half still use personal accounts; it does not measure hidden analysis of people. — Netskope, Cloud and Threat Report 2026"
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "Recoupement des deux parts à chiffrer (4 % à 9 %) ; la date est vérifiable (05/01/2026) ; préciser que la mesure ne porte pas sur les usages cachés d'inférence."
+ },
+ {
+  "n": 113,
+  "texte": "src-113.txt",
+  "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-09/Ipsos_Sep%2025_AAI%20Tracker_Wave%203_Data%20Tables_Public.pdf",
+  "titre": "What the UK thinks about AI : tableaux de résultats, vague 3",
+  "auteurs": "Ipsos | Tony Blair Institute",
+  "institutions": "Ipsos UK",
+  "date_publication": "2025-09-22",
+  "type": "sondage sur échantillon probabiliste (tableaux)",
+  "langue": "anglais",
+  "perimetre_geographique": "Royaume-Uni",
+  "methodologie": "3 727 personnes de 16 ans et plus (panel Ipsos KnowledgePanel), du 30 mai au 4 juin 2025 ; croisement par fréquence d'usage personnel de l'IA (tableau 40).",
+  "conclusions": "[mesuré, déclaratif] L'IA est vue comme un risque pour la société par 56 % de ceux qui ne l'utilisent jamais à titre personnel, 26 % des utilisateurs hebdomadaires, 45 % en tout.",
+  "limites": "Corrélation : ceux qui se méfient utilisent peut-être moins, la cause n'est pas établie ; ne teste aucune action de prise en charge ; un seul pays, mi-2025.",
+  "statut": "tableaux PDF lus (colonnes du tableau 40)",
+  "quanti": [
+   {
+    "grandeur": "jamais utilisateurs voyant l'IA comme un risque pour la société",
+    "valeur": 56,
+    "unite": "% (26 % chez les utilisateurs hebdomadaires)",
+    "territoire": "Royaume-Uni",
+    "periode": "mai-juin 2025",
+    "nature": "mesuré",
+    "passage": "On balance, do you see AI as more of an opportunity or a risk for the following? -UK society"
+   }
+  ],
+  "passages": [
+   "On balance, do you see AI as more of an opportunity or a risk for the following? -UK society"
+  ],
+  "scenarios": [
+   [
+    "SC-138",
+    "nuance",
+    "La défiance est nettement plus faible chez ceux qui utilisent l'IA, sans preuve de causalité."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-138",
+    "champ": "counterevidence",
+    "fr": "2026-12-25 · Royaume-Uni : l'IA est vue comme un risque pour la société par 56 % de ceux qui ne l'utilisent jamais à titre personnel, contre 26 % des utilisateurs hebdomadaires. La familiarité va de pair avec moins de défiance. Limite : corrélation, la cause peut jouer dans les deux sens. — Ipsos pour le Tony Blair Institute, 3 727 personnes de 16 ans et plus (22/09/2025)",
+    "en": "2026-12-25 · United Kingdom: AI is seen as a risk to society by 56% of those who never use it in their personal life, against 26% of weekly users. Familiarity goes with less distrust. Limit: correlation; causation may run both ways. — Ipsos for the Tony Blair Institute, 3,727 people aged 16+ (22/09/2025)"
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "Échantillon : 16 ans et plus, pas « adultes » ; préciser « à titre personnel » ; sondage déclaratif."
+ },
+ {
+  "n": 114,
+  "texte": "src-114.txt",
+  "url": "https://bfi.uchicago.edu/wp-content/uploads/2025/04/BFI_WP_2025-56-1.pdf",
+  "titre": "Large Language Models, Small Labor Market Effects",
+  "auteurs": "Humlum | Vestergaard",
+  "institutions": "Becker Friedman Institute, université de Chicago",
+  "date_publication": "2025-04",
+  "type": "enquête reliée à des registres (document de travail)",
+  "langue": "anglais",
+  "perimetre_geographique": "Danemark",
+  "methodologie": "Salariés de 11 métiers exposés ; comparaison selon les initiatives de l'employeur.",
+  "conclusions": "[mesuré, déclaratif] L'adoption passe de 47 % à 83 % quand l'employeur encourage ; l'écart femmes-hommes tombe de 11,9 à 5 points.",
+  "limites": "Comparaison observationnelle, pas un tirage au sort ; réponses déclaratives (enquêtes 2023-2024) ; adoption n'est pas maîtrise ; un seul pays.",
+  "statut": "document de travail lu en source primaire (version d'avril 2025)",
+  "quanti": [
+   {
+    "grandeur": "taux d'adoption d'un salarié type avec encouragement de l'employeur",
+    "valeur": 83,
+    "unite": "% (47 % sans)",
+    "territoire": "Danemark",
+    "periode": "2024",
+    "nature": "mesuré",
+    "passage": "nearly doubling take-up rates for the typical\nworker from 47% to 83%"
+   },
+   {
+    "grandeur": "écart d'adoption femmes-hommes avec encouragement",
+    "valeur": 5,
+    "unite": "points (11,9 sans)",
+    "territoire": "Danemark",
+    "periode": "2024",
+    "nature": "mesuré",
+    "passage": "the gender gap in chatbot adoption shrinks from 11.9 to 5 percentage\npoints"
+   }
+  ],
+  "passages": [
+   "firm-provided training programs are particularly effective"
+  ],
+  "scenarios": [
+   [
+    "SC-142",
+    "nuance",
+    "L'employeur peut aider les personnes à suivre, au moins pour l'usage."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-142",
+    "champ": "counterevidence",
+    "fr": "2026-12-25 · Danemark, 11 métiers exposés : quand l'employeur encourage l'usage, l'adoption déclarée passe de 47 % à 83 % et l'écart femmes-hommes de 11,9 à 5 points. L'employeur peut donc peser sur la diffusion. Limites : comparaison non tirée au sort ; utiliser n'est ni maîtriser ni comprendre. — Humlum et Vestergaard, BFI (04/2025)",
+    "en": "2026-12-25 · Denmark, 11 exposed occupations: when employers encourage use, reported adoption rises from 47% to 83% and the gender gap shrinks from 11.9 to 5 points. So employers can affect how AI spreads. Limits: not randomised; using is neither mastering nor understanding. — Humlum and Vestergaard, BFI (04/2025)"
+   }
+  ],
+  "lecture": "primaire",
+  "relecture": "« L'écart de rythme n'est pas fixe » surinterprète : l'adoption n'est pas la compréhension. Données déclaratives ; note interne retirée des limites."
+ }
+]

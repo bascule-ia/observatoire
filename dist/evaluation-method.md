@@ -1864,7 +1864,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 **À surveiller** · Mécanisme de risque.
 
 - **Plausibilité et conditions :** Des modèles d'IA trouvent des faiblesses mathématiques dans une partie de la cryptographie à clé publique en usage ; si elles deviennent exploitables, secrets passés, certificats et matériel non modifiable sont exposés.
-- **Objection ou limite :** Déclaratif : ni l'algorithme, ni la méthode, ni le coût d'attaque ne sont publiés ; l'État américain juge la menace ni immédiate ni généralisée ; les standards post-quantiques ne sont pas touchés.
+- **Objection ou limite :** Déclaratif : ni l'algorithme, ni la méthode, ni le coût d'attaque ne sont publiés ; l'État américain juge qu'il n'y a pas de menace à la fois immédiate et généralisée ; les standards post-quantiques ne sont pas touchés.
 - **Conséquences et décision :** Inventorier ses dépendances cryptographiques et accélérer la migration post-quantique, sans annoncer la fin du chiffrement.
 - **Signal proposé :** Nom de l'algorithme touché, attaque démontrée publiquement, ou part des connexions et certificats passés au post-quantique.
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
