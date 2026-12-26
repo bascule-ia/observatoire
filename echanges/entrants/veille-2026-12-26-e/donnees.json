@@ -1,0 +1,280 @@
+[
+ {
+  "texte": "monde-sud-01.txt",
+  "url": "https://www.imf.org/-/media/files/publications/reo/apd/2026/october/english/ch2.pdf",
+  "titre": "Regional Economic Outlook Asia and Pacific, October 2026, ch. 2: Labor Markets in Asia: Challenges and Opportunities in the AI Era (doi 10.5089/9798229030120.086)",
+  "auteurs": "Sakai Ando, Divya Kirti (responsables), avec Willa Lin",
+  "institutions": "Fonds monétaire international",
+  "date_publication": "2026-10",
+  "type": "chapitre de rapport d'institution internationale",
+  "langue": "anglais",
+  "perimetre_geographique": "19 économies d'Asie-Pacifique",
+  "methodologie": "Analyse de 40 millions d'offres d'emploi en ligne (jusqu'en avril 2026) : professions plus exposées à l'IA comparées aux moins exposées, avant et après le lancement de ChatGPT.",
+  "conclusions": "[observé, offres d'emploi] La demande des employeurs a reculé de près de 10 % dans les professions les plus exposées à l'IA par rapport aux moins exposées. | [observé] Ce recul semble s'être stabilisé ; la demande de compétences en IA monte. | [observé] Environ 6 % des entreprises en Asie demandent des compétences en IA dans leurs offres.",
+  "limites": "Offres en ligne, pas des embauches ni des emplois ; écart relatif, pas une baisse totale de l'emploi. Les effets par pays de la figure 2.11 sont des extrapolations.",
+  "statut": "acquis (chapitre lu)",
+  "quanti": [
+   {
+    "grandeur": "demande des employeurs, professions plus exposées à l'IA par rapport aux moins exposées",
+    "valeur": -10,
+    "unite": "% (« nearly », près de)",
+    "territoire": "19 économies d'Asie-Pacifique",
+    "periode": "depuis le lancement de ChatGPT, données jusqu'à avril 2026",
+    "nature": "observé (offres en ligne), estimation",
+    "passage": "Employer demand has fallen by nearly 10 percent in occupations more exposed to AI relative to less-exposed occupations."
+   }
+  ],
+  "passages": [
+   "Employer demand has fallen by nearly 10 percent in occupations more exposed to AI relative to less-exposed occupations.",
+   "However, this impact appears to have stabilized even as AI capabilities have improved rapidly,",
+   "Drawing on 40 million online job postings across 19 Asian",
+   "Indeed, demand is rising for workers with AI"
+  ],
+  "scenarios": [
+   [
+    "SC-134",
+    "renforce",
+    "Moins d'offres dans les professions exposées."
+   ],
+   [
+    "SC-129",
+    "nuance",
+    "Un écart est déjà visible dans les offres en Asie ; SC-129 porte sur la structure des métiers aux États-Unis."
+   ],
+   [
+    "SC-135",
+    "nuance",
+    "Inde, Indonésie et Philippines : protégées pour l'instant selon le FMI, effet faible dans les économies à bas revenu."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-134",
+    "champ": "signals",
+    "fr": "2026-10 · FMI (40 millions d'offres en ligne, 19 économies d'Asie-Pacifique, jusqu'en avril 2026) : depuis ChatGPT, la demande des employeurs a reculé de près de 10 % dans les professions les plus exposées à l'IA par rapport aux moins exposées. Écart relatif estimé sur des offres, pas une perte d'emplois mesurée.",
+    "en": "2026-10 · IMF (40 million online job postings, 19 Asia-Pacific economies, up to April 2026): since ChatGPT, employer demand has fallen by nearly 10 percent in more AI-exposed occupations relative to less-exposed ones. An estimated relative gap in postings, not a measured job loss."
+   },
+   {
+    "sc": "SC-134",
+    "champ": "counterevidence",
+    "fr": "2026-10 · FMI (Asie-Pacifique) : ce recul semble s'être stabilisé alors que les capacités de l'IA ont progressé, et la demande de compétences en IA monte.",
+    "en": "2026-10 · IMF (Asia-Pacific): the decline appears to have stabilized even as AI capabilities improved, and demand for AI skills is rising."
+   }
+  ],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "monde-sud-02.txt",
+  "url": "https://thedocs.worldbank.org/en/doc/d8eea349d4dd72bf141c42beb3b2b129-0070062026/original/EAPEU-Oct-2026.pdf",
+  "titre": "East Asia and Pacific Economic Update, October 2026 (rapport complet)",
+  "auteurs": "Banque mondiale",
+  "institutions": "Banque mondiale",
+  "date_publication": "2026-10",
+  "type": "rapport semestriel régional",
+  "langue": "anglais",
+  "perimetre_geographique": "Asie de l'Est et Pacifique (analyse des offres : Cambodge, Malaisie, Mongolie, Philippines, Thaïlande, face à 42 pays à haut revenu)",
+  "methodologie": "Offres d'emploi en ligne (Lightcast), T1 2018 au T2 2025 ; étude d'événement autour de ChatGPT pour le Cambodge, la Malaisie, la Mongolie, les Philippines et la Thaïlande, comparés à 42 pays à haut revenu. Compétences IA : neuf économies, mars 2025 à avril 2026.",
+  "conclusions": "[observé, offres jusqu'au T2 2025] Pas de recul discernable des offres pour les emplois automatisables par l'IA dans les économies émergentes étudiées, contrairement aux économies avancées (-5,8 % en moyenne en écart relatif). | [observé] Environ 1 % des offres des économies émergentes de la région demandent des compétences en IA (6 % à Singapour).",
+  "limites": "Non causal (dit par le rapport). Offres en ligne jusqu'à mi-2025 ; la Banque juge que l'absence d'effet concorde avec une adoption plus faible. Même constat que le communiqué DOC-VEI-0106, déjà en signal de SC-129.",
+  "statut": "acquis (passages sur l'IA lus)",
+  "quanti": [
+   {
+    "grandeur": "offres d'emploi, professions automatisables au-dessus de la médiane par rapport à celles en dessous",
+    "valeur": -5.8,
+    "unite": "%",
+    "territoire": "économies avancées",
+    "periode": "depuis ChatGPT, données jusqu'au T2 2025",
+    "nature": "observé (offres), non causal",
+    "passage": "So far, online job postings show no discernible decline in AI-automatable jobs in EAP, whereas in advanced economies postings in occupations with above-median AI automatability have fallen by an average of 5.8 percent relative to those below the median since ChatGPT’s release"
+   },
+   {
+    "grandeur": "offres en ligne demandant des compétences liées à l'IA (environ)",
+    "valeur": 1,
+    "unite": "%",
+    "territoire": "économies émergentes d'Asie de l'Est et Pacifique",
+    "periode": "mars 2025 - avril 2026",
+    "nature": "observé (offres)",
+    "passage": "About 1 percent of online job postings in EMDEs in the region require AI-related skills, compared with 6 percent in Singapore and 2–3 percent in Poland and India."
+   }
+  ],
+  "passages": [
+   "So far, online job postings show no discernible decline in AI-automatable jobs in EAP, whereas in advanced economies postings in occupations with above-median AI automatability have fallen by an average of 5.8 percent relative to those below the median since ChatGPT’s release",
+   "The estimates of the impact of AI on jobs cannot be interpreted as causal",
+   "About 1 percent of online job postings in EMDEs in the region require AI-related skills, compared with 6 percent in Singapore and 2–3 percent in Poland and India."
+  ],
+  "scenarios": [
+   [
+    "SC-129",
+    "renforce",
+    "Pas de recul discernable dans les offres des pays émergents de la région (déjà porté par DOC-VEI-0106)."
+   ],
+   [
+    "SC-134",
+    "nuance",
+    "Recul relatif vu dans les économies avancées, pas dans les pays émergents étudiés."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-134",
+    "champ": "counterevidence",
+    "fr": "2026-10 · Banque mondiale (offres en ligne jusqu'au 2e trimestre 2025) : pas de recul discernable des offres pour les emplois automatisables par l'IA au Cambodge, en Malaisie, en Mongolie, aux Philippines et en Thaïlande, ce qui concorde avec une adoption plus faible ; dans les économies avancées, le recul relatif est de 5,8 % en moyenne. Analyse non causale.",
+    "en": "2026-10 · World Bank (online postings up to Q2 2025): no discernible decline in postings for AI-automatable jobs in Cambodia, Malaysia, Mongolia, the Philippines and Thailand, consistent with lower AI adoption; in advanced economies the relative fall averages 5.8 percent. Not causal."
+   }
+  ],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "monde-sud-03.txt",
+  "url": "https://doi.org/10.21203/rs.3.rs-11408706/v1",
+  "titre": "Profiles of generative AI chatbot use for schoolwork and achievement among Indonesian 15-year-olds: A latent class and multilevel analysis of PISA 2025 data",
+  "auteurs": "Umar Yeni Suyanto; Nur Rahmi Akbarini; Febrika Yogie Hermanto; Indra Febrianto; Dilla Octavianingrum",
+  "institutions": "Universitas Negeri Yogyakarta et autres universités indonésiennes",
+  "date_publication": "2026-10-20",
+  "type": "prépublication (Research Square)",
+  "langue": "anglais",
+  "perimetre_geographique": "Indonésie",
+  "methodologie": "Données PISA 2025 : 14 168 élèves de 15 ans, 419 écoles ; profils d'usage déclaré et modèles à deux niveaux (12 695 élèves dans les modèles).",
+  "conclusions": "[observé, corrélation] Les utilisateurs intensifs n'ont pas de résultats significativement différents, en sciences et en lecture, de ceux des utilisateurs « sélectifs » (surtout pour apprendre). | [observé, corrélation] Les rares utilisateurs ont environ 7 points de moins (0,1 écart-type) que les sélectifs, à milieu contrôlé ; cela peut venir d'une sélection.",
+  "limites": "Prépublication non relue ; transversal, usage déclaré, aucune causalité ; écart des rares utilisateurs non significatif dans une vérification de robustesse.",
+  "statut": "acquis (PDF lu en partie)",
+  "quanti": [
+   {
+    "grandeur": "écart de score des rares utilisateurs face aux utilisateurs sélectifs (environ)",
+    "valeur": -7,
+    "unite": "points PISA",
+    "territoire": "Indonésie",
+    "periode": "2025",
+    "nature": "observé, corrélation",
+    "passage": "rare users scored about 7 points (0.1 standard deviation) lower than selective users in"
+   }
+  ],
+  "passages": [
+   "We analyzed data from the 2025 cycle of the Programme for International Student Assessment for 14,168 Indonesian",
+   "Intensive chatbot use was not associated with lower achievement among Indonesian 15-year-olds.",
+   "rare users scored about 7 points (0.1 standard deviation) lower than selective users in",
+   "The cross-sectional design and self-reported use"
+  ],
+  "scenarios": [
+   [
+    "SC-128",
+    "nuance",
+    "Pas d'écart associé à l'usage intensif face à l'usage sélectif ; étude non causale."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-128",
+    "champ": "counterevidence",
+    "fr": "2026-10-20 · Indonésie, PISA 2025, élèves de 15 ans (prépublication) : à milieu contrôlé, les utilisateurs intensifs de chatbots pour le travail scolaire n'ont pas de résultats significativement différents, en sciences et en lecture, de ceux qui s'en servent de façon sélective, surtout pour apprendre. Corrélation sur usage déclaré, pas un effet mesuré.",
+    "en": "2026-10-20 · Indonesia, PISA 2025, 15-year-olds (preprint): after background controls, intensive users of chatbots for schoolwork did not differ significantly in science or reading from selective users, who mainly use them to help them learn. A correlation on self-reported use, not a measured effect."
+   }
+  ],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "monde-centre-03.txt",
+  "url": "https://nafi.ru/polls/53-rossiyan-ne-boyatsya-chto-razvitie-ii-sdelaet-ikh-professiyu-nenuzhnoy/",
+  "titre": "53% россиян не боятся, что развитие ИИ сделает их профессию ненужной",
+  "auteurs": "Аналитический центр НАФИ",
+  "institutions": "НАФИ et Ingosstrakh (assureur, partenaire de l'étude)",
+  "date_publication": "2026-10-23",
+  "type": "sondage d'institut",
+  "langue": "russe",
+  "perimetre_geographique": "Russie",
+  "methodologie": "Sondage du 10 au 18 septembre 2026, 1 000 personnes de 18 ans et plus, panel en ligne de l'institut.",
+  "conclusions": "[déclaré] 51 % utilisent des services d'IA chaque jour ou plusieurs fois par semaine, 12 % pas du tout. | [déclaré] 76 % plutôt prêts à se fier à l'IA pour des tâches de travail et d'études ; pour un diagnostic médical, 31 % plutôt prêts et 55 % plutôt pas. | [déclaré] 53 % ne craignent pas que l'IA rende leur métier inutile, 36 % le craignent (27 % un peu, 9 % beaucoup). | [déclaré] Usage quotidien : 30 % chez les plus aisés, 18 % chez les bas revenus.",
+  "limites": "Panel en ligne de l'institut, 1 000 personnes ; étude avec un assureur ; une seule vague.",
+  "statut": "acquis (article de l'institut lu)",
+  "quanti": [],
+  "passages": [
+   "51% россиян используют сервисы с искусственным интеллектом каждый день или несколько раз в неделю",
+   "55% скорее не готовы доверять ему постановку диагнозов",
+   "Ежедневно используют сервисы с ИИ 30% наиболее обеспеченных против 18%"
+  ],
+  "scenarios": [
+   [
+    "SC-138",
+    "nuance",
+    "Confiance forte pour le travail et les études, faible pour le diagnostic médical."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-138",
+    "champ": "counterevidence",
+    "fr": "2026-10-23 · Russie (NAFI avec l'assureur Ingosstrakh, panel en ligne de 1 000 adultes, 10-18/09, déclaré) : 76 % plutôt prêts à se fier à l'IA pour des tâches de travail et d'études, mais 55 % plutôt pas pour un diagnostic médical ; 36 % craignent qu'elle rende leur métier inutile. Une seule vague : aucune évolution mesurée.",
+    "en": "2026-10-23 · Russia (NAFI with insurer Ingosstrakh, online panel of 1,000 adults, 10-18 September, self-reported): 76% are rather willing to trust AI for work and study tasks, but 55% are rather not willing to trust it with a medical diagnosis; 36% fear it will make their occupation unnecessary. A single wave: no trend measured."
+   }
+  ],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "monde-centre-06.txt",
+  "url": "https://www.gov.kz/org/prokuror/press/news/details/1292704?lang=ru",
+  "titre": "Мошенничество под видом трейдинга",
+  "auteurs": "Генеральная прокуратура Республики Казахстан",
+  "institutions": "Parquet général du Kazakhstan",
+  "date_publication": "2026-09-16",
+  "type": "communiqué d'une autorité publique",
+  "langue": "russe",
+  "perimetre_geographique": "Kazakhstan",
+  "methodologie": "Faits enregistrés par les autorités sur le dernier mois et demi ; définition du comptage non donnée.",
+  "conclusions": "[observé] 119 faits d'escroquerie au faux investissement enregistrés en un mois et demi ; le communiqué décrit l'emploi de vidéos hypertruquées de personnalités et de fausses plateformes « IA » pour recruter les victimes.",
+  "limites": "La part des 119 faits impliquant réellement une hypertrucage n'est pas détaillée ; pas de montant total ni de comparaison dans le temps.",
+  "statut": "acquis (communiqué lu)",
+  "quanti": [],
+  "passages": [
+   "создают дипфейк-видео со знаменитостями и фейковые ИИ-платформы",
+   "Только за последние полтора месяца по стране зарегистрировано 119 таких фактов."
+  ],
+  "scenarios": [
+   [
+    "SC-078",
+    "documente",
+    "Hypertrucages utilisés dans des escroqueries enregistrées."
+   ]
+  ],
+  "ajouts": [
+   {
+    "sc": "SC-078",
+    "champ": "signals",
+    "fr": "2026-09-16 · Kazakhstan (Parquet général) : 119 faits d'escroquerie au faux investissement enregistrés en un mois et demi. Le schéma décrit utilise des vidéos hypertruquées de personnalités et de fausses plateformes « IA » ; le communiqué ne dit pas combien de cas y recourent et ne donne pas de comparaison.",
+    "en": "2026-09-16 · Kazakhstan (Prosecutor General): 119 cases of fake-investment fraud recorded in a month and a half. The scheme described uses deepfake videos of public figures and fake “AI” platforms; the statement does not say how many cases involve them and gives no comparison."
+   }
+  ],
+  "lecture": "primaire"
+ },
+ {
+  "texte": "openai-ads-2026-10-21.txt",
+  "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries/",
+  "titre": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
+  "auteurs": "OpenAI",
+  "institutions": "OpenAI",
+  "date_publication": "2026-10-21",
+  "type": "annonce d'entreprise",
+  "langue": "anglais",
+  "perimetre_geographique": "89 pays (dont des marchés en Europe, Afrique, Asie et Amérique latine)",
+  "methodologie": "sans objet (annonce)",
+  "conclusions": "[déclaré par une entreprise] Publicité dans ChatGPT étendue à 26 pays de plus, soit 89 pays dans le monde ; plus de 100 000 annonceurs ont mené des campagnes. Annonces sur les offres Free et Go seulement.",
+  "limites": "Annonce de l'éditeur, non mesurée par un tiers. « 89 pays dans le monde » n'est pas la même grandeur que les « 31 pays européens » de DOC-VEI-0392.",
+  "statut": "acquis (page lue)",
+  "lecture": "primaire",
+  "scenarios": [],
+  "ajouts": [],
+  "passages": [
+   "over 100,000 advertisers have run campaigns on ChatGPT."
+  ],
+  "quanti": [
+   {
+    "grandeur": "Pays où la publicité dans ChatGPT est ouverte, monde",
+    "valeur": 89,
+    "unite": "pays",
+    "territoire": "monde",
+    "periode": "21 octobre 2026",
+    "nature": "déclaré par une entreprise",
+    "passage": "Today, we’re expanding ChatGPT Ads to 26 additional countries, extending availability to 89 countries worldwide."
+   }
+  ]
+ }
+]

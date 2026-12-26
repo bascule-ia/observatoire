@@ -70,6 +70,10 @@ def pct(x):
     return '' if x is None else f'{x:g} %'.replace('.', ',')
 
 
+def nombre(x):
+    return str(x).replace('.', ',') if isinstance(x, float) else x
+
+
 def page(ev, ctx, nav, pied):
     i = ev['id']
     df = ev.get('definition') or {}
@@ -156,7 +160,7 @@ def page(ev, ctx, nav, pied):
         h.append(f'<dt>Durée des effets</dt><dd>{e(ev.get("duree_des_effets") or "Non renseignée.")}</dd></dl>')
         if a.get('combien'):
             h.append('<h3>Grandeurs de référence</h3><ul>' + ''.join(
-                f'<li>{e(g.get("grandeur"))}' + (f' : <b>{e(g["valeur"])}</b> {e(g.get("unite"))}' if g.get('valeur') is not None else '')
+                f'<li>{e(g.get("grandeur"))}' + (f' : <b>{e(nombre(g["valeur"]))}</b> {e(g.get("unite"))}' if g.get('valeur') is not None else '')
                 + f' <span class="fnote">({e(g.get("nature"))})</span>' + (f'<span class="fnote"> · {e(g["note"])}</span>' if g.get('note') else '') + '</li>'
                 for g in a['combien']) + '</ul>')
         h.append('</section>')

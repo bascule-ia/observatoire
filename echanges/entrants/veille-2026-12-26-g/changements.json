@@ -1,0 +1,34 @@
+{
+ "remplacements": [
+  [
+   "[mesuré] D'autres modèles récents restent autour de 1 %.",
+   "[mesuré] Autres meilleurs scores récents (dispositif standard) : 83,0 % (GPT-6.3 Astra), 81,2 % (Claude Fable 5.2), 70,7 % (Claude Sonnet 5.6), 70,3 % (GPT-6.2 Astra). D'autres restent bas, par exemple 1,2 % (DeepSeek V4.1 Flash 1214)."
+  ]
+ ],
+ "fiches": {
+  "DOC-VEI-0662": {
+   "date_derniere_verification": "2026-12-25",
+   "limites_methodologiques+": "Ces scores sont ceux du dispositif standard. Avec le dispositif « provider adapter », le tableau affiche 100,0 % pour certains modèles : les deux ne se comparent pas."
+  }
+ },
+ "verifications": [
+  {
+   "document": "DOC-VEI-0662",
+   "url": "https://arcprize.org/leaderboard",
+   "donnees": "https://arcprize.org/media/data/leaderboard/v3.json (générées le 2026-12-21)",
+   "lue_le": "2026-12-25",
+   "scores_dispositif_standard": {
+    "Claude Opus 5.6": 0.8656,
+    "GPT-6.3 Astra": 0.8296,
+    "Claude Fable 5.2": 0.8117,
+    "Claude Sonnet 5.6": 0.707,
+    "GPT-6.2 Astra": 0.7031,
+    "DeepSeek V4.1 Flash 1214": 0.0123
+   },
+   "passages_retrouves": [
+    "The rankings use Semi-Private datasets.",
+    "These scores don’t count toward the rankings."
+   ]
+  }
+ ]
+}

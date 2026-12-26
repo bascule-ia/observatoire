@@ -333,7 +333,7 @@ Preuves du socle : E1381, E1382.
 
 - Point de départ : Des opérations ont été constatées à chaque scrutin récent. En revanche, une seule élection européenne a été annulée pour ce motif (Roumanie, 2024), et les évaluations des élections de 2024 ne trouvent pas d’effet mesurable de l’IA.
 - Ce qui pousse vers le haut : Le service de l’État anticipe « une accentuation de la menace ». Sites imitant la presse locale alimentés par IA déjà observés.
-- Meilleurs arguments contraires : Selon les évaluations disponibles, les contenus générés par IA représentent environ 1 % des contenus trompeurs signalés. Les études expérimentales trouvent des effets de persuasion « au mieux modestes ». Être exposé à un contenu n’est pas y croire, et y croire n’est pas changer de vote.
+- Meilleurs arguments contraires : Selon les évaluations disponibles, les contenus générés par IA représentent environ 1 % des contenus trompeurs signalés. En laboratoire, l’IA peut changer des opinions aussi efficacement qu’un texte humain, mais son efficacité en conditions réelles reste peu documentée (Rapport international sur la sécurité de l’IA 2026). Être exposé à un contenu n’est pas y croire, et y croire n’est pas changer de vote.
 
 **Probabilités et prévisions publiées par d’autres** (leur événement, pas le nôtre) :
 - [PUB-POU-VIGINUM-01] service de l'État, France, 2026 (bilan des municipales) → 2027 : Évolution de la menace d'ingérence numérique étrangère pour la présidentielle de 2027 — **accentuation (qualitative)** aucune. Type : prévision ponctuelle. Note sur la source : Service dont les moyens dépendent de l'appréciation de la menace (intérêt institutionnel possible).
