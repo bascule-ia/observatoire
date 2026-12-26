@@ -317,14 +317,14 @@ h2,body[data-bascule-page] h2{font-family:var(--f-display)!important;font-weight
  <div aria-hidden="true"><div class="l"><span data-l="enq1"></span><b data-l="enqv1"></b></div><div class="b" style="width:100%"></div><div class="l"><span data-l="enq2"></span><b data-l="enqv2"></b></div><div class="b f" style="width:28.6%"></div><div class="l"><span data-l="enq3"></span></div></div>
 </a>
 <script>
-{const EN=document.documentElement.lang==='en',s=document.createElement('script');s.src='/accueil-vivant-data'+(EN?'-en':'')+'.js?v=20261226s';s.onload=()=>{
+{const EN=document.documentElement.lang==='en',s=document.createElement('script');s.src='/accueil-vivant-data'+(EN?'-en':'')+'.js?v=20261226t';s.onload=()=>{
 const A=window.BASCULE_ACCUEIL;if(!A)return;const L=A.L;
 document.querySelectorAll('[data-l]').forEach(e=>e.textContent=L[e.dataset.l]);
 document.getElementById('av-q').placeholder=L.cherche;document.getElementById('av-q').setAttribute('aria-label',L.chercheA);document.getElementById('av-fam').setAttribute('aria-label',L.filtrer);document.getElementById('av-enq').href=L.enqu;
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sans=x=>x.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
-const mots=L.mots,pc=p=>p+L.pc;
+const mots=L.mots,pc=p=>p<5?L.moins5:p+L.pc;
 const jour=s=>{const [y,m,d]=s.split('-');return (+d)+' '+L.mois[m-1]};
 const url=id=>L.evu+id.toLowerCase();
 const lire=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
@@ -595,7 +595,7 @@ function question(k){
       o=groupes(cqO()).map((g,i)=>opt(i,g.id,g.t,g.r,pl(g.ev.length,'événement')))}}
   if(k==='ev'){const P=pool();h='Qu’est-ce qui peut arriver ?';aide='Chaque '+g('événement','evenement')+' est précis et daté. Le chiffre est sa '+g('probabilité','probabilite')+' : la chance qu’il se produise, selon les sources réunies.';
     if(P.trans)note='Ce chemin n’a pas encore d’événement chiffré à lui seul. Voici ce qui concerne toute la tâche, quel que soit le choix.';
-    o=P.ev.map((id,i)=>{const e=D.ev[id],q=probEv(e);return opt(i,id,e.t,e.d,q?`<b>${q.p} %</b> ${mots(q.p)} · ${esc(e.ech||'')}`:'Probabilité non estimée')})}
+    o=P.ev.map((id,i)=>{const e=D.ev[id],q=probEv(e);return opt(i,id,e.t,e.d,q?`<b>${q.p<5?'moins de 5 %':q.p+' %'}</b> ${mots(q.p)} · ${esc(e.ech||'')}`:'Probabilité non estimée')})}
   if(k==='fn')return `<div class="q" id="q"><h2>${h}</h2>${aide}<details class="fonctions"><summary>Ou parcourir les douze fonctions communes à toute organisation</summary><ul class="opts">${o.join('')}</ul></details></div>`;
   return `<div class="q" id="q"><h2>${h}</h2><p class="aide">${aide}</p>${note?`<p class="note">${esc(note)}</p>`:''}<ul class="opts">${o.join('')}</ul></div>`;
 }
@@ -605,9 +605,9 @@ function resultat(){const e=D.ev[S.ev],q=probEv(e);const dec=S.mode==='act'?D.de
   const qd=dec&&dec.qd&&dec.qd.length?'<p><b>Sur ce chemin :</b> '+esc(dec.qd.slice(0,2).join(' ; '))+'</p>':'';
   const c=chemO();const P=pool();const ctx=c?(P.trans?`<p class="note">Le chemin « ${esc(c.t)} » n’a pas encore d’événement chiffré propre. Cet événement concerne toute la tâche, quel que soit le choix.</p>`:`<p class="note">Événement suivi sur le chemin « ${esc(c.t)} »${c.r?' : '+esc(c.r.replace(/\.$/,''))+'.':'.'}</p>`):'';
   return `<div class="q res" id="q"><p class="small" style="margin:0 0 6px">Ce qui peut arriver</p><h2>${esc(e.t)}</h2>${ctx}
-   ${q?`<div class="chance"><span class="pc">${q.p} %</span><span class="mots">${mots(q.p)}${q.txt?' · '+esc(q.txt):''}</span></div>
+   ${q?`<div class="chance"><span class="pc">${q.p<5?'moins de 5 %':q.p+' %'}</span><span class="mots">${mots(q.p)}${q.txt?' · '+esc(q.txt):''}</span></div>
    <div class="bar" role="img" aria-label="${q.p} %, fourchette ${q.lo} à ${q.hi} %"><i style="left:${q.lo}%;width:${Math.max(q.hi-q.lo,1)}%"></i><b style="left:calc(${q.p}% - 2px)"></b></div>
-   <p class="small">${g('Fourchette','fourchette')} de jugement ${q.lo} à ${q.hi} % · ${g('confiance','confiance')} ${esc(e.cf||'non précisée')} · ${g('échéance','echeance')} : ${esc(e.ech||'')}</p>`:'<p class="small">Probabilité non estimée.</p>'}
+   <p class="small">${g('Fourchette','fourchette')} de jugement ${q.lo} à ${q.hi} % · ${g('confiance','confiance')} ${esc(e.cf||'non précisée')} · ${g('échéance','echeance')} : ${esc(e.ech||'')}</p>`:`<p class="small">${/^constaté/.test(e.etat||'')?esc(e.etat.charAt(0).toUpperCase()+e.etat.slice(1))+' : la prévision est close.':'Probabilité non estimée.'}</p>`}
    <p class="def">${esc(e.d||'')}</p>
    <div class="grid4">
     <div class="bloc" style="--i:0"><h3>Ce que cela peut apporter</h3>${lst(e.pos,cq)}</div>

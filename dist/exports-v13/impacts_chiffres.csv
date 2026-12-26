@@ -91,7 +91,7 @@ EVT-POU-B1;Baisse des visites totales si le trafic du premier moteur recule d’
 EVT-POU-B1;Aides directes à la presse rapportées au chiffre d’affaires;3.02;%;calcul Bascule;ref('REF-POU-PRESSE-AIDES-PLF2026')/1000/ref('REF-POU-PRESSE-CA-2023')*100;Années différentes : ordre de grandeur.
 EVT-POU-B2;Écart avec la moyenne mondiale;5.0;points;calcul Bascule;ref('REF-POU-INFO-IA-HEBDO-MONDE-2026')-ref('REF-POU-INFO-IA-HEBDO-FR-2026');
 EVT-POU-B3;Part des phénomènes liés à des ingérences étrangères depuis 2021;67.18;% des phénomènes documentés;calcul Bascule;174/ref('REF-POU-VIGINUM-PHENOMENES-2021-2026')*100;174 ingérences sur 259 phénomènes, chiffres du même rapport.
-EVT-POU-B4;Cartes en moins au seuil;1950.0;cartes;calcul Bascule;ref('REF-POU-CARTES-PRESSE-2024')-33000;
+EVT-POU-B4;Cartes en moins au seuil;1784.0;cartes;calcul Bascule;ref('REF-POU-CARTES-PRESSE-2024')-33000;
 EVT-POU-C1;Offre annuelle d’une plateforme rapportée au chiffre d’affaires de la presse;0.07;%;calcul Bascule;ref('REF-POU-DV-META-OFFRE')/1000/ref('REF-POU-PRESSE-CA-2023')*100;Ordre de grandeur de ce qui se négocie.
 EVT-POU-D1;Emplois tunisiens menacés par la règle française sur le démarchage, selon l’organisation patronale;4000.0;emplois (jusqu’à);estimation publiée;4000;"Déclaration d’une organisation patronale ; cause réglementaire, non liée à l’IA."
 EVT-POU-D1;Écart entre la projection de 2022 et le scénario défavorable de 2026;650;milliers d’emplois;calcul Bascule;2500-1850;Deux projections de la même association.
@@ -179,7 +179,7 @@ EVP-PMC1-C1;Emplois en moins si le seuil est atteint;5890.0;emplois;calcul Bascu
 EVP-PA2-D1;Montant correspondant à deux points de plus pour les PME;4.67;milliards d’euros;calcul Bascule;ref('REF-PA-18')*0.02;"HYPOTHÈSE : montant total inchangé ; deux points = écart au seuil."
 EVP-PPO3-A1;Rapport d’usage entre grandes entreprises et petites;6.69;fois;calcul Bascule;ref('REF-PPO-IA-TIR-GE250-FR-2025')/ref('REF-PPO-IA-TIR-10-49-FR-2025');Tous secteurs.
 EVP-PL1-A1;Rapport d’usage entre grandes et petites entreprises;10.89;fois;calcul Bascule;ref('REF-PL-IA-PLOG-FR-GE250-2025')/ref('REF-PL-IA-PLOG-FR-1049-2025');
-EVP-PL1-C1;Emplois créés entre fin 2019 et fin 2025;26000.0;emplois;calcul Bascule;(ref('REF-PL-EMP-H521-2025T4')-ref('REF-PL-EMP-H521-2019T4'))*1000;
+EVP-PL1-C1;Emplois créés entre fin 2019 et fin 2025;24900.0;emplois;calcul Bascule;(ref('REF-PL-EMP-H521-2025T4')-ref('REF-PL-EMP-H521-2019T4'))*1000;
 EVP-PL3-D1;Relèvement de la garantie minimale;61.7;%;calcul Bascule;(ref('REF-PL-GMR-2026')/11.75-1)*100;11,75 euros auparavant, selon l’avenant.
 EVP-PL3-C1;Recul de l’intérim du secteur en deux ans;10.39;%;calcul Bascule;(1-ref('REF-PL-INTERIM-HZ-2025T4')/ref('REF-PL-INTERIM-HZ-2024T1'))*100;
 EVP-PSC3-A1;Part des structures équipées si le seuil est atteint;34.9;%;calcul Bascule;1000/ref('REF-POP-FS-NB-2026')*100;
