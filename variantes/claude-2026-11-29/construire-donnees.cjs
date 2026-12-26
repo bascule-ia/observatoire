@@ -45,7 +45,7 @@ for(const [id,e] of Object.entries(E)){
   const est=e.estimation_actuelle||{}; const amp=e.ampleur_si_l_evenement_survient||{};
   const au=A[id];
   ev[id]={id,t:fix(C.titres,id,e.titre),d:e.definition.evenement,ech:e.definition.echeance,pop:e.definition.population,ter:e.definition.territoire,crit:e.definition.critere_de_constat,
-    etat:e.etat,rx:(C.reexamen||[]).includes(id)?C.reexamen_texte:'',p:BC.rechiffre(id)?BC.rechiffre(id).centrale:(est.centrale_pct??null),r:BC.rechiffre(id)?BC.rechiffre(id).fourchette:(est.fourchette_de_jugement_pct||null),cf:est.confiance||null,dt:BC.rechiffre(id)?BC.rechiffre(id).date:(est.date||null),
+    etat:BC.rechiffre(id)?.etat||e.etat,rx:(C.reexamen||[]).includes(id)?C.reexamen_texte:'',p:BC.rechiffre(id)?BC.rechiffre(id).centrale:(est.centrale_pct??null),r:BC.rechiffre(id)?BC.rechiffre(id).fourchette:(est.fourchette_de_jugement_pct||null),cf:est.confiance||null,dt:BC.rechiffre(id)?BC.rechiffre(id).date:(est.date||null),
     is:BC.seuils(id,e.estimations_par_seuil||[]).map(x=>({s:x.seuil,p:x.centrale_pct,lo:x.basse_pct,hi:x.haute_pct,cf:x.confiance,pt:x.partition==='oui'})),
     ch:(BC.rechiffre(id)?.sans_choix?[]:e.estimations_selon_un_choix||[]).map(c=>({c:c.choix,p:c.centrale_pct,n:c.note})),
     pour:BC.args(id,'pour',(e.raisonnement||{}).pour),contre:BC.args(id,'contre',(e.raisonnement||{}).contre),up:(e.raisonnement||{}).ferait_monter||[],dn:(e.raisonnement||{}).ferait_baisser||[],

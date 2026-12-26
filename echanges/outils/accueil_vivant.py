@@ -57,6 +57,15 @@ for k, de, a in [('EVT-EMP-A6', 75, 70), ('EVT-EMP-B3', 45, 35), ('EVT-EMP-T2', 
 for k, de, a in [('EVT-POP-A1', 40, 95), ('EVT-ORG-A1', 60, 90), ('EVT-EMP-T1', 60, 92), ('EVT-POU-A1', 55, 92), ('EVT-ORG-A2', 35, 45), ('EVT-RES-T1', 70, 80), ('EVT-RES-T2', 75, 85)]:
     mv.append({'id': k, 't': d['ev'][k]['t'], 'de': de, 'a': a, 'j': '2026-12-23'})
 mv.append({'id': 'EVT-VAL-A3', 't': d['ev']['EVT-VAL-A3']['t'], 'de': 30, 'a': 80, 'j': '2026-12-25'})
+mv.append({'id': 'EVP-PAS1-E1', 't': d['ev']['EVP-PAS1-E1']['t'], 'de': 35, 'a': 4, 'j': '2026-12-26'})
+mv.append({'id': 'EVP-PPO3-A1', 't': d['ev']['EVP-PPO3-A1']['t'], 'de': 45, 'a': 80, 'j': '2026-12-26'})
+mv.append({'id': 'EVP-PAS2-E1', 't': d['ev']['EVP-PAS2-E1']['t'], 'de': 30, 'a': 20, 'j': '2026-12-26'})
+mv.append({'id': 'EVT-POP-B2', 't': d['ev']['EVT-POP-B2']['t'], 'de': 65, 'a': 40, 'j': '2026-12-26'})
+mv.append({'id': 'EVT-AUT-C3', 't': d['ev']['EVT-AUT-C3']['t'], 'de': 10, 'a': 4, 'j': '2026-12-26'})
+mv.append({'id': 'EVP-PPO3-E1', 't': d['ev']['EVP-PPO3-E1']['t'], 'de': 35, 'a': 10, 'j': '2026-12-26'})
+mv.append({'id': 'EVP-PA1-A1', 't': d['ev']['EVP-PA1-A1']['t'], 'de': 65, 'a': 90, 'j': '2026-12-26'})
+mv.append({'id': 'EVP-PI2-D1', 't': d['ev']['EVP-PI2-D1']['t'], 'de': 40, 'a': 45, 'j': '2026-12-26'})
+mv.append({'id': 'EVT-AUT-C2', 't': d['ev']['EVT-AUT-C2']['t'], 'de': 70, 'a': 85, 'j': '2026-12-26'})
 cur = {x['id']: x['p'] for x in ev}
 for m in mv:  # garde-fou : l'arrivée doit être la valeur affichée aujourd'hui, sauf réestimation ultérieure
     m['ok'] = cur.get(m['id']) == m['a']
@@ -103,13 +112,13 @@ for f in d['fn']:
             s |= set(d['chem'][ch]['ev'])
     fn[f['id']] = {'t': f['t'], 'ev': sorted(s & ids)}
 
-L_FR = r"""{intro:'214 événements datés, un point chacun. Plus un point est à droite, plus il a de chances d’arriver.',
+L_FR = r"""{intro:'__N__ événements datés, un point chacun. Plus un point est à droite, plus il a de chances d’arriver.',
 cherche:'Votre métier : infirmier, comptable, enseignant…',chercheA:'Chercher votre métier ou un sujet',filtrer:'Filtrer par enjeu',
 plus:'Tous les enjeux +',moins:'Moins d’enjeux −',peu:'← peu probable',tres:'très probable →',cfm:'confiance moyenne',cff:'confiance faible',
 carnet:'Votre carnet',bouge:'Ce qui a bougé',reev:'Les chances réévaluées',entre:'Entré dans l’observatoire',saura:'Ce qu’on saura, et quand',paris:'Les paris les plus ouverts, année par année',
 enqk:'Enquête · 4 chapitres',enqt:'Où sont passés les débutants ?',enqp:'Ce qu’on mesure, ce qui va contre, ce qui peut arriver et qui peut agir.',enqgo:'Lire l’enquête →',
 enq1:'Métiers les plus exposés',enqv1:'−28 %',enq2:'Moins exposés',enqv2:'−8 %',enq3:'Embauches en CDI des 21-29 ans depuis fin 2022',enqu:'/enquetes/premier-emploi',
-pc:' %',dp:' : ',un2:'1 chance sur 2',mois:['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'],
+pc:' %',moins5:'moins de 5 %',dp:' : ',un2:'1 chance sur 2',mois:['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'],
 mots:p=>{if(p>=95)return 'quasi certain';if(p<=5)return 'très peu probable';const n=Math.round(p/10);return n<=1?'environ 1 chance sur 10':'environ '+n+' chances sur 10'},
 evu:'/evenements/',metu:'/data/metiers.json',tout:'Tout chiffré',dujour:'Événement du jour',constate:'déjà constaté, poursuite estimée',estim:'estimation',
 issue:'Issue la plus probable : ',onsaura:'On saura :',conf:'Confiance :',sources:'Sources et limites →',garde:'★ Gardé',garder:'☆ Garder',hasard:'Un autre au hasard',
@@ -120,13 +129,13 @@ votre:'Votre métier',allumes:(n,v)=>'<b>'+n+' événements</b> restent allumés
 oit:'Part des tâches que l’IA générative pourrait faire (OIT, 2025). Exposé ne veut pas dire remplacé.',taches:'Mes tâches pas à pas',pas:'Explorer pas à pas',changer:'Fermer',
 nouveau:'Nouveau',depuis:(n,j)=>n?n+' nouveauté'+(n>1?'s':'')+' depuis votre visite du '+j:'Rien de neuf depuis votre visite du '+j,depuis0:n=>n+' chances réévaluées depuis le 4 décembre',
 averif:n=>n+' événement'+(n>1?'s':'')+' à vérifier'}"""
-L_EN = r"""{intro:'214 dated events, one dot each. The further right a dot is, the more likely the event.',
+L_EN = r"""{intro:'__N__ dated events, one dot each. The further right a dot is, the more likely the event.',
 cherche:'Your job: nurse, accountant, teacher…',chercheA:'Search for your job or a topic',filtrer:'Filter by issue',
 plus:'All issues +',moins:'Fewer issues −',peu:'← unlikely',tres:'very likely →',cfm:'medium confidence',cff:'low confidence',
 carnet:'Your notebook',bouge:'What has moved',reev:'Re-estimated chances',entre:'New in the observatory',saura:'What we will know, and when',paris:'The most open bets, year by year',
 enqk:'Investigation · 4 chapters',enqt:'Where did the beginners go?',enqp:'What is measured, what goes against it, what may happen and who can act.',enqgo:'Read the investigation →',
 enq1:'Most exposed occupations',enqv1:'−28%',enq2:'Least exposed',enqv2:'−8%',enq3:'Permanent hires of 21-29 year-olds since late 2022 (France)',enqu:'/en/enquetes/premier-emploi',
-pc:'%',dp:': ',un2:'1 chance in 2',mois:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
+pc:'%',moins5:'less than 5%',dp:': ',un2:'1 chance in 2',mois:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
 mots:p=>{if(p>=95)return 'almost certain';if(p<=5)return 'very unlikely';const n=Math.round(p/10);return n<=1?'about 1 chance in 10':'about '+n+' chances in 10'},
 evu:'/en/evenements/',metu:'/data/metiers-en.json',tout:'All estimated',dujour:'Event of the day',constate:'already observed, continuation estimated',estim:'estimate',
 issue:'Most likely outcome: ',onsaura:'We will know:',conf:'Confidence:',sources:'Sources and limits →',garde:'★ Saved',garder:'☆ Save',hasard:'Another one at random',
@@ -140,7 +149,7 @@ averif:n=>n+' event'+(n>1?'s':'')+' to check'}"""
 
 def ecrire(nom, data, L):
     js = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
-    (DIST / nom).write_text('window.BASCULE_ACCUEIL=' + js[:-1] + ',"L":' + L + '};\n', encoding='utf-8')
+    (DIST / nom).write_text('window.BASCULE_ACCUEIL=' + js[:-1] + ',"L":' + L.replace('__N__', str(len(data['ev']))) + '};\n', encoding='utf-8')
 
 for x in ev:
     x['w'] = 1 if x['c'] == 'faible' else 0

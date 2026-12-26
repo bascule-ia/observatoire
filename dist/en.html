@@ -317,14 +317,14 @@ h2,body[data-bascule-page] h2{font-family:var(--f-display)!important;font-weight
  <div aria-hidden="true"><div class="l"><span data-l="enq1"></span><b data-l="enqv1"></b></div><div class="b" style="width:100%"></div><div class="l"><span data-l="enq2"></span><b data-l="enqv2"></b></div><div class="b f" style="width:28.6%"></div><div class="l"><span data-l="enq3"></span></div></div>
 </a>
 <script>
-{const EN=document.documentElement.lang==='en',s=document.createElement('script');s.src='/accueil-vivant-data'+(EN?'-en':'')+'.js?v=20261226s';s.onload=()=>{
+{const EN=document.documentElement.lang==='en',s=document.createElement('script');s.src='/accueil-vivant-data'+(EN?'-en':'')+'.js?v=20261226t';s.onload=()=>{
 const A=window.BASCULE_ACCUEIL;if(!A)return;const L=A.L;
 document.querySelectorAll('[data-l]').forEach(e=>e.textContent=L[e.dataset.l]);
 document.getElementById('av-q').placeholder=L.cherche;document.getElementById('av-q').setAttribute('aria-label',L.chercheA);document.getElementById('av-fam').setAttribute('aria-label',L.filtrer);document.getElementById('av-enq').href=L.enqu;
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sans=x=>x.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
-const mots=L.mots,pc=p=>p+L.pc;
+const mots=L.mots,pc=p=>p<5?L.moins5:p+L.pc;
 const jour=s=>{const [y,m,d]=s.split('-');return (+d)+' '+L.mois[m-1]};
 const url=id=>L.evu+id.toLowerCase();
 const lire=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
