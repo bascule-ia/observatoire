@@ -15,4 +15,4 @@ Non appliqué :
 - « Deuxième incident reconnu en 2027 » (EVT-AUT-C2) : gardé, sa reformulation changeait le seuil du signal.
 - Demande des chiffres manquants aux organismes : rien n'a été envoyé.
 - Part de 3,4 % (semaine de quatre jours) : à revérifier avant tout retrait.
-- atlas-v11 et atlas-v13 (archives et copie de la référence) : textes inchangés.
+- atlas-v11 et atlas-v13 (archives et copie de la référence) : fichiers inchangés ; l’exploration détaillée reprend les textes à jour par appliquer-exploration.py (couche d’affichage, FR seulement : la page n’existe pas en anglais).
