@@ -107,7 +107,7 @@ patch(R / 'check-horizontal.cjs', [('const RC=id=>CF0.rechiffrage_2026_12_25?.[i
 CO = 'window.BasculeCorrections?.constat?.(e.id)'
 patch(D / 'atlas.js', [
  ("if(!e.prevision_active)return e.date_realisation?'Réalisé':'Hors prévision';", "if(%s)return 'Constaté';if(!e.prevision_active)return e.date_realisation?'Réalisé':'Hors prévision';" % CO),
- ("return p.centrale_pct==null?'Non estimée':fmt(p.centrale_pct)+' %';", "return p.centrale_pct==null?'Non estimée':p.centrale_pct<5?'moins de 5 %%':fmt(p.centrale_pct)+' %%';"),
+ ("return p.centrale_pct==null?'Non estimée':fmt(p.centrale_pct)+' %';", "return p.centrale_pct==null?'Non estimée':p.centrale_pct<5?'moins de 5 %':fmt(p.centrale_pct)+' %';"),
  ("if(!e.prevision_active)return e.date_realisation||e.etat;", "if(%s)return %s.etat;if(!e.prevision_active)return e.date_realisation||e.etat;" % (CO, CO)),
  ("<strong>État : '+esc(e.etat)+'</strong>", "<strong>État : '+esc(%s?.etat||e.etat)+'</strong>" % CO),
  ("esc(e.prevision_active?'Fourchette de jugement : ':", "esc(%s?'État : ':e.prevision_active?'Fourchette de jugement : ':" % CO),

@@ -436,7 +436,7 @@ function sheetHTML(e,dec,wide){
     <h3>L’événement estimé</h3>
     <p class="defn">${esc(e.d)}</p>
     <dl class="meta">
-      <dt>Probabilité</dt><dd>${e.is&&e.is.length?e.is.map(x=>`<b>${x.p} %</b> ${esc(x.s)} (${x.lo} à ${x.hi} %)`).join('<br>')+`<br><span class="lim">${e.is[0].pt?'Issues exclusives':'Seuils emboîtés, non additionnables'} ; confiance ${esc(e.cf)}, estimée le ${esc(e.dt)}</span>`:e.p!=null?`<b>${e.p} %</b> (fourchette de jugement ${e.r?e.r.join(' à '):'—'} %), confiance ${esc(e.cf)}, estimée le ${esc(e.dt)}`:'pas d’estimation active'}${e.rx?`<br><span class="warn">${esc(e.rx)}</span>`:''}</dd>
+      <dt>Probabilité</dt><dd>${e.is&&e.is.length?e.is.map(x=>`<b>${x.p} %</b> ${esc(x.s)} (${x.lo} à ${x.hi} %)`).join('<br>')+`<br><span class="lim">${e.is[0].pt?'Issues exclusives':'Seuils emboîtés, non additionnables'} ; confiance ${esc(e.cf)}, estimée le ${esc(e.dt)}</span>`:e.p!=null?`<b>${e.p<5?'moins de 5 %':e.p+' %'}</b> (fourchette de jugement ${e.r?e.r.join(' à '):'—'} %), confiance ${esc(e.cf)}, estimée le ${esc(e.dt)}`:'pas d’estimation active'}${e.rx?`<br><span class="warn">${esc(e.rx)}</span>`:''}</dd>
       <dt>Échéance</dt><dd>${esc(e.ech)}</dd><dt>Population</dt><dd>${esc(e.pop)}</dd><dt>Territoire</dt><dd>${esc(e.ter)}</dd><dt>Constat</dt><dd>${esc(e.crit)}</dd><dt>État</dt><dd>${esc(e.etat)}</dd>
     </dl>
     ${e.pour.length?`<h3>Pourquoi ce chiffre</h3><ul>${li(e.pour)}</ul>`:''}
@@ -515,7 +515,7 @@ function openDrawer(f){
   else if(type==='cq'&&e){const arr=key[0]==='p'?e.pos:key[0]==='n'?e.neg:e.lim;const c=arr[+key.slice(1)];k=key[0]==='p'?'Bénéfice possible':key[0]==='n'?'Risque possible':'Ce que les chiffres ne disent pas';t=c.t;
     if(key[0]==='l')h0='<p>Cette limite indique ce que les données ne permettent pas de conclure. Elle ne constitue ni un bénéfice ni un risque.</p>';
     else if(c.mx)h0='<p class="lim">Ce risque reste incertain : les données disponibles ne permettent pas de le mesurer.</p>';
-    h=(typeof h0!=='undefined'?h0:'')+(key[0]!=='l'?`<p><span class="pill">${esc(c.st||'niveau de preuve non établi')}</span></p><p class="lim">Scénario possible si l’événement survient, pas un résultat constaté. Bénéfices et risques sont présentés ensemble, sans bilan.</p>`:'')+`<h3>Si cet événement survient</h3><p><button class="linkbtn" data-f="ev:${e.id}">${esc(e.t)}</button> · ${e.p!=null?e.p+' %':'—'}</p>${c.w?`<h3>Population concernée</h3><p>${esc(c.w)}</p>`:''}
+    h=(typeof h0!=='undefined'?h0:'')+(key[0]!=='l'?`<p><span class="pill">${esc(c.st||'niveau de preuve non établi')}</span></p><p class="lim">Scénario possible si l’événement survient, pas un résultat constaté. Bénéfices et risques sont présentés ensemble, sans bilan.</p>`:'')+`<h3>Si cet événement survient</h3><p><button class="linkbtn" data-f="ev:${e.id}">${esc(e.t)}</button> · ${e.p!=null?(e.p<5?'moins de 5 %':e.p+' %'):'—'}</p>${c.w?`<h3>Population concernée</h3><p>${esc(c.w)}</p>`:''}
     ${(D.fiches[e.id]||[]).length?`<h3>Conséquences documentées pour cet événement</h3>${fichesHTML(D.fiches[e.id])}`:`<p class="lim" style="margin-top:12px">Les conséquences de cet événement ne sont pas établies par les données disponibles.</p>`}`}
   else if(type==='fiche'&&e){k='Conséquences documentées';t=e.t;h=fichesHTML(D.fiches[e.id]||[])}
   else if(type==='amp'&&e){k='Ampleur et populations';t=e.t;
@@ -580,7 +580,7 @@ if(document.fonts)document.fonts.ready.then(()=>requestAnimationFrame(links));
 (function(){const r0=render;render=function(){r0();const f=document.getElementById('fil');if(!f||!CUR)return;
  const ch=CUR.list.find(c=>c.id===S.ch);const e=S.ev?D.ev[S.ev]:null;
  const parts=[[CUR.root.ctx,'#treebox'],[CUR.root.t,'#c1'],ch?[ch.t,'#c2']:null,e?[e.t,'#c3']:null].filter(Boolean);
- f.innerHTML='<span class="k">Vous lisez</span>'+parts.map(([t,h])=>'<a href="'+h+'">'+esc(t)+'</a>').join('<span class="sep">›</span>')+(e&&e.p!=null?' <span class="pc">'+e.p+' %</span>':'')+'<span class="sep">→</span><a href="#c4">effets</a><span class="sep">→</span><a href="#c6">acteurs</a>';};})();
+ f.innerHTML='<span class="k">Vous lisez</span>'+parts.map(([t,h])=>'<a href="'+h+'">'+esc(t)+'</a>').join('<span class="sep">›</span>')+(e&&e.p!=null?' <span class="pc">'+(e.p<5?'moins de 5 %':e.p+' %')+'</span>':'')+'<span class="sep">→</span><a href="#c4">effets</a><span class="sep">→</span><a href="#c6">acteurs</a>';};})();
 
 (function(){const r0=renderPicker;renderPicker=function(){r0();const a=S.mode==='act';
  document.getElementById('lb1').innerHTML='Étape 1<b>'+(a?'Fonction':'Conséquence')+'</b>';

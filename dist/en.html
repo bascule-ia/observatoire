@@ -595,7 +595,7 @@ function question(k){
       o=groupes(cqO()).map((g,i)=>opt(i,g.id,g.t,g.r,pl(g.ev.length,'event')))}}
   if(k==='ev'){const P=pool();h='What may happen?';aide='Each '+g('event','evenement')+' is precise and dated. The figure is its '+g('probability','probabilite')+': the chance that it happens, according to the sources gathered.';
     if(P.trans)note='This pathway has no quantified event of its own yet. Here is what concerns the whole task, whatever the choice.';
-    o=P.ev.map((id,i)=>{const e=D.ev[id],q=probEv(e);return opt(i,id,e.t,e.d,q?`<b>${q.p}%</b> ${mots(q.p)} · ${esc(e.ech||'')}`:'Probability not estimated')})}
+    o=P.ev.map((id,i)=>{const e=D.ev[id],q=probEv(e);return opt(i,id,e.t,e.d,q?`<b>${q.p<5?'less than 5%':q.p+'%'}</b> ${mots(q.p)} · ${esc(e.ech||'')}`:'Probability not estimated')})}
   if(k==='fn')return `<div class="q" id="q"><h2>${h}</h2>${aide}<details class="fonctions"><summary>Or browse the twelve functions common to every organisation</summary><ul class="opts">${o.join('')}</ul></details></div>`;
   return `<div class="q" id="q"><h2>${h}</h2><p class="aide">${aide}</p>${note?`<p class="note">${esc(note)}</p>`:''}<ul class="opts">${o.join('')}</ul></div>`;
 }
@@ -605,9 +605,9 @@ function resultat(){const e=D.ev[S.ev],q=probEv(e);const dec=S.mode==='act'?D.de
   const qd=dec&&dec.qd&&dec.qd.length?'<p><b>On this pathway:</b> '+esc(dec.qd.slice(0,2).join(' ; '))+'</p>':'';
   const c=chemO();const P=pool();const ctx=c?(P.trans?`<p class="note">The pathway “${esc(c.t)}” has no quantified event of its own yet. This event concerns the whole task, whatever the choice.</p>`:`<p class="note">Event tracked on the pathway “${esc(c.t)}”${c.r?': '+esc(c.r.replace(/\.$/,''))+'.':'.'}</p>`):'';
   return `<div class="q res" id="q"><p class="small" style="margin:0 0 6px">What may happen</p><h2>${esc(e.t)}</h2>${ctx}
-   ${q?`<div class="chance"><span class="pc">${q.p}%</span><span class="mots">${mots(q.p)}${q.txt?' · '+esc(q.txt):''}</span></div>
+   ${q?`<div class="chance"><span class="pc">${q.p<5?'less than 5%':q.p+'%'}</span><span class="mots">${mots(q.p)}${q.txt?' · '+esc(q.txt):''}</span></div>
    <div class="bar" role="img" aria-label="${q.p}%, range ${q.lo} to ${q.hi}%"><i style="left:${q.lo}%;width:${Math.max(q.hi-q.lo,1)}%"></i><b style="left:calc(${q.p}% - 2px)"></b></div>
-   <p class="small">Judgement ${g('range','fourchette')} ${q.lo} to ${q.hi}% · ${g('confidence','confiance')} ${esc(e.cf||'not specified')} · ${g('deadline','echeance')}: ${esc(e.ech||'')}</p>`:'<p class="small">Probability not estimated.</p>'}
+   <p class="small">Judgement ${g('range','fourchette')} ${q.lo} to ${q.hi}% · ${g('confidence','confiance')} ${esc(e.cf||'not specified')} · ${g('deadline','echeance')}: ${esc(e.ech||'')}</p>`:`<p class="small">${/^resolved/.test(e.etat||'')?esc(e.etat.charAt(0).toUpperCase()+e.etat.slice(1))+': the forecast is closed.':'Probability not estimated.'}</p>`}
    <p class="def">${esc(e.d||'')}</p>
    <div class="grid4">
     <div class="bloc" style="--i:0"><h3>What it may bring</h3>${lst(e.pos,cq)}</div>
