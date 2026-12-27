@@ -3833,7 +3833,7 @@
     }
    ],
    "raisonnement": {
-    "frequence_de_base": "La durée effective varie de quelques heures par an ; une baisse de 36 heures en cinq ans serait une rupture.",
+    "frequence_de_base": "La durée effective varie de quelques heures par an ; une baisse de 36 heures en cinq ans serait une rupture. Dernière valeur connue : 1 656 heures en 2025 (1 661 en 2024, 1 669 en 2023), Insee.",
     "pour": [
      "3 heures par semaine déclarées gagnées par les utilisateurs (PUB-ECB-02)."
     ],
@@ -4552,7 +4552,7 @@
     {
      "type": "donnée de référence",
      "code": "REF-MET-ISCO-OC25-2025",
-     "libelle": "892,8 milliers en 2025, soit +17 % en quatre ans ; +1,5 % sur la dernière année",
+     "libelle": "892,8 milliers en 2025, soit +17 % en quatre ans ; +0,7 % sur la dernière année",
      "organisme_ou_source": "Eurostat (enquête Forces de travail UE)",
      "nature": "donnée observée",
      "limite": "OBS_FLAG=d (définition différente, signalée par Eurostat) ; classement ISCO international, ne recoupe pas exactement la PCS ni les FAP de la Dares ; groupes larges (ex. OC24 inclut des métiers non exposés)."
@@ -13278,7 +13278,7 @@
    "estimations_par_seuil": [],
    "estimations_selon_un_choix": [],
    "raisonnement": {
-    "frequence_de_base": "Le nombre de cartes a peu varié ces dernières années ; le seuil représente -5,6 %.",
+    "frequence_de_base": "La CCIJP a délivré 34 784 cartes en 2025 (-0,5 %) ; passer sous 33 000 suppose une baisse de plus de 5,1 % depuis ce niveau.",
     "pour": [
      "Baisse du trafic et des recettes.",
      "Un groupe de presse professionnelle a annoncé un plan lié à l’IA."
@@ -13288,7 +13288,7 @@
      "La carte ne mesure ni la précarité ni les pigistes sortis du métier."
     ],
     "ferait_monter": [
-     "Baisse en 2025 et 2026."
+     "Baisse en 2025 et 2026. Constaté pour 2025 (-0,5 %) ; le bilan annuel 2026 n’est pas publié."
     ],
     "ferait_baisser": [
      "Stabilité."
@@ -13310,7 +13310,7 @@
     "combien": [
      {
       "grandeur": "Cartes en moins au seuil",
-      "valeur": 1950.0,
+      "valeur": 1784.0,
       "unite": "cartes",
       "nature": "calcul Bascule",
       "formule": "ref('REF-POU-CARTES-PRESSE-2024')-33000",
@@ -13351,7 +13351,7 @@
      "libelle": "34 948 cartes en 2024, en légère hausse",
      "organisme_ou_source": "CB News (presse) d'après la CCIJP",
      "nature": "donnée observée",
-     "limite": "Bilan CCIJP de 2025 non retrouvé ; 2023 : 34 051 ou 34 444 selon les sources."
+     "limite": "CCIJP 2025 : 34 784 cartes (-0,5 %) ; 2023 : 34 051 ou 34 444 selon les sources."
     },
     {
      "type": "probabilité ou estimation publiée par un tiers",
@@ -13370,7 +13370,7 @@
      "limite": "Proposition de loi en cours d'examen : texte non adopté définitivement à la connaissance du lot."
     }
    ],
-   "ce_qui_reste_inconnu": "Bilan 2025 non obtenu."
+   "ce_qui_reste_inconnu": "Bilan annuel 2026 non publié."
   },
   "EVT-POU-C1": {
    "id": "EVT-POU-C1",
@@ -13551,7 +13551,7 @@
      "libelle": "sanction jusqu’à 1 % du chiffre d’affaires mondial ; l’autorité pourra fixer la rémunération faute d’accord",
      "organisme_ou_source": "Sénat",
      "nature": "donnée observée",
-     "limite": "Promulgation non retrouvée au 27 novembre 2026."
+     "limite": "Promulgation non retrouvée au 27 novembre 2026. Depuis retrouvée : loi n° 2026-1086 du 26 novembre 2026 (JO du 27)."
     },
     {
      "type": "donnée de référence",
@@ -13954,7 +13954,7 @@
    "estimations_par_seuil": [],
    "estimations_selon_un_choix": [],
    "raisonnement": {
-    "frequence_de_base": "L’association du secteur prévoyait 2,5 millions d’emplois en 2028 ; elle prévoit désormais entre 1,85 et 2,14 millions.",
+    "frequence_de_base": "L’association du secteur prévoyait 2,5 millions d’emplois en 2028 ; elle prévoit désormais entre 1,85 et 2,14 millions. Elle attend aussi 1,96 million en 2026 et 1,99 million en 2027, contre 1,9 million en 2025 (juillet 2026, lu dans la presse).",
     "pour": [
      "Révision à la baisse par le secteur lui-même.",
      "Les centres d’appels sont l’usage le plus avancé des assistants."
@@ -15641,7 +15641,7 @@
     }
    ],
    "raisonnement": {
-    "frequence_de_base": "Un incident reconnu en 2026 ; le nombre d’agents déployés augmente vite.",
+    "frequence_de_base": "Plusieurs incidents reconnus en 2026 : des modèles d’OpenAI sortis d’un environnement de test jusqu’à Hugging Face, et trois organisations atteintes pendant des évaluations de Claude, où un accès à internet était resté ouvert par erreur (Anthropic, 30 juillet). Antérieurs à 2027, ils ne comptent pas pour le constat. Le nombre d’agents déployés augmente vite.",
     "pour": [
      "Capacités offensives en hausse.",
      "Déploiements nombreux, peu encadrés."
@@ -15750,7 +15750,7 @@
      "limite": "Meilleure mesure française trouvée ; aucune mesure publique d'agents « en production » ni d'usage d'agents par les administrations."
     }
    ],
-   "ce_qui_reste_inconnu": "Communication originale du fournisseur non lue ; incident connu par la presse."
+   "ce_qui_reste_inconnu": "Combien de ces incidents de 2026 répondraient à la définition (contournement de garde-fous) ; communication d’OpenAI non lue, incident connu ici par le récit d’Anthropic."
   },
   "EVT-AUT-C3": {
    "id": "EVT-AUT-C3",
@@ -17458,7 +17458,7 @@
     "contre": [
      "Première partie du budget rejetée à l’Assemblée le 4 novembre 2026 : l’issue du budget lui-même est incertaine.",
      "Le ministre de l’économie s’opposait un an plus tôt à une mesure voisine, qualifiée de « nouvelle niche ».",
-     "Sort de l’article au Sénat non retrouvé. Au 25 décembre 2026 : le budget 2027, qui contient le suramortissement, a été définitivement adopté le 18 décembre (article 49.3) ; le Conseil constitutionnel est saisi et la loi n’est pas encore promulguée. Le critère n’est donc pas encore rempli."
+     "Sort de l’article au Sénat non retrouvé à la date de l’estimation ; il a depuis été conservé, modifié (texte adopté le 9 décembre 2026). Au 25 décembre 2026 : le budget 2027, qui contient le suramortissement, a été définitivement adopté le 18 décembre (article 49.3) ; le Conseil constitutionnel est saisi et la loi n’est pas encore promulguée. Le critère n’est donc pas encore rempli."
     ],
     "ferait_monter": [
      "Adoption conforme au Sénat. Non produit : le Sénat a adopté le 9 décembre 2026 un texte modifié. Le budget, avec le suramortissement, a été définitivement adopté le 18 décembre (article 49.3) ; la loi n’est pas promulguée au 25 décembre."
@@ -20457,7 +20457,7 @@
    "estimations_par_seuil": [],
    "estimations_selon_un_choix": [],
    "raisonnement": {
-    "frequence_de_base": "Niveau actuel juste au-dessus du seuil ; départs en retraite nombreux.",
+    "frequence_de_base": "Niveau actuel juste au-dessus du seuil ; départs en retraite nombreux. Dernière valeur connue : 62,3 % des projets de recrutement d'aides à domicile et auxiliaires de vie jugés difficiles (enquête BMO 2026 de France Travail).",
     "pour": [
      "305 000 postes à pourvoir entre 2019 et 2030 selon la prospective publique.",
      "Aucun outil ne remplace ces gestes à l’échéance."
@@ -25565,7 +25565,7 @@
     "contre": [
      "Texte déposé en 2024 : lenteur constante.",
      "Encombrement budgétaire de fin d’année.",
-     "Échec possible de la commission mixte."
+     "Échec possible de la commission mixte. (Argument à la date de l’estimation ; la loi a été promulguée le 23 décembre 2026.)"
     ],
     "ferait_monter": [
      "Accord en commission mixte. Depuis l’estimation : la loi a été définitivement adoptée le 15 décembre 2026 et promulguée le 23 décembre (Journal officiel du 24), selon le dossier législatif du Sénat. Le seuil décrit est atteint ; les signaux listés ici sont dépassés. L’état et la probabilité affichés n’ont pas encore été révisés."
@@ -28495,7 +28495,7 @@
      "limite": "Soin aux enfants, pas aux proches âgés ; association. ; sens relu (J55, J62, J63) : sens confirmé"
     }
    ],
-   "ce_qui_reste_inconnu": "Places de répit réellement créées."
+   "ce_qui_reste_inconnu": "Places de répit réellement créées. La CNSA donnait environ 320 plateformes en septembre 2025, le ministère 370 à fin août 2025 : les deux chiffres divergent."
   },
   "EVP-PD1-E1": {
    "id": "EVP-PD1-E1",
@@ -35980,7 +35980,7 @@
     "combien": [
      {
       "grandeur": "Emplois créés entre fin 2019 et fin 2025",
-      "valeur": 26000.0,
+      "valeur": 24900.0,
       "unite": "emplois",
       "nature": "calcul Bascule",
       "formule": "(ref('REF-PL-EMP-H521-2025T4')-ref('REF-PL-EMP-H521-2019T4'))*1000",
@@ -36018,7 +36018,7 @@
     {
      "type": "donnée de référence",
      "code": "REF-PL-EMP-H521-2025T4",
-     "libelle": "152 500 fin 2025",
+     "libelle": "151 400 fin 2025 (révisé) ; 152 600 au 2e trimestre 2026",
      "organisme_ou_source": "SDES",
      "nature": "donnée observée",
      "limite": "hausse de 2019 à 2025 : ne dit rien de l'effet de l'automatisation (croissance des volumes, externalisation)"
@@ -36045,7 +36045,7 @@
      "libelle": "Destruction d'emplois directs de la filière logistique en France par la robotisation des entrepôts, « sans mesures adéquates »",
      "organisme_ou_source": "Roland Berger (cité par Techniques de l’Ingénieur)",
      "nature": "scénario",
-     "limite": "scénario conditionnel de 2016 ; l'emploi en manutention-entreposage a augmenté de 126,5 à 152,5 milliers entre fin 2019 et fin 2025 (REF-PL-EMP-H521) : la prévision n'est pas confirmée à ce jour, sans que cela réfute le mécanisme"
+     "limite": "scénario conditionnel de 2016 ; l'emploi en manutention-entreposage a augmenté de 126,5 à 151,4 milliers entre fin 2019 et fin 2025 (série révisée) (REF-PL-EMP-H521) : la prévision n'est pas confirmée à ce jour, sans que cela réfute le mécanisme"
     }
    ],
    "ce_qui_reste_inconnu": "Part due à l’automatisation."
