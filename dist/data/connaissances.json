@@ -75,7 +75,8 @@
    "MONDE-2026-12-25-Y",
    "MONDE-2026-12-26-AH",
    "MONDE-2026-12-27-A",
-   "MONDE-2026-12-27-B"
+   "MONDE-2026-12-27-B",
+   "CAPACITES-IA-2026-12-28"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -691,6 +692,14 @@
     "objet": "Lot du 27/12/2026, complément : pièces des passes 26j à 26n et liens relus à des scénarios et événements.",
     "controle_des_passages": {
      "passage relu (passes 26j à 26n)": 82
+    }
+   },
+   {
+    "date": "2026-12-28",
+    "famille": "CAPACITES-IA-2026-12-28",
+    "objet": "GPT-6.2 Cyber (OpenAI, 21/12/2026) : mesures d'exploitation de failles publiées par le vendeur.",
+    "controle_des_passages": {
+     "passage retrouvé": 3
     }
    }
   ]
@@ -32597,6 +32606,32 @@
    "date_derniere_verification": "2026-12-26",
    "familles_de_veille": "MONDE-2026-12-27-B",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1242",
+   "titre": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "auteurs": "OpenAI",
+   "institutions": "OpenAI",
+   "date_publication": "2026-12-21",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "doi": "",
+   "type": "annonce de produit d'un laboratoire d'IA",
+   "langue": "anglais",
+   "perimetre_geographique": "mondial (modèles de pointe)",
+   "methodologie": "Essais sur des bancs d'exploitation de failles (ExploitBench Plus, ExploitGym, Binary ExploitBench, RemoteExploitBench), en environnement contrôlé.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré par le vendeur] Exécution de code arbitraire dans 82,7 % des cas sur ExploitBench Plus (Mythos 5.2 : 36,5 %). Sur ExploitGym, 78,3 % en configuration standard, 75,4 % avec les protections usuelles des logiciels (ASLR, canaris de pile). Accès réservé à des clients sélectionnés.",
+   "limites_methodologiques": "Résultats du vendeur, non reproduits ici, présentés au lancement d'un produit ; failles déjà connues et environnements contrôlés ; ne mesure ni les attaques réelles ni l'effet net entre attaque et défense.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "ACT-LAB-OPENAI",
+   "scenarios_associes": "SC-126",
+   "statut_acces": "acquis (texte intégral lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-28",
+   "familles_de_veille": "CAPACITES-IA-2026-12-28",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -47680,6 +47715,28 @@
    "nature": "mesuré",
    "passage": "increasing from 3.2 to 3.4 retrenched per 1,000 resident employees",
    "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-1242",
+   "grandeur": "Exécution de code arbitraire par GPT-6.2 Cyber sur ExploitBench Plus (failles connues) ; Gemini Titanium : 63,5 ; Mythos 5.2 : 36,5",
+   "valeur": "82,7",
+   "unite": "% des cas",
+   "territoire": "mondial",
+   "periode": "décembre 2026",
+   "nature": "mesuré (essais publiés par le vendeur)",
+   "passage": "GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2",
+   "passage_verifie": "oui"
+  },
+  {
+   "document": "DOC-VEI-1242",
+   "grandeur": "Réussite de GPT-6.2 Cyber sur ExploitGym avec protections logicielles activées (78,3 sans)",
+   "valeur": "75,4",
+   "unite": "% des essais",
+   "territoire": "mondial",
+   "periode": "décembre 2026",
+   "nature": "mesuré (essais publiés par le vendeur)",
+   "passage": "GPT‑6.2 Cyber succeeded in 78.3% of attempts under the standard configuration and 75.4% with these additional protections enabled",
+   "passage_verifie": "oui"
   }
  ],
  "documents_scenarios": [
@@ -58008,6 +58065,12 @@
    "scenario": "SC-179",
    "lien": "fragilise",
    "explication": "Un test de reconnaissance par le regard ne fait plus mieux que le hasard entre innocents et coupables quand ceux-ci contrôlent leurs yeux pour ne pas être détectés (75 participants)."
+  },
+  {
+   "document": "DOC-VEI-1242",
+   "scenario": "SC-126",
+   "lien": "renforce",
+   "explication": "Nouveau palier annoncé en exploitation de failles connues, peu freiné par les protections logicielles usuelles (mesures du vendeur)."
   }
  ],
  "acteurs_connaissances": [

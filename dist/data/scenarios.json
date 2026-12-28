@@ -28395,7 +28395,8 @@
         "2026-12-25 · Pérou : depuis 2024, une cour de Lima utilise une IA pour aider à classer le risque et rédiger les décisions de protection contre les violences faites aux femmes ; les règles ne sont pas publiées et aucune étude d'impact n'a été rendue publique. La part des refus est passée de 21 % (2023) à 32 % (2025) ; rien ne prouve que l'outil en soit la cause. — Derechos Digitales et Hiperderecho (14/12/2026)",
         "2026-12-16 · CERT-EU : depuis octobre, nombre croissant d'incidents dans des entités de l'UE où les attaquants se servent de l'IA pour mener l'attaque elle-même, des humains gardant probablement un rôle de supervision. Les failles utilisées sont surtout ordinaires ; nombre d'incidents non donné.",
         "2026-11-26 · FCA (Royaume-Uni) : les signalements de fraude à l'investissement à Report Fraud mentionnant un usage suspecté de l'IA passent de 193 (2024/25) à 956 (2025/26). Ce sont des signalements, pas des usages d'IA établis.",
-        "2026-12-24 · Le ministère indien de l'informatique propose à la consultation des garde-fous pour les agents (identité, permissions révocables, journaux d'actions, confirmation humaine). Rien n'est adopté. — MeitY (Inde)"
+        "2026-12-24 · Le ministère indien de l'informatique propose à la consultation des garde-fous pour les agents (identité, permissions révocables, journaux d'actions, confirmation humaine). Rien n'est adopté. — MeitY (Inde)",
+        "2026-12-28 · Mesuré par le vendeur : GPT-6.2 Cyber exploite une faille connue jusqu'à exécuter son propre code dans 82,7 % des cas d'ExploitBench Plus (Mythos 5.2 : 36,5 %) ; sur ExploitGym, les protections usuelles des logiciels ne font passer sa réussite que de 78,3 % à 75,4 %. — OpenAI (21/12/2026)"
       ],
       "counterevidence": [
         "2026-12-07 · Les risques sont mieux gérés que la valeur n'est mesurée : les 36 pays ont au moins un garde-fou, et les 31 organisations HAIP décrivent toutes leur repérage des risques (27 font des analyses d'impact, 17 du red teaming interne). — OCDE, The Case for Measuring… (30/11/2026) ; OECD.AI (23/11/2026)",
@@ -28407,7 +28408,8 @@
         "2026-12-22 · Mesures volontaires d'un seul laboratoire, décrites par lui-même ; il juge lui-même ces mesures insuffisantes sans régulation, et aucun indicateur unique ne dit à quelle distance l'IA est de construire son successeur. — Anthropic, How AI is changing AI research (21/12/2026)",
         "2026-12-23 · Les défenses avancent aussi : en deux mois, les responsables de logiciels libres ont corrigé 21 337 failles signalées par une IA. Chiffre publié par le vendeur de l'outil. — Anthropic, OSS Scanner: Early results and updates (22/12/2026)",
         "2026-12-23 · Test d'agences de l'UE sur 27 bases de code : l'IA aide la défense, avec 95 % d'alertes réelles parmi les 88 vérifiées (sur 220). L'humain doit encore juger la gravité, parfois surestimée. — ENISA et CERT-UE, Joint advisory on the use of frontier AI models for code review (12/11/2026)",
-        "2026-11-03 · NCSC (Royaume-Uni), bilan annuel : son équipe d'incidents commence à voir des attaquants intégrer des outils d'IA, mais aucun des usages observés n'a permis une classe d'attaque nouvelle."
+        "2026-11-03 · NCSC (Royaume-Uni), bilan annuel : son équipe d'incidents commence à voir des attaquants intégrer des outils d'IA, mais aucun des usages observés n'a permis une classe d'attaque nouvelle.",
+        "2026-12-28 · Limites : résultats publiés par OpenAI au lancement de son produit, non reproduits ici, sur des failles déjà connues et en environnement contrôlé ; accès réservé à des clients sélectionnés ; rien sur les attaques réelles ni sur l'avantage entre attaque et défense. — OpenAI (21/12/2026)"
       ],
       "impacts": {
         "individual": null,
@@ -28759,6 +28761,15 @@
           "reading": "primaire",
           "consulted": "2026-12-26",
           "note": "acquis (extraits). Limites : Tests du printemps 2026 (rapport daté du 16 octobre, rendu public le 18 novembre) ; capacité démontrée, pas d'attaque réelle ; les plateformes évoluent."
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "author": "OpenAI",
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "date": "2026-12-21",
+          "reading": "primaire",
+          "consulted": "2026-12-28",
+          "note": "Lu : annonce. Évaluations du vendeur."
         }
       ],
       "tracking": [
@@ -28869,6 +28880,11 @@
           "date": "2026-12-26",
           "by": "Claude (Anthropic), complément du lot du 27/12, liens relus",
           "what": "secondary_sources (lot du 27/12)"
+        },
+        {
+          "date": "2026-12-28",
+          "by": "Claude (Anthropic), veille hebdomadaire des capacités, lot de veille du jour",
+          "what": "signals, counterevidence, secondary_sources (GPT-6.2 Cyber)"
         }
       ],
       "note": null,
@@ -37329,6 +37345,12 @@
       "version": "0.5",
       "by": "Claude (Anthropic), complément du lot du 27/12, liens relus",
       "summary": "Sources ajoutées à 16 scénarios. Aucune probabilité changée."
+    },
+    {
+      "date": "2026-12-28",
+      "version": "0.5",
+      "by": "Claude (Anthropic), veille hebdomadaire des capacités, lot de veille du jour",
+      "summary": "SC-126 : GPT-6.2 Cyber (mesures du vendeur sur des failles connues), avec ses limites. Aucune probabilité changée."
     }
   ],
   "ranking": {
