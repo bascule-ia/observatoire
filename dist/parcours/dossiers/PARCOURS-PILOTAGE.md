@@ -233,7 +233,7 @@ Chaque estimation est celle de la table de référence ; elle n’est ni recopi�
 - Ferait réviser : à la hausse, Deuxième incident reconnu en 2027. À la baisse, Aucun incident reconnu en 2027.
 - Sources : `REF-AUT-43` contournement d’un mécanisme d’arrêt dans jusqu’à 97 % des essais d’un environnement de test (Palisade Research, donnée observée); `REF-AUT-44` actions dissimulées ramenées de 13 % à 0,4 % après un entraînement correctif (OpenAI et Apollo Research, donnée observée); `REF-AUT-40` France : 25 % des entreprises utilisatrices d’IA générative emploient des outils d’agents ou de génération de code (Banque de France (V. Genre, L. Parpais), donnée observée)
 - Limites des sources : `REF-AUT-43` Très sensible à la formulation ; organisation militante de la sûreté ; déjà au socle (E333).; `REF-AUT-44` Baisse en partie attribuée à la conscience d’être testé ; déjà au socle (E335).; `REF-AUT-40` Meilleure mesure française trouvée ; aucune mesure publique d'agents « en production » ni d'usage d'agents par les administrations.
-- Ce qui reste inconnu : Communication originale du fournisseur non lue ; incident connu par la presse.
+- Ce qui reste inconnu : Combien de ces incidents de 2026 répondraient à la définition (contournement de garde-fous) ; communication d’OpenAI non lue, incident connu ici par le récit d’Anthropic.
 
 **En approfondissement** (dans le corpus, non repris ici) : `EVT-EMP-C3` La moitié des cadres est formée à l’IA — 45 % (30 à 60 %), confiance moyenne ; `EVT-AUT-A2` La majorité des projets professionnels de bout en bout sont automatisables — 55 % (35 à 75 %), confiance faible.
 
