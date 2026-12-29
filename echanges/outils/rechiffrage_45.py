@@ -1,6 +1,6 @@
 """Applique le rechiffrage des 45 estimations en réexamen (décision de Clément du 4 décembre 2026, 3 h 24).
 
-Lit echanges/retours/2026-12-04-rechiffrage-45/propositions.json (chiffres proposés par Claude à partir des pièces
+Lit echanges/retours/2026-12-04-rechiffrage-45/propositions.json (chiffres proposés par un modèle d’IA à partir des pièces
 relues par Opus pro les 29/11 ; même système, non indépendant) et écrit dans dist/corrections-finales-data.js :
 - rechiffrage : nouvelle estimation par événement (fourchette absente = estimation inchangée après réexamen) ;
 - seuils_rechiffres : estimations par seuil corrigées ;
@@ -27,7 +27,7 @@ def main():
     p = json.loads(PROP.read_text(encoding='utf-8'))
     d['rechiffrage'] = {k: {'centrale': v['centrale'], 'fourchette': v['fourchette'], 'raison': v['raison']} for k, v in p.items()}
     d['rechiffrage_date'] = '2026-12-04'
-    d['rechiffrage_source'] = 'Réexamen sur pièces : chiffres proposés par Claude à partir des pièces relues par Opus pro (29/11), validés par Clément le 4 décembre 2026 ; même système, non indépendant ; jugements, pas des mesures.'
+    d['rechiffrage_source'] = 'Réexamen sur pièces : chiffres proposés par un modèle d’IA à partir des pièces relues par Opus pro (29/11), validés par Clément le 4 décembre 2026 ; même système, non indépendant ; jugements, pas des mesures.'
     d['seuils_rechiffres'] = SEUILS
     d['seuils_libelles'] = LIBELLES
     d['notes']['EVT-ORG-A2'] = [NOTE_ORG_A2]

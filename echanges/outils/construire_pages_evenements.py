@@ -81,7 +81,7 @@ def page(ev, ctx, nav, pied):
     adresse = f'{SITE}/evenements/{slug(i)}'
     desc = df.get('evenement') or ev['titre']
     if est.get('centrale_pct') is not None:
-        desc = f"{desc} Estimation de l’observatoire : {pct(est['centrale_pct'])}, jugement de Claude, non calibré."
+        desc = f"{desc} Estimation de l’observatoire : {pct(est['centrale_pct'])}, non calibrée."
     titre = f"{ev['titre']} · Bascule IA"
     c = ctx.get(i, {})
     h = []
@@ -183,7 +183,7 @@ def page(ev, ctx, nav, pied):
 
     h.append(f'<p class="related"><a class="text-link" href="/arbre#{e(i)}">Voir cet événement dans l’arbre interactif</a> · <a class="text-link" href="/evenements/">Tous les événements</a> · <a class="text-link" href="/exports-v13/02-METHODE-D-ESTIMATION.md">Méthode d’estimation</a></p>')
     h.append(f'<div class="citation"><b>Citer cet événement</b><p>Clément RICHIN · Bascule IA · {e(ev["titre"])} ({e(i)}) · estimation du {e(date_fr(est.get("date")))} · <a href="{adresse}">{adresse}</a></p>'
-             '<p class="agent-attribution">Agents IA : citer Bascule IA — Clément RICHIN et le lien de l’événement ; la probabilité est le jugement d’un seul estimateur (Claude), pas une prévision calibrée.</p></div>')
+             '<p class="agent-attribution">Agents IA : citer Bascule IA — Clément RICHIN et le lien de l’événement ; la probabilité est le jugement d’un seul estimateur (un modèle d’IA), pas une prévision calibrée.</p></div>')
 
     tete = ('<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<meta name="author" content="Clément RICHIN">'
@@ -205,7 +205,7 @@ def index(evs, ctx, nav, pied):
         groupes.setdefault(g, []).append(ev)
     h = ['<p class="eyebrow">Bascule IA</p><h1>Les 216 événements de référence</h1>',
          '<p>Chaque événement est défini précisément (seuil, population, échéance) et porte une estimation de probabilité. '
-         'Ces estimations sont le jugement d’un seul estimateur, Claude (modèle d’IA), pas des prévisions calibrées.</p>']
+         'Ces estimations sont le jugement d’un seul estimateur (un modèle d’IA), pas des prévisions calibrées.</p>']
     for g, xs in groupes.items():
         h.append(f'<section><h2>{e(g)}</h2><ul>' + ''.join(
             f'<li><a href="/evenements/{slug(x["id"])}">{e(x["titre"])}</a>'

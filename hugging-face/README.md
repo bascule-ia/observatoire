@@ -37,7 +37,7 @@ Pour chaque activité (12 fonctions communes à toute organisation) et chaque en
 
 ## Précautions de lecture
 
-- Les probabilités sont le jugement argumenté d'un seul estimateur, Claude (modèle d'IA), pas des prévisions calibrées. Chacune porte sur un événement précis (seuil, population, date).
+- Les probabilités sont le jugement argumenté d'un seul estimateur (un modèle d'IA), pas des prévisions calibrées. Chacune porte sur un événement précis (seuil, population, date).
 - Ce qui n'est pas mesuré est indiqué comme tel ; aucun événement n'est étiqueté globalement « positif » ou « négatif ».
 - Les chemins peuvent coexister ; leurs probabilités ne s'additionnent pas.
 
