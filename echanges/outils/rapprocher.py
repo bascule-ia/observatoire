@@ -659,7 +659,7 @@ def recus_opus_29(rows):
             note(r, 'traitement_provisoire', 'Revue sur pièces Opus pro 29/11 : ' + c + ' ; valeur inchangée (non indépendant).')
             if c == 'proposition de révision séparée' and oid in rechiffre:
                 v = rechiffre[oid]
-                note(r, 'traitement_provisoire', ('Rechiffrée le 04/12 : ' + str(v['centrale']) + ' %' if v['fourchette'] else 'Réexaminée le 04/12 : estimation inchangée') + ' (validé par Clément ; chiffre proposé par Claude, non indépendant).')
+                note(r, 'traitement_provisoire', ('Rechiffrée le 04/12 : ' + str(v['centrale']) + ' %' if v['fourchette'] else 'Réexaminée le 04/12 : estimation inchangée') + ' (validé par Clément ; chiffre proposé par un modèle d’IA, non indépendant).')
                 r['prochaine_action'] = 'Suivre les signaux de révision ; contrôler l’aperçu hébergé (Codex).'
             elif c == 'proposition de révision séparée':
                 note(r, 'traitement_provisoire', 'Réserve « estimation en réexamen » affichée (décision de Clément du 29/11).')

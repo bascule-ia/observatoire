@@ -42,6 +42,8 @@ Ce dépôt est public : **une branche poussée est déjà publiée**, le contrô
 - La machine ne voit que des formes (adresses, numéros, clés, chemins, liste de noms). Relire aussi ce qui est ajouté : aucun nom de client ou de proche, aucune situation reconnaissable, aucun extrait d'échange privé.
 - Un refus se corrige dans le contenu, jamais en assouplissant le contrôle. Une adresse institutionnelle légitime s'ajoute à `PUBLIQUES`, dans une demande à part.
 
+**Sur le site, ne jamais écrire « jugement de Claude »** (demande de Clément du 29/12/2026) : « Estimation de l'observatoire (révisable) », estimateur « un modèle d'IA ». Ne pas le présenter non plus comme le jugement de Clément. Vaut aussi en anglais.
+
 ## 4. Verser une information
 
 1. Vérifier la source primaire, et que ce n'est pas déjà là (`dist/data/scenarios-actifs.json`, `referentiel/scenarios-top100.json`, `dist/exports-v13/documents.csv`). Enrichir, ne jamais doubler.

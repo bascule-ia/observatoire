@@ -8,7 +8,7 @@ pc:' %',moins5:'moins de 5 %',dp:' : ',un2:'1 chance sur 2',mois:['janv.','févr
 mots:p=>{if(p>=95)return 'quasi certain';if(p<=5)return 'très peu probable';const n=Math.round(p/10);return n<=1?'environ 1 chance sur 10':'environ '+n+' chances sur 10'},
 evu:'/evenements/',metu:'/data/metiers.json',tout:'Tout chiffré',dujour:'Événement du jour',constate:'déjà constaté, poursuite estimée',estim:'estimation',
 issue:'Issue la plus probable : ',onsaura:'On saura :',conf:'Confiance :',sources:'Sources et limites →',garde:'★ Gardé',garder:'☆ Garder',hasard:'Un autre au hasard',
-explorer:t=>'Explorer « '+t+' » pas à pas',pro:'Estimation de Claude, modèle d’IA, non calibrée.',virg:n=>String(n).replace('.',','),
+explorer:t=>'Explorer « '+t+' » pas à pas',pro:'Estimation d’un modèle d’IA, non calibrée.',virg:n=>String(n).replace('.',','),
 niv:['non exposé','exposition minimale','exposé, niveau 1 sur 4','exposé, niveau 2 sur 4','exposé, niveau 3 sur 4','exposé, niveau 4 sur 4'],
 metiers:'Métiers',evs:'Événements',groupe:'Groupe de métiers',autre:'Autre nom de : ',rappr:'Rapproché de : ',rien:'Rien trouvé. Essayez un autre mot.',
 votre:'Votre métier',allumes:(n,v)=>'<b>'+n+' événements</b> restent allumés dans le nuage : ceux de « '+v+' ».',sur1:'sur 1',

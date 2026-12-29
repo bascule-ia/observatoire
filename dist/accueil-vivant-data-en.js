@@ -8,7 +8,7 @@ pc:'%',moins5:'less than 5%',dp:': ',un2:'1 chance in 2',mois:['Jan','Feb','Mar'
 mots:p=>{if(p>=95)return 'almost certain';if(p<=5)return 'very unlikely';const n=Math.round(p/10);return n<=1?'about 1 chance in 10':'about '+n+' chances in 10'},
 evu:'/en/evenements/',metu:'/data/metiers-en.json',tout:'All estimated',dujour:'Event of the day',constate:'already observed, continuation estimated',estim:'estimate',
 issue:'Most likely outcome: ',onsaura:'We will know:',conf:'Confidence:',sources:'Sources and limits →',garde:'★ Saved',garder:'☆ Save',hasard:'Another one at random',
-explorer:t=>'Explore “'+t+'” step by step',pro:'Estimate by Claude, an AI model, not calibrated.',virg:n=>String(n),
+explorer:t=>'Explore “'+t+'” step by step',pro:'Estimate by an AI model, not calibrated.',virg:n=>String(n),
 niv:['not exposed','minimal exposure','exposed, level 1 of 4','exposed, level 2 of 4','exposed, level 3 of 4','exposed, level 4 of 4'],
 metiers:'Jobs',evs:'Events',groupe:'Group of occupations',autre:'Other name for: ',rappr:'Matched to: ',rien:'Nothing found. Try another word.',
 votre:'Your job',allumes:(n,v)=>'<b>'+n+' events</b> stay lit in the cloud: those of “'+v+'”.',sur1:'out of 1',
