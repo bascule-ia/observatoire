@@ -93,7 +93,8 @@
    "MONDE-2026-12-31-O",
    "MONDE-2026-12-31-P",
    "MONDE-2026-12-31-Q",
-   "MONDE-2026-12-31-R"
+   "MONDE-2026-12-31-R",
+   "MONDE-2026-12-31-S"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -853,6 +854,14 @@
     "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
     "controle_des_passages": {
      "passage contre-relu (passe 31r, vague r)": 28
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "famille": "MONDE-2026-12-31-S",
+    "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
+    "controle_des_passages": {
+     "passage contre-relu (passe 31s, vague s)": 13
     }
    }
   ]
@@ -39883,6 +39892,136 @@
    "date_derniere_verification": "2026-12-31",
    "familles_de_veille": "MONDE-2026-12-31-R",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1516",
+   "titre": "Les cadres et l'IA : usages et recherche d'emploi (Apec, mai 2026)",
+   "auteurs": "Apec",
+   "institutions": "Apec (direction données et études)",
+   "date_publication": "2026-05",
+   "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+   "doi": "",
+   "type": "étude",
+   "langue": "français",
+   "perimetre_geographique": "France",
+   "methodologie": "Enquête en ligne auprès de 2 000 cadres du secteur privé en mars 2026 et enquête téléphonique auprès de 1 000 entreprises.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesure] En mars 2026, 31 % des cadres ayant fait une démarche de recherche d'emploi dans les trois derniers mois avaient utilisé l'IA générative, contre 15 % en décembre 2024. Parmi eux, 77 % pour la lettre de motivation et 70 % pour le CV. Deux tiers des cadres envisagent d'y recourir à l'avenir ; 71 % jugent qu'elle ne remplace pas totalement les conseils d'un professionnel.",
+   "limites_methodologiques": "Déclaratif ; effet sur l'obtention d'un emploi non mesuré. Champ : cadres du privé.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-S",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1517",
+   "titre": "Panorama de la cybermenace 2025 (ANSSI) : usage de l'IA par les attaquants",
+   "auteurs": "ANSSI",
+   "institutions": "ANSSI / CERT-FR",
+   "date_publication": "2026-03-11",
+   "url": "https://www.cert.ssi.gouv.fr/uploads/CERTFR-2026-CTI-002.pdf",
+   "doi": "",
+   "type": "rapport officiel",
+   "langue": "français",
+   "perimetre_geographique": "France",
+   "methodologie": "Synthèse des incidents et signalements traités par l'ANSSI en 2025 et de sources ouvertes.",
+   "population_etudiee": "",
+   "conclusions_principales": "[analyse] L'ANSSI observe que des acteurs étatiques comme cybercriminels emploient des capacités issues de l'IA pour améliorer niveau, quantité, diversité et efficacité de leurs attaques ; elle a repéré des sites semblant générés par IA servant à héberger des charges malveillantes. [mesure] 128 compromissions par rançongiciel connues de l'agence en 2025, légèrement moins qu'en 2024. La part des attaques due à l'IA n'est pas mesurée.",
+   "limites_methodologiques": "L'agence ne voit que les incidents portés à sa connaissance ; aucun chiffrage de l'effet de l'IA. Seuls la section IA et les chiffres rançongiciel ont été lus.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-126",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-S",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1518",
+   "titre": "Électricité des centres de données aux États-Unis : mise à jour 2025 (Berkeley Lab, juin 2026)",
+   "auteurs": "Sarah J. Smith, Alex Hubbard, Alex Newkirk, Mohan Ganeshalingam, Billie Holecek, Dale Sartor, Michael Mills, Arman Shehabi",
+   "institutions": "Lawrence Berkeley National Laboratory",
+   "date_publication": "2026-06",
+   "url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+   "doi": "",
+   "type": "rapport de recherche",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Modèle ascendant fondé sur les livraisons d'équipements (données Omdia, S&P Global, IDC) et des hypothèses de puissance et d'utilisation ; cinq scénarios et une plage d'incertitude.",
+   "population_etudiee": "",
+   "conclusions_principales": "[analyse] Estimation 2024 : 192 TWh, 4,7 % de l'électricité des États-Unis (centres de données, hors minage de cryptomonnaies). Projection de référence 2030 : 649 TWh, 11,8 % ; plage d'incertitude 521 à 843 TWh (9,5 à 15,3 %).",
+   "limites_methodologiques": "Estimation modélisée, pas un relevé de compteurs ; tous les usages des centres de données, pas seulement l'IA. Exemplaire lu : copie publiée sur energy.gov (ministère de tutelle) ; le dépôt eScholarship du laboratoire n'a pas répondu au téléchargement direct.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-S",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1519",
+   "titre": "Kenya : 56,5 % des entreprises interrogées disent utiliser l'IA, sans effet notable sur leurs effectifs (enquête de la banque centrale auprès des dirigeants, novembre 2026)",
+   "auteurs": "Central Bank of Kenya",
+   "institutions": "Central Bank of Kenya",
+   "date_publication": "2026-11",
+   "url": "https://centralbank.go.ke/wp-content/uploads/documents/CEOs-Survey-Nov-2026.pdf",
+   "doi": "",
+   "type": "enquête de banque centrale",
+   "langue": "anglais",
+   "perimetre_geographique": "Kenya",
+   "methodologie": "Questionnaire en ligne adressé aux dirigeants de 600 entreprises privées, du 9 au 20 novembre 2026 ; pourcentages simples.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesure] 56,5 % des entreprises répondantes disent utiliser l'IA, dont 6,4 % de façon intensive ; 80,8 % y consacrent moins de 10 % de leurs dépenses. Effectif total inchangé pour 75,6 %, embauches inchangées pour 78,4 %. Effectif en baisse pour 11,6 %, en hausse pour 7,7 %. Demande de compétences en IA et données en hausse pour 64,5 %. Demande de postes administratifs et de bureau routiniers : inchangée pour 48 %, en baisse pour 25,3 % (21,3 % un peu, 4 % beaucoup), en hausse pour 22,6 %. La banque juge trop tôt pour évaluer l'effet d'ensemble.",
+   "limites_methodologiques": "Déclaratif, dirigeants seulement ; nombre de réponses et taux de réponse non relevés ; aucune pondération mentionnée. Les sommes par modalité sont lues sur le graphique 18 (extraction texte du PDF).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-118 | SC-129",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-S",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1520",
+   "titre": "Afrique du Sud : la banque centrale ajoute la correction des valorisations liées à l'IA à ses risques financiers (revue de stabilité, novembre 2026)",
+   "auteurs": "South African Reserve Bank",
+   "institutions": "South African Reserve Bank",
+   "date_publication": "2026-11-25",
+   "url": "https://www.resbank.co.za/content/dam/sarb/publications/reviews/finstab-review/2026/second-edition/fsr-nov-2026.pdf",
+   "doi": "",
+   "type": "rapport de banque centrale",
+   "langue": "anglais",
+   "perimetre_geographique": "Afrique du Sud",
+   "methodologie": "Revue semestrielle de stabilité financière ; exposition calculée sur les fonds cotés sud-africains au troisième trimestre 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesure] Au troisième trimestre 2026, les fonds cotés sud-africains analysés détenaient 12,9 % de leurs actifs dans un petit nombre d'entreprises liées à l'IA, dont plus des deux tiers sur cinq sociétés. La banque ajoute à sa matrice des risques une correction des valorisations liées à l'IA et relève que l'investissement des géants de l'IA contribue, avec les forts emprunts publics, à la hausse des taux longs.",
+   "limites_methodologiques": "Exposition et appréciation de risque : aucune perte liée à l'IA n'est constatée. Seuls les passages sur l'IA ont été lus. La date du 25/11/2026 vient de la presse. Les cinq sociétés sont Alphabet, Nvidia, Apple, Microsoft et Amazon, dont l'activité ne se limite pas à l'IA.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-093 | SC-115",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-S",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -67302,6 +67441,42 @@
    "scenario": "SC-094",
    "lien": "documente",
    "explication": "Réaction d'un État à une vague d'incidents que l'agence rapproche de l'IA."
+  },
+  {
+   "document": "DOC-VEI-1517",
+   "scenario": "SC-126",
+   "lien": "documente",
+   "explication": "L'agence nationale constate que des attaquants de tous types utilisent déjà l'IA, sans en chiffrer l'effet."
+  },
+  {
+   "document": "DOC-VEI-1518",
+   "scenario": "SC-055",
+   "lien": "documente",
+   "explication": "Projection d'une forte hausse de la demande électrique des centres de données d'ici 2030 ; ne mesure pas à elle seule une pénurie."
+  },
+  {
+   "document": "DOC-VEI-1519",
+   "scenario": "SC-129",
+   "lien": "documente",
+   "explication": "Au Kenya, les trois quarts des dirigeants répondants ne signalent aucun changement d'effectif lié à l'IA."
+  },
+  {
+   "document": "DOC-VEI-1519",
+   "scenario": "SC-118",
+   "lien": "documente",
+   "explication": "Des gains de rapidité sont déclarés et la plupart des répondants ne signalent aucun changement d'effectif ; ce sont des déclarations, pas une mesure de productivité."
+  },
+  {
+   "document": "DOC-VEI-1520",
+   "scenario": "SC-115",
+   "lien": "documente",
+   "explication": "La banque centrale chiffre l'exposition des fonds cotés sud-africains analysés à un retournement du boom de l'IA."
+  },
+  {
+   "document": "DOC-VEI-1520",
+   "scenario": "SC-093",
+   "lien": "documente",
+   "explication": "Valorisations liées à l'IA classées comme nouveau risque."
   }
  ],
  "acteurs_connaissances": [
@@ -81927,6 +82102,26 @@
    "valeur": "",
    "passage": "Le chatbot est le canal en plus forte croissance (31% d’utilisation ), et pourtant reste le moins satisfaisant (50%).",
    "explication": "Observatoire annuel des services clients : 31 % en 2025 contre un seuil de 40 %, canal en hausse. Aucun document n'était relié à cet événement.",
+   "date": "2026-12-31"
+  },
+  {
+   "document": "DOC-VEI-1516",
+   "evenement": "EVP-PRR2-D1",
+   "lien": "documente",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "31 % des cadres ayant réalisé des démarches de recherche d’emploi récemment ont utilisé des outils d’IA, contre 15 % fin 2024.",
+   "explication": "Série même du critère : 31 % en mars 2026 (15 % fin 2024), sous le seuil de 50 %. Déjà la valeur de départ de l'événement.",
+   "date": "2026-12-31"
+  },
+  {
+   "document": "DOC-VEI-1517",
+   "evenement": "EVT-STA-A2",
+   "lien": "documente",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "L’ANSSI a observé un usage de ces pratiques par l’ensemble des typologies d’acteurs offensifs, liés à des États ou acteurs cybercriminels.",
+   "explication": "Série même du critère : 128 compromissions en 2025, au-dessus du seuil de 110 ; valeur de départ déjà retenue.",
    "date": "2026-12-31"
   }
  ],
