@@ -94,7 +94,8 @@
    "MONDE-2026-12-31-P",
    "MONDE-2026-12-31-Q",
    "MONDE-2026-12-31-R",
-   "MONDE-2026-12-31-S"
+   "MONDE-2026-12-31-S",
+   "MONDE-2026-12-31-U"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -862,6 +863,14 @@
     "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
     "controle_des_passages": {
      "passage contre-relu (passe 31s, vague s)": 13
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "famille": "MONDE-2026-12-31-U",
+    "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
+    "controle_des_passages": {
+     "passage contre-relu (passe 31u, vague u)": 4
     }
    }
   ]
@@ -40022,6 +40031,32 @@
    "date_derniere_verification": "2026-12-31",
    "familles_de_veille": "MONDE-2026-12-31-S",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1521",
+   "titre": "EDMO : en novembre 2026, l'IA a servi à fabriquer ou manipuler 18 % des fausses informations vérifiées dans l'UE et en Norvège",
+   "auteurs": "Tommaso Canetta (dir.), Lucia Bertoldini et al.",
+   "institutions": "European Digital Media Observatory (EDMO) ; Pagella Politica ; Facta.news ; GLOBSEC",
+   "date_publication": "2026-12-18",
+   "url": "https://edmo.eu/wp-content/uploads/2026/12/6%C2%B0-Report-EDMO-Horizontal.pdf",
+   "doi": "",
+   "type": "rapport",
+   "langue": "en",
+   "perimetre_geographique": "UE et Norvège ; pays européens hors UE",
+   "methodologie": "Questionnaire envoyé aux organisations de vérification des faits du réseau EDMO ; période du 1er au 30 novembre 2026 ; 49 répondants au total. Comptage des articles de vérification publiés (34 organisations dans l'UE et en Norvège).",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesure] Novembre 2026, UE et Norvège : 240 des 1 373 articles de vérification (18 % selon le rapport) portaient sur des contenus créés ou manipulés avec l'IA, part identique à celle d'octobre. Hors UE : 123 cas sur 585 (21 %), soit deux points de moins qu'en octobre.",
+   "limites_methodologiques": "Mesure la part parmi les articles publiés par les vérificateurs, pas la part de l'IA dans toute la désinformation ni son audience ou ses effets sur les croyances (non mesurés). Dépend des choix de sujets des organisations. Écart de calcul : 240 sur 1 373 donne 17,5 %, alors que le rapport écrit 18 %.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-078",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-U",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -67477,6 +67512,12 @@
    "scenario": "SC-093",
    "lien": "documente",
    "explication": "Valorisations liées à l'IA classées comme nouveau risque."
+  },
+  {
+   "document": "DOC-VEI-1521",
+   "scenario": "SC-078",
+   "lien": "documente",
+   "explication": "Mesure mensuelle de la place des contenus créés ou manipulés par IA parmi les fausses informations vérifiées : stable dans l'UE en novembre, sans effet mesuré sur la confiance du public."
   }
  ],
  "acteurs_connaissances": [
