@@ -1,0 +1,246 @@
+[
+ {
+  "url": "https://open.urssaf.fr/api/explore/v2.1/catalog/datasets/etablissements-et-effectifs-salaries-au-niveau-commune-x-ape-last/records?where=code_ape%3D%227311Z%22&select=sum(effectifs_salaries_2022)%20as%20e2022%2Csum(effectifs_salaries_2023)%20as%20e2023%2Csum(effectifs_salaries_2024)%20as%20e2024%2Csum(effectifs_salaries_2025)%20as%20e2025&limit=1",
+  "titre": "Effectifs salariés des agences de publicité (APE 7311Z), fin 2022 à fin 2025",
+  "titre_en": "Employees in advertising agencies (NAF 7311Z), end-2022 to end-2025",
+  "auteurs": "Urssaf",
+  "institutions": "Urssaf",
+  "auteur_fr": "Urssaf",
+  "auteur_en": "Urssaf",
+  "date_publication": "2026-05-29",
+  "type": "jeu de données statistique",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "methodologie": "Somme, par interrogation de l'interface de données ouvertes, des effectifs salariés au 31 décembre par commune pour le code APE 7311Z (secteur privé, régime général) ; jeu mis à jour le 29 mai 2026.",
+  "conclusions": "[mesuré] Les agences de publicité comptaient 80 046 salariés fin 2022, 76 383 fin 2023, 63 129 fin 2024 et 60 882 fin 2025. L'effet de l'IA n'est pas mesuré.",
+  "conclusions_en": "[measured] Advertising agencies had 80,046 employees at end-2022, 76,383 at end-2023, 63,129 at end-2024 and 60,882 at end-2025. The effect of AI is not measured.",
+  "limites": "Somme calculée par la requête, pas un tableau publié. Secteur privé, régime général, apprentis inclus ; indépendants exclus. Le classement par code APE peut déplacer des établissements d'une année à l'autre. Aucune attribution à l'IA. La forte baisse de 2024 peut tenir à une rupture de série, non vérifiée. Le tableau France entière de l'Urssaf donne 60 886 fin 2025 (écart de 4 avec la somme par commune). Le seuil de 55 000 n'est pas atteint.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "\"e2022\": 80046, \"e2023\": 76383, \"e2024\": 63129, \"e2025\": 60882"
+  ],
+  "scenarios": [
+   [
+    "SC-129",
+    "documente",
+    "Série d'effectifs d'un métier exposé : en baisse, sans cause mesurée."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVP-PMC1-C1",
+    "documente",
+    "Même source et même champ que le critère : 60 882 salariés fin 2025, seuil de 55 000 non franchi."
+   ]
+  ]
+ },
+ {
+  "url": "https://open.urssaf.fr/api/explore/v2.1/catalog/datasets/etablissements-et-effectifs-salaries-au-niveau-commune-x-ape-last/records?where=code_ape%3D%226203Z%22&select=sum(effectifs_salaries_2022)%20as%20e2022%2Csum(effectifs_salaries_2023)%20as%20e2023%2Csum(effectifs_salaries_2024)%20as%20e2024%2Csum(effectifs_salaries_2025)%20as%20e2025&limit=1",
+  "titre": "Effectifs salariés de la gestion d'installations informatiques (APE 6203Z), fin 2022 à fin 2025",
+  "titre_en": "Employees in computer facilities management (NAF 6203Z), end-2022 to end-2025",
+  "auteurs": "Urssaf",
+  "institutions": "Urssaf",
+  "auteur_fr": "Urssaf",
+  "auteur_en": "Urssaf",
+  "date_publication": "2026-05-29",
+  "type": "jeu de données statistique",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "methodologie": "Somme, par interrogation de l'interface de données ouvertes, des effectifs salariés au 31 décembre par commune pour le code APE 6203Z (secteur privé, régime général) ; jeu mis à jour le 29 mai 2026.",
+  "conclusions": "[mesuré] La gestion d'installations informatiques comptait 18 405 salariés fin 2022, 18 320 fin 2023, 17 808 fin 2024 et 17 271 fin 2025. L'effet de l'IA n'est pas mesuré.",
+  "conclusions_en": "[measured] Computer facilities management had 18,405 employees at end-2022, 18,320 at end-2023, 17,808 at end-2024 and 17,271 at end-2025. The effect of AI is not measured.",
+  "limites": "Somme calculée par la requête, pas un tableau publié. Secteur privé, régime général, apprentis inclus ; indépendants exclus. Le classement par code APE peut déplacer des établissements d'une année à l'autre. Aucune attribution à l'IA. Petit secteur, sensible au reclassement d'une seule grande entreprise.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "\"e2022\": 18405, \"e2023\": 18320, \"e2024\": 17808, \"e2025\": 17271"
+  ],
+  "scenarios": [
+   [
+    "SC-129",
+    "documente",
+    "Recul modéré d'un métier d'infogérance, sans cause mesurée."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVP-PI3-C1",
+    "documente",
+    "Même source et même champ que le critère : 17 271 salariés fin 2025, seuil de 16 000 non franchi."
+   ]
+  ]
+ },
+ {
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?format=JSON&lang=en&geo=FR&geo=EU27_2020&indic_is=E_AI_PLOG&unit=PC_ENT&size_emp=GE250&size_emp=GE10",
+  "titre": "Entreprises utilisant l'IA pour la logistique, France et Union européenne, 2021 à 2025 (isoc_eb_ai, E_AI_PLOG)",
+  "titre_en": "Enterprises using AI technologies for logistics, France and EU, 2021-2025 (isoc_eb_ai, E_AI_PLOG)",
+  "auteurs": "Eurostat",
+  "institutions": "Eurostat",
+  "auteur_fr": "Eurostat",
+  "auteur_en": "Eurostat",
+  "date_publication": "2026-06-15",
+  "type": "jeu de données statistique",
+  "langue": "en",
+  "perimetre_geographique": "France, Union européenne",
+  "methodologie": "Enquête européenne sur les TIC dans les entreprises ; part des entreprises utilisant l'IA pour la logistique, par taille.",
+  "conclusions": "[mesuré] En France, l'IA pour la logistique est utilisée par 8,06 % des entreprises de 250 salariés ou plus en 2025, contre 2,71 % en 2024 ; dans l'Union, 8,22 % contre 6,53 %. Pour les entreprises de 10 salariés ou plus en France : 1,15 % en 2025.",
+  "conclusions_en": "[measured] In France, AI for logistics was used by 8.06% of enterprises with 250 or more persons employed in 2025, up from 2.71% in 2024; EU: 8.22% against 6.53%. For French enterprises with 10 or more: 1.15% in 2025.",
+  "limites": "Déclaratif ; ne mesure ni l'intensité d'usage ni les effets. Rupture de série signalée en France en 2023. Pas de valeur 2022 ; 2026 absent de ce jeu à la consultation. Champ de l'enquête : hors agriculture, sylviculture, pêche, industries extractives et secteur financier.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "\"updated\":\"2026-06-15T11:00:00+0200\"",
+   "\"8\":5.04,\"9\":6.29,\"10\":6.53,\"11\":8.22,\"12\":4.80,\"13\":2.61,\"14\":2.71,\"15\":8.06"
+  ],
+  "scenarios": [
+   [
+    "SC-046",
+    "documente",
+    "Diffusion de l'IA dans la logistique : en hausse, encore minoritaire ; ne mesure pas l'autonomie."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVP-PL1-A1",
+    "documente",
+    "Indicateur du critère (Eurostat) : 8,06 % en France en 2025 (250 salariés ou plus), seuil de 15 % non franchi."
+   ]
+  ]
+ },
+ {
+  "url": "https://www.conseil-ia-numerique.fr/files/uploads/2026/Rapport_Sortir%20de%20la%20clandestinite%CC%81_Mettre%20l'IA%20au%20service%20d'une%20nouvelle%20amibition%20pour%20le%20service%20e%CC%81ducatif.pdf",
+  "titre": "Sortir de la clandestinité : mettre l'IA au service d'une nouvelle ambition pour le système éducatif",
+  "titre_en": "Coming out of hiding: putting AI at the service of a new ambition for the school system",
+  "auteurs": "Conseil de l'intelligence artificielle et du numérique",
+  "institutions": "Conseil de l'intelligence artificielle et du numérique",
+  "auteur_fr": "Conseil de l'intelligence artificielle et du numérique",
+  "auteur_en": "Conseil de l'intelligence artificielle et du numérique",
+  "date_publication": "2026-07",
+  "type": "rapport officiel",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "methodologie": "Rapport consultatif : auditions, littérature, données TALIS 2024 de l'OCDE (enseignants).",
+  "conclusions": "[analyse] Le Conseil juge le nombre d'enseignants formés à l'IA particulièrement faible en France. Il cite TALIS 2024 : 9 % des enseignants français déclaraient une formation sur l'IA dans l'année écoulée, contre 38 % en moyenne dans l'OCDE.",
+  "conclusions_en": "[analysis] The Council finds the number of AI-trained teachers particularly low in France. It cites TALIS 2024: 9% of French teachers reported AI training in the previous year, against an OECD average of 38%.",
+  "limites": "Le chiffre est repris de TALIS 2024 (collecte antérieure à 2026), non relu ici à la source OCDE. TALIS porte sur la formation au cours de l'année écoulée et sur son champ d'enseignants, pas sur le cumul ni sur tous les enseignants. Date : d'après les métadonnées du PDF (1er juillet 2026). Le champ des enseignants interrogés par TALIS n'a pas été vérifié et peut différer de celui de l'événement (premier et second degrés) : ce chiffre ne permet pas de constater le seuil.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "le nombre d’enseignants formés est particulièrement faible en France",
+   "seulement 9 % des enseignants français déclarent avoir bénéficié"
+  ],
+  "scenarios": [
+   [
+    "SC-080",
+    "nuance",
+    "La généralisation d'un enseignement assisté par l'IA bute sur la formation des enseignants."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-EDU-A1",
+    "documente",
+    "Repère antérieur, au champ non identique : 9 % déclarant une formation sur l'IA dans l'année (TALIS 2024) ; seuil de 50 % non constaté."
+   ]
+  ]
+ },
+ {
+  "url": "https://www.senat.fr/leg/ppl25-402.html",
+  "titre": "Proposition de loi sur l'analyse vidéo automatique contre le vol dans les commerces (Sénat n° 402, texte transmis par l'Assemblée)",
+  "titre_en": "Bill on automated video analysis against shoplifting (French Senate no. 402, as passed by the National Assembly)",
+  "auteurs": "Assemblée nationale",
+  "institutions": "Sénat",
+  "auteur_fr": "Sénat",
+  "auteur_en": "Sénat",
+  "date_publication": "2026-02-16",
+  "type": "texte parlementaire",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "methodologie": "Lecture du texte adopté en première lecture par l'Assemblée nationale.",
+  "conclusions": "[analyse] L'Assemblée nationale a adopté le 16 février 2026 un texte autorisant, à titre expérimental et jusqu'au 31 décembre 2027, des traitements algorithmiques sur la vidéoprotection de commerces pour détecter le risque de vol. Ce n'est ni une loi promulguée ni une pérennisation.",
+  "conclusions_en": "[analysis] On 16 February 2026 the National Assembly passed a bill allowing, on a trial basis until 31 December 2027, algorithmic processing of shop video surveillance to detect theft risk. It is neither an enacted law nor a permanent regime.",
+  "limites": "Première lecture à l'Assemblée seulement ; au Sénat, le dossier législatif consulté indique la désignation d'un rapporteur (2 décembre 2026), sans adoption. Commerces, et non espaces publics : texte distinct de la pérennisation de la vidéoprotection algorithmique.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "L’Assemblée nationale a adopté la proposition de loi dont la teneur suit",
+   "À titre expérimental et jusqu’au 31 décembre 2027, à la seule fin de prévenir le vol"
+  ],
+  "scenarios": [
+   [
+    "SC-067",
+    "documente",
+    "Extension envisagée de l'analyse algorithmique aux commerces."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://cnb.avocat.fr/medias/file/cnbrinmaj-08072026-6a4e79014f6b41.49207715.pdf",
+  "titre": "Règlement intérieur national de la profession d'avocat, version consolidée au 7 juillet 2026",
+  "titre_en": "National internal rules of the French legal profession, consolidated as of 7 July 2026",
+  "auteurs": "Conseil national des barreaux",
+  "institutions": "Conseil national des barreaux",
+  "auteur_fr": "Conseil national des barreaux",
+  "auteur_en": "Conseil national des barreaux",
+  "date_publication": "2026-07-07",
+  "type": "texte normatif",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "methodologie": "Recherche des termes « intelligence artificielle », « IA » et « algorithm » dans le texte extrait du PDF.",
+  "conclusions": "[analyse] La version consolidée au 7 juillet 2026 du règlement obligatoire des avocats ne contient aucune mention de l'intelligence artificielle. Les règles générales (secret, prudence) continuent de s'appliquer.",
+  "conclusions_en": "[analysis] The 7 July 2026 consolidated version of the binding rules for French lawyers contains no mention of artificial intelligence. General duties (secrecy, prudence) still apply.",
+  "limites": "Constat d'absence par recherche de termes. Ne couvre ni les textes postérieurs au 7 juillet 2026, ni les règlements des barreaux, ni les guides non contraignants.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "Version consolidée au 7 juillet 2026"
+  ],
+  "scenarios": [
+   [
+    "SC-130",
+    "documente",
+    "La profession n'a pas encore inscrit de règle propre à l'IA dans son texte obligatoire national."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVP-PJ1-E1",
+    "documente",
+    "Règlement intérieur national visé par le critère : aucune mention de l'IA dans la version au 7 juillet 2026 ; les règles des barreaux ne sont pas couvertes."
+   ]
+  ]
+ },
+ {
+  "url": "https://en.agcm.it/en/media/press-releases/2026/6/PS13129",
+  "titre": "L'autorité italienne ouvre une enquête sur la hausse du prix de Microsoft 365 après intégration de Copilot",
+  "titre_en": "The Italian Competition Authority launches an investigation into the Microsoft 365 subscription price increase",
+  "auteurs": "AGCM",
+  "institutions": "Autorità Garante della Concorrenza e del Mercato",
+  "auteur_fr": "Autorità Garante della Concorrenza e del Mercato",
+  "auteur_en": "Autorità Garante della Concorrenza e del Mercato",
+  "date_publication": "2026-06-26",
+  "type": "communiqué d'autorité",
+  "langue": "en",
+  "perimetre_geographique": "Italie",
+  "methodologie": "Communiqué d'ouverture d'une procédure pour pratique commerciale déloyale.",
+  "conclusions": "[analyse] L'autorité italienne a ouvert une enquête sur l'information donnée aux consommateurs lors de la hausse du prix de Microsoft 365, après intégration de Copilot et Designer, et sur une bascule par défaut apparente vers l'offre plus chère. Aucune infraction n'est établie.",
+  "conclusions_en": "[analysis] The Italian authority opened an investigation into the information given to consumers about the Microsoft 365 price increase after Copilot and Designer were integrated, and the apparent default move to the pricier plan. No infringement is established.",
+  "limites": "Droit de la consommation, abonnements de particuliers : ce n'est ni l'autorité française ni la Commission, ni une suite d'entreprise. Simple ouverture de procédure.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "has launched an investigation into Microsoft Ireland Operations Ltd. and Microsoft S.r.l.",
+   "consumers were placed, by default, on a new subscription plan at a higher price, unless they exercised their right of withdrawal."
+  ],
+  "scenarios": [
+   [
+    "SC-068",
+    "documente",
+    "Une autorité examine l'information donnée aux consommateurs quand un grand éditeur augmente son prix après ajout de fonctions d'IA."
+   ]
+  ],
+  "evenements": []
+ }
+]
