@@ -102,7 +102,8 @@
    "MONDE-2026-12-31-Y",
    "MONDE-2026-12-31-Z",
    "MONDE-2026-12-31-ZZ",
-   "MONDE-2026-12-31-ZZZ"
+   "MONDE-2026-12-31-ZZZ",
+   "MONDE-2026-12-31-ZZZZ"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -934,6 +935,14 @@
     "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
     "controle_des_passages": {
      "passage contre-relu (passe 31zzz, vague zzz)": 20
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "famille": "MONDE-2026-12-31-ZZZZ",
+    "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
+    "controle_des_passages": {
+     "passage contre-relu (passe 31zzzz, vague zzzz)": 8
     }
    }
   ]
@@ -27990,9 +27999,9 @@
    "type": "billet",
    "langue": "en",
    "perimetre_geographique": "France",
-   "methodologie": "Un logement, neuf jours par régulateur : gaz corrigé de la météo -5,1 %, chaleur enregistrée +5,6 %, rien de significatif.",
+   "methodologie": "Un logement, IA 24 jours en deux phases contre 9 jours de thermostat marche/arrêt (mise à jour du 28 décembre 2026) : gaz corrigé de la météo -9,3 %, registre chaudière +0,9 %, rien de significatif.",
    "population_etudiee": "",
-   "conclusions_principales": "Un particulier qui a confié son chauffage à une IA pendant neuf jours n'a pas pu établir d'économie de gaz significative.",
+   "conclusions_principales": "Un particulier qui a confié son chauffage à une IA pendant 24 jours, comparés à 9 jours de thermostat marche/arrêt, n'a pas pu établir d'économie de gaz significative.",
    "limites_methodologiques": "Un seul foyer, expérience de l'auteur sur lui-même, non relue, périodes successives.",
    "incertitudes": "",
    "sources_contradictoires": "",
@@ -41367,6 +41376,110 @@
    "conditions_reutilisation": "",
    "date_derniere_verification": "2026-12-31",
    "familles_de_veille": "MONDE-2026-12-31-ZZZ",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1570",
+   "titre": "France : la fécondité tombe à 1,56 enfant par femme en 2025, au plus bas depuis la fin de la Première Guerre mondiale",
+   "auteurs": "Insee",
+   "institutions": "Insee",
+   "date_publication": "2026-01-13",
+   "url": "https://www.insee.fr/fr/statistiques/8719824",
+   "doi": "",
+   "type": "statistique officielle",
+   "langue": "fr",
+   "perimetre_geographique": "France",
+   "methodologie": "Bilan démographique annuel 2025 (Insee Première n° 2087) ; données provisoires à la date de publication.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] 645 000 naissances en 2025 (2,1 % de moins qu'en 2024, 24 % de moins qu'en 2010). Indicateur conjoncturel de fécondité : 1,56 enfant par femme, après 1,61 en 2024.",
+   "limites_methodologiques": "Un seul pays ; chiffres provisoires ; l'indicateur conjoncturel n'est pas la descendance finale ; aucun lien avec l'IA étudié.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-074",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-ZZZZ",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1571",
+   "titre": "Rapport international sur la sécurité de l'IA 2026 : les systèmes actuels ne peuvent pas échapper à tout contrôle, mais progressent dans les capacités en cause",
+   "auteurs": "Yoshua Bengio (présidence) et plus de 100 experts",
+   "institutions": "International AI Safety Report",
+   "date_publication": "2026-02-03",
+   "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
+   "doi": "",
+   "type": "rapport d'experts",
+   "langue": "en",
+   "perimetre_geographique": "International",
+   "methodologie": "Synthèse des recherches publiées, rédigée par plus de 100 experts, soutenue par plus de 30 pays et organisations.",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimation] Les systèmes actuels n'ont pas les capacités nécessaires pour provoquer une perte de contrôle, mais ils progressent, par exemple en autonomie. L'avis des experts sur la probabilité de ce risque varie beaucoup.",
+   "limites_methodologiques": "Synthèse, pas de mesure nouvelle ; aucune probabilité chiffrée ; porte sur l'IA seule, pas sur toutes les causes de catastrophe.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-097",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-ZZZZ",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1572",
+   "titre": "Chimie : un système d'IA presque autonome fait passer le rendement moyen d'une réaction de 16,6 % à 25,2 % dans les conditions optimisées (campagne de 10 080 réactions)",
+   "auteurs": "OpenAI ; Molecule.one",
+   "institutions": "OpenAI ; Molecule.one",
+   "date_publication": "2026-06-17",
+   "url": "https://openai.com/index/ai-chemist-improves-reaction",
+   "doi": "",
+   "type": "publication d'entreprise",
+   "langue": "en",
+   "perimetre_geographique": "Non précisé",
+   "methodologie": "Modèle de langage relié à un laboratoire à haut débit ; reprise à la main de réactions représentatives par des chimistes.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré, par l'entreprise] Rendement moyen de 16,6 % à 25,2 % ; part des réactions au-dessus de 30 % de rendement de 15,6 % à 37,5 %. Hausse confirmée à la paillasse pour 11 paires sur 14. Des chimistes ont guidé, corrigé et répété des expériences.",
+   "limites_methodologiques": "Publication de l'entreprise, intéressée ; une seule réaction ; système non entièrement autonome.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-090",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-ZZZZ",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1573",
+   "titre": "IA et concurrence : un modèle prévoit d'abord plus de concentration, puis moins quand l'usage se répand",
+   "auteurs": "Hamid Firooz ; Sylvain Leduc ; Zheng Liu",
+   "institutions": "Federal Reserve Bank of San Francisco ; North Carolina State University",
+   "date_publication": "2026-08-03",
+   "url": "https://www.frbsf.org/wp-content/uploads/wp2026-15.pdf",
+   "doi": "",
+   "type": "document de travail",
+   "langue": "en",
+   "perimetre_geographique": "Modèle calibré (États-Unis)",
+   "methodologie": "Modèle d'équilibre général à entreprises hétérogènes, calibré ; version incomplète.",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimation, modèle] La concentration monte quand l'usage de l'IA part de bas (les entreprises en place gagnent des parts), puis baisse quand de petits entrants l'adoptent ; au-delà du niveau actuel, elle devrait probablement baisser.",
+   "limites_methodologiques": "Version incomplète ; résultat de modèle, pas une mesure.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-109",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-ZZZZ",
    "sha256_piece": ""
   }
  ],
@@ -66170,7 +66283,7 @@
    "document": "DOC-VEI-1055",
    "scenario": "SC-170",
    "lien": "documente",
-   "explication": "Un particulier qui a confié son chauffage à une IA pendant neuf jours n'a pas pu établir d'économie de gaz significative."
+   "explication": "Un particulier qui a confié son chauffage à une IA pendant 24 jours, comparés à 9 jours de thermostat marche/arrêt, n'a pas pu établir d'économie de gaz significative."
   },
   {
    "document": "DOC-VEI-1061",
@@ -69153,6 +69266,30 @@
    "scenario": "SC-138",
    "lien": "nuance",
    "explication": "La crainte pour son emploi recule en un an alors que l'usage monte, mais reste partagée par près d'une personne sur deux."
+  },
+  {
+   "document": "DOC-VEI-1570",
+   "scenario": "SC-074",
+   "lien": "documente",
+   "explication": "La baisse de la fécondité continue en France ; cela ne mesure pas la date ni la hauteur du pic mondial."
+  },
+  {
+   "document": "DOC-VEI-1571",
+   "scenario": "SC-097",
+   "lien": "nuance",
+   "explication": "La perte de contrôle de l'IA est jugée hors de portée des systèmes actuels et très discutée pour la suite, sans chiffre."
+  },
+  {
+   "document": "DOC-VEI-1572",
+   "scenario": "SC-090",
+   "lien": "documente",
+   "explication": "Un gain chimique mesuré avec l'IA, sur une seule réaction et avec des chimistes dans la boucle."
+  },
+  {
+   "document": "DOC-VEI-1573",
+   "scenario": "SC-109",
+   "lien": "nuance",
+   "explication": "La contestation des positions établies viendrait seulement après une diffusion large, et reste une prévision de modèle."
   }
  ],
  "acteurs_connaissances": [
@@ -83918,6 +84055,26 @@
    "valeur": "g = 0,08 (IC 95 % -0,11 à 0,26)",
    "passage": "its effect on tests without it was small and uncertain (g = 0.08, 95% CI [-0.11, 0.26])",
    "explication": "La mesure sans l'outil est celle du critère, mais cette prépublication d'un seul auteur (codage par IA) n'évalue aucun tuteur en France.",
+   "date": "2026-12-31"
+  },
+  {
+   "document": "DOC-VEI-0981",
+   "evenement": "EVT-VAL-B1",
+   "lien": "nuance",
+   "grandeur": "Variation du salaire net moyen en euros constants, secteur privé, en équivalent temps plein, France",
+   "valeur": "+0,8 % en 2024 ; -1,0 % en 2023",
+   "passage": "Avec la baisse de l’inflation en 2024 (+2,0 %, après +4,9 % en 2023), le salaire net moyen en euros constants se redresse : +0,8 %, après -1,0 % en 2023.",
+   "explication": "Même grandeur (Insee). 2024 dépasse 0,6 %, mais la moyenne 2023-2024 reste d'environ -0,1 % par an, sous le seuil. Années antérieures à la fenêtre du critère : repère de départ, pas un constat.",
+   "date": "2026-12-31"
+  },
+  {
+   "document": "DOC-VEI-1469",
+   "evenement": "EVT-POU-A3",
+   "lien": "documente",
+   "grandeur": "Avancement d'une loi étendant les usages de la vidéoprotection algorithmique, France",
+   "valeur": "Proposition de loi adoptée par l'Assemblée nationale le 16 février 2026, transmise au Sénat ; expérimentation dans les commerces jusqu'au 31 décembre 2027",
+   "passage": "À titre expérimental et jusqu’au 31 décembre 2027, à la seule fin de prévenir le vol, les images collectées au moyen de systèmes de vidéoprotection autorisés sur le fondement de l’article L. 251-2 du code de la sécurité intérieure dans les commerces de détail, les grandes surfaces et les centres commerciaux particulièrement exposés à des risques de vol peuvent faire l’objet de traitements algorithmiques.",
+   "explication": "Le texte étendrait l'usage aux commerces, mais il n'est ni adopté définitivement ni publié au Journal officiel : critère non atteint.",
    "date": "2026-12-31"
   }
  ],
