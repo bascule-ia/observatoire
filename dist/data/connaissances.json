@@ -105,7 +105,8 @@
    "MONDE-2026-12-31-ZZZ",
    "MONDE-2026-12-31-ZZZZ",
    "MONDE-2026-12-31-B17",
-   "MONDE-2026-12-31-B18"
+   "MONDE-2026-12-31-B18",
+   "MONDE-2026-12-31-B19"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -961,6 +962,14 @@
     "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
     "controle_des_passages": {
      "passage contre-relu (passe 31b18, vague b18)": 18
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "famille": "MONDE-2026-12-31-B19",
+    "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
+    "controle_des_passages": {
+     "passage contre-relu (passe 31b19, vague b19)": 6
     }
    }
   ]
@@ -36937,7 +36946,7 @@
    "perimetre_geographique": "monde",
    "methodologie": "68 problèmes d'Erdős énoncés en Lean (preuves vérifiées par machine) ; GPT-6 Astra et GPT-6.2 Astra avec 32 fois le budget par défaut de 300 dollars par problème ; environ 4,5 millions de dollars au tarif API.",
    "population_etudiee": "",
-   "conclusions_principales": "[mesuré] Sur 68 problèmes, un essai à 300 dollars de GPT-6.2 Astra en résout 12 % et un essaim de 32 agents 25 % ; chaque multiplication par dix du budget en a résolu à peu près autant que la précédente avec de longues trajectoires ou des essaims, tandis que les essais indépendants plafonnaient au-delà d'environ 1 500 à 2 500 dollars par problème. Six problèmes sans solution publiée ont été résolus.",
+   "conclusions_principales": "[mesuré] Sur 68 problèmes, un essai à 300 dollars de GPT-6.2 Astra en résout 12 % et un essaim de 32 agents, au budget bien plus élevé, 25 % ; chaque multiplication par dix du budget en a résolu à peu près autant que la précédente avec de longues trajectoires ou des essaims, tandis que les essais indépendants plafonnaient au-delà d'environ 1 500 à 2 500 dollars par problème. Six problèmes sans solution publiée ont été résolus.",
    "limites_methodologiques": "Un seul domaine, où le succès est vérifiable ; une seule exécution par méthode et par problème ; deux modèles d'un même développeur ; aucune extrapolation au-delà du budget testé.",
    "incertitudes": "",
    "sources_contradictoires": "",
@@ -42240,6 +42249,110 @@
    "conditions_reutilisation": "",
    "date_derniere_verification": "2026-12-31",
    "familles_de_veille": "MONDE-2026-12-31-B18",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1602",
+   "titre": "Les salaires dans le secteur privé en 2025 - Insee Première",
+   "auteurs": "Insee",
+   "institutions": "Insee",
+   "date_publication": "2026-10-22",
+   "url": "https://www.insee.fr/fr/statistiques/9087193",
+   "doi": "",
+   "type": "publication statistique",
+   "langue": "fr",
+   "perimetre_geographique": "France",
+   "methodologie": "Statistiques annuelles des salaires du secteur privé (Insee).",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] En 2025, 15,1 % des salariés du privé perçoivent une prime de partage de la valeur, pour 3,4 milliards d'euros, soit 881 euros en moyenne par bénéficiaire.",
+   "limites_methodologiques": "Ne porte pas sur l'IA. Seule la prime de partage de la valeur est comptée ici.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-016",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-B19",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1603",
+   "titre": "Le patrimoine des ménages début 2024 - Insee Focus n° 371",
+   "auteurs": "Aurélie Casarotti | Aliette Cheptitski | Alice Foucher | Louis Le Clainche (Insee)",
+   "institutions": "Aurélie Casarotti | Aliette Cheptitski | Alice Foucher | Louis Le Clainche (Insee)",
+   "date_publication": "2025-12-09",
+   "url": "https://www.insee.fr/fr/statistiques/8672665",
+   "doi": "",
+   "type": "publication statistique",
+   "langue": "fr",
+   "perimetre_geographique": "France hors Mayotte",
+   "methodologie": "Enquête Histoire de vie et Patrimoine 2023-2024.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Début 2024, les 10 % des ménages les mieux dotés détiennent 48 % du patrimoine brut ; la moitié la moins dotée en détient 7 %.",
+   "limites_methodologiques": "Données début 2024, sans effet de l'IA mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-016",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-B19",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1604",
+   "titre": "29세 이하 고용보험 가입자 51개월째 감소",
+   "auteurs": "경북매일 (chiffres et analyse du ministère coréen de l'Emploi et du Travail)",
+   "institutions": "고용노동부 (ministère de l'Emploi et du Travail) ; 경북매일",
+   "date_publication": "2026-12-14",
+   "url": "https://kbmaeil.com/article/20261214500430",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "ko",
+   "perimetre_geographique": "Corée du Sud",
+   "methodologie": "Statistiques administratives de l'assurance emploi (salariés assurés, fin novembre 2026, sur un an) ; part de la démographie et des autres facteurs estimée par le ministère, sans méthode décrite dans l'article.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Fin novembre 2026, 2 191 000 assurés de 29 ans ou moins, soit 52 000 de moins en un an, seule tranche d'âge en baisse (30-39 ans +90 000, 60 ans et plus +193 000) ; 51e mois de recul. [analyse] Le ministère attribue 50 à 60 % de la baisse chez les vingtenaires à la démographie, et juge que la préférence pour les candidats expérimentés et le recul des tâches confiées aux débutants avec la diffusion de l'IA pèsent aussi sur l'embauche des jeunes.",
+   "limites_methodologiques": "La part propre à l'IA n'est pas mesurée. Article de presse ; communiqué du ministère non relu.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-112",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-B19",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1605",
+   "titre": "83% lao động Việt dùng AI, áp lực công việc vẫn tăng",
+   "auteurs": "VnBusiness (enquête PwC Vietnam)",
+   "institutions": "PwC Vietnam ; VnBusiness",
+   "date_publication": "2026-12-08",
+   "url": "https://vnbusiness.vn/83-lao-dong-viet-dung-ai-ap-luc-cong-viec-van-tang.html",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "vi",
+   "perimetre_geographique": "Vietnam (comparaison mondiale)",
+   "methodologie": "Volet vietnamien de l'enquête mondiale 2026 de PwC sur la population active : 1 039 travailleurs de plusieurs secteurs, déclarations sur les 12 derniers mois ; mode d'échantillonnage et dates de terrain non précisés dans l'article.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] 83 % des répondants vietnamiens ont utilisé l'IA au travail en 12 mois (64 % dans le monde), 38 % l'IA générative chaque jour (22 %). Parmi les utilisateurs, 50 % disent que la qualité de leur travail s'est améliorée (42 %), mais 32 % que leur charge de travail a augmenté (26 %).",
+   "limites_methodologiques": "Déclaratif ; échantillon de répondants non représentatif de l'ensemble des travailleurs ; lu dans un article de presse, pas dans le rapport PwC ; effets sur l'emploi non mesurés.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-118",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-B19",
    "sha256_piece": ""
   }
  ],
@@ -70266,6 +70379,30 @@
    "scenario": "SC-109",
    "lien": "documente",
    "explication": "Part du premier moteur en France encore proche de 89 % fin 2026 ; ne mesure ni l'effet de l'IA ni la contestabilité."
+  },
+  {
+   "document": "DOC-VEI-1602",
+   "scenario": "SC-016",
+   "lien": "documente",
+   "explication": "Contexte sur le partage de la valeur avec les salariés ; la prime ne mesure pas la concentration du capital et aucun lien avec l'IA n'est établi."
+  },
+  {
+   "document": "DOC-VEI-1603",
+   "scenario": "SC-016",
+   "lien": "documente",
+   "explication": "Niveau de référence de la concentration du patrimoine en France ; aucun lien établi avec l'IA."
+  },
+  {
+   "document": "DOC-VEI-1604",
+   "scenario": "SC-112",
+   "lien": "nuance",
+   "explication": "Le recul des jeunes assurés est mesuré, mais le ministère l'explique pour une bonne part par la démographie ; l'IA est un facteur cité, non chiffré."
+  },
+  {
+   "document": "DOC-VEI-1605",
+   "scenario": "SC-118",
+   "lien": "documente",
+   "explication": "Usage de l'IA et effets déclarés par les utilisateurs (qualité, charge de travail) ; ni l'emploi ni la productivité ne sont mesurés."
   }
  ],
  "acteurs_connaissances": [
@@ -85081,6 +85218,46 @@
    "valeur": "",
    "passage": "\"Google\",88.87",
    "explication": "Google : 88,87 % des pages vues issues de la recherche en France en novembre 2026 (88,3 % de décembre 2025 à novembre 2026), tous appareils ; critère : sous 80 % en moyenne 2029.",
+   "date": "2026-12-31"
+  },
+  {
+   "document": "DOC-VEI-1602",
+   "evenement": "EVT-VAL-B2",
+   "lien": "mesure_directe",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "En 2025, 15,1 % des salariés perçoivent une PPV, pour un montant total versé de 3,4 milliards d’euros, soit un montant moyen de 881 euros par an pour les salariés en ayant bénéficié.",
+   "explication": "15,1 % des salariés du privé en 2025 (14,6 % en 2024 selon DOC-VEI-0981), sous le seuil de 20 % ; l'année du critère est 2029.",
+   "date": "2026-12-31"
+  },
+  {
+   "document": "DOC-VEI-1603",
+   "evenement": "EVT-VAL-A2",
+   "lien": "mesure_directe",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Les 10 % les mieux dotés détiennent à eux seuls 48 % de la masse totale",
+   "explication": "48 % du patrimoine brut détenu par les 10 % les mieux dotés début 2024, sous le seuil de 49,5 % ; le constat se fera sur la prochaine enquête.",
+   "date": "2026-12-31"
+  },
+  {
+   "document": "DOC-VEI-1509",
+   "evenement": "EVT-RES-B1",
+   "lien": "mesure_directe",
+   "grandeur": "PUE moyen des centres de données du panel Arcep, 2024",
+   "valeur": "1,42 (1,46 en 2023)",
+   "passage": "passant de 1,46 en 2023 à 1,42 en 2024.",
+   "explication": "Grandeur du critère ; au-dessus du seuil de 1,35.",
+   "date": "2026-12-31"
+  },
+  {
+   "document": "DOC-VEI-1509",
+   "evenement": "EVT-RES-A3",
+   "lien": "mesure_directe",
+   "grandeur": "Eau prélevée directement par les centres de données du panel Arcep, 2024",
+   "valeur": "575 000 m3 (-15 % sur un an)",
+   "passage": "volume d’eau prélevé par les centres de données s’établit à 575 000 m3 en 2024.",
+   "explication": "Grandeur du critère ; sous le seuil de 1 million de m3. Panel à comparer à celui de 2029.",
    "date": "2026-12-31"
   }
  ],
