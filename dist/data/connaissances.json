@@ -125,7 +125,8 @@
    "MONDE-2026-12-31-C16",
    "MONDE-2026-12-31-QB1",
    "MONDE-2026-12-31-QB2",
-   "MONDE-2026-12-31-QB3"
+   "MONDE-2026-12-31-QB3",
+   "MONDE-2026-12-31-QB4"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1141,6 +1142,14 @@
     "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
     "controle_des_passages": {
      "passage contre-relu (passe 31qb3, vague qb3)": 56
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "famille": "MONDE-2026-12-31-QB4",
+    "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
+    "controle_des_passages": {
+     "passage contre-relu (passe 31qb4, vague qb4)": 9
     }
    }
   ]
@@ -46061,6 +46070,84 @@
    "date_derniere_verification": "2026-12-31",
    "familles_de_veille": "MONDE-2026-12-31-QB3",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1742",
+   "titre": "Allemagne : l'IA se répand dans l'industrie et ses services, mais la moitié des utilisateurs s'en tiennent aux outils gratuits (IW)",
+   "auteurs": "Barbara Engels, Marc Scheufen, Edgar Schmitz",
+   "institutions": "Institut der deutschen Wirtschaft (IW)",
+   "date_publication": "2026-12-01",
+   "url": "https://www.iwkoeln.de/fileadmin/user_upload/Studien/Kurzberichte/PDF/2026/IW-Kurzbericht_2026-KI-Einsatz-in-Unternehmen.pdf",
+   "doi": "",
+   "type": "note de recherche",
+   "langue": "de",
+   "perimetre_geographique": "Allemagne (industrie et services liés à l'industrie)",
+   "methodologie": "Panel IW : 1 078 entreprises (octobre-décembre 2024) et 1 141 entreprises (juin-août 2026), résultats extrapolés avec des poids en nombre d'entreprises.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Près de 61 % des entreprises interrogées utilisent l'IA, contre près de quatre sur dix en 2024 ; 92,0 % des grandes, 74,0 % des moyennes et 59,8 % des petites. La moitié (50,0 %) des entreprises utilisatrices ne recourent qu'à des outils gratuits, 52,0 % chez les petites.",
+   "limites_methodologiques": "Déclarations d'entreprises ; champ limité à l'industrie et aux services liés ; les effets sur la productivité ne sont pas mesurés (la note les suppose limités avec les seuls outils gratuits) ; rien sur l'emploi ni les salaires.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-140",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-QB4",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1743",
+   "titre": "Instituts de conjoncture européens : un gain notable de productivité grâce à l'IA attendu surtout à dix ans plutôt qu'à trois (enquête AIECE citée par le PIE)",
+   "auteurs": "Eryk Kołodziejek (26. Piętro), d'après le Polski Instytut Ekonomiczny",
+   "institutions": "26. Piętro ; Polski Instytut Ekonomiczny (PIE) ; AIECE",
+   "date_publication": "2026-12-07",
+   "url": "https://26pietro.pl/polskie-firmy-podwoily-tempo-wdrazania-sztucznej-inteligencji-ale-dystans-do-zachodu-wciaz-rosnie-najnowsza-analiza-pie/",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "pl",
+   "perimetre_geographique": "Europe (instituts membres de l'AIECE)",
+   "methodologie": "Compte rendu de presse d'une analyse du PIE citant une enquête de l'AIECE auprès de 23 instituts ; ni l'analyse ni l'enquête n'ont été lues.",
+   "population_etudiee": "",
+   "conclusions_principales": "[projeté] D'après ce compte rendu, 8 des 23 instituts interrogés attendent une hausse notable de la productivité du travail grâce à l'IA à trois ans, 20 à dix ans. Un seul redoute à trois ans une hausse notable du chômage liée à l'IA, cinq à dix ans.",
+   "limites_methodologiques": "Source secondaire ; avis d'instituts, pas une mesure ; dates de l'enquête et définition de « notable » non indiquées.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-125",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-QB4",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1744",
+   "titre": "Kazakhstan : le ministre de l'IA dit ne pas observer pour l'instant de licenciements massifs liés à l'IA",
+   "auteurs": "Zakon.kz",
+   "institutions": "Zakon.kz",
+   "date_publication": "2026-12-29",
+   "url": "https://www.zakon.kz/obshestvo/6543681-ne-ii-a-kollega-s-ii-kto-mozhet-ostavit-kazakhstantsev-bez-raboty.html",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "ru",
+   "perimetre_geographique": "Kazakhstan",
+   "methodologie": "Compte rendu de presse d'un point presse du vice-Premier ministre chargé de l'IA et du développement numérique.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] D'après Zakon.kz, le vice-Premier ministre kazakh chargé de l'IA dit qu'on n'observe pas pour l'instant de licenciements massifs dus à l'IA, que la durée de développement des logiciels se réduit et qu'il ne voit pas encore de risque accru pour les informaticiens. Aucune mesure de l'emploi n'est présentée à l'appui de l'absence de licenciements.",
+   "limites_methodologiques": "Source secondaire ; propos d'un responsable gouvernemental ; aucune étude ni série d'emploi citée pour les licenciements.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-118",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-QB4",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -74734,6 +74821,24 @@
    "scenario": "SC-130",
    "lien": "documente",
    "explication": "Un gouvernement fait de l'IA une option prioritaire de ses services, par choix de politique publique."
+  },
+  {
+   "document": "DOC-VEI-1742",
+   "scenario": "SC-140",
+   "lien": "nuance",
+   "explication": "En Allemagne (industrie et services liés), la moitié des entreprises utilisatrices s'en tiennent aux outils gratuits : toutes n'investissent pas dans l'IA. Le rendement n'est pas mesuré."
+  },
+  {
+   "document": "DOC-VEI-1743",
+   "scenario": "SC-125",
+   "lien": "nuance",
+   "explication": "Des instituts de conjoncture européens attendent un gain notable de productivité surtout à dix ans ; seule une minorité redoute une forte hausse du chômage."
+  },
+  {
+   "document": "DOC-VEI-1744",
+   "scenario": "SC-118",
+   "lien": "documente",
+   "explication": "Un gouvernement déclare ne pas voir pour l'instant de destructions massives d'emplois ; ce n'est pas une mesure."
   }
  ],
  "acteurs_connaissances": [
