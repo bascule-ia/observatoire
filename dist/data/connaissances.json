@@ -106,7 +106,8 @@
    "MONDE-2026-12-31-ZZZZ",
    "MONDE-2026-12-31-B17",
    "MONDE-2026-12-31-B18",
-   "MONDE-2026-12-31-B19"
+   "MONDE-2026-12-31-B19",
+   "MONDE-2026-12-31-B20"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -970,6 +971,14 @@
     "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
     "controle_des_passages": {
      "passage contre-relu (passe 31b19, vague b19)": 6
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "famille": "MONDE-2026-12-31-B20",
+    "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
+    "controle_des_passages": {
+     "passage contre-relu (passe 31b20, vague b20)": 4
     }
    }
   ]
@@ -42354,6 +42363,58 @@
    "date_derniere_verification": "2026-12-31",
    "familles_de_veille": "MONDE-2026-12-31-B19",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1606",
+   "titre": "Corée du Sud : la moitié des musiciens interprètes interrogés s'attendent à une baisse de revenu à cause de l'IA (enquête de la Federation of Korean Music Performers)",
+   "auteurs": "Lee Seon-Myeong",
+   "institutions": "Federation of Korean Music Performers ; Sports Kyunghyang",
+   "date_publication": "2026-12-29",
+   "url": "https://sports.khan.co.kr/en/article/202612290803007/",
+   "doi": "",
+   "type": "enquête (rapportée par la presse)",
+   "langue": "en",
+   "perimetre_geographique": "Corée du Sud",
+   "methodologie": "Enquête du 16 au 27 décembre 2026 auprès de 851 membres répondants (chanteurs, instrumentistes, chefs) ; mode de passation et taux de réponse non indiqués.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] Sur 851 répondants, 50,8 % s'attendent à une baisse de revenu et 40,9 % à moins d'occasions de travail ; 15,4 % disent avoir déjà eu moins de travail, 8,3 % une baisse de revenu, et 5,6 % une hausse des occasions ou du revenu. 85,1 % demandent un consentement avant toute voix de synthèse ; 6,0 % disent que leurs enregistrements ont servi à entraîner une IA sans accord, 47,9 % ne le savent pas. 32,9 % ont utilisé l'IA pour écrire, composer ou arranger.",
+   "limites_methodologiques": "Déclarations de membres volontaires, représentativité non établie ; article de presse, rapport de la fédération non consulté ; anticipations distinctes des pertes constatées.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-129",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-B20",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1607",
+   "titre": "New York : la commission FutureWorks propose un pilote d'assurance salaire pour les travailleurs déplacés par l'IA",
+   "auteurs": "non documenté",
+   "institutions": "FutureWorks Commission (État de New York) ; Insurance Business America",
+   "date_publication": "2026-12-17",
+   "url": "https://www.insurancebusinessmag.com/us/news/benefits/new-york-commission-proposes-wage-insurance-and-benefits-navigation-for-aidisplaced-workers-601431.aspx",
+   "doi": "",
+   "type": "rapport de commission publique (rapporté par la presse spécialisée)",
+   "langue": "en",
+   "perimetre_geographique": "État de New York (États-Unis)",
+   "methodologie": "Recommandations d'une commission publique ; parts d'emplois issues d'une modélisation croisant plusieurs indices d'exposition à l'IA.",
+   "population_etudiee": "",
+   "conclusions_principales": "[analyse] La commission propose un pilote temporaire d'assurance salaire couvrant une partie de l'écart pour les travailleurs qui retrouvent un emploi moins payé. Elle relève que près de deux millions de travailleurs indépendants ou à la tâche n'ont pas accès à l'assurance chômage classique. Selon sa modélisation, environ 60 à 70 % des emplois verraient le travail changer sans disparaître et 10 à 15 % pourraient connaître une demande réduite. Effet d'une telle assurance sur des travailleurs déplacés par l'IA : non mesuré.",
+   "limites_methodologiques": "Article de presse ; rapport complet non lu (le site de l'État a refusé l'accès à son communiqué). Proposition non adoptée ; montant et durée non précisés dans la source.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-117",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-B20",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -70403,6 +70464,18 @@
    "scenario": "SC-118",
    "lien": "documente",
    "explication": "Usage de l'IA et effets déclarés par les utilisateurs (qualité, charge de travail) ; ni l'emploi ni la productivité ne sont mesurés."
+  },
+  {
+   "document": "DOC-VEI-1606",
+   "scenario": "SC-129",
+   "lien": "nuance",
+   "explication": "Dans ce métier, une minorité déclare déjà moins de travail (15,4 %) ou de revenu (8,3 %) ; il s'agit de déclarations, pas d'une mesure du marché du travail."
+  },
+  {
+   "document": "DOC-VEI-1607",
+   "scenario": "SC-117",
+   "lien": "renforce",
+   "explication": "La modélisation citée donne surtout une transformation des postes, avec une part plus réduite exposée à une baisse de demande ; c'est une exposition, pas un effet observé."
   }
  ],
  "acteurs_connaissances": [
