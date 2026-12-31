@@ -1,0 +1,241 @@
+[
+ {
+  "url": "https://www.nature.com/articles/s41591-026-04680-4",
+  "titre": "Human–artificial intelligence collaboration for comanaging epilepsy in real time",
+  "titre_en": "Human–artificial intelligence collaboration for comanaging epilepsy in real time",
+  "auteurs": "Zack Goldblum, Haoer Shi, Brian Litt et al.",
+  "institutions": "University of Pennsylvania",
+  "auteur_fr": "une équipe de l'université de Pennsylvanie",
+  "auteur_en": "a University of Pennsylvania team",
+  "date_publication": "2026-10-13",
+  "type": "article scientifique (Nature Medicine)",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Prototype hospitalier testé chez 13 patients sous vidéo-EEG (11 EEG de surface, 2 intracrâniens) ; réentraînement du détecteur en simulation pseudo-prospective.",
+  "conclusions": "[mesuré] Chez 13 patients hospitalisés, réentraîner le détecteur de crises avec les retours du patient réduit les fausses alarmes par heure de 77,8 % en médiane (simulation pseudo-prospective). La sensibilité ne s'améliore pas.",
+  "conclusions_en": "[measured] In 13 inpatients, retraining the seizure detector on patient feedback cut false alarms per hour by a median 77.8% (pseudoprospective simulation). Sensitivity did not improve.",
+  "limites": "Petit échantillon, possible biais de sélection ; milieu hospitalier artificiel ; 2 à 4 fausses alarmes par jour restent ; des auteurs sont inventeurs d'un brevet en instance sur le système.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "We validated this platform in 13 patients who are undergoing video-EEG monitoring for epilepsy (scalp, n = 11; intracranial, n = 2).",
+   "Sensitivity did not improve, likely reflecting the modest, homogeneous fine-tuning dataset and deliberately conservative hyperparameters.",
+   "The sample is small and may carry selection bias toward technology-interested individuals"
+  ],
+  "scenarios": [
+   [
+    "SC-035",
+    "documente",
+    "Adaptation d'un détecteur au patient grâce à ses propres retours, sur un très petit échantillon."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://blog.google/innovation-and-ai/technology/health/amie-clinical-study-lancet/",
+  "titre": "Étude clinique d'AMIE publiée dans The Lancet (billet de Google)",
+  "titre_en": "AMIE clinical study published in The Lancet (Google blog post)",
+  "auteurs": "Mike Schaekermann",
+  "institutions": "Google Research ; Beth Israel Deaconess Medical Center",
+  "auteur_fr": "Google",
+  "auteur_en": "Google",
+  "date_publication": "2026-10-08",
+  "type": "billet d'entreprise sur une étude publiée",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis (Boston)",
+  "methodologie": "Étude de faisabilité prospective : 98 patients échangent avec le robot conversationnel avant une consultation urgente de médecine de premier recours, sous surveillance médicale en direct.",
+  "conclusions": "[mesuré] Sur 98 patients, aucune conversation n'a dû être interrompue selon les critères de sécurité prévus ; les soignants disent que les résumés ont aidé à préparer la visite dans 75 % des cas ; les diagnostics différentiels concordaient avec le diagnostic final dans 90 % des cas.",
+  "conclusions_en": "[measured] Across 98 patients, no conversation had to be interrupted under the predefined safety criteria; clinicians reported the summaries helped them prepare in 75% of cases; the differential diagnoses matched the final diagnosis 90% of the time.",
+  "limites": "Faisabilité sans groupe témoin, un seul site, surveillance humaine permanente ; résumé rédigé par le développeur, article du Lancet non relu ici ; de plus grands essais sont nécessaires.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "98 patients consulted AMIE, our research diagnostic AI chatbot, ahead of urgent care visits.",
+   "not a single conversation needed to be interrupted based on predefined safety criteria.",
+   "larger clinical trials are needed to assess patient-facing AI at scale"
+  ],
+  "scenarios": [
+   [
+    "SC-035",
+    "documente",
+    "Des résumés préparés par une IA avant la consultation, jugés utiles par les soignants ; le temps gagné pour le soin n'est pas mesuré."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+  "titre": "Transforming raw NMR spectra into precise molecular structures",
+  "titre_en": "Transforming raw NMR spectra into precise molecular structures",
+  "auteurs": "Hadi Tavassol, Eric First",
+  "institutions": "Google Research",
+  "auteur_fr": "Google Research",
+  "auteur_en": "Google Research",
+  "date_publication": "2026-12-23",
+  "type": "billet de recherche d'entreprise",
+  "langue": "en",
+  "perimetre_geographique": "sans objet (banc d'essai)",
+  "methodologie": "Système d'agents IA et d'outils de chimie évalué sur 20 molécules tirées de la base publique NMRBank, dont la moitié choisies parmi les cas difficiles pour l'agent seul.",
+  "conclusions": "[mesuré] Sur un banc d'essai de 20 molécules, le système retrouve la structure exacte en première réponse dans 19 cas (95 %) et parmi les trois premières dans les 20 cas.",
+  "conclusions_en": "[measured] On a 20-molecule benchmark, the system returned the exact structure as its top answer in 19 cases (95%) and within its top three in all 20.",
+  "limites": "Banc d'essai très petit, composé et évalué par le développeur ; pas d'évaluation en usage de laboratoire ; pas de relecture par les pairs constatée.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "Achieved 95.0% (19/20) top-1 structure match, and reached a 100.0% (20/20) exact match within its top-3 ranked candidates.",
+   "The benchmark consisted of 20 curated problems from the public NMRBank database"
+  ],
+  "scenarios": [
+   [
+    "SC-081",
+    "documente",
+    "Une étape d'analyse de laboratoire (identifier une molécule) faite par des agents, sur banc d'essai seulement."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+  "titre": "10 years: From a landmark paper to one million AI eye screenings",
+  "titre_en": "10 years: From a landmark paper to one million AI eye screenings",
+  "auteurs": "Yossi Matias",
+  "institutions": "Google Research",
+  "auteur_fr": "Google Research",
+  "auteur_en": "Google Research",
+  "date_publication": "2026-12-11",
+  "type": "billet d'entreprise (bilan)",
+  "langue": "en",
+  "perimetre_geographique": "Inde, Thaïlande, Australie",
+  "methodologie": "Décompte communiqué par le développeur des dépistages réalisés par des partenaires sous licence.",
+  "conclusions": "[déclaré] Plus d'un million de dépistages de la rétinopathie diabétique assistés par IA ont été réalisés en Inde, en Thaïlande et en Australie ; les partenaires visent plus de 6 millions en dix ans, sans frais pour les patients.",
+  "conclusions_en": "[reported] More than one million AI-assisted diabetic retinopathy screenings have been carried out in India, Thailand and Australia; partners aim for over 6 million in ten years at no cost to patients.",
+  "limites": "Décompte du développeur, non audité ; un dépistage n'est pas une cécité évitée (effet sur la vue non mesuré dans ce billet) ; l'objectif de 6 millions est une intention.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "more than one million screenings across India, Thailand, and Australia.",
+   "These partners have a combined goal to provide over 6 million screenings in 10 years at no cost to patients."
+  ],
+  "scenarios": [
+   [
+    "SC-018",
+    "documente",
+    "Un service de dépistage diffusé à grande échelle ; le bénéfice de santé n'est pas chiffré ici."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "auteurs": "",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "type": "statistique officielle",
+  "url": "https://www.insee.fr/fr/statistiques/8739245",
+  "titre": "Une personne sur trois manque de compétences numériques",
+  "titre_en": "One in three people lacks digital skills",
+  "institutions": "Insee",
+  "auteur_fr": "l'Insee",
+  "auteur_en": "Insee",
+  "date_publication": "2026-02-19",
+  "methodologie": "Insee Focus n° 376, enquête TIC auprès des ménages 2025.",
+  "conclusions": "[mesuré] En 2025, 54 % des 75 ans ou plus sont en illectronisme (62 % en 2021) ; le critère demande 50 % ou moins, enquête 2027. L'effet de l'IA n'est pas mesuré.",
+  "conclusions_en": "[measured] In 2025, 54% of people aged 75 or over were digitally illiterate (62% in 2021). The effect of AI is not measured.",
+  "limites": "Enquête déclarative ; ne porte pas sur l'IA.",
+  "passages": [
+   "En 2025, 54 % des personnes de 75 ans ou plus sont en situation d’illectronisme (49 % de non-internautes et 5 % d’internautes avec des compétences nulles) contre 7 % des 16-74 ans.",
+   "Enfin, 82 % des 75 ans ou plus manquent de compétences numériques : 49 % sont non-internautes et 33 % n’ont pas les notions de base dans au moins l’un des cinq domaines."
+  ],
+  "scenarios": [
+   [
+    "SC-150",
+    "documente",
+    "Mesure une fracture numérique selon l'âge ; ne dit rien de l'effet de l'IA."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-POP-A3",
+    "mesure_directe",
+    "En 2025, 54 % des 75 ans ou plus sont en illectronisme (62 % en 2021) ; le critère demande 50 % ou moins, enquête 2027."
+   ]
+  ]
+ },
+ {
+  "auteurs": "",
+  "langue": "en",
+  "perimetre_geographique": "France",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "type": "statistique officielle",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ai_iaiu?format=JSON&geo=FR&time=2025&unit=PC_IND&indic_is=I_IUAI",
+  "titre": "Eurostat, isoc_ai_iaiu : usage de l'IA générative en France selon le degré d'urbanisation (2025)",
+  "titre_en": "Eurostat, isoc_ai_iaiu: generative AI use in France by degree of urbanisation (2025)",
+  "institutions": "Eurostat",
+  "auteur_fr": "Eurostat",
+  "auteur_en": "Eurostat",
+  "date_publication": "2026-12-17",
+  "methodologie": "Enquête TIC auprès des ménages, 16-74 ans ; API Eurostat, mise à jour du 17/12/2026.",
+  "conclusions": "[mesuré] Usage de l'IA générative sur 3 mois en 2025 : 46,46 % en ville, 28,40 % en zone rurale, soit 18,1 points d'écart, pour un seuil de 15 (enquête 2027).",
+  "conclusions_en": "[measured] Generative AI use in the last 3 months in France, 2025: 46.46% in cities, 28.40% in rural areas, an 18.1-point gap.",
+  "limites": "Année 2025, pas l'année de constat ; usage déclaré, sans intensité.",
+  "passages": [
+   "\"IND_DEG1\":\"Individuals living in cities\"",
+   "\"IND_DEG3\":\"Individuals living in rural areas\"",
+   "\"78\":46.46",
+   "\"80\":28.40"
+  ],
+  "scenarios": [
+   [
+    "SC-150",
+    "documente",
+    "Écart d'usage de l'IA entre villes et campagnes ; ne mesure pas un écart de résultats."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-POP-B2",
+    "mesure_directe",
+    "Usage de l'IA générative sur 3 mois en 2025 : 46,46 % en ville, 28,40 % en zone rurale, soit 18,1 points d'écart, pour un seuil de 15 (enquête 2027)."
+   ]
+  ]
+ },
+ {
+  "auteurs": "",
+  "langue": "en",
+  "perimetre_geographique": "France",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "type": "mesure d'audience",
+  "url": "https://gs.statcounter.com/search-engine-market-share/all/france",
+  "titre": "Search Engine Market Share France, novembre 2026",
+  "titre_en": "Search Engine Market Share France, November 2026",
+  "institutions": "StatCounter",
+  "auteur_fr": "StatCounter",
+  "auteur_en": "StatCounter",
+  "date_publication": "2026-11-30",
+  "methodologie": "Pages vues issues de la recherche sur les sites équipés ; export CSV du site.",
+  "conclusions": "[mesuré] Google : 88,87 % des pages vues issues de la recherche en France en novembre 2026 (88,3 % de décembre 2025 à novembre 2026), tous appareils ; critère : sous 80 % en moyenne 2029.",
+  "conclusions_en": "[measured] Google: 88.87% of search referral page views in France in November 2026 (88.3% over Dec 2025 - Nov 2026), all platforms.",
+  "limites": "Source privée « à qualifier » selon le critère ; ne compte pas les réponses obtenues dans des assistants IA ; date de publication prise à la fin du mois mesuré.",
+  "passages": [
+   "\"Google\",88.87",
+   "\"Google\",88.3"
+  ],
+  "scenarios": [
+   [
+    "SC-109",
+    "documente",
+    "Part du premier moteur en France encore proche de 89 % fin 2026 ; ne mesure ni l'effet de l'IA ni la contestabilité."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-POU-A2",
+    "mesure_directe",
+    "Google : 88,87 % des pages vues issues de la recherche en France en novembre 2026 (88,3 % de décembre 2025 à novembre 2026), tous appareils ; critère : sous 80 % en moyenne 2029."
+   ]
+  ]
+ }
+]

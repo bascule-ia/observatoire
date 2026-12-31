@@ -1,0 +1,205 @@
+[
+ {
+  "url": "https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20cadres%20et%20l'IA%202026.pdf",
+  "titre": "Les cadres et l'IA : usages et recherche d'emploi (Apec, mai 2026)",
+  "titre_en": "Managers and AI: use at work and in job search (Apec, May 2026)",
+  "auteurs": "Apec",
+  "institutions": "Apec (direction données et études)",
+  "auteur_fr": "Apec",
+  "auteur_en": "Apec",
+  "date_publication": "2026-05",
+  "type": "étude",
+  "langue": "français",
+  "perimetre_geographique": "France",
+  "methodologie": "Enquête en ligne auprès de 2 000 cadres du secteur privé en mars 2026 et enquête téléphonique auprès de 1 000 entreprises.",
+  "conclusions": "[mesure] En mars 2026, 31 % des cadres ayant fait une démarche de recherche d'emploi dans les trois derniers mois avaient utilisé l'IA générative, contre 15 % en décembre 2024. Parmi eux, 77 % pour la lettre de motivation et 70 % pour le CV. Deux tiers des cadres envisagent d'y recourir à l'avenir ; 71 % jugent qu'elle ne remplace pas totalement les conseils d'un professionnel.",
+  "conclusions_en": "[measure] In March 2026, 31% of managers and professionals (cadres) who had job-search activity in the previous three months had used generative AI, up from 15% in December 2024. Among them, 77% for cover letters and 70% for CVs. Two thirds would consider using it in future; 71% say it cannot fully replace professional advice.",
+  "limites": "Déclaratif ; effet sur l'obtention d'un emploi non mesuré. Champ : cadres du privé.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "31 % des cadres ayant réalisé des démarches de recherche d’emploi récemment ont utilisé des outils d’IA, contre 15 % fin 2024."
+  ],
+  "scenarios": [],
+  "evenements": [
+   [
+    "EVP-PRR2-D1",
+    "documente",
+    "Série même du critère : 31 % en mars 2026 (15 % fin 2024), sous le seuil de 50 %. Déjà la valeur de départ de l'événement."
+   ]
+  ]
+ },
+ {
+  "url": "https://www.cert.ssi.gouv.fr/uploads/CERTFR-2026-CTI-002.pdf",
+  "titre": "Panorama de la cybermenace 2025 (ANSSI) : usage de l'IA par les attaquants",
+  "titre_en": "ANSSI Cyber Threat Overview 2025: attackers' use of AI",
+  "auteurs": "ANSSI",
+  "institutions": "ANSSI / CERT-FR",
+  "auteur_fr": "ANSSI",
+  "auteur_en": "ANSSI",
+  "date_publication": "2026-03-11",
+  "type": "rapport officiel",
+  "langue": "français",
+  "perimetre_geographique": "France",
+  "methodologie": "Synthèse des incidents et signalements traités par l'ANSSI en 2025 et de sources ouvertes.",
+  "conclusions": "[analyse] L'ANSSI observe que des acteurs étatiques comme cybercriminels emploient des capacités issues de l'IA pour améliorer niveau, quantité, diversité et efficacité de leurs attaques ; elle a repéré des sites semblant générés par IA servant à héberger des charges malveillantes. [mesure] 128 compromissions par rançongiciel connues de l'agence en 2025, légèrement moins qu'en 2024. La part des attaques due à l'IA n'est pas mesurée.",
+  "conclusions_en": "[analysis] ANSSI observes that both state-linked and criminal actors use AI capabilities to improve the level, volume, diversity and effectiveness of attacks; it spotted apparently AI-generated websites used to host malicious payloads. [measure] 128 ransomware compromises known to the agency in 2025, slightly fewer than in 2024. The share of attacks due to AI is not measured.",
+  "limites": "L'agence ne voit que les incidents portés à sa connaissance ; aucun chiffrage de l'effet de l'IA. Seuls la section IA et les chiffres rançongiciel ont été lus.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "L’ANSSI a observé un usage de ces pratiques par l’ensemble des typologies d’acteurs offensifs, liés à des États ou acteurs cybercriminels.",
+   "En 2025, 128 compromissions par rançongiciel ont été portées à la connaissance de l’ANSSI."
+  ],
+  "scenarios": [
+   [
+    "SC-126",
+    "documente",
+    "L'agence nationale constate que des attaquants de tous types utilisent déjà l'IA, sans en chiffrer l'effet."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-STA-A2",
+    "documente",
+    "Série même du critère : 128 compromissions en 2025, au-dessus du seuil de 110 ; valeur de départ déjà retenue."
+   ]
+  ]
+ },
+ {
+  "url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+  "titre": "Électricité des centres de données aux États-Unis : mise à jour 2025 (Berkeley Lab, juin 2026)",
+  "titre_en": "United States Data Center Energy Usage Report: 2025 Update (Berkeley Lab, June 2026)",
+  "auteurs": "Sarah J. Smith, Alex Hubbard, Alex Newkirk, Mohan Ganeshalingam, Billie Holecek, Dale Sartor, Michael Mills, Arman Shehabi",
+  "institutions": "Lawrence Berkeley National Laboratory",
+  "auteur_fr": "Sarah J. Smith, Alex Hubbard, Alex Newkirk, Mohan Ganeshalingam, Billie Holecek, Dale Sartor, Michael Mills, Arman Shehabi",
+  "auteur_en": "Sarah J. Smith, Alex Hubbard, Alex Newkirk, Mohan Ganeshalingam, Billie Holecek, Dale Sartor, Michael Mills, Arman Shehabi",
+  "date_publication": "2026-06",
+  "type": "rapport de recherche",
+  "langue": "anglais",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Modèle ascendant fondé sur les livraisons d'équipements (données Omdia, S&P Global, IDC) et des hypothèses de puissance et d'utilisation ; cinq scénarios et une plage d'incertitude.",
+  "conclusions": "[analyse] Estimation 2024 : 192 TWh, 4,7 % de l'électricité des États-Unis (centres de données, hors minage de cryptomonnaies). Projection de référence 2030 : 649 TWh, 11,8 % ; plage d'incertitude 521 à 843 TWh (9,5 à 15,3 %).",
+  "conclusions_en": "[analysis] 2024 estimate: 192 TWh, 4.7% of US electricity (data centres, excluding cryptocurrency mining). 2030 reference projection: 649 TWh, 11.8%; uncertainty range 521 to 843 TWh (9.5 to 15.3%).",
+  "limites": "Estimation modélisée, pas un relevé de compteurs ; tous les usages des centres de données, pas seulement l'IA. Exemplaire lu : copie publiée sur energy.gov (ministère de tutelle) ; le dépôt eScholarship du laboratoire n'a pas répondu au téléchargement direct.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "is 192 terawatt-hours (TWh), accounting for 4.7% of total U.S. electricity consumption.",
+   "2030 data center electricity use is 649 TWh, representing 11.8% of forecasted 2030 U.S."
+  ],
+  "scenarios": [
+   [
+    "SC-055",
+    "documente",
+    "Projection d'une forte hausse de la demande électrique des centres de données d'ici 2030 ; ne mesure pas à elle seule une pénurie."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://openknowledge.worldbank.org/server/api/core/bitstreams/afdd5c1d-b0a0-490f-84dc-9d1802c5dd0f/content",
+  "titre": "Ouzbékistan : exposition à l'IA et usage au travail divergent fortement (Banque mondiale, encadré 2.1)",
+  "titre_en": "Uzbekistan: exposure to AI and use at work differ widely (World Bank, Box 2.1)",
+  "auteurs": "Banque mondiale",
+  "institutions": "Banque mondiale, région Europe et Asie centrale",
+  "auteur_fr": "Banque mondiale",
+  "auteur_en": "Banque mondiale",
+  "date_publication": "2026-10",
+  "type": "rapport officiel (encadré)",
+  "langue": "anglais",
+  "perimetre_geographique": "Ouzbékistan, Kazakhstan",
+  "methodologie": "Module sur l'IA des enquêtes ménages Listening to Uzbekistan (mars 2026) et Listening to Kazakhstan (avril-juin 2026) ; exposition estimée selon Gmyrek, Viollaz et Winkler (2026).",
+  "conclusions": "[mesure] En Ouzbékistan, l'usage déclaré de l'IA au travail atteint 48 % chez les professions intellectuelles, 43 % chez les managers, 27 % chez les employés de bureau (dont environ 80 % sont estimés moyennement ou fortement exposés) et 16 % dans les professions élémentaires. Les effets sur l'emploi et la productivité ne sont pas mesurés.",
+  "conclusions_en": "[measure] In Uzbekistan, reported AI use at work is 48% among professionals, 43% among managers, 27% among clerical support workers (about 80% of whom are estimated to have medium or high exposure) and 16% in elementary occupations. Effects on employment and productivity are not measured.",
+  "limites": "Usage déclaratif (oui/non) ; exposition modélisée, avec une structure fine des métiers empruntée au Kirghizistan. Le communiqué du même rapport est déjà en base (DOC-VEI-0847) : seul l'encadré est nouveau.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "The highest usage of AI at work is found among professionals (48 percent), followed by managers (43 percent).",
+   "Usage of AI at work among clerical support workers—the most exposed occupational group—is 27 percent."
+  ],
+  "scenarios": [
+   [
+    "SC-117",
+    "nuance",
+    "L'exposition théorique ne se traduit pas directement en usage : les effets possibles peuvent tarder ou prendre d'autres formes."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "statut": "acquis",
+  "evenements": [],
+  "url": "https://centralbank.go.ke/wp-content/uploads/documents/CEOs-Survey-Nov-2026.pdf",
+  "titre": "Kenya : 56,5 % des entreprises interrogées disent utiliser l'IA, sans effet notable sur leurs effectifs (enquête de la banque centrale auprès des dirigeants, novembre 2026)",
+  "titre_en": "Kenya: 56.5% of surveyed firms report using AI, with no significant effect on headcount (central bank CEO survey, November 2026)",
+  "auteurs": "Central Bank of Kenya",
+  "institutions": "Central Bank of Kenya",
+  "date_publication": "2026-11",
+  "type": "enquête de banque centrale",
+  "langue": "anglais",
+  "perimetre_geographique": "Kenya",
+  "methodologie": "Questionnaire en ligne adressé aux dirigeants de 600 entreprises privées, du 9 au 20 novembre 2026 ; pourcentages simples.",
+  "conclusions": "[mesure] 56,5 % des entreprises répondantes disent utiliser l'IA, dont 6,4 % de façon intensive ; 80,8 % y consacrent moins de 10 % de leurs dépenses. Effectif total inchangé pour 75,6 %, embauches inchangées pour 78,4 %. Effectif en baisse pour 11,6 %, en hausse pour 7,7 %. Demande de compétences en IA et données en hausse pour 64,5 %. Demande de postes administratifs et de bureau routiniers : inchangée pour 48 %, en baisse pour 25,3 % (21,3 % un peu, 4 % beaucoup), en hausse pour 22,6 %. La banque juge trop tôt pour évaluer l'effet d'ensemble.",
+  "conclusions_en": "[measure] 56.5% of responding firms report using AI, 6.4% extensively; 80.8% spend less than 10% of business expenditure on it. Total headcount unchanged for 75.6%, hiring unchanged for 78.4%. Headcount down for 11.6%, up for 7.7%. Demand for AI and data skills up for 64.5%. Demand for routine clerical and administrative roles: unchanged for 48%, down for 25.3% (21.3% slightly, 4% strongly), up for 22.6%. The bank considers it too early to assess the overall impact.",
+  "limites": "Déclaratif, dirigeants seulement ; nombre de réponses et taux de réponse non relevés ; aucune pondération mentionnée. Les sommes par modalité sont lues sur le graphique 18 (extraction texte du PDF).",
+  "lecture": "primaire",
+  "passages": [
+   "Overall, 56.5 percent",
+   "AI adoption has not significantly affected workforce",
+   "The Survey targeted the CEOs of 600 private sector"
+  ],
+  "scenarios": [
+   [
+    "SC-129",
+    "documente",
+    "Au Kenya, les trois quarts des dirigeants répondants ne signalent aucun changement d'effectif lié à l'IA."
+   ],
+   [
+    "SC-118",
+    "documente",
+    "Des gains de rapidité sont déclarés et la plupart des répondants ne signalent aucun changement d'effectif ; ce sont des déclarations, pas une mesure de productivité."
+   ]
+  ],
+  "auteur_fr": "Central Bank of Kenya",
+  "auteur_en": "Central Bank of Kenya"
+ },
+ {
+  "statut": "acquis",
+  "evenements": [],
+  "url": "https://www.resbank.co.za/content/dam/sarb/publications/reviews/finstab-review/2026/second-edition/fsr-nov-2026.pdf",
+  "titre": "Afrique du Sud : la banque centrale ajoute la correction des valorisations liées à l'IA à ses risques financiers (revue de stabilité, novembre 2026)",
+  "titre_en": "South Africa: the central bank adds a correction in AI-related asset valuations to its financial risks (Financial Stability Review, November 2026)",
+  "auteurs": "South African Reserve Bank",
+  "institutions": "South African Reserve Bank",
+  "date_publication": "2026-11-25",
+  "type": "rapport de banque centrale",
+  "langue": "anglais",
+  "perimetre_geographique": "Afrique du Sud",
+  "methodologie": "Revue semestrielle de stabilité financière ; exposition calculée sur les fonds cotés sud-africains au troisième trimestre 2026.",
+  "conclusions": "[mesure] Au troisième trimestre 2026, les fonds cotés sud-africains analysés détenaient 12,9 % de leurs actifs dans un petit nombre d'entreprises liées à l'IA, dont plus des deux tiers sur cinq sociétés. La banque ajoute à sa matrice des risques une correction des valorisations liées à l'IA et relève que l'investissement des géants de l'IA contribue, avec les forts emprunts publics, à la hausse des taux longs.",
+  "conclusions_en": "[measure] In the third quarter of 2026, the listed South African funds analysed held 12.9% of their assets in a small number of AI-related companies, more than two-thirds of it in five firms. The bank adds a correction in AI-related asset valuations to its risk matrix and notes that large investment by AI hyperscalers has contributed, together with heavy sovereign borrowing, to higher long-term yields.",
+  "limites": "Exposition et appréciation de risque : aucune perte liée à l'IA n'est constatée. Seuls les passages sur l'IA ont été lus. La date du 25/11/2026 vient de la presse. Les cinq sociétés sont Alphabet, Nvidia, Apple, Microsoft et Amazon, dont l'activité ne se limite pas à l'IA.",
+  "lecture": "primaire",
+  "passages": [
+   "held 12.9% of their portfolio",
+   "This edition of the FSR introduces a correction in AI-related asset valuations as a new risk",
+   "large-scale investment by artificial intelligence (AI) hyperscalers, has contributed to higher long-term bond yields and term premia"
+  ],
+  "scenarios": [
+   [
+    "SC-115",
+    "documente",
+    "La banque centrale chiffre l'exposition des fonds cotés sud-africains analysés à un retournement du boom de l'IA."
+   ],
+   [
+    "SC-093",
+    "documente",
+    "Valorisations liées à l'IA classées comme nouveau risque."
+   ]
+  ],
+  "auteur_fr": "South African Reserve Bank",
+  "auteur_en": "South African Reserve Bank"
+ }
+]

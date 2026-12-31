@@ -1,0 +1,195 @@
+[
+ {
+  "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+  "titre": "OpenAI publie ses mesures par requête : 0,33 Wh d'électricité en médiane, 2,9 Wh en moyenne (juillet 2026)",
+  "titre_en": "OpenAI publishes per-query measurements: 0.33 Wh of electricity at the median, 2.9 Wh on average (July 2026)",
+  "auteurs": "Steven Chun, Robert Donnelly, Ali Mohammad, Renaud Gaubert",
+  "institutions": "OpenAI",
+  "auteur_fr": "OpenAI",
+  "auteur_en": "OpenAI",
+  "date_publication": "2026-12-09",
+  "type": "rapport d'entreprise",
+  "langue": "en",
+  "perimetre_geographique": "Monde (électricité, eau sur site) ; sites des États-Unis (eau et CO2 liés à la production d'électricité)",
+  "methodologie": "Échantillon de 0,1 % des requêtes ChatGPT et Codex de juillet 2026, relevés de compteurs et de GPU de trois hébergeurs couvrant plus de 27 % de la capacité d'inférence.",
+  "conclusions": "[mesuré par l'entreprise] En juillet 2026, une requête ChatGPT ou Codex consomme en médiane 0,33 Wh et 0,002 ml d'eau sur site ; en moyenne 2,9 Wh et 0,97 ml. La production de l'électricité ajoute une médiane estimée de 0,91 ml d'eau et 0,15 g d'équivalent CO2 (sites des États-Unis). L'énergie moyenne par requête a baissé de 27 % entre mars et juillet 2026.",
+  "conclusions_en": "[measured by the company] In July 2026 a ChatGPT or Codex query used a median 0.33 Wh and 0.002 mL of on-site water; on average 2.9 Wh and 0.97 mL. Generating the electricity adds an estimated median 0.91 mL of water and 0.15 g CO2-equivalent (US sites). Mean energy per query fell 27% between March and July 2026.",
+  "limites": "Auto-déclaration d'une entreprise ; un expert externe a relu la méthode, sans accès aux données ni au code et sans vérification des résultats. Hors entraînement, fabrication des puces, construction, production sur site et trafic API. Une baisse par requête ne dit rien de la consommation totale, qui dépend du nombre de requêtes.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "In July 2026, median electricity use was 0.33 watt-hours per query, and median onsite water consumption was 0.002 milliliters per query.",
+   "The mean query uses 2.9 Wh, of which 2.5 Wh is IT energy.",
+   "a 27% reduction in mean per-query total energy, despite the average number of tokens per query"
+  ],
+  "scenarios": [
+   [
+    "SC-055",
+    "documente",
+    "Mesure de l'électricité par requête d'un grand service d'IA et de sa baisse sur quatre mois ; total non publié ici."
+   ],
+   [
+    "SC-088",
+    "documente",
+    "Mesure de l'eau sur site par requête et estimation de l'eau liée à la production d'électricité."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.nature.com/articles/s41893-026-01985-7",
+  "titre": "États-Unis : 403 très grands centres de données estimés à 68–99 TWh, 54 % de leur électricité attribuée aux fossiles",
+  "titre_en": "United States: 403 hyperscale data centres estimated at 68–99 TWh, 54% of their electricity attributed to fossil fuels",
+  "auteurs": "Gianluca Guidi, Francesca Dominici, Tiziano Squartini, Callaway Sprinkle, Jonathan Gilmour, Kevin Butler, Eric Bell, Scott Delaney, Falco J. Bargagli-Stoffi",
+  "institutions": "Nature Sustainability",
+  "auteur_fr": "Nature Sustainability",
+  "auteur_en": "Nature Sustainability",
+  "date_publication": "2026-11-16",
+  "type": "article scientifique",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Recensement de 403 centres hyperscale en service entre mai 2024 et avril 2025 ; estimation de la consommation, des sources d'électricité et du CO2 attribuable.",
+  "conclusions": "[estimé] De mai 2024 à avril 2025, ces centres auraient consommé environ 68 à 99 TWh et seraient associés à 21 à 31 millions de tonnes de CO2 ; scénario central : 82 TWh (environ 1,8 % de l'électricité des États-Unis) et 25,7 Mt. Environ 54 % de la production attribuée vient des fossiles. Intensité carbone estimée inférieure à la moyenne nationale : 314 contre 348 g de CO2 par kWh.",
+  "conclusions_en": "[estimated] From May 2024 to April 2025 these centres consumed about 68–99 TWh and were associated with 21–31 million tonnes of CO2; central scenario: 82 TWh (about 1.8% of US electricity) and 25.7 Mt. About 54% of attributed generation was fossil. Estimated carbon intensity was below the national average: 314 versus 348 g CO2 per kWh.",
+  "limites": "Estimations par scénarios de charge, pas des relevés de compteurs ; hyperscale seulement ; tous les usages, pas seulement l'IA ; période close en avril 2025. Résumé lu, article complet non lu.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "these HDCs consumed approximately 68–99 TWh of electricity",
+   "Roughly 54% of attributed generation was supplied by fossil-fuel sources."
+  ],
+  "scenarios": [
+   [
+    "SC-055",
+    "documente",
+    "Estimation de l'électricité et du CO2 des très grands centres de données des États-Unis."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.06115",
+  "titre": "Vu par satellite : les turbines à gaz d'un centre de données d'IA relèvent d'environ moitié le dioxyde d'azote local (prépublication)",
+  "titre_en": "Seen from space: gas turbines at an AI data centre raised local nitrogen dioxide by about half (preprint)",
+  "auteurs": "Will W. Qiang, Bo Huang, Xingjian Liu, Harry F. Lee",
+  "institutions": "arXiv",
+  "auteur_fr": "des chercheurs (prépublication arXiv)",
+  "auteur_en": "researchers (arXiv preprint)",
+  "date_publication": "2026-11-04",
+  "type": "prépublication",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis (Mississippi et Tennessee)",
+  "methodologie": "Mesures de deux satellites autour du site Colossus 2 de SpaceXAI, comparaison avec 656 zones urbaines, puis modélisation sanitaire et coûts-bénéfices.",
+  "conclusions": "[mesuré] Les turbines alimentant Colossus 2 ont relevé d'environ moitié les colonnes locales de dioxyde d'azote au fil de son extension. [estimé] Quatre décès prématurés par an, évalués à 49 millions de dollars, à plus de 80 % hors du Mississippi ; le contrôle catalytique sur les turbines neuves aurait des bénéfices supérieurs à son coût sur leur durée de vie, mais pas sur un séjour temporaire ni si l'on ne compte que les dommages dans l'État qui autorise.",
+  "conclusions_en": "[measured] Turbines powering Colossus 2 raised local nitrogen dioxide columns by about half as it expanded. [estimated] Four premature deaths a year, valued at $49 million, over 80% outside Mississippi; catalytic control on new turbines would have benefits exceeding costs over their service life, but not over temporary stays or counting in-state damages alone.",
+  "limites": "Prépublication non relue par les pairs ; un seul site ; décès et coûts modélisés ; aucune station réglementaire dans la zone. Résumé lu seulement. La pollution de l'air n'est pas une émission de gaz à effet de serre.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "raised local nitrogen dioxide columns by about half as it expanded",
+   "The fleet causes an estimated four premature deaths yearly, valued at $49 million"
+  ],
+  "scenarios": [
+   [
+    "SC-055",
+    "documente",
+    "Mesure indirecte, par satellite, des émissions locales des turbines à gaz alimentant un centre de données d’IA (prépublication)."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mc/2026/20261028/20261028-item-04---market-monitoring-report---presentation.pdf",
+  "titre": "PJM (est des États-Unis) : le contrôleur du marché calcule que la charge des centres de données a ajouté 9,95 $ par MWh au prix de gros sur neuf mois",
+  "titre_en": "PJM (eastern US): market monitor calculates data centre load added $9.95 per MWh to wholesale cost over nine months",
+  "auteurs": "Independent Market Monitor for PJM",
+  "institutions": "Monitoring Analytics",
+  "auteur_fr": "le contrôleur indépendant du marché PJM",
+  "auteur_en": "PJM's independent market monitor",
+  "date_publication": "2026-10-28",
+  "type": "rapport de régulateur",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis (zone PJM)",
+  "methodologie": "Analyse de l'effet de la charge des centres de données sur les enchères de capacité 2025/2026 et 2026/2027, comparé au coût observé de janvier à septembre 2026.",
+  "conclusions": "[estimé par le contrôleur] De janvier à septembre 2026, le coût total de gros est passé, du fait de la prise en compte de la charge des centres de données dans le marché de capacité, de 101,66 $ (sans elle) à 111,61 $ par MWh, soit +9,95 $ (9,8 %). Toute la hausse du coût de capacité ne vient pas des centres de données.",
+  "conclusions_en": "[monitor estimate] From January to September 2026, including data centre load in the capacity market raised total wholesale cost from $101.66 (without it) to $111.61 per MWh, up $9.95 (9.8%). Not all of the capacity cost increase was due to data centres.",
+  "limites": "Contrefactuel calculé, pas une mesure ; effet du marché de capacité seulement ; prix de gros et non facture des ménages ; tous les centres de données, pas seulement l'IA. Présentation de synthèse ; actualise le chiffre de janvier à juillet 2026 (10,48 $/MWh) déjà connu par la presse (DOC-VEI-1052).",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "total cost of wholesale power increased by $9.95/MWh (9.8 percent) from $101.66/MWh",
+   "Not all of the increase in capacity market costs was a result of data center load."
+  ],
+  "scenarios": [
+   [
+    "SC-055",
+    "documente",
+    "Effet chiffré de la demande des centres de données sur le coût de gros de l'électricité dans le plus grand marché concerné."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.11647",
+  "titre": "Eau : 1 451 centres de données des États-Unis estimés à 37,94 milliards de gallons en 2024, concentrés sur peu de bassins (prépublication)",
+  "titre_en": "Water: 1,451 US data centres estimated at 37.94 billion gallons in 2024, concentrated in few subwatersheds (preprint)",
+  "auteurs": "Yuelin Han, Zhifeng Wu, Adam Wierman, Shaolei Ren",
+  "institutions": "arXiv",
+  "auteur_fr": "des chercheurs (prépublication arXiv)",
+  "auteur_en": "researchers (arXiv preprint)",
+  "date_publication": "2026-12-07",
+  "type": "prépublication",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis (48 États contigus)",
+  "methodologie": "Reconstitution mensuelle de l'eau consommée sur site et par les centrales pour 1 451 centres en 2024, rattachée aux sous-bassins et propagée dans le réseau hydrographique de l'USGS.",
+  "conclusions": "[estimé] En 2024, ces centres ont consommé 37,94 milliards de gallons d'eau (15,17 sur site, 22,77 via l'électricité, hors évaporation des réservoirs hydroélectriques). L'eau douce vient de 857 des 86 733 sous-bassins, dont 55 fournissent la moitié. Avec les débits de la sécheresse d'août 2011, la consommation d'eau en amont réduirait le débit d'au moins 10 % dans 21 sous-bassins en aval.",
+  "conclusions_en": "[estimated] In 2024 these centres consumed 37.94 billion gallons of water (15.17 on site, 22.77 via electricity, excluding hydropower reservoir evaporation). Fresh water comes from 857 of 86,733 subwatersheds, 55 of which supply half. Under August 2011 drought streamflow, upstream data centre water consumption would reduce flow by at least 10% in 21 downstream subwatersheds.",
+  "limites": "Prépublication non relue ; modélisation et non relevés ; tous les centres de données, pas seulement l'IA ; scénario de sécheresse hypothétique. Résumé lu seulement.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "We estimate that these data centers consumed 37.94 billion gallons (Bgal) of water",
+   "Their fresh water is highly concentrated, drawn from just 857 of the 86,733 HUC12 subwatersheds, and 55 of them supply half of it."
+  ],
+  "scenarios": [
+   [
+    "SC-088",
+    "documente",
+    "Localise par sous-bassin l'eau consommée pour les centres de données des États-Unis."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.15310",
+  "titre": "Bangladesh : 137 professionnels du logiciel disent leurs craintes sur la dette technique avec les assistants de code",
+  "titre_en": "Bangladesh: 137 software professionals report their concerns about technical debt with AI coding assistants",
+  "auteurs": "Nazia Jahan, Nafisa Alam, Sourov Debnath, Arafat Rahman, S. M. Waesh Ahmed, Md Farhad Alam Bhuiyan, Mia Mohammad Imran",
+  "institutions": "Penta Global Limited (Dacca) ; Missouri University of Science and Technology",
+  "auteur_fr": "Jahan et al.",
+  "auteur_en": "Jahan et al.",
+  "date_publication": "2026-11-11",
+  "type": "prépublication",
+  "langue": "en",
+  "perimetre_geographique": "Bangladesh",
+  "methodologie": "Questionnaire en ligne (137 réponses, échantillon volontaire non probabiliste) puis 20 entretiens.",
+  "conclusions": "[fait observé] Parmi 137 professionnels du logiciel au Bangladesh, les craintes de dette technique les plus partagées portent sur la dette liée aux personnes (73,0 %), à l'encadrement (70,1 %) et à l'architecture (68,6 %). 89,8 % disent vérifier régulièrement le code produit par l'IA. Les entretiens rapportent à la fois des aides (refactorisation, tests) et du travail à refaire.",
+  "conclusions_en": "[observed fact] Among 137 software professionals in Bangladesh, the most widely shared technical-debt concerns were people debt (73.0%), management debt (70.1%) and architecture debt (68.6%). 89.8% say they regularly check AI-generated code. Interviews report both help (refactoring, testing) and rework.",
+  "limites": "Prépublication non évaluée. Perceptions déclarées, aucun code mesuré. Échantillon volontaire, 94 % d'hommes.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "Respondents expressed the strongest concerns about People Debt (73.0%), Management Debt (70.1%), and Architecture Debt (68.6%)",
+   "AI assistance supported refactoring, maintainability improvements, and testing, but also introduced rework and context misalignment.",
+   "Although 89.8% reported regularly verifying AI-generated code"
+  ],
+  "scenarios": [
+   [
+    "SC-146",
+    "nuance",
+    "Au Bangladesh, l'usage des assistants de code s'accompagne de craintes déclarées sur la maintenance et la compréhension."
+   ]
+  ],
+  "evenements": []
+ }
+]

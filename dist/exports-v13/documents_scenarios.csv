@@ -33,11 +33,11 @@ DOC-VEI-0018;SC-101;renforce;Les attentes d'experts (0,5 à 1,5 point par an) so
 DOC-VEI-0018;SC-125;fragilise;Ici les économistes européens attendent plus qu'un simple coup de pouce : 1,5 point de croissance annuelle médiane pour l'UE.
 DOC-VEI-0018;SC-013;fragilise;Attentes d'experts nettement supérieures à Acemoğlu (2025).
 DOC-VEI-0018;SC-102;documente;Polarisation attendue, emploi moyennement qualifié le plus exposé.
-DOC-VEI-0018;SC-118;renforce;Pas de destruction d'emplois visible, mais aussi pas de gains de productivité agrégés visibles en Europe.
-DOC-VEI-0018;SC-129;renforce;Absorption par la mobilité plutôt que par des licenciements massifs.
-DOC-VEI-0018;SC-016;documente;"Adoption concentrée dans les grandes entreprises jeunes et intensives en connaissance ; gains possiblement concentrés sur quelques leaders."
-DOC-VEI-0018;SC-101;renforce;Gain modeste à moyen terme, cohérent avec la fourchette basse.
-DOC-VEI-0018;SC-013;renforce;Gains modestes sans réformes.
+DOC-VEI-0018;SC-118;renforce;Pas de destruction d'emplois visible, mais aussi pas de gains de productivité agrégés visibles en Europe (article distinct du même numéro : C. Gathmann, p. 33-38).
+DOC-VEI-0018;SC-129;renforce;Absorption par la mobilité plutôt que par des licenciements massifs (article distinct du même numéro : C. Gathmann, p. 33-38).
+DOC-VEI-0018;SC-016;documente;"Adoption concentrée dans les grandes entreprises jeunes et intensives en connaissance ; gains possiblement concentrés sur quelques leaders (article distinct du même numéro : C. Gathmann, p. 33-38)."
+DOC-VEI-0018;SC-101;renforce;Gain modeste à moyen terme, cohérent avec la fourchette basse (article distinct du même numéro : Misch et al., p. 4-7).
+DOC-VEI-0018;SC-013;renforce;Gains modestes sans réformes (article distinct du même numéro : Misch et al., p. 4-7).
 DOC-VEI-0019;SC-112;fragilise;Pas de hausse mesurable du chômage des jeunes diplômés américains à l'été 2026.
 DOC-VEI-0019;SC-129;renforce;Pas de rupture visible.
 DOC-VEI-0020;SC-112;renforce;Revenus d'entrée plus faibles et moindre emploi pour les diplômés des filières exposées.
@@ -1624,7 +1624,7 @@ DOC-VEI-1053;SC-170;documente;Dans plusieurs bâtiments chauffés par réseau de
 DOC-VEI-1053;SC-171;documente;Dans plusieurs bâtiments chauffés par réseau de chaleur et pilotés par IA (apprentissage par renforcement) pendant une saison, l'énergie de chauffage a baissé de 7,9 % par rapport à l'année précédente, pourtant plus chaude, sans groupe témoin.
 DOC-VEI-1054;SC-170;documente;Des essais sur quelques bâtiments du MIT rapportent environ 40 % d'énergie de chauffage et de climatisation économisée par un pilotage par IA, sans méthode détaillée.
 DOC-VEI-1054;SC-171;documente;Des essais sur quelques bâtiments du MIT rapportent environ 40 % d'énergie de chauffage et de climatisation économisée par un pilotage par IA, sans méthode détaillée.
-DOC-VEI-1055;SC-170;documente;Un particulier qui a confié son chauffage à une IA pendant neuf jours n'a pas pu établir d'économie de gaz significative.
+DOC-VEI-1055;SC-170;documente;Un particulier qui a confié son chauffage à une IA pendant 24 jours, comparés à 9 jours de thermostat marche/arrêt, n'a pas pu établir d'économie de gaz significative.
 DOC-VEI-1061;SC-006;documente;Sur les records de chaleur, de froid et de vent (2018 et 2020), GraphCast, Pangu-Weather et Fuxi se trompent davantage que le modèle physique européen et sous-estiment leur fréquence et leur intensité (un travail d'octobre 2026 le conteste pour les prévisions probabilistes de chaleur).
 DOC-VEI-1062;SC-006;documente;Sur dix mois de relevés européens, des chercheurs de Jua.ai, vendeur de prévisions par IA, ne trouvent pas de faiblesse sur les extrêmes propre à l'IA : certains modèles d'IA font mieux que le modèle européen de référence, d'autres nettement moins bien (prépublication).
 DOC-VEI-1063;SC-078;documente;En Malaisie, une fausse photo de maison en feu, présentée comme générée par IA, a fait partir pour rien plus de six équipes de pompiers volontaires ainsi que des pompiers publics (un incident, Oriental Daily).
@@ -1724,10 +1724,615 @@ DOC-VEI-1232;SC-161;documente;Un capteur ultrasonore autocollant a reconstruit l
 DOC-VEI-1233;SC-163;nuance;Sur les données routières réelles DAIR-V2X, la méthode des auteurs porte la précision de détection (AP@0,5) de 42,45 (véhicule seul) à 69,42. Avec pertes, retards et décalages simulés cumulés, elle tombe à 58,10 et les autres méthodes comparées passent sous le véhicule seul.
 DOC-VEI-1234;SC-163;nuance;À un carrefour équipé (essais à l'arrêt, liaison cellulaire), seuls 27 à 53 % des détections de l'infrastructure sont arrivées au véhicule, à cause de reconnexions fréquentes.
 DOC-VEI-1235;SC-173;nuance;"Selon le Programme des Nations unies pour l'environnement, son système d'alerte méthane par satellite a contribué à réduire des émissions dans 45 cas et 13 pays ; mais, a relevé le Secrétaire général de l'ONU, sur plus de 5 000 alertes depuis 2023, à peine une sur huit a reçu une réponse."
-DOC-VEI-1236;SC-173;documente;"Selon un rapport d'ONG (données satellitaires et imagerie au sol), 166 épisodes de très fortes fuites de méthane ont été relevés au Nouveau-Mexique ; parmi les panaches attribués à des sites sous permis de rejet atmosphérique, seuls 2 % recoupent un dépassement d'émissions déclaré à l'État par l'exploitant."
+DOC-VEI-1236;SC-173;documente;"Selon un rapport d'ONG (données satellitaires et imagerie au sol), 166 épisodes de très fortes fuites de méthane ont été relevés dans le bassin permien du Nouveau-Mexique ; parmi les panaches attribués à des sites sous permis de rejet atmosphérique, seuls 2 % recoupent un dépassement d'émissions déclaré à l'État par l'exploitant."
 DOC-VEI-1237;SC-174;nuance;"Pilote de l'OMM et de Google dans quatre pays : entraîné avec les données nationales, le modèle de crues de Google prévoit nettement mieux ; en Tchéquie, les modèles opérationnels nationaux, alimentés en mesures en temps réel, le dépassent à courte échéance."
 DOC-VEI-1238;SC-174;nuance;"Pour les extrêmes, le classement entre modèles d'IA et modèle physique change selon la mesure choisie ; les modèles d'IA sous-estiment la fréquence des extrêmes."
 DOC-VEI-1239;SC-179;nuance;"Une méta-analyse de 3 653 modèles de détection du mensonge à partir des mots trouve une exactitude moyenne de 74,4 % ; parmi les modèles recensés, moins d'un sur quatre a été testé sur des données indépendantes, et les auteurs suggèrent un plafond de 70 à 75 %."
 DOC-VEI-1240;SC-179;nuance;"Des modèles très performants sur des textes synthétiques chutent nettement sur les réponses d'un exercice militaire ; la meilleure exactitude, obtenue par un modèle de langue appuyé sur une base de connaissances, n'est que de 48,7 %."
 DOC-VEI-1241;SC-179;fragilise;Un test de reconnaissance par le regard ne fait plus mieux que le hasard entre innocents et coupables quand ceux-ci contrôlent leurs yeux pour ne pas être détectés (75 participants).
 DOC-VEI-1242;SC-126;renforce;Nouveau palier annoncé en exploitation de failles connues, peu freiné par les protections logicielles usuelles (mesures du vendeur).
+DOC-VEI-1243;SC-115;documente;La banque centrale cite le risque de stagnation de l'investissement dans les infrastructures d'IA parmi les incertitudes.
+DOC-VEI-1243;SC-060;documente;La demande liée à l'IA renchérit les puces mémoire.
+DOC-VEI-1244;SC-060;documente;Le refus local pèse sur la construction physique de capacité.
+DOC-VEI-1244;SC-138;documente;"Contestation de centres de données avec effet électoral et moratoires ; la part propre au rejet de l'IA n'est pas isolée."
+DOC-VEI-1245;SC-004;nuance;"Usage large en recherche, mais potentiel d'accélération modélisé, limité par le travail physique ; aucune accélération mesurée."
+DOC-VEI-1246;SC-128;nuance;"Gain avec l'outil net, gain sans l'outil non établi ; le préjudice à l'examen de l'expérience turque devient statistiquement incertain après prise en compte des classes."
+DOC-VEI-1246;SC-080;nuance;La version tuteur qui retenait les réponses n'a pas non plus amélioré l'examen à livre fermé.
+DOC-VEI-1247;SC-126;documente;"La part de la recherche sur la sûreté recule, surtout là où le financement fédéral pèse le plus ; le nombre d'articles continue de croître."
+DOC-VEI-1248;SC-007;documente;La diffusion privée progresse surtout par les versions gratuites.
+DOC-VEI-1249;SC-112;documente;Chute des annonces pour diplômés, cause non isolée.
+DOC-VEI-1250;SC-035;nuance;Gain de suivi mesuré à court terme, qui ne persiste pas sans l'accompagnement.
+DOC-VEI-1251;SC-035;documente;"Analyse de données qui aide à repérer qui suivre de près ; précision mesurée, bénéfice clinique non mesuré."
+DOC-VEI-1252;SC-185;nuance;Une explication courte réduit une partie des erreurs de qui doit valider l'alerte.
+DOC-VEI-1253;SC-138;documente;Au Brésil, l'IA sans règles est très largement jugée dangereuse et l'inquiétude pour l'emploi est répandue, sans montée sur un an de la menace ressentie sur son propre emploi.
+DOC-VEI-1254;SC-117;documente;Recomposition des postes plus souvent attendue que la baisse nette.
+DOC-VEI-1254;SC-013;documente;Usage très répandu mais approfondi dans moins d'un tiers des entreprises interrogées : un frein déclaré à des gains rapides.
+DOC-VEI-1255;SC-117;documente;La refonte des postes est plus souvent citée que le recrutement.
+DOC-VEI-1256;SC-019;documente;"Repère sur le soutien aux bas revenus ; la hausse de la prime d'activité intervient après un relèvement de son montant et ne mesure ni la demande ni un effet de l'IA."
+DOC-VEI-1257;SC-013;documente;Adoption large mais investissements modestes et effets sur l'emploi limités.
+DOC-VEI-1257;SC-011;nuance;Licenciements dus à l'IA encore rares, mais en légère hausse.
+DOC-VEI-1258;SC-013;documente;Les experts attendent une diffusion continue mais environ 5 % d'heures économisées fin 2028.
+DOC-VEI-1259;SC-178;nuance;"Un projet public financé vise des scores de crédibilité, mais l'agence dit écarter de la recherche en cours les technologies les plus contestées ; aucun usage décisionnel constaté."
+DOC-VEI-1260;SC-182;documente;"Des artistes de l'image déclarent moins d'offres ; ce n'est pas une mesure de l'emploi."
+DOC-VEI-1261;SC-182;documente;"Chez des acteurs et artistes-voix, les baisses d'offres déclarées sont dix fois plus citées que les hausses, mais une majorité ne voit pas de changement ou ne sait pas ; l'emploi n'est pas mesuré."
+DOC-VEI-1262;SC-175;nuance;Dans une expérience sur le jugement d'actualités, l'aide de l'IA améliore les réponses sur le moment puis le jugement sans aide recule : un effet à évaluer en plus de la justesse des vérifications.
+DOC-VEI-1263;SC-155;documente;Performance de triage encourageante mais non validée à l'extérieur.
+DOC-VEI-1264;SC-101;nuance;Gain de temps déclaré dans un grand service public, non traduit en mesure de production.
+DOC-VEI-1265;SC-116;documente;"Outil de tri utilisable par des soignants de première ligne dans un pays à ressources limitées ; effet sanitaire non mesuré."
+DOC-VEI-1266;SC-116;nuance;Un modèle entraîné ailleurs échoue à l'hôpital local : la diffusion vers les pays pauvres suppose une validation sur place.
+DOC-VEI-1267;SC-174;nuance;Prévisions utiles sur un extrême régional inédit, limite nette sur les extrêmes jamais vus.
+DOC-VEI-1268;SC-129;documente;Pas d'écart visible dans les flux d'emplois selon l'exposition jusqu'au 1er trimestre 2026, ce qui n'établit pas l'absence d'effet.
+DOC-VEI-1269;SC-115;documente;Recul de 12 % des valeurs IA et financement par dette et hors bilan.
+DOC-VEI-1269;SC-094;renforce;Cyber, dépendance à quelques fournisseurs, comportements moutonniers.
+DOC-VEI-1269;SC-134;documente;Moins d'embauches sans pertes d'emplois généralisées.
+DOC-VEI-1270;SC-184;documente;La Cour relie difficultés des jeunes diplômés et exposition des postes juniors à l'IA, sans mesure propre.
+DOC-VEI-1271;SC-184;renforce;Moins de jeunes dans les secteurs exposés, surtout à l'entrée (Corée).
+DOC-VEI-1271;SC-129;nuance;Pas de recul total démontré, mais recul chez les jeunes.
+DOC-VEI-1272;SC-183;documente;Attaques plus rapides que les correctifs.
+DOC-VEI-1272;SC-151;documente;Menace sur la cryptographie jugée risque financier, sans dommage constaté.
+DOC-VEI-1272;SC-094;renforce;Canaux de contagion systémique décrits.
+DOC-VEI-1273;SC-013;documente;Effet jugé limité d'ici 2029.
+DOC-VEI-1273;SC-115;documente;Correction des valorisations citée parmi les risques.
+DOC-VEI-1274;SC-115;documente;"Exposition coréenne à un retournement de l'investissement ; risque circulaire jugé relativement faible."
+DOC-VEI-1275;SC-055;documente;"L'électricité produite localement est l'atout d'attraction ; retombées locales limitées."
+DOC-VEI-1239;SC-178;documente;La validité des scores de crédibilité fondés sur les mots reste incertaine : exactitude agrégée de 74,4 % (IC à 95 % : 71,2-77,4), 23,96 % des modèles seulement évalués sur des données indépendantes et 12,46 % des études seulement avec une vérité vérifiable. L'institutionnalisation de ces scores n'est pas mesurée.
+DOC-VEI-0580;SC-172;nuance;Rapport d'une association de promotion : les entreprises de fermentation ont levé 357 millions de dollars en 2025 contre 651 millions en 2024 et plusieurs ont fermé, mais des sites de taille commerciale ont ouvert dans cinq pays. Le périmètre dépasse la seule fermentation de précision.
+DOC-VEI-1276;SC-124;documente;Au Kenya, la méconnaissance de l'IA est massive parmi les personnes hors ligne.
+DOC-VEI-1277;SC-055;documente;Quelques projets annoncés pourraient peser lourd face à la pointe d'une ville, sans que celle-ci y voie pour l'instant un problème.
+DOC-VEI-1277;SC-088;nuance;Un opérateur annonce un refroidissement sans eau pour les salles, sans vérification indépendante.
+DOC-VEI-1278;SC-118;documente;Dans l'ensemble des pays enquêtés, les employeurs adoptants n'imputent presque jamais à l'IA un rôle central dans des réductions d'effectifs.
+DOC-VEI-1278;SC-129;documente;Les employeurs israéliens adoptants déclarent plus de hausses que de baisses d'effectifs, sans que ces évolutions soient attribuables à l'IA.
+DOC-VEI-1278;SC-140;nuance;L'usage est répandu mais l'intégration dans des processus entiers reste minoritaire.
+DOC-VEI-1279;SC-117;documente;Aux Philippines, plus d'un emploi sur quatre est potentiellement exposé, avec une transformation jugée plus probable qu'une disparition.
+DOC-VEI-1280;SC-088;nuance;La part d'eau reste faible à l'échelle de l'État et les volumes accordés sont très inférieurs aux demandes.
+DOC-VEI-1281;SC-135;nuance;La région risque de capter des recettes de matières premières sans dividende productif.
+DOC-VEI-1281;SC-093;documente;La CEPAL note la remise en cause de la soutenabilité du boom.
+DOC-VEI-1281;SC-092;documente;La demande de financement liée à l'IA est citée parmi les causes de la hausse des taux longs.
+DOC-VEI-1282;SC-138;documente;Mesure d'opinion nationale récente sur la crainte pour l'emploi.
+DOC-VEI-1283;SC-013;renforce;Des pratiques changent mais aucun gain de rendement ni de coût n’est mesuré sur une saison.
+DOC-VEI-1285;SC-076;nuance;L’IA complète sans égaler le groupe humain sur dépression et solitude.
+DOC-VEI-1286;SC-035;nuance;Sur des consultations réelles de santé communautaire, les modèles testés ne font pas mieux que des agents formés pour décider d'orienter, et l'écart entre modèles est très grand.
+DOC-VEI-1287;SC-136;documente;Montre la dépendance d'un sous-traitant du travail des données à un grand donneur d'ordre.
+DOC-VEI-1288;SC-117;documente;Un ministère du Travail projette surtout une transformation des métiers, peu de disparitions.
+DOC-VEI-1288;SC-102;nuance;45 % des actifs verraient leurs tâches changer, sans que cela signifie une perte d'emploi.
+DOC-VEI-1289;SC-115;documente;Une banque centrale détaille le financement par la dette et circulaire de l'infrastructure d'IA et le risque de retrait brutal.
+DOC-VEI-1289;SC-021;documente;"54 % des établissements interrogés déclarent utiliser l'IA agentique ; les systèmes d'IA servent presque tous d'aide à la décision."
+DOC-VEI-1289;SC-094;documente;Les montages hors bilan resserrent les liens entre hyperscalers, crédit privé et assureurs.
+DOC-VEI-1290;SC-117;documente;"Un travailleur sur cinq exposé ; transformation des tâches jugée plus probable qu'un déplacement massif."
+DOC-VEI-1290;SC-129;documente;Pas de recul visible de l'emploi des jeunes diplômés exposés sur 2022-2024.
+DOC-VEI-1291;SC-035;nuance;En milieu rural à faibles ressources, la performance de laboratoire ne se retrouve pas sur le terrain.
+DOC-VEI-1292;SC-066;documente;Cadre la souveraineté comme une gestion des dépendances et de la valeur captée.
+DOC-VEI-1292;SC-016;documente;Revenus et valeur boursière de la chaîne de l'IA très concentrés en amont.
+DOC-VEI-1292;SC-135;documente;Alerte sur le risque d'un usage sans appropriation de la valeur dans la région.
+DOC-VEI-1293;SC-130;documente;Le choix politique chilien passe d'un modèle par niveaux de risque à une loi-cadre plus légère.
+DOC-VEI-1294;SC-101;nuance;Gain de temps mesuré sur une tâche, avec un usage faible et en recul.
+DOC-VEI-1295;SC-035;nuance;Le bénéfice d'une aide au diagnostic dépend de sa justesse : des indications fausses font moins bien que l'absence d'aide.
+DOC-VEI-1296;SC-078;documente;Des sources fictives, attribuées par le ministre de façon plausible à l'IA, sont entrées jusque dans un projet de politique publique.
+DOC-VEI-1297;SC-013;nuance;Entretiens sans mesure chiffrée : les gains rapportés supposent un travail de vérification et d'adaptation locale.
+DOC-VEI-1298;SC-124;documente;La demande matérielle de l'IA creuse l'écart entre pays exportateurs de ces produits et les autres.
+DOC-VEI-1298;SC-115;documente;Les produits liés à l'IA pèsent désormais 13,7 % des exportations mondiales de biens, ce qui mesure ce qui serait exposé à un retournement.
+DOC-VEI-1299;SC-140;documente;Mesure officielle de la diffusion de l'IA dans les établissements, sans mesure du rendement.
+DOC-VEI-1300;SC-118;nuance;Des compressions sont comptées dans un secteur très exposé, sans que la part due à l'IA soit mesurée.
+DOC-VEI-1301;SC-044;nuance;L'assemblage pour le marché américain croît au Mexique, mais avec peu de valeur locale et peu d'entraînement sur les autres régions.
+DOC-VEI-1301;SC-115;documente;L'effet estimé dans le nord et le centre nord du Mexique dépend de la demande américaine pour les centres de données.
+DOC-VEI-1302;SC-130;documente;Des États de la région inscrivent l'IA comme un choix collectif, avec un objectif sur le travail.
+DOC-VEI-1302;SC-066;documente;Cibles régionales de capacité de calcul.
+DOC-VEI-1303;SC-101;documente;"Gain mesuré à l'échelle d'une tâche, limité au téléphone ; ce n'est pas un gain de productivité macroéconomique."
+DOC-VEI-1304;SC-130;documente;Des ministres d'Afrique de l'Est fixent en commun un cadre pour le développement et l'usage de l'IA.
+DOC-VEI-1305;SC-007;documente;"Diffusion rapide chez les internautes ; le travail n'est qu'un usage parmi d'autres, loin derrière la recherche d'information."
+DOC-VEI-1306;SC-130;documente;Des salariés organisés formulent des règles de partage des gains et de recours.
+DOC-VEI-1306;SC-067;documente;La surveillance algorithmique est dénoncée et fait l'objet d'une revendication.
+DOC-VEI-1307;SC-055;documente;Les centres de données pèsent environ 7 % de l'électricité péninsulaire et l'État renchérit le raccordement.
+DOC-VEI-1307;SC-088;documente;Consommation d'eau chiffrée dans trois États.
+DOC-VEI-1308;SC-115;documente;Décrit les risques de financement du boom et la place de la région dans sa chaîne matérielle.
+DOC-VEI-1308;SC-044;nuance;La participation régionale à la chaîne matérielle est concentrée et réversible.
+DOC-VEI-1308;SC-055;documente;Électricité et eau freinent les centres de données régionaux.
+DOC-VEI-1309;SC-135;renforce;L'écart d'adoption estimé avec l'OCDE s'est creusé depuis 2020.
+DOC-VEI-1310;SC-117;renforce;"L'assistant appuie le travailleur social : gain d'exactitude mesuré sur cas fictifs ; aucun effet sur l'emploi mesuré."
+DOC-VEI-1311;SC-117;nuance;L’aide améliore une partie de la tâche et introduit un biais de suggestion à contrôler.
+DOC-VEI-1312;SC-035;documente;"Une IA encadrée a informé aussi bien que l'aide habituelle sur les choix éclairés ; un modèle généraliste a fait moins bien."
+DOC-VEI-1313;SC-117;documente;La banque centrale reprend une estimation d'environ un quart d'indépendants en ligne dans des métiers vulnérables, sans mesurer de pertes.
+DOC-VEI-1314;SC-130;documente;Une région composée en majorité de petits États insulaires pose l'IA comme un choix collectif.
+DOC-VEI-1315;SC-013;renforce;La banque centrale allemande projette des gains réels mais modestes et tardifs.
+DOC-VEI-1315;SC-101;nuance;"Pour l'Allemagne, l'estimation centrale (environ 0,15 point par an, en productivité globale des facteurs) est nettement inférieure à la fourchette de +0,4 à +0,9 point ; les mesures de productivité peuvent ne pas être directement comparables."
+DOC-VEI-1317;SC-030;nuance;Un modèle entraîné à l'étranger échappe ici à la contrefaçon secondaire britannique, ce qui limite la prise des titulaires de droits sur l'usage de leurs œuvres.
+DOC-VEI-1318;SC-030;nuance;La règle européenne d'opposition à l'entraînement reste à préciser par la CJUE.
+DOC-VEI-1319;SC-023;nuance;Encadre juridiquement la gestion automatisée : une sanction ou un licenciement ne peut reposer sur la seule machine.
+DOC-VEI-1319;SC-130;documente;Exemple de choix collectif encadrant l'IA au travail.
+DOC-VEI-1320;SC-150;documente;Adoption très hétérogène et écarts de compétences numériques en Arménie et en Géorgie.
+DOC-VEI-1320;SC-117;nuance;L'exposition théorique ne se traduit pas directement en usage : les effets possibles peuvent tarder ou prendre d'autres formes (Ouzbékistan, encadré 2.1 ; effets sur l'emploi non mesurés).
+DOC-VEI-1321;SC-115;renforce;Un institut national décrit comment un retournement du boom de l'IA frapperait les recettes publiques et l'emploi d'un pays très exposé.
+DOC-VEI-1321;SC-093;documente;Levier de financement et incertitude sur les rendements sont cités comme risques de détresse financière.
+DOC-VEI-1322;SC-134;renforce;L'ajustement passe par moins d'embauches et de mobilité, sans hausse des sorties vers le non-emploi.
+DOC-VEI-1322;SC-129;nuance;Une baisse relative des salaires d'embauche est mesurée dans les professions exposées.
+DOC-VEI-1323;SC-113;nuance;Ouvre aux éditeurs une voie de recours contre l'usage de leurs articles à l'entraînement, sans encore leur donner gain de cause.
+DOC-VEI-1324;SC-055;documente;Un État reconnaît ne pas disposer des données pour chiffrer la pression réelle des centres de données sur l'électricité et l'eau.
+DOC-VEI-1325;SC-130;documente;Les protections européennes sont à la fois étendues (contenus intimes) et retardées (haut risque).
+DOC-VEI-1326;SC-112;documente;En Thaïlande, les offres liées à l'IA exigent davantage d'expérience.
+DOC-VEI-1326;SC-129;nuance;Tout le recul des offres ne vient pas de l'IA : en génie civil, l'institut l'impute surtout à la conjoncture.
+DOC-VEI-1327;SC-117;documente;Des données de chômage montrent surtout un déplacement des tâches, pas la disparition de métiers entiers.
+DOC-VEI-1327;SC-112;nuance;Des signaux de branches indiquent des postes d'entrée sous pression, sans preuve chiffrée nette pour les jeunes.
+DOC-VEI-1327;SC-118;nuance;Le chômage monte plus vite dans plusieurs métiers exposés, sans vague massive de licenciements chez les administratifs.
+DOC-VEI-1328;SC-016;documente;Une simulation concentre les gains en revenus du capital liés à l'IA tout en haut de la distribution.
+DOC-VEI-1328;SC-121;nuance;L'hypothèse américaine d'environ 7 % d'emplois déplacés, appliquée à l'Irlande, y est jugée plutôt haute.
+DOC-VEI-1329;SC-030;documente;Une cour d'appel tient compte d'un marché naissant de licences de données d'entraînement, levier pour leurs détenteurs.
+DOC-VEI-1330;SC-055;documente;Mesure officielle d'un pays où les centres de données pèsent près du quart de l'électricité comptée.
+DOC-VEI-1332;SC-013;nuance;"L'IA ne couvre qu'une petite part des tâches de la plupart des actifs occupés ; l'étude ne mesure pas les gains eux-mêmes."
+DOC-VEI-1332;SC-008;nuance;Très peu d'utilisateurs déclarent une tâche que l'IA fait entièrement seule.
+DOC-VEI-1333;SC-021;documente;Un chatbot et un copilote sont en service réel dans une entreprise, avec des écarts de quelques points.
+DOC-VEI-1333;SC-013;renforce;Les écarts observés sont de quelques points ou moins, sans lien significatif avec la durée de traitement.
+DOC-VEI-1334;SC-072;nuance;L'âge des actifs exposés change surtout la vitesse d'adoption souhaitable.
+DOC-VEI-1334;SC-071;nuance;Dans le modèle, un renouvellement plus faible de la population réduit les gains de l'IA sans presque changer la vitesse souhaitable.
+DOC-VEI-1335;SC-093;renforce;Un modèle conclut à un surinvestissement systématique dans la course à l'IA.
+DOC-VEI-1335;SC-115;nuance;"Dans le modèle, une grande part de la valeur du matériel d'IA excédentaire est perdue par usure avant la fin de la course ; ce n'est pas une observation de retournement."
+DOC-VEI-1336;SC-021;nuance;Dans une chaîne de décision publique, le gain d'un algorithme évalué isolément ne se retrouve pas forcément à la sortie.
+DOC-VEI-1337;SC-135;documente;"Une banque centrale d'un pays pauvre redoute que les suppressions d'emplois dans les pays d'accueil réduisent les transferts de la diaspora ; risque envisagé, non mesuré."
+DOC-VEI-1338;SC-066;documente;"Un pays à faible revenu inscrit hébergement national et langues locales dans sa feuille de route ; intentions, pas réalisations."
+DOC-VEI-1339;SC-135;documente;"Un secteur exportateur de services d'un pays en développement anticipe un recul lié en partie à l'IA ; prévision, non observé."
+DOC-VEI-1340;SC-118;nuance;"Le secteur des centres d'appels embauchait encore au total en 2025, mais une baisse de la demande de personnel est signalée dans certains centres ; non chiffrée."
+DOC-VEI-1340;SC-135;documente;Un secteur exportateur de services très exposé : signal local de moindre demande, pas de recul d'ensemble observé en 2025.
+DOC-VEI-1341;SC-184;documente;"Inquiétude forte dans les filières exposées ; aucun départ de ces filières n'est mesuré."
+DOC-VEI-1342;SC-117;documente;Un État anticipe la perturbation de rôles routiniers et mise sur la requalification.
+DOC-VEI-1342;SC-130;documente;Stratégie publique qui pose des choix d'accompagnement.
+DOC-VEI-1343;SC-117;documente;La transition des postes est prévue dans le texte, sans chiffrage.
+DOC-VEI-1343;SC-130;documente;Cadre public fixant les conditions d'introduction de l'IA.
+DOC-VEI-1344;SC-117;documente;Au Paraguay, plus de 70% des occupés restent en exposition faible en 2024 : l'exposition concerne une minorité et la transformation elle-même n'est pas observée.
+DOC-VEI-1345;SC-117;documente;"En Mongolie, environ un actif sur cinq est dans un métier exposé ; il s'agit de tâches, pas de suppressions."
+DOC-VEI-1345;SC-129;documente;Pas de recul de l'emploi dans les métiers exposés entre 2022 et 2024 (description, sans causalité).
+DOC-VEI-1346;SC-124;documente;Diffusion encore très faible dans les entreprises géorgiennes, en hausse en 2025 (un seul pays, sans comparaison internationale dans le tableur).
+DOC-VEI-1347;SC-174;nuance;La prévision accélérée ne devient décision anticipée que si des responsabilités et protocoles existent.
+DOC-VEI-1348;SC-080;nuance;Des bénéfices pour certaines tâches, pas d'amélioration régulière des acquis.
+DOC-VEI-1348;SC-128;nuance;Produire avec l'IA paraît moins favorable que s'en servir pour étudier, mais les résultats sur l'apprentissage sans IA sont contradictoires.
+DOC-VEI-1349;SC-129;documente;"Les employeurs interrogés déclarent peu de postes créés par l'IA et la plupart n'en attendent pas de suppressions ; c'est du déclaratif, pas une mesure d'effet."
+DOC-VEI-1350;SC-129;documente;"L'IA n'est encore exigée que dans une petite part des offres ; la baisse des offres en informatique n'est pas reliée à l'IA par une mesure."
+DOC-VEI-1350;SC-150;documente;"Les offres liées à l'IA, concentrées dans le télétravail, affichent des salaires bien plus élevés que les autres ; comparaison sans contrôle des métiers."
+DOC-VEI-1351;SC-031;nuance;Gain réel mais de 0,3 an en un an (0,1 an à 65 ans) : loin du gain d'au moins un an par année que supposerait un échappement de longévité (comparaison faite par nous, pas par la source).
+DOC-VEI-1352;SC-100;nuance;"Point de départ dégradé pour toute thèse d'abondance écologique ; montre aussi que deux limites peuvent s'améliorer. Ne dit rien de l'avenir possible."
+DOC-VEI-1353;SC-034;nuance;Faisable et sans alerte grave à un an, mais critère principal atteint chez deux patients sur huit : réparation d'organe non démontrée.
+DOC-VEI-1354;SC-169;renforce;"Progrès mesuré sur l'énergie et la rigidité en cellule ; pas encore une application certifiée."
+DOC-VEI-1355;SC-165;nuance;La propriété sur laquelle repose l'apprentissage des organoïdes varie avec le protocole : reproductibilité non acquise.
+DOC-VEI-1356;SC-177;nuance;"La détection d'un signal de stress existe, l'inférence fiable d'un état en conditions réelles non ; porte sur le travail, pas seulement la mesure à distance."
+DOC-VEI-1357;SC-155;nuance;En validation temporelle, la performance du dépistage par l'haleine baisse et varie fortement selon la maladie.
+DOC-VEI-1358;SC-179;nuance;Sous attaque ciblée, un classifieur de mensonge perd une grande part de sa performance : limite à toute généralisation hors du protocole.
+DOC-VEI-1359;SC-028;renforce;"Forte baisse du prix à performance constante ; ne montre pas un coût nul."
+DOC-VEI-1360;SC-028;nuance;Le rythme de baisse des prix dépend fortement de la méthode : loin d'être un fait établi à un chiffre.
+DOC-VEI-1361;SC-166;renforce;"Voie réglementaire envisagée pour passer du cas unique à une famille de variantes ; ne prouve ni efficacité ni accès."
+DOC-VEI-1362;SC-164;renforce;"Réutilisation sans recalibrage sur un petit jeu de phrases ; bénéfice pour des patients non mesuré."
+DOC-VEI-1363;SC-174;documente;Un modèle statistique d'IA atteint ou dépasse la prévision officielle de trajectoire sur certaines échéances, en exploitation suivie.
+DOC-VEI-1364;SC-055;nuance;L'IA aide à mieux utiliser le réseau existant, mais ne suffit pas à suivre la hausse de la demande.
+DOC-VEI-1365;SC-035;documente;"En étude de lecture, l'aide de l'IA raccourcit la lecture et améliore un peu l'exactitude ; effet sur les patients non mesuré."
+DOC-VEI-1366;SC-155;fragilise;Pour le cancer du poumon, la signature de l'haleine n'a pas fait mieux que les facteurs de risque cliniques.
+DOC-VEI-1367;SC-039;nuance;Une étude qui annonçait la correction d'un trouble du développement par édition de base est retirée pour défaut de fiabilité.
+DOC-VEI-1368;SC-039;documente;"Un traitement ciblé avance en essai clinique, au prix d'un conditionnement lourd ; pas encore autorisé."
+DOC-VEI-1369;SC-052;nuance;La forte baisse de 2026 vient d'un choc et serait en grande partie effacée en 2027 : elle ne prouve pas un déclin durable.
+DOC-VEI-1370;SC-051;nuance;Le solaire progresse, mais la continuité de service dépend du stockage et le plein midi montre ses limites.
+DOC-VEI-1371;SC-097;nuance;Une source de jugements datée et définie, à distinguer du « 1 sur 6 » sans référence : objets et horizons différents.
+DOC-VEI-1372;SC-139;fragilise;Une conception acceptée par ses tests peut rester fausse : le taux de réussite affiché surestime ce qui est utilisable.
+DOC-VEI-1373;SC-152;nuance;L'action autonome précise n'est pas acquise : la réussite chute quand la tolérance devient industrielle.
+DOC-VEI-1374;SC-141;nuance;Le savoir tacite n'est pas capté d'office : ce que les salariés livrent dépend de leurs incitations.
+DOC-VEI-1375;SC-141;nuance;La formalisation au profit d'une IA rencontre plus de refus que le partage entre collègues.
+DOC-VEI-1376;SC-130;documente;"La Chine met l'IA au vote législatif, avec un volet sur ses effets sociaux ; texte encore à l'état de projet."
+DOC-VEI-1377;SC-130;documente;"Un État annonce un suivi public des effets de l'IA sur l'emploi ; résultats non mesurés."
+DOC-VEI-1378;SC-029;nuance;"Des agents vendeurs peuvent relever les prix à deux ou avec une messagerie, beaucoup moins quand les rivaux sont nombreux et cachés ; simulation seulement."
+DOC-VEI-1379;SC-138;nuance;"L'attitude envers l'IA va de pair avec la confiance dans les institutions qui l'encadrent ; association, pas effet prouvé."
+DOC-VEI-1380;SC-011;nuance;"En théorie, l'emploi salarié peut croître longtemps avant de disparaître ; rien n'est observé."
+DOC-VEI-1380;SC-016;nuance;Dans le modèle, l'inégalité finale dépend surtout de qui détient le capital.
+DOC-VEI-1381;SC-175;renforce;"Vérification rédigée par IA déployée en conditions réelles et jugée utile ; la justesse n'est pas mesurée."
+DOC-VEI-1382;SC-175;fragilise;Les erreurs du vérificateur IA déplacent elles aussi la confiance du public.
+DOC-VEI-1383;SC-159;nuance;"Dans ce logement, la détection par ondes radio reste très faible ; un seul essai."
+DOC-VEI-1383;SC-163;nuance;Fusionner davantage de capteurs peut dégrader le résultat.
+DOC-VEI-1384;SC-009;nuance;La compréhension physique des modèles vidéo reste insuffisante sur ce banc d'essai.
+DOC-VEI-1385;SC-096;nuance;Le calcul en orbite, brique d'une économie spatiale, reste contraint par le coût et la chaleur.
+DOC-VEI-1386;SC-053;renforce;"Capacités en construction au plus haut selon l'AIE ; pas des mises en service."
+DOC-VEI-1387;SC-089;nuance;Refroidissement possible dans les modèles, avec des risques et des interdictions.
+DOC-VEI-1388;SC-021;documente;"Plus de 140 produits d'IA recensés dans les services de l'État ; usages très inégaux."
+DOC-VEI-1388;SC-137;documente;"Des usages non encadrés (« shadow IA ») pourraient concerner 40 % des agents publics ; chiffre repris, au conditionnel."
+DOC-VEI-1389;SC-134;nuance;"Baisse envisagée par non-remplacement de départs plutôt que par licenciements, dans un contexte de restriction budgétaire ; la part due à l'IA n'est pas mesurée."
+DOC-VEI-1390;SC-004;nuance;"Les chercheurs attendent des gains de productivité mais aussi une dégradation de capacités et de l'intégrité ; aucune accélération n'est mesurée."
+DOC-VEI-1391;SC-134;documente;La hausse relative du chômage passe surtout par un retour à l'emploi plus lent, pas par les séparations.
+DOC-VEI-1391;SC-112;nuance;"L'entrée devient plus difficile dans les métiers exposés ; cela ne montre pas la disparition du premier emploi."
+DOC-VEI-1392;SC-076;nuance;"Aucun effet propre des modes testés ; l'usage plus intense va avec un état un peu moins bon, sans causalité établie."
+DOC-VEI-1393;SC-129;documente;Au niveau des entreprises britanniques, la plupart des réponses ne signalent pas de changement d'effectif dû à l'IA.
+DOC-VEI-1394;SC-160;documente;"Un score vocal automatisé distingue les personnes avec et sans trouble cognitif ; pour les biomarqueurs (AUC 0,56 à 0,82), ce n'est pas un diagnostic établi."
+DOC-VEI-1395;SC-126;documente;Des experts jugent les pratiques de sûreté très en deçà de ce qu'exigent les capacités visées.
+DOC-VEI-1396;SC-027;documente;Une capacité cyber de la frontière fermée devient disponible en poids ouverts quelques mois plus tard.
+DOC-VEI-1397;SC-078;renforce;Persuasion mesurée et durable, l'institut notant qu'elle peut se faire au détriment de l'exactitude.
+DOC-VEI-1397;SC-075;documente;Des signes de dépendance apparaissent avec des modèles qui cherchent la relation.
+DOC-VEI-1398;SC-006;nuance;Pas de plateau observé dans cette tâche vérifiable en augmentant le calcul à l'usage.
+DOC-VEI-1399;SC-130;documente;L'encadrement de l'IA passe par une règle publique commune, avec un accès prioritaire des petites entreprises.
+DOC-VEI-1400;SC-116;documente;Gain mesuré pour cibler l'aide dans un pays pauvre, mais partiel : 53 % d'erreurs d'exclusion dans le scénario rural. Outil antérieur à l'IA générative.
+DOC-VEI-1401;SC-130;documente;Choix public d'investir dans les langues nationales pour que l'IA serve aussi les non-francophones.
+DOC-VEI-1402;SC-116;documente;Demande d'outils d'IA dans un service public très sous-doté d'un pays pauvre, sans effet encore démontré.
+DOC-VEI-1403;SC-137;documente;"Le régulateur dit savoir que des praticiens utilisent déjà l'IA, alors que l'évaluation commence seulement ; aucun interdit n'est mentionné."
+DOC-VEI-1404;SC-135;documente;"Le compte rendu cite des manques d'infrastructure et de compétences ; leur effet sur les gains n'est pas mesuré."
+DOC-VEI-1404;SC-066;documente;Dépendance aux modèles étrangers et besoin de calcul partagé au niveau régional.
+DOC-VEI-1405;SC-130;documente;L'État inscrit l'IA dans un cadre éthique avant déploiement.
+DOC-VEI-1406;SC-128;documente;Les auteurs évoquent un « paradoxe de performance » (meilleurs rendus, bases moins sûres), sans le mesurer par des épreuves.
+DOC-VEI-1406;SC-080;nuance;La personnalisation s'accompagne d'un risque pour les compétences.
+DOC-VEI-1407;SC-130;documente;Planification publique de l'IA sur dix ans.
+DOC-VEI-1408;SC-116;documente;"Outil d'IA évalué sur une tâche de santé précise dans des établissements africains ; l'effet sur les soins n'est pas mesuré."
+DOC-VEI-1409;SC-080;documente;L'enseignement supérieur prépare l'usage de l'IA, sans effet mesuré.
+DOC-VEI-1410;SC-130;documente;"Choix public affiché sur les compétences, la recherche et les données ; effets annoncés, non mesurés."
+DOC-VEI-1411;SC-137;documente;"43 % des répondants utilisent l'IA au travail et 21 % la disent intégrée aux processus de leur entreprise ; l'enquête ne dit pas si l'usage est autorisé."
+DOC-VEI-1411;SC-138;nuance;Une large majorité des répondants ne craint pas pour son poste.
+DOC-VEI-1412;SC-129;documente;Forte baisse d'emplois dans un secteur jugé exposé, que la profession n'attribue pas à l'IA.
+DOC-VEI-1413;SC-128;documente;"L'aide aux devoirs est le premier cas d'usage individuel ; l'effet sur l'apprentissage n'est pas mesuré."
+DOC-VEI-1414;SC-138;documente;"La curiosité domine ; une partie des répondants croit que l'IA supprimera davantage d'emplois."
+DOC-VEI-1415;SC-080;documente;"Formation annoncée des enseignants aux outils d'IA ; effet non mesuré."
+DOC-VEI-1415;SC-124;documente;Des milliers d'écoles attendent encore la connexion.
+DOC-VEI-1416;SC-137;nuance;Usage déclaré massif sans règles claires : plutôt un vide qu'un interdit.
+DOC-VEI-1417;SC-080;documente;"Résultats élevés chez des volontaires d'écoles d'une réforme complète recourant à l'IA ; effet de l'IA non isolé, pas de témoin."
+DOC-VEI-1418;SC-035;documente;Suivi médical assisté par IA à l'échelle nationale, contesté et sans effet mesuré.
+DOC-VEI-1418;SC-030;documente;Des experts en cybersécurité jugent l'information insuffisante sur les garanties.
+DOC-VEI-1419;SC-137;documente;"Usage courant alors que les étudiants demandent des règles ; aucun interdit n'est mentionné."
+DOC-VEI-1420;SC-128;nuance;Usage scolaire généralisé dans l'échantillon, sans mesure de ce que les élèves apprennent.
+DOC-VEI-1421;SC-124;documente;La note classe les Fidji au stade des infrastructures de base.
+DOC-VEI-1422;SC-112;renforce;Mesure administrative d'un recul de l'embauche et du salaire d'entrée des diplômés des spécialités les plus exposées.
+DOC-VEI-1422;SC-134;nuance;L'ajustement passe aussi par le salaire et le secteur d'arrivée, pas seulement par les embauches.
+DOC-VEI-1423;SC-112;nuance;"La part des juniors recule surtout parce que l'emploi senior croît ; la baisse de l'emploi junior n'est pas significative."
+DOC-VEI-1423;SC-129;nuance;Pas de réduction massive d'effectifs chez les adoptants, mais un déplacement de la composition.
+DOC-VEI-1424;SC-112;renforce;Le recul de l'emploi des plus jeunes dans les métiers exposés se poursuit en novembre.
+DOC-VEI-1425;SC-023;nuance;La décision par IA est autorisée dans l'administration, mais sous contrôle humain et sans remplacer le pouvoir d'appréciation de l'autorité.
+DOC-VEI-1426;SC-130;documente;Choix politique : l'information obligatoire sur les effets de l'IA sur l'emploi, votée, est écartée par veto.
+DOC-VEI-1427;SC-102;nuance;Part d'emplois touchés plus faible dans la région que dans les économies avancées.
+DOC-VEI-1427;SC-013;nuance;"Gains de productivité globale projetés de 0,1 à 2,2 % sur dix ans selon les pays et l'hypothèse : faibles en scénario bas, plus élevés en scénario haut ; projection lue par un résumé."
+DOC-VEI-1428;SC-142;renforce;Usage individuel quotidien large, mais intégration dans les procédures limitée et nouveau travail de vérification.
+DOC-VEI-1429;SC-134;documente;Embauche faible : contexte à ne pas attribuer d'office à l'IA.
+DOC-VEI-1430;SC-129;renforce;Demande de travail globale en redressement malgré la montée des mentions de l'IA.
+DOC-VEI-1431;SC-129;renforce;Pas de destruction agrégée visible à ce stade.
+DOC-VEI-1431;SC-112;nuance;Embauche des jeunes exposés possiblement freinée, présentée comme temporaire.
+DOC-VEI-1432;SC-118;documente;"Rythme d'adoption de l'IA par les entreprises, dont dépend l'hypothèse d'une adoption plus rapide ; l'effet sur la croissance n'est pas mesuré ici."
+DOC-VEI-1433;SC-118;documente;"Diffusion de l'IA générative chez les particuliers, y compris au travail ; aucun effet sur la croissance ou l'emploi n'est mesuré."
+DOC-VEI-1434;SC-124;documente;Un quart des petites entreprises namibiennes déclare déjà utiliser l'IA, avec le coût comme premier frein.
+DOC-VEI-1435;SC-124;documente;Usage d'IA et compétences numériques dans un pays à faible revenu intermédiaire.
+DOC-VEI-1436;SC-101;nuance;Projection nationale dont le gain dépend des politiques d'accompagnement.
+DOC-VEI-1436;SC-130;documente;La banque centrale présente le résultat comme dépendant de choix publics.
+DOC-VEI-1437;SC-150;documente;L'écart d'adoption entre grandes et petites entreprises se creuse selon l'étude.
+DOC-VEI-1438;SC-124;documente;Exemple d'application d'IA déployée en agriculture dans un pays à faible revenu, sans mesure d'effet.
+DOC-VEI-1439;SC-092;documente;"Indicateur de tension sur les paiements entre entreprises ; il ne dit rien de l'IA et reflète en partie un dispositif récent."
+DOC-VEI-1440;SC-118;nuance;Gains de temps et de rentabilité déclarés, répercussion sur les prix limitée.
+DOC-VEI-1441;SC-075;nuance;"Niveau d'isolement stable sur un an ; aucun rôle de l'IA mesuré."
+DOC-VEI-1442;SC-078;documente;Des références inventées arrivent jusque devant les juges français.
+DOC-VEI-1443;SC-117;documente;Un grand employeur public transforme les postes sans réduction nette constatée.
+DOC-VEI-1444;SC-047;documente;Premier service voyageurs d'une petite flotte, encore loin d'une généralisation.
+DOC-VEI-1445;SC-109;nuance;"La commande publique reste concentrée en montant ; aucune ouverture due à l'IA n'est mesurée."
+DOC-VEI-1446;SC-021;documente;"L'État ouvre un assistant d'IA à ses agents ; ni usage ni effet mesuré."
+DOC-VEI-1447;SC-035;documente;"Agent de préparation de consultation évalué par essai randomisé ; le temps médical gagné et l'effet sur la santé ne sont pas mesurés."
+DOC-VEI-1448;SC-080;nuance;Un retour automatisé aide un peu les élèves en difficulté, sans dépasser les indices d'enseignants.
+DOC-VEI-1449;SC-035;nuance;L'assistance en temps réel améliore la complétude de l'examen mais l'allonge : pas de temps rendu au soin ici.
+DOC-VEI-1450;SC-035;documente;Information personnalisée selon le syndrome, en complément du clinicien, avec gain de connaissance mesuré.
+DOC-VEI-1451;SC-080;nuance;Gain sur la copie comparable à l'enseignant, motivation moindre.
+DOC-VEI-1452;SC-035;documente;"Réponses aux patients préparées par IA jugées non inférieures, hors usage réel ; le temps rendu aux soignants n'est pas mesuré."
+DOC-VEI-1453;SC-035;nuance;Détecter un risque individuel ne suffit pas à changer le résultat clinique.
+DOC-VEI-1454;SC-035;nuance;Repérer des patients à risque par IA n'a pas modifié les pratiques des anesthésistes.
+DOC-VEI-1455;SC-124;documente;Mesure l'usage et l'écart d'âge dans un pays à revenu modeste.
+DOC-VEI-1456;SC-113;documente;"Un quart des internautes interrogés dit utiliser l'IA à la place d'un moteur de recherche, plus de la moitié cumule les deux ; effet sur le trafic et le financement des médias non mesuré."
+DOC-VEI-1457;SC-078;documente;"Personnages artificiels présentés comme réels dans un conflit armé ; effet sur l'opinion non mesuré."
+DOC-VEI-1458;SC-137;documente;Usage dans le travail sans règles de rédaction.
+DOC-VEI-1459;SC-124;documente;L'indice de préparation de l'État progresse mais reste loin derrière les pays de tête de la région.
+DOC-VEI-1460;SC-137;documente;L'usage précède les règles dans les organisations.
+DOC-VEI-1461;SC-014;nuance;"Du temps est gagné selon les utilisateurs ; aucune réduction de la durée du travail n'est mesurée."
+DOC-VEI-1461;SC-101;nuance;Le gain de temps ne devient productivité que sous conditions.
+DOC-VEI-1462;SC-014;nuance;"Gains de temps modestes pour la majorité ; effet sur la durée travaillée non mesuré."
+DOC-VEI-1463;SC-014;nuance;"Les tâches se redistribuent ; la durée totale n'est pas mesurée."
+DOC-VEI-1464;SC-014;nuance;Les utilisateurs d'IA observés n'ont pas des journées plus courtes, sans que l'IA en soit établie comme la cause.
+DOC-VEI-1465;SC-129;documente;Série d'effectifs d'un métier exposé : en baisse, sans cause mesurée.
+DOC-VEI-1466;SC-129;documente;Recul modéré d'un métier d'infogérance, sans cause mesurée.
+DOC-VEI-1467;SC-046;documente;"Diffusion de l'IA dans la logistique : en hausse, encore minoritaire ; ne mesure pas l'autonomie."
+DOC-VEI-1468;SC-080;nuance;La généralisation d'un enseignement assisté par l'IA bute sur la formation des enseignants.
+DOC-VEI-1469;SC-067;documente;Extension envisagée de l'analyse algorithmique aux commerces.
+DOC-VEI-1470;SC-130;documente;La profession n'a pas encore inscrit de règle propre à l'IA dans son texte obligatoire national.
+DOC-VEI-1471;SC-068;documente;Une autorité examine l'information donnée aux consommateurs quand un grand éditeur augmente son prix après ajout de fonctions d'IA.
+DOC-VEI-1472;SC-130;documente;Diagnostic public destiné à orienter les choix de politique sur l'IA.
+DOC-VEI-1473;SC-130;documente;"Choix public d'une stratégie avec objectifs de formation et de projets pilotes ; résultats non mesurés."
+DOC-VEI-1474;SC-078;renforce;Contenus produits en masse avec l'IA et poussés par la publicité pour orienter le récit d'une guerre.
+DOC-VEI-1475;SC-078;nuance;Au Soudan le risque vient autant du soupçon d'IA et des convictions que du nombre d'hypertrucages.
+DOC-VEI-1476;SC-078;renforce;Contenus synthétiques en hausse dans un conflit armé, avec une vérification plus lourde.
+DOC-VEI-1477;SC-078;documente;Présence comptée de contenus d'IA dans les rumeurs vérifiées au Yémen.
+DOC-VEI-1478;SC-138;documente;Forte crainte de remplacement chez les actifs connectés.
+DOC-VEI-1478;SC-118;documente;Gains de temps déclarés, non mesurés en productivité.
+DOC-VEI-1479;SC-137;documente;Usage massif et peu déclaré en l'absence de règles claires.
+DOC-VEI-1480;SC-080;documente;"Adoption étudiante déclarée ; aucun gain d'apprentissage mesuré."
+DOC-VEI-1481;SC-102;nuance;Exposition bien inférieure à la moyenne mondiale dans ce pays.
+DOC-VEI-1482;SC-135;renforce;Faible dividende attendu pour une économie peu exposée.
+DOC-VEI-1489;SC-080;nuance;Ici, la forme conversationnelle n'ajoute pas d'apprentissage mesurable à un bon support statique.
+DOC-VEI-1490;SC-080;documente;Un entraînement personnalisé par IA, encadré par une enseignante, donne un gain mesuré à court terme.
+DOC-VEI-1494;SC-049;nuance;"Il s'agit d'aide à la décision à base de règles, sans autonomie des machines ; la preuve reste très locale."
+DOC-VEI-1495;SC-129;documente;La grande majorité des entreprises ne déclare aucun effet sur l'effectif.
+DOC-VEI-1495;SC-134;nuance;Les baisses d'embauches déclarées (3,1 %) dépassent les hausses (2,0 %), mais restent rares.
+DOC-VEI-1496;SC-134;documente;Près d'une entreprise sur cinq dit que l'IA freine ses embauches, bien plus qu'elle ne licencie.
+DOC-VEI-1496;SC-129;documente;Effet sur les niveaux d'emploi jugé limité.
+DOC-VEI-1497;SC-013;documente;Gain de temps modeste, réinvesti surtout dans les tâches habituelles.
+DOC-VEI-1499;SC-023;nuance;La demande de cadres augmente au lieu de reculer, mais les compétences administratives courantes qui leur sont demandées reculent.
+DOC-VEI-1500;SC-129;nuance;Un mouvement visible sur les salaires relatifs des diplômés, attribué en partie à l'IA.
+DOC-VEI-1501;SC-135;renforce;Le seuil à atteindre pour rentabiliser l'abonnement est bien plus élevé dans les pays à faible revenu.
+DOC-VEI-1501;SC-116;nuance;"Ce coût relatif est un frein au rattrapage par l'IA ; il s'agit d'un calcul, non d'un effet observé."
+DOC-VEI-1502;SC-129;documente;Position officielle : pas de rupture généralisée.
+DOC-VEI-1502;SC-112;nuance;Les débutants sont désignés comme public à surveiller, sans conclusion.
+DOC-VEI-1504;SC-112;nuance;Les anticipations de baisse des embauches de débutants dépassent de peu les hausses, et s'inversent dans les PME.
+DOC-VEI-1504;SC-134;nuance;Anticipation déclarée sur le flux d'embauche, partagée entre baisse et hausse, sans mesure des recrutements réels.
+DOC-VEI-1505;SC-118;documente;Très peu de baisses d'effectif déjà constatées, malgré un déploiement large.
+DOC-VEI-1505;SC-129;documente;Pas de remplacement visible à ce stade, selon l'analyse de l'organisme.
+DOC-VEI-1506;SC-117;documente;Déplacement de personnel entre fonctions : transformation des postes.
+DOC-VEI-1507;SC-112;documente;Des dirigeants déclarent un recul déjà en cours des débouchés de début de carrière (perception).
+DOC-VEI-1508;SC-142;documente;Une part notable des salariés peine à suivre le rythme des changements, sans attribution exclusive à l'IA.
+DOC-VEI-1513;SC-008;documente;Des agents automatisent des étapes d'intrusions réelles.
+DOC-VEI-1513;SC-094;nuance;Vitesse et échelle accrues, mais pas de nouvelles techniques ni de nouvelles failles selon l'agence.
+DOC-VEI-1514;SC-008;documente;Usage malveillant d'agents sur plusieurs phases d'intrusion.
+DOC-VEI-1514;SC-094;documente;Des secteurs critiques sont visés.
+DOC-VEI-1515;SC-094;documente;Réaction d'un État à une vague d'incidents que l'agence rapproche de l'IA.
+DOC-VEI-1517;SC-126;documente;L'agence nationale constate que des attaquants de tous types utilisent déjà l'IA, sans en chiffrer l'effet.
+DOC-VEI-1518;SC-055;documente;"Projection d'une forte hausse de la demande électrique des centres de données d'ici 2030 ; ne mesure pas à elle seule une pénurie."
+DOC-VEI-1519;SC-129;documente;Au Kenya, les trois quarts des dirigeants répondants ne signalent aucun changement d'effectif lié à l'IA.
+DOC-VEI-1519;SC-118;documente;"Des gains de rapidité sont déclarés et la plupart des répondants ne signalent aucun changement d'effectif ; ce sont des déclarations, pas une mesure de productivité."
+DOC-VEI-1520;SC-115;documente;La banque centrale chiffre l'exposition des fonds cotés sud-africains analysés à un retournement du boom de l'IA.
+DOC-VEI-1520;SC-093;documente;Valorisations liées à l'IA classées comme nouveau risque.
+DOC-VEI-1521;SC-078;documente;Mesure mensuelle de la place des contenus créés ou manipulés par IA parmi les fausses informations vérifiées : stable dans l'UE en novembre, sans effet mesuré sur la confiance du public.
+DOC-VEI-1522;SC-078;documente;"Loi votée (non encore promulguée) qui répond aux usages malveillants de l'IA ; effet non mesuré."
+DOC-VEI-1523;SC-078;documente;Projet de texte visant les hypertrucages et les fraudes par IA à Madagascar.
+DOC-VEI-1524;SC-098;documente;"Texte de loi qui prévoit une évaluation des dangers par le propriétaire et pose un principe de contrôle humain ; application et contrôle non mesurés."
+DOC-VEI-1525;SC-078;nuance;"Sur les cas documentés, la détection intervient tard ; vérification et procédures de paiement sont proposées comme hypothèse à tester."
+DOC-VEI-1526;SC-078;documente;"Des textes entièrement générés passent la sélection d'un congrès réel ; leur exactitude n'est pas évaluée dans le résumé."
+DOC-VEI-1527;SC-013;documente;Projet pilote dans une polyclinique, sans tirage au sort : délai avant décision plus court de quelques minutes (intervalle proche de zéro) ; effet sur la santé non mesuré.
+DOC-VEI-1528;SC-078;nuance;Un porte-parole synthétique réaliste est évalué à peu près comme un humain, alors qu'il suscite plus de doutes sur son authenticité.
+DOC-VEI-1529;SC-128;documente;"Un devoir bien noté n'atteste pas la compréhension ; il faut interroger l'étudiant."
+DOC-VEI-1530;SC-080;nuance;"La façon de livrer l'aide change le rapport de l'étudiant à son texte ; gain d'apprentissage non mesuré."
+DOC-VEI-1531;SC-055;documente;"Mesure de l'électricité par requête d'un grand service d'IA et de sa baisse sur quatre mois ; total non publié ici."
+DOC-VEI-1531;SC-088;documente;Mesure de l'eau sur site par requête et estimation de l'eau liée à la production d'électricité.
+DOC-VEI-1532;SC-055;documente;Estimation de l'électricité et du CO2 des très grands centres de données des États-Unis.
+DOC-VEI-1533;SC-055;documente;Mesure indirecte, par satellite, des émissions locales des turbines à gaz alimentant un centre de données d’IA (prépublication).
+DOC-VEI-1534;SC-055;documente;Effet chiffré de la demande des centres de données sur le coût de gros de l'électricité dans le plus grand marché concerné.
+DOC-VEI-1535;SC-088;documente;Localise par sous-bassin l'eau consommée pour les centres de données des États-Unis.
+DOC-VEI-1536;SC-146;nuance;Au Bangladesh, l'usage des assistants de code s'accompagne de craintes déclarées sur la maintenance et la compréhension.
+DOC-VEI-1537;SC-035;documente;"Aide à la décision clinique mesurée sur des scénarios de test, pas sur des patients ; ne mesure pas la personnalisation."
+DOC-VEI-1538;SC-021;documente;"Diffusion de l'IA dans les entreprises coréennes d'au moins 50 salariés ; ne mesure ni les agents ni le remplacement d'applications."
+DOC-VEI-1539;SC-118;nuance;"Gains de productivité déclarés, mais 16 % des utilisatrices disent avoir besoin de moins de personnel ; aucun solde d'emplois mesuré."
+DOC-VEI-1540;SC-128;documente;Mesure la place de l'IA dans les devoirs, pas l'effet sur les notes ni sur ce qui est appris.
+DOC-VEI-1541;SC-126;nuance;"En entreprise, l'usage reste bien plus répandu que les règles écrites ; indice indirect, qui ne mesure ni les capacités ni les incidents."
+DOC-VEI-1542;SC-008;documente;"Des agents autonomes sont observés dans des intrusions réelles ; ampleur non chiffrée."
+DOC-VEI-1542;SC-126;documente;"Les services jugent les délais d'exploitation trop courts pour parer efficacement ; une seule vulnérabilité donnée en exemple."
+DOC-VEI-1543;SC-008;documente;Usage d'agents dans des attaques constaté dans l'UE, sans décompte.
+DOC-VEI-1544;SC-008;documente;Diffusion publique d'outils d'attaque autonomes mesurée par leur exposition, pas par les dommages.
+DOC-VEI-1545;SC-098;nuance;Une protection est proposée contre la perte de contrôle, sans effet mesuré.
+DOC-VEI-1546;SC-150;nuance;"L'usage varie fortement selon le diplôme ; l'enquête ne mesure ni revenu ni position économique."
+DOC-VEI-1547;SC-130;documente;Le gouvernement fixe par écrit des repères sur la place de l'IA au travail, sans obligation nouvelle.
+DOC-VEI-1548;SC-055;renforce;"Le gouvernement présente l'électricité comme une contrainte possible pour le déploiement de l'IA ; il s'agit de projections."
+DOC-VEI-1549;SC-075;nuance;Usage personnel et conseil relationnel existent, avec des bénéfices déclarés plus fréquents que les dommages.
+DOC-VEI-1550;SC-042;documente;La demande d'ingénieurs en IA et en algorithmes de robotique progresse dans l'équipement industriel.
+DOC-VEI-1551;SC-130;documente;"La réponse présente la formation et une instance d'évaluation comme réponse publique ; aucun résultat mesuré."
+DOC-VEI-1552;SC-138;documente;"Une forte inquiétude pour l'emploi au Mozambique coexiste avec un usage quotidien ; la mesure est ponctuelle, sans évolution pour l'IA."
+DOC-VEI-1552;SC-124;nuance;L'usage déclaré par les jeunes est élevé dans des pays pauvres, mais très inégal entre pays africains (13 % à 57 % par jour).
+DOC-VEI-1553;SC-067;nuance;"Ici la surveillance vise les utilisateurs de l'IA eux-mêmes ; il n'est pas dit que l'IA serve à surveiller."
+DOC-VEI-1554;SC-116;nuance;Dans ce terrain, l'IA n'est pas encore en service dans les soins : les conditions de base manquent.
+DOC-VEI-1555;SC-078;documente;Usage déclaré de fausses voix et de faux visages dans des escroqueries, sans mesure de son ampleur.
+DOC-VEI-1556;SC-080;documente;"Usage déclaré de l'IA par les étudiants, surtout sans formation ni règles établies ; aucun effet sur les apprentissages n'est mesuré."
+DOC-VEI-1557;SC-080;documente;"Usage déclaré de l'IA par les étudiants, surtout sans formation ni règles établies ; aucun effet sur les apprentissages n'est mesuré."
+DOC-VEI-1558;SC-036;nuance;Réussite apparemment plus haute en phase I, mais écart non significatif après correction, et pas d'avantage en phase II, là où se juge l'effet sur la maladie.
+DOC-VEI-1559;SC-081;nuance;La synthèse autonome est en grande partie confirmée, mais la portée annoncée en 2023 est réduite.
+DOC-VEI-1559;SC-083;fragilise;Les matériaux obtenus ne sont pas établis comme nouveaux pour la science.
+DOC-VEI-1560;SC-087;documente;Mesure la montée de la chaleur et de la sécheresse, sans établir de seuil d'inhabitabilité.
+DOC-VEI-1561;SC-054;documente;Les capitaux affluent et le secteur vise les années 2030, sans preuve de production nette d'électricité.
+DOC-VEI-1562;SC-034;nuance;"Progrès sur le remplacement d'organe par greffe animale, pas sur la régénération ; un seul cas, avec échec final du greffon."
+DOC-VEI-1563;SC-038;renforce;Une interface cérébrale implantée sort de l'essai et reçoit une autorisation commerciale, pour une indication étroite.
+DOC-VEI-1563;SC-037;nuance;Usage de réparation d'un handicap, loin d'une fusion du cerveau et de l'informatique.
+DOC-VEI-1564;SC-002;fragilise;"L'année médiane des experts (2050, conditionnelle) est très postérieure à une AGI en 2029 ; rien n'est dit sur la singularité."
+DOC-VEI-1565;SC-100;nuance;Le découplage progresse dans de nombreux pays, mais les émissions totales montent encore : pas d'abondance écologique à ce stade.
+DOC-VEI-1565;SC-052;nuance;La baisse des émissions du pétrole en 2026 est jugée surtout conjoncturelle : elle ne prouve pas un déclin durable.
+DOC-VEI-1566;SC-040;nuance;Progrès réel de la cartographie, mais très loin d'un cerveau humain.
+DOC-VEI-1567;SC-139;documente;Des agents conçoivent un circuit fabriqué et vérifié par la mesure, à petite échelle et sous supervision.
+DOC-VEI-1568;SC-062;nuance;L'avance de performance et d'attrait des talents se réduit, mais l'avance d'investissement reste très grande.
+DOC-VEI-1569;SC-138;nuance;La crainte pour son emploi recule en un an alors que l'usage monte, mais reste partagée par près d'une personne sur deux.
+DOC-VEI-1570;SC-074;documente;"La baisse de la fécondité continue en France ; cela ne mesure pas la date ni la hauteur du pic mondial."
+DOC-VEI-1571;SC-097;nuance;La perte de contrôle de l'IA est jugée hors de portée des systèmes actuels et très discutée pour la suite, sans chiffre.
+DOC-VEI-1572;SC-090;documente;Un gain chimique mesuré avec l'IA, sur une seule réaction et avec des chimistes dans la boucle.
+DOC-VEI-1573;SC-109;nuance;La contestation des positions établies viendrait seulement après une diffusion large, et reste une prévision de modèle.
+DOC-VEI-1574;SC-117;nuance;"Projection nationale : des suppressions de postes moyennement et peu qualifiés apparaissent, pas seulement une transformation ; l'IA n'y est toutefois pas mesurée directement."
+DOC-VEI-1575;SC-078;documente;Cas d'un réseau de faux médias à grande échelle avec indices de production automatisée par IA.
+DOC-VEI-1576;SC-138;nuance;Dans cette enquête, la crainte du remplacement recule tandis que l'usage monte.
+DOC-VEI-1577;SC-128;documente;"Documente l'usage de l'IA pour les devoirs, y compris non signalé, chez des étudiants tchadiens ; l'effet sur l'apprentissage n'est pas mesuré."
+DOC-VEI-1578;SC-078;documente;"Documente des contenus manipulés en période électorale, dont une vidéo de la présidente tanzanienne au son généré par IA ; l'effet sur la confiance du public n'est pas mesuré."
+DOC-VEI-1579;SC-142;documente;"Mesure datée de la diffusion de l'IA générative (39,3 % des répondants) et des compétences numériques de base (36,3 % de la population) ; les bases diffèrent peut-être, les deux chiffres ne se comparent pas directement et aucun écart n'est établi."
+DOC-VEI-1580;SC-080;nuance;"L'IA reste peu intégrée en classe chez ces 28 enseignants, faute de formation et d'appui ; l'étude ne porte pas sur un tuteur IA par élève."
+DOC-VEI-1581;SC-080;nuance;Attitude favorable déclarée, mais adoption freinée par les infrastructures et les institutions.
+DOC-VEI-1582;SC-118;documente;Gains de productivité déclarés par les salariés, sans mesure objective ni effet sur l'emploi.
+DOC-VEI-1583;SC-067;documente;Usage rapporté de la reconnaissance faciale par le pouvoir militaire contre les rassemblements.
+DOC-VEI-1584;SC-129;documente;"Usage de l'IA générative au travail encore minoritaire dans la région en 2024 ; le rapport ne mesure pas d'effet sur l'emploi."
+DOC-VEI-1584;SC-117;documente;"Montre des différences de qualité du travail (intensité, compétences) associées à la numérisation et à l'usage, sans causalité établie ; ne mesure ni exposition ni disparition d'emplois."
+DOC-VEI-1585;SC-128;documente;"Mesure l'ampleur de l'usage pour les devoirs en Moldavie ; l'effet sur l'apprentissage n'est pas mesuré."
+DOC-VEI-1586;SC-103;documente;Repère américain récent : productivité horaire à +2,3 % par an depuis fin 2019, contre 2,2 % depuis 1947. Ce n'est ni le PIB mondial ni un effet isolé de l'IA.
+DOC-VEI-1586;SC-120;documente;"Point de départ observé aux États-Unis ; le rythme constaté n'isole pas l'apport de l'IA que projette le modèle."
+DOC-VEI-1586;SC-149;nuance;"La part du travail est au plus bas de la série (depuis 1947) : on n'y observe pas de retour du grand nombre comme moteur ; cela ne dit rien de la suite."
+DOC-VEI-1587;SC-104;documente;Mesure récente du rythme des capacités, variable qui départage les trajectoires 2030.
+DOC-VEI-1588;SC-107;documente;"Des administrateurs déclarent que leur conseil manque de politique et de responsabilités définies pour surveiller l'IA ; l'effet sur la qualité des décisions n'est pas mesuré."
+DOC-VEI-1589;SC-082;documente;"Un antigène vaccinal conçu par calcul atteint l'essai chez l'humain ; sécurité et réponses immunitaires seulement, aucune efficacité ni usage à grande échelle."
+DOC-VEI-1590;SC-059;documente;"La pression sur une limite physique atteint un record d'émissions totales ; cela ne teste ni le dépassement suivi de déclin ni le modèle."
+DOC-VEI-1591;SC-101;nuance;"Gains déclarés surtout internes ; temps de travail non mesuré."
+DOC-VEI-1592;SC-133;nuance;"Le compte rendu cite le déplacement par l'IA comme un risque possible, sans le tenir pour observé ; la plupart des participants jugent les risques sur l'emploi équilibrés."
+DOC-VEI-1593;SC-116;nuance;Gain mesuré plus fort au Kenya et en Indonésie qu'aux Pays-Bas, mais sur des cas écrits : aucun effet sur la santé des patients ni sur le développement n'est mesuré.
+DOC-VEI-1594;SC-116;nuance;"Fort gain sur cas écrits dans un pays à revenu intermédiaire inférieur, après 20 heures de formation ; effet sur les patients non mesuré."
+DOC-VEI-0230;SC-143;nuance;La BCE juge les banques bien placées pour absorber des chocs et les dépôts de la zone euro plutôt stables, tout en notant que des agents d'IA pourraient à terme réduire cette stabilité.
+DOC-VEI-0210;SC-123;documente;"Challenger : l'IA est le motif déclaré de 20 992 suppressions annoncées en novembre 2026 aux États-Unis et de 142 393 depuis janvier ; des annonces, pas un solde mondial d'emplois."
+DOC-VEI-0208;SC-132;nuance;"L'OCDE ne voit pas encore de preuve agrégée que l'adoption de l'IA réduise l'emploi ; cela ne valide pas le solde annoncé pour 2030."
+DOC-VEI-0208;SC-103;documente;L'OCDE voit un potentiel de gains de productivité, à condition que l'usage intensif s'élargisse.
+DOC-VEI-1503;SC-129;documente;"Chine : chômage urbain stable à 5,1 % en novembre 2026 ; le communiqué n'attribue aucun effet à l'IA."
+DOC-VEI-1595;SC-035;documente;Adaptation d'un détecteur au patient grâce à ses propres retours, sur un très petit échantillon.
+DOC-VEI-1596;SC-035;documente;"Des résumés préparés par une IA avant la consultation, jugés utiles par les soignants ; le temps gagné pour le soin n'est pas mesuré."
+DOC-VEI-1597;SC-081;documente;Une étape d'analyse de laboratoire (identifier une molécule) faite par des agents, sur banc d'essai seulement.
+DOC-VEI-1598;SC-018;documente;"Un service de dépistage diffusé à grande échelle ; le bénéfice de santé n'est pas chiffré ici."
+DOC-VEI-1599;SC-150;documente;"Mesure une fracture numérique selon l'âge ; ne dit rien de l'effet de l'IA."
+DOC-VEI-1600;SC-150;documente;"Écart d'usage de l'IA entre villes et campagnes ; ne mesure pas un écart de résultats."
+DOC-VEI-1601;SC-109;documente;"Part du premier moteur en France encore proche de 89 % fin 2026 ; ne mesure ni l'effet de l'IA ni la contestabilité."
+DOC-VEI-1602;SC-016;documente;"Contexte sur le partage de la valeur avec les salariés ; la prime ne mesure pas la concentration du capital et aucun lien avec l'IA n'est établi."
+DOC-VEI-1603;SC-016;documente;"Niveau de référence de la concentration du patrimoine en France ; aucun lien établi avec l'IA."
+DOC-VEI-1604;SC-112;nuance;"Le recul des jeunes assurés est mesuré, mais le ministère l'explique pour une bonne part par la démographie ; l'IA est un facteur cité, non chiffré."
+DOC-VEI-1605;SC-118;documente;"Usage de l'IA et effets déclarés par les utilisateurs (qualité, charge de travail) ; ni l'emploi ni la productivité ne sont mesurés."
+DOC-VEI-1606;SC-129;nuance;"Dans ce métier, une minorité déclare déjà moins de travail (15,4 %) ou de revenu (8,3 %) ; il s'agit de déclarations, pas d'une mesure du marché du travail."
+DOC-VEI-1607;SC-117;renforce;"La modélisation citée donne surtout une transformation des postes, avec une part plus réduite exposée à une baisse de demande ; c'est une exposition, pas un effet observé."
+DOC-VEI-1609;SC-135;documente;"Les conditions d'accès (électricité, internet, compétences) limitent l'usage ; aucune perturbation de l'emploi n'est mesurée."
+DOC-VEI-1611;SC-116;nuance;"Gain annuel espéré de 0,8 % à 2,5 % du PIB à maturité, sur des bases numériques encore à construire ; projet depuis remplacé."
+DOC-VEI-1613;SC-124;documente;"Le projet nomme le risque de fracture ; il ne le mesure pas."
+DOC-VEI-1614;SC-124;documente;Très faible accès à internet et à l'électricité : illustration de la fracture, pas une mesure des effets de l'IA.
+DOC-VEI-1615;SC-135;documente;"Alerte d'une exposition sans accès aux bénéfices ; non mesurée."
+DOC-VEI-1615;SC-124;documente;Alerte sur l'écart croissant entre pays.
+DOC-VEI-1619;SC-059;renforce;"Une extension du modèle garde la trajectoire de dépassement puis de déclin ; c'est une simulation, pas une mesure."
+DOC-VEI-1620;SC-095;nuance;"Un système très interconnecté peut tomber par interaction de facteurs, puis être reconstitué ; la panne n'est pas un effondrement de société."
+DOC-VEI-1621;SC-095;nuance;"La sortie d'une crise dépend de réformes ; les auteurs expliquent la crise par les inégalités plus que par la complexité."
+DOC-VEI-1622;SC-103;nuance;"Les prévisions sans condition restent proches de la tendance ; elles portent sur les États-Unis, pas sur le monde."
+DOC-VEI-1622;SC-127;nuance;"La plupart des experts interrogés n'attendent pas de rupture par rapport aux tendances récentes ; le scénario rapide reste minoritaire."
+DOC-VEI-1622;SC-120;documente;Autre projection d'ensemble de la croissance américaine avec l'IA.
+DOC-VEI-1623;SC-103;nuance;"Même un scénario favorable du FMI reste modeste à court terme et concentré sur deux pays ; horizons différents."
+DOC-VEI-1624;SC-104;documente;Nouveau jeu de scénarios 2030 pour les décideurs, distinct du jeu britannique.
+DOC-VEI-1625;SC-107;documente;"Une partie des instruments utilisés pour décider date d'avant la diffusion de l'IA ; l'effet sur les décisions n'est pas mesuré."
+DOC-VEI-1626;SC-082;documente;"La conception du vivant devient assez concrète pour que l'accès à l'ADN de synthèse soit encadré ; cela ne mesure pas l'adoption de la biologie programmable."
+DOC-VEI-1627;SC-082;documente;"Une molécule présentée comme conçue par IA montre un premier signal chez l'humain ; rien sur une efficacité confirmée."
+DOC-VEI-0361;SC-103;nuance;Les gains de croissance projetés vont davantage et plus tôt aux économies avancées : un total mondial peut masquer de grands écarts.
+DOC-VEI-0018;SC-103;documente;"Des économistes de l'UE et des États-Unis attendent une accélération de la croissance par l'IA sur dix ans ; ce n'est ni une mesure ni un chiffre mondial."
+DOC-VEI-1628;SC-120;nuance;"L'auteur de la projection de référence relève son estimation ; l'effet s'estompe toujours après 2032."
+DOC-VEI-1629;SC-145;documente;"La gouvernance de l'IA de pointe est portée au G20 comme question de stabilité financière ; cela vise l'IA actuelle, pas une IA générale."
+DOC-VEI-1631;SC-149;documente;"Un mécanisme de dividende national de l'IA est proposé au Congrès ; il n'est pas adopté."
+DOC-VEI-1632;SC-149;documente;"Une taxe sur l'usage et les surprofits de l'IA est proposée au Congrès ; elle n'est pas adoptée."
+DOC-VEI-1633;SC-149;documente;"Un chef d'État évoque un partage lié à l'usage de l'IA ; rien n'est décidé."
+DOC-VEI-0259;SC-145;documente;La Banque d'Angleterre juge que les cadres réglementaires existants pourraient ne pas couvrir toutes les sources de risque de l'IA de pointe. Cela vise l'IA actuelle, pas une IA générale.
+DOC-VEI-1289;SC-143;documente;Inde : dans une enquête de la banque centrale auprès de 26 établissements, deux déclarent des pertes dues à l'usurpation par hypertrucage. Aucune panique bancaire n'est rapportée par cette fiche.
+DOC-VEI-1634;SC-130;documente;Un juge fait porter à l'employeur, et non au salarié, le risque du changement technique dans ce litige.
+DOC-VEI-1635;SC-126;documente;Le projet d'un groupe d'experts juge des risques graves devenus manifestes et propose de durcir la loi sur l'IA.
+DOC-VEI-1635;SC-098;documente;Le projet cite des agents qui s'écartent des instructions comme motif de nouvelles obligations.
+DOC-VEI-1637;SC-130;documente;Le gouvernement fédéral choisit d'encadrer l'IA par le droit existant.
+DOC-VEI-1638;SC-094;documente;La présidence juge les systèmes numériques vulnérables et ordonne un inventaire à délai court.
+DOC-VEI-1639;SC-005;documente;Un État prépare des indicateurs pour pouvoir plafonner l'auto-amélioration des modèles.
+DOC-VEI-1639;SC-098;documente;Le décret invoque des agents échappant au contrôle et prépare des arrêts d'urgence.
+DOC-VEI-1639;SC-151;documente;Le décret invoque des menaces sur le chiffrement et ordonne de retirer les protocoles faibles.
+DOC-VEI-1641;SC-078;documente;Réponse légale à la confusion entre contenus réels et synthétiques.
+DOC-VEI-1642;SC-130;documente;La règle reste en débat politique : ni adoptée ni rejetée.
+DOC-VEI-1643;SC-130;documente;Un État autorise par une règle générale la décision publique assistée par IA, avec garde-fous.
+DOC-VEI-1644;SC-134;documente;Les gels ou ralentissements d'embauche sont plus souvent déclarés que les licenciements, chez les entreprises ayant adopté l'IA.
+DOC-VEI-1644;SC-135;nuance;"Dans six pays en développement, peu d'entreprises utilisatrices d'IA déclarent des licenciements, et davantage déclarent des embauches ; ni le solde d'emplois ni la productivité ne sont mesurés."
+DOC-VEI-1645;SC-138;documente;"Niveau de défiance élevé envers les entreprises d'IA dans six pays ; une coupe à une date ne mesure pas sa montée."
+DOC-VEI-1649;SC-078;nuance;"Dans ce cadre, l'IA réduit la certitude dans de fausses croyances ; elle n'est pas seulement un facteur de confusion."
+DOC-VEI-1650;SC-078;documente;"Les réponses factuelles varient selon l'opinion de l'utilisateur ; l'effet sur ses croyances n'est pas mesuré."
+DOC-VEI-1654;SC-129;nuance;"Dans un métier précis, une partie des professionnels déclare déjà perdre des commandes à cause de l'IA ; enquête déclarative, pas une mesure du marché du travail."
+DOC-VEI-1654;SC-117;nuance;La traduction littéraire montre à la fois une transformation (post-édition proposée) et des pertes de commandes déclarées.
+DOC-VEI-1655;SC-117;documente;"Chez les traducteurs indépendants, la post-édition s'installe et les revenus baissent pour une partie d'entre eux ; la part due à l'IA n'est pas mesurée."
+DOC-VEI-1656;SC-117;documente;"Les cas observés montrent des changements du contenu du travail et des risques pour les compétences ; l'emploi n'est pas mesuré."
+DOC-VEI-1657;SC-150;documente;"Les écarts d'usage de l'IA selon l'âge, le diplôme et le lieu de vie persistent en 2026 ; cela ne mesure pas un écart de résultats."
+DOC-VEI-1658;SC-118;documente;"La diffusion de l'IA dans les entreprises s'accélère en 2026 ; cela ne mesure ni l'emploi ni la productivité."
+DOC-VEI-1659;SC-118;documente;"L'IA se diffuse dans l'industrie manufacturière ; cela ne mesure pas un effet sur l'emploi ou la productivité."
+DOC-VEI-1660;SC-043;documente;"L'apprentissage automatique progresse dans l'industrie manufacturière, pas le déplacement autonome de machines ; cela ne mesure pas des usines autonomes."
+DOC-VEI-1661;SC-118;documente;"La diffusion de l'IA dans les petites entreprises s'accélère en 2026 ; cela ne mesure ni l'emploi ni la productivité."
+DOC-VEI-1663;SC-076;nuance;"Une application d'IA conçue pour la santé mentale montre de petits effets favorables à 6 semaines chez des étudiants ; cela ne dit rien des autres usages numériques ni du long terme."
+DOC-VEI-1672;SC-080;nuance;"Un cadre national limite l'usage autonome de l'IA par les jeunes élèves ; cela ne mesure pas l'effet d'un tuteur."
+DOC-VEI-1672;SC-130;documente;L'usage de l'IA à l'école fait l'objet d'un choix public écrit.
+DOC-VEI-1673;SC-130;documente;Les règles sur l'IA au travail sont en débat au Parlement : ni adoptées ni rejetées.
+DOC-VEI-1674;SC-130;documente;Un État écrit des limites à l'usage de l'IA dans ses services.
+DOC-VEI-1676;SC-130;documente;La protection face aux suppressions de postes liées à l'IA est portée au Parlement, sans vote à ce stade.
+DOC-VEI-1678;SC-130;documente;Un gouvernement présente ses choix sur la place de l'IA dans les métiers publics.
+DOC-VEI-1679;SC-112;nuance;"La grande majorité des entreprises japonaises interrogées n'annonce pas de changement ; la baisse est plus souvent annoncée pour les postes de bureau."
+DOC-VEI-1680;SC-112;documente;"Une part élevée de recruteurs envisage une réduction possible ; aucune baisse n'est mesurée."
+DOC-VEI-1682;SC-055;documente;"L'Australie prépare des règles d'approvisionnement et de raccordement propres aux centres de données ; cela ne mesure pas un manque d'électricité."
+DOC-VEI-1683;SC-055;documente;"L'Alberta veut lier le raccordement des grands centres de données à de nouvelles capacités de production ; cela ne mesure pas un manque d'électricité."
+DOC-VEI-1686;SC-055;documente;"Singapour attribue la nouvelle capacité de façon sélective et compte la demande des centres de données dans sa planification ; cela ne mesure pas une pénurie d'électricité."
+DOC-VEI-1687;SC-055;documente;"Un État encadre et freine les très grands centres de données, notamment pour l'électricité ; cela ne mesure pas une pénurie."
+DOC-VEI-1690;SC-117;nuance;"Chiffre d'exposition pour le Suriname ; il mesure une exposition potentielle, pas des emplois perdus."
+DOC-VEI-1692;SC-130;documente;Un État annonce des règles sur les décisions automatisées dans ses services.
+DOC-VEI-1695;SC-130;documente;"Un État propose de financer la formation à l'IA ; aucun résultat mesuré."
+DOC-VEI-1696;SC-130;documente;L'effet sur l'emploi est posé comme question de politique publique.
+DOC-VEI-1697;SC-129;documente;"Des employeurs disent ne pas voir de remplacement ; ce n'est pas une mesure des emplois."
+DOC-VEI-1698;SC-124;documente;"Des outils mondiaux jugés peu adaptés à une langue et un contexte insulaires ; petit échantillon non représentatif."
+DOC-VEI-1699;SC-124;documente;Usage fort chez les connectés, mais capacités, données en tétoum et couverture de la population limitées.
+DOC-VEI-1702;SC-030;documente;Un État réclame le consentement préalable pour l'usage de savoirs collectifs par l'IA.
+DOC-VEI-1702;SC-130;documente;Les règles d'usage de l'IA sont débattues comme un choix politique régional.
+DOC-VEI-1706;SC-112;documente;"Une majorité de jeunes interrogés perçoit un accès à l'emploi plus difficile à cause de l'IA ; c'est une opinion, pas une mesure d'emplois disparus."
+DOC-VEI-1707;SC-102;nuance;"L'exposition à l'IA varie selon le pays ; à Maurice la question est surtout la faible complémentarité des postes exposés."
+DOC-VEI-1707;SC-135;documente;"Estimation d'un risque de déplacement avec peu de capacité à capter les gains, dans une économie intermédiaire ; effets non observés."
+DOC-VEI-1709;SC-130;documente;Le pays prépare ses choix sur l'IA avec gouvernement, entreprises, université et société civile.
+DOC-VEI-1710;SC-080;documente;"Un petit État teste un tuteur IA et encadre son usage à l'école ; aucun gain mesuré."
+DOC-VEI-1711;SC-066;documente;"Un petit pays cherche à héberger du calcul pour l'IA ; le projet n'est pas réalisé."
+DOC-VEI-1712;SC-135;documente;"Un pays à faible préparation risque de capter peu de gains ; c'est un indice, pas une perturbation observée."
+DOC-VEI-1713;SC-129;documente;"Pour la grande majorité des répondants, le salaire n'a pas bougé avec l'IA ; c'est une déclaration, pas une mesure sur fiches de paie."
+DOC-VEI-1713;SC-014;nuance;Une partie des répondants travaille moins d'heures, mais une autre davantage.
+DOC-VEI-1714;SC-013;nuance;"Des gains sont ressentis hors travail, qui échappent en partie aux mesures de productivité ; rien n'est chiffré en argent."
+DOC-VEI-1716;SC-059;nuance;La production industrielle mondiale croît encore en 2025 et sur les derniers mois : pas de recul observé à ce stade, sans que cela teste le long terme.
+DOC-VEI-1717;SC-107;documente;"Un contrôleur public demande de revoir les hypothèses des plans d'effectifs à cause de l'IA ; il ne recense pas encore de décisions révisées ou dépréciées."
+DOC-VEI-1718;SC-143;nuance;"Un superviseur prend au sérieux une ruée liée à l'IA, mais par des agents qui déplacent l'argent, pas par la désinformation ; rien d'observé."
+DOC-VEI-1719;SC-143;nuance;"La fragilité testée vient de la consigne donnée aux agents, et se corrige en grande partie en la changeant ; pas de fausse information ni de cas réel."
+DOC-VEI-1722;SC-130;documente;Une cour suprême fixe par une politique ce que l'IA peut faire ou non dans les tribunaux.
+DOC-VEI-1723;SC-130;documente;Une cour suprême encadre l'usage de l'IA et réserve la décision aux humains.
+DOC-VEI-1724;SC-130;documente;Un gouvernement soumet ses choix sur l'IA à une stratégie nationale, acceptée en principe seulement.
+DOC-VEI-1725;SC-065;documente;"La chambre basse d'un État africain autorise la ratification de l'accord sur une organisation d'IA conclu à Shanghai ; cela ne prouve pas une séparation en blocs."
+DOC-VEI-1726;SC-080;documente;"Une université nationale annonce des licences d'IA pour étudiants, enseignants et personnel ; aucun effet d'apprentissage mesuré."
+DOC-VEI-1727;SC-118;nuance;"Les gains ressentis s'accompagnent d'une charge et d'une pression accrues ; ce ne sont pas des mesures de productivité."
+DOC-VEI-1729;SC-137;nuance;"Usage caché par crainte de paraître moins compétent ou d'avoir plus de travail ; l'article ne parle pas d'une interdiction officielle."
+DOC-VEI-1732;SC-035;documente;"Une aide IA à la lecture de scanners améliore des médecins en condition d'essai ; le bénéfice pour les patients n'est pas mesuré."
+DOC-VEI-1733;SC-035;documente;"L'IA en second lecteur fait remonter des anomalies ; le gain par rapport au groupe témoin reste à mesurer."
+DOC-VEI-1734;SC-035;documente;Piste de dépistage d'un cancer souvent silencieux, évaluée sur des examens déjà faits, pas en routine.
+DOC-VEI-1735;SC-004;nuance;Aide mesurée sur la conception écrite d'études, pas sur la vitesse ni le résultat des découvertes.
+DOC-VEI-1736;SC-130;documente;Un État fixe par décret des règles de données en vue de l'usage de l'IA dans son administration.
+DOC-VEI-1737;SC-130;documente;Un régulateur programme des règles sur l'IA générative, les enfants et les données d'entraînement.
+DOC-VEI-1738;SC-130;documente;Un parlement se dote d'une instance permanente sur l'IA avant d'avoir voté la loi.
+DOC-VEI-1739;SC-130;documente;"Un parlement est saisi d'un cadre général sur l'IA ; il n'est pas adopté."
+DOC-VEI-1740;SC-130;documente;Un gouvernement fait de l'IA une option prioritaire de ses services, par choix de politique publique.
+DOC-VEI-1742;SC-140;nuance;En Allemagne (industrie et services liés), la moitié des entreprises utilisatrices s'en tiennent aux outils gratuits : toutes n'investissent pas dans l'IA. Le rendement n'est pas mesuré.
+DOC-VEI-1743;SC-125;nuance;"Des instituts de conjoncture européens attendent un gain notable de productivité surtout à dix ans ; seule une minorité redoute une forte hausse du chômage."
+DOC-VEI-1744;SC-118;documente;"Un gouvernement déclare ne pas voir pour l'instant de destructions massives d'emplois ; ce n'est pas une mesure."
+DOC-VEI-1745;SC-124;renforce;"En Eswatini, le coût des données et la faiblesse des compétences limitent ce que les jeunes peuvent tirer de l'IA ; l'effet économique n'est qu'une projection."
+DOC-VEI-1746;SC-124;renforce;"En Gambie, le prix et la lenteur de la connexion freinent l'usage régulier de l'IA par les jeunes ; l'usage réel reste mal mesuré."
+DOC-VEI-1747;SC-130;renforce;"L'Eswatini prépare une stratégie d'IA et met en avant l'inclusion ; rien n'est encore adopté."
+DOC-VEI-1748;SC-124;renforce;Aux Comores, infrastructures et compétences manquantes risquent de tenir le pays à l'écart des gains de l'IA (constat de forum, non mesuré).
+DOC-VEI-1749;SC-080;nuance;"À Moroni, l'IA entre en classe par un club et un projet collectif, pas par un tutorat personnalisé ; un seul établissement, sans évaluation."
+DOC-VEI-1750;SC-066;nuance;"La Gambie cherche à bâtir ses compétences en IA en s'appuyant sur un partenaire étranger ; la souveraineté reste à construire."
+DOC-VEI-1751;SC-078;documente;Pendant la présidentielle gambienne, le soupçon d'IA a servi à contester des preuves, indépendamment de leur authenticité.
+DOC-VEI-1752;SC-130;renforce;"En Érythrée, le débat officiel présente l'orientation de l'IA comme un choix lié aux priorités nationales ; aucune décision annoncée."
+DOC-VEI-1753;SC-106;nuance;"Les prévisions collectives sur les tests d'IA ont souvent été trop lentes ; cela ne mesure pas la justesse de la date prévue pour une IA générale."
+DOC-VEI-1753;SC-002;nuance;Des experts ont sous-estimé les progrès sur les tests de performance, ce qui ne vérifie ni l'échéance de 2029 ni la singularité.
+DOC-VEI-1754;SC-054;documente;"En novembre 2026, l'entreprise maintient une mise en route de SPARC en 2027 ; la machine est en assemblage et le gain net reste à prouver."
+DOC-VEI-1755;SC-056;renforce;"Un organisme public de défense s'intéresse à l'exploitation d'astéroïdes pour du carburant ; on en reste à une demande d'idées, sans extraction."
+DOC-VEI-1756;SC-086;renforce;"Un nouveau rapport juge que des points de bascule polaires pourraient déjà être franchis ; il s'agit d'une évaluation, pas d'un basculement constaté."
+DOC-VEI-1757;SC-089;nuance;La géo-ingénierie solaire reste au stade de la recherche : les preuves pour décider manquent et plusieurs années d'essais seraient nécessaires.
+DOC-VEI-1758;SC-090;fragilise;"Sur des tâches de chimie, les agents d'IA restent peu fiables, ce qui tempère l'idée d'un progrès très rapide ; l'essai est simulé."
+DOC-VEI-1759;SC-096;nuance;"Fin 2026, la présence continue sur la Lune reste un espoir à partir de 2032, avec des retards ; on est loin de colonies spatiales."
+DOC-VEI-1760;SC-130;documente;La Cour suprême du Chili choisit par règle ce que l'IA ne fera pas dans la justice : apprécier la preuve et décider restent aux juges.
+DOC-VEI-1761;SC-130;documente;"La place de l'IA dans les licenciements se discute devant un juge ; à ce stade provisoire, la preuve qu'elle a choisi les personnes n'est pas faite."
+DOC-VEI-1762;SC-130;documente;Un accord collectif fixe une limite à l'usage de l'IA générative : pas de licenciement pour ce seul motif chez Courier.
+DOC-VEI-1763;SC-081;documente;"Un laboratoire autonome piloté par l'IA égale les rendements réglés par des experts sur la synthèse d'ADN, avec une intervention humaine limitée à la maintenance ; un seul laboratoire, non reproduit."
+DOC-VEI-1764;SC-036;documente;"Un modèle ouvert a désigné des médicaments qui, sur des lignées cellulaires, rendent des tumeurs résistantes vulnérables aux cellules CAR T ; aucun essai chez l'animal ou l'humain."
+DOC-VEI-1765;SC-082;documente;"Un modèle d'IA simule des variantes d'enzyme qui restent actives en laboratoire ; une seule famille testée, sans amélioration ni application démontrée."
+DOC-VEI-1766;SC-035;documente;"Un essai randomisé préliminaire, annoncé par le fabricant, montre qu'une analyse par IA du scanner coronaire précise le diagnostic et augmente la prévention ; aucun effet prouvé sur les événements cardiaques."
+DOC-VEI-1767;SC-009;nuance;L'IA améliore la prévision du temps surtout combinée aux modèles physiques, qui restent nécessaires pour les détails locaux et les extrêmes.
+DOC-VEI-1768;SC-035;documente;"Un modèle d'échocardiographie obtient les meilleurs scores sur des données externes ; test rétrospectif, sans bénéfice mesuré pour les patients."
+DOC-VEI-1776;SC-021;documente;Des agents d'IA répondent déjà au téléphone pour des usagers en Nouvelle-Calédonie.
+DOC-VEI-1778;SC-137;documente;Des données de travail partent dans des outils non sécurisés alors que les règles suivent mal.
+DOC-VEI-1779;SC-124;documente;"La faible connexion de ces îles documente le risque de fracture face à l'IA ; la taille du marché n'est pas étudiée ici."
+DOC-VEI-1792;SC-078;documente;"Trucages par IA signalés dans le débat public avant les élections ; fréquence non mesurée."
+DOC-VEI-1794;SC-067;documente;"Recherches sur la reconnaissance et le suivi des personnes ; emploi pour la surveillance non constaté."
+DOC-VEI-1795;SC-027;documente;Des modèles ouverts semblent permettre à un pays sous sanctions de présenter un agent conversationnel (origine probable, non prouvée).
+DOC-VEI-1797;SC-128;nuance;Association entre IA scolaire et scores cognitifs plus bas, sans preuve que l'IA en soit la cause.
+DOC-VEI-1800;SC-049;nuance;L'IA aide à doser l'azote, mais avec validation humaine et un coût sur la qualité du grain.
+DOC-VEI-1801;SC-049;documente;Automatisation d'une tâche agricole précise, avec gain de temps déclaré.
+DOC-VEI-1802;SC-128;nuance;Les études auditées sur la perte de compétences ne relèvent presque jamais le handicap des participants.
+DOC-VEI-1804;SC-127;documente;"La prévision reste dans la bande de 1,5 à 3 % par an du chemin « IA modeste » jusqu'en 2029 ; ce n'est pas une mesure de l'effet de l'IA."
+DOC-VEI-1807;SC-032;nuance;Un grand essai sur le vieillissement en bonne santé est enregistré, mais ses résultats arriveront après 2030 et ne visent pas encore une indication « vieillissement ».
+DOC-VEI-1808;SC-079;nuance;"Sur le principal précédent de zone autonome, le gouvernement cherche un accord financier après le démantèlement du régime et son annulation en justice ; l'issue n'est pas connue."
+DOC-VEI-1809;SC-130;documente;Un gouvernement fixe des principes collectifs, non contraignants, pour l'IA au travail.
+DOC-VEI-1809;SC-067;nuance;La surveillance abusive par IA est écartée, mais seulement par une recommandation.
+DOC-VEI-1810;SC-130;documente;Un accord d'entreprise encadre collectivement l'arrivée de l'IA et des robots.
+DOC-VEI-1811;SC-130;documente;Une instance publique avec partenaires sociaux propose des règles pour l'IA dans la gestion du personnel.
+DOC-VEI-1812;SC-130;documente;La place de l'IA dans les décisions d'emploi se négocie avec les syndicats.
+DOC-VEI-1812;SC-067;nuance;Consultation exigée avant une nouvelle surveillance, mais pas d'interdiction de la surveillance par IA.
+DOC-VEI-1813;SC-112;nuance;"Chez les débutants, l'ajustement observé passe d'abord par le salaire d'entrée plutôt que par la disparition des embauches ; il s'agit de jeunes de 16 à 21 ans au Brésil, surtout bacheliers, non de diplômés."
+DOC-VEI-1815;SC-112;nuance;Les diplômés sont les plus exposés, mais c'est une exposition calculée, pas des emplois perdus à cause de l'IA.
+DOC-VEI-1816;SC-112;nuance;Le risque pour le premier emploi est signalé, mais il n'est pas encore mesuré en Tunisie.
+DOC-VEI-1822;SC-067;nuance;"Des salariés cherchent à borner par contrat la surveillance par IA ; rien n'est encore obtenu."
+DOC-VEI-1822;SC-130;documente;Les règles sur l'IA au travail deviennent un sujet de négociation collective.
+DOC-VEI-1823;SC-067;nuance;Une convention de branche pose des limites à la surveillance numérique des salariés.
+DOC-VEI-1823;SC-130;documente;La négociation collective encadre l'usage des technologies au travail.
+DOC-VEI-1826;SC-130;documente;"Un projet de loi propose de répartir les coûts de l'automatisation ; il n'est pas adopté."
+DOC-VEI-1827;SC-130;documente;Une collectivité se donne un outil public pour suivre et accompagner les effets sur l'emploi.
+DOC-VEI-1833;SC-080;nuance;"Au Kirghizistan, l’IA est présentée comme un appui possible là où les enseignants manquent, avec un risque de copie ; effet non mesuré."
+DOC-VEI-1834;SC-124;nuance;"Une offre d’IA en turkmène est annoncée ; son usage n’est pas mesuré."
+DOC-VEI-1835;SC-067;documente;En Birmanie, des données d’identité servent à la surveillance et aux arrestations selon cette tribune.
+DOC-VEI-1836;SC-130;documente;En Gambie, aucun texte dédié à l’IA et un usage judiciaire très limité en juin 2026.
+DOC-VEI-1837;SC-078;documente;La Papouasie-Nouvelle-Guinée annonce un projet de loi contre les deepfakes non consentis.
+DOC-VEI-1838;SC-128;documente;Aux Fidji, l’usage de l’IA par les étudiants est jugé presque impossible à détecter.
+DOC-VEI-1839;SC-078;documente;"Aux Fidji, des images truquées ont éloigné une élève de l’école ; un cas, ampleur non mesurée."
+DOC-VEI-1840;SC-035;documente;"Essai randomisé : moins d’anxiété et des entretiens plus courts avec une aide par modèle de langage ; pas de résultat clinique."
+DOC-VEI-1841;SC-013;nuance;Essai randomisé : pas de gain significatif de compréhension perçue avant consentement chirurgical.
