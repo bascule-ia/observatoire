@@ -1,0 +1,132 @@
+[
+ {
+  "auteurs": "",
+  "langue": "en",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "type": "statistique officielle",
+  "institutions": "Eurostat",
+  "auteur_fr": "Eurostat",
+  "auteur_en": "Eurostat",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ai_iaiu?format=JSON&geo=FR&unit=PC_IND&indic_is=I_IUAI&time=2026&ind_type=IND_TOTAL&ind_type=Y16_24&ind_type=Y65_74&ind_type=Y75_89&ind_type=Y25_64HI&ind_type=Y25_64LO&ind_type=IND_DEG1&ind_type=IND_DEG3",
+  "perimetre_geographique": "France",
+  "titre": "Eurostat, isoc_ai_iaiu : usage de l'IA générative en France par âge, diplôme et lieu de vie (2026)",
+  "titre_en": "Eurostat, isoc_ai_iaiu: generative AI use in France by age, education and place of residence (2026)",
+  "date_publication": "2026-12-17",
+  "methodologie": "Enquête TIC auprès des ménages ; API Eurostat, mise à jour du 17/12/2026. Usage au cours des 3 derniers mois.",
+  "conclusions": "[mesuré] 2026 : 54,58 % (16-74 ans) ; 84,87 % (16-24) ; 19,13 % (65-74) ; 7,48 % (75-89) ; 25-64 ans : 72,87 % des plus diplômés, 28,34 % des moins diplômés ; villes 60,93 %, rural 46,08 %, soit 14,85 points d'écart (calcul).",
+  "conclusions_en": "[measured] 2026: 54.58% (ages 16-74); 84.87% (16-24); 19.13% (65-74); 7.48% (75-89); ages 25-64: 72.87% high education, 28.34% low education; cities 60.93%, rural 46.08%, a 14.85-point gap (computed).",
+  "limites": "Usage déclaré, sans intensité ; effet de composition (âge, diplôme) non neutralisé.",
+  "passages": [
+   "\"IND_TOTAL\":\"All individuals\"",
+   "\"0\":54.58",
+   "\"2\":19.13",
+   "\"5\":60.93",
+   "\"6\":46.08"
+  ],
+  "scenarios": [
+   [
+    "SC-150",
+    "documente",
+    "Les écarts d'usage de l'IA selon l'âge, le diplôme et le lieu de vie persistent en 2026 ; cela ne mesure pas un écart de résultats."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-POU-A1",
+    "mesure_directe",
+    "54,58 % des 16-74 ans en 2026, pour un seuil de 60 % (enquête 2029)."
+   ],
+   [
+    "EVT-POP-A1",
+    "mesure_directe",
+    "19,13 % des 65-74 ans en 2026, au-dessus du seuil de 15 % ; année 2026, le critère vise l'enquête 2027."
+   ],
+   [
+    "EVT-POP-B2",
+    "mesure_directe",
+    "Écart villes-rural de 14,85 points en 2026 (calcul), sous le seuil de 15 ; année 2026, le critère vise l'enquête 2027."
+   ]
+  ]
+ },
+ {
+  "auteurs": "",
+  "langue": "en",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "type": "statistique officielle",
+  "institutions": "Eurostat",
+  "auteur_fr": "Eurostat",
+  "auteur_en": "Eurostat",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&geo=FR&geo=EU27_2020&time=2026&time=2025&unit=PC_ENT&ai_tech=ANY&sizeclas=10-49&sizeclas=GE250",
+  "perimetre_geographique": "France et Union européenne",
+  "titre": "Eurostat, isoc_e_aits : entreprises utilisant l'IA selon la taille, France et UE (2025-2026)",
+  "titre_en": "Eurostat, isoc_e_aits: enterprises using AI by size class, France and EU (2025-2026)",
+  "date_publication": "2026-12-15",
+  "methodologie": "Enquête TIC auprès des entreprises ; NACE Rev. 2.1, hors finance ; API Eurostat, mise à jour du 15/12/2026.",
+  "conclusions": "[mesuré] France 2026 : 27,5 % des entreprises de 10 à 49 salariés (15,0 % en 2025), 73,0 % des 250 et plus (58,0 %), soit 45,5 points d'écart (calcul). UE 10-49 : 28,8 % (17,0 %).",
+  "conclusions_en": "[measured] France 2026: 27.5% of firms with 10-49 employees (15.0% in 2025), 73.0% of those with 250+ (58.0%), a 45.5-point gap (computed). EU 10-49: 28.8% (17.0%).",
+  "limites": "Passage à la NACE Rev. 2.1 : comparaison avec les séries antérieures à lire avec prudence ; usage déclaré, sans intensité.",
+  "passages": [
+   "\"3\":27.5",
+   "\"7\":73.0",
+   "\"1\":28.8"
+  ],
+  "scenarios": [
+   [
+    "SC-118",
+    "documente",
+    "La diffusion de l'IA dans les entreprises s'accélère en 2026 ; cela ne mesure ni l'emploi ni la productivité."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-ORG-A1",
+    "mesure_directe",
+    "27,5 % des entreprises de 10 à 49 salariés en 2026, pour un seuil de 35 % (enquête 2029)."
+   ],
+   [
+    "EVT-ORG-A2",
+    "mesure_directe",
+    "Écart de 45,5 points en 2026 entre grandes et petites (calcul), contre 43 en 2025 ; le critère vise l'enquête 2029."
+   ]
+  ]
+ },
+ {
+  "auteurs": "",
+  "langue": "en",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "type": "statistique officielle",
+  "institutions": "Eurostat",
+  "auteur_fr": "Eurostat",
+  "auteur_en": "Eurostat",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aitn?format=JSON&geo=FR&geo=EU27_2020&time=2026&time=2025&unit=PC_ENT&ai_tech=ANY&nace_r2_1=C",
+  "perimetre_geographique": "France et Union européenne",
+  "titre": "Eurostat, isoc_e_aitn : entreprises manufacturières utilisant l'IA, France et UE (2025-2026)",
+  "titre_en": "Eurostat, isoc_e_aitn: manufacturing enterprises using AI, France and EU (2025-2026)",
+  "date_publication": "2026-12-15",
+  "methodologie": "Enquête TIC auprès des entreprises, industrie manufacturière, 10 salariés ou plus ; NACE Rev. 2.1 ; API Eurostat, mise à jour du 15/12/2026.",
+  "conclusions": "[mesuré] France : 29,8 % des entreprises manufacturières utilisent au moins une technologie d'IA en 2026, contre 16,9 % en 2025 (estimation) ; UE : 29,7 % (17,3 %).",
+  "conclusions_en": "[measured] France: 29.8% of manufacturing firms use at least one AI technology in 2026, up from 16.9% in 2025 (estimate); EU: 29.7% (17.3%).",
+  "limites": "Tous usages confondus, pas la seule finalité « production » ; 2025 marqué estimé ; NACE Rev. 2.1.",
+  "passages": [
+   "\"3\":29.8",
+   "\"2\":16.9"
+  ],
+  "scenarios": [
+   [
+    "SC-118",
+    "documente",
+    "L'IA se diffuse dans l'industrie manufacturière ; cela ne mesure pas un effet sur l'emploi ou la productivité."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-IND-A4",
+    "contexte",
+    "Usage tous motifs (29,8 % en 2026) : ce n'est pas la part utilisant l'IA pour la production, seule visée par le critère."
+   ]
+  ]
+ }
+]
