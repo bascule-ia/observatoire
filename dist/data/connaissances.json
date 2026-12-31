@@ -96,7 +96,8 @@
    "MONDE-2026-12-31-R",
    "MONDE-2026-12-31-S",
    "MONDE-2026-12-31-U",
-   "MONDE-2026-12-31-V"
+   "MONDE-2026-12-31-V",
+   "MONDE-2026-12-31-W"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -880,6 +881,14 @@
     "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
     "controle_des_passages": {
      "passage contre-relu (passe 31u, vague u)": 27
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "famille": "MONDE-2026-12-31-W",
+    "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
+    "controle_des_passages": {
+     "passage contre-relu (passe 31u, vague u)": 14
     }
    }
   ]
@@ -40300,6 +40309,162 @@
    "date_derniere_verification": "2026-12-31",
    "familles_de_veille": "MONDE-2026-12-31-V",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1531",
+   "titre": "OpenAI publie ses mesures par requête : 0,33 Wh d'électricité en médiane, 2,9 Wh en moyenne (juillet 2026)",
+   "auteurs": "Steven Chun, Robert Donnelly, Ali Mohammad, Renaud Gaubert",
+   "institutions": "OpenAI",
+   "date_publication": "2026-12-09",
+   "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+   "doi": "",
+   "type": "rapport d'entreprise",
+   "langue": "en",
+   "perimetre_geographique": "Monde (électricité, eau sur site) ; sites des États-Unis (eau et CO2 liés à la production d'électricité)",
+   "methodologie": "Échantillon de 0,1 % des requêtes ChatGPT et Codex de juillet 2026, relevés de compteurs et de GPU de trois hébergeurs couvrant plus de 27 % de la capacité d'inférence.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré par l'entreprise] En juillet 2026, une requête ChatGPT ou Codex consomme en médiane 0,33 Wh et 0,002 ml d'eau sur site ; en moyenne 2,9 Wh et 0,97 ml. La production de l'électricité ajoute une médiane estimée de 0,91 ml d'eau et 0,15 g d'équivalent CO2 (sites des États-Unis). L'énergie moyenne par requête a baissé de 27 % entre mars et juillet 2026.",
+   "limites_methodologiques": "Auto-déclaration d'une entreprise ; un expert externe a relu la méthode, sans accès aux données ni au code et sans vérification des résultats. Hors entraînement, fabrication des puces, construction, production sur site et trafic API. Une baisse par requête ne dit rien de la consommation totale, qui dépend du nombre de requêtes.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055 | SC-088",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-W",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1532",
+   "titre": "États-Unis : 403 très grands centres de données estimés à 68–99 TWh, 54 % de leur électricité attribuée aux fossiles",
+   "auteurs": "Gianluca Guidi, Francesca Dominici, Tiziano Squartini, Callaway Sprinkle, Jonathan Gilmour, Kevin Butler, Eric Bell, Scott Delaney, Falco J. Bargagli-Stoffi",
+   "institutions": "Nature Sustainability",
+   "date_publication": "2026-11-16",
+   "url": "https://www.nature.com/articles/s41893-026-01985-7",
+   "doi": "",
+   "type": "article scientifique",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Recensement de 403 centres hyperscale en service entre mai 2024 et avril 2025 ; estimation de la consommation, des sources d'électricité et du CO2 attribuable.",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimé] De mai 2024 à avril 2025, ces centres auraient consommé environ 68 à 99 TWh et seraient associés à 21 à 31 millions de tonnes de CO2 ; scénario central : 82 TWh (environ 1,8 % de l'électricité des États-Unis) et 25,7 Mt. Environ 54 % de la production attribuée vient des fossiles. Intensité carbone estimée inférieure à la moyenne nationale : 314 contre 348 g de CO2 par kWh.",
+   "limites_methodologiques": "Estimations par scénarios de charge, pas des relevés de compteurs ; hyperscale seulement ; tous les usages, pas seulement l'IA ; période close en avril 2025. Résumé lu, article complet non lu.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-W",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1533",
+   "titre": "Vu par satellite : les turbines à gaz d'un centre de données d'IA relèvent d'environ moitié le dioxyde d'azote local (prépublication)",
+   "auteurs": "Will W. Qiang, Bo Huang, Xingjian Liu, Harry F. Lee",
+   "institutions": "arXiv",
+   "date_publication": "2026-11-04",
+   "url": "https://arxiv.org/abs/2611.06115",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (Mississippi et Tennessee)",
+   "methodologie": "Mesures de deux satellites autour du site Colossus 2 de SpaceXAI, comparaison avec 656 zones urbaines, puis modélisation sanitaire et coûts-bénéfices.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Les turbines alimentant Colossus 2 ont relevé d'environ moitié les colonnes locales de dioxyde d'azote au fil de son extension. [estimé] Quatre décès prématurés par an, évalués à 49 millions de dollars, à plus de 80 % hors du Mississippi ; le contrôle catalytique sur les turbines neuves aurait des bénéfices supérieurs à son coût sur leur durée de vie, mais pas sur un séjour temporaire ni si l'on ne compte que les dommages dans l'État qui autorise.",
+   "limites_methodologiques": "Prépublication non relue par les pairs ; un seul site ; décès et coûts modélisés ; aucune station réglementaire dans la zone. Résumé lu seulement. La pollution de l'air n'est pas une émission de gaz à effet de serre.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-W",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1534",
+   "titre": "PJM (est des États-Unis) : le contrôleur du marché calcule que la charge des centres de données a ajouté 9,95 $ par MWh au prix de gros sur neuf mois",
+   "auteurs": "Independent Market Monitor for PJM",
+   "institutions": "Monitoring Analytics",
+   "date_publication": "2026-10-28",
+   "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mc/2026/20261028/20261028-item-04---market-monitoring-report---presentation.pdf",
+   "doi": "",
+   "type": "rapport de régulateur",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (zone PJM)",
+   "methodologie": "Analyse de l'effet de la charge des centres de données sur les enchères de capacité 2025/2026 et 2026/2027, comparé au coût observé de janvier à septembre 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimé par le contrôleur] De janvier à septembre 2026, le coût total de gros est passé, du fait de la prise en compte de la charge des centres de données dans le marché de capacité, de 101,66 $ (sans elle) à 111,61 $ par MWh, soit +9,95 $ (9,8 %). Toute la hausse du coût de capacité ne vient pas des centres de données.",
+   "limites_methodologiques": "Contrefactuel calculé, pas une mesure ; effet du marché de capacité seulement ; prix de gros et non facture des ménages ; tous les centres de données, pas seulement l'IA. Présentation de synthèse ; actualise le chiffre de janvier à juillet 2026 (10,48 $/MWh) déjà connu par la presse (DOC-VEI-1052).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-W",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1535",
+   "titre": "Eau : 1 451 centres de données des États-Unis estimés à 37,94 milliards de gallons en 2024, concentrés sur peu de bassins (prépublication)",
+   "auteurs": "Yuelin Han, Zhifeng Wu, Adam Wierman, Shaolei Ren",
+   "institutions": "arXiv",
+   "date_publication": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.11647",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (48 États contigus)",
+   "methodologie": "Reconstitution mensuelle de l'eau consommée sur site et par les centrales pour 1 451 centres en 2024, rattachée aux sous-bassins et propagée dans le réseau hydrographique de l'USGS.",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimé] En 2024, ces centres ont consommé 37,94 milliards de gallons d'eau (15,17 sur site, 22,77 via l'électricité, hors évaporation des réservoirs hydroélectriques). L'eau douce vient de 857 des 86 733 sous-bassins, dont 55 fournissent la moitié. Avec les débits de la sécheresse d'août 2011, la consommation d'eau en amont réduirait le débit d'au moins 10 % dans 21 sous-bassins en aval.",
+   "limites_methodologiques": "Prépublication non relue ; modélisation et non relevés ; tous les centres de données, pas seulement l'IA ; scénario de sécheresse hypothétique. Résumé lu seulement.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-088",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-W",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1536",
+   "titre": "Bangladesh : 137 professionnels du logiciel disent leurs craintes sur la dette technique avec les assistants de code",
+   "auteurs": "Nazia Jahan, Nafisa Alam, Sourov Debnath, Arafat Rahman, S. M. Waesh Ahmed, Md Farhad Alam Bhuiyan, Mia Mohammad Imran",
+   "institutions": "Penta Global Limited (Dacca) ; Missouri University of Science and Technology",
+   "date_publication": "2026-11-11",
+   "url": "https://arxiv.org/abs/2611.15310",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Bangladesh",
+   "methodologie": "Questionnaire en ligne (137 réponses, échantillon volontaire non probabiliste) puis 20 entretiens.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait observé] Parmi 137 professionnels du logiciel au Bangladesh, les craintes de dette technique les plus partagées portent sur la dette liée aux personnes (73,0 %), à l'encadrement (70,1 %) et à l'architecture (68,6 %). 89,8 % disent vérifier régulièrement le code produit par l'IA. Les entretiens rapportent à la fois des aides (refactorisation, tests) et du travail à refaire.",
+   "limites_methodologiques": "Prépublication non évaluée. Perceptions déclarées, aucun code mesuré. Échantillon volontaire, 94 % d'hommes.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-146",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-W",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -67815,6 +67980,48 @@
    "scenario": "SC-080",
    "lien": "nuance",
    "explication": "La façon de livrer l'aide change le rapport de l'étudiant à son texte ; gain d'apprentissage non mesuré."
+  },
+  {
+   "document": "DOC-VEI-1531",
+   "scenario": "SC-055",
+   "lien": "documente",
+   "explication": "Mesure de l'électricité par requête d'un grand service d'IA et de sa baisse sur quatre mois ; total non publié ici."
+  },
+  {
+   "document": "DOC-VEI-1531",
+   "scenario": "SC-088",
+   "lien": "documente",
+   "explication": "Mesure de l'eau sur site par requête et estimation de l'eau liée à la production d'électricité."
+  },
+  {
+   "document": "DOC-VEI-1532",
+   "scenario": "SC-055",
+   "lien": "documente",
+   "explication": "Estimation de l'électricité et du CO2 des très grands centres de données des États-Unis."
+  },
+  {
+   "document": "DOC-VEI-1533",
+   "scenario": "SC-055",
+   "lien": "documente",
+   "explication": "Mesure indirecte, par satellite, des émissions locales des turbines à gaz alimentant un centre de données d’IA (prépublication)."
+  },
+  {
+   "document": "DOC-VEI-1534",
+   "scenario": "SC-055",
+   "lien": "documente",
+   "explication": "Effet chiffré de la demande des centres de données sur le coût de gros de l'électricité dans le plus grand marché concerné."
+  },
+  {
+   "document": "DOC-VEI-1535",
+   "scenario": "SC-088",
+   "lien": "documente",
+   "explication": "Localise par sous-bassin l'eau consommée pour les centres de données des États-Unis."
+  },
+  {
+   "document": "DOC-VEI-1536",
+   "scenario": "SC-146",
+   "lien": "nuance",
+   "explication": "Au Bangladesh, l'usage des assistants de code s'accompagne de craintes déclarées sur la maintenance et la compréhension."
   }
  ],
  "acteurs_connaissances": [
