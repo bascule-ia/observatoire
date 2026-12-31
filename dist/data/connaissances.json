@@ -90,7 +90,8 @@
    "MONDE-2026-12-31-L",
    "MONDE-2026-12-31-M",
    "MONDE-2026-12-31-N",
-   "MONDE-2026-12-31-O"
+   "MONDE-2026-12-31-O",
+   "MONDE-2026-12-31-P"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -826,6 +827,14 @@
     "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
     "controle_des_passages": {
      "passage contre-relu (passe 31o, vague o)": 11
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "famille": "MONDE-2026-12-31-P",
+    "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
+    "controle_des_passages": {
+     "passage contre-relu (passe 31p, vague p)": 7
     }
    }
   ]
@@ -38712,6 +38721,58 @@
    "date_derniere_verification": "2026-12-31",
    "familles_de_veille": "MONDE-2026-12-31-O",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1472",
+   "titre": "Angola : présentation du rapport UNESCO de préparation à une IA éthique",
+   "auteurs": "ANGOP",
+   "institutions": "ANGOP ; MINTIICS ; UNESCO",
+   "date_publication": "2026-07-01",
+   "url": "https://allafrica.com/stories/202607010100.html",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "en",
+   "perimetre_geographique": "Angola",
+   "methodologie": "Compte rendu de presse de la présentation du rapport RAM.",
+   "population_etudiee": "",
+   "conclusions_principales": "[analyse] Présentation à Luanda du rapport RAM : 50,9 % des indicateurs « préparé », 32,7 % « partiellement », 16 % « non préparé ». Lacunes : capital humain, coordination entre ministères, document directeur sur l'IA. Effets de l'IA non mesurés.",
+   "limites_methodologiques": "Compte rendu d'agence (ANGOP), rapport non lu. Incohérence : le chapeau annonce « plus de 83 % » de préparation, mais le corps donne 50,9 % préparé, 32,7 % partiellement et 16 % non préparé, soit un total de 99,6 % ; les 83 % semblent additionner les deux premières parts (83,6 %), ce que la source ne dit pas.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-P",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1473",
+   "titre": "Burundi : stratégie nationale d'IA 2025-2030 en six piliers",
+   "auteurs": "We Are Tech Africa",
+   "institutions": "Ministère des Finances, du Budget et de l'Économie numérique ; PNUD",
+   "date_publication": "2026-04-23",
+   "url": "https://www.wearetech.africa/en/fils-uk/news/tech/burundi-rolls-out-six-pillar-ai-strategy-to-accelerate-digital-economy",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "en",
+   "perimetre_geographique": "Burundi",
+   "methodologie": "Article sur la validation de la stratégie, le 22 avril 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[analyse] Stratégie validée le 22 avril 2026 : former plus de 1 000 agents publics et déployer environ 15 projets pilotes (santé, agriculture). Contraintes citées : données limitées, interopérabilité faible. Objectifs, aucun résultat mesuré.",
+   "limites_methodologiques": "Source secondaire (article d'abord publié en français), texte de la stratégie non lu. Objectifs annoncés ; aucun résultat mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-P",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -65903,6 +65964,18 @@
    "scenario": "SC-068",
    "lien": "documente",
    "explication": "Une autorité examine l'information donnée aux consommateurs quand un grand éditeur augmente son prix après ajout de fonctions d'IA."
+  },
+  {
+   "document": "DOC-VEI-1472",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Diagnostic public destiné à orienter les choix de politique sur l'IA."
+  },
+  {
+   "document": "DOC-VEI-1473",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Choix public d'une stratégie avec objectifs de formation et de projets pilotes ; résultats non mesurés."
   }
  ],
  "acteurs_connaissances": [
