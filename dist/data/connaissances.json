@@ -80,7 +80,8 @@
    "MONDE-2026-12-31-A",
    "MONDE-2026-12-31-B",
    "MONDE-2026-12-31-C",
-   "MONDE-2026-12-31-D"
+   "MONDE-2026-12-31-D",
+   "MONDE-2026-12-31-F"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -736,6 +737,14 @@
     "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
     "controle_des_passages": {
      "passage contre-relu (passe 31d, quatrième vague)": 84
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "famille": "MONDE-2026-12-31-F",
+    "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
+    "controle_des_passages": {
+     "passage contre-relu (passe 31f, cinquième vague)": 29
     }
    }
   ]
@@ -34982,6 +34991,136 @@
    "date_derniere_verification": "2026-12-31",
    "familles_de_veille": "MONDE-2026-12-31-D",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1332",
+   "titre": "La portée de l'IA au travail : 769 salariés et indépendants américains interrogés par une IA",
+   "auteurs": "Dita Eckardt, Friedrich Geiecke",
+   "institutions": "Université de Warwick ; London School of Economics and Political Science",
+   "date_publication": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42986",
+   "doi": "",
+   "type": "document de travail (prépublication arXiv)",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Entretiens vocaux de 20 à 25 minutes menés par une IA (Claude Opus 5.5) auprès de 769 personnes en emploi aux États-Unis recrutées sur la plateforme Prolific (septembre-octobre 2026) ; transcriptions codées par un modèle ouvert (Gemma 4) ; tâches rattachées à O*NET ; pondération par le poids des professions dans l'emploi.",
+   "population_etudiee": "",
+   "conclusions_principales": "[sondage] 51 % des actifs occupés américains utilisent l'IA pour au moins une tâche clé. Ces utilisateurs s'en servent pour 27 % de leurs tâches clés en moyenne ; plus de la moitié de l'ensemble des actifs occupés l'utilisent pour au plus un dixième de leurs tâches clés. Parmi les utilisateurs, 3,5 % seulement déclarent une tâche que l'IA fait désormais entièrement seule ; 65 % l'utilisent pour gagner du temps ou de l'effort, 57 % pour améliorer la qualité, 49 % pour faire ce qu'ils ne pourraient pas faire autrement. 46 % des actifs occupés jugent l'IA pas assez capable pour au moins une de leurs tâches clés.",
+   "limites_methodologiques": "Échantillon en ligne (Prolific), non probabiliste, où les métiers de l'informatique et des mathématiques sont surreprésentés ; usage déclaré ; codage des entretiens par un modèle de langage ; photographie à une date, sans mesure d'effet sur l'emploi ni la productivité ; prépublication non relue par les pairs.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-008 | SC-013",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-F",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1333",
+   "titre": "IA générative et service client : automatisation et assistance sur une plateforme brésilienne",
+   "auteurs": "Pedro C. Pimentel, Fernando S. de Paiva, Herlani A. B. Junior",
+   "institutions": "Sem Parar Corpay, São Paulo (l'entreprise qui a déployé les outils étudiés)",
+   "date_publication": "2026-12-29",
+   "url": "https://arxiv.org/abs/2612.45694",
+   "doi": "",
+   "type": "document de travail (prépublication arXiv)",
+   "langue": "en",
+   "perimetre_geographique": "Brésil",
+   "methodologie": "Étude 1 : taux quotidien de conversations terminées sans passage à un humain, avant et après l'IA générative dans le chatbot (comparaisons de périodes et séries interrompues, sans groupe témoin). Étude 2 : panel initial de 5 611 mois-opérateur pour 1 219 opérateurs de deux prestataires sur 12 mois, effets fixes opérateur et prestataire-mois, usage du copilote non attribué au hasard.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Selon la fenêtre comparée (7 à 90 jours), la part moyenne des demandes restées dans le chatbot passe d'environ 69-70 % (68,87-69,74 %) à 72-75 % (72,23-74,63 %). Les mois où un opérateur a utilisé le copilote sont associés à moins de rappels pour le même motif : de 0,51 à 1,03 point en moins selon le délai (24 heures à 30 jours), avec contrôles. Aucun lien significatif avec la durée de traitement ni la satisfaction.",
+   "limites_methodologiques": "Auteurs salariés de l'entreprise étudiée ; associations, pas d'effet causal établi ; pas de groupe témoin pour le chatbot, et le saut immédiat n'est plus significatif sur la fenêtre de 90 jours ; une demande restée dans le chatbot n'est pas forcément résolue ; rien sur l'emploi des opérateurs ; prépublication non relue par les pairs.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-013 | SC-021",
+   "statut_acces": "acquis (extraits)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-F",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1334",
+   "titre": "L'âge face à l'IA : âge des actifs, renouvellement démographique et vitesse d'automatisation",
+   "auteurs": "Eduardo Levy Yeyati, Danilo Trupkin",
+   "institutions": "Universidad Torcuato Di Tella ; Banque interaméricaine de développement ; Universidad de San Andrés",
+   "date_publication": "2026-12-28",
+   "url": "https://arxiv.org/abs/2612.44049",
+   "doi": "",
+   "type": "document de travail (prépublication arXiv)",
+   "langue": "en",
+   "perimetre_geographique": "modèle calibré sur les États-Unis",
+   "methodologie": "Modèle à capacité d'ajustement limitée, calibré sur le marché du travail américain ; scénarios de productivité de l'OCDE.",
+   "population_etudiee": "",
+   "conclusions_principales": "[projection] Dans ce modèle, l'adoption de l'IA devrait, au nom de l'intérêt collectif, être la plus lente quand les emplois exposés sont ceux des 35-54 ans. Avec une forte complémentarité entre IA et travail humain, une population sans immigration (comparée à une main-d'œuvre stable) réduit d'environ 6 à 7 % les gains de l'IA par année de travail potentielle, à vitesse d'adoption égale, mais n'allonge la transition optimale que de 0,3 an au plus.",
+   "limites_methodologiques": "Résultats d'un modèle calibré, pas une mesure ; le classement par âge dépend de la calibration ; la baisse des gains suppose une forte complémentarité (elle s'inverse au-dessus d'une élasticité d'environ 0,53) ; les auteurs disent que ce n'est pas une prévision ; prépublication non relue par les pairs.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-071 | SC-072",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-F",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1335",
+   "titre": "Tournois d'investissement : fibre optique et course au calcul pour l'IA",
+   "auteurs": "Efraim Benmelech, Nicolas Crouzet, Janice C. Eberly",
+   "institutions": "NBER (document de travail n° 36195)",
+   "date_publication": "2026-12-28",
+   "url": "https://www.nber.org/papers/w36195",
+   "doi": "",
+   "type": "document de travail",
+   "langue": "en",
+   "perimetre_geographique": "non précisé dans le résumé",
+   "methodologie": "Modèle d'investissement en tournoi, quantifié pour la fibre optique et l'IA.",
+   "population_etudiee": "",
+   "conclusions_principales": "[analyse] Selon ce modèle, les entreprises construisent trop parce qu'elles ne tiennent pas compte du tort fait à leurs rivales : près de trois fois le stock efficace, pour la fibre optique comme dans la course à l'IA. Mais le gaspillage diffère : la fibre, très durable, finit par servir (23 cents perdus par dollar excédentaire), tandis qu'une part plus grande du matériel d'IA s'use avant la fin de la course (61 cents perdus).",
+   "limites_methodologiques": "Résumé seul lu (flux officiel NBER) ; document de travail non relu par les pairs ; chiffres issus d'un modèle calibré, pas d'une observation.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-093 | SC-115",
+   "statut_acces": "acquis (extraits)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-F",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1336",
+   "titre": "Décisions humaines et prédictions de machine dans les chaînes à plusieurs étapes : la protection de l'enfance",
+   "auteurs": "E. Jason Baron, Will S. Dobbie, Richard Lombardo, Ashesh Rambachan, Joseph P. Ryan",
+   "institutions": "NBER (document de travail n° 36173)",
+   "date_publication": "2026-12-28",
+   "url": "https://www.nber.org/papers/w36173",
+   "doi": "",
+   "type": "document de travail",
+   "langue": "en",
+   "perimetre_geographique": "protection de l'enfance ; lieu non précisé dans le résumé",
+   "methodologie": "Cadre d'évaluation d'algorithmes dans des décisions à plusieurs étapes, appliqué au tri des signalements de maltraitance puis aux enquêtes.",
+   "population_etudiee": "",
+   "conclusions_principales": "[analyse] Comparer un algorithme à une seule étape de la décision surestime nettement son gain : s'il remplace les écoutants qui trient les signalements, il change les cas transmis aux enquêteurs, dont la réaction annule en grande partie le gain. Remplacer toute la chaîne donne des gains plus faibles qu'attendu. Les auteurs illustrent un algorithme de tri qui réserve les enquêtes aux appels où elles apportent le plus.",
+   "limites_methodologiques": "Résumé seul lu (flux officiel NBER) ; document de travail non relu par les pairs ; aucun chiffre dans le résumé ; contrefactuel estimé, pas un déploiement.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-021",
+   "statut_acces": "acquis (extraits)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-F",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -61177,6 +61316,60 @@
    "scenario": "SC-055",
    "lien": "documente",
    "explication": "Mesure officielle d'un pays où les centres de données pèsent près du quart de l'électricité comptée."
+  },
+  {
+   "document": "DOC-VEI-1332",
+   "scenario": "SC-013",
+   "lien": "nuance",
+   "explication": "L'IA ne couvre qu'une petite part des tâches de la plupart des actifs occupés ; l'étude ne mesure pas les gains eux-mêmes."
+  },
+  {
+   "document": "DOC-VEI-1332",
+   "scenario": "SC-008",
+   "lien": "nuance",
+   "explication": "Très peu d'utilisateurs déclarent une tâche que l'IA fait entièrement seule."
+  },
+  {
+   "document": "DOC-VEI-1333",
+   "scenario": "SC-021",
+   "lien": "documente",
+   "explication": "Un chatbot et un copilote sont en service réel dans une entreprise, avec des écarts de quelques points."
+  },
+  {
+   "document": "DOC-VEI-1333",
+   "scenario": "SC-013",
+   "lien": "renforce",
+   "explication": "Les écarts observés sont de quelques points ou moins, sans lien significatif avec la durée de traitement."
+  },
+  {
+   "document": "DOC-VEI-1334",
+   "scenario": "SC-072",
+   "lien": "nuance",
+   "explication": "L'âge des actifs exposés change surtout la vitesse d'adoption souhaitable."
+  },
+  {
+   "document": "DOC-VEI-1334",
+   "scenario": "SC-071",
+   "lien": "nuance",
+   "explication": "Dans le modèle, un renouvellement plus faible de la population réduit les gains de l'IA sans presque changer la vitesse souhaitable."
+  },
+  {
+   "document": "DOC-VEI-1335",
+   "scenario": "SC-093",
+   "lien": "renforce",
+   "explication": "Un modèle conclut à un surinvestissement systématique dans la course à l'IA."
+  },
+  {
+   "document": "DOC-VEI-1335",
+   "scenario": "SC-115",
+   "lien": "nuance",
+   "explication": "Dans le modèle, une grande part de la valeur du matériel d'IA excédentaire est perdue par usure avant la fin de la course ; ce n'est pas une observation de retournement."
+  },
+  {
+   "document": "DOC-VEI-1336",
+   "scenario": "SC-021",
+   "lien": "nuance",
+   "explication": "Dans une chaîne de décision publique, le gain d'un algorithme évalué isolément ne se retrouve pas forcément à la sortie."
   }
  ],
  "acteurs_connaissances": [
