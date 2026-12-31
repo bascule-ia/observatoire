@@ -1,0 +1,187 @@
+[
+ {
+  "url": "https://www.nature.com/articles/s41586-026-11228-6",
+  "titre": "AutoDNA : un laboratoire piloté par l'IA égale les rendements de synthèse d'ADN réglés par des experts et va 3,2 fois plus vite sur des protocoles simultanés",
+  "titre_en": "AutoDNA: an AI-run laboratory matches expert-optimized DNA synthesis yields and runs concurrent protocols 3.2-fold faster",
+  "auteurs": "Mingyu Wu, Zhaoguo Wang, Jiabin Wang et al.",
+  "institutions": "Université Jiao Tong de Shanghai et partenaires",
+  "auteur_fr": "une équipe de l'université Jiao Tong de Shanghai",
+  "auteur_en": "a Shanghai Jiao Tong University team",
+  "date_publication": "2026-11-04",
+  "type": "article scientifique",
+  "langue": "en",
+  "perimetre_geographique": "Chine (expériences en laboratoire)",
+  "methodologie": "Système autonome évalué sur quatre applications d'ingénierie biomoléculaire (synthèse, stockage de données dans l'ADN, détection d'une mutation).",
+  "conclusions": "[mesuré] Sur quatre applications, le système a égalé les rendements de synthèse enzymatique d'ADN optimisés par des experts, accéléré 3,2 fois l'exécution simultanée de protocoles, restitué exactement des données stockées dans l'ADN et identifié une mutation KRAS G13D. L'humain ne fait que la maintenance (réactifs, consommables).",
+  "conclusions_en": "[measured] Across four applications the system matched expert-optimized enzymatic DNA synthesis yields, ran concurrent protocols 3.2-fold faster, recovered DNA-stored data exactly and identified a KRAS G13D mutation. Humans only did maintenance.",
+  "limites": "Résumé seul lu. Démonstration par ses concepteurs, un seul laboratoire, quatre applications ; « égaler » les experts n'est pas les dépasser ; ni coût ni reproduction indépendante dans le résumé.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "Across four representative applications, AutoDNA matched expert-optimized enzymatic DNA synthesis yields, accelerated concurrent protocol execution by 3.2-fold",
+   "human intervention is limited to hardware maintenance tasks"
+  ],
+  "scenarios": [
+   [
+    "SC-081",
+    "documente",
+    "Un laboratoire autonome piloté par l'IA égale les rendements réglés par des experts sur la synthèse d'ADN, avec une intervention humaine limitée à la maintenance ; un seul laboratoire, non reproduit."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+  "titre": "CellGemma : des médicaments désignés par un modèle ouvert rendent en laboratoire des cellules tumorales résistantes vulnérables à des cellules CAR T (Google DeepMind)",
+  "titre_en": "CellGemma: drugs picked by an open model make resistant tumour cells vulnerable to CAR T cells in the lab (Google DeepMind)",
+  "auteurs": "Google DeepMind",
+  "institutions": "Google DeepMind et partenaires universitaires",
+  "auteur_fr": "Google DeepMind",
+  "auteur_en": "Google DeepMind",
+  "date_publication": "2026-12-01",
+  "type": "billet d'entreprise",
+  "langue": "en",
+  "perimetre_geographique": "International (laboratoire)",
+  "methodologie": "Criblage virtuel (près de 20 000 gènes, 15 000 médicaments) puis essais sur des lignées de cellules de cancer de la thyroïde en co-culture avec des cellules CAR T.",
+  "conclusions": "[mesuré en laboratoire] Plusieurs médicaments désignés par le modèle ont augmenté la protéine cible GPNMB ; les cellules tumorales prétraitées ont été éliminées par les cellules CAR T, qui seules n'y parvenaient pas. Le modèle est publié sous licence Apache 2.0.",
+  "conclusions_en": "[measured in the lab] Several model-picked drugs raised the GPNMB target protein; pretreated tumour cells were eliminated by CAR T cells, which alone could not. The model is released under Apache 2.0.",
+  "limites": "Billet de l'entreprise qui publie le modèle ; preuve de concept sur lignées cellulaires, aucun animal ni patient ; pas de chiffres d'efficacité dans le billet ; l'article scientifique annoncé n'a pas été lu.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "Several of the prioritized drugs successfully increased GPNMB protein expression on the tumor cells.",
+   "This laboratory proof-of-concept shows how CellGemma could help support disease modeling research and identify new treatment pathways."
+  ],
+  "scenarios": [
+   [
+    "SC-036",
+    "documente",
+    "Un modèle ouvert a désigné des médicaments qui, sur des lignées cellulaires, rendent des tumeurs résistantes vulnérables aux cellules CAR T ; aucun essai chez l'animal ou l'humain."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.nature.com/articles/s41586-026-11370-1",
+  "titre": "PEINT : des variantes d'enzyme simulées par un modèle d'évolution des protéines gardent leur activité en laboratoire",
+  "titre_en": "PEINT: enzyme variants simulated by a protein-evolution model keep their activity in the lab",
+  "auteurs": "Antoine Koehl, Sebastian Prillo, Yufan Cao, Matthew Liu, Junhao Xiong, Lillian Weng, David F. Savage, Yun S. Song",
+  "institutions": "Université de Californie à Berkeley",
+  "auteur_fr": "une équipe de Berkeley",
+  "auteur_en": "a UC Berkeley team",
+  "date_publication": "2026-12-02",
+  "type": "article scientifique",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Modèle d'apprentissage profond entraîné sur des millions de séquences de protéines ; caractérisation expérimentale de variantes simulées d'anhydrase carbonique.",
+  "conclusions": "[mesuré] Des variantes d'anhydrase carbonique simulées par le modèle conservent une activité enzymatique ; le modèle reproduit mieux que les méthodes classiques des signatures de l'évolution naturelle.",
+  "conclusions_en": "[measured] Carbonic anhydrase variants simulated by the model retain enzymatic activity; the model reproduces key signatures of natural evolution that classical models miss.",
+  "limites": "Résumé seul lu. Validation expérimentale sur une famille d'enzymes ; conserver l'activité n'est pas l'améliorer ; aucune application démontrée.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "which we validate through experimental characterization of simulated carbonic anhydrase variants that retain enzymatic activity."
+  ],
+  "scenarios": [
+   [
+    "SC-082",
+    "documente",
+    "Un modèle d'IA simule des variantes d'enzyme qui restent actives en laboratoire ; une seule famille testée, sans amélioration ni application démontrée."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.bastillepost.com/global/article/6336542-paramount-the-first-randomized-trial-of-ai-enabled-plaque-based-care-meets-primary-endpoint-in-late-breaking-results-at-aha-2026",
+  "titre": "Cœur : dans un essai randomisé, guider les soins par l'analyse IA du scanner coronaire donne plus de certitude diagnostique et plus de traitements contre le cholestérol (PARAMOUNT, communiqué)",
+  "titre_en": "Heart: in a randomized trial, care guided by AI analysis of coronary CT improves diagnostic certainty and lipid-lowering treatment (PARAMOUNT, press release)",
+  "auteurs": "Cleerly",
+  "institutions": "Cleerly (communiqué Business Wire)",
+  "auteur_fr": "l'entreprise Cleerly",
+  "auteur_en": "the company Cleerly",
+  "date_publication": "2026-11-07",
+  "type": "communiqué",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis (21 centres selon le communiqué)",
+  "methodologie": "Essai randomisé ouvert multicentrique, 530 patients symptomatiques, comparaison à la prise en charge guidée par test d'effort ; résultats préliminaires sur 523.",
+  "conclusions": "[mesuré, préliminaire] La prise en charge guidée par l'IA améliore la certitude diagnostique et conduit plus de patients à un traitement hypolipémiant, sans augmenter globalement les cathétérismes ni les revascularisations.",
+  "conclusions_en": "[measured, preliminary] AI-guided care improved diagnostic certainty and led to more patients on lipid-lowering therapy, without increasing overall catheterizations or revascularizations.",
+  "limites": "Communiqué du fabricant, repris par un site de presse ; non relu par des pairs (résultats complets attendus début 2027) ; essai ouvert ; aucun effet montré sur les infarctus ou la mortalité.",
+  "statut": "acquis",
+  "lecture": "secondaire",
+  "passages": [
+   "improved diagnostic certainty and led to more patients receiving lipid-lowering therapy.",
+   "have not yet been peer reviewed and should be considered preliminary until published."
+  ],
+  "scenarios": [
+   [
+    "SC-035",
+    "documente",
+    "Un essai randomisé préliminaire, annoncé par le fabricant, montre qu'une analyse par IA du scanner coronaire précise le diagnostic et augmente la prévention ; aucun effet prouvé sur les événements cardiaques."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2026/nudging-weather-forecasting",
+  "titre": "Prévision météo : guider les modèles physiques par un modèle d'IA améliore la précision, jusqu'à 25 % dans le système du centre européen",
+  "titre_en": "Weather forecasting: nudging physics-based models towards an AI model improves accuracy, by up to 25% in the European centre's system",
+  "auteurs": "Inna Polichtchouk (CEPMMT), Keith Williams (Met Office), Ron McTaggart-Cowan (ECCC) et al.",
+  "institutions": "CEPMMT, Met Office, Environnement et Changement climatique Canada",
+  "auteur_fr": "le centre européen de prévision (CEPMMT) avec le Met Office et le Canada",
+  "auteur_en": "ECMWF with the Met Office and Canada",
+  "date_publication": "2026-12-11",
+  "type": "billet scientifique",
+  "langue": "en",
+  "perimetre_geographique": "Europe, Royaume-Uni, Canada",
+  "methodologie": "Modèle physique ramené (« nudging ») vers les grandes échelles d'un modèle d'apprentissage automatique, comparé à la version sans guidage.",
+  "conclusions": "[mesuré] Au Met Office, guider un tiers des membres de l'ensemble améliore d'environ 3 % la précision globale ; guider tout l'ensemble au CEPMMT apporte jusqu'à 25 % ; le Canada constate une nette amélioration de son modèle déterministe mis en service en 2026.",
+  "conclusions_en": "[measured] Nudging one third of Met Office ensemble members improves overall accuracy by about 3%; nudging the whole ECMWF ensemble gives up to 25%; Canada reports a considerable improvement in its operational deterministic model.",
+  "limites": "Billet des centres eux-mêmes, sans relecture par des pairs ; gains dépendant des variables et échelles choisies ; la physique reste indispensable (détails locaux, extrêmes) ; effet sur les vies ou les dégâts non mesuré.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "The upgrade resulted in a considerable improvement in the forecast skill of its deterministic model.",
+   "Nudging one-third of ensemble members gives an improvement of around 3% in the overall accuracy of the ensemble",
+   "up to 25% improvement over the unnudged system"
+  ],
+  "scenarios": [
+   [
+    "SC-009",
+    "nuance",
+    "L'IA améliore la prévision du temps surtout combinée aux modèles physiques, qui restent nécessaires pour les détails locaux et les extrêmes."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.27517",
+  "titre": "Échocardiographie : un modèle d'IA dépasse de peu cinq modèles publics sur des données externes (EchoAlign, prépublication)",
+  "titre_en": "Echocardiography: an AI model narrowly beats five public models on external data (EchoAlign, preprint)",
+  "auteurs": "Ahmed Aly, Darya Taratynova, Lotfi Abdelkrim Mecharbat et al.",
+  "institutions": "MBZUAI (Abou Dhabi) et partenaires",
+  "auteur_fr": "une équipe de l'université MBZUAI d'Abou Dhabi",
+  "auteur_en": "an MBZUAI team in Abu Dhabi",
+  "date_publication": "2026-11-20",
+  "type": "prépublication",
+  "langue": "en",
+  "perimetre_geographique": "International (159 centres d’entraînement, plus de 25 centres externes de test)",
+  "methodologie": "Entraînement sur 2,87 millions de vidéos et images de 159 centres ; test sur 0,47 million de vidéos de dix jeux externes.",
+  "conclusions": "[mesuré] AUROC moyenne de 0,890 en classification (IC 95 % 0,881-0,897) et meilleur accord moyen pour le grade de sévérité (kappa pondéré 0,530), devant cinq modèles publics.",
+  "conclusions_en": "[measured] Highest mean AUROC (0.890, 95% CI 0.881 to 0.897) and highest mean quadratic weighted kappa for severity grading (0.530) against five public models.",
+  "limites": "Prépublication ; test rétrospectif, aucun patient suivi ; avance faible ; accord de sévérité seulement modéré.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "EchoAlign achieves the highest mean AUROC of 0.890 (95% CI, 0.881 to 0.897) for classification and the highest mean quadratic weighted kappa of 0.530 (95% CI, 0.511 to 0.544) for severity grading."
+  ],
+  "scenarios": [
+   [
+    "SC-035",
+    "documente",
+    "Un modèle d'échocardiographie obtient les meilleurs scores sur des données externes ; test rétrospectif, sans bénéfice mesuré pour les patients."
+   ]
+  ],
+  "evenements": []
+ }
+]

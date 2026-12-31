@@ -127,7 +127,8 @@
    "MONDE-2026-12-31-QB2",
    "MONDE-2026-12-31-QB3",
    "MONDE-2026-12-31-QB4",
-   "MONDE-2026-12-31-QB5"
+   "MONDE-2026-12-31-QB5",
+   "MONDE-2026-12-31-QB6"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1159,6 +1160,14 @@
     "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
     "controle_des_passages": {
      "passage contre-relu (passe 31qb5, vague qb5)": 46
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "famille": "MONDE-2026-12-31-QB6",
+    "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
+    "controle_des_passages": {
+     "passage contre-relu (passe 31qb6, vague qb6)": 11
     }
    }
   ]
@@ -46625,6 +46634,162 @@
    "date_derniere_verification": "2026-12-31",
    "familles_de_veille": "MONDE-2026-12-31-QB5",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1763",
+   "titre": "AutoDNA : un laboratoire piloté par l'IA égale les rendements de synthèse d'ADN réglés par des experts et va 3,2 fois plus vite sur des protocoles simultanés",
+   "auteurs": "Mingyu Wu, Zhaoguo Wang, Jiabin Wang et al.",
+   "institutions": "Université Jiao Tong de Shanghai et partenaires",
+   "date_publication": "2026-11-04",
+   "url": "https://www.nature.com/articles/s41586-026-11228-6",
+   "doi": "",
+   "type": "article scientifique",
+   "langue": "en",
+   "perimetre_geographique": "Chine (expériences en laboratoire)",
+   "methodologie": "Système autonome évalué sur quatre applications d'ingénierie biomoléculaire (synthèse, stockage de données dans l'ADN, détection d'une mutation).",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Sur quatre applications, le système a égalé les rendements de synthèse enzymatique d'ADN optimisés par des experts, accéléré 3,2 fois l'exécution simultanée de protocoles, restitué exactement des données stockées dans l'ADN et identifié une mutation KRAS G13D. L'humain ne fait que la maintenance (réactifs, consommables).",
+   "limites_methodologiques": "Résumé seul lu. Démonstration par ses concepteurs, un seul laboratoire, quatre applications ; « égaler » les experts n'est pas les dépasser ; ni coût ni reproduction indépendante dans le résumé.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-081",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-QB6",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1764",
+   "titre": "CellGemma : des médicaments désignés par un modèle ouvert rendent en laboratoire des cellules tumorales résistantes vulnérables à des cellules CAR T (Google DeepMind)",
+   "auteurs": "Google DeepMind",
+   "institutions": "Google DeepMind et partenaires universitaires",
+   "date_publication": "2026-12-01",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "doi": "",
+   "type": "billet d'entreprise",
+   "langue": "en",
+   "perimetre_geographique": "International (laboratoire)",
+   "methodologie": "Criblage virtuel (près de 20 000 gènes, 15 000 médicaments) puis essais sur des lignées de cellules de cancer de la thyroïde en co-culture avec des cellules CAR T.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré en laboratoire] Plusieurs médicaments désignés par le modèle ont augmenté la protéine cible GPNMB ; les cellules tumorales prétraitées ont été éliminées par les cellules CAR T, qui seules n'y parvenaient pas. Le modèle est publié sous licence Apache 2.0.",
+   "limites_methodologiques": "Billet de l'entreprise qui publie le modèle ; preuve de concept sur lignées cellulaires, aucun animal ni patient ; pas de chiffres d'efficacité dans le billet ; l'article scientifique annoncé n'a pas été lu.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-036",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-QB6",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1765",
+   "titre": "PEINT : des variantes d'enzyme simulées par un modèle d'évolution des protéines gardent leur activité en laboratoire",
+   "auteurs": "Antoine Koehl, Sebastian Prillo, Yufan Cao, Matthew Liu, Junhao Xiong, Lillian Weng, David F. Savage, Yun S. Song",
+   "institutions": "Université de Californie à Berkeley",
+   "date_publication": "2026-12-02",
+   "url": "https://www.nature.com/articles/s41586-026-11370-1",
+   "doi": "",
+   "type": "article scientifique",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Modèle d'apprentissage profond entraîné sur des millions de séquences de protéines ; caractérisation expérimentale de variantes simulées d'anhydrase carbonique.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Des variantes d'anhydrase carbonique simulées par le modèle conservent une activité enzymatique ; le modèle reproduit mieux que les méthodes classiques des signatures de l'évolution naturelle.",
+   "limites_methodologiques": "Résumé seul lu. Validation expérimentale sur une famille d'enzymes ; conserver l'activité n'est pas l'améliorer ; aucune application démontrée.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-082",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-QB6",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1766",
+   "titre": "Cœur : dans un essai randomisé, guider les soins par l'analyse IA du scanner coronaire donne plus de certitude diagnostique et plus de traitements contre le cholestérol (PARAMOUNT, communiqué)",
+   "auteurs": "Cleerly",
+   "institutions": "Cleerly (communiqué Business Wire)",
+   "date_publication": "2026-11-07",
+   "url": "https://www.bastillepost.com/global/article/6336542-paramount-the-first-randomized-trial-of-ai-enabled-plaque-based-care-meets-primary-endpoint-in-late-breaking-results-at-aha-2026",
+   "doi": "",
+   "type": "communiqué",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (21 centres selon le communiqué)",
+   "methodologie": "Essai randomisé ouvert multicentrique, 530 patients symptomatiques, comparaison à la prise en charge guidée par test d'effort ; résultats préliminaires sur 523.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré, préliminaire] La prise en charge guidée par l'IA améliore la certitude diagnostique et conduit plus de patients à un traitement hypolipémiant, sans augmenter globalement les cathétérismes ni les revascularisations.",
+   "limites_methodologiques": "Communiqué du fabricant, repris par un site de presse ; non relu par des pairs (résultats complets attendus début 2027) ; essai ouvert ; aucun effet montré sur les infarctus ou la mortalité.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-035",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-QB6",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1767",
+   "titre": "Prévision météo : guider les modèles physiques par un modèle d'IA améliore la précision, jusqu'à 25 % dans le système du centre européen",
+   "auteurs": "Inna Polichtchouk (CEPMMT), Keith Williams (Met Office), Ron McTaggart-Cowan (ECCC) et al.",
+   "institutions": "CEPMMT, Met Office, Environnement et Changement climatique Canada",
+   "date_publication": "2026-12-11",
+   "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2026/nudging-weather-forecasting",
+   "doi": "",
+   "type": "billet scientifique",
+   "langue": "en",
+   "perimetre_geographique": "Europe, Royaume-Uni, Canada",
+   "methodologie": "Modèle physique ramené (« nudging ») vers les grandes échelles d'un modèle d'apprentissage automatique, comparé à la version sans guidage.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Au Met Office, guider un tiers des membres de l'ensemble améliore d'environ 3 % la précision globale ; guider tout l'ensemble au CEPMMT apporte jusqu'à 25 % ; le Canada constate une nette amélioration de son modèle déterministe mis en service en 2026.",
+   "limites_methodologiques": "Billet des centres eux-mêmes, sans relecture par des pairs ; gains dépendant des variables et échelles choisies ; la physique reste indispensable (détails locaux, extrêmes) ; effet sur les vies ou les dégâts non mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-009",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-QB6",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1768",
+   "titre": "Échocardiographie : un modèle d'IA dépasse de peu cinq modèles publics sur des données externes (EchoAlign, prépublication)",
+   "auteurs": "Ahmed Aly, Darya Taratynova, Lotfi Abdelkrim Mecharbat et al.",
+   "institutions": "MBZUAI (Abou Dhabi) et partenaires",
+   "date_publication": "2026-11-20",
+   "url": "https://arxiv.org/abs/2611.27517",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "International (159 centres d’entraînement, plus de 25 centres externes de test)",
+   "methodologie": "Entraînement sur 2,87 millions de vidéos et images de 159 centres ; test sur 0,47 million de vidéos de dix jeux externes.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] AUROC moyenne de 0,890 en classification (IC 95 % 0,881-0,897) et meilleur accord moyen pour le grade de sévérité (kappa pondéré 0,530), devant cinq modèles publics.",
+   "limites_methodologiques": "Prépublication ; test rétrospectif, aucun patient suivi ; avance faible ; accord de sévérité seulement modéré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-035",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-QB6",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -75430,6 +75595,42 @@
    "scenario": "SC-130",
    "lien": "documente",
    "explication": "Un accord collectif fixe une limite à l'usage de l'IA générative : pas de licenciement pour ce seul motif chez Courier."
+  },
+  {
+   "document": "DOC-VEI-1763",
+   "scenario": "SC-081",
+   "lien": "documente",
+   "explication": "Un laboratoire autonome piloté par l'IA égale les rendements réglés par des experts sur la synthèse d'ADN, avec une intervention humaine limitée à la maintenance ; un seul laboratoire, non reproduit."
+  },
+  {
+   "document": "DOC-VEI-1764",
+   "scenario": "SC-036",
+   "lien": "documente",
+   "explication": "Un modèle ouvert a désigné des médicaments qui, sur des lignées cellulaires, rendent des tumeurs résistantes vulnérables aux cellules CAR T ; aucun essai chez l'animal ou l'humain."
+  },
+  {
+   "document": "DOC-VEI-1765",
+   "scenario": "SC-082",
+   "lien": "documente",
+   "explication": "Un modèle d'IA simule des variantes d'enzyme qui restent actives en laboratoire ; une seule famille testée, sans amélioration ni application démontrée."
+  },
+  {
+   "document": "DOC-VEI-1766",
+   "scenario": "SC-035",
+   "lien": "documente",
+   "explication": "Un essai randomisé préliminaire, annoncé par le fabricant, montre qu'une analyse par IA du scanner coronaire précise le diagnostic et augmente la prévention ; aucun effet prouvé sur les événements cardiaques."
+  },
+  {
+   "document": "DOC-VEI-1767",
+   "scenario": "SC-009",
+   "lien": "nuance",
+   "explication": "L'IA améliore la prévision du temps surtout combinée aux modèles physiques, qui restent nécessaires pour les détails locaux et les extrêmes."
+  },
+  {
+   "document": "DOC-VEI-1768",
+   "scenario": "SC-035",
+   "lien": "documente",
+   "explication": "Un modèle d'échocardiographie obtient les meilleurs scores sur des données externes ; test rétrospectif, sans bénéfice mesuré pour les patients."
   }
  ],
  "acteurs_connaissances": [
