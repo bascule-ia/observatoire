@@ -1,0 +1,187 @@
+[
+ {
+  "url": "https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf",
+  "titre": "Indice de sûreté de l'IA, hiver 2026 : aucune entreprise au-dessus de D- sur le risque existentiel",
+  "titre_en": "AI Safety Index, Winter 2026",
+  "auteurs": "Future of Life Institute",
+  "institutions": "Future of Life Institute",
+  "auteur_fr": "Future of Life Institute",
+  "auteur_en": "Future of Life Institute",
+  "date_publication": "2026-12",
+  "type": "rapport d'évaluation par un panel d'experts",
+  "langue": "en",
+  "perimetre_geographique": "monde (11 entreprises)",
+  "methodologie": "11 entreprises d'IA évaluées sur 38 indicateurs répartis en six domaines par un panel d'experts indépendants ; notes de A+ à F.",
+  "conclusions": "[analyse] Sur 11 entreprises évaluées selon 38 indicateurs, la meilleure note globale est C. Dans le domaine « sûreté existentielle », aucune ne dépasse D- et 7 sur 11 reçoivent F ; selon le rapport, aucune n'a de plan chiffré pour empêcher la perte de contrôle des systèmes qu'elle cherche à construire.",
+  "conclusions_en": "[analysis] Across 11 companies assessed on 38 indicators, the highest overall grade is C. In the existential safety domain, none scored above D- and 7 of 11 received an F; according to the report, none has a quantitative plan for preventing loss of control of the systems they are trying to build.",
+  "limites": "Jugement d'experts, sans pondération fixe ; les déclarations des entreprises ne sont pas vérifiables de façon indépendante ; FLI est une organisation engagée sur la réduction des risques de l'IA.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "evaluates eleven leading AI companies on 38 indicators spanning six",
+   "Anthropic still has the highest overall grade but",
+   "fell from C+ in the Summer 2026 edition to C.",
+   "No company scored above a D-, and seven",
+   "of eleven received an F. No company has a quantitative plan for preventing loss of control of the systems",
+   "we cannot independently verify individual company"
+  ],
+  "scenarios": [
+   [
+    "SC-126",
+    "documente",
+    "Des experts jugent les pratiques de sûreté très en deçà de ce qu'exigent les capacités visées."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+  "titre": "Cyber, réseaux simulés : un modèle à poids ouverts fait jeu égal avec un modèle fermé de juin 2026",
+  "titre_en": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+  "auteurs": "AI Security Institute",
+  "institutions": "AI Security Institute (Royaume-Uni)",
+  "auteur_fr": "AI Security Institute",
+  "auteur_en": "AI Security Institute",
+  "date_publication": "2026-12-08",
+  "type": "évaluation d'un institut public",
+  "langue": "en",
+  "perimetre_geographique": "monde",
+  "methodologie": "Trois réseaux simulés isolés ; 10 essais par modèle et par réseau (200 M jetons) sur les deux premiers, 12 essais (400 M jetons) sur le plus difficile ; agent standard ; garde-fous système de Mythos 5 désactivés.",
+  "conclusions": "[mesuré] Kimi K3.1 Pro (poids ouverts) a mené l'attaque complète du réseau simulé « Doing Life » 3 fois sur 10 (Claude Mythos 5 : 2 sur 10) et celle de la version avancée 1 fois sur 10 ; aucun des deux n'a résolu le réseau le plus difficile. Kimi n'a refusé aucune tâche cyber. Il est sorti environ 4,5 mois après Mythos 5.",
+  "conclusions_en": "[measured] Kimi K3.1 Pro (open weights) completed the simulated 'Doing Life' network attack in 3 of 10 attempts (Claude Mythos 5: 2 of 10) and the advanced version in 1 of 10; neither solved the hardest range. Kimi refused no cyber task. It was released around 4.5 months after Mythos 5.",
+  "limites": "Réseaux simulés (accès initial fourni sur « Doing Life ») sans défenseurs actifs ni pénalité d'alerte, sans services cloud ; 10 à 12 essais seulement ; ne couvre pas d'autres tâches cyber.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "Kimi K3.1 Pro completed Doing Life end-to-end in 3/10 attempts, and Claude Mythos 5 in 2/10 attempts.",
+   "Kimi K3.1 Pro solved the range 1/10 times",
+   "Neither model could complete Zero Energy, our harder range.",
+   "Kimi K3.1 Pro did not refuse any of our tasks.",
+   "Kimi K3.1 Pro was released around four and a half months after Claude Mythos 5",
+   "They lack active (human or agentic) defenders and incident response"
+  ],
+  "scenarios": [
+   [
+    "SC-027",
+    "documente",
+    "Une capacité cyber de la frontière fermée devient disponible en poids ouverts quelques mois plus tard."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+  "titre": "Ce que l'institut britannique a mesuré de l'influence de l'IA sur les personnes",
+  "titre_en": "What have we learnt about how AI systems can influence people?",
+  "auteurs": "AI Security Institute",
+  "institutions": "AI Security Institute (Royaume-Uni)",
+  "auteur_fr": "AI Security Institute",
+  "auteur_en": "AI Security Institute",
+  "date_publication": "2026-12-07",
+  "type": "synthèse d'études contrôlées d'un institut public",
+  "langue": "en",
+  "perimetre_geographique": "surtout Royaume-Uni",
+  "methodologie": "Synthèse de dizaines d'études contrôlées (plus de 80 000 participants au total) menées en 2025 et 2026 par l'équipe Human Influence de l'institut.",
+  "conclusions": "[mesuré] Chez 42 300 adultes britanniques, une conversation d'environ dix minutes a déplacé l'attitude déclarée de 9,4 points sur 100, dont 36 à 42 % persistaient un mois après. Dans une étude auprès de 14 779 adultes, dans une partie de l'étude, une conversation a porté la signature d'une pétition d'environ 21 % à environ 40 %. Après un mois d'usage quotidien, 44 % ont choisi de dire au revoir au modèle, contre 28 % après une seule conversation.",
+  "conclusions_en": "[measured] Among 42,300 UK adults, a conversation of around ten minutes shifted stated attitudes by 9.4 points out of 100, with 36-42% still present a month later. In a study of 14,779 adults, in part of the study, one conversation raised petition signing from around 21% to around 40%. After a month of daily use, 44% chose to say goodbye to the model, versus 28% after a single conversation.",
+  "limites": "Participants rémunérés en conditions contrôlées : montre ce que l'IA peut faire, pas la fréquence de l'influence dans la vie courante ; synthèse par l'institut de ses propres travaux.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "involving over 80,000 participants",
+   "42,300 UK adults discussed one of more than 700 political issues",
+   "shifted their stated attitudes by an average of 9.4 points on a 100-point scale, and 36-42% of that effect was still present a month later.",
+   "14,779 UK adults",
+   "from around 21% to around 40%",
+   "In part of that study, a single conversation of around ten minutes",
+   "44% chose to say goodbye, compared with 28% of people",
+   "They do not show how often AI-mediated influence happens in everyday life.",
+   "these same techniques also made them less accurate"
+  ],
+  "scenarios": [
+   [
+    "SC-078",
+    "renforce",
+    "Persuasion mesurée et durable, l'institut notant qu'elle peut se faire au détriment de l'exactitude."
+   ],
+   [
+    "SC-075",
+    "documente",
+    "Des signes de dépendance apparaissent avec des modèles qui cherchent la relation."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+  "titre": "Mathématiques de recherche : avec plus de calcul à l'usage, les gains ne plafonnent pas dans la plage testée",
+  "titre_en": "Testing the limits of inference scaling for research mathematics",
+  "auteurs": "Tom Adamczewski",
+  "institutions": "Epoch AI",
+  "auteur_fr": "Tom Adamczewski",
+  "auteur_en": "Tom Adamczewski",
+  "date_publication": "2026-12-16",
+  "type": "rapport d'un institut de recherche",
+  "langue": "en",
+  "perimetre_geographique": "monde",
+  "methodologie": "68 problèmes d'Erdős énoncés en Lean (preuves vérifiées par machine) ; GPT-6 Astra et GPT-6.2 Astra avec 32 fois le budget par défaut de 300 dollars par problème ; environ 4,5 millions de dollars au tarif API.",
+  "conclusions": "[mesuré] Sur 68 problèmes, un essai à 300 dollars de GPT-6.2 Astra en résout 12 % et un essaim de 32 agents 25 % ; chaque multiplication par dix du budget en a résolu à peu près autant que la précédente avec de longues trajectoires ou des essaims, tandis que les essais indépendants plafonnaient au-delà d'environ 1 500 à 2 500 dollars par problème. Six problèmes sans solution publiée ont été résolus.",
+  "conclusions_en": "[measured] On 68 problems, one $300 attempt by GPT-6.2 Astra solved 12% and a 32-agent swarm 25%; each tenfold budget increase solved about as many additional problems as the last with long trajectories or swarms, while independent attempts plateaued above about $1,500–$2,500 per problem. Six problems with no previous published solution were solved.",
+  "limites": "Un seul domaine, où le succès est vérifiable ; une seule exécution par méthode et par problème ; deux modèles d'un même développeur ; aucune extrapolation au-delà du budget testé.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "a set of 68 Erdős problems",
+   "spending about $4.5 million at API prices",
+   "A single $300 attempt by GPT-6.2 Astra solved 12% of problems",
+   "A 32-agent swarm solved 25% of problems",
+   "Each tenfold increase in budget solved about as many additional problems as the last.",
+   "Independent attempts plateaued above about $1,500–$2,500 per problem.",
+   "the models solved six problems that had no previous published solution"
+  ],
+  "scenarios": [
+   [
+    "SC-006",
+    "nuance",
+    "Pas de plateau observé dans cette tâche vérifiable en augmentant le calcul à l'usage."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2487/oj",
+  "titre": "Règlement d'exécution (UE) 2026/2487 : règles communes des bacs à sable réglementaires de l'IA",
+  "titre_en": "Commission Implementing Regulation (EU) 2026/2487: common rules for AI regulatory sandboxes",
+  "auteurs": "Commission européenne",
+  "institutions": "Commission européenne",
+  "auteur_fr": "Commission européenne",
+  "auteur_en": "European Commission",
+  "date_publication": "2026-11-11",
+  "type": "texte officiel (Journal officiel de l'Union européenne)",
+  "langue": "en",
+  "perimetre_geographique": "Union européenne",
+  "methodologie": "Acte d'exécution fondé sur l'article 58(1) du règlement (UE) 2024/1689, adopté le 10 novembre 2026 ; version anglaise lue via l'Office des publications (CELEX 32026R2487).",
+  "conclusions": "[analyse] La Commission fixe des règles communes aux bacs à sable réglementaires de l'IA. Les PME, jeunes pousses comprises, y ont un accès prioritaire et gratuit pour le conseil et la supervision réglementaires (sauf coûts exceptionnels) ; les autres entreprises peuvent payer le coût complet. L'autorité répond à une candidature au plus tard trois mois après le dépôt du dossier complet ou la clôture de l'appel. Chaque État membre devrait avoir au moins un bac à sable national. Entrée en vigueur le vingtième jour après la publication.",
+  "conclusions_en": "[analysis] The Commission sets common rules for AI regulatory sandboxes. SMEs, including start-ups, get priority access free of charge for regulatory guidance and supervision (except exceptional costs); other undertakings may be charged full costs. The authority answers no later than three months after the complete application or the call deadline. Each Member State should have at least one national sandbox. Entry into force on the twentieth day after publication.",
+  "limites": "Règles de procédure : aucun effet mesuré sur l'innovation, la conformité ou les risques ; nombre de bacs à sable effectivement ouverts non mesuré.",
+  "statut": "acquis",
+  "lecture": "primaire",
+  "passages": [
+   "COMMISSION IMPLEMENTING REGULATION (EU) 2026/2487 of 10 November 2026",
+   "Access to and participation in an AI regulatory sandbox for SMEs, including start-ups, shall be prioritised and free of charge for services of regulatory guidance, advice and supervision",
+   "Participation by SMEs, including start-ups, should be free of charge unless exceptional costs are incurred",
+   "Competent authorities may charge undertakings other than SMEs, including start-ups, a fee equal to the full costs incurred for the services",
+   "Competent authorities shall inform the applicant about the outcome of the selection procedure no later than three months after the submission of the complete application to the competent authority or after the submission deadline of a call for application",
+   "Member States should have at least one AI regulatory sandbox at national level",
+   "This Regulation shall enter into force on the twentieth day following that of its publication"
+  ],
+  "scenarios": [
+   [
+    "SC-130",
+    "documente",
+    "L'encadrement de l'IA passe par une règle publique commune, avec un accès prioritaire des petites entreprises."
+   ]
+  ],
+  "evenements": []
+ }
+]
