@@ -97,7 +97,8 @@
    "MONDE-2026-12-31-S",
    "MONDE-2026-12-31-U",
    "MONDE-2026-12-31-V",
-   "MONDE-2026-12-31-W"
+   "MONDE-2026-12-31-W",
+   "MONDE-2026-12-31-X"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -889,6 +890,14 @@
     "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
     "controle_des_passages": {
      "passage contre-relu (passe 31u, vague u)": 14
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "famille": "MONDE-2026-12-31-X",
+    "objet": "Lot du 31/12/2026 : pièces neuves contre-relues.",
+    "controle_des_passages": {
+     "passage contre-relu (passe 31u, vague u)": 4
     }
    }
   ]
@@ -40465,6 +40474,58 @@
    "date_derniere_verification": "2026-12-31",
    "familles_de_veille": "MONDE-2026-12-31-W",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1537",
+   "titre": "Avec l'aide d'une IA, neuf médecins généralistes suivent mieux les recommandations sur des cas de test (prépublication de Google)",
+   "auteurs": "Teya Bergamaschi, Bijal Rajput, Akshay Goel et al. (dont Anil Palepu)",
+   "institutions": "Google Research ; NYU Grossman School of Medicine",
+   "date_publication": "2026-11-20",
+   "url": "https://arxiv.org/abs/2611.27007",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Non précisé dans le résumé",
+   "methodologie": "Scénarios cliniques générés automatiquement à partir de 436 monographies BMJ Best Practice ; étude auprès de 9 médecins généralistes sur 200 scénarios écrits : chaque médecin rédige un plan sans IA, puis peut le revoir après avoir lu la recommandation de l'IA (modèle Gemini) ; plans notés par un correcteur automatique calibré par des cliniciens.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré sur scénarios] Sur 200 scénarios, l'aide de l'IA fait passer le respect des recommandations de 50,5 % à 70,0 % chez 9 médecins généralistes, surtout grâce à moins d'omissions cliniques.",
+   "limites_methodologiques": "Prépublication non relue par des pairs ; neuf médecins, un seul par scénario ; pas de groupe témoin revoyant son plan sans IA, donc une partie du gain peut venir de la relecture elle-même ; scénarios écrits et non de vrais patients, donc aucun effet sur la santé mesuré ; notation automatique ; étude financée par Alphabet, auteurs surtout de Google évaluant des modèles de Google ; article lu en partie seulement.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-035",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-X",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1538",
+   "titre": "Corée : parmi les technologies récentes déclarées par les entreprises d'au moins 50 salariés, la part de l'IA passe de 18,7 à 27,3 % et devance le cloud (enquête officielle 2025)",
+   "auteurs": "국가데이터처 (ministère des données et des statistiques de Corée), 기업통계팀",
+   "institutions": "National Data Agency (국가데이터처), République de Corée",
+   "date_publication": "2026-12-17",
+   "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291539",
+   "doi": "",
+   "type": "statistique officielle",
+   "langue": "ko",
+   "perimetre_geographique": "Corée du Sud (sociétés d'au moins 50 salariés permanents et 300 millions de wons de capital, avec extensions pour certains services)",
+   "methodologie": "Enquête annuelle sur l'activité des entreprises, résultats provisoires 2025, 15 254 entreprises ; question à réponses multiples sur les technologies de la « 4e révolution industrielle » développées ou utilisées. Les chiffres viennent du communiqué officiel en PDF joint à la page.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] En 2025, 4 235 entreprises sur 15 254 (27,8 %, contre 22,8 % en 2024) développent ou utilisent au moins une de ces technologies. L'IA représente 27,3 % des réponses sur les technologies citées (18,7 % en 2024), devant le cloud (21,6 %) et les mégadonnées (14,5 %).",
+   "limites_methodologiques": "27,3 % est la part de l'IA dans les réponses sur les technologies (réponses multiples, total 100), PAS la part des entreprises qui utilisent l'IA. Petites entreprises exclues. Résultats provisoires (définitifs en avril 2027). Aucun effet sur l'emploi, les salaires ou la productivité n'est mesuré ; agents d'IA non distingués. Page du centre d'information du KDI qui rediffuse le communiqué officiel.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-021",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2026-12-31",
+   "familles_de_veille": "MONDE-2026-12-31-X",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -68022,6 +68083,18 @@
    "scenario": "SC-146",
    "lien": "nuance",
    "explication": "Au Bangladesh, l'usage des assistants de code s'accompagne de craintes déclarées sur la maintenance et la compréhension."
+  },
+  {
+   "document": "DOC-VEI-1537",
+   "scenario": "SC-035",
+   "lien": "documente",
+   "explication": "Aide à la décision clinique mesurée sur des scénarios de test, pas sur des patients ; ne mesure pas la personnalisation."
+  },
+  {
+   "document": "DOC-VEI-1538",
+   "scenario": "SC-021",
+   "lien": "documente",
+   "explication": "Diffusion de l'IA dans les entreprises coréennes d'au moins 50 salariés ; ne mesure ni les agents ni le remplacement d'applications."
   }
  ],
  "acteurs_connaissances": [
