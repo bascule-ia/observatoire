@@ -1,0 +1,394 @@
+[
+ {
+  "url": "https://arxiv.org/abs/2610.20519",
+  "titre": "Chaleurs record : des modèles météo d'IA probabilistes font mieux que l'ensemble physique du Centre européen",
+  "titre_en": "Probabilistic AI models outperform numerical weather prediction models on record breaking heat extremes",
+  "auteurs": "Jakob Benjamin Wessel, Fiona Spuler, Christopher A. T. Ferro, Marlene Kretschmer, Sebastian Sippel",
+  "institutions": "Université de Leipzig ; ScaDS.AI ; Université d'Exeter",
+  "auteur_fr": "une équipe des universités de Leipzig et d'Exeter",
+  "auteur_en": "a team from the universities of Leipzig and Exeter",
+  "date_publication": "2026-10-14",
+  "type": "prépublication",
+  "langue": "anglais",
+  "perimetre_geographique": "Monde (terres émergées)",
+  "methodologie": "Vérification de prévisions opérationnelles de l'année 2022, à 12-120 h d'échéance, sur la température à 2 m : deux modèles d'IA probabilistes (GenCast/WeatherGen, WeatherNext2) contre l'ensemble IFS brut et post-traité ; contrôle avec des observations de stations.",
+  "conclusions": "[mesuré] Pour les chaleurs extrêmes, records compris, les deux modèles d'IA probabilistes font mieux que l'ensemble physique IFS, brut ou post-traité, dans toutes les régions et à toutes les échéances examinées (12 à 120 h). Les auteurs attribuent une bonne part des faiblesses signalées ailleurs au choix de la méthode de vérification.",
+  "conclusions_en": "[mesuré] For heat extremes, including records, both probabilistic AI models outperform the raw and post-processed IFS physics-based ensemble in all regions and at all lead times examined (12 to 120 h). The authors attribute much of the weakness reported elsewhere to verification choices.",
+  "limites": "Prépublication non relue ; une seule année (2022) et une seule variable ; ne dit rien des cyclones ni des pluies extrêmes ; configuration 2022 de l'IFS ; jeux de données de Google utilisés.",
+  "lecture": "primaire",
+  "passages": [
+   "show that they clearly outperform the ECMWF",
+   "we analyse a single year of operational forecasts"
+  ],
+  "scenarios": [
+   [
+    "SC-009",
+    "nuance",
+    "Sur les chaleurs record, la faiblesse attribuée à l'IA hors de son entraînement ne se retrouve pas en vérification probabiliste ; cela ne prouve pas une compréhension physique."
+   ]
+  ],
+  "statut": "acquis (lu en entier)",
+  "evenements": []
+ },
+ {
+  "url": "https://gmd.copernicus.org/articles/19/10651/2026/",
+  "titre": "Pluies extrêmes : un modèle d'IA comparé à un modèle physique à haute résolution, résultat partagé selon l'échéance",
+  "titre_en": "Evaluating extreme precipitation forecasts: a threshold-weighted, spatial verification approach for comparing an AI weather prediction model against a high-resolution NWP model",
+  "auteurs": "Nicholas Loveday, Tracy Hertneky",
+  "institutions": "Bureau of Meteorology (Australie) ; NSF NCAR (États-Unis)",
+  "auteur_fr": "le service météo australien et le centre américain NCAR",
+  "auteur_en": "Australia's Bureau of Meteorology and the US NCAR",
+  "date_publication": "2026-11-10",
+  "type": "article évalué par les pairs",
+  "langue": "anglais",
+  "perimetre_geographique": "États-Unis (domaine du modèle HRRR)",
+  "methodologie": "Comparaison des prévisions de pluie sur 6 h de GraphCast-GFS et du modèle physique HRRR, avec des scores propres pondérés par seuil et un voisinage spatial, contre des pluviomètres.",
+  "conclusions": "[mesuré] À surface de voisinage comparable, HRRR (physique, haute résolution) fait mieux que GraphCast-GFS à toutes les échéances en moyenne (CRPS), mais sur les pluies extrêmes seulement aux courtes échéances. GraphCast-GFS sous-estime les fortes pluies par rapport aux pluviomètres.",
+  "conclusions_en": "[mesuré] With comparable neighbourhood sizes, the high-resolution physics model HRRR beats GraphCast-GFS at all lead times on CRPS, but on extreme precipitation only at short lead times. GraphCast-GFS under-forecasts heavy precipitation against rain gauges.",
+  "limites": "Comparaison de résolutions natives différentes ; les auteurs disent qu'elle ne désigne pas un modèle supérieur pour tous les usages ; un seul modèle d'IA.",
+  "lecture": "primaire",
+  "passages": [
+   "HRRR consistently outperformed GraphCast-GFS across all lead times as measured by CRPS.",
+   "HRRR only outperformed GraphCast-GFS at short lead times.",
+   "GraphCast-GFS forecasts of heavy precipitation showed an under-forecast bias when evaluated against rain gauge data."
+  ],
+  "scenarios": [
+   [
+    "SC-009",
+    "nuance",
+    "L'IA météo reste en retrait en moyenne et sous-estime les fortes pluies, mais tient la comparaison sur les extrêmes au-delà des courtes échéances."
+   ]
+  ],
+  "statut": "acquis (lu en entier)",
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.18038",
+  "titre": "FarmerChat : environ 60 % des utilisateurs ne reviennent pas dans la semaine",
+  "titre_en": "Context-Guided Churn Prediction: Explainable Farmer Engagement in Agricultural Chatbots",
+  "auteurs": "Yuchen Dou, Modhumonty Das, Jona Repishti, Xiang Lorraine Li, Fei Fang, Zheyuan Ryan Shi",
+  "institutions": "Université de Pittsburgh ; Digital Green ; Université Carnegie Mellon",
+  "auteur_fr": "des chercheurs de Pittsburgh et Carnegie Mellon avec Digital Green",
+  "auteur_en": "researchers from Pittsburgh and Carnegie Mellon with Digital Green",
+  "date_publication": "2026-12-11",
+  "type": "prépublication",
+  "langue": "anglais",
+  "perimetre_geographique": "Afrique ; Inde (utilisateurs de FarmerChat)",
+  "methodologie": "Journaux d'usage de 2024 à début 2025 (140 562 paires question-réponse) du conseiller agricole FarmerChat ; taux de non-retour par fenêtre et modèle de prédiction de l'abandon.",
+  "conclusions": "[mesuré] Environ 60 % des utilisateurs ne reviennent pas dans la semaine suivant leur dernière session et environ 50 % jamais dans les quatre semaines ; la rétention est d'environ 16 % à un jour.",
+  "conclusions_en": "[mesuré] About 60% of users do not return within the first week after their last session and about 50% never return within four weeks; 1-day retention is about 16%.",
+  "limites": "Données antérieures à la version 2 de l'application ; coécrit avec l'opérateur ; non-retour mesuré dans l'application, ce qui ne dit pas si le conseil a été appliqué ; le gain de rétention annoncé par le modèle est une projection.",
+  "lecture": "primaire",
+  "passages": [
+   "About 60% of the users do not return",
+   "to the chatbot within the first week after their last session, and"
+  ],
+  "scenarios": [
+   [
+    "SC-135",
+    "nuance",
+    "Un grand service de conseil agricole par IA perd une large part de ses utilisateurs après peu d'échanges : la diffusion n'est pas l'usage durable."
+   ]
+  ],
+  "statut": "acquis (lu en entier)",
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/abs/2610.39846",
+  "titre": "Énergie par tâche d'IA : de 0,34 Wh pour une réponse courte à 150 Wh pour une tâche confiée à un agent (estimations harmonisées)",
+  "titre_en": "TokWatt: an open, boundary-annotated database of AI inference energy, from chat answers to agents",
+  "auteurs": "Abderaouf Bahi",
+  "institutions": "LIMA Lab, Université Chadli Bendjedid (Algérie)",
+  "auteur_fr": "un chercheur de l'université d'El Tarf (Algérie)",
+  "auteur_en": "a researcher at the University of El Tarf (Algeria)",
+  "date_publication": "2026-10-29",
+  "type": "prépublication",
+  "langue": "anglais",
+  "perimetre_geographique": "Monde",
+  "methodologie": "Base ouverte de 134 estimations publiées (13 sources, 2023-2026), ramenées à un même périmètre serveur et centre de données ; pas de nouvelle mesure.",
+  "conclusions": "[jugement] Valeurs de référence harmonisées : 0,34 Wh pour une réponse courte (intervalle 0,16–0,99), 4,7 Wh pour une réponse avec raisonnement, 124 Wh pour une courte vidéo, 150 Wh pour une tâche confiée à un agent de code.",
+  "conclusions_en": "[jugement] Harmonised reference values: 0.34 Wh for a short chat answer (range 0.16–0.99), 4.7 Wh for a reasoning answer, 124 Wh for a short video clip, 150 Wh for one task delegated to a coding agent.",
+  "limites": "Auteur unique, non relu ; sources en anglais non systématiques ; 12 des 19 valeurs reposent sur une seule source ; les valeurs d'agents viennent des journaux de deux personnes ; hors serveurs au repos et fabrication.",
+  "lecture": "primaire",
+  "passages": [
+   "0.34 Wh for a short chat",
+   "The database is a curated selection of English-language sources"
+  ],
+  "scenarios": [
+   [
+    "SC-055",
+    "nuance",
+    "Une réponse courte coûte peu ; les tâches d'agents coûtent des centaines de fois plus, avec des données encore très fragiles."
+   ]
+  ],
+  "statut": "acquis (lu en entier)",
+  "evenements": []
+ },
+ {
+  "url": "https://www.segye.com/newsView/20261221501091",
+  "titre": "AI 쓸수록 생산성 뛰는데 청년 일자리는 '뚝'…'숙련 사다리' 흔들",
+  "titre_en": "South Korea: under-30 employment in high-AI-exposure occupations fell 13.4% from 2022 to 2025, versus 7.5% in zero-exposure occupations (KEIS)",
+  "auteurs": "세계일보 (article) ; analyse : 한국고용정보원",
+  "institutions": "Segye Ilbo ; Korea Employment Information Service (KEIS, 한국고용정보원), publication « 고용이슈 », été 2026",
+  "auteur_fr": "le quotidien Segye Ilbo",
+  "auteur_en": "the Segye Ilbo newspaper",
+  "date_publication": "2026-12-21",
+  "type": "article de presse",
+  "langue": "coréen",
+  "perimetre_geographique": "Corée du Sud",
+  "methodologie": "Données de l'assurance emploi 2022-2025 croisées avec l'indice d'exposition des métiers d'Anthropic, transposé à la nomenclature coréenne (d'après le journal).",
+  "conclusions": "[mesuré] Les moins de 30 ans employés dans les métiers très exposés à l'IA passent de 1 197 000 (2022) à 1 037 000 (2025), soit -160 000 (-13,4 %). Dans les métiers sans exposition : de 915 000 à 846 000, soit -69 000 (-7,5 %). La part causale de l'IA n'est pas établie.",
+  "conclusions_en": "[mesuré] Under-30 workers in high-AI-exposure occupations fell from 1,197,000 (2022) to 1,037,000 (2025), -160,000 (-13.4%); in zero-exposure occupations from 915,000 to 846,000, -69,000 (-7.5%). AI's causal share is not established.",
+  "limites": "Lu via la presse, publication KEIS non consultée ; la baisse avait commencé avant ChatGPT (-54 000 en 2021-2022) et la démographie joue ; indice d'exposition étranger transposé.",
+  "lecture": "secondaire",
+  "passages": [
+   "AI 고노출 직업의 30세 미만 취업자는 2022년 119만 7000명에서 2025년 103만 7000명으로 3년 새 16만 명(13.4%) 줄었다.",
+   "같은 기간 AI 노출이 없는 직업은 91만 5000명에서 84만 6000명으로 6만 9000명(7.5%) 줄었다.",
+   "다만 청년의 일자리 감소가 AI 때문인지, 청년 인구의 감소 때문인지는 아직 가려지지 않았다."
+  ],
+  "scenarios": [
+   [
+    "SC-112",
+    "nuance",
+    "Recul des jeunes plus fort dans les métiers exposés, mais antérieur en partie à ChatGPT et non attribué à l'IA."
+   ]
+  ],
+  "statut": "acquis (lu en entier)",
+  "evenements": []
+ },
+ {
+  "url": "https://www.deccanchronicle.com/amp/technology/india-tops-apac-in-ai-use-at-work-96-of-employees-use-it-regularly-bcg-2007557",
+  "titre": "India Tops APAC in AI Use at Work, 96% of Employees Use It Regularly: BCG",
+  "titre_en": "BCG APAC survey: 96% of surveyed employees in India use AI regularly and report saving 15 hours a week (regional average 9.4)",
+  "auteurs": "PTI",
+  "institutions": "Boston Consulting Group (BCG) ; dépêche PTI reprise par Deccan Chronicle",
+  "auteur_fr": "le cabinet BCG",
+  "auteur_en": "BCG",
+  "date_publication": "2026-11-24",
+  "type": "article de presse",
+  "langue": "anglais",
+  "perimetre_geographique": "Asie-Pacifique (neuf pays dont Inde, Chine, Japon, Corée du Sud)",
+  "methodologie": "Enquête déclarative auprès de 6 349 salariés de neuf marchés, dont 882 en Inde (rapport « For Asia-Pacific, Strategic Clarity Is the Key to Value »).",
+  "conclusions": "[déclaratif] 96 % des salariés interrogés en Inde utilisent l'IA chaque jour ou deux à trois fois par semaine (85 % en Asie-Pacifique) et disent gagner 15 heures par semaine (9,4 dans la région). 61 % disent consacrer ce temps à des tâches stratégiques supplémentaires (44 % dans la région, 37 % en Chine). 20 % seulement ont une vision stratégique claire de l'IA dans la région (38 % en Inde).",
+  "conclusions_en": "[déclaratif] 96% of surveyed employees in India use AI daily or two to three times a week (85% across APAC) and report saving 15 hours a week (9.4 regional). 61% say they use the time for additional strategic tasks (44% APAC, 37% China). Only 20% across APAC report strong strategic clarity on AI (38% in India).",
+  "limites": "Heures gagnées autodéclarées, non mesurées ; enquête d'un cabinet de conseil ; rapport BCG non lu (accès refusé), lu via PTI.",
+  "lecture": "secondaire",
+  "passages": [
+   "As many as 96 per cent of employees in India use artificial intelligence (AI) daily or two to three times a week, the highest among nine Asia-Pacific markets, saving an average of 15 hours a week",
+   "The 15 hours a week saved by Indian employees compares with a regional average of 9.4 hours",
+   "The findings are based on BCG's second annual APAC AI at Work survey of 6,349 employees across nine markets"
+  ],
+  "scenarios": [
+   [
+    "SC-118",
+    "nuance",
+    "Gains de temps déclarés élevés, sans mesure de productivité."
+   ]
+  ],
+  "statut": "acquis (lu en entier)",
+  "evenements": []
+ },
+ {
+  "url": "https://news.mynavi.jp/techplus/article/20261207-5502991/",
+  "titre": "オプティム、生成AIで退院サマリー作成時間を71.7％削減 - 織田病院で確認",
+  "titre_en": "Japan: at one hospital, generative AI cut one doctor's average discharge-summary writing time from 7m37s to 2m9s (vendor measurement)",
+  "auteurs": "TECH+ (article) ; mesure : OPTiM",
+  "institutions": "OPTiM (éditeur) ; 織田病院 (hôpital Oda, Saga) ; TECH+",
+  "auteur_fr": "l'éditeur OPTiM, repris par TECH+",
+  "auteur_en": "the vendor OPTiM, as reported by TECH+",
+  "date_publication": "2026-12-07",
+  "type": "article de presse",
+  "langue": "japonais",
+  "perimetre_geographique": "Japon (un hôpital)",
+  "methodologie": "Comparaison avant/après pour un même médecin : 1er-17 juin 2026 contre 18 juin-3 août 2026, d'après les enregistrements de l'hôpital, compilés par l'éditeur.",
+  "conclusions": "[mesuré] Temps moyen par résumé de sortie : 7 min 37 s avant, 2 min 9 s avec l'outil, soit 5 min 28 s de moins (-71,7 %). Qualité des documents et effet sur les soins : non mesurés.",
+  "conclusions_en": "[mesuré] Average time per discharge summary: 7m37s before, 2m9s with the tool, 5m28s less (-71.7%). Document quality and care outcomes: not measured.",
+  "limites": "Un seul médecin, un seul hôpital, sans groupe témoin ; mesure compilée par le vendeur de l'outil.",
+  "lecture": "secondaire",
+  "passages": [
+   "退院サマリーの作成時間を71.7％削減する効果を確認した",
+   "同機能を使用した退院サマリー1件当たりの平均作成時間は2分9秒。同じ医師による使用前の平均作成時間は7分37秒"
+  ],
+  "scenarios": [
+   [
+    "SC-118",
+    "nuance",
+    "Gain de temps sur une tâche, mesuré sur un seul médecin par le vendeur."
+   ]
+  ],
+  "statut": "acquis (lu en entier)",
+  "evenements": []
+ },
+ {
+  "statut": "acquis (lu en entier)",
+  "evenements": [],
+  "url": "https://www.protothema.gr/files/2026-11-18/%CF%83%CF%85%CE%BD%CE%B5%CE%B4%CF%81%CE%B9%CE%BF_marc-%CE%B5%CE%BB%CF%83%CE%B5%CE%BA%CE%B5%CE%BA_%CE%B5%CF%81%CE%B5%CF%85%CE%BD%CE%B1_%CE%B5%CF%81%CE%B3%CE%B1%CE%B6%CE%BF%CE%BC%CE%B5%CE%BD%CE%BF%CE%B9_%CF%84%CE%BD__%CE%BD%CE%BF%CE%B5%CE%BC_%CE%BC2026.pdf",
+  "titre": "Ο εργαζόμενος μπροστά στην Τεχνητή Νοημοσύνη: «Από την αυτομάθηση στη δεξιότητα»",
+  "titre_en": "Greece: how private-sector workers use, learn and view AI at work (MARC survey for ELSEKEK)",
+  "auteurs": "MARC A.E.",
+  "institutions": "MARC A.E. ; commanditaire : ΕΛΣΕΚΕΚ ; document diffusé par protothema.gr",
+  "auteur_fr": "l'institut MARC (pour l'ELSEKEK)",
+  "auteur_en": "the MARC institute (for ELSEKEK)",
+  "date_publication": "2026-11-18",
+  "type": "rapport d'enquête",
+  "langue": "grec",
+  "perimetre_geographique": "Grèce",
+  "methodologie": "1 006 salariés et indépendants du secteur privé, 18 ans et plus ; téléphone (302) et web (704), quotas, 14-26 octobre 2026 ; erreur maximale annoncée ±3,1 %.",
+  "conclusions": "[déclaratif] 82 % disent utiliser l'IA au travail, même rarement (61 % au moins une fois par semaine). Parmi les utilisateurs, 75,6 % jugent la qualité de leur travail meilleure. 32,8 % de l'échantillon s'inquiètent beaucoup ou assez pour leur poste à cinq ans, 65,7 % peu ou pas. 35,4 % des salariés se sont vu proposer une formation à l'IA par l'employeur en deux ans.",
+  "conclusions_en": "[déclaratif] 82% say they use AI at work, even rarely (61% at least weekly). Among users, 75.6% say the quality of their work is better. 32.8% of the sample are very or fairly worried about their job over five years, 65.7% little or not at all. 35.4% of employees were offered AI training by their employer in the past two years.",
+  "limites": "Déclarations ; échantillon par quotas, majoritairement en ligne ; comparaison avec 2024 reconstituée de mémoire ; qualité du travail auto-évaluée ; aucun effet mesuré sur salaires ou emploi. La date retenue est celle du dossier de mise en ligne (18 novembre).",
+  "lecture": "primaire",
+  "passages": [
+   "Πολύ & αρκετά: 32.8%",
+   "Τους προσφέρθηκε: 35.4%",
+   "Καλύτερη: 75.6%"
+  ],
+  "scenarios": [
+   [
+    "SC-118",
+    "nuance",
+    "Gains de qualité déclarés par les utilisateurs grecs, sans mesure de productivité ni d'emploi."
+   ],
+   [
+    "SC-117",
+    "nuance",
+    "Un tiers des travailleurs interrogés s'inquiète pour son poste ; c'est une perception, pas une transformation observée."
+   ]
+  ]
+ },
+ {
+  "statut": "acquis (lu en entier)",
+  "evenements": [],
+  "url": "https://csu.gov.cz/produkty/nastroje-ai-v-cesku-vyuziva-jiz-temer-60-lidi",
+  "titre": "Nástroje AI v Česku využívá již téměř 60 % lidí",
+  "titre_en": "Czechia 2026: nearly 60% use AI; a third of people in work use it for work",
+  "auteurs": "Český statistický úřad",
+  "institutions": "Office statistique tchèque (ČSÚ)",
+  "auteur_fr": "l'office statistique tchèque (ČSÚ)",
+  "auteur_en": "the Czech Statistical Office (CZSO)",
+  "date_publication": "2026-11-24",
+  "type": "publication statistique officielle",
+  "langue": "tchèque",
+  "perimetre_geographique": "Tchéquie",
+  "methodologie": "Enquête annuelle 2026 sur l'usage des technologies par les ménages et les personnes (16 ans et plus) ; taille d'échantillon non indiquée dans le communiqué.",
+  "conclusions": "[officiel] Un tiers des personnes en emploi utilise l'IA pour le travail : 31 % des salariés, 46 % des entrepreneurs ; 63 % des diplômés du supérieur en emploi contre 14 % des actifs ayant une instruction de base (usage de l'IA). Effets sur le travail : non mesuré.",
+  "conclusions_en": "[officiel] A third of people in work use AI for work: 31% of employees, 46% of the self-employed; 63% of employed university graduates versus 14% of workers with basic education (use of AI). Effects on work: not measured.",
+  "limites": "Usage déclaré ; le communiqué ne dit pas clairement si l'écart 63 %/14 % porte sur tout usage ou sur l'usage professionnel ; ni fréquence ni effet.",
+  "lecture": "primaire",
+  "passages": [
+   "Pro pracovní účely používá umělou inteligenci třetina zaměstnaných. Z podnikajících osob je to 46 %, ze zaměstnanců pak 31 %.",
+   "Z vysokoškolsky vzdělaných používalo AI 63 % zaměstnaných, v případě pracujících se základním vzděláním to bylo 14 %."
+  ],
+  "scenarios": [
+   [
+    "SC-118",
+    "nuance",
+    "Diffusion au travail mesurée chez les personnes : un tiers des actifs, très inégale selon le diplôme ; aucun effet mesuré."
+   ]
+  ]
+ },
+ {
+  "statut": "acquis (lu en entier)",
+  "evenements": [],
+  "url": "https://lavoce.info/archives/116889/il-consenso-verso-lia-dipende-da-chi-investe-in-capitale/",
+  "titre": "Il consenso verso l’IA dipende da chi investe in capitale",
+  "titre_en": "Support for AI depends on who owns capital: a model of real wages and households in the US and euro area",
+  "auteurs": "Luigi Maria Briglia, Ralph Luetticke, Łukasz Rachel",
+  "institutions": "Université de Tübingen ; University College London ; publié par lavoce.info",
+  "auteur_fr": "les économistes Briglia, Luetticke et Rachel",
+  "auteur_en": "economists Briglia, Luetticke and Rachel",
+  "date_publication": "2026-12-29",
+  "type": "article de chercheurs (modèle)",
+  "langue": "italien",
+  "perimetre_geographique": "Zone euro (dix pays pour les données) ; États-Unis",
+  "methodologie": "Modèle stylisé calibré avec des données d'enquêtes sur le patrimoine des ménages (dont HFCS) : la part des tâches automatisables augmente de dix points, substitution uniforme dans le scénario de base.",
+  "conclusions": "[modélisé] Dans le scénario de base, le PIB est plus haut d'environ 10 % après dix ans, mais seuls 38,7 % des ménages américains et 32 % de ceux de la zone euro y gagnent ; les salaires réels baissent et ne retrouvent leur niveau initial qu'après 28 ans et demi (États-Unis) et 41 ans (zone euro). Une taxe de 10 % sur l'usage des machines redistribuée à parts égales réduit le gain de PIB d'environ 28 % mais est préférée par 90,9 % et 84,5 % des ménages.",
+  "conclusions_en": "[modélisé] In the baseline, GDP is about 10% higher after ten years, but only 38.7% of US and 32% of euro-area households gain; real wages fall and only return to their initial level after 28.5 years (US) and 41 years (euro area). A 10% tax on machine use rebated equally cuts the GDP gain by about 28% but is preferred by 90.9% and 84.5% of households.",
+  "limites": "Résultats d'un modèle, non d'observations ; choc d'automatisation supposé ; les gagnants dépendent fortement de qui est remplacé (hauts ou bas salaires) ; article de vulgarisation, travail sous-jacent non lu.",
+  "lecture": "primaire",
+  "passages": [
+   "Dopo dieci anni, il Pil è più alto di circa il 10 per cento. Eppure, ci guadagnano solo il 38,7 per cento delle famiglie statunitensi e il 32 per cento di quelle dell’area euro.",
+   "Tornano al livello iniziale dopo 28 anni e mezzo negli Usa e dopo 41 nell’area euro"
+  ],
+  "scenarios": [
+   [
+    "SC-016",
+    "renforce",
+    "Dans le modèle, le gain va d'abord aux détenteurs de capital déjà installé."
+   ],
+   [
+    "SC-019",
+    "nuance",
+    "Baisse durable des salaires réels dans le modèle alors que le PIB monte ; la demande n'est pas l'objet principal."
+   ]
+  ]
+ },
+ {
+  "statut": "acquis (lu en entier)",
+  "evenements": [],
+  "url": "https://www.etla.fi/ajankohtaista/tyoviikon-lyhentaminen-ei-suojaa-tekoalyn-vaikutuksilta/",
+  "titre": "Työviikon lyhentäminen ei suojaa tekoälyn vaikutuksilta",
+  "titre_en": "Finland (Etla column): a shorter working week does not protect against AI's effects",
+  "auteurs": "Antti Kauhanen",
+  "institutions": "Etla (institut de recherche économique finlandais) ; tribune parue d'abord dans Helsingin Sanomat",
+  "auteur_fr": "l'économiste Antti Kauhanen (Etla)",
+  "auteur_en": "economist Antti Kauhanen (Etla)",
+  "date_publication": "2026-11-05",
+  "type": "tribune de chercheur",
+  "langue": "finnois",
+  "perimetre_geographique": "Finlande",
+  "methodologie": "Argumentation économique ; pas de données nouvelles.",
+  "conclusions": "[jugement] Les effets de l'IA sur l'emploi sont restés faibles jusqu'ici ; réduire le temps de travail sans baisser le salaire mensuel renchérit l'heure et, sans hausse équivalente de productivité, détruirait plus d'emplois. Il faut plutôt réorganiser le travail et renforcer les compétences.",
+  "conclusions_en": "[jugement] AI's employment effects have so far been small; cutting working time without cutting monthly pay raises hourly costs and, without matching productivity growth, would destroy more jobs. Better to redesign work and build skills.",
+  "limites": "Opinion d'un chercheur, sans estimation propre ; ne traite pas d'un scénario où les gains de productivité seraient élevés et partagés.",
+  "lecture": "primaire",
+  "passages": [
+   "Tekoälyn vaikutukset työllisyyteen ovat toistaiseksi olleet vähäisiä, eikä teknologian nopeakaan kehitys tarkoita äkillistä työmarkkinamurrosta.",
+   "Työajan lyhentäminen kuukausipalkkaa alentamatta nostaa tuntikustannuksia."
+  ],
+  "scenarios": [
+   [
+    "SC-014",
+    "fragilise",
+    "Avis argumenté contre la réduction du temps de travail comme réponse à l'IA ; pas une preuve empirique."
+   ],
+   [
+    "SC-129",
+    "documente",
+    "Un chercheur finlandais juge les effets sur l'emploi encore faibles."
+   ]
+  ]
+ },
+ {
+  "statut": "acquis (lu en entier)",
+  "evenements": [],
+  "url": "https://www.digi.no/kunstig-intelligens/seks-av-ti-unge-er-urolige-over-ki-i-ekspressfart/7198218",
+  "titre": "Seks av ti unge er urolige over KI i ekspressfart",
+  "titre_en": "Norway: six in ten young people worry about the speed of AI (NHO youth barometer)",
+  "auteurs": "NTB (reprise digi.no)",
+  "institutions": "digi.no ; enquête : Opinion pour la confédération patronale NHO",
+  "auteur_fr": "le site digi.no (enquête de la NHO)",
+  "auteur_en": "the news site digi.no (NHO survey)",
+  "date_publication": "2026-12-28",
+  "type": "article de presse",
+  "langue": "norvégien",
+  "perimetre_geographique": "Norvège",
+  "methodologie": "Enquête web d'Opinion pour la NHO auprès de 1 017 jeunes de 15 à 29 ans, à l'automne 2026 ; marge d'erreur 3 points.",
+  "conclusions": "[déclaratif] 60 % se disent inquiets de la vitesse du développement de l'IA ; 23 % croient qu'elle créera plus d'emplois intéressants (environ 40 % deux ans plus tôt) ; neuf sur dix utilisent activement ces outils, mais 5 à 10 % seulement l'ont appris au travail et 17 % à l'école ou dans le supérieur.",
+  "conclusions_en": "[déclaratif] 60% say they worry about how fast AI is developing; 23% believe it will lead to more interesting jobs (about 40% two years earlier); nine in ten actively use the tools, but only 5-10% learned at work and 17% at school or in higher education.",
+  "limites": "Enquête commandée par une organisation patronale, lue via la presse ; panel web ; perceptions, aucun effet sur l'emploi des jeunes mesuré.",
+  "lecture": "secondaire",
+  "passages": [
+   "Nå tror bare 23 prosent at KI skal bane vei for mer interessante arbeidsoppgaver.",
+   "Nå svarer 60 prosent at de er bekymret over hvor fort KI-utviklingen går.",
+   "bare 5-10 prosent har lært det på jobben og 17 prosent på skolen eller i høyere utdanning."
+  ],
+  "scenarios": [
+   [
+    "SC-138",
+    "documente",
+    "L'inquiétude des jeunes Norvégiens monte et l'optimisme sur le travail recule ; la prise en charge n'est pas mesurée."
+   ]
+  ]
+ }
+]
