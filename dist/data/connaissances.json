@@ -158,7 +158,8 @@
    "MONDE-2027-01-01-QE4",
    "MONDE-2027-01-01-QE5",
    "MONDE-2027-01-01-QE6",
-   "MONDE-2027-01-01-QE7"
+   "MONDE-2027-01-01-QE7",
+   "MONDE-2027-01-01-QE8"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1438,6 +1439,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 4 h 30)": 19
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QE8",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 4 h 30)": 3
     }
    }
   ]
@@ -56108,6 +56117,36 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QE7",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2117",
+   "titre": "Proposition de directive sur des emplois de qualité (Quality Jobs Act), COM(2026) 1190",
+   "auteurs": [
+    "Commission européenne"
+   ],
+   "institutions": [
+    "Commission européenne"
+   ],
+   "date_publication": "2026-12-15",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17352-2026-INIT/en/pdf",
+   "doi": "",
+   "type": "proposition législative",
+   "langue": "en",
+   "perimetre_geographique": "Union européenne",
+   "methodologie": "Proposition de directive avec exposé des motifs (transmise au Conseil, document 17352/26). La méthode de l'estimation des 22 % n'a pas été lue.",
+   "population_etudiee": "",
+   "conclusions_principales": "[projeté] En 2026, environ 22 % des travailleurs de l'UE, soit 48 millions, seraient soumis à un usage intensif du management algorithmique (surveillance algorithmique et au moins une forme de direction ou d'évaluation). [annoncé] La proposition interdirait d'utiliser ces systèmes pour prédire le comportement individuel, inférer des caractéristiques sensibles dont l'appartenance syndicale ou traiter des données cérébrales. [annoncé] Aucune rupture de contrat ni sanction disciplinaire importante ne pourrait être décidée par un système algorithmique.",
+   "limites_methodologiques": "Proposition non adoptée. Effet des règles non mesuré. Estimation citée dans l'exposé des motifs, pas un comptage.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-067",
+   "statut_acces": "acquis (lu : PDF officiel du Conseil, extraits)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QE8",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -86689,6 +86728,12 @@
    "scenario": "SC-034",
    "lien": "documente",
    "explication": "Des cellules issues de cellules iPS passent de l'essai au soin autorisé, mais ce sont des cellules injectées, pas un organe complexe."
+  },
+  {
+   "document": "DOC-VEI-2117",
+   "scenario": "SC-067",
+   "lien": "nuance",
+   "explication": "La Commission documente la diffusion de la surveillance algorithmique et propose de l'encadrer ; le texte n'est pas adopté."
   }
  ],
  "acteurs_connaissances": [
