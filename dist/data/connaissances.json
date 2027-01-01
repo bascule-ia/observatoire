@@ -184,7 +184,8 @@
    "MONDE-2027-01-01-QM6",
    "MONDE-2027-01-01-QM7",
    "MONDE-2027-01-01-QN1",
-   "MONDE-2027-01-01-QO1"
+   "MONDE-2027-01-01-QO1",
+   "MONDE-2027-01-01-QP1"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1672,6 +1673,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de midi)": 5
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QP1",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 13 h)": 10
     }
    }
   ]
@@ -63650,6 +63659,84 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QO1",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2358",
+   "titre": "Asie centrale : 69 % des entreprises interrogées utilisent ou testent l'IA, 9 % des utilisatrices ou testeuses disent voir leur chiffre d'affaires augmenter (enquête Servercore)",
+   "auteurs": "non relevés",
+   "institutions": "Servercore (fournisseur d'infrastructure informatique)",
+   "date_publication": "2026-12-03",
+   "url": "https://servercore.com/ru/blog/articles/ai-v-centralnoy-azii-2026/",
+   "doi": "",
+   "type": "enquête d'entreprise (article de l'éditeur)",
+   "langue": "ru",
+   "perimetre_geographique": "Asie centrale (répartition par pays non publiée)",
+   "methodologie": "Enquête déclarative auprès de 183 représentants d'entreprises (dirigeants, responsables informatiques, développeurs) de la finance, des télécoms, du commerce, de l'industrie et du numérique. Dates de collecte et mode de tirage non indiqués.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] 50 % des répondants disent avoir intégré l'IA à certains processus et 19 % la testent ; 16 % prévoient de s'y mettre dans l'année, 9 % auditent leurs processus et 7 % disent ne pas l'utiliser. Parmi les utilisatrices ou testeuses, 86 % citent des processus plus rapides, 26 % une baisse des coûts, 9 % une hausse du chiffre d'affaires. Les répondants signalent aussi des erreurs de l'IA (33 %) et trop de corrections manuelles (31 %).",
+   "limites_methodologiques": "Enquête d'un vendeur d'infrastructure qui a un intérêt commercial ; échantillon non représentatif, tourné vers l'informatique ; ni pays, ni dates de collecte, ni marge d'erreur ; effets déclarés, non mesurés.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-140",
+   "statut_acces": "acquis (lu : article de l'éditeur, sans rapport détaillé)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QP1",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2359",
+   "titre": "Rwanda : dans deux universités, forte utilisation de l'IA générative par les étudiants interrogés, et 70 % craignent un recul de l'esprit critique",
+   "auteurs": "Fabrice Dusengumuremyi, Sixbert Sangwa, Chaver Ndahayo, Sylvie Ndahimana, Lorna Ong'esa",
+   "institutions": "African Leadership University ; Open Christian University ; Adventist University of Central Africa",
+   "date_publication": "2026-11-17",
+   "url": "https://zenodo.org/records/24306459",
+   "doi": "",
+   "type": "notice de dépôt Zenodo (jeu de données), non évaluée par les pairs",
+   "langue": "en",
+   "perimetre_geographique": "Rwanda (deux universités)",
+   "methodologie": "Enquête en ligne transversale du 15 avril au 4 juin 2026 ; 383 envois, 360 répondants retenus (258 et 102).",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] 87,5 % des 360 répondants citent ChatGPT ; 63,3 % disent utiliser l'IA pour leurs études chaque jour ou plusieurs fois par semaine. 69,7 % craignent un recul de l'esprit critique. 60,9 % dans une université et 19,6 % dans l'autre disent que des consignes claires leur ont été communiquées.",
+   "limites_methodologiques": "Seul le résumé de la notice a été lu : le dépôt ne contient qu'un fichier de matériel supplémentaire, pas d'article. Deux universités, réponses volontaires, perceptions sans mesure des apprentissages ; non représentatif du Rwanda ; les écarts entre établissements sont mêlés à la composition des filières.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-128",
+   "statut_acces": "acquis (lu : résumé de la notice ; fichiers non lus)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QP1",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2360",
+   "titre": "Chine : une formation adaptative pilotée par IA améliore un peu les connaissances d'agents d'une entreprise d'électricité (essai de terrain par grappes)",
+   "auteurs": "Tang C, Cao Y, Shen Q, Kang S, Yang Y, Chang P, Fan M",
+   "institutions": "State Grid Zhengzhou Power Supply Company ; université de Zhengzhou ; Frontiers in Psychology",
+   "date_publication": "2026-09-17",
+   "url": "https://doi.org/10.3389/fpsyg.2026.1944626",
+   "doi": "",
+   "type": "article évalué par les pairs (essai de terrain par grappes)",
+   "langue": "en",
+   "perimetre_geographique": "Chine",
+   "methodologie": "2 574 salariés analysés dans six sociétés de comté ; sessions tirées au sort par paires : formation adaptative sur graphe de connaissances ou formation uniforme, même programme ; suivi à 6 semaines.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Petits gains : connaissances d ≈ 0,29, maintenus à 6 semaines (d ≈ 0,26) ; sentiment d'efficacité d ≈ 0,26 et intention de transfert d ≈ 0,25 (auto-déclarés).",
+   "limites_methodologiques": "Compare un ensemble (plateforme, rythme libre, retours) à un cours : l'effet propre de l'IA n'est pas isolé ; tirage au sort invérifiable dans les données ; travail réel non mesuré ; coauteurs salariés de l'entreprise ; financement par un projet de State Grid Henan.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-080",
+   "statut_acces": "acquis (lu : article en accès libre)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QP1",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -96103,6 +96190,24 @@
    "scenario": "SC-140",
    "lien": "documente",
    "explication": "En Russie, parmi les entreprises utilisatrices interrogées, « 58 % mesurent l'effet financier, 18 % régulièrement et 13 % pas du tout » ; déclaratif, en partie lu dans une reprise de presse seulement, et le retour sur investissement n'est pas mesuré."
+  },
+  {
+   "document": "DOC-VEI-2358",
+   "scenario": "SC-140",
+   "lien": "documente",
+   "explication": "Dans cette enquête, l'accélération des tâches est bien plus souvent citée que la baisse des coûts ou la hausse du chiffre d'affaires ; déclarations d'un échantillon non représentatif."
+  },
+  {
+   "document": "DOC-VEI-2359",
+   "scenario": "SC-128",
+   "lien": "documente",
+   "explication": "Les étudiants interrogés associent l'usage fréquent à des bénéfices et craignent pour l'esprit critique ; aucun apprentissage n'est mesuré."
+  },
+  {
+   "document": "DOC-VEI-2360",
+   "scenario": "SC-080",
+   "lien": "documente",
+   "explication": "Formation adaptative en entreprise : petit gain de connaissances tenu à six semaines, sans isoler la part de l'IA."
   }
  ],
  "acteurs_connaissances": [
@@ -112238,6 +112343,226 @@
    "valeur": "7,5 jours de moins",
    "passage": "L'usage du logiciel à IA est associé à une clôture mensuelle plus courte de 7,5 jours et à un grand livre plus détaillé de 12 %.",
    "explication": "Première mesure chiffrée du type attendu (délai de clôture), favorable ; la même fiche note des craintes d'erreurs. Ne vaut pas constat : entreprises ou cabinets français non établis, données d'un seul éditeur, association sans essai contrôlé.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-1244",
+   "evenement": "EVT-RES-A1",
+   "lien": "contexte",
+   "grandeur": "Fréquence des moratoires, comtés dont le conseil est soumis au vote",
+   "valeur": "11 fois celle des autres",
+   "passage": "Les conseils soumis au vote ont adopté des moratoires cette année-là onze fois plus souvent que les autres",
+   "explication": "Aux États-Unis, les conseils de comté soumis au vote ont adopté des moratoires sur les centres de données bien plus souvent que les autres (résumé d'un document de travail non relu), signe d'un blocage local par la voie politique ; aucun permis retiré, suspendu ou annulé en France n'est compté.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-1139",
+   "evenement": "EVT-ORG-B3",
+   "lien": "contexte",
+   "grandeur": "Consommateurs français disant ne jamais vouloir déléguer leurs achats à une IA",
+   "valeur": "35 %",
+   "passage": "35 % des consommateurs français interrogés disent qu'ils ne délégueront jamais leurs achats à une IA ; 22 % s'attendent à en faire au moins 10 % par l'IA d'ici un an.",
+   "explication": "Apporte des intentions de consommateurs français, réticentes comme favorables, recueillies par une entreprise de paiement intéressée, et ne mesure pas la part du trafic des sites marchands venant d'agents d'IA.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-1185",
+   "evenement": "EVT-AUT-A4",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "La Pologne a promulgué (Journal des lois du 27 juillet 2026) sa loi sur les systèmes d'IA, qui organise l'application du règlement européen sur l'IA",
+   "explication": "La Pologne a franchi par la loi l'étape que l'événement attend de la France, ce qui sert de comparaison sans rien dire du calendrier parlementaire français.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-1203",
+   "evenement": "EVT-AUT-A4",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "La loi grecque d'application du règlement européen sur l'IA désigne les autorités de contrôle et prévoit des sanctions",
+   "explication": "La Grèce a désigné ses autorités par la loi, comparaison utile qui ne constate aucune promulgation en France.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-1325",
+   "evenement": "EVT-FIN-A1",
+   "lien": "documente",
+   "grandeur": "Date d’application des obligations à haut risque de l’annexe III",
+   "valeur": "2 décembre 2027",
+   "passage": "Les obligations des systèmes à haut risque de l'annexe III (qui couvre notamment l'emploi) sont reportées au 2 décembre 2027",
+   "explication": "Fixe la date en vigueur après le report, avant la fin 2027 ; le passage ne nomme pas l’évaluation de solvabilité et ne dit rien d’un éventuel nouveau report.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-1961",
+   "evenement": "EVT-SCI-A4",
+   "lien": "contexte",
+   "grandeur": "Probabilité médiane donnée par des experts : aide de l’IA à un autre problème du millénaire avant fin 2030",
+   "valeur": "80 %",
+   "passage": "l'expert médian donne 80 % de chances que l'IA aide à résoudre un autre problème du millénaire avant fin 2030, environ quatre fois plus qu'à l'été 2025",
+   "explication": "Prévision d'experts, non un constat : elle porte sur l'aide à résoudre un « autre » problème du millénaire et sur une échéance un an plus longue que celle de l'événement, et ne constate aucune preuve acceptée par la communauté.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-0698",
+   "evenement": "EVT-SCI-A4",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Recherche avec de grandes équipes d'agents d'un modèle donné (celui du résultat Navier–Stokes) suspendue du 10 septembre au 20 octobre.",
+   "explication": "Déclaration d’une entreprise qui évoque un résultat sur Navier–Stokes, sujet d’un problème du millénaire ; elle n’en donne ni la portée, ni la vérification, ni la reconnaissance.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-1138",
+   "evenement": "EVP-PRR2-A1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "En Belgique, 74 % des recruteurs interrogés utilisent l'IA à une étape, 21 % à la sélection",
+   "explication": "Situe l'usage de l'IA par des recruteurs d'un pays voisin ; il s'agit de recruteurs belges, sans distinction des cadres ni de la taille d'entreprise, donc pas du seuil français.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2206",
+   "evenement": "EVP-PPO4-E1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Le 27 octobre 2026, le syndicat des métallurgistes et l'association patronale ont signé un accord de branche avec une clause IA applicable à 69 entreprises.",
+   "explication": "Exemple étranger d'un accord de branche de la métallurgie comportant une clause sur l'IA ; Corée du Sud, connu par un blog d'entreprise (texte de l'accord non lu), sans indication sur une négociation en France.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-0075",
+   "evenement": "EVP-PPO4-E1",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "les accords collectifs sur l'IA restent rares.",
+   "explication": "Rappelle qu'en France les accords collectifs sur l'IA sont jugés rares ; avis d'experts tous secteurs confondus, sans mesure propre à la métallurgie.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-1203",
+   "evenement": "EVP-PAS2-E1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "elle crée un registre obligatoire des systèmes d'IA utilisés par le secteur public (déclaration avant mise en service ; au plus tard le 31/12/2026 pour les systèmes déjà utilisés)",
+   "explication": "Précédent européen d'un registre du secteur public rendu obligatoire par la loi ; il concerne la Grèce et ne dit ni si le registre est publié ni ce que fera la France.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-0849",
+   "evenement": "EVP-PCV2-A1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "marketing et ventes 11,1 %",
+   "explication": "Donne un ordre de grandeur étranger de l'IA en marketing et ventes ; entreprises polonaises au champ non précisé, pas les entreprises françaises de 10 à 49 personnes.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-0967",
+   "evenement": "EVP-PI3-B1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "52 % des organisations ayant déployé des agents ont eu ou soupçonné un incident de sécurité lié à un agent en un an",
+   "explication": "Suggère que des incidents de sécurité liés à des agents sont souvent déclarés ou soupçonnés ailleurs ; enquête d'un éditeur au Royaume-Uni et aux États-Unis, qui ne porte pas sur des incidents d'exploitation établis et n'en documente aucun en France.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-0802",
+   "evenement": "EVT-EMP-A4",
+   "lien": "contexte",
+   "grandeur": "Effectifs mondiaux des centres d'appels par rapport au sommet de décembre 2023",
+   "valeur": "-5,3 %",
+   "passage": "Les effectifs mondiaux des centres d'appels sont 5,3 % sous leur sommet de décembre 2023.",
+   "explication": "Mesure mondiale, par un fournisseur de données, d'un recul des effectifs des centres d'appels ; la Chine et le Nigeria croissent encore, la causalité de l'IA n'est pas établie et il n'y a aucun chiffre français.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2252",
+   "evenement": "EVT-EMP-A5",
+   "lien": "contexte",
+   "grandeur": "Emploi des développeurs en Australie depuis novembre 2022",
+   "valeur": "+25 %",
+   "passage": "l'emploi des développeurs a augmenté de 25 % depuis novembre 2022.",
+   "explication": "En Australie, l'emploi des développeurs monte depuis fin 2022, selon un article rendant compte d'un rapport ministériel non lu ; c'est un métier et un autre pays, pas la division 62 française.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-0774",
+   "evenement": "EVT-ORG-A2",
+   "lien": "contexte",
+   "grandeur": "Écart d'adoption entre grandes entreprises et PME à Singapour (calcul)",
+   "valeur": "47 points en 2025 contre 48 en 2024",
+   "passage": "L'adoption de l'IA passe de 14,5 % à 23,4 % chez les PME et de 62,5 % à 70,4 % chez les grandes entreprises locales (2024 à 2025).",
+   "explication": "À Singapour, l'écart entre PME et grandes entreprises locales bouge très peu (de 48 à 47 points, calcul), avec des seuils de taille qui ne sont pas ceux d'Eurostat ; rien n'est mesuré en France.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-0903",
+   "evenement": "EVT-VAL-C2",
+   "lien": "documente",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "L'Assemblée nationale a définitivement adopté le PLF 2027 le 18 décembre 2026. Le 30 décembre, le Conseil constitutionnel a déclaré le texte partiellement conforme à la Constitution et la loi n° 2026-1330 a été promulguée.",
+   "explication": "La loi de finances pour 2027, texte visé par le critère, est promulguée, mais la page ne dit pas si le suramortissement de l'article 9 y figure.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2092",
+   "evenement": "EVT-POU-B2",
+   "lien": "contexte",
+   "grandeur": "Part des répondants de Tokyo utilisant l'IA générative pour s'informer",
+   "valeur": "19,0 %",
+   "passage": "L'information issue de l'IA générative n'est jugée parmi les plus fiables que par 6,8 %, dernier rang des sources proposées, alors que 19,0 % l'utilisent pour s'informer.",
+   "explication": "À Tokyo, 19,0 % des résidents interrogés (15 ans et plus) s'informent par l'IA générative ; la fréquence hebdomadaire n'est pas précisée et rien n'est mesuré en France.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-1000",
+   "evenement": "EVT-IND-C2",
+   "lien": "renforce",
+   "grandeur": "Humanoïdes livrés au premier semestre 2026 (estimation IDC)",
+   "valeur": "environ 25 000",
+   "passage": "IDC estime qu'environ 25 000 humanoïdes ont été livrés au premier semestre 2026, plus que sur toute l'année 2025 (18 500).",
+   "explication": "Les livraisons estimées progressent fortement, mais ce sont des estimations de cabinet, des livraisons et non les ventes de la fédération visée par le critère, sans isoler les robots de grande taille.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2097",
+   "evenement": "EVT-IND-C2",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Près de 30 entreprises chinoises de robotique ont fait faillite ou fermé en deux ans ; selon Interact Analysis, moins de 20 % des robots humanoïdes travaillent dans des lieux comme les usines et entrepôts ; certains centres d'entraînement ont annulé ou suspendu des commandes.",
+   "explication": "Des faillites et des commandes annulées ou suspendues en Chine tempèrent l'idée d'un décollage régulier, alors que la même reprise de presse attend plus de 50 000 livraisons chinoises en 2026 ; source de seconde main, ventes mondiales non comptées.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-0831",
+   "evenement": "EVT-EDU-A2",
+   "lien": "contexte",
+   "grandeur": "Gain face au témoin (préparation au GRE)",
+   "valeur": "+6,15 points de pourcentage",
+   "passage": "Tutorat IA contre témoin : +6,15 points de pourcentage de gain [4,08 ; 8,21].",
+   "explication": "Une prépublication montre un gain immédiat avec un tuteur d'IA face à un témoin passif, mais sur des adultes payés préparant le GRE, pas sur des élèves ni en France.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-1209",
+   "evenement": "EVT-LIE-B1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Règles sur les IA « compagnons » : pas de partenaire ou parent virtuel pour les mineurs, accord parental sous 14 ans",
+   "explication": "La Chine a déjà des règles en vigueur sur les compagnons d'IA pour les mineurs, précédent étranger qui ne mesure aucun texte français.",
    "date": "2027-01-01"
   }
  ],
