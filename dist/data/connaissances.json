@@ -145,7 +145,8 @@
    "MONDE-2027-01-01-QC17",
    "MONDE-2027-01-01-QC18",
    "MONDE-2027-01-01-QC19",
-   "MONDE-2027-01-01-QD1"
+   "MONDE-2027-01-01-QD1",
+   "MONDE-2027-01-01-QD2"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1321,6 +1322,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 1 h 50)": 19
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QD2",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 1 h 55)": 16
     }
    }
   ]
@@ -51545,6 +51554,162 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QD1",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1946",
+   "titre": "Rajeunissement cellulaire : un premier patient traité dans un essai de phase 1 de reprogrammation partielle (ER-100, maladies du nerf optique)",
+   "auteurs": "Marta Iraola Iribarren",
+   "institutions": "Euronews (essai de l'entreprise Life Biosciences)",
+   "date_publication": "2026-06-10",
+   "url": "https://www.euronews.com/2026/06/10/is-it-possible-to-rejuvenate-damaged-human-cells-us-biotech-firm-tests-new-gene-therapy",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Article de presse sur le lancement d'un essai de phase 1 (sécurité) d'une thérapie génique dans l'œil.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaratif] L'entreprise annonce qu'un premier patient a reçu la thérapie, après des tests chez le rongeur et le primate ; la phase 1 évalue la sécurité. Rajeunissement chez l'humain et effet sur la durée de vie : non mesuré.",
+   "limites_methodologiques": "Annonce d'entreprise relayée par la presse ; aucun résultat ; une maladie de l'œil, pas le vieillissement de tout le corps.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-032",
+   "statut_acces": "acquis (parties utiles lues)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QD2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1947",
+   "titre": "Effondrements d'États : des variables de structure repèrent les pays à risque, mais pas le moment (prépublication, 1960-2023)",
+   "auteurs": "Kristian Sestak",
+   "institutions": "non documenté",
+   "date_publication": "2026-05-18",
+   "url": "https://arxiv.org/abs/2605.18925",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "anglais",
+   "perimetre_geographique": "Monde (260 pays)",
+   "methodologie": "Modèle dynamique testé sur 260 pays de 1960 à 2023 et classement de 29 effondrements contre 60 pays stables. Résumé seul lu.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Le classement sépare les effondrements des pays stables (AUC de 0,91), mais l'équation d'évolution annuelle échoue hors échantillon et le moment de l'effondrement dépend de chocs extérieurs au modèle.",
+   "limites_methodologiques": "Prépublication non relue par des pairs, auteur seul ; résumé seul lu ; mesure une asymétrie hiérarchique, pas la complexité au sens de Tainter.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-095",
+   "statut_acces": "acquis (parties utiles lues)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QD2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1948",
+   "titre": "Australie : environ 5 TWh consommés par les centres de données du marché national en 2025-2026, soit environ 3 % (AEMO)",
+   "auteurs": "AEMO",
+   "institutions": "Australian Energy Market Operator (AEMO)",
+   "date_publication": "2026-08",
+   "url": "https://www.aemo.com.au/-/media/files/electricity/nem/planning_and_forecasting/nem_esoo/2026/2026-esoo-data-centre-forecasting-overview.pdf",
+   "doi": "",
+   "type": "document officiel",
+   "langue": "anglais",
+   "perimetre_geographique": "Australie (marché national de l'électricité)",
+   "methodologie": "Synthèse de l'opérateur pour ses prévisions 2026 (ESOO) : environ 165 centres de données, consommation de l'exercice 2025-2026 et demande mensuelle moyenne observée de janvier 2018 à juin 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimation] Selon l'AEMO, environ 165 centres de données ont consommé environ 5 TWh au cours de l'exercice 2025-2026, soit environ 3 % de la consommation opérationnelle du marché national ; leur demande mensuelle moyenne observée est passée de près de 200 MW à plus de 700 MW entre janvier 2018 et juin 2026. La part due à l'IA n'est pas isolée.",
+   "limites_methodologiques": "Valeurs arrondies (« approximativement ») ; tous usages des centres de données, pas seulement l'IA ; marché national seulement (hors Australie-Occidentale et Territoire du Nord) ; les chiffres 2030 et 2036 du même document sont des prévisions.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055",
+   "statut_acces": "acquis (synthèse lue)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QD2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1949",
+   "titre": "Brésil : 1,3 milliard de litres d'eau préservés à Campinas en 18 mois avec une surveillance du réseau par IA, selon le fournisseur",
+   "auteurs": "Agência iNFRA",
+   "institutions": "Agência iNFRA ; Amanco Wavin ; Sanasa ; Microsoft",
+   "date_publication": "2026-03-31",
+   "url": "https://agenciainfra.com/blog/tecnologia-reduz-perdas-e-poupa-13-bi-de-litros-de-agua-em-campinas/",
+   "doi": "",
+   "type": "article de presse sur des données d'entreprise",
+   "langue": "portugais",
+   "perimetre_geographique": "Brésil (Campinas)",
+   "methodologie": "Résultat annoncé pour un système d'analyse de données, d'algorithmes prédictifs et de surveillance à distance déployé avec la régie Sanasa ; méthode de calcul non donnée.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaratif] Le système aurait permis de préserver 1,3 milliard de litres d'eau traitée à Campinas en 18 mois ; la ville affiche un taux de pertes de 15,2 %, contre 39,5 % en moyenne nationale. La part de ce taux due à l'IA n'est pas établie.",
+   "limites_methodologiques": "Chiffres issus du fournisseur, sans audit indépendant ni témoin ; période de 18 mois non datée avec précision ; le taux de pertes de la ville n'est pas un avant/après.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-088",
+   "statut_acces": "acquis (passages lus)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QD2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1950",
+   "titre": "Brésil : Águas do Rio dit avoir récupéré 21,8 milliards de litres d'eau en 2025 avec l'analyse satellite des fuites",
+   "auteurs": "Correio da Manhã",
+   "institutions": "Correio da Manhã ; Águas do Rio (groupe Aegea)",
+   "date_publication": "2026-08-27",
+   "url": "https://www.correiodamanha.com.br/especiais/2026/08/314530-tecnologia-evita-desperdicio-de-bilhoes-de-litros-de-agua-tratada-no-estado-do-rio.html",
+   "doi": "",
+   "type": "article de presse sur des données d'entreprise",
+   "langue": "portugais",
+   "perimetre_geographique": "Brésil (État de Rio de Janeiro)",
+   "methodologie": "Bilan du concessionnaire : satellite analysant 17 000 km de canalisations, intelligence artificielle et équipements automatisés ; méthode de mesure non donnée.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaratif] Le concessionnaire dit avoir récupéré 301 milliards de litres auparavant perdus en combinant satellite, intelligence artificielle et équipements automatisés, dont 21,8 milliards en 2025 attribués à la détection par satellite. La part propre à l'IA n'est pas isolée.",
+   "limites_methodologiques": "Chiffres de l'entreprise, sans audit indépendant ; résultat combiné avec des travaux et des automatismes ; la valeur annuelle porte sur 2025 (publiée en 2026) ; cumul et valeur annuelle à ne pas additionner.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-088",
+   "statut_acces": "acquis (passages lus)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QD2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-1951",
+   "titre": "Bangladesh : 55 % des salariés interrogés disent utiliser l'IA au travail, 58 % des employeurs l'encouragent ou la permettent (enquête MetLife 2026)",
+   "auteurs": "FE Report",
+   "institutions": "MetLife Bangladesh (étude) ; The Financial Express (article)",
+   "date_publication": "2026-11-02",
+   "url": "https://thefinancialexpress.com.bd/trade/ai-adoption-outpaces-employer-readiness-in-bd-workplaces",
+   "doi": "",
+   "type": "article de presse sur une enquête d'entreprise",
+   "langue": "anglais",
+   "perimetre_geographique": "Bangladesh",
+   "methodologie": "Employee Benefits Trends Study 2026 : 583 salariés et 126 employeurs de plusieurs secteurs (confection, banque, grande consommation, télécoms, commerce, industrie, ONG, technologie). Lu via l'article de presse ; rapport de MetLife non ouvert.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaratif] 55 % des salariés interrogés disent utiliser l'IA dans leur travail quotidien ; 91 % des utilisateurs disent qu'elle a eu un effet positif sur leur expérience de travail, avec moins de stress et de fatigue mentale selon des répondants. Seuls 58 % des employeurs l'encouragent ou la permettent. Effet sur la productivité, l'emploi ou les salaires : non mesuré.",
+   "limites_methodologiques": "Déclarations, enquête commandée par un assureur d'avantages salariaux ; mode d'échantillonnage et dates de terrain absents de l'article ; résultats non détaillés par secteur.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-118",
+   "statut_acces": "acquis (extraits retrouvés dans la source)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QD2",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -81340,6 +81505,42 @@
    "scenario": "SC-078",
    "lien": "documente",
    "explication": "De fausses références entrent dans une décision de justice."
+  },
+  {
+   "document": "DOC-VEI-1946",
+   "scenario": "SC-032",
+   "lien": "renforce",
+   "explication": "Une technique de réparation cellulaire passe de l'animal à un premier essai chez l'humain, encore limité à la sécurité."
+  },
+  {
+   "document": "DOC-VEI-1947",
+   "scenario": "SC-095",
+   "lien": "nuance",
+   "explication": "La structure d'un pays aide à repérer un risque d'effondrement, sans en donner la date ni tester directement le rôle de la complexité."
+  },
+  {
+   "document": "DOC-VEI-1948",
+   "scenario": "SC-055",
+   "lien": "nuance",
+   "explication": "La consommation des centres de données croît vite mais reste autour de 3 % de la consommation du marché australien."
+  },
+  {
+   "document": "DOC-VEI-1949",
+   "scenario": "SC-088",
+   "lien": "nuance",
+   "explication": "Réduire les fuites préserve de l'eau douce ; résultat déclaré par le fournisseur."
+  },
+  {
+   "document": "DOC-VEI-1950",
+   "scenario": "SC-088",
+   "lien": "nuance",
+   "explication": "Réduire les fuites préserve de l'eau douce ; la part de l'IA n'est pas isolée."
+  },
+  {
+   "document": "DOC-VEI-1951",
+   "scenario": "SC-118",
+   "lien": "documente",
+   "explication": "Des salariés du Bangladesh déclarent un usage répandu et des bénéfices ressentis, sans mesure de productivité ni d'emploi."
   }
  ],
  "acteurs_connaissances": [
