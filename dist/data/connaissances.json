@@ -160,7 +160,8 @@
    "MONDE-2027-01-01-QE6",
    "MONDE-2027-01-01-QE7",
    "MONDE-2027-01-01-QE8",
-   "MONDE-2027-01-01-QF1"
+   "MONDE-2027-01-01-QF1",
+   "MONDE-2027-01-01-QF2"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1456,6 +1457,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 5 h 30)": 107
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QF2",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 5 h 45)": 46
     }
    }
   ]
@@ -57634,6 +57643,637 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QF1",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2165",
+   "titre": "Le boom européen des centres de données menace les objectifs climatiques",
+   "auteurs": [
+    "Nico Schmidt",
+    "Ella Joyner"
+   ],
+   "institutions": [
+    "Investigate Europe",
+    "Tech Policy Press",
+    "Data for Good",
+    "Hubblo"
+   ],
+   "date_publication": "2026-12-03",
+   "url": "https://techpolicy.press/eus-ai-data-center-boom-threatens-climate-targets-as-energy-demand-soars",
+   "doi": "",
+   "type": "enquête journalistique avec base de données",
+   "langue": "en",
+   "perimetre_geographique": "Europe (32 pays)",
+   "methodologie": "Environ 2 900 centres actifs ou prévus ; données commerciales, déclarations d'opérateurs, bases nationales, permis et imagerie satellite ; énergie, eau et émissions estimées par site.",
+   "population_etudiee": "",
+   "conclusions_principales": "[projeté] Les centres de données européens émettraient aujourd'hui environ 17 millions de tonnes de gaz à effet de serre par an, environ 130 millions si tous les projets sont construits à pleine puissance. [projeté] Leur électricité passerait d'environ 77 TWh par an à jusqu'à 733 TWh dans ce même cas. [projeté] Plus d'un projet sur quatre est situé dans une zone à stress hydrique élevé ou extrême.",
+   "limites_methodologiques": "Estimations, non des relevés ; scénario haut (tous projets réalisés à pleine puissance) ; contrats d'énergie renouvelable non pris en compte ; couverture inégale selon les pays. Porte sur tous les centres de données, pas seulement ceux de l'IA.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055 | SC-088",
+   "statut_acces": "Page lue en entier (texte extrait)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2166",
+   "titre": "L'AIE prévoit 70 % d'émissions de plus pour les centres de données d'ici 2030",
+   "auteurs": [],
+   "institutions": [
+    "Agence internationale de l'énergie (AIE)",
+    "Irish Examiner"
+   ],
+   "date_publication": "2026-11-19",
+   "url": "https://www.irishexaminer.com/world/arid-41939628.html",
+   "doi": "",
+   "type": "article de presse sur un rapport (World Energy Outlook 2026)",
+   "langue": "en",
+   "perimetre_geographique": "Monde",
+   "methodologie": "Compte rendu de presse des projections annuelles de l'AIE ; le rapport lui-même n'a pas été lu (accès refusé, 403).",
+   "population_etudiee": "",
+   "conclusions_principales": "[projeté] La consommation électrique des centres de données doublerait d'ici 2030 et leurs émissions augmenteraient de 70 %. [projeté] Environ la moitié de l'électricité des centres de données d'IA chinois viendrait du charbon en 2030. [projeté] Dans l'UE, les renouvelables fourniraient environ 70 % de leur électricité en 2030.",
+   "limites_methodologiques": "Source secondaire ; scénario central de l'AIE, pas des mesures.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055",
+   "statut_acces": "Page lue en entier (texte extrait)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2167",
+   "titre": "Chine : consommation d'électricité de novembre 2026, dont services de données internet (en chinois : 2026年11月份全社会用电量同比增长4.3%)",
+   "auteurs": [],
+   "institutions": [
+    "Administration nationale de l'énergie (Chine)",
+    "京报网 (Beijing Daily)"
+   ],
+   "date_publication": "2026-12-19",
+   "url": "https://news.bjd.com.cn/2026/12/19/12073616.shtml",
+   "doi": "",
+   "type": "statistiques officielles relayées par la presse",
+   "langue": "zh",
+   "perimetre_geographique": "Chine",
+   "methodologie": "Relevés nationaux de consommation par secteur, novembre et cumul janvier-novembre 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Les services de données internet ont consommé 98,9 TWh de janvier à novembre 2026, en hausse de 40,3 % sur un an. [mesuré] En novembre, leur consommation a atteint 9,7 TWh, en hausse de 36,3 %. [mesuré] La consommation totale du pays a augmenté de 3,7 % sur onze mois.",
+   "limites_methodologiques": "Catégorie plus large que l'IA et différente du périmètre « centres de calcul » ; effet propre de l'IA non mesuré ; source relayée. Le texte lu ne nomme pas l'Administration nationale de l'énergie ; attribution reprise d'une autre dépêche.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055",
+   "statut_acces": "Page lue en entier (texte extrait)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2168",
+   "titre": "Irlande : l'empreinte eau des centres de données estimée à 46 milliards de litres en 2025",
+   "auteurs": [],
+   "institutions": [
+    "Maynooth University",
+    "University College Dublin",
+    "Universitat Autònoma de Barcelona",
+    "The Irish Times"
+   ],
+   "date_publication": "2026-09-24",
+   "url": "https://www.irishtimes.com/business/2026/09/24/data-centres-may-have-used-as-much-water-last-year-in-ireland-as-more-than-340000-homes/",
+   "doi": "",
+   "type": "article de presse sur un rapport universitaire",
+   "langue": "en",
+   "perimetre_geographique": "Irlande",
+   "methodologie": "Application d'un facteur d'empreinte eau à la consommation électrique mesurée par l'office statistique (CSO) ; environ 85 centres.",
+   "population_etudiee": "",
+   "conclusions_principales": "[projeté] L'empreinte eau liée à l'électricité des centres de données irlandais est estimée à 46 milliards de litres en 2025, soit la consommation directe d'environ 340 600 logements.",
+   "limites_methodologiques": "Estimation indirecte (eau de la production électrique), pas un relevé sur site ; rapport non lu directement.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-088",
+   "statut_acces": "Page lue en entier (texte extrait)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2169",
+   "titre": "La plupart des centres de données ne publient pas leur consommation d'eau et d'électricité",
+   "auteurs": [],
+   "institutions": [
+    "Lighthouse Reports",
+    "Trouw",
+    "NL Times"
+   ],
+   "date_publication": "2026-09-30",
+   "url": "https://nltimes.nl/2026/09/30/data-centers-refusing-say-much-water-electricity-use",
+   "doi": "",
+   "type": "article de presse sur une enquête",
+   "langue": "en",
+   "perimetre_geographique": "Europe, surtout Pays-Bas",
+   "methodologie": "Un an de demandes d'accès à l'information ; données de l'agence néerlandaise RVO et de l'institut statistique CBS.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Aux Pays-Bas, les données publiques d'électricité ne couvrent que 44 centres et celles d'eau 47, sur 186 centres d'au moins 500 kW. [mesuré] Les centres de données ont utilisé 5,1 TWh en 2024, soit 4,6 % de l'électricité néerlandaise.",
+   "limites_methodologiques": "Source secondaire ; porte sur tous les centres, pas seulement l'IA ; antérieure de peu à octobre 2026.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-088",
+   "statut_acces": "Page lue en entier (texte extrait)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2170",
+   "titre": "L'essor de l'IA en Europe face au déficit d'investissement dans l'eau",
+   "auteurs": [],
+   "institutions": [
+    "Euronews",
+    "Commission européenne"
+   ],
+   "date_publication": "2026-12-08",
+   "url": "https://www.euronews.com/2026/12/08/europes-ai-buildout-faces-growing-water-infrastructure-investment-gap",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "en",
+   "perimetre_geographique": "Union européenne",
+   "methodologie": "Reprend des chiffres de la Commission européenne, dont les déclarations 2024 des centres de données.",
+   "population_etudiee": "",
+   "conclusions_principales": "[projeté] La Commission estime que les centres de données de l'UE ont utilisé 76 milliards de litres d'eau en 2025. [déclaratif] En 2024, les centres déclarants espagnols ont utilisé 0,70 m³ d'eau par MWh informatique, contre 0,58 en moyenne dans l'UE.",
+   "limites_methodologiques": "Source secondaire ; part propre à l'IA non mesurée ; seuls les centres déclarants sont couverts pour les ratios.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-088",
+   "statut_acces": "Page lue en entier (texte extrait)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2171",
+   "titre": "AIFS-SUBS, premier modèle d'apprentissage automatique du CEPMMT pour les prévisions sous-saisonnières",
+   "auteurs": [],
+   "institutions": [
+    "CEPMMT (ECMWF)"
+   ],
+   "date_publication": "2026-12-04",
+   "url": "https://www.ecmwf.int/en/about/media-centre/news/2026/aifs-subs-ecmwfs-first-machine-learning-model-sub-seasonal-forecasts",
+   "doi": "",
+   "type": "annonce institutionnelle avec résultats de vérification",
+   "langue": "en",
+   "perimetre_geographique": "Monde",
+   "methodologie": "Années 2007-2011 exclues de l'entraînement pour vérification ; comparaison au système physique IFS ; prévisions en temps réel depuis juillet 2025.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] AIFS-SUBS égale la qualité probabiliste du système physique IFS des semaines 2 à 6, avec des biais nettement plus faibles. [mesuré] Une prévision à 46 jours consomme environ 200 fois moins d'énergie que le calcul IFS correspondant.",
+   "limites_methodologiques": "Évaluation par le producteur ; mode expérimental ; coût d'entraînement non compté dans le ratio lu ; bénéfice environnemental en aval : Effet non mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-009",
+   "statut_acces": "Page lue en entier (texte extrait)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2172",
+   "titre": "Évitement des traînées de condensation par IA : essai avec Cathay Pacific en Asie-Pacifique",
+   "auteurs": [],
+   "institutions": [
+    "Google Research",
+    "Cathay Pacific"
+   ],
+   "date_publication": "2026-09-07",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-ultra-long-haul-flights/",
+   "doi": "",
+   "type": "billet d’entreprise sur un essai opérationnel",
+   "langue": "en",
+   "perimetre_geographique": "Asie-Pacifique et vols long-courriers",
+   "methodologie": "Plus de 100 vols ciblés, plus de 80 ayant suivi les trajectoires d'évitement ; effet estimé par Google à partir d'images satellite.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaratif] Sur plus de 80 vols, Google estime avoir réduit d'environ 40 % l'effet réchauffant des traînées.",
+   "limites_methodologiques": "Estimation par le promoteur, non vérifiée par un tiers dans le texte lu ; surcarburant non précisé dans le texte lu ; antérieur à octobre 2026.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-100",
+   "statut_acces": "Page lue en entier (texte extrait)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2173",
+   "titre": "Évaluation de l'essai Redbox@DBT au ministère britannique des affaires et du commerce",
+   "auteurs": [
+    "Digital Data and Technology Monitoring and Evaluation team"
+   ],
+   "institutions": [
+    "Department for Business and Trade (Royaume-Uni)"
+   ],
+   "date_publication": "2026-09-28",
+   "url": "https://assets.publishing.service.gov.uk/media/6ab68885734e2435f202f0f3/redbox-department-business-trade-trial-evaluation-report.pdf",
+   "doi": "",
+   "type": "rapport d'évaluation officielle d'un essai dans l'administration",
+   "langue": "anglais",
+   "perimetre_geographique": "Royaume-Uni (un ministère)",
+   "methodologie": "Essai lancé en décembre 2024 (jusqu'en mars 2025), évalué jusqu'en mai 2025,  d'un outil interne à grand modèle de langage, ouvert à 200 agents ; enquêtes avant et après, journal d'usage (taux de réponse 28 %), entretiens, données d'usage. Pas de groupe témoin.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaratif] Des gains de temps modestes sont rapportés sur la plupart des usages : 2,5 heures par tâche pour les revues de littérature, 1,8 heure pour la production de cadres. [déclaratif] L'analyse de données (-0,5 heure) et la relecture de documents (-0,1 heure) ont pris plus de temps avec l'outil. [déclaratif] Environ 20 % des répondants disent avoir observé des hallucinations. [mesuré] Le suivi a constaté un faible usage de l'outil. [jugement] Le rapport estime qu'une évaluation supplémentaire est nécessaire pour juger du rapport coût-bénéfice.",
+   "limites_methodologiques": "Temps auto-déclaré, pas de groupe témoin, 28 % de réponse au journal ; outil encore en développement ; coût-bénéfice hors champ. Publié juste avant la fenêtre d'octobre 2026.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-013",
+   "statut_acces": "Synthèse, limites et conclusion lues ; reste parcouru",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2174",
+   "titre": "AI紅利推升薪資 114年總薪資中位數56.6萬元續創高",
+   "auteurs": [],
+   "institutions": [
+    "主計總處 (DGBAS)",
+    "中央社 (CNA)"
+   ],
+   "date_publication": "2026-11-30",
+   "url": "https://news.cts.com.tw/cna/money/202611/202611303106926.html",
+   "doi": "",
+   "type": "statistique officielle (dépêche de presse)",
+   "langue": "chinois (traditionnel)",
+   "perimetre_geographique": "Taïwan",
+   "methodologie": "Statistiques annuelles 2025 des salaires totaux dans l'industrie et les services ; l'attribution à la demande liée à l'IA vient des responsables de l'organisme.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] En 2025, le salaire total annuel médian des salariés de l'industrie et des services a atteint 566 000 dollars taïwanais (+3,63 %), la moyenne 761 000. [mesuré] La part des salariés gagnant moins que la moyenne est montée à 69 %. [jugement] L'organisme attribue une partie de la hausse aux primes versées par les entreprises de la chaîne d'approvisionnement de l'IA.",
+   "limites_methodologiques": "Aucune estimation causale de l'effet de l'IA ; porte sur la demande de matériel d'IA, pas sur l'usage de l'IA au travail. Lu via une dépêche.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-150",
+   "statut_acces": "Dépêche lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2175",
+   "titre": "報告：AI職缺需求持續升溫 化學相關製造成長逾7成",
+   "auteurs": [],
+   "institutions": [
+    "資策會 (III)",
+    "1111人力銀行",
+    "中央社 (CNA)"
+   ],
+   "date_publication": "2026-11-23",
+   "url": "https://www.cna.com.tw/news/afe/202611230094.aspx",
+   "doi": "",
+   "type": "rapport d'étude (dépêche de presse)",
+   "langue": "chinois (traditionnel)",
+   "perimetre_geographique": "Taïwan",
+   "methodologie": "Comparaison des offres d'emploi liées à l'IA sur 1111 entre le 1er et le 3e trimestre 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Du 1er au 3e trimestre 2026, les offres d'ingénieur IA sur la plateforme ont augmenté de 66,12 %. [mesuré] Les offres liées à l'IA ont crû de 74,32 % dans la fabrication liée à la chimie et de 44,83 % dans l'entreposage et les services au transport.",
+   "limites_methodologiques": "Une seule plateforme privée ; pas de niveaux absolus ni de correction saisonnière ; effet sur l'emploi total non mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-117",
+   "statut_acces": "Dépêche lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2176",
+   "titre": "AI重塑工作與人才價值 資誠揭企業轉型新方向",
+   "auteurs": [],
+   "institutions": [
+    "PwC Taiwan (資誠)"
+   ],
+   "date_publication": "2026-12-16",
+   "url": "https://www.cna.com.tw/business/chinese/453169",
+   "doi": "",
+   "type": "communiqué d'étude",
+   "langue": "chinois (traditionnel)",
+   "perimetre_geographique": "Taïwan (la prime de salaire citée vient du baromètre mondial de PwC)",
+   "methodologie": "Reprend deux enquêtes PwC 2026 (salariés ; dirigeants) et le baromètre mondial des offres d'emploi.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaratif] 67 % des salariés taïwanais interrogés disent avoir utilisé l'IA au travail au cours de l'année. [déclaratif] 54 % des entreprises taïwanaises ne voient pas encore de résultats financiers substantiels. [mesuré] Dans le baromètre mondial des offres d'emploi de PwC, les postes exigeant des compétences en IA affichent une prime salariale moyenne de 62 %.",
+   "limites_methodologiques": "Communiqué d'un cabinet de conseil ; tailles d'échantillon non indiquées ; la prime de 62 % n'est pas propre à Taïwan.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-118",
+   "statut_acces": "Communiqué lu en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2177",
+   "titre": "AI로 일은 빨라졌는데…기업 절반 가까이 \"생산성 그대로\" (경총 2027년 기업 경영전망 조사)",
+   "auteurs": [],
+   "institutions": [
+    "한국경영자총협회 (KEF)",
+    "ZDNet Korea"
+   ],
+   "date_publication": "2026-12-01",
+   "url": "https://zdnet.co.kr/view?no=20261201220115",
+   "doi": "",
+   "type": "enquête patronale (article de presse)",
+   "langue": "coréen",
+   "perimetre_geographique": "Corée du Sud",
+   "methodologie": "Enquête auprès de dirigeants de 203 entreprises de 30 salariés ou plus, du 9 au 23 novembre 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaratif] 53,7 % des entreprises ont introduit l'IA au niveau de l'organisation (+4,8 points en un an). [déclaratif] Parmi les entreprises utilisatrices, 52,3 % disent la productivité améliorée et 47,2 % presque sans effet. [déclaratif] 34,7 % des entreprises utilisatrices disent que le temps par tâche a baissé sans hausse du volume de travail, d'où une productivité quasi inchangée.",
+   "limites_methodologiques": "Opinions de dirigeants, productivité non mesurée ; petit échantillon. Enquête distincte de celle de la KEF sur l'embauche des jeunes (6 décembre).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-013",
+   "statut_acces": "Article lu en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2178",
+   "titre": "L'adoption de l'IA progresse au Vietnam, mais son intégration reste limitée",
+   "auteurs": [],
+   "institutions": [
+    "Viet Nam News (Asia News Network)"
+   ],
+   "date_publication": "2026-11-23",
+   "url": "https://asianews.network/ai-adoption-rises-in-vietnam-but-integration-remains-limited/",
+   "doi": "",
+   "type": "article de synthèse",
+   "langue": "anglais",
+   "perimetre_geographique": "Vietnam",
+   "methodologie": "Rassemble le rapport 2025 de la chambre de commerce VCCI (plus de 3 500 entreprises privées), une étude publiée par AWS et une estimation de l'OIT.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaratif] Selon la VCCI, 76,2 % de plus de 3 500 entreprises privées interrogées n'utilisent pas l'IA. [déclaratif] Selon l'étude présentée par AWS, 26 % des entreprises vietnamiennes ont adopté l'IA (18 % en 2025), et 8 % des adoptantes l'ont intégrée à leurs processus. [projeté] L'OIT estimait qu'environ 11,5 millions d'emplois (20,8 %) étaient potentiellement touchés par l'IA générative en 2024.",
+   "limites_methodologiques": "Sources de dates et de méthodes différentes, non comparables ; AWS est un fournisseur intéressé ; exposition ne veut pas dire destruction.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-013",
+   "statut_acces": "Article lu en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2179",
+   "titre": "Comment des enseignants délèguent à l'IA générative en gardant les objectifs d'apprentissage",
+   "auteurs": [
+    "Muhammad Saleh Farooq",
+    "Muhammad Ahmad Khan",
+    "Muhammad Jon Raza"
+   ],
+   "institutions": [
+    "Lahore University of Management Sciences"
+   ],
+   "date_publication": "2026-11-20",
+   "url": "https://arxiv.org/abs/2611.27533",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Pakistan (Pendjab)",
+   "methodologie": "Étude qualitative à méthodes mixtes : entretiens avec 13 enseignants, 4 administrateurs et 1 élève ; codage sur douze tâches éducatives.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaratif] Neuf enseignants sur 13 acceptaient des brouillons ou une aide substantielle de l'IA pour préparer les cours, mais aucun des objectifs d'apprentissage rédigés par l'IA. [déclaratif] Vérifier les productions de l'IA demande des connaissances disciplinaires et du temps ; les écoles privées soutenaient davantage les enseignants que les écoles publiques. Effet sur les élèves non mesuré.",
+   "limites_methodologiques": "Très petit échantillon qualitatif ; pratiques déclarées ; un seul élève, aucun parent.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-080",
+   "statut_acces": "Résumé et passages clés lus",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2180",
+   "titre": "Quand les étudiants en informatique se tournent-ils vers l'IA générative ?",
+   "auteurs": [
+    "Shajnin Haque Aishy",
+    "Sajjad Ullah",
+    "Ajwad Anwar",
+    "Jannatun Noor"
+   ],
+   "institutions": [
+    "BRAC University",
+    "United International University"
+   ],
+   "date_publication": "2026-12-13",
+   "url": "https://arxiv.org/abs/2612.20604",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Bangladesh",
+   "methodologie": "Enquête auprès de 80 étudiants en informatique de 11 universités, puis 10 entretiens ; échantillon de convenance.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaratif] 20,0 % des étudiants interrogés (n = 16) ouvraient un outil d'IA générative comme toute première démarche face à un devoir. [déclaratif] Ceux qui commencent par l'IA déclarent moins de confiance pour travailler seuls, un sentiment plus fort de perte de compétences et plus de copie quasi sans changement. Effet sur les notes non mesuré.",
+   "limites_methodologiques": "Auto-déclaration à un seul moment, sans notes ni test objectif ; N = 80, surtout universités privées ; lien corrélationnel.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-128",
+   "statut_acces": "Résumé et passages clés lus",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2181",
+   "titre": "Les conseils santé de ChatGPT sont-ils sûrs ? Conversations réelles dans quatre pays du Sud",
+   "auteurs": [
+    "Shreyasi Roy Chowdhury",
+    "Kiran Garimella"
+   ],
+   "institutions": [
+    "Rutgers University"
+   ],
+   "date_publication": "2026-10-13",
+   "url": "https://arxiv.org/abs/2610.18465",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Pakistan, Inde, Nigeria, Brésil",
+   "methodologie": "Conversations ChatGPT données avec consentement (202 590 conversations, 1 252 utilisateurs), 15 555 conversations de santé, notées par un modèle juge selon une grille publiée.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Environ une conversation de santé sur cinq reçoit une note de risque élevé (ensemble des quatre pays, dont le Pakistan : 1 579 conversations de santé). [mesuré] Noter les réponses en tenant compte du contexte propre à l'utilisateur augmente la part à risque élevé de 13 à 17 points. Effet sur la santé réelle non mesuré.",
+   "limites_methodologiques": "Échantillon de convenance de travailleurs en ligne ; notes attribuées par un modèle ; aucun résultat de santé observé ; taux propre au Pakistan non relevé. Conversations de décembre 2022 à février 2026, donc en partie avec d'anciens modèles.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-035",
+   "statut_acces": "Résumé et passages clés lus",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2182",
+   "titre": "Détecteurs de textes générés par IA en kazakh : risque de fausses accusations",
+   "auteurs": [
+    "Mansur Ozaman"
+   ],
+   "institutions": [
+    "Nazarbayev University"
+   ],
+   "date_publication": "2026-10-11",
+   "url": "https://arxiv.org/abs/2610.15870",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Kazakhstan",
+   "methodologie": "Banc d'essai : 3 811 passages humains antérieurs à ChatGPT et 5 597 passages produits par 9 générateurs ; évaluation de détecteurs publics.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Cinq détecteurs entraînés sur l'anglais signalent à tort jusqu'à 81,4 % des passages humains en kazakh et 79,6 % de dissertations d'étudiants publiées. [mesuré] Un détecteur adapté signale 0,9 % des passages humains et repère 85,2 % des textes machine de générateurs connus.",
+   "limites_methodologiques": "Auteur unique ; configuration choisie en voyant les résultats de test ; modèles phares représentés par des versions allégées ; usage réel en université non mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-078",
+   "statut_acces": "Résumé et limites lus",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2183",
+   "titre": "L'IA dans le Pacifique : état des lieux (note préparatoire au séminaire du 16 décembre 2026)",
+   "auteurs": [],
+   "institutions": [
+    "AI Asia Pacific Institute",
+    "UN ESCAP"
+   ],
+   "date_publication": "2026-12-01",
+   "url": "https://www.unescap.org/sites/default/d8files/event-documents/AIAPI%20pre-read.pdf",
+   "doi": "",
+   "type": "note",
+   "langue": "en",
+   "perimetre_geographique": "Îles du Pacifique (dont Fidji, Papouasie-Nouvelle-Guinée, Samoa)",
+   "methodologie": "Note préparatoire : recensement préliminaire des textes nationaux et régionaux.",
+   "population_etudiee": "",
+   "conclusions_principales": "[annoncé] En septembre 2026, les dirigeants du Forum des îles du Pacifique ont approuvé des principes régionaux sur le numérique et l'IA ; un cadre de gouvernance est attendu en 2027. [mesuré] Aucun pays insulaire du Pacifique n'a encore adopté de stratégie ou de loi sur l'IA. Effets de l'IA non mesurés.",
+   "limites_methodologiques": "Note préliminaire de 2026, à valider en mars 2027 ; jour exact de publication non indiqué (décembre 2026). Date approximative.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2184",
+   "titre": "Kirghizistan : les emplois exposés à l'expansion de l'IA",
+   "auteurs": [],
+   "institutions": [
+    "24.kg",
+    "Ministère du Développement numérique du Kirghizistan"
+   ],
+   "date_publication": "2026-04-20",
+   "url": "https://24.kg/english/371097_Which_jobs_in_Kyrgyzstan_are_at_risk_as_AI_expands/",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "en",
+   "perimetre_geographique": "Kirghizistan",
+   "methodologie": "Article rapportant la position du ministère ; aucune méthode chiffrée.",
+   "population_etudiee": "",
+   "conclusions_principales": "[projeté] Selon le ministère, les postes les plus exposés à un remplacement partiel sont le personnel administratif, les opérateurs de centres d'appels, les traducteurs débutants et les comptables de saisie. Effet non mesuré.",
+   "limites_methodologiques": "Source secondaire, sans chiffres ; antérieure à la fenêtre prioritaire (avril 2026).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-117",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2185",
+   "titre": "IA et services juridiques aux États-Unis : plus de justiciables sans avocat",
+   "auteurs": [
+    "Liu Zhang",
+    "Mark Esposito",
+    "Isabel Yang"
+   ],
+   "institutions": [
+    "micro1",
+    "Northeastern University"
+   ],
+   "date_publication": "2026-11-19",
+   "url": "https://arxiv.org/abs/2611.23354",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Différence de différences sur 89 districts fédéraux (justiciables non détenus contre requêtes de détenus), données d'emploi et revenus de cabinets.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Hausse de 6,6 points de l'autoreprésentation des non-détenus par rapport aux requêtes de détenus à l'exercice 2025 ; une grande partie de la réallocation précède l'IA générative. [mesuré] Pas de déplacement net de l'emploi d'avocats vers les entreprises clientes après 2022.",
+   "limites_methodologiques": "Prépublication ; auteurs employés par une entreprise qui publie des benchmarks juridiques ; lien causal avec l'IA non établi.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-129",
+   "statut_acces": "Début et résumé lus",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF2",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -88617,6 +89257,138 @@
    "scenario": "SC-035",
    "lien": "nuance",
    "explication": "L'autorité attribuée à la source change la réponse d'assistants consultés sur la santé d'un enfant."
+  },
+  {
+   "document": "DOC-VEI-2165",
+   "scenario": "SC-055",
+   "lien": "renforce",
+   "explication": "La demande projetée dépasserait largement l'électricité actuelle du secteur."
+  },
+  {
+   "document": "DOC-VEI-2165",
+   "scenario": "SC-088",
+   "lien": "renforce",
+   "explication": "Une part notable des projets vise des zones en stress hydrique."
+  },
+  {
+   "document": "DOC-VEI-2166",
+   "scenario": "SC-055",
+   "lien": "renforce",
+   "explication": "La demande électrique des centres double dans le scénario central."
+  },
+  {
+   "document": "DOC-VEI-2167",
+   "scenario": "SC-055",
+   "lien": "nuance",
+   "explication": "Forte croissance mais part encore limitée de la consommation nationale."
+  },
+  {
+   "document": "DOC-VEI-2168",
+   "scenario": "SC-088",
+   "lien": "renforce",
+   "explication": "Pression indirecte notable sur l'eau, estimée."
+  },
+  {
+   "document": "DOC-VEI-2169",
+   "scenario": "SC-088",
+   "lien": "nuance",
+   "explication": "La consommation d'eau reste très mal connue."
+  },
+  {
+   "document": "DOC-VEI-2170",
+   "scenario": "SC-088",
+   "lien": "renforce",
+   "explication": "L'eau devient un critère d'implantation."
+  },
+  {
+   "document": "DOC-VEI-2171",
+   "scenario": "SC-009",
+   "lien": "nuance",
+   "explication": "Progrès de la prévision physique par apprentissage, sans compréhension physique démontrée."
+  },
+  {
+   "document": "DOC-VEI-2172",
+   "scenario": "SC-100",
+   "lien": "renforce",
+   "explication": "Gain climatique possible grâce à l'IA, à confirmer."
+  },
+  {
+   "document": "DOC-VEI-2173",
+   "scenario": "SC-013",
+   "lien": "renforce",
+   "explication": "Gains de temps modestes, négatifs sur certaines tâches, usage faible."
+  },
+  {
+   "document": "DOC-VEI-2174",
+   "scenario": "SC-150",
+   "lien": "nuance",
+   "explication": "Le boom du matériel d'IA coïncide avec des salaires en hausse, mais une part croissante reste sous la moyenne."
+  },
+  {
+   "document": "DOC-VEI-2175",
+   "scenario": "SC-117",
+   "lien": "documente",
+   "explication": "La demande de compétences en IA s'étend hors de la tech, signe d'une transformation des postes."
+  },
+  {
+   "document": "DOC-VEI-2176",
+   "scenario": "SC-118",
+   "lien": "nuance",
+   "explication": "Usage répandu chez les salariés, gains financiers pas encore visibles pour la majorité des entreprises."
+  },
+  {
+   "document": "DOC-VEI-2177",
+   "scenario": "SC-013",
+   "lien": "documente",
+   "explication": "Près de la moitié des utilisateurs ne voient presque pas de gain de productivité."
+  },
+  {
+   "document": "DOC-VEI-2178",
+   "scenario": "SC-013",
+   "lien": "nuance",
+   "explication": "Adoption en hausse mais intégration faible, ce qui limite les gains à court terme."
+  },
+  {
+   "document": "DOC-VEI-2179",
+   "scenario": "SC-080",
+   "lien": "nuance",
+   "explication": "L'IA sert à produire du matériel, les enseignants gardent les objectifs et le lien avec l'élève."
+  },
+  {
+   "document": "DOC-VEI-2180",
+   "scenario": "SC-128",
+   "lien": "documente",
+   "explication": "Recours immédiat à l'IA associé à un sentiment d'affaiblissement des compétences."
+  },
+  {
+   "document": "DOC-VEI-2181",
+   "scenario": "SC-035",
+   "lien": "nuance",
+   "explication": "Le conseil santé personnalisé par assistant généraliste comporte des risques fréquents."
+  },
+  {
+   "document": "DOC-VEI-2182",
+   "scenario": "SC-078",
+   "lien": "documente",
+   "explication": "Les outils de détection peuvent accuser à tort dans une langue peu dotée."
+  },
+  {
+   "document": "DOC-VEI-2183",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Choix collectifs régionaux sur l'IA."
+  },
+  {
+   "document": "DOC-VEI-2184",
+   "scenario": "SC-117",
+   "lien": "documente",
+   "explication": "Transformation et remplacement partiel attendus plutôt que disparition."
+  },
+  {
+   "document": "DOC-VEI-2185",
+   "scenario": "SC-129",
+   "lien": "renforce",
+   "explication": "Pas de rupture nette de l'emploi juridique."
   }
  ],
  "acteurs_connaissances": [
@@ -104552,6 +105324,56 @@
    "valeur": "",
    "passage": "les demandes de ressources portent sur près de cinq fois sa capacité.",
    "explication": "GENCI annonce l'installation d'Alice Recoque en 2026 et sa mise en service en 2027.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2165",
+   "evenement": "EVT-RES-A4",
+   "lien": "renforce",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Europe’s data centers are currently responsible for an estimated 17 million tonnes of greenhouse gas emissions annually, a figure which could jump to around 130 million if the hundreds of planned projects are built at full megawatt (MW) capacity.",
+   "explication": "Projection d'une forte hausse des émissions, non une mesure.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2166",
+   "evenement": "EVT-RES-T1",
+   "lien": "renforce",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "datacentres will consume twice as much electricity by 2030 as they do today",
+   "explication": "Doublement projeté d'ici 2030.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2166",
+   "evenement": "EVT-RES-A4",
+   "lien": "renforce",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "datacentres will consume twice as much electricity by 2030 as they do today",
+   "explication": "Hausse de 70 % des émissions projetée.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2167",
+   "evenement": "EVT-RES-T1",
+   "lien": "documente",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "第三产业用电量1714亿千瓦时，同比增长11.7%；其中，充换电服务业、互联网数据服务用电量分别为196亿、97亿千瓦时，增速分别达到67.2%、36.3%。",
+   "explication": "Hausse mesurée de l'électricité des services de données en Chine.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2169",
+   "evenement": "EVT-RES-B3",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Public figures exist on the electricity usage of 44 centers and the water usage of 47",
+   "explication": "L'obligation européenne de déclarer existe mais est peu suivie ; elle vise les centres, pas les fournisseurs d'IA.",
    "date": "2027-01-01"
   }
  ],
