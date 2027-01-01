@@ -150,7 +150,8 @@
    "MONDE-2027-01-01-QD3",
    "MONDE-2027-01-01-QD4",
    "MONDE-2027-01-01-QD5",
-   "MONDE-2027-01-01-QD6"
+   "MONDE-2027-01-01-QD6",
+   "MONDE-2027-01-01-QD7"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1366,6 +1367,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 3 h 30)": 20
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QD7",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 3 h 35)": 3
     }
    }
   ]
@@ -54138,6 +54147,32 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QD6",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2044",
+   "titre": "Octobre 2026 – Des naissances moins nombreuses qu’en octobre 2025",
+   "auteurs": "Insee",
+   "institutions": "Insee",
+   "date_publication": "2026-11-26",
+   "url": "https://www.insee.fr/fr/statistiques/9161379",
+   "doi": "",
+   "type": "statistique officielle",
+   "langue": "français",
+   "perimetre_geographique": "France",
+   "methodologie": "Comptage mensuel des naissances à partir des bulletins d'état civil ; estimation d'octobre 2026 provisoire.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] En octobre 2026, 54 544 naissances en France, soit 1 759 par jour en moyenne, en baisse de 1,2 % par rapport à octobre 2025. [mesuré] De janvier à octobre 2026, le nombre de naissances baisse de 1,1 % par rapport à 2025.",
+   "limites_methodologiques": "Données provisoires, révisables ; nombre de naissances et non indicateur de fécondité ; un seul pays.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-074",
+   "statut_acces": "acquis (lu : page officielle)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QD7",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -84251,6 +84286,18 @@
    "scenario": "SC-097",
    "lien": "documente",
    "explication": "Évaluation de la préparation des développeurs aux risques de grande ampleur ; ne dit rien de la survenue d'une catastrophe."
+  },
+  {
+   "document": "DOC-VEI-2044",
+   "scenario": "SC-074",
+   "lien": "documente",
+   "explication": "En France, les naissances reculent encore en 2026 ; cela ne dit rien à lui seul de la date du pic mondial."
+  },
+  {
+   "document": "DOC-VEI-0657",
+   "scenario": "SC-063",
+   "lien": "nuance",
+   "explication": "Le commerce mondial de marchandises a encore augmenté de 3,5 % en volume au premier semestre 2026 : la croissance globale des échanges ne montre pas de fermeture, sans exclure des fragmentations entre blocs."
   }
  ],
  "acteurs_connaissances": [
