@@ -185,7 +185,8 @@
    "MONDE-2027-01-01-QM7",
    "MONDE-2027-01-01-QN1",
    "MONDE-2027-01-01-QO1",
-   "MONDE-2027-01-01-QP1"
+   "MONDE-2027-01-01-QP1",
+   "MONDE-2027-01-01-QP2"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1681,6 +1682,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 13 h)": 10
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QP2",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 13 h)": 7
     }
    }
   ]
@@ -63737,6 +63746,58 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QP1",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2361",
+   "titre": "Brésil : les centres de données mesurés ont consommé 2 170 GWh en 2025 et appelé en moyenne moins de la moitié de la puissance souscrite (chapitre EPE, livre NIC.br)",
+   "auteurs": "Pedro Paulo Fernandes, Santiago Silveira Barbosa, Simone Saviolo Rocha, Allex Yujhi Yukizaki, Arnaldo dos Santos Junior",
+   "institutions": "Empresa de Pesquisa Energética (EPE) ; publication NIC.br / CGI.br",
+   "date_publication": "2026-12-09",
+   "url": "https://cetic.br/media/docs/publicacoes/7/pt-br/20261203160640/ES-DataCenters-PT.pdf#page=247",
+   "doi": "",
+   "type": "rapport de recherche (chapitre d'un livre du NIC.br / CGI.br)",
+   "langue": "pt",
+   "perimetre_geographique": "Brésil",
+   "methodologie": "Identification de 72 numéros d'entreprise de centres de données (126 unités de consommation) dans la base du marché libre de l'électricité (CCEE, Infomercado), 2020-2025 ; projection ajoutant les charges prévues par le plan annuel d'exploitation (PLAN 2026-2030).",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] La consommation identifiée passe de 1 367,6 GWh (2020) à 2 170,0 GWh (2025) ; en 2025, charge moyenne de 243 MW pour 541 MW de puissance contractuelle (« carga instalada »). [projection] Environ 3 700 MW moyens en 2030. Les auteurs attribuent l'écart à des sites construits avant d'être remplis de serveurs.",
+   "limites_methodologiques": "Tous centres de données, pas seulement l'IA. Marché libre uniquement (les clients du marché captif manquent) ; le nombre d'unités observées change d'une année à l'autre et la baisse de 2024 vient de la base. La projection 2030 repose sur des demandes de raccordement, qui peuvent ne pas aboutir. Valeurs du graphique relevées dans le PDF.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055",
+   "statut_acces": "acquis (lu : chapitre 4, pages 247 à 262)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QP2",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2362",
+   "titre": "Brésil : de 2015 à 2024, les établissements abritant des centres de données augmentent d'environ moitié, leurs emplois salariés de 11 % (chapitre Ipea, livre NIC.br)",
+   "auteurs": "Matheus Stivali, André Gambier Campos, Luis Claudio Kubota",
+   "institutions": "Instituto de Pesquisa Econômica Aplicada (Ipea) ; publication NIC.br / CGI.br",
+   "date_publication": "2026-12-09",
+   "url": "https://cetic.br/media/docs/publicacoes/7/pt-br/20261203160640/ES-DataCenters-PT.pdf#page=163",
+   "doi": "",
+   "type": "rapport de recherche (chapitre d'un livre du NIC.br / CGI.br)",
+   "langue": "pt",
+   "perimetre_geographique": "Brésil",
+   "methodologie": "Liste de 535 établissements identifiés comme centres de données, ramenée à 317, croisée avec les registres administratifs de l'emploi formel (Rais), 2015-2024, emplois actifs au 31 décembre.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Établissements avec salariés : 150 en 2015, 228 en 2024 ; emplois : 85 658 puis 95 061 (+11 %). Les auteurs recommandent la prudence sur les emplois directs attendus de l'expansion des centres de données.",
+   "limites_methodologiques": "Les totaux comptent tout le personnel d'établissements dont ce n'est pas l'activité principale (banques, universités, tribunaux) ; sous-traitants et emplois de construction absents. Période en grande partie antérieure à l'essor de l'IA générative ; aucun effet causal.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "",
+   "statut_acces": "acquis (lu : introduction, tableau 3, résultats et conclusion du chapitre 2)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QP2",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -96208,6 +96269,96 @@
    "scenario": "SC-080",
    "lien": "documente",
    "explication": "Formation adaptative en entreprise : petit gain de connaissances tenu à six semaines, sans isoler la part de l'IA."
+  },
+  {
+   "document": "DOC-VEI-2361",
+   "scenario": "SC-055",
+   "lien": "documente",
+   "explication": "Forte hausse projetée de la charge des centres de données au Brésil ; en 2025 la consommation mesurée reste loin de la puissance souscrite, aucune pénurie n'est constatée et la projection n'est pas un constat."
+  },
+  {
+   "document": "DOC-VEI-1123",
+   "scenario": "SC-129",
+   "lien": "documente",
+   "explication": "Mesure reprise dans un billet (données officielles américaines) : l'emploi des agences de voyage reste stable autour de 75 000 depuis début 2023, alors que des agents d'IA servent de plus en plus à chercher et réserver des voyages. Limite : un seul métier, aux États-Unis, sans test causal."
+  },
+  {
+   "document": "DOC-VEI-1141",
+   "scenario": "SC-013",
+   "lien": "documente",
+   "explication": "Déclaré (sondage commandé par un éditeur de logiciels, 2 000 salariés américains) : les utilisateurs réguliers disent passer 6,5 heures par semaine à corriger les productions de l'IA, ce qui peut rogner les gains. Limite : aucun temps mesuré ni comparaison avec le temps gagné."
+  },
+  {
+   "document": "DOC-VEI-1134",
+   "scenario": "SC-013",
+   "lien": "documente",
+   "explication": "Déclaré (communiqué d'un cabinet de conseil, 14 pays) : plus de la moitié des salariés ne réinvestit pas le temps gagné dans des tâches à plus forte valeur, ce qui pourrait limiter le passage des gains individuels à la productivité. La même étude rapporte pourtant des gains de temps importants (42 % des utilisateurs réguliers disent gagner au moins une journée par semaine). Limite : cabinet intéressé, productivité non mesurée."
+  },
+  {
+   "document": "DOC-VEI-1799",
+   "scenario": "SC-140",
+   "lien": "documente",
+   "explication": "Déclaré (enquête du gouvernement irlandais, 70 organismes publics) : 61 utilisent l'IA, mais 44 projets sur 132 n'ont aucune mesure formelle et 7 % des organismes disent avoir revu des tâches. Limite : secteur public, aucun montant investi ni retour sur investissement chiffré, sans groupe témoin."
+  },
+  {
+   "document": "DOC-VEI-0894",
+   "scenario": "SC-110",
+   "lien": "nuance",
+   "explication": "Avis d'autorité (Autorité de la concurrence) : les agents d'IA redirigeraient directement moins de 5 % du trafic vers les sites marchands en France, ce qui borne pour l'instant le poids des achats passant par eux. Limite : borne sans méthode décrite, trafic et non ventes ; rien sur la convergence des choix entre agents."
+  },
+  {
+   "document": "DOC-VEI-1139",
+   "scenario": "SC-110",
+   "lien": "nuance",
+   "explication": "Déclaré (étude d'une entreprise de paiement, 2 002 consommateurs français) : 35 % disent qu'ils ne délégueront jamais leurs achats à une IA et 22 % s'attendent à en faire au moins 10 % par l'IA d'ici un an. Limite : des intentions, pas des achats ; rien sur la convergence des choix entre agents."
+  },
+  {
+   "document": "DOC-VEI-1214",
+   "scenario": "SC-021",
+   "lien": "nuance",
+   "explication": "Déclaré (enquête de la Banque mondiale reprise par un centre d'études jordanien) : 24 % des entreprises interrogées en Jordanie utilisent l'IA, mais 1 % seulement des agents ou de l'automatisation. Limite : source secondaire, entreprises formelles, une seule date ; rien sur le remplacement des applications."
+  },
+  {
+   "document": "DOC-VEI-1668",
+   "scenario": "SC-035",
+   "lien": "documente",
+   "explication": "Mesuré (étude observationnelle, 20 services d'urgence américains) : avec un assistant de rédaction, le temps de travail actif par note baisse d'environ 2,4 minutes, mais les notes sont environ 14 % plus longues. Limite : non randomisée ; qualité clinique et usage du temps gagné (dont le soin) non mesurés."
+  },
+  {
+   "document": "DOC-VEI-1667",
+   "scenario": "SC-035",
+   "lien": "nuance",
+   "explication": "Mesuré (100 soignants, 90 jours) : environ 5 minutes de moins par jour dans le dossier informatisé, avec un assistant utilisé dans 35,7 % des consultations seulement. Limite : résumé seul lu ; ni temps libéré pour les patients ni santé mesurés."
+  },
+  {
+   "document": "DOC-VEI-1007",
+   "scenario": "SC-035",
+   "lien": "nuance",
+   "explication": "Mesuré (essai randomisé, 238 médecins) : le temps par note baisse de 9,5 % avec un outil, sans effet significatif avec l'autre, et des inexactitudes importantes sont parfois déclarées. Limite : temps de rédaction seulement, un système de santé."
+  },
+  {
+   "document": "DOC-VEI-1028",
+   "scenario": "SC-124",
+   "lien": "documente",
+   "explication": "Mesuré (statistique officielle, déclarations d'entreprises de 10 salariés ou plus) : en 2026, 14,5 % utilisent l'IA au Monténégro et 12,0 % en Albanie, contre 32,5 % dans l'UE, signe d'un écart d'adoption entre pays. Limite : ni intensité d'usage ni effets économiques."
+  },
+  {
+   "document": "DOC-VEI-1796",
+   "scenario": "SC-126",
+   "lien": "documente",
+   "explication": "Estimation (analyse d'institut à partir de rapports d'entreprises) : un groupe nord-coréen emploie l'IA à chaque étape d'une fraude au télétravail (fausses identités, visages masqués, code). Limite : sources indirectes, ampleur non mesurée."
+  },
+  {
+   "document": "DOC-VEI-1158",
+   "scenario": "SC-126",
+   "lien": "documente",
+   "explication": "Simulation (patients simulés, 360 conversations) : la part des conversations restant conformes au minimum de sécurité médicale passe de 96 % à la première réponse à 17 % à la fin quand le patient insiste. Limite : échanges courts, aucun vrai patient, article non lu en entier."
+  },
+  {
+   "document": "DOC-VEI-0861",
+   "scenario": "SC-123",
+   "lien": "documente",
+   "explication": "Déclaré (estimation d'une entreprise, LinkedIn) : l'IA aurait contribué à créer environ 2 millions d'emplois, ce qui éclaire le volet créations du scénario. Limite : créations brutes sans destructions, méthode et période non publiées, entreprise intéressée."
   }
  ],
  "acteurs_connaissances": [
@@ -112563,6 +112714,16 @@
    "valeur": "",
    "passage": "Règles sur les IA « compagnons » : pas de partenaire ou parent virtuel pour les mineurs, accord parental sous 14 ans",
    "explication": "La Chine a déjà des règles en vigueur sur les compagnons d'IA pour les mineurs, précédent étranger qui ne mesure aucun texte français.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2061",
+   "evenement": "EVT-EMP-B4",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "[mesuré] En septembre 2026, sur un an, les heures ordinaires ont baissé de 2,9 % et les heures supplémentaires augmenté de 3,1 % (INE, cité). Buk observe plus de salariés en heures supplémentaires après la deuxième étape. L'intensification du travail est suggérée par une étude de cas, non mesurée à l'échelle du pays.",
+   "explication": "Au Chili, la baisse légale des heures ordinaires s'accompagne d'une hausse des heures supplémentaires et d'un risque d'intensification non mesuré. Pas la France, pas de groupe de comparaison, aucun lien avec l'IA.",
    "date": "2027-01-01"
   }
  ],
