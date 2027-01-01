@@ -212,7 +212,8 @@
    "MONDE-2027-01-01-VOITURES",
    "MONDE-2027-01-01-LOTB18H",
    "MONDE-2027-01-01-LOTB19H",
-   "MONDE-2027-01-01-LOTB20H"
+   "MONDE-2027-01-01-LOTB20H",
+   "MONDE-2027-01-01-LOTB21H"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1924,6 +1925,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (accords en Corée et au Mexique, électricité des centres de données)": 9
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-LOTB21H",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (services publics au Bangladesh et au Sri Lanka)": 4
     }
    }
   ]
@@ -69880,6 +69889,58 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-LOTB20H",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2580",
+   "titre": "Bangladesh : le gouvernement annonce des tablettes à IA pour 150 000 agents de santé et des diagnostics assistés dans les hôpitaux locaux",
+   "auteurs": "The Financial Express (d'après l'agence BSS)",
+   "institutions": "The Financial Express (d'après l'agence BSS)",
+   "date_publication": "2026-12-14",
+   "url": "https://thefinancialexpress.com.bd/national/ai-being-integrated-into-healthcare-system-muhit",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "anglais",
+   "perimetre_geographique": "Bangladesh",
+   "methodologie": "Compte rendu de presse des propos du ministre d'État à la Santé lors d'un salon professionnel.",
+   "population_etudiee": "",
+   "conclusions_principales": "[annonce] Des tablettes à IA doivent être remises à 150 000 agents de santé pour repérer à domicile des maladies non transmissibles et orienter les patients. [annonce] Des moyens de diagnostic assistés par IA sont prévus dans les hôpitaux de 150 lits des sous-districts et dans les instituts divisionnaires du cancer et du rein. [déclaré] Le ministre présente l'IA comme un appui aux médecins, pas leur remplacement. [non mesuré] Ni calendrier, ni budget, ni performance des outils ne sont donnés.",
+   "limites_methodologiques": "Annonce politique rapportée par la presse ; aucun déploiement constaté.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-116 | SC-117",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-LOTB21H",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2581",
+   "titre": "Sri Lanka : un assistant d'IA en trois langues commandé pour le service public d'information, avec une forte hausse du budget numérique",
+   "auteurs": "Biometric Update",
+   "institutions": "Biometric Update",
+   "date_publication": "2026-12-12",
+   "url": "https://www.biometricupdate.com/202612/sri-lanka-increases-digital-government-spending-as-cloud-and-ai-projects-advance",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "anglais",
+   "perimetre_geographique": "Sri Lanka",
+   "methodologie": "Article de presse spécialisée sur le budget 2027 et l'attribution d'un marché par GovTech Sri Lanka.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait observé] GovTech Sri Lanka a confié à l'entreprise NCINGA la réalisation d'une plateforme d'information à IA pour le centre d'information de l'État. [annonce] Assistants écrits et vocaux en trois langues et ligne téléphonique assistée pour les personnes qui ne peuvent pas utiliser le robot conversationnel. [annonce] Le budget 2027 porte le financement de la transformation numérique de l'État de 702 millions à 9,49 milliards de roupies (ensemble du numérique, pas la seule IA). [non mesuré] Pas encore de service en fonctionnement, ni d'exactitude ni d'usage mesurés.",
+   "limites_methodologiques": "Presse spécialisée, de seconde main ; marché attribué mais service non livré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-021",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-LOTB21H",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -103869,6 +103930,24 @@
    "scenario": "SC-055",
    "lien": "documente",
    "explication": "Consommation et capacité réservée en forte hausse en Norvège ; le rapport ne dit pas que l'électricité manque pour ces projets."
+  },
+  {
+   "document": "DOC-VEI-2580",
+   "scenario": "SC-116",
+   "lien": "nuance",
+   "explication": "Un pays à revenu intermédiaire de la tranche inférieure annonce l'IA dans les soins de proximité ; à ce stade ce n'est qu'une annonce, sans effet mesuré."
+  },
+  {
+   "document": "DOC-VEI-2580",
+   "scenario": "SC-117",
+   "lien": "documente",
+   "explication": "L'IA est présentée comme un appui aux soignants, dans un plan qui prévoit aussi des recrutements ; l'effet sur les métiers n'est pas mesuré."
+  },
+  {
+   "document": "DOC-VEI-2581",
+   "scenario": "SC-021",
+   "lien": "documente",
+   "explication": "Un État commande un assistant d'IA écrit et vocal pour renseigner le public ; le service n'est pas encore en fonctionnement."
   }
  ],
  "acteurs_connaissances": [
