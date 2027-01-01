@@ -162,7 +162,8 @@
    "MONDE-2027-01-01-QE8",
    "MONDE-2027-01-01-QF1",
    "MONDE-2027-01-01-QF2",
-   "MONDE-2027-01-01-QF3"
+   "MONDE-2027-01-01-QF3",
+   "MONDE-2027-01-01-QF4"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1474,6 +1475,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 6 h)": 36
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QF4",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 6 h 15)": 17
     }
    }
   ]
@@ -58932,6 +58941,239 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QF3",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2207",
+   "titre": "Cancer de la prostate : un projet du NICE propose à titre provisoire cinq outils d'IA de lecture d'IRM",
+   "auteurs": [],
+   "institutions": [
+    "NICE"
+   ],
+   "date_publication": "2026-10-23",
+   "url": "https://www.nice.org.uk/news/articles/ai-could-help-spot-prostate-cancer-more-accurately-says-nice",
+   "doi": "",
+   "type": "communiqué",
+   "langue": "en",
+   "perimetre_geographique": "Angleterre",
+   "methodologie": "Projet de recommandation d'un comité indépendant du NICE, soumis à consultation, assorti d'un plan de collecte de preuves sur deux ans.",
+   "population_etudiee": "",
+   "conclusions_principales": "[annoncé] Cinq outils d'IA pourraient être utilisés par le NHS pendant une période de collecte de preuves de deux ans, un radiologue relisant chaque examen. [jugement] Le comité leur reconnaît un potentiel d'amélioration de la lecture des IRM, mais juge les preuves limitées et pas toujours concordantes.",
+   "limites_methodologiques": "Projet soumis à consultation, pas une recommandation définitive. Aucun chiffre de performance dans le communiqué. Effet sur les patients non mesuré en conditions courantes du NHS.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-021",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF4",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2208",
+   "titre": "Biopsies de la prostate : deux outils d'IA retenus dans un projet du NICE, des experts discutent la solidité des preuves",
+   "auteurs": [],
+   "institutions": [
+    "Science Media Centre",
+    "Queen Mary University of London",
+    "University of Sheffield"
+   ],
+   "date_publication": "2026-12-17",
+   "url": "https://sciencemediacentre.org/expert-reaction-to-two-ai-technologies-ibex-prostate-and-paige-prostate-suite-being-recommended-to-review-biopsies-for-suspected-prostate-cancer-in-draft-nice-guidance/",
+   "doi": "",
+   "type": "réaction d'experts",
+   "langue": "en",
+   "perimetre_geographique": "Angleterre",
+   "methodologie": "Commentaires d'experts sur un projet de recommandation du NICE ; les chiffres de sensibilité sont ceux rapportés par le NICE et cités par un des experts. Intérêts déclarés.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Selon le NICE, cité par un expert : avec Paige Prostate Suite, la sensibilité de détection estimée sur quatre études passe de 90 % à 95 % par rapport aux pathologistes sans IA ; avec Ibex Prostate, de 91 % à 94 % sur 772 cas. [jugement] Cet expert juge les détails fournis insuffisants, une étude étant signalée à haut risque de biais. [jugement] Une autre experte juge les preuves suffisantes pour l'usage des deux outils, mais demande encore des preuves sur le rapport coût-bénéfice et la généralisation.",
+   "limites_methodologiques": "Projet de recommandation. Document du NICE non lu : chiffres de seconde main. Certaines données portent sur les lames et non sur les patients ; preuves prospectives à produire. Un des experts cités déclare des financements de recherche liés à l'un des outils (Ibex).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-021",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF4",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2209",
+   "titre": "Sécurité routière : près de 19 000 infractions potentielles détectées en deux semaines par des caméras à IA dans les West Midlands",
+   "auteurs": [],
+   "institutions": [
+    "RAC",
+    "West Midlands Combined Authority"
+   ],
+   "date_publication": "2026-11-16",
+   "url": "https://www.rac.co.uk/drive/news/motoring-news/AI-cameras-19000-potential-offences-in-2-weeks/",
+   "doi": "",
+   "type": "article",
+   "langue": "en",
+   "perimetre_geographique": "West Midlands (Royaume-Uni)",
+   "methodologie": "Essai de caméras à IA sur deux sites pendant le mois de mars ; comptage d'infractions potentielles à la ceinture et au téléphone sur deux semaines, contrôle humain de l'exactitude sur un échantillon de plus de 8 000 images ; aucune sanction.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Près de 19 000 infractions potentielles (ceinture, téléphone) ont été détectées en deux semaines. [jugement] L'essai vise à évaluer l'ampleur des infractions et le potentiel pour un contrôle futur ; effet sur les accidents non mesuré.",
+   "limites_methodologiques": "Infractions potentielles, taux de faux positifs non publié dans l'article ; deux sites ; aucun effet mesuré sur le comportement ou les accidents ; surveillance des conducteurs à mettre en balance. La somme des chiffres détaillés par site dans l'article (19 145) dépasse le « près de 19 000 » annoncé ; les caméras sont dites en place tout le mois de mars alors que le total porte sur deux semaines. Essai financé par la West Midlands Combined Authority.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-067",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF4",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2210",
+   "titre": "Conjoncture au Royaume-Uni : ce que les entreprises disent de l'IA à la Banque d'Angleterre (décembre 2026)",
+   "auteurs": [],
+   "institutions": [
+    "Bank of England"
+   ],
+   "date_publication": "2026-12-11",
+   "url": "https://www.bankofengland.co.uk/agents-summary/2026/december-2026",
+   "doi": "",
+   "type": "enquête de conjoncture (banque centrale)",
+   "langue": "en",
+   "perimetre_geographique": "Royaume-Uni",
+   "methodologie": "Synthèse qualitative des échanges du réseau régional de la Banque d'Angleterre avec des entreprises ; les observations sur les ménages viennent aussi de participants à ses échanges. Informations recueillies sur les six semaines jusqu'à mi-novembre.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaratif] Selon des contacts, l'automatisation et l'IA apportent des gains de productivité au niveau des tâches et permettent à certains de croître sans hausse proportionnelle des effectifs. [déclaratif] Les effets cités sur l'emploi sont le non-remplacement de départs, moins de recrutements administratifs, un changement des compétences recherchées et des cas précis de suppression directe de postes. [déclaratif] Les bénéfices restent inégaux, certains usages sont encore des pilotes et le temps gagné ne se traduit pas automatiquement en postes en moins. [déclaratif] De nombreux contacts des services financiers et aux entreprises disent dépenser davantage pour l'IA, surtout en abonnements et autres frais courants. [déclaratif] Des ménages décrivent un marché du travail difficile pour les jeunes, avec moins de postes de débutant, et s'inquiètent de pertes d'emplois liées à l'IA.",
+   "limites_methodologiques": "Synthèse qualitative, sans chiffrage des effets de l'IA ni échantillon détaillé dans la page ; effet sur les salaires non mesuré. La difficulté d'emploi des jeunes n'est pas attribuée à l'IA.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-112 | SC-134",
+   "statut_acces": "Page lue (passages sur l'IA)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF4",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2211",
+   "titre": "Politique monétaire britannique : le comité de la Banque d'Angleterre cite les dépenses liées à l'IA (décembre 2026)",
+   "auteurs": [],
+   "institutions": [
+    "Bank of England"
+   ],
+   "date_publication": "2026-12-17",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "doi": "",
+   "type": "compte rendu de politique monétaire",
+   "langue": "en",
+   "perimetre_geographique": "Royaume-Uni",
+   "methodologie": "Compte rendu des délibérations du comité de politique monétaire ; appréciations des services de la Banque et de ses membres.",
+   "population_etudiee": "",
+   "conclusions_principales": "[jugement] Le comité juge que la résistance plus forte que prévu de l'activité au Royaume-Uni tient en partie aux dépenses liées à l'IA. [jugement] L'investissement des entreprises a été fort, reflétant en partie les dépenses en IA et en automatisation. [jugement] Une membre du comité, Clare Lombardelli, estime que l'IA augmentera l'offre par la productivité, mais que la hausse de la demande viendra probablement avant, avec des conséquences sur l'inflation. Effet sur l'emploi non mesuré.",
+   "limites_methodologiques": "Jugements de politique monétaire, sans estimation chiffrée de la part de l'IA.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-101",
+   "statut_acces": "Page lue (passages sur l'IA)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF4",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2212",
+   "titre": "Robots conversationnels d'IA, santé mentale et recours aux soins chez les jeunes adultes",
+   "auteurs": [
+    "Russell AM",
+    "Bergman BG",
+    "Donaldson SI",
+    "Allem JP"
+   ],
+   "institutions": [
+    "Recovery Research Institute (Massachusetts General Hospital, Harvard Medical School)",
+    "Rutgers University"
+   ],
+   "date_publication": "2026-11-30",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13821352/",
+   "doi": "",
+   "type": "article évalué par les pairs",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Enquête transversale auprès de 1500 jeunes de 18 à 24 ans issus d'un panel en ligne (17 mai - 4 juin 2026), pondérée et présentée par les auteurs comme représentative au niveau national ; régressions ajustées.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] 34,1 % des 1500 répondants déclarent avoir déjà utilisé un robot conversationnel d'IA pour un soutien en santé mentale, 27,0 % dans les 30 derniers jours. [mesuré] L'usage récent est associé à des symptômes dépressifs (odds ratio ajusté 2,29) et anxieux (1,88) cliniquement significatifs plus fréquents ; le lien causal n'est pas établi. [mesuré] Il n'est pas associé à un recours aux professionnels de santé mentale (odds ratio ajusté 1,01).",
+   "limites_methodologiques": "Observationnel et transversal : causalité inverse possible ; données autodéclarées ; panel en ligne, dont la pondération peut ne pas corriger toutes les différences ; petits effectifs dans certains groupes.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-075 | SC-076",
+   "statut_acces": "Article lu en accès libre (extraits clés)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF4",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2213",
+   "titre": "ENISA Threat Landscape 2026",
+   "auteurs": [],
+   "institutions": [
+    "ENISA"
+   ],
+   "date_publication": "2026-09-24",
+   "url": "https://www.enisa.europa.eu/sites/default/files/2026-09/ENISA%20Threat%20Landscape%202026_Final.pdf",
+   "doi": "",
+   "type": "rapport officiel",
+   "langue": "en",
+   "perimetre_geographique": "Union européenne",
+   "methodologie": "Analyse de 8257 incidents de 2025, surtout en sources ouvertes, complétées par des informations des États membres et partenaires.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Sur 8257 incidents analysés, l'hameçonnage domine les techniques d'ingénierie sociale (77,8 %) ; ce chiffre ne mesure pas la part due à l'IA. [jugement] La tendance la mieux établie est l'usage de l'IA pour soutenir et accélérer des techniques existantes.",
+   "limites_methodologiques": "Incidents de 2025, surtout issus de sources ouvertes, image incomplète de la menace ; part des incidents attribuables à l'IA non mesurée. Date approximative : le rapport indique septembre 2026, le jour vient de la presse.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-126",
+   "statut_acces": "Passages clés lus",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF4",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2214",
+   "titre": "Microsoft Digital Defense Report 2026 – Executive summary",
+   "auteurs": [],
+   "institutions": [
+    "Microsoft"
+   ],
+   "date_publication": "2026-10-01",
+   "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-DDR-Exec-Summary.pdf",
+   "doi": "",
+   "type": "rapport d'entreprise",
+   "langue": "en",
+   "perimetre_geographique": "Monde",
+   "methodologie": "Télémétrie et interventions sur incidents de Microsoft ; méthode peu détaillée dans la synthèse.",
+   "population_etudiee": "",
+   "conclusions_principales": "[jugement] Selon Microsoft, l'IA permet aux attaquants sophistiqués une vitesse, une échelle et une personnalisation inédites, la chaîne d'attaque passant de jours à des secondes. [projeté] Chez les attaquants moins sophistiqués, la capacité à personnaliser les attaques, notamment d'hameçonnage et de fraude, devrait probablement accroître leur taux de réussite.",
+   "limites_methodologiques": "Synthèse seule lue. Éditeur vendeur d'IA et de sécurité ; effet de l'IA non chiffré dans les passages retenus. Date approximative : la synthèse indique octobre 2026, le jour vient de la presse.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-008 | SC-126",
+   "statut_acces": "Synthèse, passages clés lus",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF4",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -90197,6 +90439,72 @@
    "scenario": "SC-130",
    "lien": "documente",
    "explication": "Le déploiement de l'IA est soumis à un accord social."
+  },
+  {
+   "document": "DOC-VEI-2207",
+   "scenario": "SC-021",
+   "lien": "documente",
+   "explication": "Une autorité de santé encadre l'entrée d'applications d'IA dans le diagnostic."
+  },
+  {
+   "document": "DOC-VEI-2208",
+   "scenario": "SC-021",
+   "lien": "documente",
+   "explication": "Des applications d'IA d'aide au diagnostic proches de l'usage courant."
+  },
+  {
+   "document": "DOC-VEI-2209",
+   "scenario": "SC-067",
+   "lien": "documente",
+   "explication": "Des caméras analysent automatiquement les véhicules et leurs occupants."
+  },
+  {
+   "document": "DOC-VEI-2210",
+   "scenario": "SC-134",
+   "lien": "renforce",
+   "explication": "Les effets décrits passent surtout par le non-remplacement et des recrutements réduits."
+  },
+  {
+   "document": "DOC-VEI-2210",
+   "scenario": "SC-112",
+   "lien": "documente",
+   "explication": "Des ménages signalent moins de postes de débutant et craignent l'effet de l'IA, sans mesure de son rôle."
+  },
+  {
+   "document": "DOC-VEI-2211",
+   "scenario": "SC-101",
+   "lien": "nuance",
+   "explication": "Les gains de productivité sont attendus à terme, après un effet de demande."
+  },
+  {
+   "document": "DOC-VEI-2212",
+   "scenario": "SC-076",
+   "lien": "nuance",
+   "explication": "Association mesurée avec la détresse, sans preuve de causalité."
+  },
+  {
+   "document": "DOC-VEI-2212",
+   "scenario": "SC-075",
+   "lien": "documente",
+   "explication": "Recours à l'IA comme confident chez les jeunes adultes."
+  },
+  {
+   "document": "DOC-VEI-2213",
+   "scenario": "SC-126",
+   "lien": "nuance",
+   "explication": "L'IA accélère surtout des techniques connues."
+  },
+  {
+   "document": "DOC-VEI-2214",
+   "scenario": "SC-008",
+   "lien": "documente",
+   "explication": "Usage d'IA et d'agents dans les attaques."
+  },
+  {
+   "document": "DOC-VEI-2214",
+   "scenario": "SC-126",
+   "lien": "renforce",
+   "explication": "Les attaques s'accélèrent avec l'IA."
   }
  ],
  "acteurs_connaissances": [
