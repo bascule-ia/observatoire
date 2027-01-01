@@ -211,7 +211,8 @@
    "MONDE-2027-01-01-QS17",
    "MONDE-2027-01-01-VOITURES",
    "MONDE-2027-01-01-LOTB18H",
-   "MONDE-2027-01-01-LOTB19H"
+   "MONDE-2027-01-01-LOTB19H",
+   "MONDE-2027-01-01-LOTB20H"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1915,6 +1916,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (accords au travail, justice et fraudes)": 15
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-LOTB20H",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (accords en Corée et au Mexique, électricité des centres de données)": 9
     }
    }
   ]
@@ -69767,6 +69776,110 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-LOTB19H",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2576",
+   "titre": "Corée du Sud : le fisc signe avec le syndicat de ses centres d'appels sous-traités une convention qui encadre l'arrivée de l'IA",
+   "auteurs": "Newsis",
+   "institutions": "Newsis",
+   "date_publication": "2026-12-24",
+   "url": "https://www.newsis.com/view/NISX20261223_0003921462",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "coréen",
+   "perimetre_geographique": "Corée du Sud",
+   "methodologie": "Article d'agence sur la convention collective conclue le 22 décembre 2026 entre le service national des impôts et le syndicat de ses centres d'appels sous-traités ; texte de la convention non lu.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait observé] Selon l'article, la convention prévoit que, si l'arrivée d'un système de conseil par IA change réellement les conditions de travail, le service des impôts fournit les documents ; en cas de changement majeur de l'environnement de conseil, il en discute avec le syndicat et le sous-traitant pour éviter un désavantage injuste aux conseillers. [fait observé] Les parties n'ont pas convenu de garanties d'emploi précises, comme l'interdiction de supprimer des postes à cause de l'IA. [non mesuré] Aucun effet sur l'emploi ou les conditions de travail.",
+   "limites_methodologiques": "Article de presse ; un seul donneur d'ordre public ; la garantie porte sur l'information et la concertation, pas sur l'emploi.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-LOTB20H",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2577",
+   "titre": "Mexique : faute de loi, un observatoire syndical veut négocier l'IA dans les contrats collectifs ; un syndicat y a déjà des clauses",
+   "auteurs": "La República (reprise d'El Economista)",
+   "institutions": "La República (reprise d'El Economista)",
+   "date_publication": "2026-12-24",
+   "url": "https://www.larepublica.co/globoeconomia/sindicatos-mexicanos-negociaran-en-contratos-colectivos-el-impacto-de-la-ia-ante-vacio-legal-4554319",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "espagnol",
+   "perimetre_geographique": "Mexique",
+   "methodologie": "Article de presse rapportant la position de l'Observatoire pour l'égalité réelle dans les syndicats ; clauses citées non lues.",
+   "population_etudiee": "",
+   "conclusions_principales": "[annonce] L'observatoire propose de traiter l'IA par la négociation collective, la loi ne la régulant pas au travail. [déclaré] Le Syndicat national de l'alimentation et du commerce a ajouté à ses contrats collectifs des clauses de protection face à l'IA et aux nouvelles technologies. [non mesuré] Ni le nombre de contrats ou de salariés couverts, ni les effets de ces clauses.",
+   "limites_methodologiques": "Article de seconde main ; texte des clauses non publié dans l'article.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-LOTB20H",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2578",
+   "titre": "Grande-Bretagne : 373 projets de centres de données demandent 75,8 GW de raccordement, 8,2 GW prévus d'ici 2030 (Ofgem)",
+   "auteurs": "Ofgem",
+   "institutions": "Ofgem",
+   "date_publication": "2026-12-07",
+   "url": "https://www.ofgem.gov.uk/sites/default/files/2026-12/Queue-analysis-publication.pdf",
+   "doi": "",
+   "type": "rapport officiel du régulateur",
+   "langue": "anglais",
+   "perimetre_geographique": "Grande-Bretagne",
+   "methodologie": "Analyse de la file d'attente de raccordement : données de transport du NESO (septembre 2026), de distribution de l'ENA (octobre 2026), demandes d'information aux porteurs et sources publiques.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] La file compte 75,8 GW pour 373 projets, dont 58,3 GW sur le réseau de transport. [déclaré] Seuls 8,2 GW ont une date de raccordement d'ici 2030 ; environ 65 GW s'échelonnent jusqu'en 2042. [déclaré] Huit projets seulement se disent en construction. [non mesuré] La part de ces projets qui sera réellement mise sous tension et la consommation d'électricité ou d'eau qui en résultera.",
+   "limites_methodologiques": "Photographie antérieure à la réforme de la file ; informations en partie déclarées par les demandeurs ; une demande de capacité n'est pas une consommation.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055 | SC-186",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-LOTB20H",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2579",
+   "titre": "Norvège : les centres de données ont utilisé 3,3 TWh en 2025 et 4 217 MW de réseau leur sont réservés (NVE)",
+   "auteurs": "Norges vassdrags- og energidirektorat (NVE)",
+   "institutions": "Norges vassdrags- og energidirektorat (NVE)",
+   "date_publication": "2026-10-27",
+   "url": "https://publikasjoner.nve.no/rapport/2026/rapport2026_39.pdf",
+   "doi": "",
+   "type": "rapport officiel du régulateur",
+   "langue": "norvégien",
+   "perimetre_geographique": "Norvège",
+   "methodologie": "Rapport annuel sur la consommation d'énergie (rapport n° 39/2026) : statistiques SSB et NVE ; capacité réservée d'après Statnett. Date du 27 octobre reprise du communiqué NVE.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Les centres de données ont consommé 3,3 TWh en 2025, contre très peu en 2015. [fait observé] La capacité réservée pour de nouveaux centres de données est passée de 169 MW à l'automne 2020 à 4 217 MW à l'automne 2026. [fait observé] Au premier semestre 2026 la hausse a continué mais moins vite, surtout parce qu'un grand site est en travaux pour passer du minage de cryptomonnaie à l'IA. [déclaré] Selon NVE, les projets de centres de données pour l'IA expliquent une grande part de la hausse récente des réservations. [non mesuré] La part de la consommation due à l'IA.",
+   "limites_methodologiques": "La capacité réservée n'est pas une consommation ; la consommation passée comprend le minage de cryptomonnaie ; eau non mesurée.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-LOTB20H",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -103726,6 +103839,36 @@
    "scenario": "SC-078",
    "lien": "nuance",
    "explication": "L'IA rend la tromperie plus crédible, mais le levier principal reste la manipulation humaine selon la banque centrale ; effet non chiffré."
+  },
+  {
+   "document": "DOC-VEI-2576",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Le donneur d'ordre et un syndicat inscrivent dans une convention une concertation sur l'arrivée de l'IA."
+  },
+  {
+   "document": "DOC-VEI-2577",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Des organisations syndicales mexicaines portent le choix sur l'IA dans la négociation collective ; la portée n'est pas mesurée."
+  },
+  {
+   "document": "DOC-VEI-2578",
+   "scenario": "SC-055",
+   "lien": "nuance",
+   "explication": "La demande de raccordement est très grande, mais peu de projets sont datés avant 2030 ou en construction : la file ne mesure pas une consommation à venir."
+  },
+  {
+   "document": "DOC-VEI-2578",
+   "scenario": "SC-186",
+   "lien": "documente",
+   "explication": "Le régulateur analyse la file avant une réforme qui doit fixer des conditions d'avancement pour y rester."
+  },
+  {
+   "document": "DOC-VEI-2579",
+   "scenario": "SC-055",
+   "lien": "documente",
+   "explication": "Consommation et capacité réservée en forte hausse en Norvège ; le rapport ne dit pas que l'électricité manque pour ces projets."
   }
  ],
  "acteurs_connaissances": [
