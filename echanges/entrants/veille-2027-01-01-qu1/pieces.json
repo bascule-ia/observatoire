@@ -1,0 +1,1084 @@
+[
+ {
+  "url": "https://arxiv.org/abs/2612.16959",
+  "titre": "Afrique subsaharienne : des modèles de fondation pour séries temporelles prévoient les rendements céréaliers avant la saison avec une avance de seulement 2 à 3 % sur les meilleures méthodes",
+  "titre_en": "Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa",
+  "auteurs": "Abdoul Aziz Bonkoungou, Abdoul Kader Kaboré, Jacques Klein, Tegawendé F. Bissyandé",
+  "institutions": "Université du Luxembourg (SnT) ; Centre d'Excellence CITADEL, Ouagadougou",
+  "auteur_fr": "une équipe de l'université du Luxembourg et du centre CITADEL de Ouagadougou",
+  "auteur_en": "a team from the University of Luxembourg and the CITADEL centre in Ouagadougou",
+  "date_publication": "2026-12-10",
+  "type": "prépublication",
+  "langue": "en",
+  "perimetre_geographique": "Afrique subsaharienne (15 pays)",
+  "methodologie": "Évaluation rétrospective sans réentraînement sur 1 104 séries de rendements de maïs, sorgho et mil (HarvestStat-Africa), 4 152 prévisions à un an, 2019-2024, dix modèles comparés à des références statistiques.",
+  "conclusions": "[fait observé] Trois familles de modèles devancent toutes les références à séries temporelles sur l'erreur typique, de 2 à 3 % seulement ; l'avance ne vaut pas pour l'erreur quadratique (RMSE).\n[fait observé] Pour repérer les mauvaises récoltes parmi les unités qui continuent de déclarer, le meilleur modèle atteint une AUC de 0,742, mais au budget d'alerte réaliste plus de la moitié des alertes sont fausses et plus de la moitié des mauvaises saisons sont manquées.\n[fait observé] Une fois disponibles les données satellitaires de la saison, un autre modèle (TabPFN) fait mieux.",
+  "conclusions_en": "[observed] Three model families beat every time-series baseline on typical error, by only 2-3%; the lead does not extend to RMSE.\n[observed] For flagging bad harvests among units that keep reporting, the best model reaches AUC 0.742, but at a realistic alert budget more than half of alerts are false and more than half of bad seasons are missed.\n[observed] Once within-season satellite covariates exist, another model (TabPFN) does better.",
+  "limites": "Prépublication non relue. Mesure l'accord avec des estimations officielles, non avec les rendements réels. Trois céréales, 15 pays. Effet sur les décisions ou la sécurité alimentaire non mesuré.",
+  "passages": [
+   "a 2–3% margin that is suggestive rather than decisive",
+   "at a realistic alert budget more than half of alerts are false and more than half of bad seasons are missed",
+   "all metrics measure agreement with official estimates"
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source (prépublication)",
+  "scenarios": [
+   [
+    "SC-085",
+    "nuance",
+    "La prévision des récoltes par IA devient accessible à de petites équipes, mais son gain sur les méthodes existantes reste faible."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://rsisinternational.org/journals/ijrias/view/ai-use-and-thesis-quality-among-university-students-an-empirical-analysis-from-liberia",
+  "titre": "Liberia : dans les mémoires d'étudiants analysés, le score moyen de contenu attribué à l'IA atteint 52,7 % en décembre 2025",
+  "titre_en": "AI Use and Thesis Quality among University Students: An Empirical Analysis from Liberia",
+  "auteurs": "Stephen Sunday Browne",
+  "institutions": "African Methodist Episcopal University, Monrovia",
+  "auteur_fr": "un bibliothécaire de l'université AME de Monrovia",
+  "auteur_en": "a librarian at AME University in Monrovia",
+  "date_publication": "2026-07-08",
+  "type": "article de revue",
+  "langue": "en",
+  "perimetre_geographique": "Liberia",
+  "methodologie": "Analyse de rapports d'une plateforme d'intégrité académique sur 1 059 documents d'étudiants, mai à décembre 2025.",
+  "conclusions": "[estimation] Le score moyen d'IA est de 20,8 % sur la période et monte à 52,7 % en décembre 2025.\n[fait observé] Le score d'IA est corrélé négativement au score de grammaire (r = -0,223) et faiblement à la similarité textuelle (r = -0,100).",
+  "conclusions_en": "[estimate] The average AI score is 20.8% over the period and rises to 52.7% in December 2025.\n[observed] The AI score is negatively correlated with grammar score (r = -0.223) and weakly with textual similarity (r = -0.100).",
+  "limites": "Les scores viennent d'un détecteur d'IA, peu fiable par nature ; corrélations faibles, aucune causalité ; revue à faibles garanties ; apprentissage non mesuré.",
+  "passages": [
+   "resulting in a mean AI score of 52.7% in December",
+   "which were analyzed using an academic integrity platform",
+   "the negative correlation between AI usage and grammar scores (r = –0.223) raises important concerns"
+  ],
+  "lecture": "primaire",
+  "statut": "résumé lu à la source ; texte intégral non lu",
+  "scenarios": [
+   [
+    "SC-128",
+    "nuance",
+    "Première trace chiffrée d'un recours croissant à l'IA dans des mémoires au Liberia ; l'effet sur les apprentissages n'est pas mesuré."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://iafrica.com/boston-university-team-builds-ai-rainfall-model-for-west-africa-that-outperforms-european-forecasts/",
+  "titre": "Ghana : un petit modèle d'IA prévoit les pluies à 12-30 heures mieux que les prévisions du centre européen dans les tests de ses auteurs",
+  "titre_en": "Boston University team builds AI rainfall model for West Africa that outperforms European forecasts",
+  "auteurs": "iAfrica.com",
+  "institutions": "Université de Boston (équipe d'Yves Atchadé)",
+  "auteur_fr": "le média iAfrica",
+  "auteur_en": "the news outlet iAfrica",
+  "date_publication": "2026-04-02",
+  "type": "article de presse",
+  "langue": "en",
+  "perimetre_geographique": "Afrique de l'Ouest tropicale (cas d'étude : Ghana)",
+  "methodologie": "Article de presse sur un modèle d'apprentissage profond entraîné sur des données satellitaires de pluie et la réanalyse ERA5.",
+  "conclusions": "[déclaration] Selon l'équipe, le modèle prévoit les cumuls de pluie sur 24 heures avec 12 à 30 heures d'avance et a fait mieux en test que les prévisions du centre européen, tout en étant bien plus léger.",
+  "conclusions_en": "[statement] According to the team, the model predicts 24-hour rainfall totals 12 to 30 hours ahead and outperformed the European centre's forecasts in testing while being much lighter.",
+  "limites": "Source secondaire, publication scientifique non lue ; ampleur de l'écart non chiffrée ; usage par les agriculteurs et effet sur les rendements non mesurés.",
+  "passages": [
+   "The resulting model predicts 24-hour rainfall totals 12 to 30 hours in advance.",
+   "it outperformed the European center’s own forecasts in matching observed rainfall and identifying heavy rain events"
+  ],
+  "lecture": "secondaire",
+  "statut": "article lu ; étude originale non lue",
+  "scenarios": [
+   [
+    "SC-007",
+    "nuance",
+    "Un petit modèle peu coûteux à calculer suffit ici, selon ses auteurs ; coût et usage réel non mesurés."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://thoibaotaichinhvietnam.vn/chi-32-4-doanh-nghiep-ghi-nhan-ai-giup-tang-doanh-thu-208191.html",
+  "titre": "Vietnam : 81,1 % des organisations interrogées constatent un gain de productivité avec l'IA, 32,4 % une hausse du chiffre d'affaires (EY)",
+  "titre_en": "Vietnam: 81.1% of surveyed organisations see productivity gains from AI, 32.4% higher revenue (EY)",
+  "auteurs": "Thời báo Tài chính Việt Nam",
+  "institutions": "EY Vietnam",
+  "auteur_fr": "le cabinet EY Vietnam",
+  "auteur_en": "EY Vietnam",
+  "date_publication": "2026-12-09",
+  "type": "article de presse sur une enquête",
+  "langue": "vi",
+  "perimetre_geographique": "Vietnam",
+  "methodologie": "Enquête EY auprès de directeurs des systèmes d'information (CIO Vietnam 2026) ; échantillon non indiqué dans l'article.",
+  "conclusions": "[déclaration] 74,8 % des organisations testent ou déploient l'IA, 81,1 % constatent un gain de productivité et 32,4 % une hausse du chiffre d'affaires.",
+  "conclusions_en": "[statement] 74.8% of organisations are piloting or deploying AI, 81.1% report productivity gains and 32.4% report higher revenue.",
+  "limites": "Déclarations de dirigeants, cabinet vendeur de conseil, échantillon non décrit, gains non chiffrés.",
+  "passages": [
+   "Dù 74,8% tổ chức tại Việt Nam đang thử nghiệm hoặc triển khai AI và 81,1% ghi nhận cải thiện năng suất, chỉ 32,4% cho biết công nghệ này giúp tăng doanh thu."
+  ],
+  "lecture": "secondaire",
+  "statut": "lu à la source (article de presse) ; rapport d'origine non lu",
+  "scenarios": [
+   [
+    "SC-013",
+    "renforce",
+    "Les gains restent surtout de temps et de productivité, rarement de revenus."
+   ],
+   [
+    "SC-140",
+    "renforce",
+    "Beaucoup déploient, peu traduisent l'investissement en revenus."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.thansettakij.com/technology/ai/675909",
+  "titre": "Thaïlande : 88,5 % des entreprises numériques interrogées utilisent l'IA, 1,5 % ont une innovation ou un titre de propriété intellectuelle en IA (depa, 2026)",
+  "titre_en": "Thailand: 88.5% of surveyed digital firms use AI, 1.5% hold an AI innovation or IP (depa, 2026)",
+  "auteurs": "Thansettakij",
+  "institutions": "Agence de promotion de l'économie numérique (depa)",
+  "auteur_fr": "l'agence thaïlandaise de l'économie numérique (depa)",
+  "auteur_en": "Thailand's Digital Economy Promotion Agency (depa)",
+  "date_publication": "2026-12-15",
+  "type": "article de presse sur une enquête publique",
+  "langue": "th",
+  "perimetre_geographique": "Thaïlande (industrie numérique)",
+  "methodologie": "Enquête auprès de 400 entreprises de cinq branches numériques, de mai à août 2026.",
+  "conclusions": "[fait observé] 88,5 % des entreprises utilisent l'IA ; 67,2 % de celles-ci utilisent déjà des agents. [fait observé] 6 entreprises sur 400 (1,5 %) ont une innovation ou un titre de propriété intellectuelle en IA. [fait observé] 51,7 % des utilisatrices ont rencontré des résultats erronés.",
+  "conclusions_en": "[observed] 88.5% of firms use AI; 67.2% of these already use agents. [observed] 6 of 400 firms (1.5%) hold an AI innovation or IP. [observed] 51.7% of users have encountered wrong outputs.",
+  "limites": "Secteur numérique uniquement, non représentatif de l'économie ; déclarations des entreprises.",
+  "passages": [
+   "ผู้ประกอบการ 88.5% มีการนำ AI มาใช้ในการดำเนินธุรกิจ",
+   "67.2% ของผู้ประกอบการที่ใช้ AI มีการใช้งาน AI Agent แล้ว",
+   "มีผู้ประกอบการเพียง 1.5% (6 รายจาก 400 ราย) ที่สามารถสร้างนวัตกรรมหรือจดสิทธิบัตรทรัพย์สินทางปัญญาด้าน AI ของตนเองได้"
+  ],
+  "lecture": "secondaire",
+  "statut": "lu à la source (article de presse) ; rapport d'origine non lu",
+  "scenarios": [
+   [
+    "SC-021",
+    "renforce",
+    "L'usage d'agents est déjà majoritaire parmi les utilisatrices du secteur."
+   ],
+   [
+    "SC-135",
+    "nuance",
+    "Forte adoption mais très peu de création locale de technologie."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://ifr.org/downloads/press_docs/EN-2026-SEP-14-IFR_Press_Release_WR-EU-27.pdf",
+  "titre": "Robots industriels : les installations de l'Union européenne reculent de 11 % en 2025, la France en installe 4 500",
+  "titre_en": "Industrial robots: EU installations fall 11% in 2025, France installs 4,500",
+  "auteurs": "International Federation of Robotics",
+  "institutions": "International Federation of Robotics",
+  "auteur_fr": "la Fédération internationale de robotique",
+  "auteur_en": "the International Federation of Robotics",
+  "date_publication": "2026-09-24",
+  "type": "communiqué statistique",
+  "langue": "en",
+  "perimetre_geographique": "Union européenne, dont la France",
+  "methodologie": "Statistiques d'installations du rapport World Robotics 2026.",
+  "conclusions": "[fait observé] Les installations dans l'UE sont tombées à 60 500 unités en 2025, en recul de 11 %. [fait observé] La France en a installé 4 500. [fait observé] En Asie, elles ont augmenté de 14 %.",
+  "conclusions_en": "[observed] EU installations fell to 60,500 units in 2025, down 11%. [observed] France installed 4,500. [observed] Installations in Asia rose 14%.",
+  "limites": "Communiqué d'une fédération professionnelle, chiffres arrondis ; effets sur l'emploi non mesurés.",
+  "passages": [
+   "Total installations fell to 60,500 units.",
+   "France installed 4,500 industrial"
+  ],
+  "lecture": "primaire",
+  "statut": "Communiqué UE lu ; rapport complet non lu",
+  "scenarios": [
+   [
+    "SC-043",
+    "nuance",
+    "Le recul européen en 2025 ne montre pas d'accélération vers des usines autonomes."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-IND-A2",
+    "contexte",
+    "Point de départ 2025 (4 500 robots) pour les seuils de 4 500 puis 5 500 en 2027."
+   ]
+  ]
+ },
+ {
+  "url": "https://www.ccomptes.fr/sites/default/files/2026-10/20261020-Situation-financiere-securite-sociale_0.pdf",
+  "titre": "Sécurité sociale : la Cour des comptes juge impératif un redressement en 2027 (déficit de 21,8 milliards en 2026)",
+  "titre_en": "French social security: the Court of Accounts says a 2027 recovery is imperative (€21.8bn deficit in 2026)",
+  "auteurs": "Cour des comptes",
+  "institutions": "Cour des comptes",
+  "auteur_fr": "la Cour des comptes",
+  "auteur_en": "the French Court of Accounts",
+  "date_publication": "2026-10-20",
+  "type": "rapport",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "methodologie": "Analyse des comptes et du PLFSS 2027.",
+  "conclusions": "[estimation] Le déficit de la sécurité sociale s'établirait à 21,8 milliards d'euros en 2026. [prévision] Le projet de loi de financement 2027 vise un déficit des régimes de base de 12,7 milliards d'euros.",
+  "conclusions_en": "[estimate] The social security deficit would reach €21.8bn in 2026. [forecast] The 2027 financing bill targets a basic-scheme deficit of €12.7bn.",
+  "limites": "Projet de loi antérieur au vote définitif ; solde de la branche maladie 2027 non relevé ; effet de l'IA non mesuré.",
+  "passages": [
+   "En 2026, le déficit de la sécurité sociale s’établirait finalement à 21,8 Md€",
+   "Le déficit des ROBSS atteindrait 12,7 Md€"
+  ],
+  "lecture": "primaire",
+  "statut": "Synthèse et passages clés lus à la source",
+  "scenarios": [
+   [
+    "SC-092",
+    "documente",
+    "Déficit social élevé en 2026 en France ; aucune instabilité de la dette n'est mesurée."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.arcep.fr/uploads/tx_gspublication/consultation-decision-collecte-donnees-environnementales-juillet2026.pdf",
+  "titre": "L'Arcep met en consultation l'extension de sa collecte environnementale aux fournisseurs d'IA générative",
+  "titre_en": "French regulator Arcep consults on extending environmental data collection to generative AI providers",
+  "auteurs": "Arcep",
+  "institutions": "Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep)",
+  "auteur_fr": "l'Arcep",
+  "auteur_en": "Arcep, the French telecoms regulator",
+  "date_publication": "2026-07-24",
+  "type": "projet de décision en consultation publique",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "methodologie": "Projet de décision de collecte annuelle, soumis à consultation jusqu'au 30 septembre 2026.",
+  "conclusions": "[fait observé] L'Arcep propose d'étendre sa collecte annuelle de données environnementales aux fournisseurs de services d'IA générative. [prévision] La décision finale devrait être adoptée d'ici la fin 2026.",
+  "conclusions_en": "[observed] Arcep proposes to extend its annual environmental data collection to generative AI service providers. [forecast] The final decision is expected by the end of 2026.",
+  "limites": "Projet et non décision : l'adoption définitive (puis l'homologation) n'a pas été retrouvée au 1er janvier 2027.",
+  "passages": [
+   "D’une part, l’Autorité étend la collecte de données environnementales aux fournisseurs de services d’intelligence artificielle (ci-après « IA ») générative en tant que fournisseurs de services de communication au public en ligne.",
+   "la décision de collecte finale, qui devrait être adoptée d’ici la fin de l’année 2026.",
+   "Cette puissance de calcul correspond matériellement à des serveurs plus performants et des besoins électriques accrus pour les équipements et centres de données."
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source (présentation et avant-propos ; annexes non lues)",
+  "scenarios": [
+   [
+    "SC-055",
+    "documente",
+    "Le régulateur relève que l'IA générative accroît les besoins électriques et veut les mesurer ; aucune limite par l'électricité n'est mesurée."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-RES-B3",
+    "renforce",
+    "La procédure d'adoption est engagée, avec une décision annoncée pour fin 2026."
+   ]
+  ]
+ },
+ {
+  "url": "https://www.francetravail.org/files/live/sites/peorg/files/documents/Communiqu%c3%a9%20de%20presse/2026/CP%20-%20France%20Travail%20et%20l%e2%80%99ADMR%20signent%20une%20convention%20de%20partenariat%20pour%20recruter%20et%20former%20dans%20les%20m%c3%a9tiers%20du%20domicile.pdf",
+  "titre": "Aide à domicile : 62,3 % des projets de recrutement jugés difficiles en 2026",
+  "titre_en": "Home care: 62.3% of 2026 hiring plans considered difficult",
+  "auteurs": "France Travail et ADMR",
+  "institutions": "France Travail ; ADMR",
+  "auteur_fr": "France Travail et l'ADMR",
+  "auteur_en": "France Travail and ADMR",
+  "date_publication": "2026-05-27",
+  "type": "communiqué avec résultats d'enquête",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "methodologie": "Chiffres de l'enquête Besoins en main-d'œuvre 2026 auprès des employeurs, repris dans un communiqué de partenariat.",
+  "conclusions": "[fait observé] En 2026, les aides à domicile et auxiliaires de vie totalisent 69 560 projets de recrutement, dont 62,3 % jugés difficiles.",
+  "conclusions_en": "[observed] In 2026, home aides account for 69,560 hiring plans, 62.3% of them considered difficult.",
+  "limites": "Intentions déclarées par les employeurs ; rien n'est mesuré sur l'effet de l'IA.",
+  "passages": [
+   "69 560 projets de recrutement, dont 62,3 % jugés difficiles."
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-072",
+    "renforce",
+    "Pénurie persistante de main-d'œuvre dans un métier lié au vieillissement."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-POP-C2",
+    "renforce",
+    "62,3 % en 2026, au-dessus du seuil de 60 % que l'événement vise pour l'enquête 2028."
+   ]
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.04375",
+  "titre": "IC-Atlas : sur 396 essais, une minorité seulement des puces conçues par des agents d'IA passent les vérifications",
+  "titre_en": "IC-Atlas: benchmarking AI agents for chip design from specifications to physical layout",
+  "auteurs": "Qingyao Yang, Tianrun Gou, Wendong Xu et al.",
+  "institutions": "Université de Hong Kong ; UniPat AI",
+  "auteur_fr": "des chercheurs de l'université de Hong Kong",
+  "auteur_en": "researchers at the University of Hong Kong",
+  "date_publication": "2026-11-25",
+  "type": "préprint",
+  "langue": "en",
+  "perimetre_geographique": "Laboratoire (Hong Kong)",
+  "methodologie": "Banc d'essai de 24 tâches numériques et 9 analogiques ; 396 essais avec six agents ; évaluateurs indépendants (tests fonctionnels et vérifications physiques).",
+  "conclusions": "[fait observé] Sur 396 essais de six agents, 25,0 % des rendus finaux numériques et 35,2 % des rendus analogiques sont recevables. [fait observé] Les essais réussis obtiennent des gains substantiels, mais maintenir la validité de la conception reste difficile.",
+  "conclusions_en": "[observed] Across 396 runs of six agents, 25.0% of digital and 35.2% of analog final submissions qualify. [observed] Successful runs achieve substantial gains, but maintaining design validity remains difficult.",
+  "limites": "Préprint non évalué par les pairs ; tâches de banc d'essai, pas de fabrication réelle ni de comparaison directe avec des ingénieurs sur le même temps.",
+  "passages": [
+   "Across 396 runs of six agents,",
+   "Maintaining design validity throughout optimization remains a central"
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-139",
+    "nuance",
+    "Les agents produisent de vraies conceptions physiques, mais la majorité des rendus finaux échouent aux vérifications."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.sifma.org/news/blog/strong-growth-sticky-inflation-and-a-fed-back-in-tightening-mode",
+  "titre": "Enquête SIFMA de fin 2026 : la part des économistes attendant un gain de productivité de l'IA à 12-18 mois tombe de 67 % à 44 %",
+  "titre_en": "Strong growth, sticky inflation, and a Fed back in tightening mode (SIFMA Year-End 2026 Economist Council Survey)",
+  "auteurs": "SIFMA",
+  "institutions": "SIFMA",
+  "auteur_fr": "l'association américaine des marchés financiers (SIFMA)",
+  "auteur_en": "SIFMA",
+  "date_publication": "2026-12-14",
+  "type": "enquête d'économistes",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Enquête auprès des chefs économistes américains de plus de 40 institutions financières.",
+  "conclusions": "[déclaration] 44 % des répondants attendent que l'IA relève la productivité dans les 12 à 18 mois, contre 67 % en juillet. [déclaration] 85 % attendent que l'IA soutienne le PIB par l'investissement ; 58 % voient une bulle.",
+  "conclusions_en": "[statement] 44% of respondents expect AI to lift productivity over 12 to 18 months, down from 67% in July. [statement] 85% expect AI to boost GDP through fixed investment; 58% see a bubble.",
+  "limites": "Opinions, pas mesures ; horizon court ; échantillon limité à la finance.",
+  "passages": [
+   "only 44% of respondents now expect AI to lift productivity over the next 12 to 18 months, down from 67% in July.",
+   "58% believe AI is in a bubble similar to the dot-com era."
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-125",
+    "renforce",
+    "Les attentes de productivité à court terme se sont refroidies."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.opis.com/resources/energy-market-news-from-opis/iea-nudges-up-peak-oil-forecast-as-ev-rollbacks-hormuz-crisis-reshape-outlook/",
+  "titre": "World Energy Outlook 2026 : le pic pétrolier vers 2030 est relevé, et disparaît dans le scénario des politiques actuelles",
+  "titre_en": "IEA nudges up peak oil forecast as EV rollbacks, Hormuz crisis reshape outlook",
+  "auteurs": "OPIS (Dow Jones)",
+  "institutions": "OPIS ; Agence internationale de l'énergie",
+  "auteur_fr": "OPIS, rendant compte de l'Agence internationale de l'énergie",
+  "auteur_en": "OPIS, reporting on the International Energy Agency",
+  "date_publication": "2026-11-19",
+  "type": "article de presse spécialisée",
+  "langue": "en",
+  "perimetre_geographique": "Monde",
+  "methodologie": "Compte rendu des scénarios du World Energy Outlook 2026.",
+  "conclusions": "[prévision] Politiques annoncées : demande de pétrole plafonnant vers 103 millions de barils par jour autour de 2030, puis 95,6 en 2050. [prévision] Politiques actuelles : pas de pic, 114 millions en 2050. [estimation] Contraction de la demande de 2,7 millions de barils par jour en 2026, liée à la guerre avec l'Iran.",
+  "conclusions_en": "[forecast] Stated Policies: demand levels off near 103 mb/d around 2030, 95.6 mb/d by 2050. [forecast] Current Policies: no peak, 114 mb/d by 2050. [estimate] A 2.7 mb/d contraction in 2026 linked to the war.",
+  "limites": "Source secondaire : rapport de l'AIE non lu (accès refusé).",
+  "passages": [
+   "global oil demand will rebound from a sharp 2026 slump to level off at roughly 103 million b/d around 2030.",
+   "oil demand doesn’t peak at all, climbing to 106.2 million b/d in 2035 and 114 million b/d by midcentury"
+  ],
+  "lecture": "secondaire",
+  "statut": "article lu ; rapport de l'AIE non lu",
+  "scenarios": [
+   [
+    "SC-052",
+    "nuance",
+    "Le pic reste attendu vers 2030 avec les politiques annoncées, mais il est relevé et le déclin est lent ; pas de pic avec les politiques actuelles."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://crisprmedicinenews.com/news/brain-directed-gene-editing-ends-in-death/",
+  "titre": "Chine : une enfant de six ans meurt après une édition de bases expérimentale dirigée vers le cerveau",
+  "titre_en": "Brain-directed gene editing ends in death",
+  "auteurs": "Gorm Palmgren",
+  "institutions": "CRISPR Medicine News",
+  "auteur_fr": "CRISPR Medicine News, d'après une enquête parue dans Science",
+  "auteur_en": "CRISPR Medicine News, citing an investigation published in Science",
+  "date_publication": "2026-07-27",
+  "type": "article de presse spécialisée",
+  "langue": "en",
+  "perimetre_geographique": "Chine",
+  "methodologie": "Compte rendu d'une enquête journalistique publiée dans Science avec Retraction Watch.",
+  "conclusions": "[fait observé] Une enfant de six ans atteinte d'un trouble non mortel est morte sept jours après l'injection, d'une microangiopathie jugée certainement liée au traitement. [fait observé] La mort n'avait pas été rendue publique quand des données précliniques ont paru.",
+  "conclusions_en": "[observed] A six-year-old girl with a nonfatal disorder died seven days after dosing; the reaction was judged definitely related. [observed] The death was not disclosed when preclinical research appeared.",
+  "limites": "Cas unique ; source secondaire, enquête de Science non lue.",
+  "passages": [
+   "A six-year-old girl died after receiving an experimental CRISPR-Cas base-editing treatment for a nonfatal neurodevelopmental disorder in China."
+  ],
+  "lecture": "secondaire",
+  "statut": "article lu ; enquête de Science non lue",
+  "scenarios": [
+   [
+    "SC-039",
+    "fragilise",
+    "Risque mortel et défaut de surveillance dans l'édition génétique in vivo."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://3dprint.com/338650/3d-printing-in-2026-closures-restructuring-and-second-chances/",
+  "titre": "Impression 3D en 2026 : fermetures, cessions et reprises chez les fabricants",
+  "titre_en": "3D printing in 2026: closures, restructuring, and second chances",
+  "auteurs": "3DPrint.com",
+  "institutions": "3DPrint.com",
+  "auteur_fr": "le site spécialisé 3DPrint.com",
+  "auteur_en": "the trade site 3DPrint.com",
+  "date_publication": "2026-12-16",
+  "type": "article de presse spécialisée",
+  "langue": "en",
+  "perimetre_geographique": "Monde (surtout Europe et États-Unis)",
+  "methodologie": "Recension d'annonces d'entreprises.",
+  "conclusions": "[fait observé] Plusieurs entreprises d'impression 3D ont cessé leur activité ou vendu leurs actifs en 2026 ; d'autres ont été reprises ou réorganisées.",
+  "conclusions_en": "[observed] Several 3D printing companies stopped operating or sold assets in 2026; others were acquired or reorganised.",
+  "limites": "Recension non exhaustive ; ne mesure pas le marché total ni la production.",
+  "passages": [
+   "Unfortunately, several 3D printing companies stopped operating or began selling off their assets in 2026."
+  ],
+  "lecture": "secondaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-045",
+    "nuance",
+    "Consolidation et fermetures : la diffusion de la fabrication additive n'est pas linéaire."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.opb.org/article/2026/10/24/u-s-birth-rate-drops-to-record-low-but-older-women-are-having-more-babies/",
+  "titre": "États-Unis : fécondité générale à un nouveau plancher en 2025, hausse chez les femmes de 30 à 45 ans",
+  "titre_en": "U.S. birth rate drops to record low, but older women are having more babies",
+  "auteurs": "OPB / NPR",
+  "institutions": "OPB",
+  "auteur_fr": "la radio publique OPB, d'après le CDC",
+  "auteur_en": "public broadcaster OPB, citing the CDC",
+  "date_publication": "2026-10-24",
+  "type": "article de presse",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Compte rendu des données du CDC sur les naissances 2025.",
+  "conclusions": "[fait observé] Le taux de fécondité général a baissé de 1 % en 2025, à un nouveau record bas. [fait observé] Les femmes de 20 à 24 ans reculent de 6 %, tandis que le taux monte chez les femmes plus âgées.",
+  "conclusions_en": "[observed] The general fertility rate fell 1% to a record low in 2025. [observed] Births to women aged 20-24 fell 6% while rates rose for older women.",
+  "limites": "Source secondaire ; rapport du CDC non lu (accès refusé) ; baisse des naissances ne vaut pas baisse de la population.",
+  "passages": [
+   "found the general fertility rate for women fell by 1% to a new record low in 2025.",
+   "Certainly the 6% decline in the birthrate for women age 20 to 24 is noteworthy"
+  ],
+  "lecture": "secondaire",
+  "statut": "article lu ; rapport du CDC non lu",
+  "scenarios": [
+   [
+    "SC-071",
+    "documente",
+    "Nouveau plancher de fécondité aux États-Unis."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://stacks.cdc.gov/view/cdc/260757/cdc_260757_DS1.pdf",
+  "titre": "Ohio : 1 076 demandes d'indemnisation pour accidents du travail liés à des robots entre 2001 et 2020",
+  "titre_en": "Ohio: 1,076 robot-related workers' compensation claims, 2001-2020",
+  "auteurs": "Vaishakhi Suresh, Srinivas Konda, Justin M. Haney et al.",
+  "institutions": "NIOSH, Ohio Bureau of Workers' Compensation, Electric Power Research Institute",
+  "auteur_fr": "des chercheurs de l'institut américain de santé au travail (NIOSH)",
+  "auteur_en": "researchers at the US National Institute for Occupational Safety and Health",
+  "date_publication": "2026-05-01",
+  "type": "article évalué par les pairs",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis (Ohio)",
+  "methodologie": "Recherche par mots-clés des demandes liées à des robots dans la base de l'assureur public des accidents du travail de l'Ohio, 2001-2020 ; analyse descriptive.",
+  "conclusions": "[fait observé] 1 076 demandes liées à des robots de 2001 à 2020, dont 85 % sans arrêt de plus de 7 jours. [fait observé] 57,9 % dues à un contact avec des objets ou équipements, 75,1 % dans l'industrie manufacturière ; coût supérieur à 8,3 millions de dollars.",
+  "conclusions_en": "[observed] 1,076 robot-related claims from 2001 to 2020, 85% medical-only. [observed] 57.9% from contact with objects and equipment, 75.1% in manufacturing; costs above $8.3 million.",
+  "limites": "Un seul État ; identification par mots-clés ; pas de taux rapporté au nombre de robots ou d'heures ; ne mesure pas les accidents liés à l'IA ; données antérieures à 2021.",
+  "passages": [
+   "1,076 robot-related claims were identified, with 85% medical-only",
+   "More than half of the claims"
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-043",
+    "nuance",
+    "Les robots en espace partagé créent leurs propres blessures, le plus souvent sans arrêt long."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-IND-A3",
+    "contexte",
+    "Accidents liés aux robots en Ohio ; ne mesure ni la France ni l'effet net sur le total des accidents."
+   ]
+  ]
+ },
+ {
+  "url": "https://www.voxchina.org/show-3-444.html",
+  "titre": "Chine : dans les villes plus exposées aux robots industriels, moins d'accidents graves et de morts au travail",
+  "titre_en": "China: cities more exposed to industrial robots see fewer serious workplace accidents and deaths",
+  "auteurs": "Wei Luo, Lixin Tang, Yaxin Yang, Xianqiang Zou",
+  "institutions": "VoxChina (synthèse d'un article du Journal of Development Economics, 2025)",
+  "auteur_fr": "les auteurs d'une étude publiée au Journal of Development Economics",
+  "auteur_en": "the authors of a Journal of Development Economics study",
+  "date_publication": "2026-02-03",
+  "type": "synthèse d'article par ses auteurs",
+  "langue": "en",
+  "perimetre_geographique": "Chine",
+  "methodologie": "Exposition des villes aux robots (structure industrielle initiale) ; statistiques municipales d'accidents, enquête santé auprès des ménages et requêtes Baidu, 2013-2019.",
+  "conclusions": "[estimation] Un robot de plus pour 1 000 travailleurs est associé à environ 0,25 accident et 0,035 mort de moins pour 1 000 habitants. [estimation] La baisse des blessures vient presque entièrement de postes rendus plus sûrs, peu des réaffectations ou pertes d'emploi.",
+  "conclusions_en": "[estimate] One more robot per thousand workers is associated with about 0.25 fewer accidents and 0.035 fewer fatalities per thousand population. [estimate] The injury decline is driven almost entirely by within-occupation improvement.",
+  "limites": "Synthèse par les auteurs, article original non lu ; statistiques officielles chinoises possiblement manipulées (signalé par les auteurs) ; données 2013-2019, sans IA générative.",
+  "passages": [
+   "an increase of one robot per thousand workers is associated with a reduction of approximately 0.25 workplace accidents and 0.035 fatalities per thousand population.",
+   "the decline in workplace injuries associated with robot adoption is driven almost entirely by within-occupation improvement"
+  ],
+  "lecture": "secondaire",
+  "statut": "synthèse des auteurs lue ; article du Journal of Development Economics non lu",
+  "scenarios": [
+   [
+    "SC-043",
+    "nuance",
+    "Les robots sont associés à moins d'accidents ; le degré d'autonomie des usines n'est pas mesuré."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-IND-A3",
+    "contexte",
+    "Résultat chinois (2013-2019) sur robots et accidents ; ne mesure pas la France."
+   ]
+  ]
+ },
+ {
+  "url": "https://vinnews.com/2026/11/25/ai-exposed-jobs-see-52-surge-in-israeli-job-seekers-employment-service-reports/",
+  "titre": "Israël : les demandeurs d'emploi issus de métiers très exposés à l'IA en hausse de 52 % depuis janvier 2022",
+  "titre_en": "Israel: job seekers from highly AI-exposed occupations up 52% since January 2022",
+  "auteurs": "VINnews, d'après le Service israélien de l'emploi",
+  "institutions": "Service israélien de l'emploi",
+  "auteur_fr": "le Service israélien de l'emploi, cité par VINnews",
+  "auteur_en": "the Israel Employment Service, as reported by VINnews",
+  "date_publication": "2026-11-25",
+  "type": "article de presse sur un rapport officiel",
+  "langue": "en",
+  "perimetre_geographique": "Israël",
+  "methodologie": "Inscriptions au Service de l'emploi croisées avec l'Anthropic Economic Index, 2022 à octobre 2026.",
+  "conclusions": "[fait observé] Environ 38 000 demandeurs d'emploi (23,4 %) viennent de métiers très exposés, en hausse de 52 % depuis janvier 2022 ; ceux des métiers peu exposés reculent de 23,3 %. [déclaration] Le Service précise que ces chiffres n'établissent pas que l'IA a causé la hausse.",
+  "conclusions_en": "[observed] About 38,000 job seekers (23.4%) come from highly exposed occupations, up 52% since January 2022; low-exposure ones fell 23.3%. [statement] The Service says this does not establish that AI caused the rise.",
+  "limites": "Rapport original non lu ; comparaison descriptive, sans causalité ; conjoncture et guerre non isolées.",
+  "passages": [
+   "the number of job seekers coming from occupations particularly exposed to the technology rising by 52% since January 2022",
+   "the Employment Service cautions that the figures do not establish that artificial intelligence itself caused the increase in unemployment."
+  ],
+  "lecture": "secondaire",
+  "statut": "article de presse lu ; rapport du Service de l'emploi non lu",
+  "scenarios": [
+   [
+    "SC-129",
+    "nuance",
+    "Signal de dégradation concentré sur les métiers exposés, sans causalité établie."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.unicef.org/innocenti/reports/skills-ai-world",
+  "titre": "UNICEF : dans des consultations menées dans cinq pays africains, des enfants utilisent des agents conversationnels pour l'école et craignent la dépendance",
+  "titre_en": "Skills for an AI World: insights from children in five African countries",
+  "auteurs": "UNICEF Innocenti",
+  "institutions": "UNICEF, Bureau de la stratégie et des données (Innocenti)",
+  "auteur_fr": "l'UNICEF",
+  "auteur_en": "UNICEF",
+  "date_publication": "2026-09-13",
+  "type": "rapport",
+  "langue": "en",
+  "perimetre_geographique": "RD Congo, Égypte, Mozambique, Sénégal, Rwanda",
+  "methodologie": "Consultations centrées sur l'enfant auprès de 97 enfants de 9 à 17 ans dans cinq pays.",
+  "conclusions": "[fait observé] Jusqu'à 50 % des enfants interrogés utilisent l'IA, surtout des agents conversationnels, notamment pour le travail scolaire.\n[déclaration] Beaucoup jugent l'IA utile mais non fiable, s'inquiètent pour la vie privée et la dépendance ; les adolescents plus âgés craignent des pertes d'emplois.",
+  "conclusions_en": "[observed] Up to 50% of surveyed children use AI, mostly chatbots, including for schoolwork.\n[statement] Many see AI as useful but untrustworthy, and worry about privacy and dependency; older adolescents worry about job losses.",
+  "limites": "97 enfants, consultation qualitative, non représentative. Effet sur les apprentissages non mesuré. Lu : page de présentation, pas le rapport complet.",
+  "passages": [
+   "up to 50 per cent of surveyed children use the technology",
+   "It is based on child-centred consultations with 97 children, between ages 9 to 17 years, across five countries in Africa",
+   "most think AI cannot be trusted as it can provide false information"
+  ],
+  "lecture": "primaire",
+  "statut": "page de présentation lue ; rapport complet non lu",
+  "scenarios": [
+   [
+    "SC-080",
+    "nuance",
+    "Des enfants africains s'en servent déjà pour apprendre, tout en doutant de sa fiabilité."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.osiris.sn/liberia-50-millions-de-dollars-de-la-banque-mondiale-pour-la-transformation.html",
+  "titre": "Liberia : 50 millions de dollars de la Banque mondiale annoncés pour le numérique, avec cloud souverain et projets pilotes d'IA",
+  "titre_en": "Liberia: USD 50 million World Bank financing for digital transformation, including sovereign cloud and AI pilots",
+  "auteurs": "Osiris",
+  "institutions": "Osiris ; Banque mondiale ; gouvernement du Liberia",
+  "auteur_fr": "l'observatoire Osiris",
+  "auteur_en": "the Osiris observatory",
+  "date_publication": "2026-06-10",
+  "type": "article de presse",
+  "langue": "fr",
+  "perimetre_geographique": "Liberia (programme régional avec le Bénin et la Sierra Leone)",
+  "methodologie": "Article de presse sur le financement de la deuxième phase du programme d'intégration numérique régionale (WARDIP 2).",
+  "conclusions": "[déclaration] Le Liberia est sur le point d'obtenir 50 millions de dollars pour sa transformation numérique.\n[prévision] Le programme prévoit des câbles sous-marins, la cybersécurité, des solutions de cloud souverain et des projets pilotes d'IA.",
+  "conclusions_en": "[statement] Liberia is about to obtain USD 50 million for digital transformation.\n[forecast] The programme plans submarine cables, cybersecurity, sovereign cloud solutions and AI pilots.",
+  "limites": "Annonce ; part consacrée à l'IA non précisée ; aucun résultat mesuré ; documents de la Banque mondiale non lus.",
+  "passages": [
+   "Le Liberia est sur le point d’obtenir un financement de 50 millions de dollars de la Banque mondiale pour soutenir sa transformation numérique.",
+   "des solutions de cloud souverain et des projets pilotes liés à l’intelligence artificielle (IA)"
+  ],
+  "lecture": "secondaire",
+  "statut": "article lu ; documents de projet non lus",
+  "scenarios": [
+   [
+    "SC-066",
+    "renforce",
+    "Même un pays à faible revenu inscrit un cloud souverain dans un programme dont le financement est annoncé ; rien n'est encore réalisé."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.yicai.com/news/103509435.html",
+  "titre": "Chine : des pirates aidés par l'IA s'attaquent aux comptes reliés directement aux banques de plus de 50 prestataires de paiement",
+  "titre_en": "China: AI-assisted hackers hit direct bank-link accounts of more than 50 third-party payment firms",
+  "auteurs": "Yicai (第一财经)",
+  "institutions": "Yicai ; Qi An Xin",
+  "auteur_fr": "le média économique Yicai",
+  "auteur_en": "business outlet Yicai",
+  "date_publication": "2026-12-28",
+  "type": "article de presse sur un incident",
+  "langue": "zh",
+  "perimetre_geographique": "Chine",
+  "methodologie": "Enquête journalistique : sources chez l'éditeur Kingdee et expert de la société de sécurité Qi An Xin.",
+  "conclusions": "[fait observé] Des comptes de règlement de plus de 50 prestataires de paiement ont subi une intrusion menée avec des outils d'IA ; certaines entreprises ont perdu plusieurs millions de yuans. [déclaration] Selon un expert de Qi An Xin, le déclenchement final et le transfert des fonds exigent encore une intervention humaine.",
+  "conclusions_en": "[observed] Settlement accounts of more than 50 payment firms were intruded using AI tools; some companies lost several million yuan. [statement] According to a Qi An Xin expert, the final trigger and fund transfer still require human intervention.",
+  "limites": "Montants non confirmés par les éditeurs ; part exacte de l'IA dans l'attaque non établie ; résumé automatique en tête d'article non utilisé.",
+  "passages": [
+   "国内50余家第三方支付机构的银企直连业务端口及相关结算账户遭到黑客借助AI工具发起的入侵",
+   "涉事企业多使用金蝶、用友等主流ERP系统，个别企业账户资金被盗划数百万元",
+   "但攻击链最终触发、环境确认及资金转移，仍需要人工决策与干预"
+  ],
+  "lecture": "secondaire",
+  "statut": "lu à la source (article)",
+  "scenarios": [
+   [
+    "SC-094",
+    "renforce",
+    "Une attaque assistée par IA touche simultanément de nombreux acteurs via des logiciels de gestion très répandus."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://doanhnhan.baophapluat.vn/gan-56-doanh-nghiep-viet-duoc-khao-sat-chua-dinh-ung-dung-ai-nha-khoa-hoc-vinfuture-dua-loi-giai-thu-hep-khoang-cach-trong-ky-nguyen-so.md",
+  "titre": "Vietnam : 55,9 % des organisations enquêtées n'envisagent pas d'utiliser l'IA, 7,4 % l'ont largement déployée (enquête 2026 sur 1 509 organisations)",
+  "titre_en": "Vietnam: 55.9% of surveyed organisations have no plan to use AI, 7.4% use it widely (2026 survey of 1,509 organisations)",
+  "auteurs": "Doanh nhân - Báo Pháp luật Việt Nam",
+  "institutions": "Université VinUni ; Office statistique du Vietnam",
+  "auteur_fr": "l'université VinUni avec l'office statistique vietnamien",
+  "auteur_en": "VinUniversity with the Vietnamese statistics office",
+  "date_publication": "2026-12-05",
+  "type": "article de presse sur une enquête",
+  "langue": "vi",
+  "perimetre_geographique": "Vietnam (7 provinces et villes)",
+  "methodologie": "Enquête Innovation et usage des technologies 2026 : 1 509 organisations et entreprises, 22 secteurs, 7 provinces et villes.",
+  "conclusions": "[fait observé] 55,9 % n'envisagent pas d'utiliser l'IA, 16,9 % l'envisagent d'ici deux ans, 19,7 % l'expérimentent à petite échelle et 7,4 % l'utilisent largement. [fait observé] Le déploiement large atteint 12,9 % dans les grandes entreprises, environ 3,7 fois le taux des très petites. [fait observé] Parmi 1 213 répondants sur les freins, 62,4 % citent le coût.",
+  "conclusions_en": "[observed] 55.9% have no plan to use AI, 16.9% plan to within two years, 19.7% pilot it on a small scale and 7.4% use it widely. [observed] Wide use reaches 12.9% in large firms, about 3.7 times the micro-firm rate. [observed] Of 1,213 respondents on barriers, 62.4% cite cost.",
+  "limites": "Sept provinces seulement ; résultats rapportés par la presse, questionnaire non consulté.",
+  "passages": [
+   "Kết quả cho thấy 55,9% đơn vị chưa có ý định ứng dụng AI; 16,9% dự kiến triển khai trong hai năm tới, 19,7% đang thử nghiệm ở quy mô nhỏ và chỉ 7,4% đã ứng dụng rộng rãi.",
+   "Tỷ lệ ứng dụng AI rộng rãi ở doanh nghiệp lớn đạt 12,9%, cao gấp khoảng 3,7 lần nhóm siêu nhỏ."
+  ],
+  "lecture": "secondaire",
+  "statut": "lu à la source (article de presse) ; rapport d'origine non lu",
+  "scenarios": [
+   [
+    "SC-124",
+    "nuance",
+    "Le déploiement large reste rare et inégal selon la taille des organisations ; ni la taille du marché ni l'écart entre pays ne sont mesurés."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://digital-markets-act.ec.europa.eu/commission-fines-google-eur890-million-breaches-digital-markets-act-2026-07-23_en",
+  "titre": "La Commission européenne inflige 890 millions d'euros d'amendes à Google au titre du règlement sur les marchés numériques",
+  "titre_en": "Commission fines Google €890 million for breaches of the Digital Markets Act",
+  "auteurs": "Commission européenne",
+  "institutions": "Commission européenne",
+  "auteur_fr": "la Commission européenne",
+  "auteur_en": "the European Commission",
+  "date_publication": "2026-07-23",
+  "type": "décision",
+  "langue": "en",
+  "perimetre_geographique": "Union européenne",
+  "methodologie": "Deux décisions de non-conformité au DMA.",
+  "conclusions": "[fait observé] La Commission a constaté que Google favorise ses propres services dans son moteur de recherche et restreint l'orientation vers d'autres offres sur Google Play. [fait observé] Les amendes sont de 460 millions et 430 millions d'euros.",
+  "conclusions_en": "[observed] The Commission found that Google favours its own services in Search and restricts steering on Google Play. [observed] The fines are €460 million and €430 million.",
+  "limites": "Les effets sur la part de marché de Google ne sont pas mesurés ; recours non examiné.",
+  "passages": [
+   "the Commission issued Google a fine of €460 million and a fine of €430 million respectively."
+  ],
+  "lecture": "primaire",
+  "statut": "Annonce officielle lue ; décisions intégrales non lues",
+  "scenarios": [
+   [
+    "SC-109",
+    "documente",
+    "La régulation agit pour rendre une position dominante contestable ; l'effet n'est pas encore mesuré."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/UptimeInstitute.GlobalDataCenterSurvey.2026.pdf",
+  "titre": "Enquête mondiale Uptime 2026 sur les centres de données : le PUE moyen reste à 1,52",
+  "titre_en": "Uptime Institute Global Data Center Survey 2026: average PUE at 1.52",
+  "auteurs": "Uptime Institute",
+  "institutions": "Uptime Institute",
+  "auteur_fr": "l'Uptime Institute",
+  "auteur_en": "Uptime Institute",
+  "date_publication": "2026-07-01",
+  "type": "enquête sectorielle",
+  "langue": "en",
+  "perimetre_geographique": "monde",
+  "methodologie": "Enquête déclarative annuelle auprès d'exploitants de centres de données ; 644 réponses à la question sur le PUE.",
+  "conclusions": "[fait observé] Le PUE annuel moyen déclaré en 2026 est de 1,52. [fait observé] Selon l'Uptime Institute, le PUE continue de s'améliorer, mais les gains restent graduels, freinés par les infrastructures anciennes et les contraintes de refroidissement.",
+  "conclusions_en": "[observed] The 2026 industry average PUE is 1.52. [observed] According to Uptime, PUE keeps improving but gains remain gradual, slowed by legacy infrastructure and cooling constraints.",
+  "limites": "Déclaratif, moyenne mondiale non pondérée par la puissance, non spécifique à la France. Le rapport est daté de juillet 2026, sans jour : le 1er est une convention.",
+  "passages": [
+   "2026 industry average PUE is 1.52"
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source (section PUE)",
+  "scenarios": [
+   [
+    "SC-055",
+    "nuance",
+    "L'efficacité hors informatique progresse peu ; la demande électrique totale n'est pas mesurée ici."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-RES-B1",
+    "contexte",
+    "Moyenne mondiale déclarée de 1,52 ; l'événement porte sur la France (seuil de 1,35), non mesurée ici."
+   ]
+  ]
+ },
+ {
+  "url": "https://www.autoritedelaconcurrence.fr/fr/print/pdf/node/12222",
+  "titre": "Droits voisins : l'Autorité de la concurrence impose à Meta des mesures conservatoires",
+  "titre_en": "French competition authority orders interim measures against Meta on press neighbouring rights",
+  "auteurs": "Autorité de la concurrence",
+  "institutions": "Autorité de la concurrence",
+  "auteur_fr": "l'Autorité de la concurrence",
+  "auteur_en": "the French competition authority",
+  "date_publication": "2026-07-08",
+  "type": "décision (communiqué)",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "methodologie": "Procédure de mesures conservatoires sur saisine d'organisations d'éditeurs (DVP, APIG).",
+  "conclusions": "[fait observé] L'Autorité enjoint Meta de reprendre des négociations de bonne foi et de transmettre sous quinze jours les informations nécessaires à l'évaluation de la rémunération. [estimation] Elle juge les pratiques de Meta susceptibles de constituer un abus de position dominante.",
+  "conclusions_en": "[observed] The authority orders Meta to resume good-faith negotiations and provide the information needed to assess remuneration within fifteen days. [estimate] It considers Meta's conduct likely to be an abuse of dominance.",
+  "limites": "Mesures provisoires : ni rémunération fixée ni amende ; porte sur la reprise de contenus de presse, pas spécifiquement sur l'IA.",
+  "passages": [
+   "Elle enjoint ainsi Meta de reprendre des négociations de bonne foi avec DVP et l’APIG et lui ordonne notamment de transmettre dans un délai de quinze jours les informations nécessaires à l’évaluation de la rémunération.",
+   "les pratiques de Meta étaient susceptibles de constituer un abus de position dominante"
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source (communiqué ; décision intégrale non lue)",
+  "scenarios": [
+   [
+    "SC-113",
+    "nuance",
+    "La puissance publique intervient pour préserver une source de revenu des éditeurs, sans en fixer le montant."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-POU-C1",
+    "contexte",
+    "Injonction de négocier : pas encore de rémunération fixée ni de sanction."
+   ]
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2603.01045",
+  "titre": "Silo-Bench : des agents d'IA échangent l'information mais échouent à la synthétiser, et la coordination annule les gains à grande échelle",
+  "titre_en": "SILO-BENCH: a scalable environment for evaluating distributed coordination in multi-agent LLM systems",
+  "auteurs": "Zhang, Yuzhe, Liu, Feiran, Shan, Yi, Huang, Xinyi, Yang, Xin, Zhu, Yueqi, Cheng, Xuxin, Liu, Cao, Zeng, Ke, Zhang, Terry Jingchen, Jiang, Wenyuan",
+  "institutions": "Non relevées",
+  "auteur_fr": "l'équipe de Silo-Bench",
+  "auteur_en": "the Silo-Bench team",
+  "date_publication": "2026-03-01",
+  "type": "préprint",
+  "langue": "en",
+  "perimetre_geographique": "Laboratoire",
+  "methodologie": "30 tâches algorithmiques à trois niveaux de communication, 54 configurations, 1 620 expériences.",
+  "conclusions": "[fait observé] Les agents forment spontanément des topologies de coordination mais échouent systématiquement à intégrer l'état distribué en réponses correctes. [fait observé] Le surcoût de coordination croît avec l'échelle et finit par annuler les gains de parallélisation.",
+  "conclusions_en": "[observed] Agents form coordination topologies but systematically fail to synthesize distributed state into correct answers. [observed] Coordination overhead compounds with scale, eventually eliminating parallelization gains.",
+  "limites": "Tâches algorithmiques artificielles ; modèles du début 2026 ; résumé seul lu.",
+  "passages": [
+   "These findings demonstrate that naively scaling agent count cannot circumvent context limitations",
+   "This coordination overhead compounds with scale, eventually eliminating parallelization gains entirely."
+  ],
+  "lecture": "primaire",
+  "statut": "résumé lu à la source ; article complet non lu",
+  "scenarios": [
+   [
+    "SC-024",
+    "nuance",
+    "Ajouter des agents en réseau ne suffit pas : la coordination finit par annuler le gain."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://lowyinstitute.org/newsroom/asia-power-index-distracted-and-disengaged-united-states-stumbles",
+  "titre": "Asia Power Index 2026 : l'avance des États-Unis sur la Chine au plus bas depuis 2018",
+  "titre_en": "Asia Power Index: “Distracted and disengaged” United States stumbles",
+  "auteurs": "Lowy Institute",
+  "institutions": "Lowy Institute",
+  "auteur_fr": "le Lowy Institute (Australie)",
+  "auteur_en": "the Lowy Institute",
+  "date_publication": "2026-11-23",
+  "type": "indice annuel",
+  "langue": "en",
+  "perimetre_geographique": "Asie-Pacifique (27 pays et territoires)",
+  "methodologie": "Indice composite de 131 indicateurs répartis en huit mesures thématiques.",
+  "conclusions": "[estimation] Les États-Unis restent la puissance la plus forte en Asie, mais leur avance sur la Chine est la plus faible depuis la création de l'indice en 2018. [estimation] L'écart de capacités militaires est au plus bas jamais enregistré par l'indice.",
+  "conclusions_en": "[estimate] The United States remains the most powerful country in Asia but its lead over China is the smallest since 2018. [estimate] The military capability gap is the narrowest on record.",
+  "limites": "Indice composite avec pondérations choisies par l'institut ; périmètre asiatique seulement ; page de presse.",
+  "passages": [
+   "But its lead over China has shrunk to its lowest level since the inception of the Index in 2018.",
+   "The gap between their military capabilities is at its narrowest point on record."
+  ],
+  "lecture": "primaire",
+  "statut": "communiqué lu à la source ; rapport complet non lu",
+  "scenarios": [
+   [
+    "SC-062",
+    "renforce",
+    "Recul relatif mesuré des États-Unis, qui restent néanmoins premiers."
+   ],
+   [
+    "SC-003",
+    "documente",
+    "Mesure le resserrement de la rivalité de puissance entre les deux pays."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.nber.org/papers/w35155",
+  "titre": "Quand l'automatisation de la recherche en IA produit-elle une croissance explosive ? Un modèle où les goulots d'étranglement ne suffisent pas à l'empêcher",
+  "titre_en": "When Does Automating AI Research Produce Explosive Growth? Feedback Loops in Innovation Networks",
+  "auteurs": "Tom Davidson, Basil Halperin, Thomas Houlden, Anton Korinek",
+  "institutions": "NBER",
+  "auteur_fr": "quatre économistes, dans un document de travail du NBER",
+  "auteur_en": "four economists in an NBER working paper",
+  "date_publication": "2026-05-04",
+  "type": "document de travail",
+  "langue": "en",
+  "perimetre_geographique": "Modèle théorique",
+  "methodologie": "Modèle de croissance semi-endogène avec réseau d'innovation, simulation calibrée sur les tendances des progrès de l'IA.",
+  "conclusions": "[prévision] Dans la simulation, l'automatisation complète de la recherche logicielle et 5 % d'automatisation ailleurs produisent une singularité en six ans. [estimation] Les goulots d'étranglement n'annulent pas ce résultat si l'automatisation avance assez vite.",
+  "conclusions_en": "[forecast] In the simulation, fully automating software research plus 5% automation elsewhere yields a singularity within six years. [estimate] Bottlenecks do not overturn this if task automation advances fast enough.",
+  "limites": "Résultat conditionnel d'une simulation, aucune observation d'une telle accélération ; un des auteurs conseille Anthropic.",
+  "passages": [
+   "In a simple simulation calibrated to trends in AI progress, fully automating software research and modest (5%) automation in other sectors generates a singularity within six years.",
+   "Bottlenecks do not overturn the result if task automation advances sufficiently fast."
+  ],
+  "lecture": "primaire",
+  "statut": "résumé lu à la source ; article complet non lu",
+  "scenarios": [
+   [
+    "SC-012",
+    "renforce",
+    "Conditions formelles d'une croissance explosive."
+   ],
+   [
+    "SC-005",
+    "renforce",
+    "Modélise la boucle où l'IA accélère la recherche en IA."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.mddionline.com/neurological/synchron-s-bci-trial-pause-what-went-wrong-with-stentrode",
+  "titre": "Synchron suspend l'essai de son interface cerveau-ordinateur de deuxième génération après un problème de câble",
+  "titre_en": "Synchron's BCI trial pause: what went wrong with Stentrode",
+  "auteurs": "Claire Wallace",
+  "institutions": "MD+DI (Informa)",
+  "auteur_fr": "la revue spécialisée MD+DI",
+  "auteur_en": "the trade publication MD+DI",
+  "date_publication": "2026-11-13",
+  "type": "article de presse spécialisée",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Article reprenant une déclaration de l'entreprise à Wired.",
+  "conclusions": "[fait observé] Synchron a suspendu volontairement l'essai de son Stentrode de deuxième génération après un problème de performance du câble. [déclaration] Aucun problème de sécurité lié au dispositif ne motive la suspension, selon l'entreprise.",
+  "conclusions_en": "[observed] Synchron voluntarily paused its second-generation Stentrode trial after a lead performance issue. [statement] The company says no device-related safety concerns prompted it.",
+  "limites": "Source secondaire ; nombre de participants et ampleur du défaut non communiqués.",
+  "passages": [
+   "Synchron has voluntarily paused clinical trials of its second-generation Stentrode brain-computer interface after identifying a performance issue with the device's lead."
+  ],
+  "lecture": "secondaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-038",
+    "nuance",
+    "Revers technique d'une interface peu invasive."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://tools.prnewswire.com/en-us/live/20813/release/20260902EN39231",
+  "titre": "Ecobat sort entièrement du recyclage des batteries au lithium et se recentre sur le plomb",
+  "titre_en": "Ecobat completes sale of lithium recycling business",
+  "auteurs": "Ecobat",
+  "institutions": "Ecobat",
+  "auteur_fr": "l'entreprise de recyclage Ecobat",
+  "auteur_en": "the recycling company Ecobat",
+  "date_publication": "2026-09-02",
+  "type": "communiqué d'entreprise",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis, Royaume-Uni, Allemagne",
+  "methodologie": "Annonce de cession.",
+  "conclusions": "[fait observé] Ecobat a vendu ses activités de recyclage lithium-ion en Arizona, après celles du Royaume-Uni et d'Allemagne, pour se concentrer sur le plomb en Amérique du Nord.",
+  "conclusions_en": "[observed] Ecobat sold its Arizona lithium-ion recycling operations, after those in the UK and Germany, to focus on North American lead recycling.",
+  "limites": "Décision d'une seule entreprise ; le communiqué ne donne ni motif économique détaillé ni prix ; les activités passent à un repreneur.",
+  "passages": [
+   "is the final step in the company's exit from the lithium business, following the previously completed sales of its lithium operations in Darlaston, United Kingdom and Hettstedt, Germany."
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-057",
+    "nuance",
+    "Un grand recycleur se retire du recyclage des batteries au lithium."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://gfieurope.org/blog/investment-in-europes-alternative-protein-companies-grows-but-sector-can-no-longer-rely-on-venture-capital-alone/",
+  "titre": "Protéines alternatives au premier semestre 2026 : la fermentation tire l'investissement européen, le total mondial recule",
+  "titre_en": "Investment in Europe's alternative protein companies grows – but sector can no longer rely on venture capital alone",
+  "auteurs": "GFI Europe",
+  "institutions": "Good Food Institute Europe",
+  "auteur_fr": "le Good Food Institute Europe",
+  "auteur_en": "GFI Europe",
+  "date_publication": "2026-08-27",
+  "type": "analyse d'investissement",
+  "langue": "en",
+  "perimetre_geographique": "Europe et monde",
+  "methodologie": "Analyse de données Net Zero Insights sur l'investissement privé.",
+  "conclusions": "[fait observé] La fermentation de précision a levé 100 millions d'euros en Europe au premier semestre 2026, plus que sur toute l'année 2025. [fait observé] L'investissement mondial dans le secteur passe de 341 à 306 millions d'euros d'un premier semestre à l'autre et le nombre d'opérations est divisé par deux.",
+  "conclusions_en": "[observed] European precision fermentation raised €100m in H1 2026, more than in all of 2025. [observed] Global sector funding fell from €341m to €306m year on year and deal count halved.",
+  "limites": "Organisation favorable au secteur ; investissement, pas production ni ventes.",
+  "passages": [
+   "raised €100 million ($117 million) in the first half of 2026",
+   "global funding dropped from €341 million ($388 million) in the first six months of 2025 to €306 million ($359 million) in the same period this year."
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-084",
+    "nuance",
+    "Regain européen sur la fermentation, mais financement mondial en baisse."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://riskspan.com/ais-uneven-impact-on-labor-demands-a-local-housing-view/",
+  "titre": "Crédit immobilier et IA : un test de résistance sur 196 milliards de dollars de prêts titrisés non conformes (Non-QM) projette des défauts presque doublés",
+  "titre_en": "AI and mortgage credit: a stress test on $196B of securitized Non-QM loans projects defaults nearly doubling",
+  "auteurs": "Scott Anderson",
+  "institutions": "RiskSpan",
+  "auteur_fr": "RiskSpan, société d'analyse du crédit titrisé",
+  "auteur_en": "RiskSpan, a structured-finance analytics firm",
+  "date_publication": "2026-04-29",
+  "type": "étude d'entreprise (scénario)",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Test de résistance : chocs de chômage et de prix immobiliers calibrés sur la crise de 2008, répartis entre agglomérations selon les scores d'exposition à l'IA de Brookings, appliqués à environ 500 000 prêts par un modèle de crédit propriétaire.",
+  "conclusions": "[prévision] Dans le scénario de crise provoquée par l'IA, les défauts cumulés de l'univers Non-QM titrisé (196 milliards de dollars) presque doublent et les pertes font plus que quadrupler. [déclaration] Les données sur la profession des emprunteurs sont trop incomplètes pour modéliser les pertes d'emploi ; l'auteur utilise la localisation du bien. Aucun défaut lié à l'IA n'est mesuré.",
+  "conclusions_en": "[forecast] In the AI-driven stress scenario, cumulative defaults across the $196B securitized Non-QM universe nearly double and losses more than quadruple. [statement] Borrower occupation data is too incomplete to drive job-loss assumptions; property location is used instead. No AI-related default is measured.",
+  "limites": "Scénario hypothétique, pas une observation ; ampleur du choc posée par construction (niveau 2008) ; modèle propriétaire ; l'auteur vend ce type d'analyse.",
+  "passages": [
+   "under an AI-driven stress scenario calibrated to GFC-level shocks but re-allocated to AI-exposed geographies, RiskSpan’s credit model projects universe-wide cumulative defaults to nearly double and losses more than quadruple.",
+   "While mortgage borrower occupation data is not complete or granular enough to drive AI job loss assumptions, property location data is."
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-144",
+    "nuance",
+    "Chiffre un canal de choc de crédit par l'emploi exposé, mais sous hypothèse et sans défaut observé."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/pdf/2607.02892",
+  "titre": "États-Unis : l'exposition aux robots industriels réduit les demandes de pension d'invalidité",
+  "titre_en": "United States: industrial robot exposure lowers disability insurance applications",
+  "auteurs": "Duha T. Altindag, Reem El Cheikh Taha, John M. Nunley, R. Alan Seals",
+  "institutions": "Auburn University, University of Wisconsin-La Crosse",
+  "auteur_fr": "des économistes d'Auburn et du Wisconsin",
+  "auteur_en": "economists at Auburn and Wisconsin",
+  "date_publication": "2026-07-03",
+  "type": "prépublication",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Données confidentielles de la Sécurité sociale par bassin d'emploi, plan « shift-share » instrumenté par la diffusion des robots en Europe.",
+  "conclusions": "[estimation] Un robot de plus pour 1 000 travailleurs réduit les demandes d'invalidité d'environ 8 pour 100 000 habitants d'âge actif, surtout chez les 55-64 ans. [estimation] Environ 3,4 milliards de dollars d'engagements attendus évités pour un an de demandes, soit environ 17 000 dollars par robot et par an en valeur actualisée.",
+  "conclusions_en": "[estimate] One more robot per 1,000 workers lowers SSDI applications by about 8 per 100,000 working-age residents, mostly at ages 55-64. [estimate] About $3.4 billion in expected obligations averted per year of applications, about $17,000 per robot-year in present value.",
+  "limites": "Prépublication ; mesure des demandes d'invalidité, pas des accidents ; robots industriels, pas l'IA générative ; le mécanisme santé n'est pas isolé.",
+  "passages": [
+   "One additional robot per 1,000 workers lowers applications by about 8 per 100,000 working-age"
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-043",
+    "nuance",
+    "Porte sur les robots industriels déjà installés, pas sur des usines autonomes : effet estimé sur les demandes d'invalidité."
+   ]
+  ],
+  "evenements": []
+ }
+]
