@@ -27,6 +27,10 @@ def esc(s):
     return html.escape(s, quote=True)
 
 
+TITRES_EN = {k: (v[0] if isinstance(v, list) else v) for k, v in json.load(open(ICI + '/titres-en.json', encoding='utf-8')).items()}
+AUTEURS_EN = {k: v[1] for k, v in json.load(open(ICI + '/titres-en.json', encoding='utf-8')).items() if isinstance(v, list)}
+
+
 def sources():
     """Pour chaque scénario lié : les sources à citer (pièces neuves et pièces déjà en base)."""
     A = {}
@@ -39,8 +43,8 @@ def sources():
     base = {r['document']: r for r in lire('documents')[2]}
     for x in LIENS:
         r = base[x['document']]
-        A.setdefault(x['scenario'], []).append({'url': r['url'], 'author': r['institutions'] or r['auteurs'], 'author_en': r['institutions'] or r['auteurs'],
-            'title': r['titre'], 'title_en': r['titre'], 'date': r['date_publication'], 'reading': 'primaire', 'consulted': DATE,
+        A.setdefault(x['scenario'], []).append({'url': r['url'], 'author': r['institutions'] or r['auteurs'], 'author_en': AUTEURS_EN.get(x['document'][-4:], r['institutions'] or r['auteurs']),
+            'title': r['titre'], 'title_en': TITRES_EN.get(x['document'][-4:], r['titre']), 'date': r['date_publication'], 'reading': 'primaire', 'consulted': DATE,
             'fr': x['fr'], 'en': x['en'], 'note': r['statut_acces']})
     return A
 
