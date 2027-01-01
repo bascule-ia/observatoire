@@ -203,7 +203,8 @@
    "MONDE-2027-01-01-QS8",
    "MONDE-2027-01-01-QS9",
    "MONDE-2027-01-01-QS10",
-   "MONDE-2027-01-01-QS11"
+   "MONDE-2027-01-01-QS11",
+   "MONDE-2027-01-01-QS12"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1843,6 +1844,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 18 h)": 6
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QS12",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 18 h 15)": 6
     }
    }
   ]
@@ -67452,6 +67461,64 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QS11",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2496",
+   "titre": "États-Unis : 59 % des personnels de classe ont utilisé l'IA en 2025-2026 ; 64 % de ces utilisateurs disent avoir gagné du temps pour l'essentiel",
+   "auteurs": [
+    "Gallup"
+   ],
+   "institutions": [
+    "Gallup",
+    "Walton Family Foundation",
+    "The Mattering Institute"
+   ],
+   "date_publication": "2026-10-14",
+   "url": "https://news.gallup.com/poll/715364/teachers-using-say-frees-time-mostost.aspx",
+   "doi": "",
+   "type": "enquête",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Enquête en ligne auto-administrée du 28 juillet au 14 août 2026 auprès de 1 952 personnels de classe K-12 (enseignants, assistants et autres) membres du panel probabiliste Gallup.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] 59 % des personnels de classe K-12 disent avoir utilisé des outils d'IA au travail durant l'année 2025-2026. [déclaré] Parmi eux, 13 % disent que l'IA leur a donné beaucoup plus de temps pour les aspects du métier qui comptent le plus, et 51 % un peu plus. [déclaré] 29 % ne voient aucun effet et 7 % disent qu'elle leur a coûté du temps.",
+   "limites_methodologiques": "Déclarations sans mesure du temps ; aucun effet sur les résultats des élèves n'est mesuré. Champ plus large que les seuls enseignants. Enquête financée et menée avec la Walton Family Foundation.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-014",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QS12",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2497",
+   "titre": "UE, gestion algorithmique : gains de productivité déclarés par 53 % des PME utilisatrices (69 % des grandes), audits de biais par 8 % (18 %)",
+   "auteurs": "Commission européenne (DG EMPL)",
+   "institutions": "Commission européenne",
+   "date_publication": "2026-12-15",
+   "url": "https://employment-social-affairs.ec.europa.eu/document/download/8b8ce295-299d-4f3b-891d-23395c54308e_en?filename=Quality+Jobs+Act+Impact+Assessment++Part+2.pdf",
+   "doi": "",
+   "type": "document de travail (analyse d'impact)",
+   "langue": "en",
+   "perimetre_geographique": "Union européenne",
+   "methodologie": "Enquête auprès d'entreprises de l'étude support, reprise dans SWD(2026) 1191, partie 2.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] Environ 53 % des PME utilisant la gestion algorithmique déclarent une productivité accrue depuis son introduction, contre environ 69 % des grandes entreprises. [déclaré] Les gains de position concurrentielle (environ 18 % contre 25 %) et d'innovation (environ 20 % contre 28 %) sont moins fréquents. [déclaré] Parmi les entreprises utilisant la gestion algorithmique, environ 8 % des PME indiquent des audits ou tests de biais, contre 18 % des grandes. [déclaré] Environ 26 % des PME mènent des analyses d'impact sur la protection des données (35 % des grandes) et environ 10 % n'ont fait aucun investissement de conformité (5 %). [estimation] Six États membres (Belgique, Estonie, Croatie, Irlande, Lettonie, Slovaquie) forment un groupe avec peu ou pas de réglementation propre à la gestion algorithmique. [fait observé] Aucun d'eux n'a adopté d'instrument non contraignant ni de dialogue social institutionnalisé sur ce sujet.",
+   "limites_methodologiques": "Déclaratif, sans mesure de productivité ; la gestion algorithmique ne repose pas toujours sur l'IA ; taille d'échantillon non relevée. Déclaratif ; la gestion algorithmique ne repose pas toujours sur l'IA ; taille d'échantillon non relevée. Classification propre aux auteurs ; le droit général (protection des données, travail) s'applique ; des accords d'entreprise peuvent exister ; porte sur la gestion algorithmique, pas toute l'IA.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-023 | SC-118 | SC-130",
+   "statut_acces": "acquis en partie",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QS12",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -100835,6 +100902,30 @@
    "scenario": "SC-138",
    "lien": "documente",
    "explication": "La source relie l'opposition aux centres de données à l'opinion sur l'IA : ceux qui la jugent plus nuisible qu'utile s'y opposent. Elle ne mesure pas une évolution dans le temps."
+  },
+  {
+   "document": "DOC-VEI-2496",
+   "scenario": "SC-014",
+   "lien": "nuance",
+   "explication": "Le temps que l'IA libérerait est déclaré comme réaffecté à d'autres aspects du métier par une majorité d'utilisateurs ; la source ne mesure aucune réduction du temps de travail."
+  },
+  {
+   "document": "DOC-VEI-2497",
+   "scenario": "SC-118",
+   "lien": "nuance",
+   "explication": "Des entreprises déclarent des gains de productivité avec la gestion algorithmique (pas nécessairement de l'IA) ; ce n'est pas une mesure et l'emploi n'est pas étudié."
+  },
+  {
+   "document": "DOC-VEI-2497",
+   "scenario": "SC-023",
+   "lien": "nuance",
+   "explication": "L'encadrement automatisé se diffuse avec des garde-fous (audits, tests de biais) déclarés par une minorité d'entreprises."
+  },
+  {
+   "document": "DOC-VEI-2497",
+   "scenario": "SC-130",
+   "lien": "nuance",
+   "explication": "Les choix collectifs sur la gestion algorithmique diffèrent selon les pays ; dans six d'entre eux le dialogue social dédié n'est pas institutionnalisé."
   }
  ],
  "acteurs_connaissances": [
