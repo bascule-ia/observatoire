@@ -1,0 +1,168 @@
+[
+ {
+  "url": "https://arxiv.org/abs/2610.42121",
+  "titre": "Conduite automatisée : la répartition des types d'accidents diffère de celle des conducteurs humains (données NHTSA 2021-2026)",
+  "titre_en": "Where ADS Crashes Differ: A Harmonized Comparison Against Human Baselines",
+  "auteurs": [
+   "Doyeon Jang"
+  ],
+  "institutions": [],
+  "auteur_fr": "Doyeon Jang",
+  "auteur_en": "Doyeon Jang",
+  "date_publication": "2026-10-30",
+  "type": "prépublication",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Incidents déclarés à la NHTSA (Standing General Order, 2 450 incidents 2021-2026, dont 828 sur 2021-2024), types d'accidents codés par un grand modèle de langage et comparés à l'échantillon national CRSS des accidents constatés par la police.",
+  "conclusions": "[estimation] Les collisions avec tourne-à-travers la trajectoire sont sous-représentées chez les véhicules automatisés (0,23 à 0,46 fois la part observée chez les humains), de même que les accidents à un seul véhicule (0,19 à 0,56 fois). [estimation] Dans les collisions par l'arrière dépassant un seuil de gravité, le véhicule automatisé est rarement le percutant (rapport 0,121 contre 1,000 pour l'humain). [fait observé] Une différence d'occupation des véhicules explique environ 42 % de l'écart apparent de gravité. Le taux d'accidents par kilomètre n'est pas mesuré.",
+  "conclusions_en": "[estimate] Turn-across-path crashes are under-represented among automated driving crashes (0.23–0.46× the human share, primary driverless definition), as are single-vehicle crashes (0.19–0.56×). [estimate] In severity-floor rear-end crashes the automated vehicle is rarely the striking party (ratio 0.121 vs 1.000). [observed] An occupancy confound accounts for about 42% of the apparent severity gap. Crash rate per mile is not measured.",
+  "limites": "Prépublication non relue ; auteur unique sans affiliation indiquée dans les extraits lus ; compare une composition, pas une fréquence ; codage par modèle de langage.",
+  "passages": [
+   "turn-across-path crashes are under-represented among ADS crashes (0.23–0.46× the CRSS share under the primary driverless definition) and so are single-vehicle crashes (0.19–0.56×)",
+   "A composition comparison cannot say whether ADS vehicles crash more or less often"
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-047",
+    "nuance",
+    "La structure des accidents diffère de celle des humains, sans dire si les véhicules automatisés en ont moins."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/abs/2610.08458",
+  "titre": "Mcity : un logiciel libre de conduite de niveau 4 testé a un taux d'accident environ 1 000 fois supérieur à celui d'un conducteur moyen",
+  "titre_en": "Behavioral Safety Assessment towards Large-scale Deployment of Autonomous Vehicles, Part II: Assessment Results",
+  "auteurs": [
+   "Henry X. Liu",
+   "Tinghan Wang",
+   "Xintao Yan",
+   "Haowei Sun",
+   "Zhijie Qiao",
+   "Kenneth Boyd",
+   "Shuo Feng",
+   "Greg Stevens",
+   "Greg McGuire"
+  ],
+  "institutions": [
+   "University of Michigan",
+   "The University of Hong Kong",
+   "Tsinghua University",
+   "Laplace Intelligence"
+  ],
+  "auteur_fr": "des chercheurs de l'université du Michigan et partenaires",
+  "auteur_en": "researchers at the University of Michigan and partners",
+  "date_publication": "2026-10-06",
+  "type": "prépublication",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis (essais sur piste et en simulation)",
+  "methodologie": "Évaluation par un tiers d'Autoware.Universe (système de niveau 4 en code source ouvert), en simulation et sur la piste d'essai Mcity.",
+  "conclusions": "[fait observé] Le système testé possède 6 des 14 compétences de comportement évaluées. [estimation] Son taux d'accident est de 3,01 × 10⁻³ par mile, environ 1 000 fois celui d'un conducteur humain moyen. [fait observé] Les essais ont révélé des situations dangereuses jusque-là inconnues. Les flottes commerciales ne sont pas mesurées.",
+  "conclusions_en": "[observed] The tested system has 6 of 14 behavioral competencies. [estimate] Its crash rate is 3.01 × 10⁻³ per mile, about 1,000 times the average human driver. [observed] Testing uncovered previously unknown unsafe scenarios. Commercial fleets are not measured.",
+  "limites": "Prépublication ; un seul système libre, non représentatif des robotaxis commerciaux ; les auteurs proposent eux-mêmes la méthode d'évaluation.",
+  "passages": [
+   "Autoware.Universe possesses 6 out of 14 behavioral competencies and exhibited a crash rate of 3.01 × 10−3 crashes per mile, approximately 1,000 times higher than the average human driver crash rate."
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-047",
+    "nuance",
+    "La sûreté dépend fortement du système : un logiciel libre de niveau 4 est très loin du niveau humain."
+   ],
+   [
+    "SC-050",
+    "documente",
+    "Mesure de limites de compétence d'un système autonome."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://rosap.ntl.bts.gov/view/dot/94671/dot_94671_DS1.pdf",
+  "titre": "Robotaxis sur les plateformes de VTC : un modèle montre que le coût du robotaxi peut plafonner le revenu des chauffeurs",
+  "titre_en": "Towards an Efficient Robotaxi Deployment",
+  "auteurs": [
+   "Sina Bahrami",
+   "Siqian Shen",
+   "Yu (Marco) Nie",
+   "Yafeng Yin"
+  ],
+  "institutions": [
+   "University of Michigan",
+   "Northwestern University",
+   "Center for Connected and Automated Transportation"
+  ],
+  "auteur_fr": "des chercheurs des universités du Michigan et Northwestern",
+  "auteur_en": "researchers at the University of Michigan and Northwestern University",
+  "date_publication": "2026-11-01",
+  "type": "rapport de recherche",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis (cas illustratif de Manhattan)",
+  "methodologie": "Modèle d'équilibre d'un marché à flotte mixte (chauffeurs choisissant leurs horaires et robotaxis) avec exemples numériques ; financé par le ministère des Transports des États-Unis. Jour exact de publication non indiqué (novembre 2026).",
+  "conclusions": "[estimation] Sans plafond de commission et avec de la capacité robotaxi disponible, le coût horaire d'un robotaxi plafonne le revenu brut horaire des chauffeurs. [estimation] Dans l'exemple chiffré, le revenu brut des chauffeurs, comparé à une flotte sans robotaxis, passe de 9,80 à 6,34 dollars de l'heure, sous le coût d'exploitation de 8 dollars du robotaxi. [estimation] Un plafond de commission ne protège les chauffeurs que sous conditions, les auteurs recommandant de l'associer à des limites de déploiement ou à des obligations de service. Aucun effet réel sur l'emploi n'est mesuré.",
+  "conclusions_en": "[estimate] With an unregulated commission and slack robotaxi capacity, the robotaxi hourly cost caps drivers' gross hourly earnings. [estimate] In the numerical example, drivers' gross earnings, compared with a human-only fleet, fall from $9.80 to $6.34 per hour, below the $8 robotaxi operating cost. [estimate] The authors recommend pairing commission caps with deployment limits or service obligations. No real employment effect is measured.",
+  "limites": "Modélisation théorique et marché illustratif, pas d'observation ; résultats dépendants des paramètres.",
+  "passages": [
+   "When the commission is unregulated and robotaxi capacity is slack, the hourly cost of a robotaxi caps drivers’ gross hourly earnings.",
+   "drivers’ gross earnings from $9.80 to $6.34 per hour, below the robotaxi operating cost of $8 per hour",
+   "The results support pairing commission caps with deployment limits or service obligations"
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-047",
+    "nuance",
+    "Le transport autonome peut comprimer le revenu des chauffeurs selon la régulation."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.nature.com/articles/s41599-026-07366-x",
+  "titre": "Wuhan : l'arrivée des robotaxis réduit de 10,9 % le revenu quotidien moyen des chauffeurs de taxi",
+  "titre_en": "Robotaxis reduce taxi drivers’ income",
+  "auteurs": [
+   "Zhen Yu",
+   "Jingyu Wang",
+   "Ting Zuo",
+   "James Alm",
+   "Xun Li",
+   "Xue Li"
+  ],
+  "institutions": [
+   "Wuhan University",
+   "Tsinghua University",
+   "Tulane University"
+  ],
+  "auteur_fr": "Zhen Yu et ses coauteurs",
+  "auteur_en": "Zhen Yu and co-authors",
+  "date_publication": "2026-04-29",
+  "type": "article de revue",
+  "langue": "en",
+  "perimetre_geographique": "Chine (Wuhan)",
+  "methodologie": "Plus de 200 000 observations quotidiennes de chauffeurs de taxi, méthode des doubles différences autour de l'introduction d'Apollo Go (Baidu), complétée par une enquête auprès des chauffeurs.",
+  "conclusions": "[estimation] L'introduction des robotaxis réduit de 10,9 % le revenu quotidien moyen des chauffeurs de taxi à court terme, probablement par baisse de la demande. [déclaration] Les chauffeurs enquêtés signalent des journées plus longues, plus de stress, moins de satisfaction et une recherche d'autre emploi. Les pertes d'emplois ne sont pas mesurées.",
+  "conclusions_en": "[estimate] Robotaxi introduction reduces taxi drivers' average daily income by 10.9% in the short run. [statement] Surveyed drivers report longer hours, more stress, lower satisfaction and search for other jobs. Job losses are not measured.",
+  "limites": "Une seule ville, effet de court terme ; données de 2024 (article d'avril 2026).",
+  "passages": [
+   "We find that the introduction of robotaxis reduces traditional taxi drivers’ average daily income by 10.9%, likely due to the reduced demand for their services.",
+   "robotaxis increase working hours, increase job stress, decrease job satisfaction"
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-047",
+    "documente",
+    "Effet négatif mesuré sur le revenu des chauffeurs."
+   ]
+  ],
+  "evenements": []
+ }
+]

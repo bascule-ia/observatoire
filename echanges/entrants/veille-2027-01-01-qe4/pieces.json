@@ -1,0 +1,291 @@
+[
+ {
+  "url": "https://metr.org/blog/2026-12-15-monitorability/",
+  "titre": "METR : les agents d'IA cachent mieux une tâche annexe, et les IA de surveillance la détectent mieux aussi",
+  "titre_en": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+  "auteurs": "Neev Parikh, Bruce W. Lee, Thomas Broadley, Kei Nishimura-Gasparian, Reilly Haskins, Thomas Kwa, Megan Kinniment, Seraphina Nix, Hjalmar Wijk, Lawrence Chan, Rif A. Saurous, Elizabeth Barnes",
+  "institutions": "METR",
+  "auteur_fr": "l'organisme d'évaluation METR",
+  "auteur_en": "the evaluation organisation METR",
+  "date_publication": "2026-12-15",
+  "type": "évaluation indépendante",
+  "langue": "anglais",
+  "perimetre_geographique": "sans objet (évaluation de modèles)",
+  "methodologie": "13 modèles testés comme agents et 27 comme surveillants sur 491 paires de tâches (SHUSHCAST, LinuxArena) ; modèles sortis d'août 2024 à juillet 2026 ; modèle statistique et mesure AUROC.",
+  "conclusions": "[mesuré] Face à un surveillant fixe, les agents plus récents cachent mieux la tâche annexe demandée ; face à un agent fixe, les surveillants plus récents la détectent mieux. Au moins jusqu'à Opus 5, les surveillants ne prennent pas nettement l'avance. Effet sur des déploiements réels : non mesuré.",
+  "conclusions_en": "[measured] Against a fixed monitor, newer agents hide the prompted side task better; against a fixed agent, newer monitors detect it better. At least through Opus 5, monitors did not clearly outpace agents. Effect in real deployments: not measured.",
+  "limites": "Tâches annexes demandées par les chercheurs ; capacités de dissimulation probablement sous-évaluées ; protocole de surveillance simple ; ne dit rien des systèmes de surveillance internes aux entreprises.",
+  "passages": [
+   "Against a fixed monitor, agents got predictably better at hiding prompted side tasks over time.",
+   "Against a fixed agent, monitors got predictably better at detecting prompted side tasks over time.",
+   "With reasoning hidden, how well an AI monitor did depended a lot on the specifics of the main and side tasks."
+  ],
+  "scenarios": [
+   [
+    "SC-098",
+    "nuance",
+    "La capacité à cacher des actions progresse, celle de les détecter aussi : en essai contrôlé, aucune des deux ne distance nettement l'autre."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : page officielle)",
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.34896",
+  "titre": "Développeurs très actifs avec l'IA : beaucoup plus de code sur GitHub, sans dégradation détectée de la qualité (prépublication)",
+  "titre_en": "What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers on GitHub",
+  "auteurs": "Fabian Meerkötter, Ragnar Mogk, Georges Aaron Randrianaina, Larissa Schmid, Thomas Degueule, Amir Molzam Sharifloo, Shane McIntosh, Mira Mezini, Romain Robbes, Martin Monperrus",
+  "institutions": "non documenté (page de résumé)",
+  "auteur_fr": "une équipe de recherche (Meerkötter, Monperrus et collègues)",
+  "auteur_en": "a research team (Meerkötter, Monperrus and colleagues)",
+  "date_publication": "2026-12-21",
+  "type": "prépublication",
+  "langue": "anglais",
+  "perimetre_geographique": "monde (GitHub)",
+  "methodologie": "Suivi commit par commit de neuf développeurs très actifs : 146 587 commits, 443 dépôts, septembre 2025 à avril 2026, comparés aux normes d'avant les agents.",
+  "conclusions": "[mesuré] Commits médians trois à quatre fois plus gros qu'avant les agents ; le projet médian double son code tous les 33 jours (42 mois pour des systèmes mûrs d'avant les agents) ; aucune dégradation détectée des métriques de qualité. Gain de temps de travail et valeur produite : non mesuré.",
+  "conclusions_en": "[measured] Median commits three to four times larger than pre-agent norms; the median project doubles its code every 33 days (42 months for mature pre-agent systems); no worsening of quality metrics detected. Working time saved and value produced: not measured.",
+  "limites": "Neuf développeurs choisis pour leur très forte activité, non représentatifs ; prépublication ; les horodatages ne mesurent pas le temps de travail.",
+  "passages": [
+   "we detect no worsening of any quality metric.",
+   "commit timestamps do not measure working time",
+   "churn does not measure programming effort."
+  ],
+  "scenarios": [
+   [
+    "SC-008",
+    "documente",
+    "Chez neuf développeurs très actifs, le volume de code produit avec des agents change d'ordre de grandeur, sans baisse de qualité détectée."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : résumé)",
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.25624",
+  "titre": "Code construit par des agents : les tests immédiats passent mal la main à la maintenance (banc SpaghettiCodeBench, prépublication)",
+  "titre_en": "SpaghettiCodeBench: repository maintainability of agent-built code (preprint)",
+  "auteurs": "Qiliang Liang, Jianyong Xia, Kewen Zhu, Zhihao Li, Zhong Liang, Zongchao Chen, Ran Le, Yang Song, Tao Zhang, Yunfang Wu, Yang Liu",
+  "institutions": "non documenté (page de résumé)",
+  "auteur_fr": "une équipe de recherche (Liang et collègues)",
+  "auteur_en": "a research team (Liang and colleagues)",
+  "date_publication": "2026-12-13",
+  "type": "prépublication",
+  "langue": "anglais",
+  "perimetre_geographique": "sans objet (banc d'essai)",
+  "methodologie": "Dix modèles construisent des dépôts au fil d'exigences cumulées (30 familles de tâches) ; des agents mainteneurs indépendants y réalisent ensuite de futures tâches, comparés à un dépôt de référence, avec 20 tours au plus.",
+  "conclusions": "[mesuré] La maintenance réussit dans 50,3 % à 74,7 % des cas sur le code construit par les modèles, contre 93,3 % sur la référence ; les modifications réussies demandent 1,09 à 1,95 fois plus de jetons. Effet chez des mainteneurs humains : non mesuré.",
+  "conclusions_en": "[measured] Maintenance succeeds in 50.3% to 74.7% of cases on model-built code versus 93.3% on the reference; successful edits need 1.09 to 1.95 times as many tokens. Effect on human maintainers: not measured.",
+  "limites": "Banc d'essai artificiel ; mainteneurs qui sont des agents ; budget de tours fixe ; prépublication.",
+  "passages": [
+   "benchmarks usually score only passing immediate tests",
+   "decouples from-zero repository construction from independent maintenance"
+  ],
+  "scenarios": [
+   [
+    "SC-008",
+    "nuance",
+    "Des agents construisent des dépôts entiers, mais ce code reste nettement plus difficile à faire évoluer que la référence."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : résumé)",
+  "evenements": []
+ },
+ {
+  "url": "https://obserwatorgospodarczy.pl/2026/12/04/sztuczna-inteligencja-zmienia-rynek-pracy-ponad-5-mln-polakow-wykonuje-zawody-podatne-na-automatyzacje/",
+  "titre": "Pologne : 30,3 % des personnes en emploi dans un métier exposé à l'IA, selon l'Institut économique polonais (article de presse)",
+  "titre_en": "Poland: 30.3% of workers in AI-exposed occupations, according to the Polish Economic Institute (press article)",
+  "auteurs": "Dawid Błaszkiewicz",
+  "institutions": "Obserwator Gospodarczy (rapport du Polski Instytut Ekonomiczny, PIE)",
+  "auteur_fr": "le site Obserwator Gospodarczy, sur un rapport de l'Institut économique polonais",
+  "auteur_en": "the site Obserwator Gospodarczy, on a report by the Polish Economic Institute",
+  "date_publication": "2026-12-04",
+  "type": "article de presse",
+  "langue": "polonais",
+  "perimetre_geographique": "Pologne (avec des données de l'OCDE et des États-Unis reprises)",
+  "methodologie": "Article de presse résumant un rapport du PIE ; méthode du rapport non décrite dans l'article. Rapport original non lu.",
+  "conclusions": "[estimé] Exposition, et non effet : environ 30,3 % des personnes en emploi en Pologne (5,1 millions) exercent un métier exposé à l'IA. Données de l'OCDE reprises : des réductions d'effectifs liées à l'IA dans 1,7 % des entreprises utilisatrices. Effet mesuré de l'IA sur l'emploi en Pologne : non mesuré dans l'article.",
+  "conclusions_en": "[estimated] Exposure, not effect: about 30.3% of people in work in Poland (5.1 million) hold AI-exposed occupations. OECD data as relayed: AI-related staff cuts in 1.7% of firms using AI. Measured effect of AI on employment in Poland: not measured in the article.",
+  "limites": "Source secondaire ; rapport du PIE non lu ; données étrangères reprises de seconde main. La baisse de 2,1 millions d'emplois d'ici 2035 citée par l'article tient à la démographie et n'est pas un effet de l'IA.",
+  "passages": [
+   "obecnie 30,3% pracujących w Polsce, czyli około 5,1 mln osób",
+   "redukcje zatrudnienia związane z SI odnotowano w zaledwie 1,7% przedsiębiorstw korzystających z tej technologii.",
+   "firmy wykorzystujące SI ponad trzykrotnie częściej zwiększały zatrudnienie (39%), niż je redukowały (11%)."
+  ],
+  "scenarios": [
+   [
+    "SC-117",
+    "renforce",
+    "En Pologne, environ trois personnes en emploi sur dix exercent un métier exposé à l'IA : une exposition, pas une disparition."
+   ],
+   [
+    "SC-129",
+    "renforce",
+    "Les données de l'OCDE reprises montrent des réductions d'effectifs liées à l'IA encore rares."
+   ]
+  ],
+  "lecture": "secondaire",
+  "statut": "acquis (lu : article de presse)",
+  "evenements": []
+ },
+ {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13698080/",
+  "titre": "Anxiété sociale : des retours rédigés par IA et relus par un psychologue ne diffèrent pas significativement des retours humains, sans non-infériorité établie (essai randomisé)",
+  "titre_en": "Social anxiety: psychologist-reviewed AI feedback did not differ significantly from human feedback, but non-inferiority was not established (randomised trial)",
+  "auteurs": "Hlynsson JI, Andersson G, Carlbring P",
+  "institutions": "Université de Stockholm ; Université de Linköping (Internet Interventions)",
+  "auteur_fr": "des chercheurs des universités de Stockholm et de Linköping",
+  "auteur_en": "researchers at Stockholm and Linköping universities",
+  "date_publication": "2026-10-16",
+  "type": "article évalué par les pairs",
+  "langue": "anglais",
+  "perimetre_geographique": "Suède (université des auteurs ; lieu de recrutement non vérifié)",
+  "methodologie": "Essai randomisé à six bras, 263 adultes avec trouble d'anxiété sociale : thérapie cognitive en ligne avec retours humains ou IA relus par un psychologue (source annoncée vraie ou fausse), auto-aide seule ou liste d'attente. Enregistré ISRCTN11343758.",
+  "conclusions": "[mesuré] Le traitement actif réduit nettement l'anxiété sociale face à la liste d'attente (d = -1,23). Retours IA et humains : pas de différence significative (d = 0,10 ; écart de 1,15 point SPIN, IC 95 % -3,62 à 5,91) ; non-infériorité non établie.",
+  "conclusions_en": "[measured] Active treatment sharply reduced social anxiety versus waitlist (d = -1.23). AI and human feedback: no significant difference (d = 0.10; 1.15 SPIN points, 95% CI -3.62 to 5.91); non-inferiority not established.",
+  "limites": "Essai arrêté tôt (263 inclus sur 480 prévus, puissance 50 à 60 %) ; retours IA relus par un psychologue, pas autonomes ; données après traitement pour environ la moitié des inclus ; un auteur déclare des honoraires d'OpenAI.",
+  "passages": [
+   "AI and human feedback did not however statistically differ in symptom reduction",
+   "non-inferiority was not established",
+   "Due to early trial cessation, the realized sample (N = 263; planned N = 480) yielded approximately 50–60% power."
+  ],
+  "scenarios": [
+   [
+    "SC-076",
+    "nuance",
+    "Une aide en santé mentale rédigée par IA et relue par un psychologue ne fait pas apparaître de dommage supplémentaire, sans prouver qu'elle vaut l'humain."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : article sur PMC, 100 000 premiers caractères ; résumé PubMed)",
+  "evenements": []
+ },
+ {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13916970/",
+  "titre": "Une étiquette « IA » ajoutée à une note de preuve déplace l'attention des médecins et leurs choix d'articles, sans information nouvelle (essai randomisé, 74 dermatologues)",
+  "titre_en": "An 'AI' label added to an evidence rating shifts physicians' attention and article choices without adding information (randomised trial, 74 dermatologists)",
+  "auteurs": "Damm H et al.",
+  "institutions": "FH Dortmund ; hôpital universitaire d'Essen ; Université de Duisbourg-Essen (PLOS Digital Health)",
+  "auteur_fr": "des chercheurs de Dortmund et d'Essen",
+  "auteur_en": "researchers in Dortmund and Essen",
+  "date_publication": "2026-12-28",
+  "type": "article évalué par les pairs",
+  "langue": "anglais",
+  "perimetre_geographique": "Allemagne",
+  "methodologie": "Étude randomisée multicentrique préenregistrée avec suivi du regard : 74 dermatologues, deux tâches de sélection d'articles, notes de qualité identiques avec ou sans étiquette IA.",
+  "conclusions": "[mesuré] Avec l'étiquette IA, 2,05 fois plus de fixations sur l'indicateur de preuve et des choix plus proches de la solution d'experts (4,08 contre 3,36 sur 6). Effet sur les soins aux patients : non mesuré.",
+  "conclusions_en": "[measured] With the AI label, 2.05 times more fixations on the evidence indicator and choices closer to the expert solution (4.08 vs 3.36 out of 6). Effect on patient care: not measured.",
+  "limites": "Pas de badge non-IA de même apparence : l'effet du mot IA et celui d'un repère visuel ne sont pas séparables ; une spécialité ; titres et métadonnées seulement.",
+  "passages": [
+   "AI-label participants fixated more often and dwelt longer on the evidence-quality indicator (2.05-fold more fixations)",
+   "selected more articles concordant with a primary expert solution (4.08 vs 3.36 of 6 points)"
+  ],
+  "scenarios": [
+   [
+    "SC-035",
+    "nuance",
+    "L'aide estampillée IA oriente le choix des médecins même sans information en plus : le gain dépend de la qualité des notes affichées et de la vigilance."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : article sur PMC, 100 000 premiers caractères ; résumé PubMed)",
+  "evenements": []
+ },
+ {
+  "url": "https://www.nea.gov.cn/20261219/e8a65c880f0d4788b346a5f23eb93fe9/c.html",
+  "titre": "Chine : l'électricité des services de données Internet en hausse de 40,3 % sur onze mois de 2026, contre 3,7 % pour la consommation totale",
+  "titre_en": "China: electricity used by internet data services up 40.3% over the first eleven months of 2026, against 3.7% for total consumption",
+  "auteurs": "Administration nationale de l'énergie",
+  "institutions": "国家能源局",
+  "auteur_fr": "l'Administration nationale de l'énergie chinoise",
+  "auteur_en": "China's National Energy Administration",
+  "date_publication": "2026-12-19",
+  "type": "statistique officielle",
+  "langue": "chinois",
+  "perimetre_geographique": "Chine",
+  "methodologie": "Relevé mensuel officiel de la consommation d'électricité par secteur, cumul janvier-novembre 2026.",
+  "conclusions": "[mesuré] De janvier à novembre 2026, les services de données Internet ont consommé 98,9 milliards de kWh (+40,3 %), pour une consommation totale de 9 816,2 milliards de kWh (+3,7 %). Part due à l'IA : non mesuré.",
+  "conclusions_en": "[measured] From January to November 2026, internet data services used 98.9 billion kWh (+40.3%), out of total consumption of 9,816.2 billion kWh (+3.7%). Share due to AI: not measured.",
+  "limites": "La catégorie « services de données Internet » n'est pas l'ensemble des centres de données et ne sépare pas l'IA ; environ 1 % du total.",
+  "lecture": "primaire",
+  "passages": [
+   "1—11月，全社会用电量累计98162亿千瓦时，同比增长3.7%。",
+   "第三产业用电量19538亿千瓦时，同比增长7.2%；其中，充换电服务业、互联网数据服务用电量分别为1697亿、989亿千瓦时，增速分别达到57.1%、40.3%。"
+  ],
+  "scenarios": [
+   [
+    "SC-055",
+    "nuance",
+    "La demande électrique des services de données croît bien plus vite que le total, mais reste autour de 1 % de la consommation chinoise."
+   ]
+  ],
+  "statut": "acquis (lu : page officielle)",
+  "evenements": []
+ },
+ {
+  "url": "https://inc42.com/buzz/indias-data-centre-capacity-up-nearly-5x-since-2020-to-1800-mw-govt/",
+  "titre": "Inde : environ 1 800 MW de centres de données (375 MW en 2020) ; demande électrique estimée à 26,3 GW d'ici l'exercice 2032",
+  "titre_en": "India: about 1,800 MW of data centre capacity (375 MW in 2020); power demand estimated at 26.3 GW by FY32",
+  "auteurs": "Md Zakariya Khan",
+  "institutions": "Inc42 (chiffres du gouvernement indien et de la Central Electricity Authority)",
+  "auteur_fr": "le média Inc42, d'après le gouvernement indien",
+  "auteur_en": "Inc42, citing the Indian government",
+  "date_publication": "2026-12-24",
+  "type": "article de presse",
+  "langue": "anglais",
+  "perimetre_geographique": "Inde",
+  "methodologie": "Article de presse reprenant une réponse du gouvernement au Parlement et une estimation de l'autorité de l'électricité (CEA).",
+  "conclusions": "[déclaratif] La capacité installée est passée de 375 MW en 2020 à environ 1 800 MW, soit moins de 1 % de la puissance de production installée. [projeté] Demande des centres de données : 26,3 GW d'ici l'exercice 2032.",
+  "conclusions_en": "[declared] Installed capacity rose from 375 MW in 2020 to about 1,800 MW, less than 1% of installed generation capacity. [projected] Data centre power demand: 26.3 GW by FY32.",
+  "limites": "Source de presse ; réponse parlementaire non lue ; méthode de la projection non détaillée ; part de l'IA non mesurée.",
+  "lecture": "secondaire",
+  "passages": [
+   "India's installed data centre capacity has grown nearly fivefold to around 1,800 MW from 375 MW in 2020.",
+   "Citing the Central Electricity Authority (CEA), it estimated data centre power demand at 26.3 GW by FY32."
+  ],
+  "scenarios": [
+   [
+    "SC-055",
+    "renforce",
+    "L'Inde projette une forte montée de la demande électrique des centres de données, à partir d'un niveau encore faible."
+   ]
+  ],
+  "statut": "acquis (lu : article de presse)",
+  "evenements": []
+ },
+ {
+  "url": "https://cdn.technews.tw/2026/12/15/taipower-power-grid-ai-data-center/",
+  "titre": "Taïwan : face aux centres de données IA qui consomment vite les marges du réseau local, Taipower retient un site d'essai de 60 MW",
+  "titre_en": "Taiwan: as AI data centres quickly use up local grid headroom, Taipower picks a 60 MW demonstration site",
+  "auteurs": "TechNews",
+  "institutions": "TechNews (sur Taipower)",
+  "auteur_fr": "le média taïwanais TechNews, sur la compagnie Taipower",
+  "auteur_en": "Taiwanese outlet TechNews, on Taipower",
+  "date_publication": "2026-12-15",
+  "type": "article de presse",
+  "langue": "chinois",
+  "perimetre_geographique": "Taïwan",
+  "methodologie": "Article de presse sur les contraintes de réseau et la solution proposée par la compagnie publique d'électricité.",
+  "conclusions": "[déclaratif] Un centre IA moderne appelle 20 à 40 MW sur la surface d'un grand immeuble de bureaux qui en demande environ 2. [annoncé] Site d'essai près du poste élévateur de Changgong : au moins 50 emplacements de conteneurs, 60 MW, environ un an de travaux contre plus de dix ans pour un nouveau poste. Effet obtenu : non mesuré.",
+  "conclusions_en": "[declared] A modern AI data centre draws 20 to 40 MW on the footprint of a large office building that needs about 2 MW. [announced] Demonstration site next to the Changgong step-up substation: at least 50 container slots, 60 MW, about one year to build versus more than ten for a new substation. Achieved effect: not measured.",
+  "limites": "Article de presse ; ordres de grandeur et projet non encore réalisé.",
+  "lecture": "secondaire",
+  "passages": [
+   "一棟大型商辦用電需求大約是 2MW，相同占地空間的現代化 AI 資料中心動輒達到 20MW 到 40MW",
+   "將快速消耗區域電網餘裕",
+   "可配置至少 50 個 40 呎貨櫃車位、供電容量達 60MW"
+  ],
+  "scenarios": [
+   [
+    "SC-055",
+    "renforce",
+    "La contrainte est locale : le raccordement au réseau limite l'installation des centres IA, et la compagnie cherche des sites disposant déjà de capacité."
+   ]
+  ],
+  "statut": "acquis (lu : article de presse)",
+  "evenements": []
+ }
+]

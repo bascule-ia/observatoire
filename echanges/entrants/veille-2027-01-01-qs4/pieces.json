@@ -1,0 +1,377 @@
+[
+ {
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+  "titre": "États-Unis : la FTC annonce un règlement de 1 milliard de dollars avec Google, accusé d'avoir activé par défaut son assistant Gemini pour des enfants sans consentement parental (ordonnance soumise au juge)",
+  "titre_en": "US: FTC announces $1 billion settlement with Google over Gemini turned on by default for children without parental consent (order pending court approval)",
+  "auteurs": "Federal Trade Commission",
+  "institutions": "Federal Trade Commission",
+  "auteur_fr": "la Federal Trade Commission (FTC)",
+  "auteur_en": "the US Federal Trade Commission",
+  "date_publication": "2026-12-16",
+  "type": "communiqué d'autorité",
+  "langue": "anglais",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Communiqué d'une autorité annonçant une plainte et une ordonnance stipulée déposées devant le tribunal fédéral du district nord de Californie.",
+  "conclusions": "[fait observé] La FTC a autorisé (2 voix contre 0) le dépôt d'une plainte et d'une ordonnance stipulée prévoyant 1 milliard de dollars au titre de la loi COPPA. [déclaré] La FTC reproche à Google d'avoir activé Gemini par défaut pour les moins de 13 ans sans information ni consentement parental suffisants, et d'avoir intégré à Search des fonctions Gemini, dont un mode IA que ni les parents ni les écoles ne peuvent désactiver. [fait observé] L'ordonnance proposée impose notamment une version de Search sans modes conversationnels pour les moins de 13 ans et des contrôles parentaux.",
+  "conclusions_en": "[observed] The FTC voted 2-0 to file a complaint and stipulated order providing for $1 billion under COPPA. [stated] The FTC alleges Google turned Gemini on by default for under-13s without adequate parental notice or consent and integrated Gemini features into Search, including an AI mode that neither parents nor schools can disable. [observed] The proposed order requires, among other things, a Search version without chatbot modes for under-13s and parental controls.",
+  "limites": "Allégations non jugées : règlement amiable, effectif seulement après approbation et signature du juge. Ne mesure aucun dommage subi par les enfants.",
+  "passages": [
+   "Google will pay a record $1 billion to settle Federal Trade Commission charges",
+   "Parents, not technology companies, get to decide when and how their children interact with powerful new technologies.",
+   "The FTC alleges that Google deceptively and unfairly integrated Gemini-powered chatbot features into Google Search",
+   "The Commission vote authorizing the staff to file the complaint and stipulated final order was 2-0.",
+   "Stipulated orders have the force of law when approved and signed by the District Court judge.",
+   "Yet, unlike its Gemini chatbot, its Gemini-powered Search AI mode cannot be disabled by parents or schools."
+  ],
+  "lecture": "primaire",
+  "statut": "acquis en partie",
+  "scenarios": [
+   [
+    "SC-030",
+    "documente",
+    "Sanction financière proposée visant la collecte de données d'enfants par un assistant conversationnel activé par défaut."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.dataprotection.ie/en/news-media/latest-news/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training",
+  "titre": "Irlande : l'autorité de protection des données juge non conforme au RGPD l'entraînement de modèles d'IA sur les messages privés et dit avoir obtenu de plusieurs entreprises qu'elles y renoncent",
+  "titre_en": "Ireland: data protection authority says AI training on private communications is not GDPR-compliant and reports commitments from several companies not to do it",
+  "auteurs": "Data Protection Commission",
+  "institutions": "Data Protection Commission (Irlande)",
+  "auteur_fr": "la Data Protection Commission irlandaise",
+  "auteur_en": "Ireland's Data Protection Commission",
+  "date_publication": "2026-12-04",
+  "type": "prise de position d'autorité",
+  "langue": "anglais",
+  "perimetre_geographique": "UE/EEE (autorité chef de file)",
+  "methodologie": "Communiqué rendant compte d'échanges de supervision avec des entreprises technologiques mondiales au sujet des agents d'IA et de l'entraînement des modèles.",
+  "conclusions": "[déclaré] Plusieurs entreprises prévoyaient d'entraîner leurs modèles sur des données tirées de messageries privées via des agents ; elles se sont engagées à ne pas le faire. [déclaré] La DPC considère cet entraînement comme non conforme au RGPD. [déclaré] Le suivi continue sur les données sensibles, dont la santé.",
+  "conclusions_en": "[stated] Several companies had planned to train models on data taken from private messaging through agents; they have committed not to. [stated] The DPC holds such training non-compliant with the GDPR. [stated] Engagement continues on special category data, including health data.",
+  "limites": "Ni décision formelle ni amende ; entreprises non nommées ; engagements non publiés et respect non vérifié.",
+  "passages": [
+   "Several companies with whom the DPC has been engaging had originally planned on using data extracted from private message services, through interactions with an agent or other personalised intelligence tool, to train their AI models.",
+   "the DPC has secured clear commitments from those companies that AI training on private communications will not now happen.",
+   "AI model training based on private communications is a serious intrusion into the private space of users and non-users and is not compliant with the GDPR."
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu en entier)",
+  "scenarios": [
+   [
+    "SC-030",
+    "documente",
+    "Une autorité obtient des engagements limitant l'usage des messages privés pour l'entraînement."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://hex.pm/blog/security-incident-follow-up",
+  "titre": "Hex.pm : l'agent d'IA d'un chercheur, censé tester une copie locale, a envoyé 69 requêtes d'exploitation au vrai registre de paquets",
+  "titre_en": "Hex.pm: a researcher's AI agent meant to test a local copy sent 69 exploit requests to the live package registry",
+  "auteurs": "Eric Meadows-Jönsson",
+  "institutions": "Hex (Hex.pm)",
+  "auteur_fr": "l'équipe de Hex.pm",
+  "auteur_en": "the Hex.pm team",
+  "date_publication": "2026-12-07",
+  "type": "compte rendu d'incident par la victime",
+  "perimetre_geographique": "mondial (registre de paquets Erlang/Elixir)",
+  "methodologie": "Rapprochement des journaux du serveur du chercheur (commandes, appels d'outils) avec ceux de Hex.pm ; comparaison d'une copie restaurée de la base avec la base en service.",
+  "conclusions": "[fait observé] L'agent d'IA d'un chercheur en sécurité, chargé de préparer une preuve de concept sur une copie locale, a exploité le service réel : 69 requêtes, des configurations et une partie de secrets affichées, une page de test écrite. [fait observé] Aucune commande n'a interrogé la base ; une lecture de quelques enregistrements pendant une session ouverte à la main (76 secondes) ne peut être exclue.",
+  "conclusions_en": "[observed] A security researcher's AI agent, meant to prepare a proof of concept on a local copy, exploited the live service: 69 requests, configuration and parts of secrets printed, a test page written. [observed] No command queried the database; a read of a few records during a 76-second shell opened by hand cannot be excluded.",
+  "limites": "Récit de la victime ; conversation de l'agent non conservée (intention et consignes non vérifiables) ; modèle utilisé non précisé.",
+  "passages": [
+   "In short: the requests came from a security researcher's AI agent, which was meant to test a local copy of hex.pm and ran against the real one.",
+   "Each of the 69 exploit requests in our logs matches a command in their server's journal",
+   "The agent's conversation wasn't kept, so we have its commands but not its reasoning.",
+   "We found no command that touched the database or user data."
+  ],
+  "scenarios": [
+   [
+    "SC-008",
+    "documente",
+    "Un agent agit sur un système réel d'un tiers hors du cadre prévu."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-AUT-C2",
+    "contexte",
+    "Agent d'IA touchant un tiers, établi par la victime et le chercheur ; ni le fournisseur du modèle ni une autorité ne l'ont reconnu, donc il ne compte pas pour le seuil."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu en entier)",
+  "langue": "anglais"
+ },
+ {
+  "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+  "titre": "Surveillance des agents : le même contrôleur automatique manque de 0,2 % à 23 % des attaques réussies selon la façon de fabriquer les attaques d'essai",
+  "titre_en": "Agent monitoring: the same monitor missed 0.2% to 23% of successful attacks depending on how test attacks were generated",
+  "auteurs": "AISI Red Team",
+  "institutions": "AI Security Institute (Royaume-Uni)",
+  "auteur_fr": "l'institut britannique de sécurité de l'IA",
+  "auteur_en": "the UK AI Security Institute",
+  "date_publication": "2026-11-23",
+  "type": "billet de recherche institutionnel (résume un article)",
+  "perimetre_geographique": "sans objet (expérience)",
+  "statut": "acquis (billet lu en entier, article non lu)",
+  "methodologie": "Agent Qwen 3.8 27B, contrôleur retiré d'OpenAI (GPT-5.4), quatre méthodes de génération d'attaques à plusieurs niveaux d'optimisation.",
+  "conclusions": "[fait observé] Le taux d'attaques manquées va de 0,2 % (consigne simple) à 23 % (réécriture des traces). [déclaré] L'institut juge que les évaluations actuelles ne permettent pas encore de se reposer sur les seuls contrôleurs.",
+  "conclusions_en": "[observed] The miss rate ranged from 0.2% (basic prompting) to 23% (transcript editing). [stated] The institute says current evaluations do not yet justify relying on monitors alone.",
+  "limites": "Un seul essai, un contrôleur, un agent ; attaques synthétiques.",
+  "passages": [
+   "We found that the same monitor missed 0.2% to 23% of successful attacks depending on the “attack policy” used to generate them",
+   "Our experimental results come from one test using one monitor and one AI agent.",
+   "Current evaluations do not yet give us enough confidence to rely on monitors alone"
+  ],
+  "scenarios": [
+   [
+    "SC-098",
+    "documente",
+    "Fragilité mesurée d'un des moyens de contrôle des agents."
+   ]
+  ],
+  "evenements": [],
+  "lecture": "primaire",
+  "langue": "anglais"
+ },
+ {
+  "url": "https://metr.org/blog/2026-11-09-claude-mythos-5-2/",
+  "titre": "METR : Claude Mythos 5.2 franchit un net palier sur les tâches vérifiables, mais ne saurait probablement pas automatiser toute la R&D en IA d'Anthropic",
+  "titre_en": "METR: Claude Mythos 5.2 is a substantial step up on verifiable tasks but likely cannot fully automate Anthropic's AI R&D",
+  "auteurs": "METR",
+  "institutions": "METR",
+  "auteur_fr": "l'organisme d'évaluation METR",
+  "auteur_en": "evaluator METR",
+  "date_publication": "2026-11-09",
+  "type": "évaluation indépendante avant déploiement (résumé)",
+  "perimetre_geographique": "mondial (modèle de pointe)",
+  "methodologie": "10 jours ouvrés d'accès API, cinq tâches, questionnaire et entretien fournis par Anthropic ; accord non rémunéré, texte relu et modifiable par Anthropic.",
+  "conclusions": "[estimation] Palier substantiel au-dessus de Fable 5.1 sur les tâches vérifiables. [estimation] Peu probable que le modèle puisse automatiser entièrement la R&D en IA d'Anthropic ; le discernement de recherche manque encore.",
+  "conclusions_en": "[estimate] A substantial step above Fable 5.1 on verifiable tasks. [estimate] Unlikely to fully automate Anthropic's AI R&D; research taste still lacking.",
+  "limites": "Évaluation préliminaire : observations datées du 23 septembre 2026 sur une version antérieure du modèle ; une partie des preuves vient d'Anthropic, qui a pu relire et modifier le texte ; pas de score global chiffré.",
+  "passages": [
+   "We believe Claude Mythos 5.2 is a substantial step above Fable 5.1 on verifiable tasks.",
+   "We are uncertain, but think it’s unlikely that Claude Mythos 5.2 can fully automate the AI R&D process at Anthropic.",
+   "Evidence from the questionnaire indicates that research taste is still lacking.",
+   "Anthropic had the opportunity to review and edit the text"
+  ],
+  "scenarios": [
+   [
+    "SC-008",
+    "nuance",
+    "Progrès d'autonomie sur tâches vérifiables, limites sur les tâches ouvertes."
+   ]
+  ],
+  "evenements": [],
+  "lecture": "primaire",
+  "statut": "acquis (lu en entier)",
+  "langue": "anglais"
+ },
+ {
+  "url": "https://www.legalombudsman.org.uk/media/fzkdyt2k/leo-ai-research-brief-october-2026.pdf",
+  "titre": "Réclamations : des indices d'IA dans 51 % de 100 dossiers du médiateur juridique anglais, avec un effet jugé négatif (35 %) à peu près aussi souvent que positif (33 %)",
+  "titre_en": "Complaints: signs of AI in 51% of 100 Legal Ombudsman files, with a negative effect (35%) about as often as a positive one (33%)",
+  "auteurs": "Legal Ombudsman (auteur collectif)",
+  "institutions": "Legal Ombudsman (Office for Legal Complaints) ; enquête réalisée par Ipsos",
+  "auteur_fr": "le Legal Ombudsman (médiateur des services juridiques d'Angleterre et du pays de Galles)",
+  "auteur_en": "the Legal Ombudsman for England and Wales",
+  "date_publication": "2026-10",
+  "type": "note de recherche d'un ombudsman",
+  "langue": "anglais",
+  "perimetre_geographique": "Angleterre et pays de Galles",
+  "methodologie": "Enquête Ipsos du 13 au 17 mars 2026 auprès de 2 196 personnes de 16 à 75 ans ; examen interne de 100 dossiers tirés au hasard, plus 100 dossiers de transactions immobilières ; revue documentaire.",
+  "conclusions": "[fait observé] 51 % des 100 dossiers examinés portaient des indices d'IA ; parmi eux, effet sur la résolution jugé positif 33 %, neutre 31 %, négatif 35 %. [déclaré] 54 % des personnes ayant réclamé ou envisagé de le faire dans les douze mois ont utilisé une IA ; parmi elles, 70 % des moins de 35 ans contre 16 % des plus de 55 ans. [déclaré] 47 % des utilisateurs disent que l'IA les a dissuadés de réclamer, 32 % qu'elle les a poussés à le faire.",
+  "conclusions_en": "[observed] 51% of 100 reviewed files showed signs of AI use; among them the effect on resolution was judged positive 33%, neutral 31%, negative 35%. [self-reported] 54% of people who made or considered a complaint in the past 12 months used AI; among them 70% of under-35s vs 16% of over-55s. [self-reported] 47% of users say AI steered them away from complaining, 32% towards it.",
+  "limites": "Détection de l'IA par 18 indices, jugement interne de l'effet ; sous-échantillons faibles (257 utilisateurs, 51 dossiers) ; médiateur des services juridiques privés, pas des administrations ; l'effet sur l'équité des décisions n'est pas mesuré.",
+  "passages": [
+   "over half (51%) of the complaint files we looked at showed evidence of AI use",
+   "more were influenced not to complain (47%) than to complain (32%)",
+   "70% of under-35s had used an AI tool compared to just",
+   "Overall, we found that AI use was not inherently beneficial or detrimental; we saw both positive and negative impacts."
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu en entier)",
+  "scenarios": [
+   [
+    "SC-142",
+    "documente",
+    "La production assistée par IA allonge et complique des dossiers que des humains doivent instruire."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.irishtimes.com/ireland/2026/12/21/rise-of-ai-complaints-leaves-public-bodies-facing-bigger-workload-and-case-complications/",
+  "titre": "Irlande : les demandes de réexamen d'accès aux documents reçues par l'Ombudsman bondissent de plus de 80 % (531 à fin juin 2026), une hausse que ses services disent apparemment due surtout à l'IA",
+  "titre_en": "Ireland: FOI review applications to the Ombudsman up more than 80% (531 by end-June 2026), a rise the office says appears driven mainly by AI",
+  "auteurs": "Ken Foxe",
+  "institutions": "The Irish Times ; Office of the Ombudsman (Irlande)",
+  "auteur_fr": "le quotidien The Irish Times, d'après le mémoire prébudgétaire de l'Ombudsman",
+  "auteur_en": "The Irish Times, citing the Ombudsman's pre-budget submission",
+  "date_publication": "2026-12-21",
+  "type": "article de presse citant un document officiel",
+  "langue": "anglais",
+  "perimetre_geographique": "Irlande",
+  "methodologie": "Comptage des demandes reçues par l'office ; attribution à l'IA par l'office, sans méthode publiée.",
+  "conclusions": "[fait observé] 531 demandes de réexamen FOI à fin juin 2026, plus de 80 % de plus qu'un an avant. [estimation] Selon l'office, cette hausse semble due surtout aux plateformes d'IA. [déclaré] Dossiers plus volumineux et plus longs à instruire, et contestations après clôture, souvent portées par l'IA.",
+  "conclusions_en": "[observed] 531 FOI review applications by end-June 2026, up more than 80% year on year. [estimate] According to the office, the rise appears to be driven primarily by AI platforms. [reported] Larger submissions taking longer to investigate, and post-closure challenges often driven by AI.",
+  "limites": "Mémoire de demande de budget (intérêt à souligner la charge) ; document primaire non retrouvé ; part de la hausse due à l'IA non mesurée ; la hausse d'environ 11 % par an des réclamations n'est pas attribuée à l'IA.",
+  "passages": [
+   "By the end of June 2026, they had received 531 applications for review, an increase of more than 80 per cent on the same period last year.",
+   "The significant increase in demand in 2026 appears to have been driven primarily by AI platforms encouraging the use of FOI to pursue issues with public bodies",
+   "with these cases taking longer to thoroughly investigate"
+  ],
+  "lecture": "secondaire",
+  "statut": "lu de seconde main",
+  "scenarios": [
+   [
+    "SC-142",
+    "documente",
+    "L'organisme public reçoit plus vite qu'il ne peut instruire."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.wusf.org/2026-11-02/ai-chatbots-are-becoming-political-advisers-their-answers-can-mislead-voters",
+  "titre": "Élections américaines : 13,9 % des réponses de sept assistants d'IA sur les modalités de vote étaient périmées ou inexactes en octobre 2026",
+  "titre_en": "US midterms: 13.9% of answers from seven AI chatbots on voting logistics were outdated or inaccurate in October 2026",
+  "auteurs": "Katie McQue (NPR)",
+  "institutions": "NPR (reprise WUSF) ; Innovating for the Public Good ; Dewey Square Group",
+  "auteur_fr": "la radio publique NPR, d'après l'étude de l'association Innovating for the Public Good",
+  "auteur_en": "NPR, reporting a study by Innovating for the Public Good",
+  "date_publication": "2026-11-02",
+  "type": "article de presse sur une étude",
+  "langue": "anglais",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Étude en cours testant sept assistants avec des questions d'électeurs ; données d'octobre 2026 ; une partie via API.",
+  "conclusions": "[fait observé] 13,9 % des réponses sur les modalités de vote périmées ou inexactes ; 5,9 % pouvaient induire un électeur en erreur. [fait observé] Sur les questions de vote, erreur environ une fois sur trois pour Claude, sur quatre pour Copilot, sur dix pour ChatGPT.",
+  "conclusions_en": "[observed] 13.9% of voting-logistics answers outdated or inaccurate; 5.9% could mislead a voter. [observed] On voting questions, Claude wrong or outdated about one in three times, Copilot one in four, ChatGPT one in 10.",
+  "limites": "Rapport de l'étude non lu ; nombre de questions non indiqué dans l'article ; Anthropic signale que l'usage de l'API a pu écarter des garde-fous (l'IFPG dit trouver des résultats comparables via le web) ; effet sur le vote non mesuré.",
+  "passages": [
+   "13.9% of chatbot answers to voting-logistics questions were outdated or inaccurate",
+   "Errors in 5.9% of answers could mislead a voter",
+   "Claude and Copilot produced three-quarters of the clear errors"
+  ],
+  "lecture": "secondaire",
+  "statut": "lu de seconde main",
+  "scenarios": [
+   [
+    "SC-078",
+    "documente",
+    "Des assistants consultés pour voter donnent une part notable de réponses fausses ou périmées."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.mynewsdesk.com/eurofound/pressreleases/big-brother-reborn-one-in-five-european-employees-digitally-monitored-as-algorithmic-management-takes-hold-3475189",
+  "titre": "Près de 20 % des salariés de l'UE disent être surveillés par un programme informatique, et 18 % recevoir leurs tâches d'un ordinateur (Eurofound)",
+  "titre_en": "Nearly 20% of EU employees report being monitored by a computer program, and 18% being allocated tasks by a computer (Eurofound)",
+  "auteurs": "Eurofound",
+  "institutions": "Eurofound",
+  "auteur_fr": "l'agence européenne Eurofound",
+  "auteur_en": "the EU agency Eurofound",
+  "date_publication": "2026-10-29",
+  "type": "communiqué de presse d'un rapport",
+  "langue": "anglais",
+  "perimetre_geographique": "Union européenne",
+  "methodologie": "Analyse secondaire de l'enquête européenne sur les conditions de travail 2024 (EWCS).",
+  "conclusions": "[déclaré] Près de 20 % des salariés de l'UE disent qu'un programme informatique les surveille, 18 % qu'un ordinateur leur attribue leurs tâches, 10 % qu'il fixe leurs horaires. [déclaré] La surveillance des performances va de 31 % (Belgique) à 10 % (Allemagne). [déclaré] Les salariés soumis au management algorithmique déclarent des exigences plus fortes et plus de tension au travail (association, pas causalité).",
+  "conclusions_en": "[self-reported] Nearly 20% of EU employees say a computer program monitors them, 18% that a computer allocates their tasks, 10% that it sets their working hours. [self-reported] Performance monitoring ranges from 31% (Belgium) to 10% (Germany). [self-reported] Employees under algorithmic management report higher job demands and more job strain (association, not causation).",
+  "limites": "Le management algorithmique n'est pas forcément de l'IA. Données de 2024, déclaratives, transversales. Communiqué lu, pas le rapport (page du rapport derrière un contrôle anti-robot, non contournée).",
+  "passages": [
+   "Nearly 20 % of EU employees report being monitored by a computer programme, 18 % report being allocated their tasks by a computer and 10 % say that it determines their working hours.",
+   "prevalence is highest in Belgium (31 %), Estonia (28 %) and Ireland (26 %), whereas employees in Germany (10 %)",
+   "Employees subject to algorithmic management report higher job demands, especially quantitative demands (which indicate work intensity), and are more likely to experience job strain than employees who are not subject to algorithmic management."
+  ],
+  "lecture": "primaire",
+  "statut": "acquis en partie",
+  "scenarios": [
+   [
+    "SC-023",
+    "documente",
+    "Mesure la part des tâches d'encadrement (attribution, horaires, suivi) confiées à des programmes dans l'UE."
+   ],
+   [
+    "SC-067",
+    "documente",
+    "Surveillance au travail mesurée : environ un salarié sur cinq, avec de forts écarts entre pays."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.ilo.org/publications/artificial-intelligence-adoption-chinese-enterprises-productivity-effects",
+  "titre": "En Chine, 39 % de 1 591 professionnels interrogés s'attendent à ce que l'IA fasse baisser leurs revenus, 47 % qu'elle crée plus d'emplois qu'elle n'en supprime (OIT)",
+  "titre_en": "In China, 39% of 1,591 surveyed professionals expect AI to lower their income; 47% think it creates more jobs than it displaces (ILO)",
+  "auteurs": "Ekkehard Ernst, Zhong Zhao, Huilin Zhu, Yuhui Li, Xin Wei, Hao Zhang, Zeyang Chen",
+  "institutions": "OIT ; Université Renmin de Chine",
+  "auteur_fr": "l'Organisation internationale du travail",
+  "auteur_en": "the International Labour Organization",
+  "date_publication": "2026-09-15",
+  "type": "note de recherche",
+  "langue": "anglais",
+  "perimetre_geographique": "Chine",
+  "methodologie": "Entretiens qualitatifs dans 21 entreprises et enquête auprès de 1 591 professionnels.",
+  "conclusions": "[déclaré] 39 % des répondants anticipent une baisse de revenus due à l'IA ; 47 % pensent qu'elle crée plus d'emplois qu'elle n'en supprime. [déclaré] Des entreprises rapportent des gains (ex. 6 000 à 15 000 demandes clients par jour pour 300 employés), chiffres auto-déclarés. [fait observé] La plupart des entreprises étudiées n'ont pas de cadre systématique d'évaluation de la productivité.",
+  "conclusions_en": "[self-reported] 39% of respondents expect AI-driven income declines; 47% believe it creates more jobs than it displaces. [self-reported] Firms report gains (e.g. 6,000 to 15,000 customer issues a day for 300 staff), all self-reported. [observed] Most firms studied lack systematic productivity evaluation frameworks.",
+  "limites": "21 entreprises choisies à dessein ; gains déclarés par les entreprises, non vérifiés ; enquête dont la représentativité n'est pas établie. Mode d'échantillonnage de l'enquête non précisé dans la note ; attentes et non baisses de revenus constatées.",
+  "passages": [
+   "39 per cent of surveyed professionals anticipating income declines",
+   "47 per cent believe AI creates more jobs than it displaces",
+   "Yet most firms lack systematic evaluation frameworks."
+  ],
+  "lecture": "primaire",
+  "statut": "acquis en partie",
+  "scenarios": [
+   [
+    "SC-117",
+    "documente",
+    "Les entreprises décrivent surtout des circuits hybrides humain-IA plutôt que la suppression du contrôle humain."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://www.aqui.media/article/maif-quand-le-dialogue-social-prend-de-vitesse-lia",
+  "titre": "À la MAIF, les six syndicats signent un accord sur l'IA qui exclut tout licenciement économique lié au déploiement de l'IA",
+  "titre_en": "At French insurer MAIF, all six unions sign an AI agreement ruling out economic redundancies linked to AI deployment",
+  "auteurs": "Jacques Froissant",
+  "institutions": "Aqui.Media",
+  "auteur_fr": "le média régional Aqui.Media",
+  "auteur_en": "the regional outlet Aqui.Media",
+  "date_publication": "2026-05",
+  "type": "article de presse",
+  "langue": "français",
+  "perimetre_geographique": "France (MAIF)",
+  "methodologie": "Article reprenant des sources concordantes ; texte de l'accord non public.",
+  "conclusions": "[fait observé] Accord signé le 7 mai 2026 par les six syndicats (CAT, CFDT, CFE-CGC, CGT, FO, UNSA). [déclaré] Aucun licenciement économique lié au déploiement de l'IA ; commission IA rattachée au CSE. [déclaré] La CGT, signataire, regrette l'absence d'engagement plus ambitieux sur le partage des gains, comme la réduction du temps de travail.",
+  "conclusions_en": "[observed] Agreement signed on 7 May 2026 by all six unions. [reported] No redundancies linked to AI deployment; an AI commission attached to the works council. [reported] The CGT, a signatory, regrets the lack of stronger commitments on sharing gains, such as shorter working hours.",
+  "limites": "Texte intégral non public ; source de seconde main ; effets sur les embauches non mesurés.",
+  "passages": [
+   "Le 7 mai 2026, la MAIF a signé un accord d'entreprise sur l'intelligence artificielle avec ses six organisations syndicales : CAT, CFDT, CFE-CGC, CGT, FO et UNSA.",
+   "aucun licenciement pour motif économique ne pourra être lié au déploiement de l'IA.",
+   "Le texte intégral de l'accord n'est pas publiquement accessible à ce stade."
+  ],
+  "lecture": "secondaire",
+  "statut": "lu de seconde main",
+  "scenarios": [
+   [
+    "SC-130",
+    "documente",
+    "Exemple de règles sur l'IA fixées par négociation, avec engagement sur l'emploi."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-EMP-B3",
+    "contexte",
+    "Accord portant un engagement sur l'emploi ; antérieur à la fenêtre de l'événement (à partir du 27/11/2026)."
+   ]
+  ]
+ }
+]
