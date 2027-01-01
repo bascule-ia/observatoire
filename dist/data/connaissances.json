@@ -191,7 +191,8 @@
    "MONDE-2027-01-01-QP5",
    "MONDE-2027-01-01-QR1",
    "MONDE-2027-01-01-QR2",
-   "MONDE-2027-01-01-QR3"
+   "MONDE-2027-01-01-QR3",
+   "MONDE-2027-01-01-QR4"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1735,6 +1736,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 14 h)": 15
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QR4",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 14 h)": 4
     }
    }
   ]
@@ -42596,7 +42605,7 @@
    "statut_acces": "acquis",
    "transcription": "",
    "conditions_reutilisation": "",
-   "date_derniere_verification": "2026-12-31",
+   "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2026-12-31-B17",
    "sha256_piece": ""
   },
@@ -42986,7 +42995,7 @@
    "statut_acces": "acquis",
    "transcription": "",
    "conditions_reutilisation": "",
-   "date_derniere_verification": "2026-12-31",
+   "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2026-12-31-B18",
    "sha256_piece": ""
   },
@@ -64570,6 +64579,32 @@
    "conditions_reutilisation": "",
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QR3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2391",
+   "titre": "UE : les centres de données ont consommé 68 TWh d'électricité en 2024 ; ratio d'eau déclaré moyen de 0,58 m³/MWh (rapport de la Commission, COM(2026) 500)",
+   "auteurs": "non relevés",
+   "institutions": "Commission européenne",
+   "date_publication": "2026-09-21",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-13443-2026-INIT/en/pdf",
+   "doi": "",
+   "type": "rapport officiel",
+   "langue": "en",
+   "perimetre_geographique": "Union européenne",
+   "methodologie": "Rapport au Parlement européen et au Conseil (COM(2026) 500, copie du registre du Conseil ST-13443-2026). Les ratios viennent des déclarations à la base européenne pour la première période (collecte de mai à septembre 2024), avec contrôle de qualité ; le WUE moyen est pondéré par la consommation d'énergie, sur 458 centres à valeur jugée fiable et à consommation d'eau non nulle. Les 68 TWh sont un chiffre repris en introduction avec renvoi en note, distinct de cet échantillon.",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimation] Les centres de données de l'UE ont consommé 68 TWh d'électricité en 2024 ; 114 TWh sont attendus en 2030, soit 3,2 % de la demande d'électricité de l'UE, projection susceptible d'être révisée à la hausse, notamment avec l'adoption accélérée de l'IA. [déclaré] 770 centres ont déclaré leurs données, environ 36 % du total estimé de ceux soumis à l'obligation ; PUE moyen 1,36 ; WUE moyen 0,58 m³/MWh (de 0,07 à 1,28 selon les États membres).",
+   "limites_methodologiques": "Porte sur tous les centres de données : la part de l'IA n'est pas isolée. Aucun volume total d'eau dans le texte extrait. Déclarations partielles (36 %), 70,1 % des données jugées fiables ; les centres sans consommation d'eau sont exclus du WUE. 2030 est une projection.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055 | SC-088",
+   "statut_acces": "acquis (lu : texte du PDF officiel, registre du Conseil, passages clés sur l'électricité, la déclaration, le PUE et l'eau)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QR4",
    "sha256_piece": ""
   }
  ],
@@ -97342,6 +97377,18 @@
    "scenario": "SC-130",
    "lien": "documente",
    "explication": "Une cour d'appel fixe une règle d'usage de l'IA par les juges : permise pour la recherche ou la rédaction, à condition que le juge vérifie tout."
+  },
+  {
+   "document": "DOC-VEI-2391",
+   "scenario": "SC-055",
+   "lien": "documente",
+   "explication": "Le rapport chiffre la consommation d'électricité de l'ensemble des centres de données de l'UE en 2024 et la projette en hausse, l'IA étant citée comme facteur de révision possible ; la part propre à l'IA n'est pas mesurée."
+  },
+  {
+   "document": "DOC-VEI-2391",
+   "scenario": "SC-088",
+   "lien": "documente",
+   "explication": "Ratio moyen d'eau déclaré pour 2024 (centres déclarants, tous usages) ; ni volume total ni part de l'IA."
   }
  ],
  "acteurs_connaissances": [
