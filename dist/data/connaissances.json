@@ -230,7 +230,8 @@
    "MONDE-2027-01-01-QU6",
    "MONDE-2027-01-01-QV1",
    "MONDE-2027-01-01-QV2",
-   "MONDE-2027-01-01-QV3"
+   "MONDE-2027-01-01-QV3",
+   "MONDE-2027-01-02-A"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -2086,6 +2087,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 23 h)": 9
+    }
+   },
+   {
+    "date": "2027-01-02",
+    "famille": "MONDE-2027-01-02-A",
+    "objet": "Lot du 2/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu": 12
     }
    }
   ]
@@ -61561,7 +61570,9 @@
   {
    "document": "DOC-VEI-2274",
    "titre": "Les Américains disent voir de plus en plus de résumés par IA dans leurs recherches",
-   "auteurs": ["Kirsten Eddy"],
+   "auteurs": [
+    "Kirsten Eddy"
+   ],
    "institutions": [
     "Pew Research Center"
    ],
@@ -79492,6 +79503,136 @@
    "conditions_reutilisation": "",
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QV3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2932",
+   "titre": "Pakistan : 69 % de 1 240 jeunes urbains connectés interrogés disent utiliser l'IA générative pour des questions de santé",
+   "auteurs": "Ahsan Mashhood, Aamna Ahmed, Inaya Khan, Maryam Hashim, Sara Baloch",
+   "institutions": "Habib University (Karachi)",
+   "date_publication": "2026-04-06",
+   "url": "https://journals.plos.org/digitalhealth/article?id=10.1371%2Fjournal.pdig.0001353",
+   "doi": "",
+   "type": "étude évaluée par les pairs",
+   "langue": "en",
+   "perimetre_geographique": "Pakistan (jeunes urbains de 18 à 30 ans)",
+   "methodologie": "Enquête en ligne (1 240 réponses analysées), juin-juillet 2025, recrutement raisonné et boule de neige ; 20 entretiens.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesure] 69,0 % des répondants (856 sur 1 240) déclarent avoir utilisé l'IA générative pour la santé ; les participants citent la désinformation et des conseils inadaptés parmi les risques. [non mesuré] Effet sur la santé ; usage chez les jeunes ruraux ou dans l'ensemble de la population.",
+   "limites_methodologiques": "Échantillon en ligne non probabiliste, urbain, anglophone : les auteurs disent qu'il surestime probablement l'usage. Données de 2025, publiées en 2026.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-126",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-A",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2933",
+   "titre": "Prêts personnels : un modèle de souscription d'une fintech surestime le risque des femmes et sous-estime celui des emprunteurs noirs",
+   "auteurs": "Coots M., Bartlett R., Nyarko J., Goel S.",
+   "institutions": "Auteurs de la prépublication (arXiv)",
+   "date_publication": "2026-06-03",
+   "url": "https://arxiv.org/abs/2512.20753",
+   "doi": "",
+   "type": "prépublication (version 2)",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Audit d'environ 80 000 prêts personnels d'une grande fintech.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesure] Le modèle, qui n'utilise ni le sexe ni la race, surestime le risque des femmes et sous-estime celui des emprunteurs noirs ; les prêts aux hommes et aux emprunteurs noirs rapportent moins. La correction supposerait d'inclure sexe et race, en tension avec d'autres notions d'équité.",
+   "limites_methodologiques": "Une seule entreprise ; résumé seul lu.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-126",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-A",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2934",
+   "titre": "Pompe à chaleur pilotée par IA : 8 à 11 % d'électricité en moins sur une saison de chauffe dans une maison en Allemagne",
+   "auteurs": "Frison L., Gölzhäuser S., Günther D., Réhault N.",
+   "institutions": "Auteurs de la communication (publiée par Heat Pumping Technologies, programme de l'AIE)",
+   "date_publication": "2026-05-26",
+   "url": "https://heatpumpingtechnologies.org/publications/ai-based-predictive-controller-for-residential-heat-pumps-fromsimulation-to-a-season-long-field-trial/",
+   "doi": "",
+   "type": "communication de conférence (résumé)",
+   "langue": "en",
+   "perimetre_geographique": "Allemagne",
+   "methodologie": "Simulations sur neuf bâtiments types puis essai sur site, saison 2024/25, une maison rénovée (radiateurs, pompe de 11 kW).",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesure] Sur site : coefficient de performance saisonnier en hausse d'environ 0,2, demande électrique quotidienne en baisse de 8 à 11 % ; soit environ 387 kWh et 23 kg de CO2 par bâtiment sur 180 jours (extrapolation des auteurs). [simulation] Jusqu'à 15 % sur neuf bâtiments types.",
+   "limites_methodologiques": "Une seule maison ; résumé seul lu.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-100",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-A",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2935",
+   "titre": "IFC : la notation de crédit par données alternatives et IA ouvre l'accès, mais femmes et travailleurs informels restent sous-représentés",
+   "auteurs": "IFC",
+   "institutions": "Société financière internationale (Banque mondiale)",
+   "date_publication": "2026-05",
+   "url": "https://www.ifc.org/content/dam/ifc/doc/2026/cracking-the-credit-code-alternative-data-and-ai-for-financial-inclusion-summary.pdf",
+   "doi": "",
+   "type": "résumé de rapport",
+   "langue": "en",
+   "perimetre_geographique": "Monde (fintechs cartographiées ; Afrique, Asie du Sud)",
+   "methodologie": "Cartographie de 448 entreprises, entretiens et revue de littérature (résumé).",
+   "population_etudiee": "",
+   "conclusions_principales": "[constat] Les bénéfices sont inégaux : femmes, travailleurs informels et micro-entrepreneurs restent sous-représentés dans les portefeuilles ; 12 % des entreprises mentionnent publiquement les femmes. [non mesuré] Effet global sur les défauts et sur le revenu des emprunteurs.",
+   "limites_methodologiques": "Résumé seul lu ; cartographie fondée sur la communication publique des entreprises.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-116",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-A",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2936",
+   "titre": "Massachusetts, juillet 2025 : un prêteur étudiant paie 2,5 M$ pour solder des griefs liés notamment à ses modèles d'IA de souscription",
+   "auteurs": "Culhane J. L., Schuster J. J., King A.",
+   "institutions": "Procureure générale du Massachusetts (compte rendu Consumer Finance Monitor)",
+   "date_publication": "2025-07-18",
+   "url": "https://www.consumerfinancemonitor.com/2025/07/18/massachusetts-ag-reaches-settlement-with-student-loan-company-earnest-operations-llc/",
+   "doi": "",
+   "type": "compte rendu juridique d'un accord",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (Massachusetts)",
+   "methodologie": "Compte rendu de l'accord avec Earnest Operations.",
+   "population_etudiee": "",
+   "conclusions_principales": "[griefs, non jugés] Modèles non testés pour l'effet discriminatoire ; risque de préjudice pour les demandeurs noirs, hispaniques et non citoyens. [fait] Accord de 2,5 millions de dollars, sans reconnaissance des faits.",
+   "limites_methodologiques": "Source secondaire : le communiqué officiel (mass.gov) est illisible (403). Earnest conteste les griefs.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-126",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-A",
    "sha256_piece": ""
   }
  ],
@@ -109754,7 +109895,7 @@
   {
    "document": "DOC-VEI-2078",
    "scenario": "SC-129",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Les données de l'OCDE reprises montrent des réductions d'effectifs liées à l'IA encore rares."
   },
   {
@@ -109784,7 +109925,7 @@
   {
    "document": "DOC-VEI-2083",
    "scenario": "SC-055",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "La contrainte est locale : le raccordement au réseau limite l'installation des centres IA, et la compagnie cherche des sites disposant déjà de capacité."
   },
   {
@@ -110006,7 +110147,7 @@
   {
    "document": "DOC-VEI-2111",
    "scenario": "SC-061",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "La Chine annonce qu'elle répliquera au nouveau contrôle américain des puces."
   },
   {
@@ -111608,7 +111749,7 @@
   {
    "document": "DOC-VEI-2014",
    "scenario": "SC-067",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "En France, la loi d'août 2026 prolonge la vidéoprotection algorithmique jusqu'à fin 2030 et l'étend à d'autres lieux exposés ; le régime reste expérimental, non pérennisé (source privée secondaire)."
   },
   {
@@ -111686,7 +111827,7 @@
   {
    "document": "DOC-VEI-1168",
    "scenario": "SC-035",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Dans un essai randomisé chez 200 personnes âgées hypertendues, un an de suivi assisté par IA donne une tension contrôlée chez 88,66 % contre 64,89 % avec le suivi habituel. La prise en charge entière est comparée, pas l'IA seule ; un seul établissement, résumé seul lu."
   },
   {
@@ -113624,7 +113765,7 @@
   {
    "document": "DOC-VEI-2604",
    "scenario": "SC-088",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Tension possible sur l'eau liée aux centres de données."
   },
   {
@@ -113636,7 +113777,7 @@
   {
    "document": "DOC-VEI-2605",
    "scenario": "SC-055",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Le besoin d'électricité monte malgré l'efficacité."
   },
   {
@@ -113714,13 +113855,13 @@
   {
    "document": "DOC-VEI-2640",
    "scenario": "SC-066",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Le Zimbabwe veut du calcul et des données sensibles sous contrôle national ; la capacité reste annoncée."
   },
   {
    "document": "DOC-VEI-2641",
    "scenario": "SC-027",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Un État à faibles moyens part de modèles ouverts plutôt que d'entraîner le sien."
   },
   {
@@ -113792,7 +113933,7 @@
   {
    "document": "DOC-VEI-2651",
    "scenario": "SC-084",
-   "lien": "fragilise",
+   "lien": "nuance",
    "explication": "Une capacité industrielle de protéine fermentée glisse d'un an, à 2029."
   },
   {
@@ -114398,19 +114539,19 @@
   {
    "document": "DOC-VEI-2773",
    "scenario": "SC-013",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Les gains restent surtout de temps et de productivité, rarement de revenus."
   },
   {
    "document": "DOC-VEI-2773",
    "scenario": "SC-140",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Beaucoup déploient, peu traduisent l'investissement en revenus."
   },
   {
    "document": "DOC-VEI-2774",
    "scenario": "SC-021",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "L'usage d'agents est déjà majoritaire parmi les utilisatrices du secteur."
   },
   {
@@ -114440,7 +114581,7 @@
   {
    "document": "DOC-VEI-2778",
    "scenario": "SC-072",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Pénurie persistante de main-d'œuvre dans un métier lié au vieillissement."
   },
   {
@@ -114452,7 +114593,7 @@
   {
    "document": "DOC-VEI-2780",
    "scenario": "SC-125",
-   "lien": "renforce",
+   "lien": "nuance",
    "explication": "Les attentes de productivité à court terme se sont refroidies."
   },
   {
@@ -114464,7 +114605,7 @@
   {
    "document": "DOC-VEI-2782",
    "scenario": "SC-039",
-   "lien": "fragilise",
+   "lien": "nuance",
    "explication": "Risque mortel et défaut de surveillance dans l'édition génétique in vivo."
   },
   {
@@ -114506,7 +114647,7 @@
   {
    "document": "DOC-VEI-2789",
    "scenario": "SC-066",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Même un pays à faible revenu inscrit un cloud souverain dans un programme dont le financement est annoncé ; rien n'est encore réalisé."
   },
   {
@@ -114560,13 +114701,13 @@
   {
    "document": "DOC-VEI-2797",
    "scenario": "SC-012",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Conditions formelles d'une croissance explosive."
   },
   {
    "document": "DOC-VEI-2797",
    "scenario": "SC-005",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Modélise la boucle où l'IA accélère la recherche en IA."
   },
   {
@@ -114608,13 +114749,13 @@
   {
    "document": "DOC-VEI-2804",
    "scenario": "SC-135",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "La banque centrale d'un pays émergent juge que les gains se concentrent ailleurs."
   },
   {
    "document": "DOC-VEI-2804",
    "scenario": "SC-115",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Le même rapport signale un risque de correction si la rentabilité de l'IA déçoit."
   },
   {
@@ -114734,7 +114875,7 @@
   {
    "document": "DOC-VEI-2821",
    "scenario": "SC-063",
-   "lien": "fragilise",
+   "lien": "nuance",
    "explication": "Les échanges de services avec le reste du monde continuent d'augmenter."
   },
   {
@@ -114806,7 +114947,7 @@
   {
    "document": "DOC-VEI-2830",
    "scenario": "SC-092",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Un remplacement massif d'emplois creuserait les finances publiques."
   },
   {
@@ -114830,7 +114971,7 @@
   {
    "document": "DOC-VEI-2833",
    "scenario": "SC-093",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Les revenus des deux principaux laboratoires reposent sur une petite fraction d'entreprises, ce qui les rend sensibles à un retournement."
   },
   {
@@ -114854,7 +114995,7 @@
   {
    "document": "DOC-VEI-2835",
    "scenario": "SC-126",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Le panel juge que les systèmes sont rarement conçus pour les enfants alors que l'usage est massif."
   },
   {
@@ -115094,7 +115235,7 @@
   {
    "document": "DOC-VEI-2860",
    "scenario": "SC-066",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Le Brésil subventionne des capacités de calcul sur son sol et en réserve une part au marché intérieur."
   },
   {
@@ -115106,7 +115247,7 @@
   {
    "document": "DOC-VEI-2861",
    "scenario": "SC-066",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Création d'une infrastructure nationale d'IA au nom de la souveraineté technologique."
   },
   {
@@ -115148,13 +115289,13 @@
   {
    "document": "DOC-VEI-2866",
    "scenario": "SC-118",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Le gouvernement ne voit pas de forte destruction d'emplois à ce stade."
   },
   {
    "document": "DOC-VEI-2867",
    "scenario": "SC-117",
-   "lien": "renforce",
+   "lien": "nuance",
    "explication": "Quatre professionnels sur cinq prévoient une modification des rôles et des tâches ; seuls 13 % craignent d'être eux-mêmes remplacés."
   },
   {
@@ -115214,7 +115355,7 @@
   {
    "document": "DOC-VEI-2873",
    "scenario": "SC-066",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Un service d'État fait de la dépendance aux modèles et au calcul étrangers un enjeu de souveraineté."
   },
   {
@@ -115232,7 +115373,7 @@
   {
    "document": "DOC-VEI-2874",
    "scenario": "SC-066",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Un État mobilise ses données patrimoniales et son calcul public pour un modèle national."
   },
   {
@@ -115298,7 +115439,7 @@
   {
    "document": "DOC-VEI-2882",
    "scenario": "SC-055",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Les demandes de puissance des centres de données pèsent près de la moitié du total à l'étude."
   },
   {
@@ -115388,7 +115529,7 @@
   {
    "document": "DOC-VEI-2895",
    "scenario": "SC-035",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Une aide à la lecture améliore le repérage dans un essai de lecteurs ; le bénéfice pour les patients reste à montrer."
   },
   {
@@ -115454,7 +115595,7 @@
   {
    "document": "DOC-VEI-2902",
    "scenario": "SC-124",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "L'écart de connaissance culturelle entre une langue très dotée et une langue peu dotée s'observe pour le créole haïtien."
   },
   {
@@ -115496,7 +115637,7 @@
   {
    "document": "DOC-VEI-2907",
    "scenario": "SC-129",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Pas de rupture mesurée de l'écart salarial depuis l'IA générative."
   },
   {
@@ -115520,7 +115661,7 @@
   {
    "document": "DOC-VEI-2911",
    "scenario": "SC-090",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Une boucle autonome découvre des réactions nouvelles au laboratoire, à petite échelle et dans un cadre fixé par des chimistes."
   },
   {
@@ -115556,7 +115697,7 @@
   {
    "document": "DOC-VEI-2916",
    "scenario": "SC-117",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Les compétences manuelles du secteur restent loin d'être remplacées."
   },
   {
@@ -115604,7 +115745,7 @@
   {
    "document": "DOC-VEI-2923",
    "scenario": "SC-113",
-   "lien": "renforce",
+   "lien": "documente",
    "explication": "Dans cette étude, 86 % des recherches en mode IA n'ont mené à aucun clic vers une source."
   },
   {
@@ -115672,6 +115813,36 @@
    "scenario": "SC-144",
    "lien": "documente",
    "explication": "Le marché fait payer plus cher la dette d'infrastructure IA. Tension ciblée sur certains emprunteurs, pas un choc général du crédit observé."
+  },
+  {
+   "document": "DOC-VEI-2932",
+   "scenario": "SC-126",
+   "lien": "documente",
+   "explication": "L'usage informel de l'IA générative pour la santé est très répandu dans cet échantillon urbain connecté ; les effets sur la santé ne sont pas mesurés et l'échantillon surestime probablement l'usage."
+  },
+  {
+   "document": "DOC-VEI-2933",
+   "scenario": "SC-126",
+   "lien": "documente",
+   "explication": "Audit d'environ 80 000 prêts : un modèle sans sexe ni race reste mal calibré pour les femmes et les emprunteurs noirs."
+  },
+  {
+   "document": "DOC-VEI-2934",
+   "scenario": "SC-100",
+   "lien": "documente",
+   "explication": "Pompe à chaleur pilotée par IA : 8 à 11 % d'électricité en moins sur une saison, dans une seule maison."
+  },
+  {
+   "document": "DOC-VEI-2935",
+   "scenario": "SC-116",
+   "lien": "nuance",
+   "explication": "Crédit noté par données alternatives et IA : accès élargi possible, mais femmes et informels encore sous-représentés."
+  },
+  {
+   "document": "DOC-VEI-2936",
+   "scenario": "SC-126",
+   "lien": "documente",
+   "explication": "Accord de 2,5 M$ : des modèles d'IA de prêt non testés pour la discrimination, selon des griefs contestés et non jugés."
   }
  ],
  "acteurs_connaissances": [
