@@ -161,7 +161,8 @@
    "MONDE-2027-01-01-QE7",
    "MONDE-2027-01-01-QE8",
    "MONDE-2027-01-01-QF1",
-   "MONDE-2027-01-01-QF2"
+   "MONDE-2027-01-01-QF2",
+   "MONDE-2027-01-01-QF3"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1465,6 +1466,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 5 h 45)": 46
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QF3",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 6 h)": 36
     }
    }
   ]
@@ -58274,6 +58283,655 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QF2",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2186",
+   "titre": "Understanding Communication Failures in Multi-Agent LLM Systems",
+   "auteurs": [
+    "Priya Pitre",
+    "Jun Hou",
+    "Yi Fang",
+    "Naren Ramakrishnan",
+    "Xuan Wang"
+   ],
+   "institutions": [],
+   "date_publication": "2026-10-23",
+   "url": "https://arxiv.org/abs/2610.32060",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Sans périmètre géographique (bancs d’essai)",
+   "methodologie": "Taxonomie construite à partir de 3 211 trajectoires multi-tours en échec sur plusieurs familles de tâches.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Sur 3 211 trajectoires en échec, les défaillances dominantes portent sur la correction des erreurs et la prise de décision collective plus que sur des erreurs isolées au premier tour. [jugement] Les auteurs recommandent de mieux préserver les avis minoritaires et de vérifier les preuves avant de conclure.",
+   "limites_methodologiques": "Prépublication ; seuls des échecs sont analysés, la fréquence globale d’échec n’est pas donnée dans le résumé.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-024",
+   "statut_acces": "Résumé lu",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2187",
+   "titre": "Corrupting Ties: Investigating Robustness to Bias Injection Across Multi-Agent Network Topologies",
+   "auteurs": [
+    "Cléa Chataigner",
+    "Mina Arzaghi",
+    "Florian Carichon",
+    "Pablo Piantanida",
+    "Golnoosh Farnadi"
+   ],
+   "institutions": [],
+   "date_publication": "2026-11-16",
+   "url": "https://arxiv.org/abs/2611.21804",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Sans périmètre géographique (expériences sur modèles)",
+   "methodologie": "Injection contrôlée de réponses biaisées dans cinq topologies de réseaux d’agents, trois tâches de classification binaire, modèles Qwen et Gemma.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Les réseaux séquentiels s’écartent le plus sous injection de biais, les réseaux entièrement connectés ou maillés moins. [mesuré] Dans un réseau en étoile, corrompre l’agent central a plus d’effet que corrompre un agent périphérique.",
+   "limites_methodologiques": "Prépublication ; trois tâches binaires et deux familles de modèles seulement.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-024",
+   "statut_acces": "Résumé lu",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2188",
+   "titre": "Hivemind: A Federated Protocol for AI-Mediated Tacit Knowledge Sharing in Organisations",
+   "auteurs": [
+    "Srinivasan Sundaresan"
+   ],
+   "institutions": [
+    "Rakuten Group"
+   ],
+   "date_publication": "2026-11-16",
+   "url": "https://arxiv.org/abs/2611.20988",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Organisations (sans pays précisé)",
+   "methodologie": "Recherche par conception : architecture fédérée et démonstrateur de faisabilité.",
+   "population_etudiee": "",
+   "conclusions_principales": "[annoncé] L’auteur propose un protocole par lequel des agents échangent le savoir tacite de leurs utilisateurs, capté pendant le travail assisté par IA. [jugement] Effet non mesuré : la mesure des bénéfices pour l’entreprise reste à faire.",
+   "limites_methodologiques": "Simple démonstrateur, auteur unique, aucun effet mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-141",
+   "statut_acces": "Résumé lu",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2189",
+   "titre": "Data Centers in Space: A Thermal and Energy Assessment of Orbital Computing",
+   "auteurs": [
+    "Tengfei Luo",
+    "Yang Liu",
+    "Seunghyun Moon"
+   ],
+   "institutions": [],
+   "date_publication": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.47950",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Orbite terrestre (basse, héliosynchrone, géostationnaire)",
+   "methodologie": "Évaluation thermique et énergétique par calcul pour une charge informatique de référence de 10 MW.",
+   "population_etudiee": "",
+   "conclusions_principales": "[projeté] Pour 10 MW informatiques, il faudrait environ 9 100 m² de radiateurs, plus de 20 fois la surface de ceux de la Station spatiale internationale. [projeté] En orbite héliosynchrone aube-crépuscule, pour une durée de vie attendue de 5 ans, le seul lancement coûterait 3 à 4 fois le budget annuel d’une installation terrestre comparable à 1 400 $/kg, et 44 à 59 % à 200 $/kg. [jugement] Faisable thermiquement en principe, la praticabilité dépend de technologies de refroidissement et de composants plus légers.",
+   "limites_methodologiques": "Prépublication ; modélisation, pas d’essai en orbite.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-096",
+   "statut_acces": "Résumé lu",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2190",
+   "titre": "The AI tsunami",
+   "auteurs": [
+    "Jim Puckett"
+   ],
+   "institutions": [],
+   "date_publication": "2026-11-19",
+   "url": "https://resource-recycling.com/e-scrap-news-magazine/2026/11/19/the-ai-tsunami/",
+   "doi": "",
+   "type": "article (extrait d’un livre blanc)",
+   "langue": "en",
+   "perimetre_geographique": "Monde",
+   "methodologie": "Extrait abrégé de la première partie d’un livre blanc : masse d’équipements des centres de données par GW et modèle de renouvellement induit des appareils.",
+   "population_etudiee": "",
+   "conclusions_principales": "[projeté] En 2030, 8,6 à 13,1 Mt par an d’équipements électroniques seraient mis au rebut à cause de l’IA. [projeté] Les serveurs et accélérateurs ne représentent que 13 % de l’infrastructure électromécanique d’un centre de données. [projeté] En 2050, 31 à 46 Mt par an seraient attribuables à l’IA, sur 196 à 211 Mt de déchets électroniques.",
+   "limites_methodologiques": "Extrait abrégé et tronqué d’un livre blanc, sans évaluation par les pairs mentionnée ; inclut un effet induit hors centres de données, très dépendant des hypothèses ; 40 à 60 fois plus élevé que la projection académique la plus citée.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-057",
+   "statut_acces": "Extrait lu en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2191",
+   "titre": "Large Language Models and Augmented Democracy",
+   "auteurs": [
+    "Jairo Gudiño-Rosero"
+   ],
+   "institutions": [],
+   "date_publication": "2026-10-03",
+   "url": "https://arxiv.org/abs/2610.04412",
+   "doi": "",
+   "type": "thèse (prépublication)",
+   "langue": "en",
+   "perimetre_geographique": "Brésil, Suisse, Royaume-Uni",
+   "methodologie": "Jumeaux numériques par modèles de langage évalués sur une expérience en ligne (Brésil), des données parlementaires suisses et une expérience délibérative britannique de 2023.",
+   "population_etudiee": "",
+   "conclusions_principales": "[annoncé] La thèse étudie des jumeaux numériques comme intermédiaires de décision collective, dont leur vulnérabilité aux injections d’instructions qui amplifient ou suppriment des opinions. [jugement] Leur usage suppose une représentation fidèle des préférences et une robustesse aux manipulations ; effet non mesuré dans le résumé.",
+   "limites_methodologiques": "Résumé seul, sans résultats chiffrés ; le résumé ne mentionne pas d’assemblées citoyennes tirées au sort.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-077",
+   "statut_acces": "Résumé lu",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2192",
+   "titre": "CorticAll: A Universal Intracortical Decoder For Communication BCIs",
+   "auteurs": [
+    "Michal Olak",
+    "Margarida Sousa",
+    "Tommaso Boccato",
+    "Forough Habibollahi",
+    "Moein Khajehnejad",
+    "Francesco Jamal Sheiban",
+    "Matteo Ferrante"
+   ],
+   "institutions": [],
+   "date_publication": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30820",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Sans périmètre géographique (données de participants implantés)",
+   "methodologie": "Décodeur entraîné sur 11 jeux de données de 7 participants, 4 régions corticales, 4 modalités (173 h).",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Après ajustement, le décodeur commun fait moins d’erreurs que les résultats publiés sur 7 des 8 jeux comparables. [mesuré] Un nouveau participant exige toujours une calibration.",
+   "limites_methodologiques": "Prépublication ; 7 participants ; usage de communication, pas de fusion cerveau-machine.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-037",
+   "statut_acces": "Résumé lu",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2193",
+   "titre": "Agentic Resource Allocation for Batch Multi-Objective Bayesian Optimization in Autonomous Materials Discovery",
+   "auteurs": [
+    "Robert Robinson",
+    "Shakti Prasad Padhy",
+    "Sushant Sinha",
+    "Sk Md Ahnaf Akif Alvi",
+    "Juan Florez Coronel",
+    "Brent Vela",
+    "Trevor Hastings",
+    "Douglas Allaire",
+    "Raymundo Arróyave"
+   ],
+   "institutions": [],
+   "date_publication": "2026-10-02",
+   "url": "https://arxiv.org/abs/2610.04134",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Sans périmètre géographique (bancs d’essai d’alliages)",
+   "methodologie": "Comparaison de stratégies d’allocation, dont deux pilotées par un modèle de langage, sur deux systèmes d’alliages avec coupes de budget ou de délai.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Les stratégies adaptatives pilotées par modèle de langage font mieux qu’une politique mixte fixe en ajustant leur allocation aux contraintes. [jugement] Aucun nouveau matériau n’est annoncé : effet sur la découverte non mesuré.",
+   "limites_methodologiques": "Prépublication ; évaluation de méthode sur banc d’essai.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-083",
+   "statut_acces": "Résumé lu",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2194",
+   "titre": "WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids",
+   "auteurs": [
+    "Lingjun Zhao",
+    "Yanwei Du",
+    "Andrew Li",
+    "Yanyu Zhang",
+    "Patricio Vela",
+    "James Hays",
+    "Lu Gan"
+   ],
+   "institutions": [],
+   "date_publication": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.41737",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Deux entrepôts réels et un jeu de données public",
+   "methodologie": "Jumeau numérique d’entrepôt pour humanoïdes ; reconstruction évaluée sur deux entrepôts, interaction en simulation.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] En simulation, trois interactions d’ajustement réduisent l’erreur de prédiction de 73 % pour la poussée et 58 % pour le transport. [jugement] Les auteurs présentent ces résultats comme préliminaires : le déploiement d’humanoïdes n’est pas démontré.",
+   "limites_methodologiques": "Prépublication ; résultats d’interaction préliminaires et simulés.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-042 | SC-046",
+   "statut_acces": "Résumé lu",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2195",
+   "titre": "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+   "auteurs": [
+    "Thomas Larsen",
+    "Eli Lifland",
+    "Daniel Kokotajlo",
+    "Lukas Finnveden",
+    "Brendan Halstead"
+   ],
+   "institutions": [
+    "AI Futures Project"
+   ],
+   "date_publication": "2026-11-10",
+   "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+   "doi": "",
+   "type": "billet de prévision",
+   "langue": "en",
+   "perimetre_geographique": "Monde (laboratoires d’IA de pointe)",
+   "methodologie": "Prévision subjective appuyée sur plusieurs extrapolations (rythme des capacités, gains déclarés de productivité, niveaux d’automatisation) et sur un rapport de METR.",
+   "population_etudiee": "",
+   "conclusions_principales": "[projeté] Les auteurs placent l’arrivée d’un chercheur en IA surhumain au cours de 2027, sauf ralentissement délibéré. [projeté] Ils estiment à 35-65 % la probabilité qu’une IA capable d’automatiser tout le travail de bureau arrive avant 2028. [jugement] Une partie des extrapolations repose sur des gains auto-déclarés, que les auteurs jugent possiblement trop optimistes.",
+   "limites_methodologiques": "Billet non évalué par les pairs, dernier coauteur (signé « romeo ») omis de la liste, auteurs engagés dans le débat sur la sécurité ; erreurs de modélisation possibles selon eux.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-002 | SC-010",
+   "statut_acces": "Début du billet lu (résumé et synthèse)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2196",
+   "titre": "When the waters rise, can AI deliver reliable flood warnings?",
+   "auteurs": [
+    "Hezron Ochiel"
+   ],
+   "institutions": [
+    "Hezron Insights"
+   ],
+   "date_publication": "2026-11-20",
+   "url": "https://mg.co.za/thought-leader/2026-11-19-when-the-waters-rise-can-ai-deliver/",
+   "doi": "",
+   "type": "tribune présentant une étude exploratoire",
+   "langue": "en",
+   "perimetre_geographique": "Kenya, Mozambique, Ghana, Malawi, Nigeria, Tanzanie",
+   "methodologie": "36 réponses d'assistants d'IA générative à des demandes urgentes de consignes en cas d'inondation.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Sur 36 réponses, la plupart des systèmes donnaient de bons premiers gestes. [mesuré] Certains ne savaient pas dire si une alerte était en cours, qui l'avait émise, quelle zone elle couvrait ou quand elle expirait.",
+   "limites_methodologiques": "Petite étude exploratoire, tests inégaux selon les plateformes, auto-publiée, non relue par des pairs ; datée du 19 novembre dans l'adresse, affichée le 20.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-078",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2197",
+   "titre": "AI-Enabled Weather Forecasting Reaches Millions of New Farmers in India",
+   "auteurs": [],
+   "institutions": [
+    "CEGA (UC Berkeley)",
+    "Precision Development",
+    "J-PAL"
+   ],
+   "date_publication": "2026-03-16",
+   "url": "https://cega.berkeley.edu/feature/ai-enabled-weather-forecasting-reaches-millions-of-new-farmers-in-india/",
+   "doi": "",
+   "type": "article d'un centre de recherche",
+   "langue": "en",
+   "perimetre_geographique": "Inde",
+   "methodologie": "Rappel d'un essai randomisé de 2022 (environ 250 villages du Telangana) et description du déploiement ultérieur de prévisions fondées sur l'IA.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Dans l'essai de 2022, les agriculteurs recevant une prévision saisonnière de mousson ont ajusté surfaces, cultures et intrants, avec une hausse de la consommation alimentaire par personne. [annoncé] Des prévisions s'appuyant sur des modèles d'IA ont été envoyées par SMS à 38 millions d'agriculteurs. Effet non mesuré pour ce déploiement.",
+   "limites_methodologiques": "La page ne dit pas que la prévision testée en 2022 était produite par IA : son effet ne se transpose pas directement au déploiement. Aucun ordre de grandeur des effets.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-085 | SC-116",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2198",
+   "titre": "Benchmarking Automatic Speech Recognition for Indian Languages in Agricultural Contexts",
+   "auteurs": [
+    "Chandrashekar M S",
+    "Vineet Singh",
+    "Lakshmi Pedapudi"
+   ],
+   "institutions": [],
+   "date_publication": "2026-01-31",
+   "url": "https://arxiv.org/abs/2602.03868",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Inde (hindi, télougou, odia)",
+   "methodologie": "Évaluation de jusqu'à 10 modèles de reconnaissance vocale sur 10 934 enregistrements agricoles.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Le hindi obtient le meilleur taux d'erreur sur les mots, 16,2 %. [mesuré] En odia, le meilleur taux d'erreur atteint 35,1 %, et seulement avec séparation des locuteurs. Effet non mesuré sur les agriculteurs.",
+   "limites_methodologiques": "Résumé seul ; porte sur la transcription, pas sur le conseil rendu.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-135",
+   "statut_acces": "Résumé lu",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2199",
+   "titre": "Can better poverty prediction lead to better social protection?",
+   "auteurs": [
+    "Dyah Pritadrajati"
+   ],
+   "institutions": [
+    "Development Policy Centre"
+   ],
+   "date_publication": "2026-11-02",
+   "url": "https://devpolicy.org/can-better-poverty-prediction-lead-to-better-social-protection-20261102/",
+   "doi": "",
+   "type": "billet d'analyse",
+   "langue": "en",
+   "perimetre_geographique": "Togo, Bangladesh, Indonésie, Uruguay",
+   "methodologie": "Synthèse d'études sur le ciblage des aides par apprentissage automatique et sur les réactions aux règles d'éligibilité.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Au Togo, programme rural, le ciblage par apprentissage automatique a identifié 47% des pauvres contre 33% avec le ciblage géographique. [mesuré] Au Bangladesh, le ciblage par téléphone a identifié 32% des ménages les plus pauvres contre 52% avec un test indirect de ressources. [jugement] Une précision plus élevée ne suffit pas à établir une meilleure protection sociale.",
+   "limites_methodologiques": "Source secondaire ; les études citées sont antérieures (pandémie, document de 2025) et n'ont pas été relues ici.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-116 | SC-135",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2200",
+   "titre": "Small AI, big learning possibilities",
+   "auteurs": [],
+   "institutions": [
+    "Banque mondiale"
+   ],
+   "date_publication": "2026-10-02",
+   "url": "https://www.worldbank.org/en/news/feature/2026/10/02/small-ai-big-learning-possibilities",
+   "doi": "",
+   "type": "reportage institutionnel",
+   "langue": "en",
+   "perimetre_geographique": "Éthiopie, Pérou",
+   "methodologie": "Description de pilotes d'outils d'IA pour enseignants et élèves, avec premiers retours.",
+   "population_etudiee": "",
+   "conclusions_principales": "[annoncé] AI-Coach a été testé avec près de 350 enseignants éthiopiens. [déclaratif] Près de neuf élèves péruviens sur dix à qui le conseiller d'orientation par IA a été proposé l'utilisent. [déclaratif] Des résultats préliminaires suggèrent une meilleure connaissance des salaires des diplômes techniques. Effet non mesuré sur les apprentissages.",
+   "limites_methodologiques": "Communication du financeur ; résultats préliminaires, sans protocole ni tailles d'effet ; date tirée de l'adresse (la page porte aussi le 21 octobre).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-080",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2201",
+   "titre": "Fine-Tuning and Evaluating Conversational AI for Agricultural Advisory",
+   "auteurs": [
+    "Sanyam Singh",
+    "Naga Ganesh",
+    "Vineet Singh",
+    "Lakshmi Pedapudi",
+    "Ritesh Kumar",
+    "SSP Jyothi",
+    "Archana Karanam",
+    "Waseem Pasha",
+    "Ekta Kumari",
+    "C. Yashoda",
+    "Mettu Vijaya Rekha Reddy",
+    "Shesha Phani Debbesa",
+    "Chandan Dash"
+   ],
+   "institutions": [],
+   "date_publication": "2026-02-06",
+   "url": "https://arxiv.org/abs/2603.03294",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Inde (Bihar)",
+   "methodologie": "Évaluation hors terrain : vérification fait par fait des réponses contre une référence validée par des experts.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Les modèles non adaptés donnent des recommandations non étayées et des conseils génériques ; le réglage fin sur des données validées améliore nettement le rappel des faits. Effet non mesuré sur les agriculteurs.",
+   "limites_methodologiques": "Résumé seul ; évaluation par les concepteurs ; aucun chiffre dans le résumé.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-085",
+   "statut_acces": "Résumé lu",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2202",
+   "titre": "公司成立AI部门后辞退员工，法院：辞退行为违法！",
+   "auteurs": [],
+   "institutions": [
+    "京报网 (Beijing Daily)",
+    "北京市第三中级人民法院"
+   ],
+   "date_publication": "2026-12-22",
+   "url": "https://news.bjd.com.cn/2026/12/22/12077006.shtml",
+   "doi": "",
+   "type": "Décision de justice (compte rendu de presse)",
+   "langue": "zh",
+   "perimetre_geographique": "Chine (Pékin)",
+   "methodologie": "Compte rendu de presse d'un arrêt d'appel du 3e tribunal intermédiaire de Pékin.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] La cour d'appel a jugé illégale la rupture du contrat d'une testeuse de logiciels après la création d'un service d'IA et a confirmé le jugement ordonnant la poursuite du contrat. [jugement] Selon la cour, le passage à l'IA est une décision de gestion : l'entreprise ne peut pas reporter sur le salarié le risque du changement technique.",
+   "limites_methodologiques": "Un seul litige ; texte de l'arrêt non consulté. Effet sur l'emploi non mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2203",
+   "titre": "Governor Hochul Signs Anti-Waiver of Employment Rights Act and Wage Payment Integrity Act, Vetoes AI Reporting and 'Ghost Jobs' Bills",
+   "auteurs": [],
+   "institutions": [
+    "Thompson Coburn LLP"
+   ],
+   "date_publication": "2026-12-22",
+   "url": "https://www.thompsoncoburn.com/insights/governor-hochul-signs-anti-waiver-of-employment-rights-act-and-wage-payment-integrity-act-vetoes-ai-reporting-and-ghost-jobs-bills/",
+   "doi": "",
+   "type": "Analyse juridique (veto d'un projet de loi)",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (État de New York)",
+   "methodologie": "Note de cabinet d'avocats sur les décisions de la gouverneure du 19 décembre 2026.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Le 19 décembre 2026, la gouverneure de New York a opposé son veto au texte A9581-B/S8706-B, qui aurait obligé les entreprises cotées ou de plus de 50 salariés à déclarer chaque année les effets de l'IA sur l'emploi. [déclaratif] Elle invoque la charge pesant sur des dizaines de milliers d'entreprises. [mesuré] La question sur l'automatisation ajoutée en mars 2025 aux déclarations de licenciements collectifs (WARN) reste en place.",
+   "limites_methodologiques": "Source secondaire ; message de veto officiel non lu. Effet non mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2204",
+   "titre": "City of Long Beach Reaches Tentative Three-Year Labor Agreement with IAM",
+   "auteurs": [],
+   "institutions": [
+    "City of Long Beach"
+   ],
+   "date_publication": "2026-12-08",
+   "url": "https://longbeach.gov/press-releases/city-of-long-beach-reaches-tentative-three-year-labor-agreement-with-iam/",
+   "doi": "",
+   "type": "Communiqué officiel (accord collectif)",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (Long Beach, Californie)",
+   "methodologie": "Communiqué de l'employeur public présentant l'accord avant le vote du conseil municipal.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Les membres du syndicat IAM ont ratifié le 23 octobre 2026 un accord de trois ans (1er octobre 2026 au 30 septembre 2029). [annoncé] L'accord prévoit des protections des salariés face aux effets raisonnablement prévisibles de l'IA et des technologies automatisées.",
+   "limites_methodologiques": "Communiqué antérieur au vote du conseil municipal ; texte de l’accord non lu. Effet non mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2205",
+   "titre": "State, union reach multiyear deal to increase wages, protect workers from AI",
+   "auteurs": [
+    "Danielle J. Brown"
+   ],
+   "institutions": [
+    "Maryland Matters"
+   ],
+   "date_publication": "2026-12-31",
+   "url": "https://marylandmatters.org/2026/12/31/state-union-reach-multiyear-deal-to-increase-wages-protect-workers-from-ai/",
+   "doi": "",
+   "type": "Article de presse (accord de principe)",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (Maryland)",
+   "methodologie": "Article fondé sur les annonces du syndicat AFSCME et du gouverneur.",
+   "population_etudiee": "",
+   "conclusions_principales": "[annoncé] L'État du Maryland et l'AFSCME annoncent un accord de principe de trois ans, à ratifier par les 25 000 agents représentés. [annoncé] Il limiterait la « surveillance par IA » des agents, protégerait leur image et créerait un comité paritaire sur l'IA pour tout l'État.",
+   "limites_methodologiques": "Accord non ratifié, texte non publié dans l'article. Effet non mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-067",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2206",
+   "titre": "Korean Metal Workers' Union Makes Employers Agree Before AI Comes In",
+   "auteurs": [],
+   "institutions": [
+    "Pebblous"
+   ],
+   "date_publication": "2026-10-29",
+   "url": "https://blog.pebblous.ai/blog/metal-union-ai-prior-agreement-clause/en/",
+   "doi": "",
+   "type": "Article de blog d'entreprise (accord de branche)",
+   "langue": "en",
+   "perimetre_geographique": "Corée du Sud (métallurgie)",
+   "methodologie": "Synthèse de la presse coréenne et comparaison avec la loi-cadre sur l'IA.",
+   "population_etudiee": "",
+   "conclusions_principales": "[mesuré] Le 27 octobre 2026, le syndicat des métallurgistes et l'association patronale ont signé un accord de branche avec une clause IA applicable à 69 entreprises. [mesuré] La clause impose d'informer le syndicat, d'examiner conjointement les effets s'il le demande et de convenir de mesures avant d'introduire l'IA. [mesuré] L'ensemble du résultat de la négociation, clause IA comprise, a été ratifié à 86,4 %.",
+   "limites_methodologiques": "Source secondaire non officielle (blog d'entreprise) ; texte de l'accord non lu. Effet non mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "Page lue en entier",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QF3",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -89389,6 +90047,156 @@
    "scenario": "SC-129",
    "lien": "renforce",
    "explication": "Pas de rupture nette de l'emploi juridique."
+  },
+  {
+   "document": "DOC-VEI-2186",
+   "scenario": "SC-024",
+   "lien": "nuance",
+   "explication": "La mise en réseau d’agents introduit ses propres défaillances collectives : l’intelligence du réseau n’est pas acquise."
+  },
+  {
+   "document": "DOC-VEI-2187",
+   "scenario": "SC-024",
+   "lien": "nuance",
+   "explication": "La topologie du réseau d’agents conditionne la propagation des biais."
+  },
+  {
+   "document": "DOC-VEI-2188",
+   "scenario": "SC-141",
+   "lien": "documente",
+   "explication": "Propose un mécanisme pour rendre explicite et partageable le savoir métier, sans preuve de bénéfice."
+  },
+  {
+   "document": "DOC-VEI-2189",
+   "scenario": "SC-096",
+   "lien": "nuance",
+   "explication": "Une première activité industrielle spatiale envisagée bute sur la masse et le coût de lancement."
+  },
+  {
+   "document": "DOC-VEI-2190",
+   "scenario": "SC-057",
+   "lien": "nuance",
+   "explication": "Le flux de matériel à recycler lié à l’IA pourrait être bien supérieur aux estimations antérieures."
+  },
+  {
+   "document": "DOC-VEI-2191",
+   "scenario": "SC-077",
+   "lien": "nuance",
+   "explication": "La délibération médiée par IA ouvre une voie voisine des assemblées citoyennes, avec un risque de manipulation."
+  },
+  {
+   "document": "DOC-VEI-2192",
+   "scenario": "SC-037",
+   "lien": "nuance",
+   "explication": "Progrès réel du décodage implanté, mais limité à la communication et à calibrer pour chaque personne : loin d’une fusion."
+  },
+  {
+   "document": "DOC-VEI-2193",
+   "scenario": "SC-083",
+   "lien": "documente",
+   "explication": "Brique de pilotage pour laboratoires autonomes de matériaux, sans découverte démontrée."
+  },
+  {
+   "document": "DOC-VEI-2194",
+   "scenario": "SC-042",
+   "lien": "nuance",
+   "explication": "L’IA physique en entrepôt en est encore à fiabiliser la physique des jumeaux numériques."
+  },
+  {
+   "document": "DOC-VEI-2194",
+   "scenario": "SC-046",
+   "lien": "documente",
+   "explication": "Travaux préparatoires aux humanoïdes en logistique."
+  },
+  {
+   "document": "DOC-VEI-2195",
+   "scenario": "SC-002",
+   "lien": "renforce",
+   "explication": "Prévision plus précoce que l’AGI 2029 de Kurzweil."
+  },
+  {
+   "document": "DOC-VEI-2195",
+   "scenario": "SC-010",
+   "lien": "fragilise",
+   "explication": "Les auteurs lisent les données récentes comme une accélération, non un ralentissement."
+  },
+  {
+   "document": "DOC-VEI-2196",
+   "scenario": "SC-078",
+   "lien": "nuance",
+   "explication": "Des alertes anciennes ou saisonnières peuvent être prises pour une alerte locale en cours."
+  },
+  {
+   "document": "DOC-VEI-2197",
+   "scenario": "SC-116",
+   "lien": "nuance",
+   "explication": "L'information météo change les décisions paysannes, mais la preuve précède le modèle d'IA."
+  },
+  {
+   "document": "DOC-VEI-2197",
+   "scenario": "SC-085",
+   "lien": "documente",
+   "explication": "Diffusion à grande échelle de prévisions utiles aux semis."
+  },
+  {
+   "document": "DOC-VEI-2198",
+   "scenario": "SC-135",
+   "lien": "documente",
+   "explication": "Les services vocaux de conseil marchent inégalement selon la langue."
+  },
+  {
+   "document": "DOC-VEI-2199",
+   "scenario": "SC-135",
+   "lien": "nuance",
+   "explication": "Le gain dépend de la référence : mieux que la géographie, moins bien qu'une enquête auprès des ménages."
+  },
+  {
+   "document": "DOC-VEI-2199",
+   "scenario": "SC-116",
+   "lien": "nuance",
+   "explication": "Les ménages sans téléphone ou sans données restent exclus."
+  },
+  {
+   "document": "DOC-VEI-2200",
+   "scenario": "SC-080",
+   "lien": "documente",
+   "explication": "Pilotes publics d'accompagnement par IA des enseignants et des élèves."
+  },
+  {
+   "document": "DOC-VEI-2201",
+   "scenario": "SC-085",
+   "lien": "nuance",
+   "explication": "Le conseil agricole par IA demande une base de faits validée localement."
+  },
+  {
+   "document": "DOC-VEI-2202",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Un juge encadre le choix de remplacer un poste par l'IA."
+  },
+  {
+   "document": "DOC-VEI-2203",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Choix politique de ne pas imposer la mesure des effets de l'IA sur l'emploi."
+  },
+  {
+   "document": "DOC-VEI-2204",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "L'usage de l'IA devient un objet de négociation collective."
+  },
+  {
+   "document": "DOC-VEI-2205",
+   "scenario": "SC-067",
+   "lien": "nuance",
+   "explication": "La négociation vise à limiter la surveillance par IA."
+  },
+  {
+   "document": "DOC-VEI-2206",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Le déploiement de l'IA est soumis à un accord social."
   }
  ],
  "acteurs_connaissances": [
@@ -105374,6 +106182,36 @@
    "valeur": "",
    "passage": "Public figures exist on the electricity usage of 44 centers and the water usage of 47",
    "explication": "L'obligation européenne de déclarer existe mais est peu suivie ; elle vise les centres, pas les fournisseurs d'IA.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2204",
+   "evenement": "EVT-EMP-B3",
+   "lien": "documente",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Members of the IAM voted and confirmed ratification of the agreement on Oct. 23, 2026.",
+   "explication": "Accord collectif liant l'usage de l'IA à des protections.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2205",
+   "evenement": "EVT-EMP-B3",
+   "lien": "documente",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "The contract must still be ratified by the 25,000 state workers the union represents.",
+   "explication": "Accord de principe comportant des engagements sur l'IA.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2206",
+   "evenement": "EVT-EMP-B3",
+   "lien": "documente",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "It applies to the 69 member companies of the employers' association.",
+   "explication": "Accord de branche conditionnant l'IA à des mesures d'emploi et de formation.",
    "date": "2027-01-01"
   }
  ],
