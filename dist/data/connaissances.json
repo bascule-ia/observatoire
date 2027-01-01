@@ -206,7 +206,8 @@
    "MONDE-2027-01-01-QS11",
    "MONDE-2027-01-01-QS12",
    "MONDE-2027-01-01-QS13",
-   "MONDE-2027-01-01-QS15"
+   "MONDE-2027-01-01-QS15",
+   "MONDE-2027-01-01-QS16"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1870,6 +1871,14 @@
     "objet": "Lot du 1/01/2027 : documents déjà en base reliés à des scénarios.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 17 h 30)": 0
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QS16",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 17 h 40)": 6
     }
    }
   ]
@@ -68254,6 +68263,77 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QS13",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2521",
+   "titre": "Réseau PJM (États-Unis) : l'enchère de capacité 2029/2030 manque de 16 313 MW la cible de fiabilité, au prix plafond, avec une demande portée surtout par les centres de données",
+   "auteurs": [
+    "PJM Interconnection"
+   ],
+   "institutions": [
+    "PJM Interconnection"
+   ],
+   "date_publication": "2026-12-22",
+   "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+   "doi": "",
+   "type": "communiqué de résultats d'enchère",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (13 États et district de Columbia)",
+   "methodologie": "Résultats de l'enchère de capacité (Base Residual Auction) 2029/2030 publiés par le gestionnaire du réseau.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait observé] L'enchère a retenu 131 466 MW de capacité, au prix plafond fédéral de 337,83 $/MW-jour. [fait observé] La capacité acquise est inférieure de 16 313 MW à l'exigence de fiabilité, contre environ 6 800 et 6 500 MW aux deux enchères précédentes. [estimation] La pointe prévue pour 2029/2030 est de 171 916 MW, environ 6 000 MW de plus que la prévision utilisée à l'enchère précédente. [déclaré] PJM attribue la hausse de la demande principalement, mais pas entièrement, au développement des centres de données. [non mesuré] La part due à l'IA et l'effet sur les factures des ménages.",
+   "limites_methodologiques": "Centres de données et IA ne se confondent pas. Manque projeté pour 2029/2030, pas une coupure constatée. D'autres causes sont citées par PJM (offre en baisse, plafond de prix, accréditation). PJM est partie prenante. Le prix de capacité ne se transmet pas mécaniquement aux factures.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-055",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QS16",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2522",
+   "titre": "Calcul différentiel à l'université : les étudiants utilisant un agent d'IA lié au cours notent 8,6 points de plus, mais l'IA n'a pas été tirée au sort",
+   "auteurs": [
+    "Juan B. Gutiérrez",
+    "Reza Aghayan",
+    "Armando Arciniega",
+    "Zhiyuan Jia",
+    "Floran Kacaku",
+    "Cody Olsen",
+    "Jose Palacios",
+    "Ramon Perez",
+    "Cynthia Roberts",
+    "Darlene Roebuck",
+    "Matthew Schurmann",
+    "Tong Wu"
+   ],
+   "institutions": [
+    "University of Texas at San Antonio"
+   ],
+   "date_publication": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.41723",
+   "doi": "",
+   "type": "prépublication (quasi-expérience)",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (une université publique)",
+   "methodologie": "Analyse rétrospective de quatre cours de mathématiques d'entrée, automne 2026 : 15 sections (648 étudiants) choisies par les enseignants avec la plateforme ALICE, comparées à des sections des mêmes enseignants.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait observé] 42 % des 648 étudiants des sections équipées ont utilisé l'IA. [estimation] Les utilisateurs notent 8,6 points de plus en fin de semestre que des étudiants comparables au premier examen (association, usage non assigné). [estimation] Les sections entières notent environ six points de plus à l'examen final (près de 0,2 écart-type) ; l'intervalle atteint zéro si l'unité est l'enseignant. [estimation] La baisse des abandons ou notes D/F par section n'est pas distinguable de zéro. [non mesuré] Un effet causal et l'apprentissage durable.",
+   "limites_methodologiques": "Observationnel : utilisateurs déjà en avance au premier examen et plus assidus ; sections choisies et examens notés par les enseignants ; prépublication non relue ; le premier auteur a conçu le cadre évalué.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-080",
+   "statut_acces": "acquis en partie",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QS16",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -101745,6 +101825,18 @@
    "scenario": "SC-107",
    "lien": "nuance",
    "explication": "Le Royaume-Uni repousse à l'automne 2027 le plan d'effectifs de sa fonction publique pour le retravailler avec un plan sur la technologie et l'IA : un cas où la décision attend au lieu d'être prise sur d'anciens repères ; l'IA n'est qu'une des raisons citées et le texte ne dit pas que les hypothèses du plan étaient devenues fausses."
+  },
+  {
+   "document": "DOC-VEI-2521",
+   "scenario": "SC-055",
+   "lien": "renforce",
+   "explication": "Sur le premier grand marché de capacité américain, l'offre ne suit pas la demande prévue, portée surtout par les centres de données : l'électricité devient une contrainte (projection à 2029/2030, centres de données et pas seulement IA)."
+  },
+  {
+   "document": "DOC-VEI-2522",
+   "scenario": "SC-080",
+   "lien": "nuance",
+   "explication": "Un tutorat par agent lié au cours va avec de meilleures notes, mais moins de la moitié des étudiants s'en servent et le lien causal n'est pas établi."
   }
  ],
  "acteurs_connaissances": [
