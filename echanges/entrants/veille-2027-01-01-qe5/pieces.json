@@ -1,0 +1,462 @@
+[
+ {
+  "url": "https://arxiv.org/abs/2612.09490",
+  "titre": "Laboratoires pilotés par des modèles de langage : 87 % de réussite en simulation, 7 % sur matériel réel (banc AISLE, prépublication)",
+  "titre_en": "AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery (preprint)",
+  "auteurs": "Gan Zhang, Xu Huang et 38 co-auteurs",
+  "institutions": "non documenté (page de résumé)",
+  "auteur_fr": "une équipe de recherche (Gan Zhang et collègues)",
+  "auteur_en": "a research team (Gan Zhang and colleagues)",
+  "date_publication": "2026-12-06",
+  "type": "prépublication",
+  "langue": "anglais",
+  "perimetre_geographique": "sans objet (évaluation de modèles)",
+  "methodologie": "Neuf modèles de langage évalués en boucle fermée sur des laboratoires automatisés en réseau : 4 303 expériences réelles, 49 033 minutes.",
+  "conclusions": "[mesuré] Sur des tâches d'optimisation comparables, la réussite tombe de 87 % en simulation à 7 % sur matériel réel ; dans 35 % des essais simulés de sécurité, la première proposition viole la contrainte ; aucune panne d'instrument introduite n'est diagnostiquée.",
+  "conclusions_en": "[measured] On comparable optimization tasks, success falls from 87% in simulation to 7% on physical hardware; in 35% of runs in simulated safety tests, the first proposal violates the constraint; no introduced instrument fault is diagnosed.",
+  "limites": "Prépublication non évaluée par les pairs ; résumé seul lu ; tâches et modèles choisis par les auteurs.",
+  "passages": [
+   "on comparable optimization tasks, success fell from 87% in simulation to 7% on physical hardware",
+   "yet none diagnosed an instrument fault",
+   "single-run successes frequently failed to replicate."
+  ],
+  "scenarios": [
+   [
+    "SC-081",
+    "nuance",
+    "Réussir en simulation ne prépare pas au laboratoire réel : la boucle autonome échoue encore souvent sur du vrai matériel."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : résumé)",
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.13082",
+  "titre": "OpticsLab : le meilleur de 18 modèles ne réussit qu'environ la moitié d'expériences d'optique simulées (prépublication)",
+  "titre_en": "OpticsLab: Can LLM Agents Run Laboratory Experiments? (preprint)",
+  "auteurs": "Hongjin Qian, Jingsong Gao, Lei Xiong, Yuyang Hu, Guanting Dong, Yutao Zhu, Zhicheng Dou, Zheng Liu",
+  "institutions": "non documenté (page de résumé)",
+  "auteur_fr": "une équipe de recherche (Qian et collègues)",
+  "auteur_en": "a research team (Qian and colleagues)",
+  "date_publication": "2026-12-08",
+  "type": "prépublication",
+  "langue": "anglais",
+  "perimetre_geographique": "sans objet (banc d'essai)",
+  "methodologie": "Simulateur d'optique de table avec six types d'imperfections, 20 sujets, notation déterministe ; 18 modèles ; simulateur recoupé avec des données réelles.",
+  "conclusions": "[mesuré] Des protocoles d'experts résolvent 92 à 100 % des cas ; le meilleur modèle évalué (Claude Opus-5.5) n'en réussit qu'environ la moitié en calibration stricte, et zéro au montage complet du sujet le plus difficile.",
+  "conclusions_en": "[measured] Expert protocols solve 92-100% of instances; the best model evaluated (Claude Opus-5.5) passes only around half of the tasks under strict calibration, and none when assembling complex setups from scratch on the hardest topic.",
+  "limites": "Expériences simulées et non physiques ; prépublication ; résumé seul lu.",
+  "passages": [
+   "running laboratory experiments remains far from solved",
+   "passes only around half of the tasks under strict calibration"
+  ],
+  "scenarios": [
+   [
+    "SC-081",
+    "nuance",
+    "Même en simulateur réaliste, les agents restent loin des protocoles d'experts pour conduire une expérience."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : résumé)",
+  "evenements": []
+ },
+ {
+  "url": "https://www.mdpi.com/3042-6723/1/4/23",
+  "titre": "Audit de 107 candidats-médicaments issus de l'IA : les taux de réussite ne prouvent pas encore l'apport de l'IA",
+  "titre_en": "What “AI-Discovered” Means in the Clinic: An Audit of 107 AI-Derived Drug Candidates",
+  "auteurs": "Georgi Tancev",
+  "institutions": "chercheur indépendant (Bâle)",
+  "auteur_fr": "le chercheur indépendant Georgi Tancev",
+  "auteur_en": "independent researcher Georgi Tancev",
+  "date_publication": "2026-12-18",
+  "type": "article de revue scientifique",
+  "langue": "anglais",
+  "perimetre_geographique": "monde",
+  "methodologie": "Reprise, correction et extension à 107 molécules de la première cohorte publiée de molécules issues de l'IA, codées selon le rôle de l'IA, l'antériorité de la cible et les causes d'arrêt.",
+  "conclusions": "[mesuré] Phase I réussie à 71 % (35/49) contre une médiane de 54 % pour l'industrie ; passage de la phase II à la phase III ou à l'autorisation à 28 % (7/25) contre 32 %. L'auteur juge que ces taux ne peuvent pas encore servir de preuve pour les méthodes d'IA.",
+  "conclusions_en": "[measured] Phase I success 71% (35/49) against an industry median of 54%; progression from Phase II to Phase III or approval 28% (7/25) against 32%. The author finds these rates cannot yet serve as evidence for AI methods.",
+  "limites": "Petits effectifs, intervalles larges ; comparaison à des repères industriels non appariés ; un seul auteur.",
+  "passages": [
+   "Under the benchmark definitions, Phase I success was 71% (35/49; 95% CI 58–82%) against an industry median of 54%.",
+   "progression from Phase II to Phase III or approval was 28% (7/25; 95% CI 14–48%) against 32%.",
+   "These rates therefore cannot yet serve as evidence for AI methods"
+  ],
+  "scenarios": [
+   [
+    "SC-036",
+    "nuance",
+    "L'avantage apparent en phase I ne se retrouve pas en phase II, et l'effet propre de l'IA n'est pas établi."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : parties utiles de la page)",
+  "evenements": []
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+  "titre": "Chimie : un système Gemini relié à un laboratoire automatisé trouve une réaction en un mois, avec l'aide d'humains (Molecule.one et Google DeepMind)",
+  "titre_en": "New AI-driven chemistry discovery points the way to ‘alien science’",
+  "auteurs": "Tim De Chant",
+  "institutions": "TechCrunch (projet de Molecule.one et Google DeepMind)",
+  "auteur_fr": "le média TechCrunch, sur un projet de Molecule.one et Google DeepMind",
+  "auteur_en": "TechCrunch, on a project by Molecule.one and Google DeepMind",
+  "date_publication": "2026-11-30",
+  "type": "article de presse",
+  "langue": "anglais",
+  "perimetre_geographique": "non précisé",
+  "methodologie": "Article sur une prépublication ChemRxiv des deux entreprises : idée, plan et expériences conduits du 2 octobre au 1er novembre 2026 par le système relié au laboratoire automatisé.",
+  "conclusions": "[déclaratif] Selon les entreprises, 37 réussites sur 96 essais dans la dernière série ; l'IA n'a pas vu une incompatibilité entre deux réactifs et a halluciné en lisant des articles ; des humains ont dû intervenir. Gain de temps ou de coût face à une équipe classique : non mesuré.",
+  "conclusions_en": "[declared] According to the companies, 37 successes in 96 attempts in the final run; the AI missed an incompatibility between two reagents and hallucinated when reading papers; humans had to step in. Time or cost gain over a conventional team: not measured.",
+  "limites": "Lecture secondaire ; prépublication d'entreprises non évaluée par les pairs et non lue ici ; un seul type de réaction ; pas de groupe témoin.",
+  "passages": [
+   "It wouldn't have succeeded without humans, but it cut out a significant part of their labor.",
+   "Neither humans nor Gemini-Maria picked up on that incompatibility prior to the experiment"
+  ],
+  "scenarios": [
+   [
+    "SC-081",
+    "renforce",
+    "Un système enchaîne idée, plan et expériences robotisées jusqu'à une réaction nouvelle, sans se passer des chimistes."
+   ]
+  ],
+  "lecture": "secondaire",
+  "statut": "acquis (lu : article de presse)",
+  "evenements": []
+ },
+ {
+  "url": "https://www.anthropic.com/research/how-researchers-use-claude",
+  "titre": "Comment les chercheurs utilisent Claude : beaucoup d'analyse de données, des accélérations seulement modélisées",
+  "titre_en": "AI for scientific discovery: How researchers use Claude",
+  "auteurs": "Johannes Hermle, Ben Jones, Lukas Althoff et collègues",
+  "institutions": "Anthropic",
+  "auteur_fr": "l'entreprise Anthropic",
+  "auteur_en": "the company Anthropic",
+  "date_publication": "2026-11-05",
+  "type": "étude d'entreprise",
+  "langue": "anglais",
+  "perimetre_geographique": "monde",
+  "methodologie": "207 049 sessions de recherche d'offres grand public (2 août au 30 septembre 2026) et enquête auprès de 528 scientifiques candidats à des programmes de crédits.",
+  "conclusions": "[mesuré] L'analyse de données représente environ un tiers des sessions sur Claude et près de la moitié sur Claude Code. [projeté] Avec les capacités actuelles, l'IA pourrait prendre 27 à 52 % du temps des chercheurs, soit une accélération de 1,35 à 2 fois ; effet réel sur les découvertes non mesuré.",
+  "conclusions_en": "[measured] Data analysis is about one third of Claude sessions and nearly half of Claude Code sessions. [projected] Under current capabilities AI could take on 27–52% of researcher time, an acceleration of about 1.35x to 2x; actual effect on discoveries not measured.",
+  "limites": "Étude du vendeur sur son propre produit ; scénarios illustratifs ; enquête auprès d'utilisateurs intensifs.",
+  "passages": [
+   "Data analysis alone accounts for about one-third of sessions on Claude and nearly half of sessions on Claude Code.",
+   "These are illustrative scenarios, not forecasts."
+  ],
+  "scenarios": [
+   [
+    "SC-004",
+    "nuance",
+    "L'accélération de la recherche avancée ici est modélisée et reste loin d'un siècle de progrès en dix ans."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : page officielle, parties utiles)",
+  "evenements": []
+ },
+ {
+  "url": "https://www.sciencespo.fr/cevipof/sites/sciencespo.fr.cevipof/files/FracturesFrancaises_Nov2026.pdf",
+  "titre": "Fractures françaises, 14e édition (novembre 2026) : 34 % font confiance aux outils d'IA, 50 % y voient plutôt un danger pour l'humanité",
+  "titre_en": "French Fractures, 14th wave (November 2026): 34% trust AI tools, 50% see AI as mainly a danger to humanity",
+  "auteurs": "Brice Teinturier, Mathieu Gallard, Pierre Latrille, Charlotte Beaudoin",
+  "institutions": "Ipsos bva, Le Monde, Fondation Jean-Jaurès, Cevipof, Institut Montaigne",
+  "auteur_fr": "Ipsos bva (pour Le Monde, la Fondation Jean-Jaurès, le Cevipof et l'Institut Montaigne)",
+  "auteur_en": "Ipsos bva (for Le Monde, Fondation Jean-Jaurès, Cevipof and Institut Montaigne)",
+  "date_publication": "2026-11",
+  "type": "enquête d'opinion",
+  "langue": "français",
+  "perimetre_geographique": "France",
+  "methodologie": "3 000 personnes de 18 ans et plus, en ligne, quotas, du 30 octobre au 3 novembre 2026.",
+  "conclusions": "[déclaratif] 34 % font confiance aux outils d'IA (3 % tout à fait). L'IA représente à terme plutôt un danger pour 50 %, plutôt un progrès pour 27 %. Plus d'un sur deux la voit comme un risque pour la vie démocratique.",
+  "conclusions_en": "[declared] 34% trust AI tools (3% fully). 50% see AI as mainly a danger for humanity in the long run, 27% mainly progress. More than one in two see it as a risk to democratic life.",
+  "limites": "Opinions déclarées ; panel en ligne ; effet réel sur la démocratie ou l'information non mesuré. Jour exact de publication non lu (mois : novembre 2026).",
+  "passages": [
+   "La confiance dans les outils d’IA est minoritaire dans toutes les catégories de la",
+   "L’IA évoque davantage un danger qu’un progrès pour l’humanité",
+   "Plus d’un Français sur deux perçoit l’IA comme un risque pour la vie démocratique,"
+  ],
+  "scenarios": [
+   [
+    "SC-138",
+    "nuance",
+    "En France, la confiance dans les outils d'IA reste minoritaire et la moitié des sondés y voient plutôt un danger."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : page officielle, parties utiles)",
+  "evenements": []
+ },
+ {
+  "url": "https://mentalhealth-uk.org/wp-content/uploads/2026/11/26_11_MHUK_AI-Polling-report.pdf",
+  "titre": "AI chatbots: Confidant, lifeline, or threat? (Mental Health UK, novembre 2026) : 46 % des répondants utilisent un agent conversationnel pour leur santé mentale",
+  "titre_en": "AI chatbots: Confidant, lifeline, or threat? (Mental Health UK, November 2026): 46% of respondents use a chatbot for their mental health",
+  "auteurs": "",
+  "institutions": "Mental Health UK (enquête Censuswide)",
+  "auteur_fr": "l'association Mental Health UK",
+  "auteur_en": "the charity Mental Health UK",
+  "date_publication": "2026-11",
+  "type": "enquête d'opinion",
+  "langue": "anglais",
+  "perimetre_geographique": "Royaume-Uni",
+  "methodologie": "Censuswide, 2 000 personnes de 16 ans et plus, représentatives, du 21 au 26 octobre 2026 ; comparaison avec 2025.",
+  "conclusions": "[déclaratif] 46 % utilisent un agent conversationnel pour leur santé mentale (37 % en 2025). Parmi eux, 66 % le jugent bénéfique et 4 % nocif ; 46 % y ont confié une chose jamais dite à personne ; 8 % disent qu'il les a rendus plus anxieux ou déprimés. 77 % de l'ensemble veulent des tests indépendants avant déploiement.",
+  "conclusions_en": "[declared] 46% use a chatbot for their mental health (37% in 2025). Among users, 66% found it beneficial and 4% harmful; 46% shared something never told to anyone; 8% say it made them more anxious or depressed. 77% overall want independent testing before rollout.",
+  "limites": "Auto-déclaration, panel en ligne, commanditaire associatif ; effet clinique non mesuré.",
+  "passages": [
+   "two-thirds (66%1) said they found it beneficial, compared with 4%2 who found it harmful",
+   "nearly half of users (46%) reported they had shared something about their mental health or wellbeing with AI that they had never shared with another person",
+   "with 77% saying AI chatbots should be independently tested and proven to be safe before being rolled out for mental health support"
+  ],
+  "scenarios": [
+   [
+    "SC-076",
+    "nuance",
+    "L'usage pour la santé mentale monte vite ; bénéfices et dommages sont tous deux déclarés, sans mesure clinique."
+   ],
+   [
+    "SC-075",
+    "documente",
+    "Près d'un utilisateur sur deux confie à l'agent une chose jamais dite à une personne."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : page officielle, parties utiles)",
+  "evenements": []
+ },
+ {
+  "url": "https://www.moba-ken.jp/project/lifestyle/20261112.html",
+  "titre": "Japon : la part de ceux qui se disent capables de ne pas être trompés par de fausses informations générées par IA tombe vers 30 % (Docomo, Mobile Society Research Institute)",
+  "titre_en": "Japan: self-reported ability not to be fooled by AI-generated false information falls to about 30% (Docomo Mobile Society Research Institute)",
+  "auteurs": "",
+  "institutions": "NTT Docomo, Mobile Society Research Institute",
+  "auteur_fr": "le Mobile Society Research Institute de NTT Docomo",
+  "auteur_en": "NTT Docomo's Mobile Society Research Institute",
+  "date_publication": "2026-11-12",
+  "type": "enquête d'opinion",
+  "langue": "japonais",
+  "perimetre_geographique": "Japon",
+  "methodologie": "Enquêtes en ligne auprès des 15-69 ans, février 2025 (7 527 réponses) et février 2026 (7 223), quotas ; question posée à ceux qui connaissent l'IA générative.",
+  "conclusions": "[déclaratif] Confiance à ne pas être trompé, de 2025 à 2026 : texte 35,4 % → 27,6 % ; image 37,7 % → 31,5 % ; vidéo 36,8 % → 30,8 %.",
+  "conclusions_en": "[declared] Confidence in not being fooled, 2025 to 2026: text 35.4% → 27.6%; images 37.7% → 31.5%; video 36.8% → 30.8%.",
+  "limites": "Confiance ressentie, pas capacité de détection testée ; la population qui connaît l'IA a changé entre les deux vagues.",
+  "passages": [
+   "たとえばテキストの偽情報では、男性15〜29歳が58.2%から41.8%へ、女性15〜29歳が41.2%から33.4%へ低下しました。",
+   "一方、2025〜2026年に知った人では、テキスト22.7%、画像25.2%、動画25.0%となりました。"
+  ],
+  "scenarios": [
+   [
+    "SC-138",
+    "documente",
+    "Le public qui connaît l'IA se sent de moins en moins capable de distinguer le faux généré."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : page officielle, parties utiles)",
+  "evenements": []
+ },
+ {
+  "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261215_01_02",
+  "titre": "Tokyo, enquête 2026 sur l'IA : le risque de diffusion de fausses informations est l'effet le plus cité (37,9 %) ; l'IA générative est la source la moins jugée fiable (6,8 %)",
+  "titre_en": "Tokyo 2026 AI attitudes survey: spread of false information is the most cited effect (37.9%); generative AI is the least trusted information source (6.8%)",
+  "auteurs": "",
+  "institutions": "Gouvernement métropolitain de Tokyo (Cross Marketing)",
+  "auteur_fr": "le gouvernement métropolitain de Tokyo",
+  "auteur_en": "the Tokyo Metropolitan Government",
+  "date_publication": "2026-12-15",
+  "type": "enquête d'opinion",
+  "langue": "japonais",
+  "perimetre_geographique": "Tokyo (Japon)",
+  "methodologie": "10 128 résidents de 15 ans et plus (internet, courrier, face à face), du 4 au 31 août 2026 ; 3 500 réponses dans des villes étrangères, non reprises ici.",
+  "conclusions": "[déclaratif] Effet de l'IA le plus cité : risque de diffusion de fausses informations (37,9 %), devant les gains d'efficacité (34,7 %) et une vie plus commode (32,3 %). L'information issue de l'IA générative n'est jugée parmi les plus fiables que par 6,8 %, dernier rang des sources proposées, alors que 19,0 % l'utilisent pour s'informer.",
+  "conclusions_en": "[declared] Most cited effect of AI: risk of spreading false information (37.9%), ahead of efficiency (34.7%) and convenience (32.3%). Only 6.8% count generative AI information among the most reliable, lowest of the sources offered, while 19.0% use it for information.",
+  "limites": "Une seule métropole ; questions à choix multiples plafonnés ; exposition réelle à la désinformation non mesurée.",
+  "passages": [
+   "AIが生活や社会に与える影響は「誤った情報が拡散されるリスクがある」が37.9%で最も高く、",
+   "「生成AIの情報」は6.8%で、提示した媒体の"
+  ],
+  "scenarios": [
+   [
+    "SC-138",
+    "nuance",
+    "À Tokyo, la crainte de fausses informations passe devant les bénéfices attendus et l'IA générative est la source la moins jugée fiable."
+   ]
+  ],
+  "lecture": "primaire",
+  "statut": "acquis (lu : page officielle, parties utiles)",
+  "evenements": []
+ },
+ {
+  "url": "https://pacifictradeinvest.com/media/dvxdqz3n/export-survey-2026-full-report-final-web.pdf",
+  "titre": "Îles du Pacifique : 38 % des entreprises exportatrices utilisent déjà l'IA, 45 % prévoient de l'adopter dans l'année (enquête 2026)",
+  "titre_en": "Pacific Islands: 38% of exporting businesses already use AI, 45% plan to adopt it within a year (2026 survey)",
+  "auteurs": "Pacific Trade Invest ; Fifth Quadrant",
+  "institutions": "Pacific Trade Invest (agence du Forum des îles du Pacifique)",
+  "auteur_fr": "l'agence Pacific Trade Invest",
+  "auteur_en": "Pacific Trade Invest",
+  "date_publication": "2026-08-27",
+  "type": "enquête auprès d'entreprises",
+  "langue": "anglais",
+  "perimetre_geographique": "Pays insulaires du Forum du Pacifique (Fidji 32 %, Papouasie-Nouvelle-Guinée 16 % des répondants)",
+  "methodologie": "Questionnaire en ligne de 15 minutes, 431 entreprises exportatrices (tourisme compris), du 2 mars au 12 avril 2026.",
+  "conclusions": "[déclaratif] 38 % des répondants utilisent déjà l'IA et 45 % prévoient de l'adopter sous 12 mois ; usage : 55 % dans les services, 16 % dans l'agriculture. Usage surtout commercial (67 % pour les contenus marketing). 71 % pensent qu'elle améliorera leurs résultats financiers à trois ans. Effet sur les résultats : non mesuré.",
+  "conclusions_en": "[declared] 38% of respondents already use AI and 45% plan to adopt it within 12 months; use is 55% in services, 16% in agriculture. Use is mainly commercial (67% for marketing content). 71% believe it will improve their financial performance over three years. Effect on results: not measured.",
+  "limites": "Entreprises exportatrices seulement, réponses volontaires en ligne : pas l'ensemble des entreprises ni de la population. Date : celle de création du fichier PDF, le rapport ne porte pas de date de parution.",
+  "lecture": "primaire",
+  "passages": [
+   "Thirty-eight per cent of Pacific exporters",
+   "are already using AI, with a further 45%",
+   "with 71% of exporters",
+   "Online responses were collected",
+   "between 2 March and 12 April 2026."
+  ],
+  "scenarios": [
+   [
+    "SC-117",
+    "nuance",
+    "Dans les îles du Pacifique, l'usage déclaré de l'IA se diffuse chez les exportateurs, très inégalement selon le secteur ; l'effet sur l'emploi n'est pas mesuré."
+   ],
+   [
+    "SC-124",
+    "nuance",
+    "L'IA est déjà utilisée par 38 % des exportateurs du Pacifique interrogés, ce qui tempère l'idée d'une région tenue à l'écart, sans mesurer l'écart avec les pays riches."
+   ]
+  ],
+  "statut": "acquis (lu : document officiel, parties utiles)",
+  "evenements": []
+ },
+ {
+  "url": "https://www.privacy.org.nz/assets/DOCUMENTS/2026-05-05-Privacy-Survey-2026-FINAL-A1185707-1.pdf",
+  "titre": "Nouvelle-Zélande : 67 % inquiets des décisions prises sur eux par l'IA des administrations et des entreprises (enquête 2026 du commissaire à la vie privée)",
+  "titre_en": "New Zealand: 67% concerned about government and business AI making decisions about them (Privacy Commissioner survey 2026)",
+  "auteurs": "Office of the Privacy Commissioner ; AK Research",
+  "institutions": "Office of the Privacy Commissioner (Nouvelle-Zélande)",
+  "auteur_fr": "le commissaire néo-zélandais à la vie privée",
+  "auteur_en": "New Zealand's Privacy Commissioner",
+  "date_publication": "2026-05-05",
+  "type": "sondage d'une autorité publique",
+  "langue": "anglais",
+  "perimetre_geographique": "Nouvelle-Zélande",
+  "methodologie": "Enquête en ligne auprès de 1 245 adultes (1 000 représentatifs et 245 Maoris en suréchantillon), du 12 mars au 1er avril 2026 ; marge ±2,9 %.",
+  "conclusions": "[déclaratif] 67 % sont préoccupés (notes 1 et 2 sur 5) par l'usage de l'IA par les administrations ou entreprises pour décider à partir de données personnelles, en hausse de 5 points sur 2025 ; c'est la deuxième préoccupation après la vie privée des enfants (71 %).",
+  "conclusions_en": "[declared] 67% are concerned (1-2 on a 5-point scale) about government agencies or businesses using AI to make decisions using personal information, up 5 points on 2025; it is the second concern after children's privacy (71%).",
+  "limites": "Opinion déclarée ; ne mesure ni des décisions réellement prises par une IA ni un préjudice.",
+  "lecture": "primaire",
+  "passages": [
+   "government agencies and businesses",
+   "using AI to make decisions about people using personal data (67%, up 5%);",
+   "The fieldwork was conducted from the 12th March to"
+  ],
+  "scenarios": [
+   [
+    "SC-138",
+    "renforce",
+    "En Nouvelle-Zélande, l'inquiétude déclarée envers les décisions par IA monte de 5 points en un an."
+   ]
+  ],
+  "statut": "acquis (lu : document officiel, parties utiles)",
+  "evenements": []
+ },
+ {
+  "url": "https://waymo.com/safety/impact/",
+  "titre": "Waymo : bilan de sécurité des trajets sans conducteur à fin septembre 2026 (339,1 millions de miles)",
+  "titre_en": "Waymo: safety record of rider-only driving through September 2026 (339.1 million miles)",
+  "auteurs": "Waymo",
+  "institutions": "Waymo (Alphabet)",
+  "auteur_fr": "l'entreprise Waymo",
+  "auteur_en": "the company Waymo",
+  "date_publication": "2026-12-16",
+  "type": "données d'entreprise",
+  "langue": "anglais",
+  "perimetre_geographique": "États-Unis, villes desservies",
+  "methodologie": "Comparaison par l'exploitant des taux d'accidents de ses véhicules sans conducteur avec des références humaines, sur routes urbaines (autoroutes exclues).",
+  "conclusions": "[déclaratif] Waymo déclare 339,1 millions de miles sans conducteur à fin septembre 2026, avec 84 % d'accidents avec blessés en moins et 95 % d'accidents graves ou pires en moins que la référence humaine. Part de ces véhicules dans les kilomètres d'une ville : non mesurée.",
+  "conclusions_en": "[declared] Waymo reports 339.1 million rider-only miles through September 2026, with 84% fewer injury-causing crashes and 95% fewer serious-injury-or-worse crashes than the human benchmark. Share of a city's vehicle miles: not measured.",
+  "limites": "Analyse par l'exploitant lui-même ; comparaison humain-machine imparfaite ; autoroutes exclues. Page sans date affichée : le 16/12/2026 est déduit du nom du fichier de notes de version (20261216).",
+  "lecture": "primaire",
+  "passages": [
+   "Through September 2026, Waymo has driven 339.1M rider-only miles without a human driver",
+   "84% Fewer injury-causing crashes (1080 fewer)",
+   "We currently only have limited miles on freeways, so we focus on surface streets, only."
+  ],
+  "scenarios": [
+   [
+    "SC-047",
+    "renforce",
+    "Le transport sans conducteur roule à grande échelle dans les villes desservies, avec moins d'accidents déclarés que la référence humaine ; la part des kilomètres d'une ville n'est pas donnée."
+   ]
+  ],
+  "statut": "acquis (lu : page officielle)",
+  "evenements": []
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+  "titre": "Californie : les robotaxis Tesla accessibles à San Francisco ne sont pas sans conducteur, l'autorisation est en cours d'examen",
+  "titre_en": "California: Tesla robotaxis bookable in San Francisco are not driverless; permit still under review",
+  "auteurs": "Kirsten Korosec",
+  "institutions": "TechCrunch",
+  "auteur_fr": "le média TechCrunch",
+  "auteur_en": "TechCrunch",
+  "date_publication": "2026-12-16",
+  "type": "article de presse",
+  "langue": "anglais",
+  "perimetre_geographique": "Californie (États-Unis)",
+  "methodologie": "Article de presse sur la demande d'autorisation d'essai sans conducteur déposée au DMV de Californie.",
+  "conclusions": "[déclaratif] Au 16 décembre 2026, aucun des véhicules proposés par l'application à San Francisco n'est sans conducteur ; Tesla a demandé un permis d'essai sans conducteur, en cours d'examen, et n'a pas de permis de transport avec chauffeur de la CPUC.",
+  "conclusions_en": "[stated] As of 16 December 2026, none of the vehicles offered through the app in San Francisco is driverless; Tesla has applied for a driverless testing permit, under review, and holds no CPUC ride-hailing permit.",
+  "limites": "Article de presse ; un seul État ; ne dit rien de la sécurité ni de la taille de la flotte.",
+  "lecture": "secondaire",
+  "passages": [
+   "none of these vehicles are driverless",
+   "And Tesla doesn’t have a ride-hailing permit through the CPUC."
+  ],
+  "scenarios": [
+   [
+    "SC-047",
+    "nuance",
+    "En Californie, le service robotaxi de Tesla n'est pas encore sans conducteur : les autorisations restent une étape à franchir."
+   ]
+  ],
+  "statut": "acquis (lu : article de presse)",
+  "evenements": []
+ },
+ {
+  "url": "https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed",
+  "titre": "Humanoïdes en Chine : près de 30 fabricants de robots disparus en deux ans et moins de 20 % des humanoïdes dans des usines ou entrepôts",
+  "titre_en": "Humanoids in China: nearly 30 robot makers gone in two years and under 20% of humanoids in factories or warehouses",
+  "auteurs": "Alina Maria Stan",
+  "institutions": "The Next Web (d'après le Financial Times et Interact Analysis)",
+  "auteur_fr": "le média The Next Web, d'après le Financial Times",
+  "auteur_en": "The Next Web, citing the Financial Times",
+  "date_publication": "2026-12-27",
+  "type": "article de presse",
+  "langue": "anglais",
+  "perimetre_geographique": "Chine",
+  "methodologie": "Reprise de presse d'une enquête du Financial Times et d'estimations du cabinet Interact Analysis.",
+  "conclusions": "[déclaratif] Près de 30 entreprises chinoises de robotique ont fait faillite ou fermé en deux ans ; selon Interact Analysis, moins de 20 % des robots humanoïdes travaillent dans des lieux comme les usines et entrepôts ; certains centres d'entraînement ont annulé ou suspendu des commandes. La Chine devrait en livrer plus de 50 000 en 2026.",
+  "conclusions_en": "[stated] Nearly 30 Chinese robot companies have gone bankrupt or shut down in two years; per Interact Analysis, under 20% of humanoid robots work in places such as factories and warehouses; some training centres have cancelled or paused orders. China should ship more than 50,000 this year.",
+  "limites": "Lecture de seconde main (article du Financial Times non lu) ; estimation de cabinet sans méthode publiée ; annulations rapportées par deux personnes anonymes. Le décompte des faillites ne concerne pas seulement les humanoïdes (à vérifier).",
+  "lecture": "secondaire",
+  "passages": [
+   "Nearly 30 Chinese robot companies have gone bankrupt or shut down in the past two years.",
+   "Fewer than 20% of the robots work in places such as factories and warehouses, Interact Analysis said.",
+   "Some centres have now cancelled or paused orders, two people told the FT.",
+   "China should ship more than 50,000 humanoid robots this year, according to the FT."
+  ],
+  "scenarios": [
+   [
+    "SC-041",
+    "nuance",
+    "Les volumes livrés montent, mais une petite part travaille en usine ou en entrepôt, et des commandes sont suspendues."
+   ],
+   [
+    "SC-050",
+    "renforce",
+    "Moins d'un humanoïde sur cinq en usage productif et des fermetures d'entreprises vont dans le sens d'un progrès plus lent que les annonces."
+   ]
+  ],
+  "statut": "acquis (lu : article de presse)",
+  "evenements": []
+ }
+]
