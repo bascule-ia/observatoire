@@ -187,7 +187,8 @@
    "MONDE-2027-01-01-QO1",
    "MONDE-2027-01-01-QP1",
    "MONDE-2027-01-01-QP2",
-   "MONDE-2027-01-01-QP3"
+   "MONDE-2027-01-01-QP3",
+   "MONDE-2027-01-01-QP5"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1699,6 +1700,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 13 h)": 0
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QP5",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 13 h)": 8
     }
    }
   ]
@@ -63807,6 +63816,58 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QP2",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2363",
+   "titre": "Arabie saoudite : parmi des usagers de l'IA générative pour leur santé, deux tiers disent ne pas en avoir parlé à leur médecin",
+   "auteurs": "Alateeq MA, Alruhaimi MA, Alismail AK, Alanazi MS, Alameer AA, Alharbi R, Almutairi NO, Alshoumr BM",
+   "institutions": "Ministry of National Guard-Health Affairs (Riyad) ; Healthcare (MDPI)",
+   "date_publication": "2026-10-22",
+   "url": "https://doi.org/10.3390/healthcare14213558",
+   "doi": "",
+   "type": "article évalué par les pairs (enquête transversale)",
+   "langue": "en",
+   "perimetre_geographique": "Arabie saoudite",
+   "methodologie": "Questionnaire en ligne auprès d'adultes résidant en Arabie saoudite ayant utilisé l'IA générative pour leur santé dans l'année ; deux vagues (mars-avril et juillet-août 2026) ; 403 répondants retenus.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] 48,9 % des 403 répondants disent consulter un outil d'IA générative pour leur santé plus de cinq fois par mois. 22,3 % disent avoir reporté une visite chez le médecin parce que l'outil les avait rassurés ; 25,3 % avoir consulté parce qu'il le recommandait. Sur 383 réponses à la question sur le médecin, 66,3 % disent ne pas lui en avoir parlé.",
+   "limites_methodologiques": "Échantillon de convenance en ligne, limité aux personnes utilisant déjà l'IA ; 83 % des réponses viennent de la première vague, qui diffère de la seconde ; tout est déclaré ; ni justesse des conseils ni conséquences cliniques mesurées.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-075",
+   "statut_acces": "acquis (lu : article en accès libre)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QP5",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2364",
+   "titre": "Russie : 62 % des personnes interrogées qui utilisent l'IA au travail disent l'employer pour la plupart ou presque toutes leurs tâches (NAFI)",
+   "auteurs": "non relevés",
+   "institutions": "Аналитический центр НАФИ (NAFI)",
+   "date_publication": "2026-10-27",
+   "url": "https://nafi.ru/polls/62-rossiyan-ispolzuyushchikh-ii-v-rabote-primenyayut-ego-prakticheski-vo-vsekh-rabochikh-zadachakh/",
+   "doi": "",
+   "type": "enquête d'opinion (page de résultats de l'institut)",
+   "langue": "ru",
+   "perimetre_geographique": "Russie",
+   "methodologie": "Enquête en ligne d'octobre 2026 sur le panel propre de l'institut : 1 619 personnes de plus de 18 ans utilisant l'IA au travail ; structure annoncée comme représentative de la population russe par sexe, âge, district fédéral et type de localité.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] Parmi les personnes utilisant l'IA au travail, 62 % l'emploient pour la plupart ou presque toutes leurs tâches ; 73 % s'en servent chaque jour ou plusieurs fois par semaine ; 73 % y recourent plus souvent qu'il y a six mois et 66 % disent lui avoir confié davantage de tâches depuis leurs débuts.",
+   "limites_methodologiques": "Seuls des utilisateurs sont interrogés : rien sur la part des actifs qui utilisent l'IA. Panel en ligne de l'institut, réponses déclarées ; ni marge d'erreur ni effet mesuré (temps, qualité, emploi) sur la page lue ; rapport complet non lu (accessible par formulaire).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-117",
+   "statut_acces": "acquis (lu : page de résultats de l'institut, sans rapport complet)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QP5",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -96416,6 +96477,18 @@
    "scenario": "SC-004",
    "lien": "nuance",
    "explication": "Mesuré (36 935 documents de travail en économie) : la production augmente de 18 % en 2025-26 par rapport à la tendance, surtout chez des chercheurs déjà publiants. Limite : un volume de textes dans une discipline, pas des découvertes ni leur qualité ; l'IA est désignée par la chronologie, sans usage observé."
+  },
+  {
+   "document": "DOC-VEI-2363",
+   "scenario": "SC-075",
+   "lien": "documente",
+   "explication": "Dans cet échantillon d'usagers, l'outil s'intercale avant le médecin, souvent sans que celui-ci le sache ; déclarations non représentatives."
+  },
+  {
+   "document": "DOC-VEI-2364",
+   "scenario": "SC-117",
+   "lien": "documente",
+   "explication": "Des tâches sont de plus en plus confiées à l'IA selon les personnes qui l'utilisent au travail ; rien n'est mesuré sur la disparition ou le maintien des postes."
   }
  ],
  "acteurs_connaissances": [
