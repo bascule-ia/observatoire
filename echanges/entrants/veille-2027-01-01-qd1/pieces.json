@@ -1,0 +1,234 @@
+[
+ {
+  "url": "https://ag.purdue.edu/commercialag/home/resource/2026/09/farmer-perceptions-ai-benefits-united-states-argentina/",
+  "titre": "Agriculteurs : 52 % des répondants aux États-Unis ne voient aucun bénéfice notable à l'IA, contre 21 % des mentions en Argentine (enquêtes 2026)",
+  "titre_en": "Farmers: 52% of US respondents see no meaningful benefit from AI, against 21% of mentions in Argentina (2026 surveys)",
+  "auteurs": "Pablo Mac Clay ; Carlos Steiger ; Joana Colussi ; Michael Langemeier",
+  "institutions": "Purdue University (Center for Commercial Agriculture) ; Universidad Austral (Argentine)",
+  "auteur_fr": "des chercheurs de l'université Purdue et de l'université Austral",
+  "auteur_en": "researchers at Purdue University and Universidad Austral",
+  "date_publication": "2026-09-18",
+  "type": "article de recherche sur enquêtes",
+  "langue": "anglais",
+  "perimetre_geographique": "Argentine ; États-Unis",
+  "methodologie": "Baromètres de producteurs : 400 aux États-Unis (juin 2026, une seule réponse) et 402 en Argentine (juillet 2026, réponses multiples, converties en parts des mentions).",
+  "conclusions": "[déclaratif] Aux États-Unis, 52 % des producteurs ne voient aucun bénéfice notable de l'IA ou des outils fondés sur les données pour leur exploitation et 23 % citent d'abord la hausse de la production. En Argentine, la hausse de la production représente 37 % des mentions, la réduction du risque 28 % et l'absence de bénéfice 21 %. Effet sur les rendements ou les revenus : non mesuré.",
+  "conclusions_en": "[déclaratif] In the United States, 52% of producers see no meaningful benefit from AI or data-driven tools for their operation and 23% name increased production as the main one. In Argentina, increased production accounts for 37% of mentions, reduced risk 28% and no meaningful benefit 21%. Effect on yields or income: not measured.",
+  "limites": "Perceptions et non effets mesurés ; questions posées différemment dans les deux pays (choix unique contre choix multiples) ; la question porte aussi sur les outils de données en général, pas seulement l'IA.",
+  "lecture": "primaire",
+  "passages": [
+   "More than half of U.S. respondents (52%) reported seeing no meaningful benefit for their operation",
+   "In Argentina, increased production accounted for 37% of total mentions, followed by reduced risk or uncertainty at 28%, reduced labor at 14%, and no meaningful benefit at 21%",
+   "differences in survey design warrant some caution in interpreting the comparison"
+  ],
+  "scenarios": [
+   [
+    "SC-049",
+    "nuance",
+    "Une large part des agriculteurs interrogés, surtout aux États-Unis, ne voit pas encore de bénéfice à ces outils."
+   ]
+  ],
+  "statut": "acquis (lu en entier)",
+  "evenements": []
+ },
+ {
+  "url": "https://openrouter.ai/for-progress/entry/112",
+  "titre": "Conseil par courriels rédigés par IA : 4,45 points de plus d'agriculteurs déclarant semer des couverts végétaux (essai randomisé, Midwest)",
+  "titre_en": "AI-written advisory emails: 4.45 points more farmers report planting cover crops (randomized trial, US Midwest)",
+  "auteurs": "Callum Alexander ; Aiora Zabala ; Andreas Kontoleon ; Shalamar Armstrong ; Anuoluwa Sangotayo",
+  "institutions": "University of Cambridge ; Purdue University (résumé publié par OpenRouter)",
+  "auteur_fr": "des chercheurs des universités de Cambridge et Purdue",
+  "auteur_en": "researchers at the University of Cambridge and Purdue University",
+  "date_publication": "2026-09-24",
+  "type": "résumé d'un article de revue (Land Use Policy)",
+  "langue": "anglais",
+  "perimetre_geographique": "États-Unis (Iowa, Illinois, Indiana)",
+  "methodologie": "Essai randomisé, 1 529 agriculteurs dont 774 traités : quatre courriels de juin à septembre rédigés avec GPT-4o et des données locales ; témoins sans courriel. Lu via le résumé d'OpenRouter, fournisseur d'accès à des modèles d'IA ; doi 10.1016/j.landusepol.2026.108336 non ouvert.",
+  "conclusions": "[mesuré] Les destinataires déclarent semer des couverts végétaux 4,45 points de pourcentage plus souvent que les témoins (adoption auto-déclarée) ; la surface par adoptant n'augmente pas. Effet sur les rendements, les revenus ou les sols : non mesuré.",
+  "conclusions_en": "[mesuré] Farmers who got the emails were 4.45 percentage points more likely to report planting cover crops than controls (self-reported adoption); adopters did not plant a larger share of their land. Effect on yields, income or soils: not measured.",
+  "limites": "Adoption auto-déclarée (borne haute selon les auteurs) ; les témoins ne recevant rien, l'effet de l'IA ne se sépare pas de celui de messages opportuns ; échantillon très favorable aux couverts ; effet proche du minimum détectable.",
+  "lecture": "secondaire",
+  "passages": [
+   "the emails raised the share who planted cover crops by 4.45 percentage points",
+   "Adopters did not plant a larger share of their land.",
+   "the study cannot tell whether the AI content mattered or simply getting well-timed messages did"
+  ],
+  "scenarios": [
+   [
+    "SC-007",
+    "nuance",
+    "Un conseil généré à faible coût modifie un peu une pratique déclarée, sans que l'apport propre de l'IA soit isolé."
+   ]
+  ],
+  "statut": "acquis (lu en entier)",
+  "evenements": []
+ },
+ {
+  "url": "https://gmd.copernicus.org/articles/19/11931/2026/",
+  "titre": "Soudan du Sud : un modèle d'IA prévoit l'étendue des crues saisonnières extrêmes deux mois à l'avance et sert aux acteurs humanitaires depuis 2024",
+  "titre_en": "South Sudan: an AI model forecasts extreme seasonal flood extent two months ahead and has served humanitarian agencies since 2024",
+  "auteurs": "Jessica Rapson, Elisabeth Stephens, Ross I. Maidment, Rogerio Bonifacio",
+  "institutions": "University of Oxford ; University of Reading ; Red Cross Red Crescent Climate Centre ; Programme alimentaire mondial",
+  "auteur_fr": "une équipe d'Oxford, Reading et du Programme alimentaire mondial",
+  "auteur_en": "a team from Oxford, Reading and the World Food Programme",
+  "date_publication": "2026-12-16",
+  "type": "article scientifique évalué par les pairs",
+  "langue": "anglais",
+  "perimetre_geographique": "Soudan du Sud (zones humides du Sudd)",
+  "methodologie": "Modèle en deux étages (transformer puis ConvLSTM) entraîné sur des données antérieures à juillet 2018 et évalué sur la période suivante avec des masques d'inondation satellitaires MODIS.",
+  "conclusions": "[mesuré] La transformation des données en anomalies saisonnières améliore la prévision de crues extrêmes au-delà de la plage observée à l'entraînement ; erreur absolue moyenne sur l'étendue différenciée de 0,0030 à une décade et 0,0267 à six décades, sans gain sur la persistance au-delà. [déclaratif] En service depuis la saison 2024, avec des prévisions à deux mois. Effet sur les dégâts, les alertes reçues ou les vies : non mesuré.",
+  "conclusions_en": "[mesuré] Transforming the data into seasonal anomalies improves prediction of extreme floods beyond the range seen in training; mean absolute error on differenced extent of 0.0030 at one dekad and 0.0267 at six dekads, with no skill over persistence beyond that. [déclaratif] Operational since the 2024 flood season, with two-month forecasts. Effect on damage, warnings received or lives: not measured.",
+  "limites": "Évaluation par les concepteurs, sur une seule région ; précision moindre à l'échelle des États ; les auteurs écartent toute extrapolation illimitée.",
+  "lecture": "primaire",
+  "passages": [
+   "the seasonally differenced anomaly transformation improved predictions of extreme flooding beyond the range of observations used for training",
+   "INFLOW-AI has been deployed operationally since the 2024 flood season, providing real-time flood forecasts with a two-month lead time to support humanitarian operations in South Sudan.",
+   "Forecasts beyond the sixth dekad had no forecast skill beyond the persistence model and were excluded from further use."
+  ],
+  "scenarios": [
+   [
+    "SC-174",
+    "documente",
+    "Prévision de crues à deux mois utilisée par des acteurs humanitaires ; la qualité des décisions prises n'est pas mesurée."
+   ]
+  ],
+  "statut": "acquis (lu en partie)",
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/abs/2512.24525",
+  "titre": "Afrique de l'Est : un post-traitement par réseau de neurones des prévisions de pluie, peu coûteux, mis en usage quotidien",
+  "titre_en": "East Africa: a low-cost neural-network post-processing of rainfall forecasts now in daily use",
+  "auteurs": "Fenwick C. Cooper et 23 coauteurs",
+  "institutions": "équipe internationale, avec les services météorologiques d'Afrique de l'Est",
+  "auteur_fr": "une équipe de 24 auteurs menée par Fenwick Cooper",
+  "auteur_en": "a 24-author team led by Fenwick Cooper",
+  "date_publication": "2026-11-09",
+  "type": "prépublication",
+  "langue": "anglais",
+  "perimetre_geographique": "Afrique de l'Est",
+  "methodologie": "Prévisions d'ensemble ECMWF post-traitées par un réseau cGAN, comparées par score CRPS à d'autres méthodes sur un an de test (juin 2023 à juin 2024).",
+  "conclusions": "[mesuré] La prévision post-traitée atteint une compétence probabiliste comparable à une méthode statistique récente appliquée à l'ensemble ECMWF ou aux modèles FuXi et GraphCast, tout en produisant des membres individuels et en tournant sur des ordinateurs portables. Effet sur les alertes, les cultures ou les dégâts : non mesuré.",
+  "conclusions_en": "[mesuré] The post-processed forecast reaches probabilistic skill comparable to a recent statistical method applied to the ECMWF ensemble or to the FuXi and GraphCast models, while producing individual members and running on laptops. Effect on warnings, crops or damage: not measured.",
+  "limites": "Prépublication non évaluée par les pairs ; période de test 2023-2024, antérieure à 2026 ; évaluation par les concepteurs ; sous-performance sur certaines tranches horaires.",
+  "lecture": "primaire",
+  "passages": [
+   "we test the performance of a short and medium-range forecast system recently put into daily use",
+   "We find that cGAN achieves probabilistic forecast skill comparable to that obtained using isotonic distributional regression (IDR)",
+   "It is run on laptops making it practical as a high-resolution medium-range ensemble forecast system for Meteorological Services with limited computational resources."
+  ],
+  "scenarios": [
+   [
+    "SC-174",
+    "documente",
+    "Prévision de pluie par IA utilisable sur ordinateur portable par des services météo à faibles moyens."
+   ]
+  ],
+  "statut": "acquis (lu en partie)",
+  "evenements": []
+ },
+ {
+  "url": "https://www.lighthousereports.com/investigation/hiding-behind-ai/",
+  "titre": "Kenya : enquête sur le système d'IA de l'assurance santé publique (SHA), qui surestimerait les revenus des plus pauvres et sous-estimerait ceux des plus riches",
+  "titre_en": "Kenya: investigation into the public health insurance (SHA) AI system, which overcharges the poorest and undercharges the wealthiest",
+  "auteurs": "Purity Mukami, Joy Kirigia, Gabriel Geiger, Tomas Statius, Tessa Pang et al.",
+  "institutions": "Lighthouse Reports, avec Africa Uncensored et The Guardian",
+  "auteur_fr": "l'organisation d'enquête Lighthouse Reports",
+  "auteur_en": "the investigative newsroom Lighthouse Reports",
+  "date_publication": "2026-05-04",
+  "type": "enquête journalistique avec audit d'algorithme",
+  "langue": "anglais",
+  "perimetre_geographique": "Kenya",
+  "methodologie": "Demandes d'accès à l'information et données publiques ; modèle d'apprentissage automatique entraîné sur une enquête auprès des ménages de 2020 (taille d'échantillon non relevée dans la page lue).",
+  "conclusions": "[mesuré] Selon l'audit des journalistes, le système qui estime le revenu des ménages pour fixer leur cotisation santé a été conçu de sorte qu'il surtaxe systématiquement les Kényans les plus pauvres et sous-taxe les plus riches. Part des ménages touchés : non relevée dans la page lue.",
+  "conclusions_en": "[mesuré] According to the journalists' audit, the system that estimates household income to set health premiums was designed to systematically overcharge the poorest Kenyans and undercharge the wealthiest. Share of households affected: not captured from the page read.",
+  "limites": "Audit par des journalistes, non par une institution de contrôle ; lecture partielle via extraction de page ; réponse de la SHA absente des passages lus.",
+  "lecture": "primaire",
+  "passages": [
+   "from the start, it was designed to systematically overcharge the poorest Kenyans, while undercharging the wealthiest.",
+   "The AI system asks dozens of questions about how people live and what they own"
+  ],
+  "scenarios": [
+   [
+    "SC-180",
+    "documente",
+    "Une inférence automatisée de revenu décide de la cotisation santé ; sa contestation devient un enjeu."
+   ],
+   [
+    "SC-130",
+    "documente",
+    "Les effets viennent d'un choix de conception public, pas seulement de la technique."
+   ]
+  ],
+  "statut": "acquis (extraits)",
+  "evenements": []
+ },
+ {
+  "url": "https://g5noticias.cl/2026/11/10/suseso-fue-invitada-por-el-bid-a-presentar-su-modelo-para-detectar-irregularidades-en-licencias-medicas/",
+  "titre": "Chili : l'outil VigIA de la Sécurité sociale (Suseso) a alimenté 312 enquêtes sur les arrêts maladie depuis avril 2026",
+  "titre_en": "Chile: the social security regulator's VigIA tool fed 312 sick-leave investigations since April 2026",
+  "auteurs": "G5 Noticias (reprise d'un communiqué de la Suseso)",
+  "institutions": "Superintendencia de Seguridad Social (Suseso)",
+  "auteur_fr": "le média G5 Noticias, d'après la Suseso",
+  "auteur_en": "the news site G5 Noticias, citing Suseso",
+  "date_publication": "2026-11-10",
+  "type": "article de presse (communiqué)",
+  "langue": "espagnol",
+  "perimetre_geographique": "Chili",
+  "methodologie": "Chiffres administratifs de la Suseso : alertes combinant règles expertes, analyse statistique et apprentissage automatique, avril à octobre 2026.",
+  "conclusions": "[mesuré] D'avril à octobre 2026, les alertes de VigIA ont donné lieu à 312 enquêtes et permis de signaler au parquet 27 centres de santé et 122 professionnels. Les décisions restent humaines. Fraudes confirmées, sommes récupérées, faux positifs : non mesuré.",
+  "conclusions_en": "[mesuré] From April to October 2026, VigIA alerts led to 312 investigations and referrals of 27 health centres and 122 professionals to prosecutors. Decisions remain human. Confirmed fraud, money recovered, false positives: not measured.",
+  "limites": "Chiffres de l'administration qui exploite l'outil, sans évaluation indépendante ni comparaison avec la situation sans IA ; les 190 000 arrêts « à risque » viennent d'un autre croisement de données et ne sont pas attribués ici à l'IA.",
+  "lecture": "secondaire",
+  "passages": [
+   "A octubre de 2026, las alertas generadas por VigIA desde abril de este año habían dado origen a 312 investigaciones",
+   "derivar a la Fiscalía a 27 centros de salud y 122 profesionales",
+   "la inteligencia artificial prioriza las alertas, pero las decisiones siguen estando en manos de las personas"
+  ],
+  "scenarios": [
+   [
+    "SC-067",
+    "documente",
+    "Un organisme public utilise l'IA pour cibler ses contrôles sur des prescripteurs."
+   ]
+  ],
+  "statut": "acquis (reprise de presse)",
+  "evenements": []
+ },
+ {
+  "url": "https://www.diarioconstitucional.cl/2026/10/18/justicia-peruana-anula-condena-por-delitos-sexuales-tras-detectar-citas-falsas-creadas-con-ia-en-la-sentencia/",
+  "titre": "Pérou : la cour supérieure de Lima annule une condamnation à 14 ans fondée sur des arrêts inexistants ou étrangers à l'affaire, produits avec l'IA",
+  "titre_en": "Peru: Lima's superior court annuls a 14-year conviction resting on non-existent or unrelated rulings produced with AI",
+  "auteurs": "Diario Constitucional",
+  "institutions": "Corte Superior de Justicia de Lima",
+  "auteur_fr": "le média juridique Diario Constitucional",
+  "auteur_en": "the legal news site Diario Constitucional",
+  "date_publication": "2026-10-18",
+  "type": "article de presse juridique",
+  "langue": "espagnol",
+  "perimetre_geographique": "Pérou",
+  "methodologie": "Compte rendu d'une décision d'appel ; la décision elle-même n'a pas été lue.",
+  "conclusions": "[mesuré] Dommage constaté en appel : une condamnation à 14 ans de prison pour violences sexuelles sur mineure est annulée, le jugement s'appuyant sur sept décisions de la Cour suprême inexistantes ou étrangères à l'affaire. Fréquence de ce type d'erreur : non mesuré.",
+  "conclusions_en": "[mesuré] Harm established on appeal: a 14-year prison sentence for sexual offences against a minor was annulled because the ruling relied on seven Supreme Court decisions that were non-existent or unrelated. Frequency of such errors: not measured.",
+  "limites": "Un seul dossier ; lu via un extrait de presse, jugement d'appel non consulté ; date de l'arrêt non précisée.",
+  "lecture": "secondaire",
+  "passages": [
+   "anuló una sentencia que condenaba a un acusado a 14 años de prisión por delitos sexuales contra una menor.",
+   "basó su fallo condenatorio en siete resoluciones de la Corte Suprema que resultaron ser inexistentes o ajenas al caso."
+  ],
+  "scenarios": [
+   [
+    "SC-185",
+    "documente",
+    "Des juges ont repris des références sans les vérifier."
+   ],
+   [
+    "SC-078",
+    "documente",
+    "De fausses références entrent dans une décision de justice."
+   ]
+  ],
+  "statut": "acquis (extraits)",
+  "evenements": []
+ }
+]
