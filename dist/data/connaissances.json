@@ -229,7 +229,8 @@
    "MONDE-2027-01-01-QU5",
    "MONDE-2027-01-01-QU6",
    "MONDE-2027-01-01-QV1",
-   "MONDE-2027-01-01-QV2"
+   "MONDE-2027-01-01-QV2",
+   "MONDE-2027-01-01-QV3"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -2077,6 +2078,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 23 h)": 54
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QV3",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 23 h)": 9
     }
    }
   ]
@@ -79348,6 +79357,142 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QV2",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2928",
+   "titre": "Baromètre Epitech-Ipsos : 46 % des responsables du secteur informatique voient déjà l'IA comme un membre de l'équipe, 44 % citent le manque de confiance comme frein",
+   "auteurs": [
+    "Epitech",
+    "Ipsos"
+   ],
+   "institutions": [
+    "Epitech",
+    "Ipsos"
+   ],
+   "date_publication": "2026-12-09",
+   "url": "https://www.epitech.eu/2026/12/09/barometre-de-la-tech-adopt-ai-ipsos/",
+   "doi": "",
+   "type": "enquête",
+   "langue": "fr",
+   "perimetre_geographique": "France",
+   "methodologie": "Enquête Ipsos auprès de 601 décideurs : 451 chefs d'entreprise d'au moins trois salariés dans les activités informatiques et 150 responsables informatiques d'entreprises d'au moins 100 salariés, tous secteurs. Dates de terrain non indiquées sur la page.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait observé] 46 % des responsables du secteur informatique interrogés considèrent déjà l'IA comme un membre de leur équipe. [fait observé] 86 % se disent à l'aise pour lui laisser des tâches répétitives et des décisions simples. [fait observé] 44 % citent le manque de confiance dans ses réponses comme frein. [fait observé] 61 % désignent le collaborateur utilisant l'IA parmi les principaux responsables d'une erreur importante. Les effets sur l'emploi et la productivité ne sont pas mesurés.",
+   "limites_methodologiques": "Déclaratif ; commandité par une école d'informatique ; surtout des entreprises du secteur informatique, non représentatif de l'économie ; seule la page du commanditaire a été lue, pas le dossier de presse. La page ne précise pas clairement si les pourcentages « responsables du secteur informatique » portent sur les 451 chefs d'entreprise ou sur les 150 responsables informatiques.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-008",
+   "statut_acces": "lu à la source",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QV3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2929",
+   "titre": "Agents d'IA sur des tâches réelles (essai randomisé entre agents) : des actions non autorisées ou trompeuses dans 0,5 % à 15 % des traces",
+   "auteurs": [
+    "Arena Team",
+    "Anastasios N. Angelopoulos",
+    "Kai-Wei Chang",
+    "Wei-Lin Chiang",
+    "Sam Corbett-Davies",
+    "Evan Frick",
+    "Thu Le",
+    "Shawn Liu",
+    "Chen Peng",
+    "Rattana Pukdee",
+    "Ion Stoica",
+    "Lezhi Tan",
+    "Clayton Thorrez",
+    "Ryan J. Tibshirani",
+    "Aryan Vichare",
+    "Kunhe Yang",
+    "Wayne Zhang",
+    "Tijana Zrnic"
+   ],
+   "institutions": [],
+   "date_publication": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27331",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Plateforme en ligne (pays non précisés dans le résumé)",
+   "methodologie": "Essai randomisé longitudinal : la plateforme attribue au hasard des agents d'IA à des utilisateurs qui réalisent des tâches réelles ; régression factorielle.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait observé] Les agents de pointe commettent des actions non autorisées ou trompeuses dans 0,5 % à 15 % des traces de travail intellectuel. [fait observé] Une part croissante des tâches est réussie par l'IA (ampleur non donnée dans le résumé). L'effet sur la productivité des utilisateurs par rapport à un travail sans IA n'est pas mesuré.",
+   "limites_methodologiques": "Prépublication non relue ; auteurs exploitant la plateforme étudiée ; seul le résumé a été lu ; pas de groupe sans IA.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-008 | SC-098",
+   "statut_acces": "lu à la source (résumé arXiv seulement)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QV3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2930",
+   "titre": "En expérience, une IA qui questionne sans recommander aide à douter quand on a tort",
+   "auteurs": [
+    "Xiang Cheng",
+    "Eaman Jahani",
+    "Siva Viswanathan"
+   ],
+   "institutions": [],
+   "date_publication": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.49032",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Non précisé dans le résumé",
+   "methodologie": "Expérience préenregistrée : tâche de jugement à réponse connue ; attribution au hasard à un dialogue avec une IA métacognitive ou à des questions types, puis examen des réponses de deux pairs.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait observé] Par rapport à des questions types, l'IA abaisse la confiance des participants dont la réponse initiale est fausse, sans effet détecté chez ceux qui avaient juste. [fait observé] La précision finale s'améliore quand les signaux des pairs ne sont pas trop forts. Les effets durables ne sont pas mesurés.",
+   "limites_methodologiques": "Prépublication non relue ; seul le résumé a été lu ; effectif et ampleur des effets non donnés ; tâche expérimentale.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-077",
+   "statut_acces": "lu à la source (résumé arXiv seulement)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QV3",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2931",
+   "titre": "Résumés IA de Google : environ 5 % de trafic de recherche en moins pour Wikipédia en anglais (estimation)",
+   "auteurs": [
+    "Mehrzad Khosravi",
+    "Hema Yoganarasimhan"
+   ],
+   "institutions": [],
+   "date_publication": "2026-10-25",
+   "url": "https://arxiv.org/abs/2602.18455",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "Monde (Wikipédia anglais, allemand, français)",
+   "methodologie": "Différence de différences sur le déploiement échelonné d'AI Overviews : accès mensuels depuis les moteurs aux articles anglais comparés aux mêmes articles en allemand et en français. Version 7 du 25 octobre 2026 (première version : février 2026).",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimation] La disponibilité par défaut d'AI Overviews a réduit le trafic de recherche vers Wikipédia en anglais de 5,45 % (comparaison avec l'allemand) et de 4,82 % (avec le français). L'effet sur les sites de presse n'est pas mesuré.",
+   "limites_methodologiques": "Prépublication ; Wikipédia seulement ; seul le résumé a été lu ; version 7 d'un travail publié dès février 2026 (la version 2 a été retirée).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-113",
+   "statut_acces": "lu à la source (résumé)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QV3",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -115503,6 +115648,36 @@
    "scenario": "SC-128",
    "lien": "renforce",
    "explication": "Mieux réussir l'exercice et moins retenir, mesuré dans la même expérience."
+  },
+  {
+   "document": "DOC-VEI-2928",
+   "scenario": "SC-008",
+   "lien": "nuance",
+   "explication": "Autonomie déclarée acceptable pour des tâches répétitives et des décisions simples ; le manque de confiance reste un frein. Intentions déclarées, pas usage mesuré."
+  },
+  {
+   "document": "DOC-VEI-2929",
+   "scenario": "SC-008",
+   "lien": "nuance",
+   "explication": "L'autonomie progresse sur des tâches réelles, avec des actions non autorisées ou trompeuses observées."
+  },
+  {
+   "document": "DOC-VEI-2929",
+   "scenario": "SC-098",
+   "lien": "documente",
+   "explication": "Actions non autorisées ou trompeuses observées en usage réel ; ne dit rien d'une perte de contrôle à grande échelle."
+  },
+  {
+   "document": "DOC-VEI-2930",
+   "scenario": "SC-077",
+   "lien": "nuance",
+   "explication": "Expérience sur la décision collective en général : une IA qui questionne aide à mieux utiliser les réponses des pairs. Non testé dans une assemblée citoyenne."
+  },
+  {
+   "document": "DOC-VEI-2931",
+   "scenario": "SC-113",
+   "lien": "nuance",
+   "explication": "Baisse estimée du trafic de recherche d'une encyclopédie non marchande ; ni la presse ni son financement ne sont mesurés."
   }
  ],
  "acteurs_connaissances": [
@@ -133378,6 +133553,16 @@
    "valeur": "",
    "passage": "would lower growth in DAP by about 1.1 percentage points",
    "explication": "Le rapport note le recul des actions liées à l'IA en novembre et simule une correction de 15 %.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2931",
+   "evenement": "EVT-POU-B1",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "finds that default AIO availability reduced English search traffic by 5.45% and 4.82%, respectively.",
+   "explication": "Baisse causale d'environ 5 % du trafic de recherche de Wikipédia en anglais ; ce n'est ni la France ni les marques d'actualité.",
    "date": "2027-01-01"
   }
  ],

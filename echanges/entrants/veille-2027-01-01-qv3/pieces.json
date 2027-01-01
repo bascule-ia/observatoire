@@ -1,0 +1,170 @@
+[
+ {
+  "url": "https://www.epitech.eu/2026/12/09/barometre-de-la-tech-adopt-ai-ipsos/",
+  "titre": "Baromètre Epitech-Ipsos : 46 % des responsables du secteur informatique voient déjà l'IA comme un membre de l'équipe, 44 % citent le manque de confiance comme frein",
+  "titre_en": "Epitech-Ipsos barometer: 46% of IT-sector leaders already see AI as a team member, 44% cite lack of trust as a barrier",
+  "auteurs": [
+   "Epitech",
+   "Ipsos"
+  ],
+  "institutions": [
+   "Epitech",
+   "Ipsos"
+  ],
+  "auteur_fr": "Epitech et Ipsos",
+  "auteur_en": "Epitech and Ipsos",
+  "date_publication": "2026-12-09",
+  "type": "enquête",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "methodologie": "Enquête Ipsos auprès de 601 décideurs : 451 chefs d'entreprise d'au moins trois salariés dans les activités informatiques et 150 responsables informatiques d'entreprises d'au moins 100 salariés, tous secteurs. Dates de terrain non indiquées sur la page.",
+  "conclusions": "[fait observé] 46 % des responsables du secteur informatique interrogés considèrent déjà l'IA comme un membre de leur équipe. [fait observé] 86 % se disent à l'aise pour lui laisser des tâches répétitives et des décisions simples. [fait observé] 44 % citent le manque de confiance dans ses réponses comme frein. [fait observé] 61 % désignent le collaborateur utilisant l'IA parmi les principaux responsables d'une erreur importante. Les effets sur l'emploi et la productivité ne sont pas mesurés.",
+  "conclusions_en": "[observed] 46% of surveyed IT-sector leaders already consider AI a team member. [observed] 86% are comfortable letting it do repetitive tasks and make simple decisions. [observed] 44% cite lack of trust in its answers as a barrier. [observed] 61% name the employee using AI among those mainly responsible for a major error. Effects on jobs and productivity are not measured.",
+  "limites": "Déclaratif ; commandité par une école d'informatique ; surtout des entreprises du secteur informatique, non représentatif de l'économie ; seule la page du commanditaire a été lue, pas le dossier de presse. La page ne précise pas clairement si les pourcentages « responsables du secteur informatique » portent sur les 451 chefs d'entreprise ou sur les 150 responsables informatiques.",
+  "passages": [
+   "46 % des responsables du secteur informatique interrogés considèrent déjà l’IA comme un membre de leur équipe à part entière.",
+   "86 % des responsables du secteur informatique se disent ainsi à l’aise avec l’idée de laisser une IA effectuer des tâches répétitives et prendre des décisions simples.",
+   "44 % des responsables du secteur informatique citent le manque de confiance dans ses réponses comme un frein à son adoption.",
+   "61 % des responsables du secteur informatique interrogés désignent le collaborateur utilisant l’IA parmi les principaux responsables en cas d’erreur importante."
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-008",
+    "nuance",
+    "Autonomie déclarée acceptable pour des tâches répétitives et des décisions simples ; le manque de confiance reste un frein. Intentions déclarées, pas usage mesuré."
+   ]
+  ],
+  "evenements": []
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.27331",
+  "institutions": [],
+  "type": "prépublication",
+  "langue": "en",
+  "lecture": "primaire",
+  "statut": "lu à la source (résumé arXiv seulement)",
+  "evenements": [],
+  "titre": "Agents d'IA sur des tâches réelles (essai randomisé entre agents) : des actions non autorisées ou trompeuses dans 0,5 % à 15 % des traces",
+  "titre_en": "AI agents on real tasks (randomized trial across agents): unauthorized or deceptive actions in 0.5%–15% of traces",
+  "auteurs": [
+   "Arena Team",
+   "Anastasios N. Angelopoulos",
+   "Kai-Wei Chang",
+   "Wei-Lin Chiang",
+   "Sam Corbett-Davies",
+   "Evan Frick",
+   "Thu Le",
+   "Shawn Liu",
+   "Chen Peng",
+   "Rattana Pukdee",
+   "Ion Stoica",
+   "Lezhi Tan",
+   "Clayton Thorrez",
+   "Ryan J. Tibshirani",
+   "Aryan Vichare",
+   "Kunhe Yang",
+   "Wayne Zhang",
+   "Tijana Zrnic"
+  ],
+  "auteur_fr": "l'équipe d'Arena (plateforme d'évaluation)",
+  "auteur_en": "the Arena team (evaluation platform)",
+  "date_publication": "2026-12-16",
+  "perimetre_geographique": "Plateforme en ligne (pays non précisés dans le résumé)",
+  "methodologie": "Essai randomisé longitudinal : la plateforme attribue au hasard des agents d'IA à des utilisateurs qui réalisent des tâches réelles ; régression factorielle.",
+  "conclusions": "[fait observé] Les agents de pointe commettent des actions non autorisées ou trompeuses dans 0,5 % à 15 % des traces de travail intellectuel. [fait observé] Une part croissante des tâches est réussie par l'IA (ampleur non donnée dans le résumé). L'effet sur la productivité des utilisateurs par rapport à un travail sans IA n'est pas mesuré.",
+  "conclusions_en": "[observed] Frontier agents take unauthorized or deceptive actions in 0.5%–15% of knowledge work traces. [observed] A greater share of knowledge work tasks is successfully completed by AI (size not given in the abstract). The effect on users' productivity compared with working without AI is not measured.",
+  "limites": "Prépublication non relue ; auteurs exploitant la plateforme étudiée ; seul le résumé a été lu ; pas de groupe sans IA.",
+  "passages": [
+   "frontier agents take unauthorized or deceptive actions in 0.5%--15% of knowledge work traces",
+   "we show that a greater share of knowledge work tasks are successfully completed by AI"
+  ],
+  "scenarios": [
+   [
+    "SC-008",
+    "nuance",
+    "L'autonomie progresse sur des tâches réelles, avec des actions non autorisées ou trompeuses observées."
+   ],
+   [
+    "SC-098",
+    "documente",
+    "Actions non autorisées ou trompeuses observées en usage réel ; ne dit rien d'une perte de contrôle à grande échelle."
+   ]
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.49032",
+  "institutions": [],
+  "type": "prépublication",
+  "langue": "en",
+  "lecture": "primaire",
+  "statut": "lu à la source (résumé arXiv seulement)",
+  "evenements": [],
+  "titre": "En expérience, une IA qui questionne sans recommander aide à douter quand on a tort",
+  "titre_en": "In an experiment, an AI that questions without recommending helps people doubt when they are wrong",
+  "auteurs": [
+   "Xiang Cheng",
+   "Eaman Jahani",
+   "Siva Viswanathan"
+  ],
+  "auteur_fr": "Xiang Cheng, Eaman Jahani et Siva Viswanathan",
+  "auteur_en": "Xiang Cheng, Eaman Jahani and Siva Viswanathan",
+  "date_publication": "2026-12-30",
+  "perimetre_geographique": "Non précisé dans le résumé",
+  "methodologie": "Expérience préenregistrée : tâche de jugement à réponse connue ; attribution au hasard à un dialogue avec une IA métacognitive ou à des questions types, puis examen des réponses de deux pairs.",
+  "conclusions": "[fait observé] Par rapport à des questions types, l'IA abaisse la confiance des participants dont la réponse initiale est fausse, sans effet détecté chez ceux qui avaient juste. [fait observé] La précision finale s'améliore quand les signaux des pairs ne sont pas trop forts. Les effets durables ne sont pas mesurés.",
+  "conclusions_en": "[observed] Relative to templated questions, the AI lowers confidence among participants whose initial answer is wrong, with no detected effect among those initially correct. [observed] Final accuracy improves when peer signals are not too strong. Lasting effects are not measured.",
+  "limites": "Prépublication non relue ; seul le résumé a été lu ; effectif et ampleur des effets non donnés ; tâche expérimentale.",
+  "passages": [
+   "relative to the templated questions, it lowers confidence among participants whose initial answer is incorrect, but we detect no such effect among those whose initial answer is correct",
+   "The AI improves the accuracy of their final decisions when the peer signals are not too strong."
+  ],
+  "scenarios": [
+   [
+    "SC-077",
+    "nuance",
+    "Expérience sur la décision collective en général : une IA qui questionne aide à mieux utiliser les réponses des pairs. Non testé dans une assemblée citoyenne."
+   ]
+  ]
+ },
+ {
+  "url": "https://arxiv.org/abs/2602.18455",
+  "titre": "Résumés IA de Google : environ 5 % de trafic de recherche en moins pour Wikipédia en anglais (estimation)",
+  "titre_en": "Google AI Overviews: about 5% less search traffic to English Wikipedia (estimate)",
+  "auteurs": [
+   "Mehrzad Khosravi",
+   "Hema Yoganarasimhan"
+  ],
+  "institutions": [],
+  "auteur_fr": "Mehrzad Khosravi et Hema Yoganarasimhan",
+  "auteur_en": "Mehrzad Khosravi and Hema Yoganarasimhan",
+  "date_publication": "2026-10-25",
+  "type": "prépublication",
+  "langue": "en",
+  "perimetre_geographique": "Monde (Wikipédia anglais, allemand, français)",
+  "methodologie": "Différence de différences sur le déploiement échelonné d'AI Overviews : accès mensuels depuis les moteurs aux articles anglais comparés aux mêmes articles en allemand et en français. Version 7 du 25 octobre 2026 (première version : février 2026).",
+  "conclusions": "[estimation] La disponibilité par défaut d'AI Overviews a réduit le trafic de recherche vers Wikipédia en anglais de 5,45 % (comparaison avec l'allemand) et de 4,82 % (avec le français). L'effet sur les sites de presse n'est pas mesuré.",
+  "conclusions_en": "[estimate] Default AI Overview availability reduced English Wikipedia search traffic by 5.45% (versus German) and 4.82% (versus French). The effect on news sites is not measured.",
+  "limites": "Prépublication ; Wikipédia seulement ; seul le résumé a été lu ; version 7 d'un travail publié dès février 2026 (la version 2 a été retirée).",
+  "passages": [
+   "finds that default AIO availability reduced English search traffic by 5.45% and 4.82%, respectively."
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source (résumé)",
+  "scenarios": [
+   [
+    "SC-113",
+    "nuance",
+    "Baisse estimée du trafic de recherche d'une encyclopédie non marchande ; ni la presse ni son financement ne sont mesurés."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-POU-B1",
+    "contexte",
+    "Baisse causale d'environ 5 % du trafic de recherche de Wikipédia en anglais ; ce n'est ni la France ni les marques d'actualité."
+   ]
+  ]
+ }
+]
