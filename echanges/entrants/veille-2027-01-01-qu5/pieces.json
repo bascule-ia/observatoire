@@ -1,0 +1,110 @@
+[
+ {
+  "auteurs": "Eurostat",
+  "institutions": "Eurostat (Commission européenne)",
+  "auteur_fr": "l'office statistique de l'Union européenne",
+  "auteur_en": "the statistical office of the European Union",
+  "type": "statistique officielle (base de données)",
+  "langue": "en",
+  "perimetre_geographique": "France et Union européenne à 27",
+  "lecture": "primaire",
+  "statut": "lu à la source (réponse de l'interface de données Eurostat ; les passages sont les libellés du jeu de données, les chiffres sont ses valeurs)",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=FR&geo=EU27_2020&unit=PC_ENT&size_emp=10-49&indic_is=E_AI_PMS&indic_is=E_AI_TANY&time=2023&time=2024&time=2025",
+  "titre": "Petites entreprises : l'IA pour le marketing ou les ventes passe en France de 0,74 % à 3,59 % entre 2023 et 2025 (Eurostat)",
+  "titre_en": "Small enterprises: AI use for marketing or sales in France rose from 0.74% to 3.59% between 2023 and 2025 (Eurostat)",
+  "date_publication": "2026-06-15",
+  "methodologie": "Enquête européenne sur l'usage des TIC dans les entreprises ; jeu isoc_eb_ai, 10 à 49 personnes occupées, indicateurs E_AI_PMS et E_AI_TANY, en % de toutes les entreprises de la taille. Date retenue : mise à jour du jeu indiquée par l'interface.",
+  "conclusions": "[fait observé] En France, la part des entreprises de 10 à 49 personnes utilisant l'IA pour le marketing ou les ventes est passée de 0,74 % en 2023 à 2,39 % en 2024 puis 3,59 % en 2025 (Union européenne : 1,5 %, 3,91 %, 5,79 %).\n[fait observé] Celles utilisant au moins une technologie d'IA sont passées de 4,72 % à 8,51 % puis 15,04 % (Union européenne : 17 % en 2025).",
+  "conclusions_en": "[observed] In France, the share of enterprises with 10 to 49 persons employed using AI for marketing or sales went from 0.74% in 2023 to 2.39% in 2024 and 3.59% in 2025 (EU: 1.5%, 3.91%, 5.79%).\n[observed] Those using at least one AI technology went from 4.72% to 8.51% then 15.04% (EU: 17% in 2025).",
+  "limites": "Déclaratif. Valeur française 2023 signalée comme rupture de série : la comparaison avec 2023 est fragile. Les entreprises de moins de 10 personnes sont exclues. Aucun effet sur les ventes ou l'emploi n'est mesuré.",
+  "passages": [
+   "Enterprises using AI technologies for marketing or sales",
+   "Artificial intelligence by size class of enterprise"
+  ],
+  "scenarios": [
+   [
+    "SC-142",
+    "documente",
+    "L'usage de l'IA commerciale dans les petites entreprises progresse mais reste très minoritaire trois ans après l'essor des outils génératifs."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVP-PCV2-A1",
+    "mesure directe",
+    "3,59 % des entreprises de 10 à 49 personnes en France en 2025, sous le seuil de 7 %."
+   ]
+  ]
+ },
+ {
+  "url": "https://www.insee.fr/fr/statistiques/9203481",
+  "titre": "Dette publique française à 119,6 % du PIB à la fin du troisième trimestre 2026",
+  "titre_en": "French public debt at 119.6% of GDP at the end of Q3 2026",
+  "auteurs": "Insee",
+  "institutions": "Insee",
+  "auteur_fr": "l'Insee",
+  "auteur_en": "INSEE, the French statistics office",
+  "date_publication": "2026-12-18",
+  "type": "statistique officielle",
+  "langue": "fr",
+  "perimetre_geographique": "France",
+  "methodologie": "Dette trimestrielle des administrations publiques au sens de Maastricht (comptes nationaux, Informations Rapides n° 312).",
+  "conclusions": "[fait observé] À la fin du troisième trimestre 2026, la dette publique au sens de Maastricht atteint 3 631,2 Md€, en hausse de 37,4 Md€ sur le trimestre. [fait observé] Elle représente 119,6 % du PIB, après 118,9 % au deuxième trimestre. [fait observé] La dette nette atteint 112,3 % du PIB, après 111,4 %.",
+  "conclusions_en": "[observed] At the end of Q3 2026, Maastricht public debt stood at €3,631.2 billion, up €37.4 billion over the quarter. [observed] It amounted to 119.6% of GDP, after 118.9% in Q2. [observed] Net debt reached 112.3% of GDP, after 111.4%.",
+  "limites": "Mesure la dette, pas le déficit annuel ; aucun lien avec l'IA n'est mesuré. Chiffres trimestriels susceptibles de révision.",
+  "passages": [
+   "À la fin du troisième trimestre 2026, la dette publique au sens de Maastricht s’établit à 3 631,2 Md€.",
+   "Exprimée en pourcentage du produit intérieur brut (PIB), elle s’établit à 119,6 % du PIB, après 118,9 % du PIB au deuxième trimestre 2026.",
+   "La dette nette s’établit à 112,3 % du PIB, après 111,4 % du PIB au deuxième trimestre 2026."
+  ],
+  "lecture": "primaire",
+  "statut": "lu à la source",
+  "scenarios": [
+   [
+    "SC-092",
+    "documente",
+    "Mesure la poursuite de la hausse de la dette publique française ; ne dit rien du rôle de l'IA."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-STA-C2",
+    "contexte",
+    "La hausse de la dette éclaire la marge budgétaire, sans mesurer le seuil de 5,5 % du PIB."
+   ]
+  ]
+ },
+ {
+  "url": "https://www.edpb.europa.eu/news/dutch-dpa-fines-uber-eur-824-990-000-for-unlawful-automated-decision-making-and-insufficient_en",
+  "titre": "Pays-Bas : amende de 824 990 000 euros contre Uber pour des décisions entièrement automatisées visant des chauffeurs",
+  "titre_en": "Dutch DPA fines Uber EUR 824 990 000 for unlawful automated decision-making and insufficient information on profiling",
+  "auteurs": "Comité européen de la protection des données (actualité nationale transmise sur la décision de l'AP)",
+  "institutions": "Autoriteit Persoonsgegevens ; Comité européen de la protection des données",
+  "auteur_fr": "l'autorité néerlandaise de protection des données",
+  "auteur_en": "the Dutch data protection authority",
+  "date_publication": "2026-10-08",
+  "type": "décision",
+  "langue": "en",
+  "perimetre_geographique": "Pays-Bas (affaire transfrontalière, plaintes de chauffeurs français)",
+  "methodologie": "Résumé d'une décision d'amende administrative prise au titre des articles 22 et 13 du RGPD, après plaintes de 171 chauffeurs français transmises par la CNIL.",
+  "conclusions": "[fait observé] L'autorité néerlandaise inflige à Uber une amende de 824 990 000 euros pour des décisions entièrement automatisées visant des chauffeurs et une information insuffisante sur ces décisions. [fait observé] En cas de soupçon de fraude ou d'avis clients trop bas, les comptes étaient désactivés automatiquement, temporairement ou définitivement ; les faits vont de 2018 à 2022. [déclaration] Selon l'autorité, Uber a depuis mis fin aux manquements. [fait observé] Uber a fait appel : la décision n'est pas définitive.",
+  "conclusions_en": "[observed] The Dutch authority fines Uber EUR 824 990 000 for fully automated decisions about drivers and insufficient information about them. [observed] On suspicion of fraud or customer reviews that were too low, accounts were automatically deactivated, temporarily or permanently; the facts date from 2018 to 2022. [statement] According to the authority, Uber has since stopped the violations. [observed] Uber has appealed: the decision is not final.",
+  "limites": "Résumé publié par le Comité européen de la protection des données, pas le texte intégral de la décision. Appel en cours. Faits anciens (2018-2022). La sanction vise des règles de désactivation automatique ; le résumé ne dit pas qu'elles reposaient sur de l'IA.",
+  "passages": [
+   "The Autoriteit Persoonsgegevens (AP), the Dutch data protection authority, imposes a fine of EUR 824 990 000 on Uber. The reason for this is that the AP has ruled that Uber made fully automated decisions about drivers.",
+   "In case of suspicions of fraud or customer reviews that were too low, drivers' accounts were automatically temporarily deactivated or, in case of persistent low customer reviews, permanently deactivated.",
+   "The case concerned incidents between 2018 and 2022.",
+   "Uber has appealed the fine, and there is no final judicial decision yet."
+  ],
+  "lecture": "primaire",
+  "statut": "résumé officiel lu à la source ; texte intégral de la décision non lu",
+  "scenarios": [
+   [
+    "SC-068",
+    "nuance",
+    "Une autorité publique impose une amende lourde à une grande plateforme pour la façon dont son système décide seul : le pouvoir technologique rencontre une limite juridique, encore contestée en appel."
+   ]
+  ],
+  "evenements": []
+ }
+]

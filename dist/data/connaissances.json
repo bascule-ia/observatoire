@@ -225,7 +225,8 @@
    "MONDE-2027-01-01-QU1",
    "MONDE-2027-01-01-QU2",
    "MONDE-2027-01-01-QU3",
-   "MONDE-2027-01-01-QU4"
+   "MONDE-2027-01-01-QU4",
+   "MONDE-2027-01-01-QU5"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -2041,6 +2042,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 22 h)": 57
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QU5",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 22 h)": 9
     }
    }
   ]
@@ -77901,6 +77910,84 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QU4",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2884",
+   "titre": "Petites entreprises : l'IA pour le marketing ou les ventes passe en France de 0,74 % à 3,59 % entre 2023 et 2025 (Eurostat)",
+   "auteurs": "Eurostat",
+   "institutions": "Eurostat (Commission européenne)",
+   "date_publication": "2026-06-15",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=FR&geo=EU27_2020&unit=PC_ENT&size_emp=10-49&indic_is=E_AI_PMS&indic_is=E_AI_TANY&time=2023&time=2024&time=2025",
+   "doi": "",
+   "type": "statistique officielle (base de données)",
+   "langue": "en",
+   "perimetre_geographique": "France et Union européenne à 27",
+   "methodologie": "Enquête européenne sur l'usage des TIC dans les entreprises ; jeu isoc_eb_ai, 10 à 49 personnes occupées, indicateurs E_AI_PMS et E_AI_TANY, en % de toutes les entreprises de la taille. Date retenue : mise à jour du jeu indiquée par l'interface.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait observé] En France, la part des entreprises de 10 à 49 personnes utilisant l'IA pour le marketing ou les ventes est passée de 0,74 % en 2023 à 2,39 % en 2024 puis 3,59 % en 2025 (Union européenne : 1,5 %, 3,91 %, 5,79 %).\n[fait observé] Celles utilisant au moins une technologie d'IA sont passées de 4,72 % à 8,51 % puis 15,04 % (Union européenne : 17 % en 2025).",
+   "limites_methodologiques": "Déclaratif. Valeur française 2023 signalée comme rupture de série : la comparaison avec 2023 est fragile. Les entreprises de moins de 10 personnes sont exclues. Aucun effet sur les ventes ou l'emploi n'est mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-142",
+   "statut_acces": "lu à la source (réponse de l'interface de données Eurostat ; les passages sont les libellés du jeu de données, les chiffres sont ses valeurs)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QU5",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2885",
+   "titre": "Dette publique française à 119,6 % du PIB à la fin du troisième trimestre 2026",
+   "auteurs": "Insee",
+   "institutions": "Insee",
+   "date_publication": "2026-12-18",
+   "url": "https://www.insee.fr/fr/statistiques/9203481",
+   "doi": "",
+   "type": "statistique officielle",
+   "langue": "fr",
+   "perimetre_geographique": "France",
+   "methodologie": "Dette trimestrielle des administrations publiques au sens de Maastricht (comptes nationaux, Informations Rapides n° 312).",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait observé] À la fin du troisième trimestre 2026, la dette publique au sens de Maastricht atteint 3 631,2 Md€, en hausse de 37,4 Md€ sur le trimestre. [fait observé] Elle représente 119,6 % du PIB, après 118,9 % au deuxième trimestre. [fait observé] La dette nette atteint 112,3 % du PIB, après 111,4 %.",
+   "limites_methodologiques": "Mesure la dette, pas le déficit annuel ; aucun lien avec l'IA n'est mesuré. Chiffres trimestriels susceptibles de révision.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-092",
+   "statut_acces": "lu à la source",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QU5",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2886",
+   "titre": "Pays-Bas : amende de 824 990 000 euros contre Uber pour des décisions entièrement automatisées visant des chauffeurs",
+   "auteurs": "Comité européen de la protection des données (actualité nationale transmise sur la décision de l'AP)",
+   "institutions": "Autoriteit Persoonsgegevens ; Comité européen de la protection des données",
+   "date_publication": "2026-10-08",
+   "url": "https://www.edpb.europa.eu/news/dutch-dpa-fines-uber-eur-824-990-000-for-unlawful-automated-decision-making-and-insufficient_en",
+   "doi": "",
+   "type": "décision",
+   "langue": "en",
+   "perimetre_geographique": "Pays-Bas (affaire transfrontalière, plaintes de chauffeurs français)",
+   "methodologie": "Résumé d'une décision d'amende administrative prise au titre des articles 22 et 13 du RGPD, après plaintes de 171 chauffeurs français transmises par la CNIL.",
+   "population_etudiee": "",
+   "conclusions_principales": "[fait observé] L'autorité néerlandaise inflige à Uber une amende de 824 990 000 euros pour des décisions entièrement automatisées visant des chauffeurs et une information insuffisante sur ces décisions. [fait observé] En cas de soupçon de fraude ou d'avis clients trop bas, les comptes étaient désactivés automatiquement, temporairement ou définitivement ; les faits vont de 2018 à 2022. [déclaration] Selon l'autorité, Uber a depuis mis fin aux manquements. [fait observé] Uber a fait appel : la décision n'est pas définitive.",
+   "limites_methodologiques": "Résumé publié par le Comité européen de la protection des données, pas le texte intégral de la décision. Appel en cours. Faits anciens (2018-2022). La sanction vise des règles de désactivation automatique ; le résumé ne dit pas qu'elles reposaient sur de l'IA.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-068",
+   "statut_acces": "résumé officiel lu à la source ; texte intégral de la décision non lu",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QU5",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -113726,6 +113813,24 @@
    "scenario": "SC-055",
    "lien": "nuance",
    "explication": "La capacité réservée est très supérieure à ce que les sites consomment aujourd'hui."
+  },
+  {
+   "document": "DOC-VEI-2884",
+   "scenario": "SC-142",
+   "lien": "documente",
+   "explication": "L'usage de l'IA commerciale dans les petites entreprises progresse mais reste très minoritaire trois ans après l'essor des outils génératifs."
+  },
+  {
+   "document": "DOC-VEI-2885",
+   "scenario": "SC-092",
+   "lien": "documente",
+   "explication": "Mesure la poursuite de la hausse de la dette publique française ; ne dit rien du rôle de l'IA."
+  },
+  {
+   "document": "DOC-VEI-2886",
+   "scenario": "SC-068",
+   "lien": "nuance",
+   "explication": "Une autorité publique impose une amende lourde à une grande plateforme pour la façon dont son système décide seul : le pouvoir technologique rencontre une limite juridique, encore contestée en appel."
   }
  ],
  "acteurs_connaissances": [
@@ -131571,6 +131676,26 @@
    "valeur": "",
    "passage": "Elle a atteint près de 1 TWh en 2025",
    "explication": "Des droits attribués ne sont pas une puissance raccordée ; RTE juge la réalisation incertaine.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2884",
+   "evenement": "EVP-PCV2-A1",
+   "lien": "mesure directe",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Enterprises using AI technologies for marketing or sales",
+   "explication": "3,59 % des entreprises de 10 à 49 personnes en France en 2025, sous le seuil de 7 %.",
+   "date": "2027-01-01"
+  },
+  {
+   "document": "DOC-VEI-2885",
+   "evenement": "EVT-STA-C2",
+   "lien": "contexte",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "À la fin du troisième trimestre 2026, la dette publique au sens de Maastricht s’établit à 3 631,2 Md€.",
+   "explication": "La hausse de la dette éclaire la marge budgétaire, sans mesurer le seuil de 5,5 % du PIB.",
    "date": "2027-01-01"
   }
  ],
