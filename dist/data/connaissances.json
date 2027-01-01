@@ -208,7 +208,8 @@
    "MONDE-2027-01-01-QS13",
    "MONDE-2027-01-01-QS15",
    "MONDE-2027-01-01-QS16",
-   "MONDE-2027-01-01-QS17"
+   "MONDE-2027-01-01-QS17",
+   "MONDE-2027-01-01-VOITURES"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1888,6 +1889,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 17 h 45)": 16
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-VOITURES",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (agents négociateurs en automobile)": 8
     }
    }
   ]
@@ -68466,6 +68475,110 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QS17",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2527",
+   "titre": "États-Unis : des acheteurs confient à des agents d'IA la négociation d'une voiture avec les concessions",
+   "auteurs": "PYMNTS (d'après le Wall Street Journal)",
+   "institutions": "PYMNTS",
+   "date_publication": "2026-12-30",
+   "url": "https://pymnts.com/news/artificial-intelligence/2026/car-dealers-learn-ai-agents-drive-hard-bargains",
+   "doi": "",
+   "type": "article de presse",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Reprise par PYMNTS d'une enquête du Wall Street Journal (non lue directement). Même sujet que l'article de Frandroid.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] Un directeur de concession BMW du New Jersey dit que les agents d'IA qui le contactent ne veulent pas prendre rendez-vous et que « leur travail pour le client est d'obtenir le meilleur prix ». [fait observé] La presse décrit des agents qui relancent les vendeurs pour obtenir un prix écrit complet. [non mesuré] Aucune mesure indépendante de la part des acheteurs concernés ni de ce qu'ils économisent.",
+   "limites_methodologiques": "Article de presse de seconde main ; exemples individuels, choisis par le journal.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-029 | SC-110",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-VOITURES",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2528",
+   "titre": "CarEdge : bilan de son agent d'IA négociateur de voitures, juillet 2025 à décembre 2026 (chiffres de l'entreprise)",
+   "auteurs": "CarEdge",
+   "institutions": "CarEdge",
+   "date_publication": "2027-01-01",
+   "url": "https://caredge.com/reports/ai-negotiation-impact",
+   "doi": "",
+   "type": "données d'entreprise",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Tableau de bord publié et actualisé chaque jour par le vendeur du service, lu le 1er janvier 2027. Économie calculée par véhicule : prix le plus haut proposé moins dernier prix proposé. Répartition affichée : 49 199 négociations à plusieurs offres, dont 8 128 sans baisse.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] 184 933 démarches auprès de concessions de juillet 2025 au 31 décembre 2026 ; 68 % obtiennent une réponse. [déclaré] 103,4 millions de dollars d'économies revendiquées, 2 518 dollars en moyenne par négociation ayant obtenu une baisse. [estimation] D'après la répartition affichée, environ 41 000 négociations ont obtenu une baisse, soit un peu plus d'une démarche sur cinq ; les autres sont sans baisse ou sans comparaison possible. [non mesuré] Le prix réellement payé.",
+   "limites_methodologiques": "Chiffres du vendeur, non audités ; écart entre deux prix proposés, pas une économie par rapport au marché ni un prix signé ; toute démarche est comptée comme une négociation.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-029",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-VOITURES",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2529",
+   "titre": "Côté vendeurs : DriveCentric, éditeur de logiciels pour concessions, détecte les agents d'achat et dit qu'ils ont contacté 81 % de ses concessions en une semaine",
+   "auteurs": "Car Dealership Guy (entretien avec les dirigeants de DriveCentric)",
+   "institutions": "DriveCentric",
+   "date_publication": "2026-12-10",
+   "url": "https://www.dealershipguy.com/podcast/how-ai-shopping-bots-are-rewriting-car-sales-how-to-capture-them-matt-leone-and-michael-af",
+   "doi": "",
+   "type": "présentation d'entretien (entreprise)",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Page de présentation d'un épisode audio (non écouté) dans lequel les dirigeants de l'éditeur rapportent les données de leur outil.",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] Les agents d'achat ont contacté 81 % des concessions clientes en une semaine et produit un courriel sur douze. [déclaré] L'éditeur propose un service de détection fondé sur plus de 20 modèles. [déclaré] Des réponses rapides, transparentes et avec tous les frais aideraient les concessions à être recommandées par ces agents. [non mesuré] Aucun effet mesuré sur les ventes, les marges ou les prix.",
+   "limites_methodologiques": "Chiffres d'une entreprise qui vend la détection ; période et effectifs non précisés sur la page ; contacter une concession n'est pas acheter.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-029",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-VOITURES",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2530",
+   "titre": "Agents acheteurs contre agents vendeurs : en simulation, le modèle le plus faible fait perdre de l'argent à son camp",
+   "auteurs": "Shenzhe Zhu, Jiao Sun, Yi Nian, Tobin South, Alex Pentland, Jiaxin Pei",
+   "institutions": "Stanford University et autres",
+   "date_publication": "2026-12-08",
+   "url": "https://arxiv.org/abs/2506.00073",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "anglais",
+   "perimetre_geographique": "Simulation",
+   "methodologie": "Négociations entièrement simulées entre neuf modèles de langage sur des produits réels (électronique, véhicules, immobilier) ; version 5 du 8 décembre 2026 (première version en mai 2025).",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimation] En simulation, face à un vendeur faible, un acheteur obtient une baisse supérieure d'environ 5 à 11 %, et les vendeurs faibles gagnent en moyenne 9,5 % de moins qu'à forces égales. [estimation] Les agents commettent des erreurs qui coûtent de l'argent : budget dépassé ou offre déraisonnable acceptée. [non mesuré] Aucune transaction réelle.",
+   "limites_methodologiques": "Simulation, sans acheteurs ni vendeurs réels ; résultats sensibles à la consigne ; modèles testés déjà remplacés ; prépublication.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-029",
+   "statut_acces": "acquis",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-VOITURES",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -101993,6 +102106,36 @@
    "scenario": "SC-130",
    "lien": "documente",
    "explication": "Un organisme public borne par la règle la délégation à l'IA et le sort des données : choix collectif explicite, sans preuve d'effet."
+  },
+  {
+   "document": "DOC-VEI-2527",
+   "scenario": "SC-029",
+   "lien": "documente",
+   "explication": "Aux États-Unis, des agents côté acheteur négocient déjà avec des concessions ; ce sont des achats de particuliers, pas des transactions entre entreprises."
+  },
+  {
+   "document": "DOC-VEI-2527",
+   "scenario": "SC-110",
+   "lien": "documente",
+   "explication": "Des acheteurs délèguent à un assistant une étape d'un achat important ; la part des achats concernés n'est pas mesurée."
+  },
+  {
+   "document": "DOC-VEI-2528",
+   "scenario": "SC-029",
+   "lien": "documente",
+   "explication": "Un service commercial fait négocier des agents avec des concessions à grande échelle selon son propre décompte ; les résultats ne sont pas vérifiés par un tiers."
+  },
+  {
+   "document": "DOC-VEI-2529",
+   "scenario": "SC-029",
+   "lien": "documente",
+   "explication": "Les vendeurs s'équipent pour repérer les agents des acheteurs et leur répondre ; ce n'est pas encore une négociation automatisée des deux côtés."
+  },
+  {
+   "document": "DOC-VEI-2530",
+   "scenario": "SC-029",
+   "lien": "nuance",
+   "explication": "Agent contre agent, le résultat dépend du modèle de chaque camp ; en simulation seulement."
   }
  ],
  "acteurs_connaissances": [
