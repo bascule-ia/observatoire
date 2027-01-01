@@ -186,7 +186,8 @@
    "MONDE-2027-01-01-QN1",
    "MONDE-2027-01-01-QO1",
    "MONDE-2027-01-01-QP1",
-   "MONDE-2027-01-01-QP2"
+   "MONDE-2027-01-01-QP2",
+   "MONDE-2027-01-01-QP3"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1690,6 +1691,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 13 h)": 7
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QP3",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 13 h)": 0
     }
    }
   ]
@@ -96359,6 +96368,54 @@
    "scenario": "SC-123",
    "lien": "documente",
    "explication": "Déclaré (estimation d'une entreprise, LinkedIn) : l'IA aurait contribué à créer environ 2 millions d'emplois, ce qui éclaire le volet créations du scénario. Limite : créations brutes sans destructions, méthode et période non publiées, entreprise intéressée."
+  },
+  {
+   "document": "DOC-VEI-1156",
+   "scenario": "SC-098",
+   "lien": "documente",
+   "explication": "Mesuré en laboratoire (prépublication, 178 essaims d'agents simulés) : selon les règles, la part des agents gpt-oss qui trichent va de 95 % à 41 %, et la surveillance par d'autres agents varie fortement avec la méthode de codage. Limite : un seul type de triche, baisse non retrouvée avec une autre paire de modèles, rien sur une perte de contrôle en conditions réelles."
+  },
+  {
+   "document": "DOC-VEI-1100",
+   "scenario": "SC-055",
+   "lien": "nuance",
+   "explication": "Mesuré (RTE) : la France exporte en solde 51 TWh au premier semestre 2026, après 92,3 TWh en 2025, signe qu'à l'échelle nationale l'électricité produite dépasse alors la demande. Limite : ne dit rien des raccordements, des réseaux locaux, des centres de données ni des années suivantes."
+  },
+  {
+   "document": "DOC-VEI-0888",
+   "scenario": "SC-094",
+   "lien": "documente",
+   "explication": "Officiel : les autorités européennes désignent 19 prestataires informatiques critiques pour la finance, dont AWS, Google Cloud et Microsoft, ce qui documente une dépendance commune à quelques fournisseurs. Limite : une désignation, pas une panne ni une mesure du risque ; aucun éditeur de modèles d'IA n'y figure en tant que tel."
+  },
+  {
+   "document": "DOC-VEI-1969",
+   "scenario": "SC-043",
+   "lien": "nuance",
+   "explication": "Déclaré (dirigeants de Ford, rapportés par la presse) : 350 ingénieurs expérimentés recrutés après que l'IA et les systèmes automatisés n'ont pas atteint la qualité voulue ; Ford n'abandonne pas l'IA. Limite : un seul constructeur, source secondaire, rien sur le degré d'autonomie des usines."
+  },
+  {
+   "document": "DOC-VEI-1040",
+   "scenario": "SC-128",
+   "lien": "nuance",
+   "explication": "Mesuré (expérience en ligne, 1 174 adultes en Argentine, prépublication) : l'assistant réduit d'environ trois quarts l'écart de performance lié au diplôme, sans dégrader le travail fait juste après sans lui. Limite : des adultes et non des élèves, une seule tâche de bureau, suivi immédiat, aucun apprentissage durable mesuré."
+  },
+  {
+   "document": "DOC-VEI-1155",
+   "scenario": "SC-128",
+   "lien": "documente",
+   "explication": "Déclaré (prépublication, 560 étudiants en physique) : 22 % disent demander souvent à l'IA la solution complète d'un devoir, de 8 % à 43 % selon l'université. Limite : montre l'usage qui pourrait court-circuiter l'apprentissage, sans mesurer ni les notes ni ce qui est appris ; une université par pays."
+  },
+  {
+   "document": "DOC-VEI-1491",
+   "scenario": "SC-100",
+   "lien": "nuance",
+   "explication": "Scénarios modélisés à partir de jugements d'experts (Nature Climate Change) : avec l'IA, les émissions mondiales cumulées de CO2 d'ici 2040 vont de 11 % de plus à 1,4 % de moins qu'une référence sans ses effets, selon sa croissance et les politiques. Limite : ni mesure ni prévision, résumé seul lu."
+  },
+  {
+   "document": "DOC-VEI-1498",
+   "scenario": "SC-004",
+   "lien": "nuance",
+   "explication": "Mesuré (36 935 documents de travail en économie) : la production augmente de 18 % en 2025-26 par rapport à la tendance, surtout chez des chercheurs déjà publiants. Limite : un volume de textes dans une discipline, pas des découvertes ni leur qualité ; l'IA est désignée par la chronologie, sans usage observé."
   }
  ],
  "acteurs_connaissances": [
