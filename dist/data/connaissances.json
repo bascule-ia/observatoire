@@ -196,7 +196,8 @@
    "MONDE-2027-01-01-QS1",
    "MONDE-2027-01-01-QS2",
    "MONDE-2027-01-01-QS3",
-   "MONDE-2027-01-01-QS4"
+   "MONDE-2027-01-01-QS4",
+   "MONDE-2027-01-01-QS5"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -1780,6 +1781,14 @@
     "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
     "controle_des_passages": {
      "passage contre-relu (passe B de 15 h)": 39
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "famille": "MONDE-2027-01-01-QS5",
+    "objet": "Lot du 1/01/2027 : pièces neuves, citations retrouvées dans la source.",
+    "controle_des_passages": {
+     "passage contre-relu (passe B de 15 h)": 9
     }
    }
   ]
@@ -66046,6 +66055,58 @@
    "date_derniere_verification": "2027-01-01",
    "familles_de_veille": "MONDE-2027-01-01-QS4",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2446",
+   "titre": "Fed : les engagements hors bilan des sept plus grandes entreprises d'IA dépasseraient 3 000 milliards de dollars en valeur maximale potentielle (gouverneur Barr)",
+   "auteurs": "Michael S. Barr",
+   "institutions": "Board of Governors of the Federal Reserve System",
+   "date_publication": "2026-11-16",
+   "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+   "doi": "",
+   "type": "discours",
+   "langue": "anglais",
+   "perimetre_geographique": "États-Unis",
+   "methodologie": "Discours à la conférence ACM sur l'IA en finance (Milan), reprenant les estimations du rapport de stabilité financière de novembre 2026 de la Fed.",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimation] La dette au bilan des sept plus grandes entreprises d'IA dépasserait 800 milliards de dollars avant la fin 2026. | [estimation] La valeur nominale maximale des engagements hors bilan de ces sept entreprises dépasserait 3 000 milliards de dollars. | [déclaré] Les emprunteurs plus fragiles voient leur coût du capital monter nettement et recourent à des montages adossés à des actifs plus complexes. | [déclaré] La prime de risque des actions est basse au regard de l'histoire, mais loin d'être aussi basse que pendant la bulle internet. | [déclaré] La dette qui porte le boom restant limitée, Barr se dit moins inquiet de pertes directes, mais un retournement brutal pourrait provoquer un désendettement rapide et des ventes forcées.",
+   "limites_methodologiques": "Les chiffres viennent du rapport de stabilité financière de la Fed de novembre 2026, dont la fiche déjà en base (DOC-VEI-0601) ne les retient pas. Les 3 000 milliards sont un maximum potentiel, non actualisé, pas une dette due. Position personnelle de l'orateur.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-020",
+   "statut_acces": "acquis (lu en partie : passages IA et financement)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QS5",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-2447",
+   "titre": "BCE : les entreprises conceptrices ou adoptrices d'IA ont accru leur levier d'endettement d'environ 1 à 1,5 point de plus que des entreprises comparables depuis début 2025",
+   "auteurs": "Frank Elderson",
+   "institutions": "Banque centrale européenne (supervision bancaire)",
+   "date_publication": "2026-12-09",
+   "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "doi": "",
+   "type": "discours",
+   "langue": "anglais",
+   "perimetre_geographique": "zone euro",
+   "methodologie": "Discours au sommet Grand Continent (Aoste) s'appuyant sur des travaux de la BCE, dont la revue de stabilité financière de novembre 2026 ; méthode de comparaison des leviers non détaillée dans le texte.",
+   "population_etudiee": "",
+   "conclusions_principales": "[estimation] Depuis début 2025, développeurs et adopteurs d'IA ont accru leur levier d'environ 1 à 1,5 point de plus que des entreprises comparables. | [estimation] Le financement direct des centres de données ne représenterait que 1,2 % des expositions de crédit aux entreprises des banques selon le corps du discours (la note précise que ce chiffre couvre aussi semi-conducteurs et éditeurs de logiciels), mais peut peser lourd dans les nouveaux prêts de certaines. | [déclaré] Les grandes banques de la zone euro jouent un rôle relativement mineur dans le financement direct de la chaîne de l'IA. | [déclaré] La BCE mènera en 2027 des examens ciblés et des inspections sur les prêts aux centres de données.",
+   "limites_methodologiques": "Discours ; méthode de comparaison des leviers non publiée dans le texte. Incohérence interne : le corps attribue les 1,2 % au financement direct des centres de données, la note de bas de page (AnaCredit, T2 2026, environ 62 milliards d'euros) aux prêts liés à l'IA au sens large (centres de données, semi-conducteurs, logiciels), hors prêts indirects.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-020",
+   "statut_acces": "acquis (lu en partie : passages IA et financement)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-01",
+   "familles_de_veille": "MONDE-2027-01-01-QS5",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -99171,6 +99232,18 @@
    "scenario": "SC-130",
    "lien": "documente",
    "explication": "Exemple de règles sur l'IA fixées par négociation, avec engagement sur l'emploi."
+  },
+  {
+   "document": "DOC-VEI-2446",
+   "scenario": "SC-020",
+   "lien": "documente",
+   "explication": "Mesure la dette et les engagements qui pourraient amplifier une réévaluation des actifs liés à l'IA."
+  },
+  {
+   "document": "DOC-VEI-2447",
+   "scenario": "SC-020",
+   "lien": "nuance",
+   "explication": "L'endettement lié à l'IA monte, mais l'exposition bancaire directe reste faible en moyenne."
   }
  ],
  "acteurs_connaissances": [
