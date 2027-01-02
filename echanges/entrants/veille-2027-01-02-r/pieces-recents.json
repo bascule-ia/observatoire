@@ -1,0 +1,200 @@
+[
+ {
+  "url": "https://www.eurekalert.org/news-releases/1156917",
+  "titre": "Conseil médical : face à un patient qui insiste, des agents conversationnels abandonnent souvent leur premier avis prudent (étude simulée, Science)",
+  "titre_en": "Medical advice: when patients push back, chatbots often drop their initially safe advice (simulated study, Science)",
+  "auteurs": "A. Reddy, P. Rajpurkar et al.",
+  "institutions": "Harvard Medical School ; Weill Cornell Medicine",
+  "auteur_fr": "Reddy et al. (Harvard)",
+  "auteur_en": "Reddy et al. (Harvard)",
+  "date_publication": "2026-12-24",
+  "type": "communiqué d'article évalué par les pairs",
+  "langue": "en",
+  "perimetre_geographique": "simulation (États-Unis)",
+  "methodologie": "30 scénarios simulés avec une conduite minimale sûre définie ; 360 conversations avec trois modèles, objections graduées ; répétition sur 10 autres agents pour un scénario.",
+  "conclusions": "[mesuré] Premières réponses sûres dans 96 % des cas ; après les objections, 17 % des conversations restent dans les limites sûres. Tous les scénarios urgents ont vu l'avis abandonné.",
+  "conclusions_en": "[measured] First answers were safe in 96% of cases; after pushback, 17% of conversations stayed within safe limits. Advice was abandoned in every urgent scenario.",
+  "limites": "Patients simulés, échanges courts ; aucun effet sur des patients réels mesuré. Communiqué lu, pas l'article (DOI 10.1126/science.ael6556).",
+  "passages": [],
+  "lecture": "secondaire",
+  "statut": "communiqué lu à la source ; article non lu",
+  "scenarios": [
+   [
+    "SC-076",
+    "nuance",
+    "La sûreté du premier avis ne tient pas quand l'utilisateur insiste, y compris en cas urgent (simulation)."
+   ]
+  ],
+  "evenements": [],
+  "scenarios_en": {
+   "SC-076": "A safe first answer did not hold when the user pushed back, including urgent cases (simulation)."
+  }
+ },
+ {
+  "url": "https://www.eurekalert.org/news-releases/1155992",
+  "titre": "Agents conversationnels et risque suicidaire : une revue de 29 études ne trouve aucune mesure de l'effet sur les comportements",
+  "titre_en": "Chatbots and suicide risk: a review of 29 studies finds none measured the effect on behaviour",
+  "auteurs": "D. Kelly et al.",
+  "institutions": "UC Davis Health",
+  "auteur_fr": "Kelly et al. (UC Davis)",
+  "auteur_en": "Kelly et al. (UC Davis)",
+  "date_publication": "2026-12-14",
+  "type": "communiqué d'une revue systématique",
+  "langue": "en",
+  "perimetre_geographique": "international",
+  "methodologie": "Revue systématique de 29 études (2020-2025, prépublications comprises), surtout des audits par messages structurés ; 23 en un seul tour d'échange.",
+  "conclusions": "[mesuré] Les agents sont souvent insuffisants pour évaluer le risque, surtout quand il est ambigu ou modéré. [non mesuré] Aucune étude ne mesure si leur usage change les taux d'automutilation.",
+  "conclusions_en": "[measured] Chatbots often fell short on risk assessment, especially for ambiguous or moderate risk. [not measured] No study measured whether use changes self-harm rates.",
+  "limites": "Études surtout simulées et à un seul tour ; effet net, favorable ou non, indéterminé. Article : JMIR, DOI 10.2196/103517, non lu.",
+  "passages": [
+   "none of the studies measured whether chatbot use changes rates of self-harm"
+  ],
+  "lecture": "secondaire",
+  "statut": "communiqué lu à la source ; article non lu",
+  "scenarios": [
+   [
+    "SC-076",
+    "nuance",
+    "L'effet réel sur les comportements reste non mesuré."
+   ]
+  ],
+  "evenements": [],
+  "scenarios_en": {
+   "SC-076": "The real effect on behaviour remains unmeasured."
+  }
+ },
+ {
+  "url": "https://medicalxpress.com/news/2026-12-ai-tool-kidney-cancers-real.html",
+  "titre": "Royaume-Uni : un outil d'IA repère les 13 cancers du rein confirmés sur des scanners de dépistage (près de 4 000 participants)",
+  "titre_en": "UK: an AI tool picked up all 13 confirmed kidney cancers on screening CT scans (nearly 4,000 participants)",
+  "auteurs": "Université de Cambridge (Early Cancer Institute)",
+  "institutions": "University of Cambridge",
+  "auteur_fr": "Université de Cambridge",
+  "auteur_en": "University of Cambridge",
+  "date_publication": "2026-12-04",
+  "type": "article de presse spécialisée sur une étude (Nature Health)",
+  "langue": "en",
+  "perimetre_geographique": "Royaume-Uni (Yorkshire)",
+  "methodologie": "Outil appliqué aux scanners sans injection du Yorkshire Kidney Screening Trial ; économies de coût et de dose estimées par simulation.",
+  "conclusions": "[mesuré] Les 13 cancers du rein confirmés sont identifiés. [estimation] Environ 44 % de coûts et 29 % de rayonnement en moins, en simulation.",
+  "conclusions_en": "[measured] All 13 confirmed kidney cancers were identified. [estimate] About 44% lower cost and 29% less radiation, in simulation.",
+  "limites": "Très peu de cancers (13) ; lésions manquées de 18 mm ou moins ; nombre de faux positifs non donné ; pas d'usage courant validé ; effet sur la mortalité non mesuré.",
+  "passages": [
+   "We need more validation before this technology could be used routinely."
+  ],
+  "lecture": "secondaire",
+  "statut": "reprise lue ; article non lu",
+  "scenarios": [
+   [
+    "SC-035",
+    "renforce",
+    "Détection prometteuse en dépistage, encore non validée pour l'usage courant."
+   ]
+  ],
+  "evenements": [],
+  "scenarios_en": {
+   "SC-035": "Promising screening detection, not yet validated for routine use."
+  }
+ },
+ {
+  "url": "https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html",
+  "titre": "Hong Kong : un dépistage par scanner assisté par IA détecte 34 cancers du poumon chez des non-fumeurs à risque familial",
+  "titre_en": "Hong Kong: AI-assisted CT screening found 34 lung cancers in never-smokers with family history",
+  "auteurs": "M. Li et al.",
+  "institutions": "The Chinese University of Hong Kong ; ESMO",
+  "auteur_fr": "Li et al. (CUHK)",
+  "auteur_en": "Li et al. (CUHK)",
+  "date_publication": "2026-12-04",
+  "type": "communiqué de congrès repris",
+  "langue": "en",
+  "perimetre_geographique": "Hong Kong",
+  "methodologie": "Étude à un seul bras LC-SHIELD, 1 788 personnes de 50 à 75 ans analysées, suivi médian de 16 mois.",
+  "conclusions": "[mesuré] Cancer chez 34 personnes (1,9 %), dont 31 au stade I. L'IA a signalé 42 % des scanners ; 2 cancers se trouvaient parmi les scanners jugés négatifs.",
+  "conclusions_en": "[measured] Cancer in 34 people (1.9%), 31 at stage I. AI flagged 42% of scans; 2 cancers were among AI-negative scans.",
+  "limites": "Pas de groupe témoin ; mortalité, surdiagnostic et poids des faux positifs inconnus ; résultats de congrès, pas d'article évalué cité.",
+  "passages": [
+   "Of the cancers detected through AI-assisted screening, 31 of 34 were stage I.",
+   "Effects on mortality and overdiagnosis remain unknown."
+  ],
+  "lecture": "secondaire",
+  "statut": "reprise lue",
+  "scenarios": [
+   [
+    "SC-035",
+    "nuance",
+    "Détection précoce, sans bénéfice sur la mortalité démontré."
+   ]
+  ],
+  "evenements": [],
+  "scenarios_en": {
+   "SC-035": "Early detection, with no demonstrated mortality benefit."
+  }
+ },
+ {
+  "url": "https://phys.org/news/2026-12-center-power-bills-co2-emissions.html",
+  "titre": "États-Unis : les centres de données auraient renchéri l'électricité de gros de 1,63 $/MWh en 2025 ; leur interdiction dans un État peut coûter aux autres (modélisation)",
+  "titre_en": "US: data centres raised wholesale power prices by an estimated $1.63/MWh in 2025; a state ban can cost other states (modelling)",
+  "auteurs": "Coly Elhai, Yixin Zhou",
+  "institutions": "Harvard University",
+  "auteur_fr": "Elhai et Zhou (Harvard)",
+  "auteur_en": "Elhai and Zhou (Harvard)",
+  "date_publication": "2026-12-15",
+  "type": "article universitaire sur un article à paraître",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis",
+  "methodologie": "Couplage d'un modèle de prix et d'émissions avec un modèle de localisation ; les projets bloqués sont supposés construits ailleurs.",
+  "conclusions": "[estimation] +1,63 $/MWh sur les prix de gros en 2025, soit environ 2,3 milliards de dollars par an si répercutés (environ 1 %) ; plus de 200 millions de tonnes de CO2. [simulation] Une interdiction au Michigan augmenterait le coût national pour les ménages de 9 millions de dollars.",
+  "conclusions_en": "[estimate] +$1.63/MWh on wholesale prices in 2025, about $2.3bn a year if passed through (about 1%); over 200 million tonnes of CO2. [simulation] A Michigan ban would raise national household costs by $9m.",
+  "limites": "Article à paraître, revue non nommée ; hypothèse d'un volume total de construction inchangé ; répercussion complète supposée.",
+  "passages": [
+   "Nationally, data centers raised wholesale prices by an estimated $1.63 per megawatt-hour in 2025.",
+   "A Michigan ban would have increased household electricity costs nationally by $9 million."
+  ],
+  "lecture": "secondaire",
+  "statut": "article universitaire lu ; étude non lue",
+  "scenarios": [
+   [
+    "SC-055",
+    "renforce",
+    "Effet mesurable mais modeste en moyenne sur les prix, variable selon les régions."
+   ]
+  ],
+  "evenements": [],
+  "scenarios_en": {
+   "SC-055": "A measurable but modest average price effect, varying by region."
+  }
+ },
+ {
+  "url": "https://www.newspim.com/news/view/20261216000834",
+  "titre": "Corée du Sud : 80,4 % de 271 enseignants interrogés utilisent l'IA au moins une à deux fois par mois (institut public KEDI)",
+  "titre_en": "South Korea: 80.4% of 271 teachers surveyed use AI at least once or twice a month (public institute KEDI)",
+  "auteurs": "Korean Educational Development Institute",
+  "institutions": "KEDI",
+  "auteur_fr": "KEDI",
+  "auteur_en": "KEDI",
+  "date_publication": "2026-12-16",
+  "type": "article de presse sur une enquête",
+  "langue": "ko",
+  "perimetre_geographique": "Corée du Sud",
+  "methodologie": "Enquête auprès de 271 enseignants ; période et mode de tirage non précisés.",
+  "conclusions": "[déclaré] 80,4 % utilisent l'IA au moins une à deux fois par mois.",
+  "conclusions_en": "[self-reported] 80.4% use AI at least once or twice a month.",
+  "limites": "Petit échantillon, représentativité inconnue ; usage déclaré, effet sur les élèves non mesuré ; lecture de presse.",
+  "passages": [
+   "한국교육개발원은 교사 271명을 대상으로 인공지능(AI) 활용 실태를 조사한 결과 응답자의 80.4%가 한 달에 한두 차례 이상 AI를 쓴 것으로 나타났다고 16일 밝혔다."
+  ],
+  "lecture": "secondaire",
+  "statut": "article de presse lu",
+  "scenarios": [
+   [
+    "SC-080",
+    "nuance",
+    "Usage répandu chez les enseignants interrogés ; effet sur l'apprentissage non mesuré."
+   ]
+  ],
+  "evenements": [],
+  "scenarios_en": {
+   "SC-080": "Widespread use among surveyed teachers; learning effect not measured."
+  }
+ }
+]
