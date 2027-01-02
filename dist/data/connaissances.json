@@ -244,7 +244,8 @@
    "MONDE-2027-01-02-S",
    "MONDE-2027-01-02-V",
    "MONDE-2027-01-02-W",
-   "MONDE-2027-01-02-X"
+   "MONDE-2027-01-02-X",
+   "MONDE-2027-01-02-Y"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -2227,6 +2228,14 @@
     "objet": "Lot -x du 2/01/2027 : textes applicables au 1er janvier 2027, contre-relus.",
     "controle_des_passages": {
      "passage contre-relu (lot -x)": 16
+    }
+   },
+   {
+    "date": "2027-01-02",
+    "famille": "MONDE-2027-01-02-Y",
+    "objet": "Lot -y du 2/01/2027 : textes applicables au 1er janvier 2027, contre-relus.",
+    "controle_des_passages": {
+     "passage contre-relu (lot -y)": 2
     }
    }
   ]
@@ -83244,6 +83253,58 @@
    "date_derniere_verification": "2027-01-02",
    "familles_de_veille": "MONDE-2027-01-02-X",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-3070",
+   "titre": "Suède : depuis le 1er janvier 2027, la responsabilité sans faute du fait des produits couvre les logiciels, y compris autonomes",
+   "auteurs": "Riksdag de Suède (produktansvarslag, SFS 2026:1969)",
+   "institutions": "Riksdag de Suède (produktansvarslag, SFS 2026:1969)",
+   "date_publication": "2026-11-26",
+   "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/produktansvarslag-20261969_sfs-2026-1969/",
+   "doi": "",
+   "type": "texte de loi",
+   "langue": "sv",
+   "perimetre_geographique": "Suède",
+   "methodologie": "Texte de la loi (SFS 2026:1969) lu sur le site du Riksdag.",
+   "population_etudiee": "",
+   "conclusions_principales": "La nouvelle loi, en vigueur le 1er janvier 2027, définit le produit comme un bien meuble ou un logiciel ; le gouvernement précise que les logiciels autonomes sont couverts et que la perte ou l'altération de données devient indemnisable (pour les données à usage exclusivement personnel). L'ancienne loi reste applicable aux produits mis sur le marché ou en service avant cette date.",
+   "limites_methodologiques": "La loi exclut le logiciel libre fourni hors activité commerciale. La mention des logiciels « autonomes » vient des travaux du gouvernement, non relus à la source. Aucun cas jugé, aucun effet mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-126",
+   "statut_acces": "acquis (primaire lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-Y",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-3071",
+   "titre": "Illinois : depuis le 1er janvier 2027, l'IA ne peut plus noter les enseignants des écoles publiques",
+   "auteurs": "Gouverneur de l'Illinois (SB 2909)",
+   "institutions": "Gouverneur de l'Illinois (SB 2909)",
+   "date_publication": "2026-07-10",
+   "url": "https://gov-pritzker-newsroom.prezly.com/s/3cad708e-4d51-41f5-bcd2-acd3679c892f?preview=",
+   "doi": "",
+   "type": "communiqué officiel de promulgation",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (Illinois)",
+   "methodologie": "Liste officielle des lois signées, salle de presse du gouverneur.",
+   "population_etudiee": "",
+   "conclusions_principales": "La loi signée interdit à l'évaluateur d'attribuer par IA une note ou une appréciation à une composante de l'évaluation d'un enseignant, et à l'enseignant de produire par IA les preuves de pratique jugées lors de cette évaluation.",
+   "limites_methodologiques": "Résumé d'une phrase publié par le gouverneur ; texte de loi non lu. Vise l'évaluation des enseignants, sans effet mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "acquis (communiqué lu, texte de loi non lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-Y",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -120509,6 +120570,18 @@
    "scenario": "SC-130",
    "lien": "documente",
    "explication": "Une convention de branche renforce la participation du personnel à l'introduction de l'IA."
+  },
+  {
+   "document": "DOC-VEI-3070",
+   "scenario": "SC-126",
+   "lien": "nuance",
+   "explication": "Une partie des risques est prise en charge par le droit : un logiciel défectueux engage la responsabilité de son fabricant ; l'effet réel n'est pas mesuré."
+  },
+  {
+   "document": "DOC-VEI-3071",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "Une loi réserve à l'évaluateur, sans IA, la note donnée aux enseignants."
   }
  ],
  "acteurs_connaissances": [
