@@ -237,7 +237,8 @@
    "MONDE-2027-01-02-E",
    "MONDE-2027-01-02-F",
    "MONDE-2027-01-02-G",
-   "MONDE-2027-01-02-H"
+   "MONDE-2027-01-02-H",
+   "MONDE-2027-01-02-I"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -2149,6 +2150,14 @@
     "objet": "Lot du 2/01/2027 : décisions publiques et statistiques de décembre.",
     "controle_des_passages": {
      "passage contre-relu (passage de 2 h 30)": 11
+    }
+   },
+   {
+    "date": "2027-01-02",
+    "famille": "MONDE-2027-01-02-I",
+    "objet": "Lot du 2/01/2027 : décisions publiques et statistiques de décembre.",
+    "controle_des_passages": {
+     "passage contre-relu (passage de 2 h 45)": 3
     }
    }
   ]
@@ -82158,6 +82167,32 @@
    "date_derniere_verification": "2027-01-02",
    "familles_de_veille": "MONDE-2027-01-02-H",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-3032",
+   "titre": "Expérimentation de l'Assistant IA dans la fonction publique : évaluation pilote des usages, perceptions et impacts",
+   "auteurs": "",
+   "institutions": "Direction interministérielle de la transformation publique (DITP)",
+   "date_publication": "2026-06-01",
+   "url": "https://www.modernisation.gouv.fr/files/2026-06/Synthese-evaluation-experimentation-Assistant-IA.pdf",
+   "doi": "",
+   "type": "rapport d'évaluation",
+   "langue": "fr",
+   "perimetre_geographique": "France (ministères économiques et financiers, ministère de la Justice)",
+   "methodologie": "Expérimentation DINUM de décembre 2025 à juin 2026 (10 000 licences) ; questionnaires, entretiens, trois focus groups (33 participants) avec deux tâches chronométrées sans puis avec l'assistant et notation par deux correcteurs.",
+   "population_etudiee": "",
+   "conclusions_principales": "[observé] En focus groups, le temps moyen passe de 21 à 19 minutes pour un courriel et de 33 à 28 minutes pour une synthèse avec l'assistant. [observé] La note moyenne sur 20 passe de 14,14 à 15,09 pour le courriel et de 14,15 à 15,43 pour la synthèse. [déclaré] 75 % des agents testeurs estiment l'assistant utile pour leur métier.",
+   "limites_methodologiques": "Environ 30 volontaires en situation expérimentale ; le rapport exclut toute généralisation. Assistant conversationnel généraliste, pas un assistant intégré à une suite bureautique ; chaque participant fait une tâche sans IA puis une autre avec IA (pas de groupe témoin distinct). Testeurs à 86 % de catégorie A. Jour de publication non indiqué (juin 2026). Les gains moyens affichés (2,5 et 5,4 minutes) ne correspondent pas exactement à la différence des temps arrondis.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-013",
+   "statut_acces": "rapport officiel lu (PDF)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-I",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -119105,6 +119140,12 @@
    "scenario": "SC-021",
    "lien": "documente",
    "explication": "L'usage de l'IA pour recruter des cadres progresse mais reste minoritaire dans les grandes structures."
+  },
+  {
+   "document": "DOC-VEI-3032",
+   "scenario": "SC-013",
+   "lien": "documente",
+   "explication": "Des gains de temps de quelques minutes sur deux tâches, dans un test à petit effectif."
   }
  ],
  "acteurs_connaissances": [
@@ -137340,6 +137381,46 @@
    "valeur": "17 sur 30 (57 %)",
    "passage": "sur 30 mesures d’application attendues, 17 étaient publiées et 13 manquaient, soit un taux d’application de 57 %.",
    "explication": "Au 31 janvier 2026, 17 mesures sur 30 étaient publiées, sous le seuil de 27 ; la page signale d’autres textes parus depuis, sans donner de total actualisé (source secondaire reprenant un bilan de l’Assemblée nationale).",
+   "date": "2027-01-02"
+  },
+  {
+   "document": "DOC-VEI-3032",
+   "evenement": "EVP-PD4-B1",
+   "lien": "nuance",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Mail 21 min 19 min - 2,5 min",
+   "explication": "Une évaluation française avec comparaison sans/avec IA, mais sur un assistant généraliste et un très petit échantillon.",
+   "date": "2027-01-02"
+  },
+  {
+   "document": "DOC-VEI-2350",
+   "evenement": "EVT-EMP-T1",
+   "lien": "documente",
+   "grandeur": "Part des entreprises françaises utilisant l'IA générative (enquête BEI, reprise par le LIFT)",
+   "valeur": "68 % à la mi-2026",
+   "passage": "Mi-2026, 68 % des entreprises françaises utilisaient l’IA […] générative, autant que dans l’Union (67 %)",
+   "explication": "Selon l'enquête de la BEI reprise par le LIFT, 68 % des entreprises françaises utilisaient l'IA générative à la mi-2026 ; le champ et la question diffèrent de la statistique publique, cette valeur ne permet donc pas à elle seule de juger le seuil de 40 %.",
+   "date": "2027-01-02"
+  },
+  {
+   "document": "DOC-VEI-2350",
+   "evenement": "EVP-PD2-B1",
+   "lien": "documente",
+   "grandeur": "Part des entreprises utilisatrices d'IA générative qui en voient déjà les bénéfices",
+   "valeur": "13 % à la mi-2026",
+   "passage": "Les gains restent en revanche rares en France, où seules 13 % des entreprises qui utilisent l’IA générative en voyaient déjà les bénéfices mi-2026",
+   "explication": "En France, seules 13 % des entreprises utilisant l'IA générative déclaraient en voir déjà les bénéfices à la mi-2026 (enquête BEI) ; la notion de bénéfices n'est pas exactement celle de gain de productivité.",
+   "date": "2027-01-02"
+  },
+  {
+   "document": "DOC-VEI-2089",
+   "evenement": "EVT-POU-A1",
+   "lien": "documente",
+   "grandeur": "Personnes déclarant avoir déjà utilisé un outil d'IA dans leur vie privée",
+   "valeur": "68 % en 2026 (49 % en 2025)",
+   "passage": "Avez-vous déjà utilisé, personnellement, des outils d’intelligence artificielle comme ChatGPT, Google Gemini, Midjourney, Mistral… ? […] RÉSULTATS D’ENSEMBLE 68 49 31 51",
+   "explication": "Dans l'enquête Fractures françaises de novembre 2026, 68 % des personnes interrogées disent avoir déjà utilisé un outil d'IA dans leur vie privée, contre 49 % en 2025 ; une utilisation au moins une fois n'équivaut pas à un usage courant.",
    "date": "2027-01-02"
   }
  ],
