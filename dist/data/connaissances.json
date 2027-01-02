@@ -239,7 +239,8 @@
    "MONDE-2027-01-02-G",
    "MONDE-2027-01-02-H",
    "MONDE-2027-01-02-I",
-   "MONDE-2027-01-02-J"
+   "MONDE-2027-01-02-J",
+   "MONDE-2027-01-02-K"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -2167,6 +2168,14 @@
     "objet": "Lot du 2/01/2027 : décisions publiques et statistiques de décembre.",
     "controle_des_passages": {
      "passage contre-relu (passage de 3 h)": 0
+    }
+   },
+   {
+    "date": "2027-01-02",
+    "famille": "MONDE-2027-01-02-K",
+    "objet": "Lot du 2/01/2027 : décisions publiques et statistiques de décembre.",
+    "controle_des_passages": {
+     "passage contre-relu (passage de 3 h 15)": 8
     }
    }
   ]
@@ -82202,6 +82211,110 @@
    "date_derniere_verification": "2027-01-02",
    "familles_de_veille": "MONDE-2027-01-02-I",
    "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-3033",
+   "titre": "France : après un atelier de deux heures sur l'IA, des collégiens s'en remettent moins sans examen aux réponses (étude quasi expérimentale)",
+   "auteurs": "O. Clerc, R. Abdelghani, C. Desvaux, E. Poisson, P.-Y. Oudeyer, H. Sauzéon",
+   "institutions": "Inria ; Université de Bordeaux ; Université de Tübingen",
+   "date_publication": "2026-04-02",
+   "url": "https://arxiv.org/abs/2604.01955",
+   "doi": "",
+   "type": "document de travail",
+   "langue": "en",
+   "perimetre_geographique": "France (un collège)",
+   "methodologie": "Étude quasi expérimentale en classe, 116 élèves de 4e et 3e analysés (13-15 ans), affectation par classe, groupe témoin sans atelier, six tâches de sciences deux jours après. Version v3 du 29 juin 2026 ; texte accepté à un atelier (ALIT4ALL 2026).",
+   "population_etudiee": "",
+   "conclusions_principales": "[observé] Les élèves formés s'en remettent moins sans examen au système : ils reformulent et relancent davantage, jugent mieux la justesse des réponses et réussissent mieux les tâches. [observé] Les scores auto-déclarés sur l'IA et la métacognition ne prédisent pas la performance.",
+   "limites_methodologiques": "Un seul collège, pas de tirage au sort individuel, groupes de tailles inégales (40 témoins, 76 formés), 46 des 162 élèves initiaux écartés, effet mesuré à deux jours seulement. La performance avec l'outil ne prouve pas un apprentissage durable. Atelier de recherche, pas la formation scolaire généralisée.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-128",
+   "statut_acces": "prépublication lue (résumé et passages de méthode et de limites)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-K",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-3034",
+   "titre": "New York : l'audit de l'État juge inefficace le traitement des plaintes sur la loi encadrant les outils automatisés de recrutement",
+   "auteurs": "",
+   "institutions": "Office of the New York State Comptroller",
+   "date_publication": "2025-12-02",
+   "url": "https://www.osc.ny.gov/state-agencies/audits/2025/12/02/enforcement-local-law-144-automated-employment-decision-tools",
+   "doi": "",
+   "type": "rapport d'audit",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (ville de New York)",
+   "methodologie": "Audit de l'application de la loi locale 144 par le service municipal de protection des consommateurs (DCWP) ; réexamen des 32 entreprises contrôlées par ce service.",
+   "population_etudiee": "",
+   "conclusions_principales": "[officiel] Le dispositif de plainte ne garantit pas que les plaintes arrivent au service chargé de la loi. [observé] Sur 32 entreprises, le service municipal relève un seul cas de non-conformité ; les auditeurs en relèvent au moins 17 cas potentiels.",
+   "limites_methodologiques": "Cas de non-conformité « potentiels », non jugés. Échantillon de 32 entreprises. Une seule ville ; ne mesure ni les biais des outils ni l'effet de la loi sur les candidats.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "audit officiel lu (constats principaux)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-K",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-3035",
+   "titre": "Aide sociale : les suggestions d'un chatbot améliorent les réponses des travailleurs sociaux quand il est fiable",
+   "auteurs": "Jennah Gosciak, Eric Giannella, Zhaowen Guo, Michael Chen, Allison Koenecke",
+   "institutions": "Cornell Tech ; Georgetown University (Better Government Lab) ; Nava Labs",
+   "date_publication": "2026-03-11",
+   "url": "https://arxiv.org/abs/2603.11213",
+   "doi": "",
+   "type": "prépublication",
+   "langue": "en",
+   "perimetre_geographique": "États-Unis (Los Angeles)",
+   "methodologie": "Expérience randomisée auprès de travailleurs sociaux d'associations, sur des questions à choix multiple ; exactitude des suggestions modifiée artificiellement de 53 % à 100 %.",
+   "population_etudiee": "",
+   "conclusions_principales": "[observé] Sans suggestion, l'exactitude moyenne des travailleurs sociaux est de 49 %. [observé] Des suggestions exactes à 96-100 % l'améliorent de 27 points.",
+   "limites_methodologiques": "Prépublication non évaluée par les pairs. Questions de test, pas dossiers réels ; chatbot simulé. Concerne des agents d'associations, pas des usagers ni le bilan d'un organisme public.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-021",
+   "statut_acces": "prépublication (résumé lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-K",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-3036",
+   "titre": "Allemagne : les accords d'entreprise consacrés à l'IA passent de 4 à 31 entreprises enquêtées",
+   "auteurs": "Martin Krzywdzinski, Philip Wotschack",
+   "institutions": "Weizenbaum-Institut",
+   "date_publication": "2026-08-01",
+   "url": "https://www.weizenbaum-institut.de/media/Publikationen/Weizenbaum_Discussion_Paper/Weizenbaum_Discussion_Paper_58.pdf",
+   "doi": "",
+   "type": "étude",
+   "langue": "en",
+   "perimetre_geographique": "Allemagne",
+   "methodologie": "Enquête « AI in the Workplace » auprès de directions et de comités d'entreprise, éditions 2024 et 2025. Date au mois (août 2026).",
+   "population_etudiee": "",
+   "conclusions_principales": "[déclaré] 31 entreprises déclarent un accord spécifique sur l'IA en 2025, contre 4 en 2024. [déclaré] Parmi les entreprises enquêtées les deux années, ce nombre passe de 2 à 12. [déclaré] L'enquête 2025 distingue une cogestion coopérative et une cogestion conflictuelle, où la direction n'associe pas régulièrement le comité d'entreprise.",
+   "limites_methodologiques": "Enquête déclarative, sans identification causale de l'effet d'un accord. Allemagne et accords d'entreprise, pas accords nationaux ou de branche étendus français. Comparaison de deux vagues en nombre d'entreprises. Échantillons différents entre les deux vagues (385 puis 440 entreprises).",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "SC-130",
+   "statut_acces": "document de travail (texte lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-K",
+   "sha256_piece": ""
   }
  ],
  "donnees_quantitatives": [
@@ -119155,6 +119268,30 @@
    "scenario": "SC-013",
    "lien": "documente",
    "explication": "Des gains de temps de quelques minutes sur deux tâches, dans un test à petit effectif."
+  },
+  {
+   "document": "DOC-VEI-3033",
+   "scenario": "SC-128",
+   "lien": "nuance",
+   "explication": "Une courte formation réduit l'usage sans examen de l'IA et améliore la performance avec l'outil ; l'apprentissage sans l'outil n'est pas mesuré."
+  },
+  {
+   "document": "DOC-VEI-3034",
+   "scenario": "SC-130",
+   "lien": "nuance",
+   "explication": "À New York, un choix collectif inscrit dans la loi sur les outils de recrutement automatisés reste mal appliqué, selon l'audit de l'État."
+  },
+  {
+   "document": "DOC-VEI-3035",
+   "scenario": "SC-021",
+   "lien": "documente",
+   "explication": "L'effet d'un assistant sur les réponses d'aide sociale dépend de sa fiabilité."
+  },
+  {
+   "document": "DOC-VEI-3036",
+   "scenario": "SC-130",
+   "lien": "documente",
+   "explication": "La négociation sur l'IA en entreprise progresse en Allemagne, sans effet causal mesuré."
   }
  ],
  "acteurs_connaissances": [
@@ -137470,6 +137607,16 @@
    "valeur": "aucun bilan disponible à la date du rapport",
    "passage": "Une première campagne d’expérimentation d’un « assistant IA » pour le ministère de la justice a été lancée fin 2025 179 ; aucun bilan relatif à son adoption ou à son impact n’est ainsi disponible à ce jour.",
    "explication": "Le rapport constate qu'à sa date de rédaction aucun bilan de l'assistant du ministère de la justice n'était disponible ; cela ne préjuge pas d'une publication ultérieure.",
+   "date": "2027-01-02"
+  },
+  {
+   "document": "DOC-VEI-3033",
+   "evenement": "EVT-EDU-A3",
+   "lien": "documente",
+   "grandeur": "",
+   "valeur": "",
+   "passage": "Trained students showed less uncritical reliance on the system: they more often reformulated queries, asked follow-up questions, and more accurately judged response correctness, leading to better performance.",
+   "explication": "Effet à court terme d'un atelier dans un collège français ; ne mesure pas la formation généralisée.",
    "date": "2027-01-02"
   }
  ],
