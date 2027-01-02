@@ -3018,7 +3018,7 @@ function scHash(){var h=location.hash.slice(1);if(/^sc-\d+$/.test(h)){scf='all';
 rs();window.addEventListener('hashchange',scHash);scHash();
 /* Renvois fonction → scénarios */
 D.fonctions.forEach(function(f){var L=SE.filter(function(e){return e.links&&e.links.functions.indexOf(f.id)>-1});if(!L.length)return;var art=document.getElementById(f.id);if(!art)return;
- var d=document.createElement('div');d.className='scl';d.innerHTML='<b>Related scenarios</b>'+L.map(function(e){return '<a href="#'+e.id.toLowerCase()+'"><code>'+e.id+'</code>'+esc(e.title_en||e.title)+'</a>'}).join(' ');
+ var d=document.createElement('div');d.className='scl';d.innerHTML='<b>Related scenarios</b>'+L.map(function(e){var id=e.id.toLowerCase();return '<a href="'+(document.getElementById(id)?'#':'/en/scenarios/')+id+(document.getElementById(id)?'':'.html')+'"><code>'+e.id+'</code>'+esc(e.title_en||e.title)+'</a>'}).join(' ');
  var n=art.querySelector('.fnote');art.insertBefore(d,n||null)});
 /* Sources */
 var LEC={collecte:'Data collected by the observatory',primaire:'Primary source read',presse:'Read via an article; primary source to re-read'};
