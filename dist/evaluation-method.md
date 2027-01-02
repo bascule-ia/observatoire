@@ -177,7 +177,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 
 **À surveiller** · Projection modélisée.
 
-- **Plausibilité et conditions :** Des gains par tâche limités à une part de l'économie peuvent produire des gains modestes.
+- **Plausibilité et conditions :** Si les gains par tâche ne touchent qu'une partie de l'économie, le gain d'ensemble peut rester modeste.
 - **Objection ou limite :** Le document d'Acemoglu n'a pas pu être relu ; ses hypothèses exactes restent à vérifier.
 - **Conséquences et décision :** Conserver un cas prudent ; éviter de transformer une projection en verdict sur l'IA.
 - **Signal proposé :** Diffusion réelle et productivité sectorielle, distinguées des capacités techniques.
@@ -423,7 +423,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 **À surveiller** · Hypothèse.
 
 - **Plausibilité et conditions :** Une reprogrammation partielle pourrait restaurer certaines fonctions cellulaires.
-- **Objection ou limite :** Effet cellulaire et rajeunissement humain sûr ne sont pas équivalents.
+- **Objection ou limite :** Un effet observé sur des cellules n'équivaut pas à un rajeunissement sûr chez l'humain.
 - **Conséquences et décision :** Suivre la recherche sans extrapoler une disponibilité thérapeutique générale.
 - **Signal proposé :** Essais autorisés, effets cliniques et sécurité hors laboratoire.
 - **Portée de vérification :** Recoupement de contexte ; attribution originale non validée par ce recoupement
@@ -917,7 +917,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 
 **À surveiller** · Thèse générale.
 
-- **Plausibilité et conditions :** Une fécondité faible peut avancer certains pics de population.
+- **Plausibilité et conditions :** Avec une fécondité faible, certaines populations peuvent atteindre leur maximum plus tôt.
 - **Objection ou limite :** La thèse citée peut différer des projections officielles ; date précise à réexaminer.
 - **Conséquences et décision :** Comparer les variantes démographiques plutôt que retenir un pic unique.
 - **Signal proposé :** Fécondité par cohorte et comparaison des révisions de modèles.
@@ -1364,7 +1364,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 
 **À surveiller** · Hypothèse de l’observatoire.
 
-- **Plausibilité et conditions :** L'usage d'agents pourrait déplacer la tarification du siège vers la tâche.
+- **Plausibilité et conditions :** Avec les agents, la facturation pourrait passer du poste utilisateur à la tâche accomplie.
 - **Objection ou limite :** Intégration, données et contrats peuvent maintenir d'autres modèles économiques ; le coût complet du fait-maison (maintenance, sécurité, relecture) n'est pas mesuré (l'essai randomisé de 2025, développeurs 19 % plus lents, porte sur des outils dépassés depuis la bascule de 2026) et les enquêtes de remplacement viennent d'acteurs intéressés ; le prix des abonnements, lui, monte (+16,4 % sur un an en juin 2026).
 - **Conséquences et décision :** Comparer des contrats complets et la possibilité de sortie.
 - **Signal proposé :** Contrats signés et coût par résultat réussi avec coûts annexes.
@@ -1677,7 +1677,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 
 - **Plausibilité et conditions :** Le devoir de vigilance et le RGPD pourraient rendre donneurs d'ordre et plateformes responsables des conditions des travailleurs de la donnée.
 - **Objection ou limite :** Allégations non jugées ; sources principales parties à l'action ; échantillon qualitatif de 35 personnes.
-- **Conséquences et décision :** Ne pas présenter l'issue comme acquise ; suivre les décisions avant tout usage décisionnel.
+- **Conséquences et décision :** Ne pas présenter l'issue comme acquise ; attendre les jugements et décisions des autorités avant de s'en servir pour décider.
 - **Signal proposé :** Réponse de Teleperformance SE à la mise en demeure, saisine éventuelle du juge, décisions des autorités de protection des données sur les plaintes.
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
@@ -1702,7 +1702,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 
 **À surveiller** · Hypothèse de l’observatoire.
 
-- **Plausibilité et conditions :** Une défiance envers l'IA et les robots traverserait tous les scénarios et se renforcerait faute de prise en charge ; dimension transversale plutôt que chemin distinct.
+- **Plausibilité et conditions :** La défiance envers l'IA et les robots traverserait tous les scénarios et se renforcerait faute de prise en charge : c'est une dimension transversale plutôt qu'un chemin distinct.
 - **Objection ou limite :** Sondages contrastés (hausse en France et aux États-Unis, stabilité dans l'Eurobaromètre et chez Ipsos) ; adoption en forte hausse ; les contestations de centres de données sont motivées par l'urbanisme ou l'environnement, et la part propre au rejet de l'IA n'est pas mesurée.
 - **Conséquences et décision :** Prévoir la prise en charge des inquiétudes dans tout projet de déploiement ; ne pas lire une contestation locale comme un rejet de l'IA sans en vérifier le motif.
 - **Signal proposé :** Sondages répétés à formulation constante ; recensement des conflits sociaux, recours et contestations liés à l'IA ; votes et moratoires obtenus.

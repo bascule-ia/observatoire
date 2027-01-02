@@ -85,7 +85,7 @@ Pouvoir infléchir un chemin n’est ni le soutenir, ni en porter la responsabil
 
 **Estimation Bascule** (2026-11-27) : **75 %**, fourchette de jugement 55 à 90 %, confiance moyenne.
 
-- Point de départ : Texte adopté par les deux chambres, reste l’accord final ; la transposition a plus de deux ans de retard sur l’échéance européenne.
+- Point de départ : Texte adopté par les deux chambres, reste l’accord final ; la transposition a plus de deux ans de retard sur l’échéance européenne. (Situation à la date de l’estimation ; la loi a été promulguée le 23 décembre 2026.)
 - Ce qui pousse vers le haut : Dernière étape. Procédure européenne pour retard.
 - Meilleurs arguments contraires : Texte déposé en 2024 : lenteur constante. Encombrement budgétaire de fin d’année. Échec possible de la commission mixte.
 
@@ -254,7 +254,7 @@ Preuves du socle : E2030, E2032, E44.
 **Estimation Bascule** (2026-11-27) : **30 %**, fourchette de jugement 15 à 45 %, confiance faible.
 
 - Point de départ : Recul récent, dans un contexte de budgets contraints et d’assurance moins chère.
-- Ce qui pousse vers le haut : Sinistres en hausse. Obligations nouvelles si la loi est promulguée.
+- Ce qui pousse vers le haut : Sinistres en hausse. Obligations nouvelles : la loi a été promulguée le 23 décembre 2026.
 - Meilleurs arguments contraires : Budgets absorbés par l’IA. Assurance bon marché, qui réduit l’incitation. Échantillon de grandes entreprises, chiffre de seconde main.
 
 **Selon les choix** (probabilités conditionnelles, estimations Bascule) :

@@ -9,7 +9,8 @@ html=re.sub(r'<aside>.*?</aside>', '', html, count=1, flags=re.S)
 html=html.replace("  $('#nev').textContent=d.meta.n;", '')
 html=re.sub(r'\$\{\(D\.fiches\[e\.id\]\|\|\[\]\)\.length\?`<button class="more"[^>]*>.*?</button>`:\x27\x27\}', '', html)
 if 'src="reperes-publics.js"' not in html:
-    html=html.replace('<script src="explorateur-horizontal-data.js">','<script src="reperes-publics.js"></script>\n<script src="explorateur-horizontal-data.js">',1)
+    html,n=re.subn(r'<script src="explorateur-horizontal-data\.js(\?[^"]*)?">',lambda m:'<script src="reperes-publics.js"></script>\n'+m[0],html,count=1)
+    assert n==1,'balise des données introuvable : reperes-publics.js non inséré'
 if 'id:\'perspective:SC-004\'' not in html:
     marker="  list.sort((a,b)=>"
     pos=html.index(marker)

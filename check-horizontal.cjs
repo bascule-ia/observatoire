@@ -7,7 +7,7 @@ assert.deepEqual(Object.keys(data.ev).sort(),Object.keys(raw.evenements).sort())
 // Estimations réexaminées et seuils corrigés (décisions de Clément du 4 décembre 2026) : seule la couche de corrections change le chiffre.
 const CF0=(()=>{const s=fs.readFileSync('dist/corrections-finales-data.js','utf8');return JSON.parse(s.slice(s.indexOf('{'),s.lastIndexOf('}')+1));})();
 // Le rechiffrage du 5 décembre 2026 (branches complètes, signal atteint) prime sur celui du 4 décembre.
-const RC=id=>CF0.rechiffrage_2026_12_26?.[id]?CF0.rechiffrage_2026_12_26[id]:CF0.rechiffrage_2026_12_25?.[id]?CF0.rechiffrage_2026_12_25[id]:CF0.rechiffrage_2026_12_23?.[id]?CF0.rechiffrage_2026_12_23[id]:CF0.rechiffrage_2026_12_05?.[id]?.fourchette?CF0.rechiffrage_2026_12_05[id]:CF0.rechiffrage?.[id]?.fourchette?CF0.rechiffrage[id]:null,SR=(id,s)=>CF0.seuils_rechiffres?.[id]?.[s.seuil],SL=(id,s)=>CF0.seuils_libelles?.[id]?.[s.seuil]||s.seuil;
+const RC=id=>CF0.rechiffrage_2027_01_02?.[id]?CF0.rechiffrage_2027_01_02[id]:CF0.rechiffrage_2026_12_26?.[id]?CF0.rechiffrage_2026_12_26[id]:CF0.rechiffrage_2026_12_25?.[id]?CF0.rechiffrage_2026_12_25[id]:CF0.rechiffrage_2026_12_23?.[id]?CF0.rechiffrage_2026_12_23[id]:CF0.rechiffrage_2026_12_05?.[id]?.fourchette?CF0.rechiffrage_2026_12_05[id]:CF0.rechiffrage?.[id]?.fourchette?CF0.rechiffrage[id]:null,SR=(id,s)=>CF0.seuils_rechiffres?.[id]?.[s.seuil],SL=(id,s)=>CF0.seuils_libelles?.[id]?.[s.seuil]||s.seuil;
 let issues=0;
 for(const [id,e]of Object.entries(raw.evenements)){
   const actual=data.ev[id];assert.equal(actual.p,RC(id)?RC(id).centrale:(e.estimation_actuelle?.centrale_pct??null),id);if(RC(id))assert.deepEqual(actual.r,RC(id).fourchette,id);

@@ -422,7 +422,7 @@
           "cas": "Stratégie commerciale et prix",
           "frequence": "Chaque année",
           "hier": "On fixe ses prix face à des concurrents humains et lents.",
-          "aujourdhui": "En simulation, des agents de prix atteignent 72 à 79 % de la rente de monopole sans s’entendre (Lee).",
+          "aujourdhui": "En simulation sans communication entre agents de prix, les marchés Claude et Gemini atteignent 72 à 79 % de la rente de monopole, les marchés GPT aucune (Lee).",
           "statut": "hypothèse ou simulation",
           "demain": "Des prix qui convergent sans entente.",
           "sources_hier": [],
@@ -511,7 +511,7 @@
           "cas": "Acquisition et référencement",
           "frequence": "Chaque mois",
           "hier": "On achète du trafic ; le contenu attire des visiteurs.",
-          "aujourdhui": "Trafic Google vers les sites d’information −40 % en un an. Sous un résumé d’IA, 1 % des gens cliquent, contre 15 % sous des résultats classiques.",
+          "aujourdhui": "Trafic Google vers les sites d’information −40 % en un an. Quand un résumé d’IA s’affiche sur Google, un résultat classique est cliqué dans 8 % des visites, contre 15 % sans résumé.",
           "statut": "mesuré",
           "demain": "On cherche à être cité par l’IA, plus à être cliqué.",
           "sources_hier": [],
@@ -929,7 +929,7 @@
           "cas": "Contentieux",
           "frequence": "Selon les dossiers",
           "hier": "Le litige suit l’usage, avec des années de retard.",
-          "aujourdhui": "4 décisions de justice publiées en 30 jours mentionnent l’IA (Judilibre).",
+          "aujourdhui": "4 décisions de justice publiées dans les 30 jours précédant le 24/11/2026 mentionnent l’IA (Judilibre).",
           "statut": "mesuré",
           "demain": "Les litiges liés à l’IA arrivent avant les règles internes.",
           "sources_hier": [],
@@ -1032,7 +1032,7 @@
         },
         {
           "chiffre": "×2,8",
-          "mesure": "pour la part des offres d’emploi françaises qui demandent des compétences en IA : 1,88 % en novembre 2022, 5,26 % en octobre 2026.",
+          "mesure": "pour la part des offres d’emploi françaises qui demandent des compétences en IA : 1,88 % en novembre 2022, 5,26 % début novembre 2026.",
           "sources": [
             "indeed"
           ],
@@ -1077,8 +1077,8 @@
       "hier": "Les gains de productivité finissent dans les salaires ; la protection sociale se finance par le travail.",
       "favorable": [
         {
-          "chiffre": "+10,6 %",
-          "mesure": "de production par heure aux États-Unis depuis fin 2022, contre +3,8 % sur trois années comparables avant le Covid.",
+          "chiffre": "+11,0 %",
+          "mesure": "de production par heure aux États-Unis de fin 2022 au 3e trimestre 2026, contre +7,0 % sur une durée égale avant le Covid.",
           "sources": [
             "fred-prod"
           ],
@@ -1095,16 +1095,16 @@
       ],
       "defavorable": [
         {
-          "chiffre": "−3,3 %",
-          "mesure": "pour la part du travail dans la valeur ajoutée américaine depuis fin 2022 : −0,89 % par an, contre −0,66 % par an de 2000 à 2022.",
+          "chiffre": "−3,8 %",
+          "mesure": "pour la part du travail dans la valeur ajoutée américaine de fin 2022 au 3e trimestre 2026 : −1,02 % par an, contre −0,66 % par an de 2000 à 2022.",
           "sources": [
             "fred-share"
           ],
           "releve_observatoire": false
         },
         {
-          "chiffre": "−0,6 pt",
-          "mesure": "pour la part des salaires dans le PIB français, de 52,1 % fin 2022 à 51,5 % mi-2026. En Allemagne : +2,3 pts.",
+          "chiffre": "−1,0 pt",
+          "mesure": "pour la part des salaires dans le PIB français, de 52,1 % fin 2022 à 51,1 % au 3e trimestre 2026. En Allemagne : +1,8 pt.",
           "sources": [
             "eurostat-d1"
           ],
@@ -1147,7 +1147,7 @@
         },
         {
           "chiffre": "3 avis",
-          "mesure": "de l’Autorité de la concurrence (cloud 2023, IA générative 2024, agents 2026) sur les barrières que créent quelques fournisseurs de modèles.",
+          "mesure": "de l’Autorité de la concurrence (cloud 2023, IA générative 2024, agents 2026) sur les barrières à la concurrence dans ces marchés liés à l’IA.",
           "sources": [
             "adlc"
           ],
@@ -1164,7 +1164,7 @@
       "favorable": [
         {
           "chiffre": "3,76 %",
-          "mesure": "d’écart de taux sur les obligations à haut rendement : aucun stress de crédit visible aujourd’hui.",
+          "mesure": "d’écart de taux sur les obligations américaines à haut rendement au 20 novembre 2026 : pas de stress de crédit visible à cette date.",
           "sources": [
             "fred-hy"
           ],
@@ -1217,7 +1217,7 @@
       "defavorable": [
         {
           "chiffre": "28 → 22 %",
-          "mesure": "de détection d’adénomes par des endoscopistes travaillant sans IA après s’y être habitués (Pologne ; non retrouvé en Norvège).",
+          "mesure": "de détection d’adénomes par des endoscopistes travaillant sans IA après s’y être habitués (Pologne ; une étude norvégienne, qui mesurait les polypes d’au moins 5 mm et non les adénomes, ne le retrouve pas).",
           "sources": [
             "endo"
           ],
@@ -1234,7 +1234,7 @@
       "favorable": [
         {
           "chiffre": "−51 %",
-          "mesure": "de symptômes dépressifs (−31 % anxieux) avec un chatbot thérapeutique conçu par des cliniciens, au premier essai randomisé.",
+          "mesure": "de symptômes dépressifs chez les participants déprimés traités (−31 % d’anxiété chez les anxieux), avant/après et non face au groupe témoin ; chatbot thérapeutique conçu par des cliniciens, premier essai randomisé.",
           "sources": [
             "therabot"
           ],
@@ -1244,7 +1244,7 @@
       "defavorable": [
         {
           "chiffre": "19,2 %",
-          "mesure": "des 12-21 ans américains ont demandé de l’aide à un chatbot (13,1 % un an plus tôt) ; 63 % n’en ont parlé à personne.",
+          "mesure": "des 12-21 ans américains ont demandé conseil ou aide à un chatbot quand ils se sentaient tristes, en colère, nerveux ou stressés (13,1 % un an plus tôt) ; 63 % de ces utilisateurs n’en ont parlé à personne.",
           "sources": [
             "jama"
           ],
@@ -1285,7 +1285,7 @@
         },
         {
           "chiffre": "> 50 %",
-          "mesure": "des conversations étudiées relèvent de l’apprentissage ou de l’itération plutôt que de la délégation pure.",
+          "mesure": "des conversations Claude.ai étudiées (novembre 2025) relèvent de l’apprentissage, de l’itération ou de la vérification plutôt que de la délégation pure.",
           "sources": [
             "anthropic"
           ],
@@ -1345,15 +1345,15 @@
           "releve_observatoire": false
         },
         {
-          "chiffre": "1 / 15 %",
-          "mesure": "des utilisateurs cliquent sur un lien sous un résumé d’IA, contre 15 % sous des résultats classiques.",
+          "chiffre": "8 / 15 %",
+          "mesure": "Part des visites sur Google avec un clic sur un résultat classique : 8 % quand un résumé d’IA s’affiche, 15 % sans (1 % pour les liens du résumé).",
           "sources": [
             "pew"
           ],
           "releve_observatoire": false
         },
         {
-          "chiffre": "4 à 10 pts",
+          "chiffre": "1,5 à 10 pts",
           "mesure": "de préférences électorales déplacées par une seule conversation avec un chatbot (États-Unis, Canada, Pologne).",
           "sources": [
             "persuasion"
@@ -1389,7 +1389,7 @@
       "u": "https://github.com/hiring-lab/job_postings_tracker",
       "loc": "Fichiers par pays et par catégorie de métier (34 catégories), indice corrigé des variations saisonnières, base 100 au 1er février 2020",
       "per": "France, Allemagne, États-Unis, Royaume-Uni ; toutes les offres publiées sur Indeed",
-      "met": "Moyennes annuelles du 1er décembre au 30 novembre (ChatGPT : 30/11/2022). Exposés : comptabilité, développement logiciel, médias, banque-finance, service client, assistance administrative, juridique, marketing. Témoins : BTP, manutention, aide à domicile, soins infirmiers, transport, restauration, nettoyage. Écart : médiane des exposés contre médiane des témoins.",
+      "met": "Moyennes annuelles du 1er décembre au 30 novembre (ChatGPT : 30/11/2022). Exposés : comptabilité, développement logiciel, médias, banque-finance, service client, assistance administrative, juridique, marketing. Témoins : BTP, manutention, aide à domicile, soins infirmiers, transport, restauration, nettoyage. Écart : moyenne des métiers exposés moins moyenne des témoins. Chiffres par métier des fiches : moyenne de 2022 comparée à la période du 1er janvier au 13/11/2026 (rejoués le 02/01/2027 : à 1,2 point près, sauf soutien logistique, −43,9 au lieu de −46). Rejoué le 02/01/2027 sur les fichiers en ligne ce jour-là, coupés au 13/11/2026 (France : 5 des 7 témoins disponibles) : −17,3 points avec la médiane, −16,1 avec la moyenne. La version des données lue le 23/11 n’a pas été retrouvée.",
       "lec": "collecte",
       "cons": "23/11/2026"
     },
@@ -1519,7 +1519,7 @@
       "u": "https://fred.stlouisfed.org/series/OPHNFB",
       "loc": "Série OPHNFB",
       "per": "États-Unis, secteur marchand non agricole",
-      "met": "Variation du 4e trimestre 2022 au 3e trimestre 2026 : +10,6 % ; fin 2015 à fin 2018 : +3,8 %.",
+      "met": "Variation du 4e trimestre 2022 au 3e trimestre 2026 : +11,0 % ; du 1er trimestre 2016 au 4e trimestre 2019 (même durée) : +7,0 % (relu le 02/01/2027).",
       "lec": "collecte",
       "cons": "23/11/2026"
     },
@@ -1532,7 +1532,7 @@
       "u": "https://fred.stlouisfed.org/series/PRS85006173",
       "loc": "Série PRS85006173",
       "per": "États-Unis",
-      "met": "Variation fin 2022 → T3 2026 : −3,3 % ; rythme annuel −0,89 % contre −0,66 % de 2000 à 2022.",
+      "met": "Variation fin 2022 → T3 2026 : −3,8 % ; rythme annuel −1,02 % contre −0,66 % de 2000 à 2022.",
       "lec": "collecte",
       "cons": "23/11/2026"
     },
@@ -1554,11 +1554,11 @@
       "a": "Eurostat",
       "t": "Comptes nationaux trimestriels : rémunération des salariés (D1) et PIB (B1GQ)",
       "e": "Eurostat",
-      "d": "2e trimestre 2026",
+      "d": "3e trimestre 2026",
       "u": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table",
       "loc": "Table namq_10_gdp, D1 / B1GQ, prix courants",
       "per": "France et Allemagne",
-      "met": "Part de D1 dans le PIB : France 52,1 % (T4 2022) → 51,53 % (T2 2026) ; Allemagne 52,2 % → 54,49 %.",
+      "met": "Part de D1 dans le PIB : France 52,1 % (T4 2022) → 51,1 % (T3 2026, provisoire) ; Allemagne 52,2 % → 54,0 %.",
       "lec": "collecte",
       "cons": "24/11/2026"
     },
@@ -1623,7 +1623,7 @@
       "u": "",
       "loc": "",
       "per": "Simulation",
-      "met": "Les agents atteignent 72 à 79 % de la rente de monopole sans entente explicite.",
+      "met": "Les marchés d’agents Claude et Gemini atteignent 72 à 79 % de la rente de monopole sans communication ; les marchés GPT, aucune.",
       "lec": "presse",
       "cons": "18/11/2026 (référence complète à retrouver)"
     },
@@ -1839,14 +1839,14 @@
       "id": "pew",
       "a": "Pew Research Center",
       "t": "Clics sur les liens après un résumé d’IA de Google",
-      "e": "Pew, via WebProNews",
+      "e": "Pew Research Center",
       "d": "2025",
-      "u": "https://www.webpronews.com/how-googles-ai-overviews-are-destroying-traffic-for-media-publishers-and-content-creators/",
+      "u": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
       "loc": "",
       "per": "États-Unis, navigation observée",
-      "met": "1 % de clics sous un résumé d’IA contre 15 % sous des résultats classiques.",
-      "lec": "presse",
-      "cons": "19/11/2026"
+      "met": "Un résultat classique est cliqué dans 8 % des visites quand un résumé d’IA s’affiche, contre 15 % sans résumé (1 % pour les liens du résumé).",
+      "lec": "primaire",
+      "cons": "02/01/2027"
     },
     {
       "id": "judilibre",
@@ -1883,7 +1883,7 @@
       "u": "https://clinicaltrials.gov/",
       "loc": "Recherche « artificial intelligence », pays France, date de début sur 12 mois",
       "per": "Essais enregistrés en France",
-      "met": "63 essais sur 12 mois ; 49 en 2022, 42 en 2024, 55 en 2025.",
+      "met": "63 essais sur 12 mois ; 49 en 2022, 42 en 2024, 55 en 2025. Recherche simple rejouée le 02/01/2027 (API v2, « artificial intelligence », France, début du 23/11/2025 au 23/11/2026) : 43 essais ; 34 en 2022, 30 en 2024, 37 en 2025. La requête exacte du relevé n’est pas conservée.",
       "lec": "collecte",
       "cons": "23/11/2026"
     },
@@ -1948,7 +1948,7 @@
       "u": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
       "loc": "",
       "per": "Conversations sur Claude.ai",
-      "met": "Un peu plus de la moitié des conversations relèvent de l’apprentissage ou de l’itération plutôt que de la délégation pure.",
+      "met": "Un peu plus de la moitié des conversations (novembre 2025) relèvent de l’apprentissage, de l’itération ou de la vérification plutôt que de la délégation pure.",
       "lec": "presse",
       "cons": "19/11/2026"
     },
@@ -2500,12 +2500,12 @@
     "fred": {
       "part_travail_2000T1_2026T3": -16.9,
       "part_travail_2019T4_2022T4": -2.7,
-      "part_travail_2022T4_2026T3": -3.3,
-      "productivite_2022T4_2026T3": 10.6,
+      "part_travail_2022T4_2026T3": -3.8,
+      "productivite_2022T4_2026T3": 11.0,
       "productivite_2000T1_2026T3": 71.2,
-      "productivite_2015T4_2018T4": 3.8,
+      "productivite_2016T1_2019T4": 7.0,
       "baisse_par_an_2000_2022": -0.66,
-      "baisse_par_an_2022_2026": -0.89
+      "baisse_par_an_2022_2026": -1.02
     },
     "chomage_us": {
       "ensemble": {
@@ -2540,11 +2540,11 @@
     "eurostat_part_salaires": {
       "FR": {
         "2022-Q4": 52.1,
-        "2026-Q2": 51.53
+        "2026-Q3": 51.12
       },
       "DE": {
         "2022-Q4": 52.2,
-        "2026-Q2": 54.49
+        "2026-Q3": 54.03
       }
     },
     "simulation_van": [
@@ -4763,7 +4763,7 @@
           {
             "date": "2026-11-24",
             "verdict": "compatible",
-            "observation": "Aucune accélération de productivité visible à ce jour dans les séries suivies.",
+            "observation": "Au 24/11/2026, les séries suivies n’établissent aucune accélération de productivité due à l’IA.",
             "cap_indicator": "i14",
             "source": null
           }
@@ -7586,7 +7586,7 @@
           {
             "date": "2026-11-24",
             "verdict": "non_mesurable",
-            "observation": "Résultats de reprogrammation chez l'animal ; aucun essai humain concluant ; affirmations contestées en 2024.",
+            "observation": "Au 24/11/2026 : des résultats de reprogrammation chez l’animal, mais aucun essai humain concluant ; des affirmations contestées en 2024.",
             "cap_indicator": null,
             "source": null
           }
@@ -11594,7 +11594,7 @@
           {
             "date": "2026-11-24",
             "verdict": "en_avance",
-            "observation": "Fécondité en baisse plus rapide que dans les projections de l'ONU (Corée du Sud sous 0,8).",
+            "observation": "Fécondité en baisse plus rapide que dans les projections de l’ONU (en Corée du Sud, elle reste très loin de 2,1 malgré le rebond de 2026).",
             "cap_indicator": null,
             "source": null
           }
@@ -12103,7 +12103,7 @@
           {
             "date": "2026-11-24",
             "verdict": "compatible",
-            "observation": "Pas de preuve de manipulation électorale massive à ce jour (rapport international sur la sûreté de l'IA, 2026), mais persuasion mesurée de 4 à 10 points.",
+            "observation": "Pas de preuve de manipulation électorale massive à ce jour (rapport international sur la sûreté de l'IA, 2026), mais persuasion mesurée de 1,5 à 10 points.",
             "cap_indicator": null,
             "source": null
           }
@@ -16054,7 +16054,7 @@
             "what": "signals, counterevidence, secondary_sources (construire ou acheter)"
           }
         ],
-        "note": "Le modèle par licence et par poste cède devant la facturation à l'usage ou au résultat ; chiffres SaaS à recouper.",
+        "note": "Le modèle par licence et par poste cède devant la facturation à l'usage ou au résultat. Les chiffres sur les logiciels par abonnement restent à recouper.",
         "audit": {
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
@@ -21915,7 +21915,7 @@
           "by": "Claude (Anthropic), décision de Clément du 01/12/2026 sur les scénarios émergents, par PR"
         },
         "changes": [],
-        "note": "Des actions fondées sur le devoir de vigilance (mise en demeure de Teleperformance SE, 9 septembre 2026) et sur le RGPD (plaintes contre Scale AI, 27 octobre 2026) cherchent à rendre donneurs d'ordre et plateformes responsables des conditions des travailleurs de la donnée. Allégations non jugées ; aucune décision documentée à ce jour. Le chiffre de 150 à 430 millions couvre tous les travailleurs en ligne, pas les seuls travailleurs des données.",
+        "note": "Des actions fondées sur le devoir de vigilance (mise en demeure de Teleperformance SE, 9 septembre 2026) et sur le RGPD (plaintes contre Scale AI, 27 octobre 2026) cherchent à rendre donneurs d'ordre et plateformes responsables des conditions des travailleurs de la donnée. Allégations non jugées ; aucune décision documentée à ce jour. Une estimation de 150 à 430 millions porte sur tous les travailleurs en ligne, pas sur les seuls travailleurs des données.",
         "audit": {
           "date": "2026-12-01",
           "by": "Claude (Anthropic), décision de Clément du 01/12/2026 sur les scénarios émergents, par PR",
@@ -22418,7 +22418,7 @@
             "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
           }
         ],
-        "note": "Dans tous les scénarios, une phase de rejet de l'IA et des robots se met en place ; elle existe déjà un peu et s'exacerbe si elle n'est pas prise en charge. Après la mise en concurrence des populations par la mondialisation, c'est la population mondiale face à l'IA. Dimension transversale, pas un chemin de plus. Effet supposé, à confronter : sans réponse, l'opposition se renforce.",
+        "note": "Dans tous les scénarios, une phase de rejet de l'IA et des robots se met en place ; elle existe déjà un peu et s'exacerbe si elle n'est pas prise en charge. Après la mise en concurrence des populations par la mondialisation, c'est la population mondiale face à l'IA. Ce rejet traverse les autres futurs ; ce n’est pas une trajectoire de plus. Effet supposé, à confronter aux faits : sans réponse, l'opposition se renforce.",
         "audit": {
           "date": "2026-12-04",
           "by": "Claude (Anthropic), visions de Clément du 29/11/2026 intégrées sur son accord du 04/12/2026, par PR",
@@ -22464,7 +22464,7 @@
         "signals": [
           "2026-11-29 · Cartes électroniques : schémas générés à 81,3 % de réussite sur PCBBench (PCBSchemaGen, 2026) ; routage par agent de 94,9 à 100 % sur trois sous-ensembles de PCBWorld (novembre 2026). — arXiv 2602.00510, 2611.08175",
           "2026-11-29 · Une carte de 843 composants routée à 98 % par un outil d'IA a démarré au premier essai (Quilter, décembre 2025 ; un seul prototype, chiffres de l'éditeur).",
-          "2026-11-29 · Puces en production : DSO.ai (Synopsys) a dépassé 100 puces passées en fabrication ; agents autonomes annoncés pour fin 2026. — Tom's Hardware, 28/09/2026",
+          "2026-11-29 · Puces en production : DSO.ai (Synopsys) a dépassé 100 puces passées en fabrication ; agents autonomes : disponibilité générale annoncée (septembre 2026) pour fin 2026, non constatée au 2 janvier 2027. — Tom's Hardware, 28/09/2026",
           "2026-11-29 · Google déclare utiliser AlphaChip pour le placement de ses puces TPU (2024)."
         ],
         "counterevidence": [
@@ -23825,7 +23825,7 @@
             "what": "signals, secondary_sources (Amazon Ergo)"
           }
         ],
-        "note": "En 2026, l'écriture de logiciels change d'échelle : on confie le premier jet à des agents et on relit. Les mesures de productivité faites avant (essais de 2025, enquêtes de fin 2025 et de juin 2026) décrivent un monde dépassé et doivent être datées. Selon METR, la bascule est continue sur 2026 plutôt que due à un seul modèle.",
+        "note": "En 2026, l'écriture de logiciels change d'échelle : on confie le premier jet à des agents et on relit. Les mesures de productivité faites avant (essais de 2025, enquêtes de fin 2025 et de juin 2026) portent sur une situation dépassée : elles sont à lire à leur date. Selon METR, la bascule est continue sur 2026 plutôt que due à un seul modèle.",
         "audit": {
           "date": "2026-12-05",
           "by": "Claude (Anthropic), hypothèse de Clément du 05/12/2026, par PR",
@@ -27000,7 +27000,7 @@
           "title": "GitHub, Octoverse 2026 (28/10/2026) ; METR (22/09, 05/11, 20/11 et 30/11/2026)",
           "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
           "scope": "Pages lues le 05/12/2026",
-          "finding": "Plus de 40 % des pull requests commencées par un agent en septembre 2026 contre 17 % en mars ; modèles au niveau d'humains qualifiés sur le code bien défini ; horizon doublant en ~3,6 mois ; Opus 5.5 progressif, pas un saut ; jugement en retrait."
+          "finding": "Plus de 40 % des pull requests commencées par un agent en septembre 2026 contre 17 % en mars ; les modèles atteignent le niveau d'humains qualifiés sur le code bien défini ; leur horizon de tâche double en ~3,6 mois ; Opus 5.5 est un progrès graduel, pas un saut ; le jugement reste en retrait."
         },
         "fri-effets-economiques": {
           "title": "Forecasting Research Institute, Forecasting the Economic Effects of AI (mai 2026)",
@@ -27439,7 +27439,7 @@
         "nature": "modele",
         "nature_label": "Projection modélisée",
         "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
-        "mechanism_and_conditions": "Des gains par tâche limités à une part de l'économie peuvent produire des gains modestes.",
+        "mechanism_and_conditions": "Si les gains par tâche ne touchent qu'une partie de l'économie, le gain d'ensemble peut rester modeste.",
         "objection_or_limit": "Le document d'Acemoglu n'a pas pu être relu ; ses hypothèses exactes restent à vérifier.",
         "proposed_signal": "Diffusion réelle et productivité sectorielle, distinguées des capacités techniques.",
         "signal_status": "proposition_de_suivi_non_observation",
@@ -28068,7 +28068,7 @@
         "nature_label": "Hypothèse",
         "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
         "mechanism_and_conditions": "Une reprogrammation partielle pourrait restaurer certaines fonctions cellulaires.",
-        "objection_or_limit": "Effet cellulaire et rajeunissement humain sûr ne sont pas équivalents.",
+        "objection_or_limit": "Un effet observé sur des cellules n'équivaut pas à un rajeunissement sûr chez l'humain.",
         "proposed_signal": "Essais autorisés, effets cliniques et sécurité hors laboratoire.",
         "signal_status": "proposition_de_suivi_non_observation",
         "consequences_and_decision": "Suivre la recherche sans extrapoler une disponibilité thérapeutique générale.",
@@ -29309,7 +29309,7 @@
         "nature": "these",
         "nature_label": "Thèse générale",
         "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
-        "mechanism_and_conditions": "Une fécondité faible peut avancer certains pics de population.",
+        "mechanism_and_conditions": "Avec une fécondité faible, certaines populations peuvent atteindre leur maximum plus tôt.",
         "objection_or_limit": "La thèse citée peut différer des projections officielles ; date précise à réexaminer.",
         "proposed_signal": "Fécondité par cohorte et comparaison des révisions de modèles.",
         "signal_status": "proposition_de_suivi_non_observation",
@@ -30441,7 +30441,7 @@
         "nature": "hypothese_observatoire",
         "nature_label": "Hypothèse de l’observatoire",
         "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
-        "mechanism_and_conditions": "L'usage d'agents pourrait déplacer la tarification du siège vers la tâche.",
+        "mechanism_and_conditions": "Avec les agents, la facturation pourrait passer du poste utilisateur à la tâche accomplie.",
         "objection_or_limit": "Intégration, données et contrats peuvent maintenir d'autres modèles économiques ; le coût complet du fait-maison (maintenance, sécurité, relecture) n'est pas mesuré (l'essai randomisé de 2025, développeurs 19 % plus lents, porte sur des outils dépassés depuis la bascule de 2026) et les enquêtes de remplacement viennent d'acteurs intéressés ; le prix des abonnements, lui, monte (+16,4 % sur un an en juin 2026).",
         "proposed_signal": "Contrats signés et coût par résultat réussi avec coûts annexes.",
         "signal_status": "proposition_de_suivi_non_observation",
@@ -31282,7 +31282,7 @@
         "objection_or_limit": "Allégations non jugées ; sources principales parties à l'action ; échantillon qualitatif de 35 personnes.",
         "proposed_signal": "Réponse de Teleperformance SE à la mise en demeure, saisine éventuelle du juge, décisions des autorités de protection des données sur les plaintes.",
         "signal_status": "proposition_de_suivi_non_observation",
-        "consequences_and_decision": "Ne pas présenter l'issue comme acquise ; suivre les décisions avant tout usage décisionnel.",
+        "consequences_and_decision": "Ne pas présenter l'issue comme acquise ; attendre les jugements et décisions des autorités avant de s'en servir pour décider.",
         "evidence_links": [
           {
             "id": "diplab-chaine-valeur",
@@ -31350,7 +31350,7 @@
         "nature": "hypothese_observatoire",
         "nature_label": "Hypothèse de l’observatoire",
         "plausibility": "Mécanisme conditionnel, sans probabilité calibrée",
-        "mechanism_and_conditions": "Une défiance envers l'IA et les robots traverserait tous les scénarios et se renforcerait faute de prise en charge ; dimension transversale plutôt que chemin distinct.",
+        "mechanism_and_conditions": "La défiance envers l'IA et les robots traverserait tous les scénarios et se renforcerait faute de prise en charge : c'est une dimension transversale plutôt qu'un chemin distinct.",
         "objection_or_limit": "Sondages contrastés (hausse en France et aux États-Unis, stabilité dans l'Eurobaromètre et chez Ipsos) ; adoption en forte hausse ; les contestations de centres de données sont motivées par l'urbanisme ou l'environnement, et la part propre au rejet de l'IA n'est pas mesurée.",
         "proposed_signal": "Sondages répétés à formulation constante ; recensement des conflits sociaux, recours et contestations liés à l'IA ; votes et moratoires obtenus.",
         "signal_status": "proposition_de_suivi_non_observation",
