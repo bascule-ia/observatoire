@@ -1389,7 +1389,7 @@
       "u": "https://github.com/hiring-lab/job_postings_tracker",
       "loc": "Files by country and occupational category (34 categories), seasonally adjusted index, base 100 on 1 February 2020",
       "per": "France, Germany, United States, United Kingdom; all postings published on Indeed",
-      "met": "Annual averages from 1 December to 30 November (ChatGPT: 30/11/2022). Exposed: accounting, software development, media, banking-finance, customer service, administrative support, legal, marketing. Controls: construction, handling, home care, nursing, transport, catering, cleaning. Gap: median of exposed against median of controls. Re-run on 02/01/2027 on the files online that day, cut off at 13/11/2026 (France: 5 of the 7 control groups available): −17.3 points with the median, −16.1 with the mean. The data version read on 23/11 was not recovered.",
+      "met": "Annual averages from 1 December to 30 November (ChatGPT: 30/11/2022). Exposed: accounting, software development, media, banking-finance, customer service, administrative support, legal, marketing. Controls: construction, handling, home care, nursing, transport, catering, cleaning. Gap: mean of exposed occupations minus mean of controls. Figures by job family in the sheets: 2022 average compared with 1 January to 13/11/2026 (re-run on 02/01/2027: within 1.2 points, except logistics support, −43.9 instead of −46). Re-run on 02/01/2027 on the files online that day, cut off at 13/11/2026 (France: 5 of the 7 control groups available): −17.3 points with the median, −16.1 with the mean. The data version read on 23/11 was not recovered.",
       "lec": "collecte",
       "cons": "23/11/2026"
     },
@@ -4763,7 +4763,7 @@
           {
             "date": "2026-11-24",
             "verdict": "compatible",
-            "observation": "Aucune accélération de productivité visible à ce jour dans les séries suivies.",
+            "observation": "Au 24/11/2026, les séries suivies n’établissent aucune accélération de productivité due à l’IA.",
             "cap_indicator": "i14",
             "source": null
           }
@@ -7586,7 +7586,7 @@
           {
             "date": "2026-11-24",
             "verdict": "non_mesurable",
-            "observation": "Reprogramming results in animals; no conclusive human trial; claims disputed in 2024.",
+            "observation": "As of 24 November 2026: reprogramming results in animals, but no conclusive human trial; claims disputed in 2024.",
             "cap_indicator": null,
             "source": null
           }
@@ -11594,7 +11594,7 @@
           {
             "date": "2026-11-24",
             "verdict": "en_avance",
-            "observation": "Fécondité en baisse plus rapide que dans les projections de l'ONU (Corée du Sud sous 0,8).",
+            "observation": "Fécondité en baisse plus rapide que dans les projections de l’ONU (en Corée du Sud, elle reste très loin de 2,1 malgré le rebond de 2026).",
             "cap_indicator": null,
             "source": null
           }
@@ -16054,7 +16054,7 @@
             "what": "signals, counterevidence, secondary_sources (construire ou acheter)"
           }
         ],
-        "note": "Le modèle par licence et par poste cède devant la facturation à l'usage ou au résultat ; chiffres SaaS à recouper.",
+        "note": "Le modèle par licence et par poste cède devant la facturation à l'usage ou au résultat. Les chiffres sur les logiciels par abonnement restent à recouper.",
         "audit": {
           "date": "2026-11-24",
           "by": "Claude (Anthropic), audit v0.3 par PR",
@@ -21915,7 +21915,7 @@
           "by": "Claude (Anthropic), décision de Clément du 01/12/2026 sur les scénarios émergents, par PR"
         },
         "changes": [],
-        "note": "Des actions fondées sur le devoir de vigilance (mise en demeure de Teleperformance SE, 9 septembre 2026) et sur le RGPD (plaintes contre Scale AI, 27 octobre 2026) cherchent à rendre donneurs d'ordre et plateformes responsables des conditions des travailleurs de la donnée. Allégations non jugées ; aucune décision documentée à ce jour. Le chiffre de 150 à 430 millions couvre tous les travailleurs en ligne, pas les seuls travailleurs des données.",
+        "note": "Des actions fondées sur le devoir de vigilance (mise en demeure de Teleperformance SE, 9 septembre 2026) et sur le RGPD (plaintes contre Scale AI, 27 octobre 2026) cherchent à rendre donneurs d'ordre et plateformes responsables des conditions des travailleurs de la donnée. Allégations non jugées ; aucune décision documentée à ce jour. Une estimation de 150 à 430 millions porte sur tous les travailleurs en ligne, pas sur les seuls travailleurs des données.",
         "audit": {
           "date": "2026-12-01",
           "by": "Claude (Anthropic), décision de Clément du 01/12/2026 sur les scénarios émergents, par PR",
@@ -22418,7 +22418,7 @@
             "what": "signals, counterevidence, secondary_sources (panel OECD.AI Index)"
           }
         ],
-        "note": "Dans tous les scénarios, une phase de rejet de l'IA et des robots se met en place ; elle existe déjà un peu et s'exacerbe si elle n'est pas prise en charge. Après la mise en concurrence des populations par la mondialisation, c'est la population mondiale face à l'IA. Dimension transversale, pas un chemin de plus. Effet supposé, à confronter : sans réponse, l'opposition se renforce.",
+        "note": "Dans tous les scénarios, une phase de rejet de l'IA et des robots se met en place ; elle existe déjà un peu et s'exacerbe si elle n'est pas prise en charge. Après la mise en concurrence des populations par la mondialisation, c'est la population mondiale face à l'IA. Ce rejet traverse les autres futurs ; ce n’est pas une trajectoire de plus. Effet supposé, à confronter aux faits : sans réponse, l'opposition se renforce.",
         "audit": {
           "date": "2026-12-04",
           "by": "Claude (Anthropic), visions de Clément du 29/11/2026 intégrées sur son accord du 04/12/2026, par PR",
@@ -23825,7 +23825,7 @@
             "what": "signals, secondary_sources (Amazon Ergo)"
           }
         ],
-        "note": "En 2026, l'écriture de logiciels change d'échelle : on confie le premier jet à des agents et on relit. Les mesures de productivité faites avant (essais de 2025, enquêtes de fin 2025 et de juin 2026) décrivent un monde dépassé et doivent être datées. Selon METR, la bascule est continue sur 2026 plutôt que due à un seul modèle.",
+        "note": "En 2026, l'écriture de logiciels change d'échelle : on confie le premier jet à des agents et on relit. Les mesures de productivité faites avant (essais de 2025, enquêtes de fin 2025 et de juin 2026) portent sur une situation dépassée : elles sont à lire à leur date. Selon METR, la bascule est continue sur 2026 plutôt que due à un seul modèle.",
         "audit": {
           "date": "2026-12-05",
           "by": "Claude (Anthropic), hypothèse de Clément du 05/12/2026, par PR",
