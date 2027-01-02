@@ -175,7 +175,7 @@ Chaque estimation est celle de la table de référence ; elle n’est ni recopi�
 - Objections : Le projet d’accord-cadre dans la fonction publique, dont la négociation est close, prévoyait que les gains soient « prioritairement » réinvestis. Les gains mesurés restent faibles et déclaratifs (« un gain de temps avéré, mais variable »). Un gouvernement peut supprimer des postes sans citer l’IA.
 - Ferait réviser : à la hausse, Rapport d’inspection chiffrant des gains en postes. À la baisse, Signature majoritaire de l’accord-cadre.
 - **Jugement fragile.** Confiance faible ; exige une justification explicite par l’IA dans un texte budgétaire.
-- Sources : `REF-STK-EMP-SAL-PUBLIC-2026T2` emploi salarié public : 6 064,1 milliers au 2e trimestre 2026 (Insee, donnée observée); `E02` France Travail : 93 M EUR investis ; gains de 120 M EUR sous hypothèses favorables ; redéploiements sans réduction nette (Cour des comptes, 8 janv. 2026, directe)
+- Sources : `REF-STK-EMP-SAL-PUBLIC-2026T2` emploi salarié public : 6 064,1 milliers au 2e trimestre 2026 (6 113,0 au 3e trimestre 2026) (Insee, donnée observée); `E02` France Travail : 93 M EUR investis ; gains de 120 M EUR sous hypothèses favorables ; redéploiements sans réduction nette (Cour des comptes, 8 janv. 2026, directe)
 - Limites des sources : `REF-STK-EMP-SAL-PUBLIC-2026T2` Révisable ; le champ « public » des Estimations d'emploi n'est pas identique aux effectifs de la fonction publique publiés par la DGAFP (SIASP).; `E02` gains estimés par l’opérateur
 - Ce qui reste inconnu : Effectifs de la fonction publique par métier administratif (données DGAFP non relevées).
 

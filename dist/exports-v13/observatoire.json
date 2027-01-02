@@ -2468,7 +2468,7 @@
     {
      "type": "donnée de référence",
      "code": "REF-STK-EMP-SAL-PUBLIC-2026T2",
-     "libelle": "emploi salarié public : 6 064,1 milliers au 2e trimestre 2026 (série révisée par l’Insee le 27/11/2026 : 6 096,2)",
+     "libelle": "emploi salarié public : 6 064,1 milliers au 2e trimestre 2026 (série révisée par l’Insee le 27/11/2026 : 6 096,2, puis 6 113,0 au 3e trimestre 2026)",
      "organisme_ou_source": "Insee",
      "nature": "donnée observée",
      "limite": "Révisable ; le champ « public » des Estimations d'emploi n'est pas identique aux effectifs de la fonction publique publiés par la DGAFP (SIASP)."
@@ -5092,7 +5092,7 @@
    "raisonnement": {
     "frequence_de_base": "Au rythme récent (+5 % par an en moyenne sur 2022-2024), on atteint environ 5,8 TWh en 2030. Les 6 TWh supposent une légère accélération ; les 8 TWh, un doublement ; les 12 TWh, un triplement.",
     "pour": [
-     "14 GW de droits d’accès au réseau de transport sont attribués à des centres de données, pour 770 MW raccordés.",
+     "21 GW de capacité sont réservés sur le réseau de transport pour des centres de données (RTE, décembre 2026 ; 14 GW fin novembre 2025), pour 0,8 GW raccordés.",
      "Les centres mis en service entre 2021 et 2023 ont augmenté leur consommation de 66 % en un an.",
      "Un premier très grand site est autorisé (240 MW annoncés pour fin 2027).",
      "Les scénarios publics prévoient un doublement à un quadruplement d’ici 2035."
@@ -5594,7 +5594,7 @@
     {
      "type": "donnée de référence",
      "code": "REF-RES-DC-FR-DROITS",
-     "libelle": "14 GW de droits attribués fin novembre 2025",
+     "libelle": "14 GW de droits attribués fin novembre 2025 (21 GW réservés en décembre 2026, RTE)",
      "organisme_ou_source": "RTE",
      "nature": "donnée observée",
      "limite": "réservation n’est pas réalisation ; la moitié des 30 GW vise 2025-2029"
@@ -7325,7 +7325,7 @@
     {
      "type": "donnée de référence",
      "code": "REF-RES-DC-FR-DROITS",
-     "libelle": "14 GW de droits attribués à des centres de données",
+     "libelle": "14 GW de droits attribués à des centres de données fin novembre 2025 (21 GW réservés en décembre 2026, RTE)",
      "organisme_ou_source": "RTE",
      "nature": "donnée observée",
      "limite": "réservation n’est pas réalisation ; la moitié des 30 GW vise 2025-2029"
@@ -8515,12 +8515,12 @@
     "qui": "Entreprises et administrations clientes ; fournisseurs européens.",
     "combien": [
      {
-      "grandeur": "Importations de services informatiques en 2024",
-      "valeur": 25.5,
+      "grandeur": "Importations de services informatiques en 2025",
+      "valeur": 27.7,
       "unite": "milliards d’euros",
       "nature": "donnée observée",
-      "formule": "ref('REF-VAL-BDP-SI2-DEB-2024')/1000",
-      "note": ""
+      "formule": "ref('REF-VAL-BDP-SI2-DEB-2025')/1000",
+      "note": "25,5 milliards en 2024."
      },
      {
       "grandeur": "Pour comparaison : impôt sur les sociétés perçu en 2025",
@@ -10122,17 +10122,17 @@
      "id": "EVT-ORG-A1-P1",
      "sens": "positive",
      "texte": "Accès à des fonctions jusque-là réservées aux grandes entreprises.",
-     "population_concernee": "Environ 170 000 petites et moyennes entreprises ; les 4,8 millions de microentreprises ne sont pas mesurées par cette enquête."
+     "population_concernee": "Environ 170 000 petites et moyennes entreprises ; les 5,1 millions de microentreprises ne sont pas mesurées par cette enquête."
     },
     {
      "id": "EVT-ORG-A1-N1",
      "sens": "négative",
      "texte": "Dépendance à des outils non maîtrisés.",
-     "population_concernee": "Environ 170 000 petites et moyennes entreprises ; les 4,8 millions de microentreprises ne sont pas mesurées par cette enquête."
+     "population_concernee": "Environ 170 000 petites et moyennes entreprises ; les 5,1 millions de microentreprises ne sont pas mesurées par cette enquête."
     }
    ],
    "ampleur_si_l_evenement_survient": {
-    "qui": "Environ 170 000 petites et moyennes entreprises ; les 4,8 millions de microentreprises ne sont pas mesurées par cette enquête.",
+    "qui": "Environ 170 000 petites et moyennes entreprises ; les 5,1 millions de microentreprises ne sont pas mesurées par cette enquête.",
     "combien": [
      {
       "grandeur": "Écart en 2026 avec la cible publique de 80 % en 2030",
@@ -10144,11 +10144,11 @@
      },
      {
       "grandeur": "Microentreprises hors du champ mesuré",
-      "valeur": 4.83,
+      "valeur": 5.09,
       "unite": "millions d’entreprises",
       "nature": "donnée observée",
-      "formule": "ref('REF-ORG-ENT-NB-MIC-2023')/1e6",
-      "note": "Définition statistique des catégories d’entreprises, 2023."
+      "formule": "ref('REF-ORG-ENT-NB-MIC-2024')/1e6",
+      "note": "Définition statistique des catégories d’entreprises, 2024 (4,83 millions en 2023)."
      }
     ],
     "quand": "Mesure annuelle.",
@@ -19453,14 +19453,6 @@
       "nature": "calcul Bascule",
       "formule": "ref('REF-POP-POP-2026')*1000*(ref('REF-POP-P65-2026')-ref('REF-POP-P75-2026'))/100",
       "note": "Différence entre les 65 ans ou plus et les 75 ans ou plus."
-     },
-     {
-      "grandeur": "Utilisateurs supplémentaires si le seuil est atteint",
-      "valeur": 644000.0,
-      "unite": "personnes",
-      "nature": "calcul Bascule",
-      "formule": "ref('REF-POP-POP-2026')*1000*(ref('REF-POP-P65-2026')-ref('REF-POP-P75-2026'))/100*(15-ref('REF-POP-IAG-6574-2025'))/100",
-      "note": "Écart au seuil."
      }
     ],
     "quand": "2026-2027.",
@@ -21201,11 +21193,11 @@
     "combien": [
      {
       "grandeur": "Dépense supplémentaire nécessaire par an",
-      "valeur": 3.53,
+      "valeur": 3.29,
       "unite": "milliards d’euros",
       "nature": "calcul Bascule",
-      "formule": "ref('REF-SCI-DIRD-2024')/1000*(2.3/ref('REF-SCI-EFFORT-2024')-1)",
-      "note": "À PIB de 2024."
+      "formule": "ref('REF-SCI-DIRD-2025E')*(2.3/ref('REF-SCI-EFFORT-2025')-1)",
+      "note": "À PIB de 2025 (estimation provisoire) ; 3,53 à PIB de 2024."
      }
     ],
     "quand": "2027.",
@@ -21261,7 +21253,7 @@
     {
      "type": "donnée de référence",
      "code": "REF-SCI-EFFORT-DE-2024",
-     "libelle": "Allemagne : 3,12 %",
+     "libelle": "Allemagne : 3,12 % en 2024 ; 3,07 % en 2025 (provisoire)",
      "organisme_ou_source": "Eurostat",
      "nature": "donnée observée",
      "limite": "point de comparaison"
@@ -23116,12 +23108,12 @@
       "note": "2026 : dix mois seulement."
      },
      {
-      "grandeur": "Engagements hors bilan rapportés aux dépenses annuelles des cinq groupes",
+      "grandeur": "Engagements hors bilan de sept groupes rapportés aux dépenses d’investissement annuelles de cinq d’entre eux",
       "valeur": 6.46,
       "unite": "années de dépenses",
       "nature": "calcul Bascule",
       "formule": "(ref('REF-FIN-FED-HORSBILAN-BAUX')+ref('REF-FIN-FED-HORSBILAN-AUTRES'))*1000/((ref('REF-FIN-CAPEX-AMZN-2025')+ref('REF-FIN-CAPEX-GOOGL-2025')+ref('REF-FIN-CAPEX-META-2025')+ref('REF-FIN-CAPEX-MSFT-2026')+ref('REF-FIN-CAPEX-ORCL-2026'))/1e9)",
-      "note": "Planchers publiés (« plus de ») ; périmètres différents."
+      "note": "Planchers publiés (« plus de ») ; périmètres différents : le numérateur compte Amazon, Alphabet, Broadcom, Meta, Microsoft, Nvidia et Oracle (Fed, novembre 2026), le dénominateur ne compte ni Broadcom ni Nvidia."
      }
     ],
     "quand": "2027.",
@@ -35984,7 +35976,7 @@
       "unite": "emplois",
       "nature": "calcul Bascule",
       "formule": "(ref('REF-PL-EMP-H521-2025T4')-ref('REF-PL-EMP-H521-2019T4'))*1000",
-      "note": ""
+      "note": "Série SDES révisée (2e trimestre 2026) ; l’édition du 4e trimestre 2025 donnait 26 000."
      }
     ],
     "quand": "2026-2027.",
