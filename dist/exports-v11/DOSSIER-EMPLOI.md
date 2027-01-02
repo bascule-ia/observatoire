@@ -579,7 +579,7 @@ Preuves du socle : E1031, E5205, E5200, E1052, E1055, E01.
 
 - Point de départ : Aucun précédent relevé. Le seul bilan public disponible (France Travail) constate des gains redéployés sans réduction nette.
 - Ce qui pousse vers le haut : Contrainte budgétaire forte. Les crédits de la mission Travail et emploi baissent au projet de loi de finances 2027.
-- Meilleurs arguments contraires : L’accord-cadre en négociation dans la fonction publique prévoit que les gains soient « prioritairement » réinvestis. Les gains mesurés restent faibles et déclaratifs (« un gain de temps avéré, mais variable »). Un gouvernement peut supprimer des postes sans citer l’IA.
+- Meilleurs arguments contraires : Le projet d’accord-cadre dans la fonction publique, dont la négociation est close, prévoyait que les gains soient « prioritairement » réinvestis. Les gains mesurés restent faibles et déclaratifs (« un gain de temps avéré, mais variable »). Un gouvernement peut supprimer des postes sans citer l’IA.
 
 **Selon les choix** (probabilités conditionnelles, estimations Bascule) :
 

@@ -172,7 +172,7 @@ Chaque estimation est celle de la table de référence ; elle n’est ni recopi�
 - Historique : 30 % (15 à 45), V11, en vigueur : estimation de référence
 - Selon les choix (probabilité du choix non estimée, aucun produit) : Si l’accord-cadre sur l’IA dans la fonction publique est signé et appliqué : 20 % ; Si un plan d’économies de grande ampleur est décidé après 2027 : 45 %.
 - Pour : Contrainte budgétaire forte. Les crédits de la mission Travail et emploi baissent au projet de loi de finances 2027.
-- Objections : L’accord-cadre en négociation dans la fonction publique prévoit que les gains soient « prioritairement » réinvestis. Les gains mesurés restent faibles et déclaratifs (« un gain de temps avéré, mais variable »). Un gouvernement peut supprimer des postes sans citer l’IA.
+- Objections : Le projet d’accord-cadre dans la fonction publique, dont la négociation est close, prévoyait que les gains soient « prioritairement » réinvestis. Les gains mesurés restent faibles et déclaratifs (« un gain de temps avéré, mais variable »). Un gouvernement peut supprimer des postes sans citer l’IA.
 - Ferait réviser : à la hausse, Rapport d’inspection chiffrant des gains en postes. À la baisse, Signature majoritaire de l’accord-cadre.
 - **Jugement fragile.** Confiance faible ; exige une justification explicite par l’IA dans un texte budgétaire.
 - Sources : `REF-STK-EMP-SAL-PUBLIC-2026T2` emploi salarié public : 6 064,1 milliers au 2e trimestre 2026 (Insee, donnée observée); `E02` France Travail : 93 M EUR investis ; gains de 120 M EUR sous hypothèses favorables ; redéploiements sans réduction nette (Cour des comptes, 8 janv. 2026, directe)
