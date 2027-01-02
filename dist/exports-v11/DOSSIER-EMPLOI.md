@@ -1110,7 +1110,7 @@ Preuves du socle : E4626.
 - Critère de constat : Apec, étude annuelle « Cadres et IA ».
 - Statut : en cours · chemins du socle : ARB-grow, TRA-1, CL-LIEN-10
 
-**Situation de référence (données)** : 24 % en 2025, 29 % en 2026 [REF-V-APEC-FORMES] ; parmi les établissements utilisateurs d’IA, 22 % des utilisateurs ont déjà formé leurs salariés [REF-V-FT-22].
+**Situation de référence (données)** : 24 % en 2025, 29 % en 2026 [REF-V-APEC-FORMES] ; parmi les établissements utilisateurs d’IA, 22 % ont déjà formé leurs salariés [REF-V-FT-22].
 
 **Estimation Bascule** (2026-11-27) : **45 %**, fourchette de jugement 30 à 60 %, confiance moyenne.
 
