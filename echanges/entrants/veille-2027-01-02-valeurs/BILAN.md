@@ -17,3 +17,9 @@ Aucune probabilité, aucun rang, statut ni verdict changé. Anciennes valeurs ga
 | Clics avec résumé IA | « 1 % » | 8 % (1 % = liens du résumé) | Pew, 22/07/2025 |
 
 Précisions sans changement de valeur : « 63 essais » (non reproduit : 43 avec la requête essayée) et « −16 points » (−16,1 en moyenne, −17,3 en médiane).
+
+## Suite (contre-relecture et textes votés)
+
+- Contre-relecture : lien SDES de la fiche 152,5 rendu au classeur 9054 ; 25,23 remplacé par 27,7 (2025) dans les variantes. À revoir : « 31,3 % en 2026 (Eurostat) », absent du jeu isoc_eb_ai consulté.
+- Lois publiées au JO des 24 et 31/12 ajoutées aux pages qui disaient « non promulguée » (LFI 2026-1330, LFSS 2026-1331, loi résilience 2026-1234, fichiers ouverts DILA). Mention datée conservée, aucun statut ni probabilité changé.
+- Pew : source primaire à la place du relais de presse.
