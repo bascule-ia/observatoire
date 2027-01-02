@@ -1708,7 +1708,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Signal proposé :** Sondages répétés à formulation constante ; recensement des conflits sociaux, recours et contestations liés à l'IA ; votes et moratoires obtenus.
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
-- [Lot B6 du 29/11/2026 : sondages répétés (Odoxa, Ipsos, CRÉDOC, Eurobaromètre 554, Pew), contestations de centres de données, conflits sociaux, votes](https://www.pewresearch.org/global/2025/10/15/how-people-around-the-world-view-ai/) · source du dossier · 36 passages retrouvés dans leurs pièces ; 23 pages lues en ligne.
+- [Recherche du 29/11/2026 : sondages répétés (Odoxa, Ipsos, CRÉDOC, Eurobaromètre 554, Pew), contestations de centres de données, conflits sociaux, votes](https://www.pewresearch.org/global/2025/10/15/how-people-around-the-world-view-ai/) · source du dossier · 36 passages retrouvés dans leurs pièces ; 23 pages lues en ligne.
 
 ### SC-139 — L'IA conçoit le matériel, pas seulement le texte et le code
 
@@ -1720,7 +1720,7 @@ Conserver plusieurs alternatives, comparer leurs hypothèses et conséquences, v
 - **Signal proposé :** Résultats répétés sur un même banc d'essai ; part des conceptions de cartes et de puces passées en fabrication avec des outils d'IA ; écart entre laboratoire et production.
 - **Portée de vérification :** Passages de la source du dossier relus, dans les limites indiquées
 - **Probabilité :** Aucune probabilité chiffrée renseignée ; le statut de sélection n’en représente pas une.
-- [Lot B7 du 29/11/2026 : bancs d'essai de conception de cartes et de puces, adoption dans les outils de conception électronique, robots](https://arxiv.org/abs/2611.08175) · source du dossier · Résumés arXiv et pages d'éditeurs lus ; tableaux complets non relus.
+- [Recherche du 29/11/2026 : bancs d'essai de conception de cartes et de puces, adoption dans les outils de conception électronique, robots](https://arxiv.org/abs/2611.08175) · source du dossier · Résumés arXiv et pages d'éditeurs lus ; tableaux complets non relus.
 
 ### SC-140 — La course au titre : beaucoup investissent, peu amortissent
 
