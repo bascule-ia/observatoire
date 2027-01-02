@@ -245,7 +245,8 @@
    "MONDE-2027-01-02-V",
    "MONDE-2027-01-02-W",
    "MONDE-2027-01-02-X",
-   "MONDE-2027-01-02-Y"
+   "MONDE-2027-01-02-Y",
+   "MONDE-2027-01-02-Z"
   ],
   "regles": [
    "Une ressource attendue n’est pas acquise.",
@@ -2236,6 +2237,14 @@
     "objet": "Lot -y du 2/01/2027 : textes applicables au 1er janvier 2027, contre-relus.",
     "controle_des_passages": {
      "passage contre-relu (lot -y)": 2
+    }
+   },
+   {
+    "date": "2027-01-02",
+    "famille": "MONDE-2027-01-02-Z",
+    "objet": "Lot -z du 2/01/2027 : directive de la banque centrale du Kenya sur l'entrée en relation des clients et des marchands.",
+    "controle_des_passages": {
+     "passage contre-relu (lot -z)": 1
     }
    }
   ]
@@ -83304,6 +83313,32 @@
    "conditions_reutilisation": "",
    "date_derniere_verification": "2027-01-02",
    "familles_de_veille": "MONDE-2027-01-02-Y",
+   "sha256_piece": ""
+  },
+  {
+   "document": "DOC-VEI-3072",
+   "titre": "Kenya : un prestataire de services de paiement ne doit pas établir ni maintenir une relation avec un client sur la seule base d'une décision générée par l'IA",
+   "auteurs": "Banque centrale du Kenya (Central Bank of Kenya)",
+   "institutions": "Banque centrale du Kenya (Central Bank of Kenya)",
+   "date_publication": "2026-12-11",
+   "url": "https://centralbank.go.ke/wp-content/uploads/page/Regulatory-Directive-to-Payment-Service-Providers-on-Customer-and-Merchant-Onboarding.pdf",
+   "doi": "",
+   "type": "directive réglementaire",
+   "langue": "en",
+   "perimetre_geographique": "Kenya",
+   "methodologie": "Texte intégral de la directive (PDF du site de la banque centrale), section 14 lue.",
+   "population_etudiee": "",
+   "conclusions_principales": "La directive dispose qu'un prestataire de services de paiement ne doit pas établir ni maintenir une relation avec un client ou un marchand sur la seule base d'une décision générée par l'IA. Les traitements par IA doivent au minimum faire l'objet d'une supervision humaine appropriée, dont la remontée et l'examen des cas complexes, à haut risque, rejetés ou contestés, et être validés de manière indépendante avant leur déploiement puis périodiquement.",
+   "limites_methodologiques": "Vise les prestataires de services de paiement agréés, pas l'ensemble des banques. La date du 11 décembre 2026 est celle de création du fichier PDF, le texte lu n'affichant pas de date de signature. Aucun effet mesuré.",
+   "incertitudes": "",
+   "sources_contradictoires": "",
+   "acteurs_associes": "",
+   "scenarios_associes": "",
+   "statut_acces": "acquis (primaire lu)",
+   "transcription": "",
+   "conditions_reutilisation": "",
+   "date_derniere_verification": "2027-01-02",
+   "familles_de_veille": "MONDE-2027-01-02-Z",
    "sha256_piece": ""
   }
  ],
