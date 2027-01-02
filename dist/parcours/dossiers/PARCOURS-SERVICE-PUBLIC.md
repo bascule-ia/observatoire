@@ -63,13 +63,13 @@ Limite d’ensemble : Usagers d’un outil un mois d’été ; répondants volon
 ### SER-B1 — Que devient le temps gagné ?
 
 - **Ce qui change entre les chemins.** Le temps est rendu au service (plus d’accompagnement) ou repris au budget (postes non remplacés).
-- **Conditions et décisions.** Gouvernement et Parlement par le budget ; chaque opérateur dans la limite du sien ; l’accord en discussion par ses clauses.
+- **Conditions et décisions.** Gouvernement et Parlement par le budget ; chaque opérateur dans la limite du sien ; le projet d’accord (abandonné le 1er décembre 2026) par ses clauses.
 - **Coexistence ou exclusion.** Coexistent d’une administration à l’autre. Pour un poste donné, ce sont deux usages concurrents du même gain.
 - **Signaux.** Projets de loi de finances justifiant des suppressions par l’IA ; rapports publics constatant un redéploiement.
 
 | Chemin | Ce qu’il recouvre | Qui décide | Arbitrages | Contraintes | Personnes non représentées |
 |---|---|---|---|---|---|
-| `SER-B1:service` Le temps gagné est rendu au service | Plus d’accompagnement, de contrôle de qualité ou de délais tenus, à effectifs constants. Ce n’est pas un chemin de pratique : l’assistance à l’agent n’implique pas ce choix. | Chaque opérateur, dans la limite de son budget ; l’accord en discussion par ses clauses. | — | — | — |
+| `SER-B1:service` Le temps gagné est rendu au service | Plus d’accompagnement, de contrôle de qualité ou de délais tenus, à effectifs constants. Ce n’est pas un chemin de pratique : l’assistance à l’agent n’implique pas ce choix. | Chaque opérateur, dans la limite de son budget ; le projet d’accord (abandonné le 1er décembre 2026) par ses clauses. | — | — | — |
 | `SER-B1:budget` Le temps gagné est repris au budget | Postes non remplacés ou supprimés au nom du temps libéré. | Gouvernement et Parlement par le budget ; employeurs publics. | — | — | — |
 
 ### SER-B2 — Qui répond à l’usager ?
@@ -286,7 +286,7 @@ Chaque estimation est celle de la table de référence ; elle n’est ni recopi�
 | `EVP-PAS2-D1` | `EVT-EMP-C4` | **rapprochement hypothétique** | Les 779 emplois attendus sont une projection de l’opérateur. La Cour des comptes estime des gains attendus, en cumul annuel et en hypothèse haute, réemployés « intra-postes » sans réduction nette ; l’opérateur déclare 2 300 emplois redéployés vers le terrain en 2025, tous leviers confondus. Aucun de ces chiffres n’isole un redéploiement vers l’accompagnement dû à l’IA. | `REF-PAS-32`, `REF-L17-03`, `REF-L17-04` |
 | `f-service-client-cas-3:assistance` | `f-service-client-cas-3:retrait` | **observation de contexte** | Un assistant destiné aux conseillers de 48 maisons de services n’a pas été généralisé. Des syndicats avaient relevé des erreurs ; le motif officiel de la décision n’est pas établi. | `PREC-PAS-05` |
 | `SER-K3` | `f-service-client-cas-3:delegation` | **rapprochement hypothétique** | Si l’accompagnement humain recule pendant que les réponses s’automatisent, des démarches ne seront pas faites ; l’effet sur l’accès aux droits n’est pas mesuré. | — |
-| `SER-K2` | `EVP-PAS2-E1` | **condition favorable** | Le registre obligatoire figure dans l’accord en discussion ; la définition de l’événement admet aussi un autre texte. L’obligation de transparence actuelle est restée sans effet faute de sanction. | `REF-PAS-23` |
+| `SER-K2` | `EVP-PAS2-E1` | **condition favorable** | Le registre obligatoire figurait dans le projet d’accord abandonné le 1er décembre 2026 ; la définition de l’événement admet aussi un autre texte. L’obligation de transparence actuelle est restée sans effet faute de sanction. | `REF-PAS-23` |
 | `EVT-EMP-A3` | `SER-B1:budget` | **rapprochement hypothétique** | Le recul des employés administratifs touche le public et le privé et précède l’IA ; la part due à des postes publics non remplacés n’est pas isolée. | — |
 
 ## 6. Conséquences, populations et ampleur
