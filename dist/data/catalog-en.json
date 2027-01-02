@@ -511,7 +511,7 @@
           "cas": "Acquisition and search ranking",
           "frequence": "Every month",
           "hier": "You buy traffic; content attracts visitors.",
-          "aujourdhui": "Google traffic to news sites −40% in one year. Under an AI summary, 1% of people click, against 15% under classic results.",
+          "aujourdhui": "Google traffic to news sites −40% in one year. When Google shows an AI summary, a traditional result is clicked in 8% of visits, versus 15% without one.",
           "statut": "mesuré",
           "demain": "The aim is to be cited by AI, no longer to be clicked.",
           "sources_hier": [],
@@ -1032,7 +1032,7 @@
         },
         {
           "chiffre": "×2,8",
-          "mesure": "for the share of French job postings asking for AI skills: 1.88% in November 2022, 5.26% in October 2026.",
+          "mesure": "for the share of French job postings asking for AI skills: 1.88% in November 2022, 5.26% in early November 2026.",
           "sources": [
             "indeed"
           ],
@@ -1077,8 +1077,8 @@
       "hier": "Productivity gains end up in wages; social protection is funded by work.",
       "favorable": [
         {
-          "chiffre": "+10,6 %",
-          "mesure": "in output per hour in the United States since late 2022, against +3.8% over three comparable years before Covid.",
+          "chiffre": "+11,0 %",
+          "mesure": "in output per hour in the United States from late 2022 to Q3 2026, versus +7.0% over an equally long period before Covid.",
           "sources": [
             "fred-prod"
           ],
@@ -1095,16 +1095,16 @@
       ],
       "defavorable": [
         {
-          "chiffre": "−3,3 %",
-          "mesure": "for labour’s share of US value added since late 2022: −0.89% a year, against −0.66% a year from 2000 to 2022.",
+          "chiffre": "−3,8 %",
+          "mesure": "for labour’s share of US value added from late 2022 to Q3 2026: −1.02% a year, against −0.66% a year from 2000 to 2022.",
           "sources": [
             "fred-share"
           ],
           "releve_observatoire": false
         },
         {
-          "chiffre": "−0,6 pt",
-          "mesure": "for the share of wages in French GDP, from 52.1% in late 2022 to 51.5% in mid-2026. In Germany: +2.3 pts.",
+          "chiffre": "−1,0 pt",
+          "mesure": "for the share of wages in French GDP, from 52.1% in late 2022 to 51.1% in Q3 2026. In Germany: +1.8 points.",
           "sources": [
             "eurostat-d1"
           ],
@@ -1147,7 +1147,7 @@
         },
         {
           "chiffre": "3 opinions",
-          "mesure": "from the French Competition Authority (cloud 2023, generative AI 2024, agents 2026) on the barriers created by a few model providers.",
+          "mesure": "from the French Competition Authority (cloud 2023, generative AI 2024, agents 2026) on barriers to competition in these AI-related markets.",
           "sources": [
             "adlc"
           ],
@@ -1164,7 +1164,7 @@
       "favorable": [
         {
           "chiffre": "3,76 %",
-          "mesure": "spread on high-yield bonds: no visible credit stress today.",
+          "mesure": "spread on US high-yield bonds on 20 November 2026: no visible credit stress on that date.",
           "sources": [
             "fred-hy"
           ],
@@ -1217,7 +1217,7 @@
       "defavorable": [
         {
           "chiffre": "28 → 22 %",
-          "mesure": "adenoma detection by endoscopists working without AI after getting used to it (Poland; not found in Norway).",
+          "mesure": "adenoma detection by endoscopists working without AI after getting used to it (Poland; a Norwegian study, which measured polyps of at least 5 mm rather than adenomas, did not find it).",
           "sources": [
             "endo"
           ],
@@ -1234,7 +1234,7 @@
       "favorable": [
         {
           "chiffre": "−51 %",
-          "mesure": "in depressive symptoms (−31% anxiety) with a therapy chatbot designed by clinicians, in the first randomised trial.",
+          "mesure": "in depressive symptoms among treated participants with depression (−31% anxiety among those with anxiety), before versus after, not against the control group; therapy chatbot designed by clinicians, first randomized trial.",
           "sources": [
             "therabot"
           ],
@@ -1244,7 +1244,7 @@
       "defavorable": [
         {
           "chiffre": "19,2 %",
-          "mesure": "of US 12–21 year-olds have asked a chatbot for help (13.1% a year earlier); 63% told nobody.",
+          "mesure": "of US 12–21 year-olds have asked a chatbot for advice or help when feeling sad, angry, nervous or stressed (13.1% a year earlier); 63% of these users told no one.",
           "sources": [
             "jama"
           ],
@@ -1285,7 +1285,7 @@
         },
         {
           "chiffre": "> 50 %",
-          "mesure": "of the conversations studied involve learning or iteration rather than pure delegation.",
+          "mesure": "of the Claude.ai conversations studied (November 2025) involve learning, iteration or validation rather than pure delegation.",
           "sources": [
             "anthropic"
           ],
@@ -1345,15 +1345,15 @@
           "releve_observatoire": false
         },
         {
-          "chiffre": "1 / 15 %",
-          "mesure": "of users click on a link under an AI summary, against 15% under classic results.",
+          "chiffre": "8 / 15 %",
+          "mesure": "Share of Google visits with a click on a traditional result: 8% when an AI summary appears, 15% without (1% for links inside the summary).",
           "sources": [
             "pew"
           ],
           "releve_observatoire": false
         },
         {
-          "chiffre": "4 to 10 pts",
+          "chiffre": "1.5 to 10 pts",
           "mesure": "of voting preferences shifted by a single conversation with a chatbot (United States, Canada, Poland).",
           "sources": [
             "persuasion"
@@ -1389,7 +1389,7 @@
       "u": "https://github.com/hiring-lab/job_postings_tracker",
       "loc": "Files by country and occupational category (34 categories), seasonally adjusted index, base 100 on 1 February 2020",
       "per": "France, Germany, United States, United Kingdom; all postings published on Indeed",
-      "met": "Annual averages from 1 December to 30 November (ChatGPT: 30/11/2022). Exposed: accounting, software development, media, banking-finance, customer service, administrative support, legal, marketing. Controls: construction, handling, home care, nursing, transport, catering, cleaning. Gap: median of exposed against median of controls.",
+      "met": "Annual averages from 1 December to 30 November (ChatGPT: 30/11/2022). Exposed: accounting, software development, media, banking-finance, customer service, administrative support, legal, marketing. Controls: construction, handling, home care, nursing, transport, catering, cleaning. Gap: median of exposed against median of controls. Re-run on 02/01/2027 on the files online that day, cut off at 13/11/2026 (France: 5 of the 7 control groups available): −17.3 points with the median, −16.1 with the mean. The data version read on 23/11 was not recovered.",
       "lec": "collecte",
       "cons": "23/11/2026"
     },
@@ -1519,7 +1519,7 @@
       "u": "https://fred.stlouisfed.org/series/OPHNFB",
       "loc": "Series OPHNFB",
       "per": "United States, nonfarm business sector",
-      "met": "Change from Q4 2022 to Q3 2026: +10.6%; late 2015 to late 2018: +3.8%.",
+      "met": "Change from Q4 2022 to Q3 2026: +11.0%; Q1 2016 to Q4 2019 (same length): +7.0% (checked 02/01/2027).",
       "lec": "collecte",
       "cons": "23/11/2026"
     },
@@ -1532,7 +1532,7 @@
       "u": "https://fred.stlouisfed.org/series/PRS85006173",
       "loc": "Series PRS85006173",
       "per": "United States",
-      "met": "Change late 2022 → Q3 2026: −3.3%; annual pace −0.89% against −0.66% from 2000 to 2022.",
+      "met": "Change late 2022 → Q3 2026: −3.8%; annual pace −1.02% against −0.66% from 2000 to 2022.",
       "lec": "collecte",
       "cons": "23/11/2026"
     },
@@ -1554,11 +1554,11 @@
       "a": "Eurostat",
       "t": "Quarterly national accounts: compensation of employees (D1) and GDP (B1GQ)",
       "e": "Eurostat",
-      "d": "Q2 2026",
+      "d": "Q3 2026",
       "u": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table",
       "loc": "Table namq_10_gdp, D1 / B1GQ, current prices",
       "per": "France and Germany",
-      "met": "Share of D1 in GDP: France 52.1% (Q4 2022) → 51.53% (Q2 2026); Germany 52.2% → 54.49%.",
+      "met": "Share of D1 in GDP: France 52.1% (Q4 2022) → 51.1% (Q3 2026, provisional); Germany 52.2% → 54.0%.",
       "lec": "collecte",
       "cons": "24/11/2026"
     },
@@ -1839,14 +1839,14 @@
       "id": "pew",
       "a": "Pew Research Center",
       "t": "Clicks on links after a Google AI summary",
-      "e": "Pew, via WebProNews",
+      "e": "Pew Research Center",
       "d": "2025",
-      "u": "https://www.webpronews.com/how-googles-ai-overviews-are-destroying-traffic-for-media-publishers-and-content-creators/",
+      "u": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
       "loc": "",
       "per": "United States, observed browsing",
-      "met": "1% of clicks under an AI summary against 15% under classic results.",
-      "lec": "presse",
-      "cons": "19/11/2026"
+      "met": "A traditional result is clicked in 8% of visits when an AI summary appears, versus 15% without one (1% for links inside the summary).",
+      "lec": "primaire",
+      "cons": "02/01/2027"
     },
     {
       "id": "judilibre",
@@ -1883,7 +1883,7 @@
       "u": "https://clinicaltrials.gov/",
       "loc": "Search “artificial intelligence”, country France, start date within 12 months",
       "per": "Trials registered in France",
-      "met": "63 trials over 12 months; 49 in 2022, 42 in 2024, 55 in 2025.",
+      "met": "63 trials over 12 months; 49 in 2022, 42 in 2024, 55 in 2025. Simple search re-run on 02/01/2027 (API v2, “artificial intelligence”, France, start from 23/11/2025 to 23/11/2026): 43 trials; 34 in 2022, 30 in 2024, 37 in 2025. The exact query of the original reading was not kept.",
       "lec": "collecte",
       "cons": "23/11/2026"
     },
@@ -1948,7 +1948,7 @@
       "u": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
       "loc": "",
       "per": "Conversations on Claude.ai",
-      "met": "Slightly more than half of conversations involve learning or iteration rather than pure delegation.",
+      "met": "Slightly more than half of the conversations (November 2025) involve learning, iteration or validation rather than pure delegation.",
       "lec": "presse",
       "cons": "19/11/2026"
     },
@@ -2093,7 +2093,7 @@
       "per": "United States",
       "met": "+0.7% total factor productivity over 10 years.",
       "lec": "presse",
-      "cons": "24/11/2026 (link to be added)"
+      "cons": "24/11/2026"
     },
     {
       "id": "metaculus",
@@ -2500,12 +2500,12 @@
     "fred": {
       "part_travail_2000T1_2026T3": -16.9,
       "part_travail_2019T4_2022T4": -2.7,
-      "part_travail_2022T4_2026T3": -3.3,
-      "productivite_2022T4_2026T3": 10.6,
+      "part_travail_2022T4_2026T3": -3.8,
+      "productivite_2022T4_2026T3": 11.0,
       "productivite_2000T1_2026T3": 71.2,
-      "productivite_2015T4_2018T4": 3.8,
+      "productivite_2016T1_2019T4": 7.0,
       "baisse_par_an_2000_2022": -0.66,
-      "baisse_par_an_2022_2026": -0.89
+      "baisse_par_an_2022_2026": -1.02
     },
     "chomage_us": {
       "ensemble": {
@@ -2540,11 +2540,11 @@
     "eurostat_part_salaires": {
       "FR": {
         "2022-Q4": 52.1,
-        "2026-Q2": 51.53
+        "2026-Q3": 51.12
       },
       "DE": {
         "2022-Q4": 52.2,
-        "2026-Q2": 54.49
+        "2026-Q3": 54.03
       }
     },
     "simulation_van": [
@@ -2744,7 +2744,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0271): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0271): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
@@ -3067,7 +3067,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0243): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0243): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ccomptes.fr/sites/default/files/2026-12/20261202-note-thematique-Politique-en-faveur-de-recherche-et-innovation.pdf",
@@ -3076,7 +3076,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0253): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0253): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -3204,7 +3204,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0220): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0220): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026",
@@ -3213,7 +3213,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0274): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0274): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
@@ -3222,7 +3222,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0275): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0275): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
@@ -3469,7 +3469,7 @@
             "date": "2026-11-12",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0251): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0251): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html",
@@ -3478,7 +3478,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0277): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0277): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.34065",
@@ -3487,7 +3487,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0293): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0293): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://api-docs.deepseek.com/zh-cn/news/news260424/",
@@ -3643,7 +3643,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0220): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0220): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_02~8cca80a3c3.en.html",
@@ -3652,7 +3652,7 @@
             "date": "2026-11-18",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0252): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0252): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.brookings.edu/articles/not-all-ai-is-created-equal-what-policy-for-young-children-should-ask/",
@@ -3661,7 +3661,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 6), read in the primary source (DOC-VEI-0257): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0257): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
@@ -3670,7 +3670,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0259): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0259): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.27210",
@@ -3679,7 +3679,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0266): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0266): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026",
@@ -3688,7 +3688,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0274): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0274): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
@@ -3697,7 +3697,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0280): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0280): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
@@ -3706,7 +3706,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0281): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0281): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
@@ -3715,7 +3715,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0287): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0287): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/3december2026",
@@ -3724,7 +3724,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0298): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0298): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
@@ -3986,7 +3986,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 6), read in the primary source (DOC-VEI-0256): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0256): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.adb.org/sites/default/files/publication/1150116/asia-pacific-trade-facilitation-report-2026.pdf",
@@ -4207,7 +4207,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 3), read in the primary source (DOC-VEI-0228): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0228): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.federalreserve.gov/econres/feds/files/2026074pap.pdf",
@@ -4261,7 +4261,7 @@
             "date": "2026-11-12",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0251): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0251): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.jean-jaures.org/publication/ia-set-et-match-le-sport-a-lere-algorithmique/",
@@ -4270,7 +4270,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0302): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0302): qualifies the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -4401,7 +4401,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0244): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0244): qualifies the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -4693,7 +4693,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 6), read in the primary source (DOC-VEI-0256): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0256): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html",
@@ -4702,7 +4702,7 @@
             "date": "2026-11-27",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0258): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0258): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2612.00544",
@@ -4711,7 +4711,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0282): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0282): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/les-recrutements-de-cadres-dans-les-tpe-et-les-pme.html",
@@ -4720,7 +4720,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0285): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0285): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/investmentinintangibleassetsintheuk/2024",
@@ -4729,7 +4729,7 @@
             "date": "2026-12-04",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0299): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0299): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://documents1.worldbank.org/curated/en/099810210062629676/pdf/IDU-778e4eb9-e9e8-42a6-8b72-1316b5cfc507.pdf",
@@ -5219,7 +5219,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0221): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0221): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
@@ -5255,7 +5255,7 @@
             "date": "2026-11-09",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0239): weakens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0239): weakens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/09/how-ai-adoption-might-affect-bank-lending/",
@@ -5264,7 +5264,7 @@
             "date": "2026-09-21",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0249): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0249): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
@@ -5273,7 +5273,7 @@
             "date": "2026-11-12",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0251): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0251): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ccomptes.fr/sites/default/files/2026-12/20261203-rapport-annuel-2026-CCOGDA.pdf",
@@ -5282,7 +5282,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0255): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0255): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference",
@@ -5291,7 +5291,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0261): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0261): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.28377",
@@ -5300,7 +5300,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0268): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0268): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://blogs.microsoft.com/on-the-issues/2026/11/30/beyond-adoption-how-organizations-shape-ais-effects-on-work/",
@@ -5309,7 +5309,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0270): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0270): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.31518",
@@ -5318,7 +5318,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0284): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0284): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.sacd.fr/fr/comment-assurer-lavenir-de-la-creation-humaine-lere-de-lia-ouverture-dune-grande-consultation",
@@ -5327,7 +5327,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0292): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0292): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bruegel.org/working-paper/owning-road-not-paying-toll-how-europe-can-keep-returns-ai",
@@ -5336,7 +5336,7 @@
             "date": "2026-11-24",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0300): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0300): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.boj.or.jp/about/press/koen_2026/data/ko261005a.pdf",
@@ -5687,7 +5687,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0246): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0246): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference",
@@ -5696,7 +5696,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0261): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0261): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2603.20617",
@@ -5881,7 +5881,7 @@
             "date": "2026-12-04",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0218): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0218): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
@@ -5890,7 +5890,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0221): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0221): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
@@ -5944,7 +5944,7 @@
             "date": "2026-11-16",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0241): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0241): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202607_06~a36e367caf.en.html",
@@ -5953,7 +5953,7 @@
             "date": "2026-11-12",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0250): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0250): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_02~8cca80a3c3.en.html",
@@ -5962,7 +5962,7 @@
             "date": "2026-11-18",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0252): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0252): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
@@ -5971,7 +5971,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0259): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0259): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
@@ -5980,7 +5980,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0260): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0260): qualifies the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -6169,7 +6169,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 3), read in the primary source (DOC-VEI-0227): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0227): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.insee.fr/fr/statistiques/9138754?sommaire=9138898",
@@ -6187,7 +6187,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0290): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0290): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://reutersinstitute.politics.ox.ac.uk/news/journalismai-festival-2026-why-newsrooms-are-moving-hype-evaluation-value-and-survival",
@@ -6196,7 +6196,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0291): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0291): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
@@ -6549,7 +6549,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0245): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0245): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/investmentinintangibleassetsintheuk/2024",
@@ -6558,7 +6558,7 @@
             "date": "2026-12-04",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0299): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0299): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2607.28222",
@@ -6766,7 +6766,7 @@
             "date": "2026-11-09",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0239): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0239): qualifies the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -7201,7 +7201,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0245): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0245): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
@@ -7210,7 +7210,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0260): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0260): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2612.05930",
@@ -7219,7 +7219,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0283): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0283): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -7322,7 +7322,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 6), read in the primary source (DOC-VEI-0257): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0257): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.uk/government/publications/hmrc-ai-customer-support-survey",
@@ -7331,7 +7331,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0278): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0278): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.jean-jaures.org/publication/ia-set-et-match-le-sport-a-lere-algorithmique/",
@@ -7340,7 +7340,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0302): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0302): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -7749,7 +7749,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0248): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0248): qualifies the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -9380,7 +9380,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0272): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0272): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://theshiftproject.org/app/uploads/2026/11/Note-DC-France-2026.pdf",
@@ -9389,7 +9389,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0279): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0279): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://asu.edu.eg/141090/_mediacenter/2025/pdf/c126e0d5c610f9e67ddb37b06d388bcf.pdf",
@@ -9687,7 +9687,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0295): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0295): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -9861,7 +9861,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0279): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0279): strengthens the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -10625,7 +10625,7 @@
             "date": "2026-11-18",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0252): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0252): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ccomptes.fr/sites/default/files/2026-12/20261202-note-thematique-Politique-en-faveur-de-recherche-et-innovation.pdf",
@@ -10634,7 +10634,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0253): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0253): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html",
@@ -10643,7 +10643,7 @@
             "date": "2026-11-27",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0258): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0258): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://theshiftproject.org/app/uploads/2026/11/Note-DC-France-2026.pdf",
@@ -10652,7 +10652,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0279): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0279): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.31518",
@@ -10661,7 +10661,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0284): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0284): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bruegel.org/working-paper/owning-road-not-paying-toll-how-europe-can-keep-returns-ai",
@@ -10670,7 +10670,7 @@
             "date": "2026-11-24",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0300): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0300): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.jean-jaures.org/publication/ia-set-et-match-le-sport-a-lere-algorithmique/",
@@ -10679,7 +10679,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0302): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0302): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://pdf.dfcfw.com/pdf/H3_AP202610101830286186_1.pdf",
@@ -10871,7 +10871,7 @@
             "date": "2026-12-04",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0289): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0289): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
@@ -10981,7 +10981,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0271): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0271): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.brookings.edu/articles/answering-the-call-for-ai-oversight/",
@@ -10990,7 +10990,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0273): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0273): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://reutersinstitute.politics.ox.ac.uk/news/journalismai-festival-2026-why-newsrooms-are-moving-hype-evaluation-value-and-survival",
@@ -10999,7 +10999,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0291): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0291): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -11371,7 +11371,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0222): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0222): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -11688,7 +11688,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0246): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0246): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://conseil-ia-numerique.fr/lettre-dinformation-decibels/decibels-9-la-conception-des-ia-conversationnelles-un-accord-imparfait",
@@ -11697,7 +11697,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0254): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0254): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.senat.fr/rap/r26-231/r26-2311.pdf",
@@ -11706,7 +11706,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0263): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0263): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://conseil-ia-numerique.fr/nos-travaux/proteger-sans-empecher-nos-vulnerabilites-lere-de-lia-generative",
@@ -11715,7 +11715,7 @@
             "date": "2026-11-16",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0296): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0296): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -11825,7 +11825,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0254): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0254): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.senat.fr/rap/r26-231/r26-2311.pdf",
@@ -11834,7 +11834,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0263): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0263): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://conseil-ia-numerique.fr/nos-travaux/proteger-sans-empecher-nos-vulnerabilites-lere-de-lia-generative",
@@ -11843,7 +11843,7 @@
             "date": "2026-11-16",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0296): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0296): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
@@ -11852,7 +11852,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0303): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0303): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -11944,7 +11944,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0292): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0292): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -12051,7 +12051,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0247): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0247): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://reutersinstitute.politics.ox.ac.uk/news/are-ai-agents-about-take-over-internet-what-newsrooms-can-do-now",
@@ -12060,7 +12060,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0290): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0290): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.sacd.fr/fr/comment-assurer-lavenir-de-la-creation-humaine-lere-de-lia-ouverture-dune-grande-consultation",
@@ -12069,7 +12069,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0292): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0292): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://conseil-ia-numerique.fr/nos-travaux/proteger-sans-empecher-nos-vulnerabilites-lere-de-lia-generative",
@@ -12078,7 +12078,7 @@
             "date": "2026-11-16",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0296): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0296): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
@@ -12087,7 +12087,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0303): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0303): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
@@ -12103,7 +12103,7 @@
           {
             "date": "2026-11-24",
             "verdict": "compatible",
-            "observation": "Pas de preuve de manipulation électorale massive à ce jour (rapport international sur la sûreté de l'IA, 2026), mais persuasion mesurée de 4 à 10 points.",
+            "observation": "Pas de preuve de manipulation électorale massive à ce jour (rapport international sur la sûreté de l'IA, 2026), mais persuasion mesurée de 1,5 à 10 points.",
             "cap_indicator": null,
             "source": null
           }
@@ -12302,7 +12302,7 @@
             "date": "2026-11-16",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0240): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0240): qualifies the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -12402,7 +12402,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0243): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0243): qualifies the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -13542,7 +13542,7 @@
             "date": "2026-12-04",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0218): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0218): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.piie.com/blogs/realtime-economics/2026/what-pushes-back-if-ai-busts",
@@ -13551,7 +13551,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0219): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0219): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202607_06~a36e367caf.en.html",
@@ -13560,7 +13560,7 @@
             "date": "2026-11-12",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0250): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0250): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
@@ -13569,7 +13569,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0259): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0259): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference",
@@ -13578,7 +13578,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0261): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0261): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
@@ -13587,7 +13587,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0301): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0301): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
@@ -13742,7 +13742,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0221): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0221): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.nber.org/papers/w36032",
@@ -13751,7 +13751,7 @@
             "date": "2026-11-16",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0241): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0241): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
@@ -13760,7 +13760,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0281): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0281): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
@@ -13769,7 +13769,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0287): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0287): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/3december2026",
@@ -13778,7 +13778,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0298): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0298): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/covid-19-response/2025/artificial-intelligence-in-the-south-african-financial-sector/Artificial%20Intelligence%20in%20the%20South%20African%20Financial%20Sector.pdf",
@@ -14146,7 +14146,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0271): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0271): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026",
@@ -14155,7 +14155,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0274): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0274): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
@@ -14164,7 +14164,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0280): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0280): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
@@ -14532,7 +14532,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0244): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0244): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bruegel.org/working-paper/owning-road-not-paying-toll-how-europe-can-keep-returns-ai",
@@ -14541,7 +14541,7 @@
             "date": "2026-11-24",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0300): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0300): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html",
@@ -14805,7 +14805,7 @@
             "date": "2026-11",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0224): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0224): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.40392",
@@ -14814,7 +14814,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0294): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0294): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.adb.org/adbi/publications/managing-the-ai-transition-upskilling-and-reskilling-asias-workforce-in-the-age-of-automation",
@@ -15556,7 +15556,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0260): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0260): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/covid-19-response/2025/artificial-intelligence-in-the-south-african-financial-sector/Artificial%20Intelligence%20in%20the%20South%20African%20Financial%20Sector.pdf",
@@ -16362,7 +16362,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0265): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0265): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.27210",
@@ -16371,7 +16371,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0266): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0266): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.34099",
@@ -16380,7 +16380,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0267): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0267): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.28377",
@@ -16389,7 +16389,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0268): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0268): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges",
@@ -16398,7 +16398,7 @@
             "date": "2026-11-24",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0269): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0269): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://blogs.microsoft.com/on-the-issues/2026/11/30/beyond-adoption-how-organizations-shape-ais-effects-on-work/",
@@ -16407,7 +16407,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0270): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0270): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://data.consilium.europa.eu/doc/document/ST-16418-2026-INIT/en/pdf",
@@ -16416,7 +16416,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0276): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0276): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2612.05930",
@@ -16425,7 +16425,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0283): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0283): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.34065",
@@ -16434,7 +16434,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0293): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0293): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
@@ -16443,7 +16443,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0295): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0295): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.caict.ac.cn/kxyj/qwfb/ztbg/202604/P020260402599647343221.pdf",
@@ -16762,7 +16762,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0247): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0247): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ccomptes.fr/sites/default/files/2026-12/20261203-rapport-annuel-2026-CCOGDA.pdf",
@@ -16771,7 +16771,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0255): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0255): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.senat.fr/rap/l26-156-319/l26-156-319_mono.html",
@@ -16780,7 +16780,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0264): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0264): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://reutersinstitute.politics.ox.ac.uk/news/are-ai-agents-about-take-over-internet-what-newsrooms-can-do-now",
@@ -16789,7 +16789,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0290): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0290): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://reutersinstitute.politics.ox.ac.uk/news/journalismai-festival-2026-why-newsrooms-are-moving-hype-evaluation-value-and-survival",
@@ -16798,7 +16798,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0291): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0291): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -16924,7 +16924,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0219): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0219): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202607_06~a36e367caf.en.html",
@@ -16933,7 +16933,7 @@
             "date": "2026-11-12",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0250): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0250): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -17158,7 +17158,7 @@
             "date": "2026-12-04",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0218): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0218): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.piie.com/blogs/realtime-economics/2026/what-pushes-back-if-ai-busts",
@@ -17167,7 +17167,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0219): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0219): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.nber.org/papers/w36032",
@@ -17176,7 +17176,7 @@
             "date": "2026-11-16",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0241): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0241): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
@@ -17185,7 +17185,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0259): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0259): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
@@ -17194,7 +17194,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0272): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0272): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.federalreserve.gov/monetarypolicy/beigebook202611.htm",
@@ -17203,7 +17203,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0286): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0286): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
@@ -17212,7 +17212,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0287): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0287): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
@@ -17221,7 +17221,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0301): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0301): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
@@ -17381,7 +17381,7 @@
             "date": "2026-11-16",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0242): weakens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0242): weakens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://niti.gov.in/sites/default/files/2026-02/Technology-Services-Reimagination-Ahead.pdf",
@@ -17791,7 +17791,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0222): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0222): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://esd.wa.gov/media/pdf/5377/20261119-labor-market-impact-ai-wa-statepdf/download",
@@ -17800,7 +17800,7 @@
             "date": "2026-11-19",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0223): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0223): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.nber.org/papers/w35987",
@@ -17809,7 +17809,7 @@
             "date": "2026-11",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0224): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0224): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.nber.org/papers/w36021",
@@ -17818,7 +17818,7 @@
             "date": "2026-11-16",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0240): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0240): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf",
@@ -17827,7 +17827,7 @@
             "date": "2026-11-27",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0262): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0262): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.senat.fr/rap/l26-156-319/l26-156-319_mono.html",
@@ -17836,7 +17836,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0264): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0264): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.34099",
@@ -17845,7 +17845,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0267): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0267): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges",
@@ -17854,7 +17854,7 @@
             "date": "2026-11-24",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0269): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0269): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://data.consilium.europa.eu/doc/document/ST-16418-2026-INIT/en/pdf",
@@ -17863,7 +17863,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0276): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0276): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.34065",
@@ -17872,7 +17872,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0293): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0293): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.40392",
@@ -17881,7 +17881,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0294): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0294): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www5.cao.go.jp/keizai3/2026/0724wp-keizai/setsumei00.pdf",
@@ -18285,7 +18285,7 @@
             "date": "2026-11-27",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0258): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0258): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.31083",
@@ -18294,7 +18294,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0265): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0265): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2612.00544",
@@ -18303,7 +18303,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0282): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0282): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.federalreserve.gov/monetarypolicy/beigebook202611.htm",
@@ -18312,7 +18312,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0286): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0286): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
@@ -18321,7 +18321,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0295): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0295): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.cn/zhengce/content/202610/content_7084107.htm",
@@ -19316,7 +19316,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0270): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0270): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -19456,7 +19456,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0259): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0259): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf",
@@ -19465,7 +19465,7 @@
             "date": "2026-11-27",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0262): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0262): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.brookings.edu/articles/answering-the-call-for-ai-oversight/",
@@ -19474,7 +19474,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0273): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0273): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026",
@@ -19483,7 +19483,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0274): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0274): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
@@ -19492,7 +19492,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0280): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0280): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
@@ -19501,7 +19501,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0281): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0281): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.chinadaily.com.cn/a/202606/17/WS6a31d8f0a310986e2b4605db.html",
@@ -19800,7 +19800,7 @@
             "date": "2026-11-16",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, midnight batch 3), read in the primary source (DOC-VEI-0240): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0240): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://conseil-ia-numerique.fr/lettre-dinformation-decibels/decibels-9-la-conception-des-ia-conversationnelles-un-accord-imparfait",
@@ -19809,7 +19809,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0254): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0254): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.senat.fr/rap/r26-231/r26-2311.pdf",
@@ -19818,7 +19818,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0263): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0263): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://data.consilium.europa.eu/doc/document/ST-16418-2026-INIT/en/pdf",
@@ -19827,7 +19827,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0276): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0276): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://conseil-ia-numerique.fr/nos-travaux/proteger-sans-empecher-nos-vulnerabilites-lere-de-lia-generative",
@@ -19836,7 +19836,7 @@
             "date": "2026-11-16",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0296): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0296): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -20213,7 +20213,7 @@
             "date": "2026-11-24",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0269): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0269): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://data.consilium.europa.eu/doc/document/ST-16418-2026-INIT/en/pdf",
@@ -20222,7 +20222,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0276): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0276): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/les-recrutements-de-cadres-dans-les-tpe-et-les-pme.html",
@@ -20231,7 +20231,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0285): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0285): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.federalreserve.gov/monetarypolicy/beigebook202611.htm",
@@ -20240,7 +20240,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0286): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0286): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.rba.gov.au/speeches/2026/sp-mpb-2026-11-20.html",
@@ -20249,7 +20249,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0288): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0288): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html",
@@ -20778,7 +20778,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0255): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0255): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.senat.fr/rap/l26-156-319/l26-156-319_mono.html",
@@ -20787,7 +20787,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0264): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0264): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.brookings.edu/articles/answering-the-call-for-ai-oversight/",
@@ -20796,7 +20796,7 @@
             "date": "2026-12-03",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0273): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0273): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
@@ -20805,7 +20805,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0275): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0275): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://theshiftproject.org/app/uploads/2026/11/Note-DC-France-2026.pdf",
@@ -20814,7 +20814,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0279): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0279): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.rba.gov.au/speeches/2026/sp-mpb-2026-11-20.html",
@@ -20823,7 +20823,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0288): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0288): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ilo.org/resource/news/how-ai-and-data-mining-can-support-labour-inspectorates",
@@ -20832,7 +20832,7 @@
             "date": "2026-12-04",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0289): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0289): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.cn/zhengce/content/202610/content_7084107.htm",
@@ -21367,7 +21367,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0265): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0265): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.27210",
@@ -21376,7 +21376,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0266): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0266): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.34099",
@@ -21385,7 +21385,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0267): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0267): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges",
@@ -21394,7 +21394,7 @@
             "date": "2026-11-24",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0269): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0269): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.federalreserve.gov/monetarypolicy/beigebook202611.htm",
@@ -21403,7 +21403,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0286): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0286): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.stats.gov.cn/sj/sjjd/202610/t20261019_1965632.html",
@@ -21634,7 +21634,7 @@
             "date": "2026-11-16",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 3 (midnight)), read in the primary source (DOC-VEI-0242): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0242): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.28377",
@@ -21643,7 +21643,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0268): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0268): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.31518",
@@ -21652,7 +21652,7 @@
             "date": "2026-11-23",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0284): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0284): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://arxiv.org/abs/2611.34065",
@@ -21661,7 +21661,7 @@
             "date": "2026-11-25",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0293): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0293): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
@@ -21670,7 +21670,7 @@
             "date": "2026-11-20",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0295): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0295): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://community.nasscom.in/report/nasscom-insights/ai-will-reshape-not-replace-it-services-and-bpm-businesses-india",
@@ -22071,7 +22071,7 @@
             "date": "2026-11-27",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0262): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0262): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.cn/zhengce/content/202610/content_7084107.htm",
@@ -22198,7 +22198,7 @@
             "date": "2026-03-05",
             "reading": "primaire",
             "consulted": "2026-11-29",
-            "note": "Lot B6 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B6-2026-11-29) : va dans le sens de l'hypothèse ; deux vagues aux formulations différentes."
+            "note": "Recherche du 29/11/2026 : va dans le sens de l'hypothèse ; deux vagues aux formulations différentes."
           },
           {
             "url": "https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/",
@@ -22207,7 +22207,7 @@
             "date": "2025-09-17",
             "reading": "primaire",
             "consulted": "2026-11-29",
-            "note": "Lot B6 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B6-2026-11-29) : hausse puis plateau."
+            "note": "Recherche du 29/11/2026 : hausse puis plateau."
           },
           {
             "url": "https://www.pewresearch.org/global/2025/10/15/how-people-around-the-world-view-ai/",
@@ -22216,7 +22216,7 @@
             "date": "2025-10-15",
             "reading": "primaire",
             "consulted": "2026-11-29",
-            "note": "Lot B6 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B6-2026-11-29) : ambivalence plutôt que rejet (fragilise)."
+            "note": "Recherche du 29/11/2026 : ambivalence plutôt que rejet (fragilise)."
           },
           {
             "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-06/Ipsos-AI-Monitor-2025_0.pdf",
@@ -22225,7 +22225,7 @@
             "date": "2025-06",
             "reading": "primaire",
             "consulted": "2026-11-29",
-            "note": "Batch B6 of 29 November 2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B6-2026-11-29): nervousness stable in France (52, 49, 50%)."
+            "note": "Research of 29 November 2026: nervousness stable in France (52, 49, 50%)."
           },
           {
             "url": "https://cec-managers.org/wp-content/uploads/2025/02/Artificial-Intelligence-and-the-future-of-work_SP554__report_en.pdf",
@@ -22234,7 +22234,7 @@
             "date": "2025-02",
             "reading": "primaire",
             "consulted": "2026-11-29",
-            "note": "Lot B6 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B6-2026-11-29) : stabilité depuis 2017 (fragilise)."
+            "note": "Recherche du 29/11/2026 : stabilité depuis 2017 (fragilise)."
           },
           {
             "url": "https://fr.euronews.com/2026/11/05/en-europe-plus-de-100-organisations-reclament-un-moratoire-sur-les-grands-centres-de-donne",
@@ -22243,7 +22243,7 @@
             "date": "2026-11-05",
             "reading": "primaire",
             "consulted": "2026-11-29",
-            "note": "Lot B6 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B6-2026-11-29) : va dans le sens de l'hypothèse."
+            "note": "Recherche du 29/11/2026 : va dans le sens de l'hypothèse."
           },
           {
             "url": "https://www.datacenterwatch.org/q1-2026",
@@ -22252,7 +22252,7 @@
             "date": "2026",
             "reading": "primaire",
             "consulted": "2026-11-29",
-            "note": "Lot B6 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B6-2026-11-29) : série trimestrielle des projets bloqués ou retardés."
+            "note": "Recherche du 29/11/2026 : série trimestrielle des projets bloqués ou retardés."
           },
           {
             "url": "https://grenoble.tribunal-administratif.fr/content/download/240702/document/2605946_Datacenter.pdf",
@@ -22261,7 +22261,7 @@
             "date": "2026",
             "reading": "primaire",
             "consulted": "2026-11-29",
-            "note": "Lot B6 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B6-2026-11-29) : motif d'urbanisme ou d'environnement, pas l'IA."
+            "note": "Recherche du 29/11/2026 : motif d'urbanisme ou d'environnement, pas l'IA."
           },
           {
             "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9025878/IP2120.pdf",
@@ -22270,7 +22270,7 @@
             "date": "2026",
             "reading": "primaire",
             "consulted": "2026-11-29",
-            "note": "Batch B6 of 29 November 2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B6-2026-11-29): adoption rising sharply (weakens)."
+            "note": "Research of 29 November 2026: adoption rising sharply (weakens)."
           },
           {
             "url": "https://www.suerf.org/wp-content/uploads/2026/07/Luigi-Dante-Gaviano.pdf",
@@ -22288,7 +22288,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 3 (midnight)), read in the primary source (DOC-VEI-0248): strengthens the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0248): strengthens the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html",
@@ -22297,7 +22297,7 @@
             "date": "2026-11-27",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0258): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0258): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html",
@@ -22306,7 +22306,7 @@
             "date": "2026-12-02",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0277): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0277): qualifies the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.uk/government/publications/hmrc-ai-customer-support-survey",
@@ -22315,7 +22315,7 @@
             "date": "2026-11-26",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0278): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0278): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://boi.org.il/media/zkrp3naz/אימוץ-בינה-מלאכותית-בשוק-העבודה-בישראל.pdf",
@@ -22489,7 +22489,7 @@
             "date": "2026-03-18",
             "reading": "a_relire",
             "consulted": "2026-11-29",
-            "note": "Batch B7 of 29 November 2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B7-2026-11-29): 8.15%; only the abstract read."
+            "note": "Research of 29 November 2026: 8.15%; only the abstract read."
           },
           {
             "url": "https://arxiv.org/abs/2602.00510",
@@ -22498,7 +22498,7 @@
             "date": "2026-01-31",
             "reading": "a_relire",
             "consulted": "2026-11-29",
-            "note": "Lot B7 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B7-2026-11-29) : 81,3 % sur PCBBench ; résumé seul lu."
+            "note": "Recherche du 29/11/2026 : 81,3 % sur PCBBench ; résumé seul lu."
           },
           {
             "url": "https://arxiv.org/abs/2611.08175",
@@ -22507,7 +22507,7 @@
             "date": "2026-11-05",
             "reading": "a_relire",
             "consulted": "2026-11-29",
-            "note": "Lot B7 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B7-2026-11-29) : 40 % sur le sous-ensemble réel le plus dur ; résumé seul lu."
+            "note": "Recherche du 29/11/2026 : 40 % sur le sous-ensemble réel le plus dur ; résumé seul lu."
           },
           {
             "url": "https://iconnect007.com/article/148041/quilter-unveils-worlds-first-computer-designed-by-ai/148038/ein",
@@ -22516,7 +22516,7 @@
             "date": "2025-12-10",
             "reading": "a_relire",
             "consulted": "2026-11-29",
-            "note": "Lot B7 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B7-2026-11-29) : chiffres de l'éditeur, un seul prototype."
+            "note": "Recherche du 29/11/2026 : chiffres de l'éditeur, un seul prototype."
           },
           {
             "url": "https://arxiv.org/abs/2506.14074",
@@ -22525,7 +22525,7 @@
             "date": "2025-06-17",
             "reading": "a_relire",
             "consulted": "2026-11-29",
-            "note": "Lot B7 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B7-2026-11-29) : 34 % au plus."
+            "note": "Recherche du 29/11/2026 : 34 % au plus."
           },
           {
             "url": "https://arxiv.org/abs/2507.16200",
@@ -22534,7 +22534,7 @@
             "date": "2025-07-22",
             "reading": "a_relire",
             "consulted": "2026-11-29",
-            "note": "Batch B7 of 29 November 2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B7-2026-11-29): 0% at system level."
+            "note": "Research of 29 November 2026: 0% at system level."
           },
           {
             "url": "https://deepmind.google/discover/blog/how-alphachip-transformed-computer-chip-design/",
@@ -22543,7 +22543,7 @@
             "date": "2024-09-26",
             "reading": "primaire",
             "consulted": "2026-11-29",
-            "note": "Lot B7 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B7-2026-11-29) : usage déclaré sur les TPU."
+            "note": "Recherche du 29/11/2026 : usage déclaré sur les TPU."
           },
           {
             "url": "https://arxiv.org/abs/2302.11014",
@@ -22552,7 +22552,7 @@
             "date": "2023-02-21",
             "reading": "a_relire",
             "consulted": "2026-11-29",
-            "note": "Lot B7 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B7-2026-11-29) : réévaluation indépendante (révisée 2026)."
+            "note": "Recherche du 29/11/2026 : réévaluation indépendante (révisée 2026)."
           },
           {
             "url": "https://www.tomshardware.com/tech-industry/semiconductors/synopsys-debuts-autopilot-platform-for-developing-chips-autonomously-using-ai-new-agentengineer-platform-is-poised-for-general-availability-by-the-end-of-2026",
@@ -22561,7 +22561,7 @@
             "date": "2026-09-28",
             "reading": "primaire",
             "consulted": "2026-11-29",
-            "note": "Lot B7 du 29/11/2026 (bascule-ia/echanges/entrants/opus-pro-20261129/BASCULE-OPUS-B7-2026-11-29) : plus de 100 puces en fabrication avec DSO.ai."
+            "note": "Recherche du 29/11/2026 : plus de 100 puces en fabrication avec DSO.ai."
           }
         ],
         "tracking": [
@@ -23001,7 +23001,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-04",
-            "note": "Monitoring of 4 December 2026 (evening batch 2), read in the primary source (DOC-VEI-0220): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 4 December 2026, read in the primary source (DOC-VEI-0220): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
@@ -23010,7 +23010,7 @@
             "date": "2026-12-01",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0281): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0281): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.gov.cn/zhengce/content/202610/content_7084107.htm",
@@ -23217,7 +23217,7 @@
             "date": "2026-09-21",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 3 (midnight)), read in the primary source (DOC-VEI-0249): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0249): documents the scenario. Record: exports-v13/documents.csv."
           },
           {
             "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
@@ -23338,7 +23338,7 @@
             "date": "2026-09-21",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 3 (midnight)), read in the primary source (DOC-VEI-0249): qualifies the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0249): qualifies the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -23434,7 +23434,7 @@
             "date": "2026-11-30",
             "reading": "primaire",
             "consulted": "2026-12-05",
-            "note": "Monitoring of 5 December 2026 (night of 4 to 5 December, batch 5), read in the primary source (DOC-VEI-0275): documents the scenario. Record: exports-v13/documents.csv."
+            "note": "Monitoring of 5 December 2026, read in the primary source (DOC-VEI-0275): documents the scenario. Record: exports-v13/documents.csv."
           }
         ],
         "tracking": [
@@ -24505,19 +24505,19 @@
       {
         "date": "2026-12-04",
         "version": "0.5",
-        "by": "Claude (Anthropic), veille du 04/12/2026 (lot 2 du soir) par PR",
+        "by": "Claude (Anthropic), veille du 04/12/2026 par PR",
         "summary": "Monitoring of 4 December 2026, evening batch 2 (BIS; PIIE/Furman; METR; Bank of England-FCA; JRC; Washington ESD; NBER TaskNet; Drees), read in the primary source: 12 scenarios enriched, 17 secondary sources, 1 signal, 6 items of counter-evidence or caveats, 0 dated follow-up lines. No verdict, rank or probability changed."
       },
       {
         "date": "2026-12-04",
         "version": "0.5",
-        "by": "Claude (Anthropic), veille du 04/12/2026 (lot 3 du soir) par PR",
+        "by": "Claude (Anthropic), veille du 04/12/2026 par PR",
         "summary": "Monitoring of 4 December 2026, evening batch 3 (OpenAI Economic Research; ADP Research), read in the primary source: 2 scenarios enriched, 2 secondary sources, 0 signals, 1 item of counter-evidence or caveat, 0 dated follow-up lines. No verdict, rank or probability changed."
       },
       {
         "date": "2026-12-04",
         "version": "0.5",
-        "by": "Claude (Anthropic), veille du 04/12/2026 (lot 4 du soir) par PR",
+        "by": "Claude (Anthropic), veille du 04/12/2026 par PR",
         "summary": "Monitoring of 4 December 2026, evening batch 4 (re-examination of SC-130 after the failure of the framework agreement on AI in the civil service), read in the primary source: 0 scenarios enriched, 0 secondary sources, 0 signals, 0 items of counter-evidence or caveats, 1 dated follow-up line. No verdict, rank or probability changed."
       },
       {
@@ -26937,13 +26937,13 @@
           "finding": "Attributs personnels inférés de texte jusqu'à 85 % au premier essai ; personnalité r = 0,29 sur réseaux sociaux ; r maximal 0,27 sur 555 entretiens transcrits (faible)."
         },
         "b6-rejet-ia": {
-          "title": "Lot B6 du 29/11/2026 : sondages répétés (Odoxa, Ipsos, CRÉDOC, Eurobaromètre 554, Pew), contestations de centres de données, conflits sociaux, votes",
+          "title": "Recherche du 29/11/2026 : sondages répétés (Odoxa, Ipsos, CRÉDOC, Eurobaromètre 554, Pew), contestations de centres de données, conflits sociaux, votes",
           "url": "https://www.pewresearch.org/global/2025/10/15/how-people-around-the-world-view-ai/",
           "scope": "36 passages found in their documents; 23 pages read online",
           "finding": "Hausse de l'inquiétude en France (Odoxa) et aux États-Unis (Pew, puis plateau), stabilité ailleurs (Ipsos, Eurobaromètre) ; contestations locales motivées par l'urbanisme ou l'environnement ; aucune mesure de la part propre au rejet de l'IA."
         },
         "b7-materiel-ia": {
-          "title": "Lot B7 du 29/11/2026 : bancs d'essai de conception de cartes et de puces, adoption dans les outils de conception électronique, robots",
+          "title": "Recherche du 29/11/2026 : bancs d'essai de conception de cartes et de puces, adoption dans les outils de conception électronique, robots",
           "url": "https://arxiv.org/abs/2611.08175",
           "scope": "arXiv abstracts and publisher pages read; full tables not re-read",
           "finding": "Taux de réussite de 0 à 100 % selon des bancs non comparables ; plus de 100 puces en fabrication avec DSO.ai ; aucune série à banc constant pour dater la progression."
@@ -27000,7 +27000,7 @@
           "title": "GitHub, Octoverse 2026 (28/10/2026) ; METR (22/09, 05/11, 20/11 et 30/11/2026)",
           "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
           "scope": "Pages read on 5 December 2026",
-          "finding": "Plus de 40 % des pull requests commencées par un agent en septembre 2026 contre 17 % en mars ; modèles au niveau d'humains qualifiés sur le code bien défini ; horizon doublant en ~3,6 mois ; Opus 5.5 progressif, pas un saut ; jugement en retrait."
+          "finding": "Plus de 40 % des pull requests commencées par un agent en septembre 2026 contre 17 % en mars ; les modèles atteignent le niveau d'humains qualifiés sur le code bien défini ; leur horizon de tâche double en ~3,6 mois ; Opus 5.5 est un progrès graduel, pas un saut ; le jugement reste en retrait."
         },
         "fri-effets-economiques": {
           "title": "Forecasting Research Institute, Forecasting the Economic Effects of AI (mai 2026)",
@@ -27439,7 +27439,7 @@
         "nature": "modele",
         "nature_label": "Modelled projection",
         "plausibility": "Conditional mechanism, without a calibrated probability",
-        "mechanism_and_conditions": "Des gains par tâche limités à une part de l'économie peuvent produire des gains modestes.",
+        "mechanism_and_conditions": "Si les gains par tâche ne touchent qu'une partie de l'économie, le gain d'ensemble peut rester modeste.",
         "objection_or_limit": "Le document d'Acemoglu n'a pas pu être relu ; ses hypothèses exactes restent à vérifier.",
         "proposed_signal": "Diffusion réelle et productivité sectorielle, distinguées des capacités techniques.",
         "signal_status": "proposition_de_suivi_non_observation",
@@ -28068,7 +28068,7 @@
         "nature_label": "Hypothesis",
         "plausibility": "Conditional mechanism, without a calibrated probability",
         "mechanism_and_conditions": "Une reprogrammation partielle pourrait restaurer certaines fonctions cellulaires.",
-        "objection_or_limit": "Effet cellulaire et rajeunissement humain sûr ne sont pas équivalents.",
+        "objection_or_limit": "Un effet observé sur des cellules n'équivaut pas à un rajeunissement sûr chez l'humain.",
         "proposed_signal": "Essais autorisés, effets cliniques et sécurité hors laboratoire.",
         "signal_status": "proposition_de_suivi_non_observation",
         "consequences_and_decision": "Suivre la recherche sans extrapoler une disponibilité thérapeutique générale.",
@@ -30441,7 +30441,7 @@
         "nature": "hypothese_observatoire",
         "nature_label": "Observatory hypothesis",
         "plausibility": "Conditional mechanism, without a calibrated probability",
-        "mechanism_and_conditions": "L'usage d'agents pourrait déplacer la tarification du siège vers la tâche.",
+        "mechanism_and_conditions": "Avec les agents, la facturation pourrait passer du poste utilisateur à la tâche accomplie.",
         "objection_or_limit": "Intégration, données et contrats peuvent maintenir d'autres modèles économiques ; le coût complet du fait-maison (maintenance, sécurité, relecture) n'est pas mesuré (l'essai randomisé de 2025, développeurs 19 % plus lents, porte sur des outils dépassés depuis la bascule de 2026) et les enquêtes de remplacement viennent d'acteurs intéressés ; le prix des abonnements, lui, monte (+16,4 % sur un an en juin 2026).",
         "proposed_signal": "Contrats signés et coût par résultat réussi avec coûts annexes.",
         "signal_status": "proposition_de_suivi_non_observation",
@@ -31282,7 +31282,7 @@
         "objection_or_limit": "Allegations not adjudicated; main sources are parties to the action; qualitative sample of 35 people.",
         "proposed_signal": "Réponse de Teleperformance SE à la mise en demeure, saisine éventuelle du juge, décisions des autorités de protection des données sur les plaintes.",
         "signal_status": "proposition_de_suivi_non_observation",
-        "consequences_and_decision": "Ne pas présenter l'issue comme acquise ; suivre les décisions avant tout usage décisionnel.",
+        "consequences_and_decision": "Ne pas présenter l'issue comme acquise ; attendre les jugements et décisions des autorités avant de s'en servir pour décider.",
         "evidence_links": [
           {
             "id": "diplab-chaine-valeur",
@@ -31350,7 +31350,7 @@
         "nature": "hypothese_observatoire",
         "nature_label": "Observatory hypothesis",
         "plausibility": "Conditional mechanism, without a calibrated probability",
-        "mechanism_and_conditions": "Une défiance envers l'IA et les robots traverserait tous les scénarios et se renforcerait faute de prise en charge ; dimension transversale plutôt que chemin distinct.",
+        "mechanism_and_conditions": "La défiance envers l'IA et les robots traverserait tous les scénarios et se renforcerait faute de prise en charge : c'est une dimension transversale plutôt qu'un chemin distinct.",
         "objection_or_limit": "Sondages contrastés (hausse en France et aux États-Unis, stabilité dans l'Eurobaromètre et chez Ipsos) ; adoption en forte hausse ; les contestations de centres de données sont motivées par l'urbanisme ou l'environnement, et la part propre au rejet de l'IA n'est pas mesurée.",
         "proposed_signal": "Sondages répétés à formulation constante ; recensement des conflits sociaux, recours et contestations liés à l'IA ; votes et moratoires obtenus.",
         "signal_status": "proposition_de_suivi_non_observation",

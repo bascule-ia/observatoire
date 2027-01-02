@@ -1,0 +1,144 @@
+[
+ {
+  "url": "https://arxiv.org/abs/2604.01955",
+  "titre": "France : après un atelier de deux heures sur l'IA, des collégiens s'en remettent moins sans examen aux réponses (étude quasi expérimentale)",
+  "titre_en": "France: after a two-hour AI literacy workshop, middle-school students rely less uncritically on answers (quasi-experimental study)",
+  "auteurs": "O. Clerc, R. Abdelghani, C. Desvaux, E. Poisson, P.-Y. Oudeyer, H. Sauzéon",
+  "institutions": "Inria ; Université de Bordeaux ; Université de Tübingen",
+  "auteur_fr": "Clerc et al. (Inria)",
+  "auteur_en": "Clerc et al. (Inria)",
+  "date_publication": "2026-04-02",
+  "type": "document de travail",
+  "langue": "en",
+  "perimetre_geographique": "France (un collège)",
+  "methodologie": "Étude quasi expérimentale en classe, 116 élèves de 4e et 3e analysés (13-15 ans), affectation par classe, groupe témoin sans atelier, six tâches de sciences deux jours après. Version v3 du 29 juin 2026 ; texte accepté à un atelier (ALIT4ALL 2026).",
+  "conclusions": "[observé] Les élèves formés s'en remettent moins sans examen au système : ils reformulent et relancent davantage, jugent mieux la justesse des réponses et réussissent mieux les tâches. [observé] Les scores auto-déclarés sur l'IA et la métacognition ne prédisent pas la performance.",
+  "conclusions_en": "[observed] Trained students relied less uncritically on the system: they reformulated and followed up more, judged answer correctness more accurately and performed better. [observed] Self-reported AI and metacognitive scores did not predict performance.",
+  "limites": "Un seul collège, pas de tirage au sort individuel, groupes de tailles inégales (40 témoins, 76 formés), 46 des 162 élèves initiaux écartés, effet mesuré à deux jours seulement. La performance avec l'outil ne prouve pas un apprentissage durable. Atelier de recherche, pas la formation scolaire généralisée.",
+  "passages": [
+   "Trained students showed less uncritical reliance on the system: they more often reformulated queries, asked follow-up questions, and more accurately judged response correctness, leading to better performance.",
+   "the study was quasi-experimental rather than individually randomized."
+  ],
+  "lecture": "primaire",
+  "statut": "prépublication lue (résumé et passages de méthode et de limites)",
+  "scenarios": [
+   [
+    "SC-128",
+    "nuance",
+    "Une courte formation réduit l'usage sans examen de l'IA et améliore la performance avec l'outil ; l'apprentissage sans l'outil n'est pas mesuré."
+   ]
+  ],
+  "evenements": [
+   [
+    "EVT-EDU-A3",
+    "documente",
+    "Effet à court terme d'un atelier dans un collège français ; ne mesure pas la formation généralisée."
+   ]
+  ],
+  "scenarios_en": {
+   "SC-128": "A short workshop reduced uncritical AI use and improved performance with the tool; learning without the tool was not measured."
+  }
+ },
+ {
+  "url": "https://www.osc.ny.gov/state-agencies/audits/2025/12/02/enforcement-local-law-144-automated-employment-decision-tools",
+  "titre": "New York : l'audit de l'État juge inefficace le traitement des plaintes sur la loi encadrant les outils automatisés de recrutement",
+  "titre_en": "New York: state audit finds complaint handling ineffective under the law on automated employment decision tools",
+  "auteurs": "",
+  "institutions": "Office of the New York State Comptroller",
+  "auteur_fr": "Contrôleur de l'État de New York",
+  "auteur_en": "New York State Comptroller",
+  "date_publication": "2025-12-02",
+  "type": "rapport d'audit",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis (ville de New York)",
+  "methodologie": "Audit de l'application de la loi locale 144 par le service municipal de protection des consommateurs (DCWP) ; réexamen des 32 entreprises contrôlées par ce service.",
+  "conclusions": "[officiel] Le dispositif de plainte ne garantit pas que les plaintes arrivent au service chargé de la loi. [observé] Sur 32 entreprises, le service municipal relève un seul cas de non-conformité ; les auditeurs en relèvent au moins 17 cas potentiels.",
+  "conclusions_en": "[official] The complaint process does not ensure complaints reach the department enforcing the law. [observed] Across 32 companies, the city department identified a single non-compliance issue; auditors identified at least 17 instances of potential non-compliance.",
+  "limites": "Cas de non-conformité « potentiels », non jugés. Échantillon de 32 entreprises. Une seule ville ; ne mesure ni les biais des outils ni l'effet de la loi sur les candidats.",
+  "passages": [
+   "DCWP surveyed websites and bias audits of 32 companies and identified just a single issue of non-compliance.",
+   "We reviewed the same companies and identified at least 17 instances of potential non-compliance under LL144."
+  ],
+  "lecture": "primaire",
+  "statut": "audit officiel lu (constats principaux)",
+  "scenarios": [
+   [
+    "SC-130",
+    "nuance",
+    "À New York, un choix collectif inscrit dans la loi sur les outils de recrutement automatisés reste mal appliqué, selon l'audit de l'État."
+   ]
+  ],
+  "evenements": [],
+  "scenarios_en": {
+   "SC-130": "In New York, a collective choice written into law on automated hiring tools remains poorly enforced, according to the state audit."
+  }
+ },
+ {
+  "url": "https://arxiv.org/abs/2603.11213",
+  "titre": "Aide sociale : les suggestions d'un chatbot améliorent les réponses des travailleurs sociaux quand il est fiable",
+  "titre_en": "Social services: chatbot suggestions improve caseworkers' answers when the chatbot is accurate",
+  "auteurs": "Jennah Gosciak, Eric Giannella, Zhaowen Guo, Michael Chen, Allison Koenecke",
+  "institutions": "Cornell Tech ; Georgetown University (Better Government Lab) ; Nava Labs",
+  "auteur_fr": "Gosciak et al.",
+  "auteur_en": "Gosciak et al.",
+  "date_publication": "2026-03-11",
+  "type": "prépublication",
+  "langue": "en",
+  "perimetre_geographique": "États-Unis (Los Angeles)",
+  "methodologie": "Expérience randomisée auprès de travailleurs sociaux d'associations, sur des questions à choix multiple ; exactitude des suggestions modifiée artificiellement de 53 % à 100 %.",
+  "conclusions": "[observé] Sans suggestion, l'exactitude moyenne des travailleurs sociaux est de 49 %. [observé] Des suggestions exactes à 96-100 % l'améliorent de 27 points.",
+  "conclusions_en": "[observed] Without suggestions, caseworkers' mean accuracy was 49%. [observed] Suggestions that were 96-100% accurate improved it by 27 percentage points.",
+  "limites": "Prépublication non évaluée par les pairs. Questions de test, pas dossiers réels ; chatbot simulé. Concerne des agents d'associations, pas des usagers ni le bilan d'un organisme public.",
+  "passages": [
+   "Caseworkers in the control condition did not see chatbot suggestions and had a mean accuracy of 49%.",
+   "high-quality chatbots (96-100% accurate) improved caseworker accuracy by 27 percentage points"
+  ],
+  "lecture": "primaire",
+  "statut": "prépublication (résumé lu)",
+  "scenarios": [
+   [
+    "SC-021",
+    "documente",
+    "L'effet d'un assistant sur les réponses d'aide sociale dépend de sa fiabilité."
+   ]
+  ],
+  "evenements": [],
+  "scenarios_en": {
+   "SC-021": "An assistant's effect on social-service answers depends on its accuracy."
+  }
+ },
+ {
+  "url": "https://www.weizenbaum-institut.de/media/Publikationen/Weizenbaum_Discussion_Paper/Weizenbaum_Discussion_Paper_58.pdf",
+  "titre": "Allemagne : les accords d'entreprise consacrés à l'IA passent de 4 à 31 entreprises enquêtées",
+  "titre_en": "Germany: firms reporting dedicated AI agreements rise from 4 to 31 in a company survey",
+  "auteurs": "Martin Krzywdzinski, Philip Wotschack",
+  "institutions": "Weizenbaum-Institut",
+  "auteur_fr": "Institut Weizenbaum",
+  "auteur_en": "Weizenbaum Institute",
+  "date_publication": "2026-08-01",
+  "type": "étude",
+  "langue": "en",
+  "perimetre_geographique": "Allemagne",
+  "methodologie": "Enquête « AI in the Workplace » auprès de directions et de comités d'entreprise, éditions 2024 et 2025. Date au mois (août 2026).",
+  "conclusions": "[déclaré] 31 entreprises déclarent un accord spécifique sur l'IA en 2025, contre 4 en 2024. [déclaré] Parmi les entreprises enquêtées les deux années, ce nombre passe de 2 à 12. [déclaré] L'enquête 2025 distingue une cogestion coopérative et une cogestion conflictuelle, où la direction n'associe pas régulièrement le comité d'entreprise.",
+  "conclusions_en": "[declared] 31 companies reported a dedicated AI agreement in 2025, up from 4 in 2024. [declared] Among companies surveyed in both years, the number rose from 2 to 12. [declared] The 2025 survey distinguishes a cooperative mode of co-determination from a conflict-ridden one where management does not regularly involve works councils.",
+  "limites": "Enquête déclarative, sans identification causale de l'effet d'un accord. Allemagne et accords d'entreprise, pas accords nationaux ou de branche étendus français. Comparaison de deux vagues en nombre d'entreprises. Échantillons différents entre les deux vagues (385 puis 440 entreprises).",
+  "passages": [
+   "While only four companies reported having specialized AI agreements in the 2024 survey, that number rose to 31 in the 2025 survey.",
+   "management does not regularly involve works councils, and conflicts thus typically arise"
+  ],
+  "lecture": "primaire",
+  "statut": "document de travail (texte lu)",
+  "scenarios": [
+   [
+    "SC-130",
+    "documente",
+    "La négociation sur l'IA en entreprise progresse en Allemagne, sans effet causal mesuré."
+   ]
+  ],
+  "evenements": [],
+  "scenarios_en": {
+   "SC-130": "Company-level bargaining on AI is growing in Germany, with no measured causal effect."
+  }
+ }
+]
